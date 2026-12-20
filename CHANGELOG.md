@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.38.5
+
+- Use the approved launcher icon with the larger white cloud-fish and MEGA badge.
+- Remove the test-account notice from sign-in. Use plain-language sign-out and startup messages, with technical details in the application log.
+
 ## 0.38.4
 
 - Read worker commands in blocks and update the transfer display when its values change.

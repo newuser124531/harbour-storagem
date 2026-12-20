@@ -2165,10 +2165,6 @@
             <translation>Δεν μπόρεσα να ανοίξω την κρυπτογραφημένη αποθήκευση εκτός σύνδεσης.</translation>
         </message>
         <message>
-            <source>LIVE LOGIN AND NODE FETCH PASS.</source>
-            <translation>LIVE LOGIN AND NODE FETCH PASS.</translation>
-        </message>
-        <message>
             <source>A folder changed or could not be read.</source>
             <translation>Ένα φάκελο άλλαξε ή δεν μπορούσε να διαβάσει.</translation>
         </message>
@@ -2183,10 +2179,6 @@
         <message>
             <source>View unavailable; reopen the cloud drive.</source>
             <translation>Δείτε διαθεσιμό; Επανεξεργασία της οχθηκής μονάδας.</translation>
-        </message>
-        <message>
-            <source>LIVE DIRECTORY PASS.</source>
-            <translation>LIVE DIRECTORY PASS.</translation>
         </message>
         <message>
             <source>Download refused.</source>
@@ -2229,10 +2221,6 @@
             <translation>Αποθηκευμένο στο επιλεγμένο φάκελο.</translation>
         </message>
         <message>
-            <source>LIVE DOWNLOAD PASS: file saved.</source>
-            <translation>LIVE DOWNLOAD PASS: file saved.</translation>
-        </message>
-        <message>
             <source>Saved in Downloads, but no viewer could open this file.</source>
             <translation>Αποθηκεύτηκε σε λήψεις, αλλά κανένας προβάτης δεν μπορούσε να ανοίξει αυτό το αρχείο.</translation>
         </message>
@@ -2265,14 +2253,6 @@
             <translation>Η φόρτωση ολοκληρώθηκε.</translation>
         </message>
         <message>
-            <source>LIVE UPLOAD PASS: cloud file confirmed.</source>
-            <translation>LIVE UPLOAD PASS: cloud file confirmed.</translation>
-        </message>
-        <message>
-            <source>LIVE CREATE FOLDER PASS.</source>
-            <translation>LIVE CREATE FOLDER PASS.</translation>
-        </message>
-        <message>
             <source>Folder created.</source>
             <translation>Δημιουργήθηκε φάκελος.</translation>
         </message>
@@ -2285,48 +2265,8 @@
             <translation>Δεν μπόρεσα να βρω μια γραπτή ρίζα για αυτό το μερίδιο.</translation>
         </message>
         <message>
-            <source>LIVE CLIPBOARD PICK PASS.</source>
-            <translation>LIVE CLIPBOARD PICK PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE CLIPBOARD CLEAR PASS.</source>
-            <translation>LIVE CLIPBOARD CLEAR PASS.</translation>
-        </message>
-        <message>
             <source>The selected item is no longer available.</source>
             <translation>Το επιλεγμένο στοιχείο δεν είναι πλέον διαθέσιμο.</translation>
-        </message>
-        <message>
-            <source>LIVE PASTE PASS.</source>
-            <translation>LIVE PASTE PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE RENAME PASS.</source>
-            <translation>LIVE RENAME PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE MOVE PASS.</source>
-            <translation>LIVE MOVE PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE COPY PASS.</source>
-            <translation>LIVE COPY PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE FAVOURITE PASS.</source>
-            <translation>LIVE FAVOURITE PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE RESTORE PASS.</source>
-            <translation>LIVE RESTORE PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE BATCH TRASH PASS.</source>
-            <translation>LIVE BATCH TRASH PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE MOVE TO RUBBISH PASS.</source>
-            <translation>LIVE MOVE TO RUBBISH PASS.</translation>
         </message>
         <message>
             <source>Rubbish Bin emptied.</source>
@@ -2339,10 +2279,6 @@
         <message>
             <source>Selected items restored.</source>
             <translation>Επανακλήθηκαν επιλεγμένα αντικείμενα.</translation>
-        </message>
-        <message>
-            <source>LIVE RUBBISH UPDATE PASS.</source>
-            <translation>LIVE RUBBISH UPDATE PASS.</translation>
         </message>
         <message numerus="yes">
             <source>%n item(s) placed in this folder.</source>
@@ -2380,8 +2316,8 @@
             <translation>Αρνηθεί η αλλαγή του σύννεφου: σύγκρουση ονόματος, τροποποιημένο στοιχείο ή μη διαθέσιμο προορισμό.</translation>
         </message>
         <message>
-            <source>LIVE REMOTE LOGOUT PASS.</source>
-            <translation>LIVE REMOTE LOGOUT PASS.</translation>
+            <source>Signed out of MEGA.</source>
+            <translation>Αποσυνδεθήκατε από το MEGA.</translation>
         </message>
         <message>
             <source>No items</source>
@@ -2656,10 +2592,6 @@
         <message>
             <source>Yearly</source>
             <translation>Ετήσια</translation>
-        </message>
-        <message>
-            <source>LIVE ACCOUNT DETAILS PASS.</source>
-            <translation>LIVE ACCOUNT DETAILS PASS.</translation>
         </message>
         <message>
             <source>Could not bind offline storage to this account.</source>
@@ -3937,10 +3869,6 @@
             <translation>Μεγαψαρά</translation>
         </message>
         <message>
-            <source>Private preview. Use a disposable test account.</source>
-            <translation>Χρησιμοποιήστε ένα λογαριασμό δοκιμής για μια φορά.</translation>
-        </message>
-        <message>
             <source>Sign in to upload your shared files.</source>
             <translation>Εισαγγελέστε για να ανεβάσετε τα κοινά αρχεία σας.</translation>
         </message>
@@ -4007,10 +3935,6 @@
         <message>
             <source>The cloud drive could not load.</source>
             <translation>Η οθόνη σύννεφου δεν μπορούσε να φορτωθεί.</translation>
-        </message>
-        <message>
-            <source>Sign out and reopen DriveFish after updating. Error: QML_WORKSPACE.</source>
-            <translation>Αποσύρθηκε και ξανανοίγει το ΜεγαΦίσς μετά την ενημέρωση.</translation>
         </message>
         <message>
             <source>Sign out</source>
@@ -5450,12 +5374,12 @@
     <context>
         <name>StartupError</name>
         <message>
-            <source>DriveFish could not load its interface.
+            <source>DriveFish could not start.
 
-Close the app and update to the latest release.
+Close and reopen the app.</source>
+            <translation>Δεν ήταν δυνατή η εκκίνηση του DriveFish.
 
-Error: QML_STARTUP</source>
-            <translation>Το ΜεγαΦίσς δεν μπόρεσε να φορτώσει την διεπαφή του. Κλείστε την εφαρμογή και ενημερώστε για την τελευταία έκδοση. Λάθος: QML_STARTUP</translation>
+Κλείστε την εφαρμογή και ανοίξτε την ξανά.</translation>
         </message>
     </context>
     <context>

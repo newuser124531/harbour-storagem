@@ -2165,10 +2165,6 @@
             <translation>Nu am putut deschide stocarea închisă.</translation>
         </message>
         <message>
-            <source>LIVE LOGIN AND NODE FETCH PASS.</source>
-            <translation>LIVE LOGIN AND NODE FETCH PASS.</translation>
-        </message>
-        <message>
             <source>A folder changed or could not be read.</source>
             <translation>Un dosar a fost schimbat sau nu putea fi citit.</translation>
         </message>
@@ -2183,10 +2179,6 @@
         <message>
             <source>View unavailable; reopen the cloud drive.</source>
             <translation>Priveliștea nu este disponibilă; deschideți din nou unitățile cloud.</translation>
-        </message>
-        <message>
-            <source>LIVE DIRECTORY PASS.</source>
-            <translation>LIVE DIRECTORY PASS.</translation>
         </message>
         <message>
             <source>Download refused.</source>
@@ -2229,10 +2221,6 @@
             <translation>Salvat în dosarul selectat.</translation>
         </message>
         <message>
-            <source>LIVE DOWNLOAD PASS: file saved.</source>
-            <translation>LIVE DOWNLOAD PASS: file saved.</translation>
-        </message>
-        <message>
             <source>Saved in Downloads, but no viewer could open this file.</source>
             <translation>Salvat în Descărcări, dar niciun vizualizator nu a putut deschide acest fișier.</translation>
         </message>
@@ -2265,14 +2253,6 @@
             <translation>încărcare completă.</translation>
         </message>
         <message>
-            <source>LIVE UPLOAD PASS: cloud file confirmed.</source>
-            <translation>LIVE UPLOAD PASS: cloud file confirmed.</translation>
-        </message>
-        <message>
-            <source>LIVE CREATE FOLDER PASS.</source>
-            <translation>LIVE CREATE FOLDER PASS.</translation>
-        </message>
-        <message>
             <source>Folder created.</source>
             <translation>Norocul a fost creat.</translation>
         </message>
@@ -2285,48 +2265,8 @@
             <translation>Nu am găsit o rădăcină scrisă pentru această parte.</translation>
         </message>
         <message>
-            <source>LIVE CLIPBOARD PICK PASS.</source>
-            <translation>LIVE CLIPBOARD PICK PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE CLIPBOARD CLEAR PASS.</source>
-            <translation>LIVE CLIPBOARD CLEAR PASS.</translation>
-        </message>
-        <message>
             <source>The selected item is no longer available.</source>
             <translation>Pozitia selectată nu mai este disponibilă.</translation>
-        </message>
-        <message>
-            <source>LIVE PASTE PASS.</source>
-            <translation>LIVE PASTE PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE RENAME PASS.</source>
-            <translation>LIVE RENAME PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE MOVE PASS.</source>
-            <translation>LIVE MOVE PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE COPY PASS.</source>
-            <translation>LIVE COPY PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE FAVOURITE PASS.</source>
-            <translation>LIVE FAVOURITE PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE RESTORE PASS.</source>
-            <translation>LIVE RESTORE PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE BATCH TRASH PASS.</source>
-            <translation>LIVE BATCH TRASH PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE MOVE TO RUBBISH PASS.</source>
-            <translation>LIVE MOVE TO RUBBISH PASS.</translation>
         </message>
         <message>
             <source>Rubbish Bin emptied.</source>
@@ -2339,10 +2279,6 @@
         <message>
             <source>Selected items restored.</source>
             <translation>Obiecte selectate restaurate.</translation>
-        </message>
-        <message>
-            <source>LIVE RUBBISH UPDATE PASS.</source>
-            <translation>LIVE RUBBISH UPDATE PASS.</translation>
         </message>
         <message numerus="yes">
             <source>%n item(s) placed in this folder.</source>
@@ -2381,8 +2317,8 @@
             <translation>Schimbarea cloud-ului a fost refuzată: coliziune de nume, schimbare a articolului sau destinație indisponibilă.</translation>
         </message>
         <message>
-            <source>LIVE REMOTE LOGOUT PASS.</source>
-            <translation>LIVE REMOTE LOGOUT PASS.</translation>
+            <source>Signed out of MEGA.</source>
+            <translation>Te-ai deconectat de la MEGA.</translation>
         </message>
         <message>
             <source>No items</source>
@@ -2659,10 +2595,6 @@
         <message>
             <source>Yearly</source>
             <translation>Anuale</translation>
-        </message>
-        <message>
-            <source>LIVE ACCOUNT DETAILS PASS.</source>
-            <translation>LIVE ACCOUNT DETAILS PASS.</translation>
         </message>
         <message>
             <source>Could not bind offline storage to this account.</source>
@@ -3944,10 +3876,6 @@
             <translation>Pește mega</translation>
         </message>
         <message>
-            <source>Private preview. Use a disposable test account.</source>
-            <translation>Previzuaţie privată.</translation>
-        </message>
-        <message>
             <source>Sign in to upload your shared files.</source>
             <translation>Inregistraţi-vă pentru a vă încărca fişierele împărţite.</translation>
         </message>
@@ -4014,10 +3942,6 @@
         <message>
             <source>The cloud drive could not load.</source>
             <translation>Discul cloud nu s-a încărcat.</translation>
-        </message>
-        <message>
-            <source>Sign out and reopen DriveFish after updating. Error: QML_WORKSPACE.</source>
-            <translation>Înregistraţi-vă şi deschideţi din nou DriveFish după actualizare.</translation>
         </message>
         <message>
             <source>Sign out</source>
@@ -5457,12 +5381,12 @@
     <context>
         <name>StartupError</name>
         <message>
-            <source>DriveFish could not load its interface.
+            <source>DriveFish could not start.
 
-Close the app and update to the latest release.
+Close and reopen the app.</source>
+            <translation>DriveFish nu a putut porni.
 
-Error: QML_STARTUP</source>
-            <translation>"DriveFish" nu a putut încărca interfața. Închideți aplicația și actualizați-vă la ultima versiune. Erore: QML_STARTUP</translation>
+Închide și redeschide aplicația.</translation>
         </message>
     </context>
     <context>

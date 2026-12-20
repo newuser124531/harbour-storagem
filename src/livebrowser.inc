@@ -116,7 +116,7 @@ void LiveAccount::receive(QProcess* p,bool exited){
                                                            tr("Signed in. Encrypted offline storage could not be opened.");
             requestAccount(true);
             append(restored ? QStringLiteral("DRIVEFISH_SAVED_SESSION_CONNECTED") :
-                               tr("LIVE LOGIN AND NODE FETCH PASS."),false);
+                               QStringLiteral("DRIVEFISH_LOGIN_CONNECTED"),false);
             return;
         }
     }
@@ -140,7 +140,7 @@ void LiveAccount::receive(QProcess* p,bool exited){
         wipe(output_);
         if (sharedUpload_) continueSharedFiles();
         else if (unavailable) append(tr("View unavailable; reopen the cloud drive."));
-        else append(tr("LIVE DIRECTORY PASS."),false);
+        else append(QStringLiteral("DRIVEFISH_DIRECTORY_LOADED"),false);
         return;
     }
     else if ((kind == DownloadReply || kind == UploadReply) && queuedTransfer_) {
@@ -209,7 +209,7 @@ void LiveAccount::receive(QProcess* p,bool exited){
                 transferSource_=QDir(directory).filePath(downloadName_);
                 const auto message=downloadFolder_.isEmpty()?tr("Saved in Downloads."):tr("Saved in the selected folder.");
                 recordTransfer(true,true,message);
-                notify(tr("LIVE DOWNLOAD PASS: file saved."),message);
+                append(message);
                 if (shareAfterDownload_) {
                     if (active()) emit shareLocalFile(QDir(directory).filePath(downloadName_));
                 } else if(openAfterDownload_){
@@ -256,11 +256,10 @@ void LiveAccount::receive(QProcess* p,bool exited){
                     }
                 }
             }
-            const auto result=kind==UploadReply?tr("LIVE UPLOAD PASS: cloud file confirmed."):tr("LIVE CREATE FOLDER PASS.");
             // Request the folder before notifying the UI so it cannot start a competing browse.
             wipe(output_);
             if(viewMode_=="SHARED")refresh();else list(folder,0);
-            notify(result,kind==UploadReply?tr("Upload complete."):tr("Folder created."));
+            append(kind==UploadReply?tr("Upload complete."):tr("Folder created."));
             return;
         }
         if (kind == UploadReply && sharedUpload_) {
@@ -289,8 +288,8 @@ void LiveAccount::receive(QProcess* p,bool exited){
         }
         if(action=="PICK"||action=="DROP-PICK"){
             if(output_=="MANAGE-OK\n"){
-                if(action=="PICK"){pickLabel_=nextPickLabel_;pickIds_=nextPickIds_;pickFolder_=nextPickFolder_;pickCopy_=nextPickCopy_;pickSingle_=nextPickSingle_;notify(tr("LIVE CLIPBOARD PICK PASS."),QString());}
-                else{pickLabel_.clear();pickIds_.clear();pickFolder_.clear();pickSingle_.clear();notify(tr("LIVE CLIPBOARD CLEAR PASS."),QString());}
+                if(action=="PICK"){pickLabel_=nextPickLabel_;pickIds_=nextPickIds_;pickFolder_=nextPickFolder_;pickCopy_=nextPickCopy_;pickSingle_=nextPickSingle_;notify(QStringLiteral("DRIVEFISH_CLIPBOARD_FILLED"),QString());}
+                else{pickLabel_.clear();pickIds_.clear();pickFolder_.clear();pickSingle_.clear();notify(QStringLiteral("DRIVEFISH_CLIPBOARD_CLEARED"),QString());}
             }else append(tr("The selected item is no longer available."));
             nextPickLabel_.clear();nextPickIds_.clear();nextPickFolder_.clear();nextPickSingle_.clear();managementAction_.clear();wipe(output_);emit changed();return;
         }
@@ -299,13 +298,11 @@ void LiveAccount::receive(QProcess* p,bool exited){
             const int pasted=action=="PASTE"?pickIds_.size():0;
             if(action=="PASTE"){pickLabel_.clear();pickIds_.clear();pickFolder_.clear();}
             const auto folder=id_;entries_.clear();id_.clear();parent_.clear();title_.clear();offset_=total_=0;
-            const auto action=managementAction_;
-            const auto result=action=="PASTE"?tr("LIVE PASTE PASS."):action=="RENAME"?tr("LIVE RENAME PASS."):action=="MOVE"?tr("LIVE MOVE PASS."):action=="COPY"?tr("LIVE COPY PASS."):action=="FAVOURITE"?tr("LIVE FAVOURITE PASS."):action=="RESTORE"?tr("LIVE RESTORE PASS."):action=="BATCH"?tr("LIVE BATCH TRASH PASS."):tr("LIVE MOVE TO RUBBISH PASS.");
             if(action.startsWith("RUBBISH-")){
                 const auto message=action=="RUBBISH-EMPTY"?tr("Rubbish Bin emptied."):
                     action=="RUBBISH-PURGE"?tr("Selected items permanently deleted."):tr("Selected items restored.");
-                notify(tr("LIVE RUBBISH UPDATE PASS."),message);
-            }else notify(result,action=="PASTE"?tr("%n item(s) placed in this folder.",nullptr,pasted):action=="RENAME"?tr("Renamed."):action=="COPY"?tr("Copied."):action=="MOVE"||action=="SHARE-PASTE"?tr("Moved."):action=="FAVOURITE"?tr("Favourites updated."):action=="RESTORE"?tr("Restored."):tr("Moved to Rubbish Bin."));
+                append(message);
+            }else append(action=="PASTE"?tr("%n item(s) placed in this folder.",nullptr,pasted):action=="RENAME"?tr("Renamed."):action=="COPY"?tr("Copied."):action=="MOVE"||action=="SHARE-PASTE"?tr("Moved."):action=="FAVOURITE"?tr("Favourites updated."):action=="RESTORE"?tr("Restored."):tr("Moved to Rubbish Bin."));
             managementAction_.clear();wipe(output_);
             if(!viewMode_.isEmpty())requestView(viewMode_,viewTerm_,0);else list(folder,0);return;
         }
@@ -313,8 +310,9 @@ void LiveAccount::receive(QProcess* p,bool exited){
     }
     else if(kind==LogoutReply){
         const bool revokeSaved = usingSavedSession_;
-        stop(tr("LIVE REMOTE LOGOUT PASS."),true);
+        stop(tr("Signed out of MEGA."),true);
         if (revokeSaved) remembered_.markRevoked();
+        qInfo("DRIVEFISH_REMOTE_LOGOUT_COMPLETE");
         return;
     }
     wipe(output_);emit changed();

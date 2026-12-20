@@ -32,7 +32,7 @@ def record(directory, version, head, fuse, tracker_source, source_name):
                 corresponding_source_sha256=source_hash,
                 sdk_provenance_sha256=sha256(root / 'sdk-provenance.json'),
                 feature_tracker_sha256=sha256(tracker_path), fuse=fuse == 'yes',
-                kind='native-release-candidate')
+                kind='native-rpm-build')
     (root / 'build-info.json').write_text(json.dumps(data, indent=2) + '\n')
 
 

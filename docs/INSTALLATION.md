@@ -14,4 +14,6 @@ Add `https://github.com/newuser124531/drivefish-for-mega` as the app’s release
 
 ## Report a problem
 
+If DriveFish fails to start, close and reopen it from the launcher. If it still fails, reinstall the current RPM over the existing installation.
+
 Open **Settings → About → Copy diagnostic report**. If saved sign-in is blocked, pull down **Settings** from the sign-in screen to reach About. Copy the report immediately after the failure and before restarting. Share the build version and the shortest steps that reproduce the issue. [Reporting guidance](../SECURITY.md)

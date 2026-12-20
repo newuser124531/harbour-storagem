@@ -2165,10 +2165,6 @@
             <translation>沒有辦法打開加密的離線存儲.</translation>
         </message>
         <message>
-            <source>LIVE LOGIN AND NODE FETCH PASS.</source>
-            <translation>LIVE LOGIN AND NODE FETCH PASS.</translation>
-        </message>
-        <message>
             <source>A folder changed or could not be read.</source>
             <translation>文件 ⁇ 變更或無法閱讀.</translation>
         </message>
@@ -2183,10 +2179,6 @@
         <message>
             <source>View unavailable; reopen the cloud drive.</source>
             <translation>顯示無法使用;重新開啟雲端驅動器.</translation>
-        </message>
-        <message>
-            <source>LIVE DIRECTORY PASS.</source>
-            <translation>LIVE DIRECTORY PASS.</translation>
         </message>
         <message>
             <source>Download refused.</source>
@@ -2229,10 +2221,6 @@
             <translation>在選定的文件 ⁇ 中保存.</translation>
         </message>
         <message>
-            <source>LIVE DOWNLOAD PASS: file saved.</source>
-            <translation>LIVE DOWNLOAD PASS: file saved.</translation>
-        </message>
-        <message>
             <source>Saved in Downloads, but no viewer could open this file.</source>
             <translation>沒有任何觀眾能打開這個檔案.</translation>
         </message>
@@ -2265,14 +2253,6 @@
             <translation>接收完成.</translation>
         </message>
         <message>
-            <source>LIVE UPLOAD PASS: cloud file confirmed.</source>
-            <translation>LIVE UPLOAD PASS: cloud file confirmed.</translation>
-        </message>
-        <message>
-            <source>LIVE CREATE FOLDER PASS.</source>
-            <translation>LIVE CREATE FOLDER PASS.</translation>
-        </message>
-        <message>
             <source>Folder created.</source>
             <translation>已建立文件 ⁇ .</translation>
         </message>
@@ -2285,48 +2265,8 @@
             <translation>沒有找到這個部分的可寫根源.</translation>
         </message>
         <message>
-            <source>LIVE CLIPBOARD PICK PASS.</source>
-            <translation>LIVE CLIPBOARD PICK PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE CLIPBOARD CLEAR PASS.</source>
-            <translation>LIVE CLIPBOARD CLEAR PASS.</translation>
-        </message>
-        <message>
             <source>The selected item is no longer available.</source>
             <translation>已無法使用所選項.</translation>
-        </message>
-        <message>
-            <source>LIVE PASTE PASS.</source>
-            <translation>LIVE PASTE PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE RENAME PASS.</source>
-            <translation>LIVE RENAME PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE MOVE PASS.</source>
-            <translation>LIVE MOVE PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE COPY PASS.</source>
-            <translation>LIVE COPY PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE FAVOURITE PASS.</source>
-            <translation>LIVE FAVOURITE PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE RESTORE PASS.</source>
-            <translation>LIVE RESTORE PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE BATCH TRASH PASS.</source>
-            <translation>LIVE BATCH TRASH PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE MOVE TO RUBBISH PASS.</source>
-            <translation>LIVE MOVE TO RUBBISH PASS.</translation>
         </message>
         <message>
             <source>Rubbish Bin emptied.</source>
@@ -2339,10 +2279,6 @@
         <message>
             <source>Selected items restored.</source>
             <translation>已恢復選項.</translation>
-        </message>
-        <message>
-            <source>LIVE RUBBISH UPDATE PASS.</source>
-            <translation>LIVE RUBBISH UPDATE PASS.</translation>
         </message>
         <message numerus="yes">
             <source>%n item(s) placed in this folder.</source>
@@ -2379,8 +2315,8 @@
             <translation>拒絕雲端變更:名稱碰撞,改變物品或不可用目的地.</translation>
         </message>
         <message>
-            <source>LIVE REMOTE LOGOUT PASS.</source>
-            <translation>LIVE REMOTE LOGOUT PASS.</translation>
+            <source>Signed out of MEGA.</source>
+            <translation>已登出 MEGA。</translation>
         </message>
         <message>
             <source>No items</source>
@@ -2653,10 +2589,6 @@
         <message>
             <source>Yearly</source>
             <translation>年度</translation>
-        </message>
-        <message>
-            <source>LIVE ACCOUNT DETAILS PASS.</source>
-            <translation>LIVE ACCOUNT DETAILS PASS.</translation>
         </message>
         <message>
             <source>Could not bind offline storage to this account.</source>
@@ -3930,10 +3862,6 @@
             <translation>⁇ 魚</translation>
         </message>
         <message>
-            <source>Private preview. Use a disposable test account.</source>
-            <translation>請使用一次性測試帳號.</translation>
-        </message>
-        <message>
             <source>Sign in to upload your shared files.</source>
             <translation>登入並上傳您共享的檔案.</translation>
         </message>
@@ -4000,10 +3928,6 @@
         <message>
             <source>The cloud drive could not load.</source>
             <translation>雲端驅動器無法加載.</translation>
-        </message>
-        <message>
-            <source>Sign out and reopen DriveFish after updating. Error: QML_WORKSPACE.</source>
-            <translation>註冊並重新開啟DriveFish.</translation>
         </message>
         <message>
             <source>Sign out</source>
@@ -5443,12 +5367,12 @@
     <context>
         <name>StartupError</name>
         <message>
-            <source>DriveFish could not load its interface.
+            <source>DriveFish could not start.
 
-Close the app and update to the latest release.
+Close and reopen the app.</source>
+            <translation>無法啟動 DriveFish。
 
-Error: QML_STARTUP</source>
-            <translation>該應用程式無法加載. 關閉並更新至最新版本.</translation>
+請關閉並重新開啟應用程式。</translation>
         </message>
     </context>
     <context>

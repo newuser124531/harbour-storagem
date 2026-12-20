@@ -2165,10 +2165,6 @@
             <translation>Založené neaktivované úložište sa nedalo otvoriť.</translation>
         </message>
         <message>
-            <source>LIVE LOGIN AND NODE FETCH PASS.</source>
-            <translation>LIVE LOGIN AND NODE FETCH PASS.</translation>
-        </message>
-        <message>
             <source>A folder changed or could not be read.</source>
             <translation>V prípade, že sa súbor zmenil alebo sa nedokázal prečítať.</translation>
         </message>
@@ -2183,10 +2179,6 @@
         <message>
             <source>View unavailable; reopen the cloud drive.</source>
             <translation>Vyhľadávanie nie je k dispozícii; znovu otvoriť cloudové disky.</translation>
-        </message>
-        <message>
-            <source>LIVE DIRECTORY PASS.</source>
-            <translation>LIVE DIRECTORY PASS.</translation>
         </message>
         <message>
             <source>Download refused.</source>
@@ -2229,10 +2221,6 @@
             <translation>Uložené v vybranom priečinku.</translation>
         </message>
         <message>
-            <source>LIVE DOWNLOAD PASS: file saved.</source>
-            <translation>LIVE DOWNLOAD PASS: file saved.</translation>
-        </message>
-        <message>
             <source>Saved in Downloads, but no viewer could open this file.</source>
             <translation>Uložené v Sťahovaní, ale žiadny divák nemohol otvoriť tento súbor.</translation>
         </message>
@@ -2265,14 +2253,6 @@
             <translation>Úplný nahrávanie.</translation>
         </message>
         <message>
-            <source>LIVE UPLOAD PASS: cloud file confirmed.</source>
-            <translation>LIVE UPLOAD PASS: cloud file confirmed.</translation>
-        </message>
-        <message>
-            <source>LIVE CREATE FOLDER PASS.</source>
-            <translation>LIVE CREATE FOLDER PASS.</translation>
-        </message>
-        <message>
             <source>Folder created.</source>
             <translation>Vytvorený priečink.</translation>
         </message>
@@ -2285,48 +2265,8 @@
             <translation>Nešlo nájsť písomný korenec pre tento podiel.</translation>
         </message>
         <message>
-            <source>LIVE CLIPBOARD PICK PASS.</source>
-            <translation>LIVE CLIPBOARD PICK PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE CLIPBOARD CLEAR PASS.</source>
-            <translation>LIVE CLIPBOARD CLEAR PASS.</translation>
-        </message>
-        <message>
             <source>The selected item is no longer available.</source>
             <translation>Vybraná položka už nie je k dispozícii.</translation>
-        </message>
-        <message>
-            <source>LIVE PASTE PASS.</source>
-            <translation>LIVE PASTE PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE RENAME PASS.</source>
-            <translation>LIVE RENAME PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE MOVE PASS.</source>
-            <translation>LIVE MOVE PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE COPY PASS.</source>
-            <translation>LIVE COPY PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE FAVOURITE PASS.</source>
-            <translation>LIVE FAVOURITE PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE RESTORE PASS.</source>
-            <translation>LIVE RESTORE PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE BATCH TRASH PASS.</source>
-            <translation>LIVE BATCH TRASH PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE MOVE TO RUBBISH PASS.</source>
-            <translation>LIVE MOVE TO RUBBISH PASS.</translation>
         </message>
         <message>
             <source>Rubbish Bin emptied.</source>
@@ -2339,10 +2279,6 @@
         <message>
             <source>Selected items restored.</source>
             <translation>Vybrané položky obnovené.</translation>
-        </message>
-        <message>
-            <source>LIVE RUBBISH UPDATE PASS.</source>
-            <translation>LIVE RUBBISH UPDATE PASS.</translation>
         </message>
         <message numerus="yes">
             <source>%n item(s) placed in this folder.</source>
@@ -2381,8 +2317,8 @@
             <translation>Zmena cloudu bola zamietnutá: název, zmenená položka alebo nedostupná destinácia.</translation>
         </message>
         <message>
-            <source>LIVE REMOTE LOGOUT PASS.</source>
-            <translation>LIVE REMOTE LOGOUT PASS.</translation>
+            <source>Signed out of MEGA.</source>
+            <translation>Odhlásili ste sa z účtu MEGA.</translation>
         </message>
         <message>
             <source>No items</source>
@@ -2659,10 +2595,6 @@
         <message>
             <source>Yearly</source>
             <translation>Výročná</translation>
-        </message>
-        <message>
-            <source>LIVE ACCOUNT DETAILS PASS.</source>
-            <translation>LIVE ACCOUNT DETAILS PASS.</translation>
         </message>
         <message>
             <source>Could not bind offline storage to this account.</source>
@@ -3944,10 +3876,6 @@
             <translation>Rybí</translation>
         </message>
         <message>
-            <source>Private preview. Use a disposable test account.</source>
-            <translation>Privátny prehľad.</translation>
-        </message>
-        <message>
             <source>Sign in to upload your shared files.</source>
             <translation>Prihláste sa na nahrávanie zdieľaných súborov.</translation>
         </message>
@@ -4014,10 +3942,6 @@
         <message>
             <source>The cloud drive could not load.</source>
             <translation>- Oblakový pohon sa nemohol načítať.</translation>
-        </message>
-        <message>
-            <source>Sign out and reopen DriveFish after updating. Error: QML_WORKSPACE.</source>
-            <translation>Odhláste sa a po aktualizácii znovu otvorte spoločnosť DriveFish.</translation>
         </message>
         <message>
             <source>Sign out</source>
@@ -5457,12 +5381,12 @@
     <context>
         <name>StartupError</name>
         <message>
-            <source>DriveFish could not load its interface.
+            <source>DriveFish could not start.
 
-Close the app and update to the latest release.
+Close and reopen the app.</source>
+            <translation>DriveFish sa nepodarilo spustiť.
 
-Error: QML_STARTUP</source>
-            <translation>Neudalo sa načítať svoj rozhranie. Zaprite aplikáciu a aktualizujte na najnovšiu verziu.</translation>
+Zatvorte aplikáciu a znova ju otvorte.</translation>
         </message>
     </context>
     <context>

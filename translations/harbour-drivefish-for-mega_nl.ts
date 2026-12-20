@@ -2165,10 +2165,6 @@
             <translation>De gecodeerde offline opslag kan niet worden geopend.</translation>
         </message>
         <message>
-            <source>LIVE LOGIN AND NODE FETCH PASS.</source>
-            <translation>LIVE LOGIN AND NODE FETCH PASS.</translation>
-        </message>
-        <message>
             <source>A folder changed or could not be read.</source>
             <translation>Een map is gewijzigd of niet te lezen.</translation>
         </message>
@@ -2183,10 +2179,6 @@
         <message>
             <source>View unavailable; reopen the cloud drive.</source>
             <translation>Niet beschikbaar; open de cloud drive opnieuw.</translation>
-        </message>
-        <message>
-            <source>LIVE DIRECTORY PASS.</source>
-            <translation>LIVE DIRECTORY PASS.</translation>
         </message>
         <message>
             <source>Download refused.</source>
@@ -2229,10 +2221,6 @@
             <translation>Gestoord in de geselecteerde map.</translation>
         </message>
         <message>
-            <source>LIVE DOWNLOAD PASS: file saved.</source>
-            <translation>LIVE DOWNLOAD PASS: file saved.</translation>
-        </message>
-        <message>
             <source>Saved in Downloads, but no viewer could open this file.</source>
             <translation>Gespaard in Downloads, maar geen enkele kijker kon dit bestand openen.</translation>
         </message>
@@ -2265,14 +2253,6 @@
             <translation>Upload is voltooid.</translation>
         </message>
         <message>
-            <source>LIVE UPLOAD PASS: cloud file confirmed.</source>
-            <translation>LIVE UPLOAD PASS: cloud file confirmed.</translation>
-        </message>
-        <message>
-            <source>LIVE CREATE FOLDER PASS.</source>
-            <translation>LIVE CREATE FOLDER PASS.</translation>
-        </message>
-        <message>
             <source>Folder created.</source>
             <translation>- Gecreëerde map.</translation>
         </message>
@@ -2285,48 +2265,8 @@
             <translation>Ik kon geen schrijfbare wortel vinden voor dit deel.</translation>
         </message>
         <message>
-            <source>LIVE CLIPBOARD PICK PASS.</source>
-            <translation>LIVE CLIPBOARD PICK PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE CLIPBOARD CLEAR PASS.</source>
-            <translation>LIVE CLIPBOARD CLEAR PASS.</translation>
-        </message>
-        <message>
             <source>The selected item is no longer available.</source>
             <translation>Het geselecteerde item is niet meer beschikbaar.</translation>
-        </message>
-        <message>
-            <source>LIVE PASTE PASS.</source>
-            <translation>LIVE PASTE PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE RENAME PASS.</source>
-            <translation>LIVE RENAME PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE MOVE PASS.</source>
-            <translation>LIVE MOVE PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE COPY PASS.</source>
-            <translation>LIVE COPY PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE FAVOURITE PASS.</source>
-            <translation>LIVE FAVOURITE PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE RESTORE PASS.</source>
-            <translation>LIVE RESTORE PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE BATCH TRASH PASS.</source>
-            <translation>LIVE BATCH TRASH PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE MOVE TO RUBBISH PASS.</source>
-            <translation>LIVE MOVE TO RUBBISH PASS.</translation>
         </message>
         <message>
             <source>Rubbish Bin emptied.</source>
@@ -2339,10 +2279,6 @@
         <message>
             <source>Selected items restored.</source>
             <translation>Selecteerde items hersteld.</translation>
-        </message>
-        <message>
-            <source>LIVE RUBBISH UPDATE PASS.</source>
-            <translation>LIVE RUBBISH UPDATE PASS.</translation>
         </message>
         <message numerus="yes">
             <source>%n item(s) placed in this folder.</source>
@@ -2380,8 +2316,8 @@
             <translation>Cloud-wijziging geweigerd: naamcollisie, gewijzigd item of niet beschikbaar bestemming.</translation>
         </message>
         <message>
-            <source>LIVE REMOTE LOGOUT PASS.</source>
-            <translation>LIVE REMOTE LOGOUT PASS.</translation>
+            <source>Signed out of MEGA.</source>
+            <translation>Je bent afgemeld bij MEGA.</translation>
         </message>
         <message>
             <source>No items</source>
@@ -2656,10 +2592,6 @@
         <message>
             <source>Yearly</source>
             <translation>Jaarlijks</translation>
-        </message>
-        <message>
-            <source>LIVE ACCOUNT DETAILS PASS.</source>
-            <translation>LIVE ACCOUNT DETAILS PASS.</translation>
         </message>
         <message>
             <source>Could not bind offline storage to this account.</source>
@@ -3937,10 +3869,6 @@
             <translation>Megavis</translation>
         </message>
         <message>
-            <source>Private preview. Use a disposable test account.</source>
-            <translation>- Een eendaags testrekening.</translation>
-        </message>
-        <message>
             <source>Sign in to upload your shared files.</source>
             <translation>Log in om uw gedeelde bestanden te uploaden.</translation>
         </message>
@@ -4007,10 +3935,6 @@
         <message>
             <source>The cloud drive could not load.</source>
             <translation>De cloud drive kon niet laden.</translation>
-        </message>
-        <message>
-            <source>Sign out and reopen DriveFish after updating. Error: QML_WORKSPACE.</source>
-            <translation>U kunt DriveFish na de update opnieuw openen. Fout: QML_WORKSPACE.</translation>
         </message>
         <message>
             <source>Sign out</source>
@@ -5450,12 +5374,12 @@
     <context>
         <name>StartupError</name>
         <message>
-            <source>DriveFish could not load its interface.
+            <source>DriveFish could not start.
 
-Close the app and update to the latest release.
+Close and reopen the app.</source>
+            <translation>DriveFish kon niet starten.
 
-Error: QML_STARTUP</source>
-            <translation>DriveFish kon zijn interface niet laden. Sluit de app en update naar de nieuwste versie. Fout: QML_STARTUP</translation>
+Sluit de app en open deze opnieuw.</translation>
         </message>
     </context>
     <context>

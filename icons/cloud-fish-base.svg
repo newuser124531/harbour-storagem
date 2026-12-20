@@ -8,7 +8,7 @@
   </defs>
   <path fill="url(#blue)" transform="rotate(90 43 43)" d="M84.277,0.3H43C19.417,0.3,0.3,19.418,0.3,43v41.277c0,0.786,0.637,1.423,1.423,1.423H43 c23.583,0,42.7-19.118,42.7-42.7V1.723C85.7,0.937,85.063,0.3,84.277,0.3z"/>
 
-  <path fill="#ffffff" fill-rule="evenodd" d="
+  <path fill="#ffffff" fill-rule="evenodd" transform="translate(41.5 38.15) scale(1.44) translate(-43 -41.65)" d="
     M23.7 55.25
     C19.6 55.25 16.75 51.9 16.75 47.8
     C16.75 43 20.6 39.2 25.35 39.2

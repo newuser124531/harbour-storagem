@@ -1,8 +1,8 @@
 # DriveFish for MEGA feature tracker
 
-Release version `0.38.4`
+Release version `0.38.5`
 
-Reviewed on **20 December 2026** against the **DriveFish for MEGA 0.38.4** source candidate. The numbers follow the original 0.13.0 feature list. Streaming (#40) is allowed and optional. Chat and calls (#89) remain excluded. [Change history](../CHANGELOG.md) · [Jolla release checks](RELEASE-CHECKLIST.md)
+Reviewed on **20 December 2026** against the **DriveFish for MEGA 0.38.5** source. The numbers follow the original 0.13.0 feature list. Streaming (#40) is allowed and optional. Chat and calls (#89) remain excluded. [Change history](../CHANGELOG.md) · [Jolla release checks](RELEASE-CHECKLIST.md)
 
 The standalone DriveFish RPM has its own launcher, app data, Sailfish Secrets collections and share service. It starts with fresh settings, signed out. Installation beside the earlier app and the Sailfish chooser and share sheet still need device qualification.
 
@@ -11,9 +11,9 @@ The standalone DriveFish RPM has its own launcher, app data, Sailfish Secrets co
 | Necessary | **81** | **3** | **0** | **84** |
 | Optional | 4 | 0 | 0 | 4 |
 
-**Implemented** means the candidate contains a user-facing workflow. **Partial** means a substantive part of the target remains open. **Missing** means the requested workflow is absent. Excluded #89 and release gate #90 are outside the totals.
+**Implemented** means this version contains a user-facing workflow. **Partial** means a substantive part of the target remains open. **Missing** means the requested workflow is absent. Excluded #89 and release gate #90 are outside the totals.
 
-**Verification.** Earlier two-way sync was confirmed on the Jolla, and the 0.28.0 Drive, selection and Offline pages were reviewed on the Jolla. The 0.32.1 ARM64 build passed on GitHub Actions. The 0.33.0 candidate isolates media decoding after a Jolla report of an MP4 crash. A host H.264/AAC fixture rendered, paused and sought, and the host viewer stayed open when its decoder was killed. Host Qt checks covered Compact action tap targets, preference defaults and the guard for normal-close session cleanup. The 0.38.2 ARM64 RPM and its release evidence passed the local build checks. The 0.38.2 Qt share receiver accepted Browser URL, plain-text and URI-list payloads. The 0.38.3 ARM64 RPM was published on private GitHub. The 0.38.4 ARM64 build, fresh install and Jolla checks for About, vault recovery, native D-Bus activation and sharing, typography and MP4 playback are pending. [Release checklist](RELEASE-CHECKLIST.md)
+**Verification.** Earlier two-way sync was confirmed on the Jolla, and the 0.28.0 Drive, selection and Offline pages were reviewed on the Jolla. The 0.32.1 ARM64 build passed on GitHub Actions. The 0.33.0 candidate isolates media decoding after a Jolla report of an MP4 crash. A host H.264/AAC fixture rendered, paused and sought, and the host viewer stayed open when its decoder was killed. Host Qt checks covered Compact action tap targets, preference defaults and the guard for normal-close session cleanup. The 0.38.2 ARM64 RPM and its release evidence passed the local build checks. The 0.38.2 Qt share receiver accepted Browser URL, plain-text and URI-list payloads. The 0.38.3 and 0.38.4 ARM64 RPMs were published on private GitHub. The 0.38.5 ARM64 build, fresh install and Jolla checks for About, vault recovery, native D-Bus activation and sharing, typography and MP4 playback are pending. [Release checklist](RELEASE-CHECKLIST.md)
 
 ## Necessary features
 
@@ -156,7 +156,7 @@ Source evidence [Image preview](../src/sharing.inc) · [Bundled image decoder](.
 
 ## Excluded features and release gate
 
-| # | Target | Scope | 0.38.4 status |
+| # | Target | Scope | 0.38.5 status |
 | ---: | --- | --- | --- |
 | 89 | Chat, voice calls and video calls | Excluded | **Removed in 0.21.0 and still excluded.** The app, worker and packaging omit chat, calling and meeting-link handling. |
 | 90 | Qualify for everyday use on a primary account | Release gate | **Pending.** Confirm native installation and live account isolation, recovery, offline edits, interruption handling, permissions and unattended sync on the Jolla. |
@@ -213,6 +213,7 @@ The selected account's journal reported `removing`, pending on the same boot. Th
 | 19 December 2026 | 0.36.0 | Preserved the offline key on MEGA sign-out and enabled device-authenticated recovery after an interrupted removal crosses a reboot. Shared Sailfish prompt diagnosis remains open. |
 | 19 December 2026 | 0.37.0 | Added About with installed build details and a copyable support report available from the sign-in screen. |
 | 20 December 2026 | 0.38.0 | Prepared the renamed GPL-3.0 candidate and corresponding source staging. |
+| 20 December 2026 | 0.38.5 | Updated the launcher artwork and replaced development notices on the sign-in and recovery screens with release wording. |
 | 20 December 2026 | 0.38.4 | Buffered the worker command pipe, reduced duplicate transfer updates and documented the release and recovery workflow. |
 | 20 December 2026 | 0.38.3 | Refreshed the Sailfish launcher icon across all packaged sizes with a warmer blue, white cloud-fish and larger eye and M. |
 | 20 December 2026 | 0.38.2 | Removed the demo sign-in, retired Secrets fixture and historical build paths. Kept About diagnostics, standalone app data and existing sharing routes. |

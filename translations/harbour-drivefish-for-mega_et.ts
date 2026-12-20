@@ -2165,10 +2165,6 @@
             <translation>Saegnesin, kodustatud offline-laev ei suutnud avada.</translation>
         </message>
         <message>
-            <source>LIVE LOGIN AND NODE FETCH PASS.</source>
-            <translation>LIVE LOGIN AND NODE FETCH PASS.</translation>
-        </message>
-        <message>
             <source>A folder changed or could not be read.</source>
             <translation>Palleri muutmine või ei saanud lugeda.</translation>
         </message>
@@ -2183,10 +2179,6 @@
         <message>
             <source>View unavailable; reopen the cloud drive.</source>
             <translation>Vaatlus ei ole saadaval; avage pilve disk uuesti.</translation>
-        </message>
-        <message>
-            <source>LIVE DIRECTORY PASS.</source>
-            <translation>LIVE DIRECTORY PASS.</translation>
         </message>
         <message>
             <source>Download refused.</source>
@@ -2229,10 +2221,6 @@
             <translation>Saavati valitud kaardisse.</translation>
         </message>
         <message>
-            <source>LIVE DOWNLOAD PASS: file saved.</source>
-            <translation>LIVE DOWNLOAD PASS: file saved.</translation>
-        </message>
-        <message>
             <source>Saved in Downloads, but no viewer could open this file.</source>
             <translation>Saavati alla laadimisse, kuid ükski vaataja ei suutnud seda faili avada.</translation>
         </message>
@@ -2265,14 +2253,6 @@
             <translation>Laadumine on valmis.</translation>
         </message>
         <message>
-            <source>LIVE UPLOAD PASS: cloud file confirmed.</source>
-            <translation>LIVE UPLOAD PASS: cloud file confirmed.</translation>
-        </message>
-        <message>
-            <source>LIVE CREATE FOLDER PASS.</source>
-            <translation>LIVE CREATE FOLDER PASS.</translation>
-        </message>
-        <message>
             <source>Folder created.</source>
             <translation>Pildit on loodud.</translation>
         </message>
@@ -2285,48 +2265,8 @@
             <translation>Ma ei leidnud selle osa jaoks kirjalikku juur.</translation>
         </message>
         <message>
-            <source>LIVE CLIPBOARD PICK PASS.</source>
-            <translation>LIVE CLIPBOARD PICK PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE CLIPBOARD CLEAR PASS.</source>
-            <translation>LIVE CLIPBOARD CLEAR PASS.</translation>
-        </message>
-        <message>
             <source>The selected item is no longer available.</source>
             <translation>Valitud vara ei ole enam saadaval.</translation>
-        </message>
-        <message>
-            <source>LIVE PASTE PASS.</source>
-            <translation>LIVE PASTE PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE RENAME PASS.</source>
-            <translation>LIVE RENAME PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE MOVE PASS.</source>
-            <translation>LIVE MOVE PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE COPY PASS.</source>
-            <translation>LIVE COPY PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE FAVOURITE PASS.</source>
-            <translation>LIVE FAVOURITE PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE RESTORE PASS.</source>
-            <translation>LIVE RESTORE PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE BATCH TRASH PASS.</source>
-            <translation>LIVE BATCH TRASH PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE MOVE TO RUBBISH PASS.</source>
-            <translation>LIVE MOVE TO RUBBISH PASS.</translation>
         </message>
         <message>
             <source>Rubbish Bin emptied.</source>
@@ -2339,10 +2279,6 @@
         <message>
             <source>Selected items restored.</source>
             <translation>Valitud esemed taastatud.</translation>
-        </message>
-        <message>
-            <source>LIVE RUBBISH UPDATE PASS.</source>
-            <translation>LIVE RUBBISH UPDATE PASS.</translation>
         </message>
         <message numerus="yes">
             <source>%n item(s) placed in this folder.</source>
@@ -2380,8 +2316,8 @@
             <translation>Pilve muutmine keeldus: nimi kokkupõrge, muudetud objekt või kättesaamatu sihtkoht.</translation>
         </message>
         <message>
-            <source>LIVE REMOTE LOGOUT PASS.</source>
-            <translation>LIVE REMOTE LOGOUT PASS.</translation>
+            <source>Signed out of MEGA.</source>
+            <translation>Olete MEGAst välja logitud.</translation>
         </message>
         <message>
             <source>No items</source>
@@ -2656,10 +2592,6 @@
         <message>
             <source>Yearly</source>
             <translation>Aastale</translation>
-        </message>
-        <message>
-            <source>LIVE ACCOUNT DETAILS PASS.</source>
-            <translation>LIVE ACCOUNT DETAILS PASS.</translation>
         </message>
         <message>
             <source>Could not bind offline storage to this account.</source>
@@ -3937,10 +3869,6 @@
             <translation>Mekahalad</translation>
         </message>
         <message>
-            <source>Private preview. Use a disposable test account.</source>
-            <translation>Kasuta ühekordselt kasutatavat testi konto.</translation>
-        </message>
-        <message>
             <source>Sign in to upload your shared files.</source>
             <translation>Saada sisse ja laadige oma jagatud failid üles.</translation>
         </message>
@@ -4007,10 +3935,6 @@
         <message>
             <source>The cloud drive could not load.</source>
             <translation>Pilvepoog ei saanud laadida.</translation>
-        </message>
-        <message>
-            <source>Sign out and reopen DriveFish after updating. Error: QML_WORKSPACE.</source>
-            <translation>Registreeruge välja ja avage uuesti DriveFish pärast värskendamist.</translation>
         </message>
         <message>
             <source>Sign out</source>
@@ -5450,12 +5374,12 @@
     <context>
         <name>StartupError</name>
         <message>
-            <source>DriveFish could not load its interface.
+            <source>DriveFish could not start.
 
-Close the app and update to the latest release.
+Close and reopen the app.</source>
+            <translation>DriveFishi ei õnnestunud käivitada.
 
-Error: QML_STARTUP</source>
-            <translation>DriveFish ei suutnud oma liidut laadida. Sulge rakendus ja uuendake uusima versioonile. Vastutus: QML_STARTUP</translation>
+Sulgege rakendus ja avage see uuesti.</translation>
         </message>
     </context>
     <context>

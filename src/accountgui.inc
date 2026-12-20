@@ -330,7 +330,7 @@ bool LiveAccount::handleAccountReply(bool exited){
             accountInfo_.insert(QStringLiteral("subscriptions"),subscriptions);
             if(info.expiration)
                 accountInfo_.insert(QStringLiteral("expiration"),QLocale().toString(QDateTime::fromMSecsSinceEpoch(qint64(info.expiration)*1000).date(),QLocale::ShortFormat));
-            append(tr("LIVE ACCOUNT DETAILS PASS."),false);
+            append(QStringLiteral("DRIVEFISH_ACCOUNT_DETAILS_RECEIVED"),false);
         }
         if(!backgroundSyncMode()&&usingSavedSession_&&offline_.ready()&&!accountIdentity_.isEmpty()&&
            offline_.accepts(accountIdentity_)&&!offline_.bind(accountIdentity_)){

@@ -2165,10 +2165,6 @@
             <translation>로그인, 암호화된 오프라인 저장장치 열 수 없습니다.</translation>
         </message>
         <message>
-            <source>LIVE LOGIN AND NODE FETCH PASS.</source>
-            <translation>LIVE LOGIN AND NODE FETCH PASS.</translation>
-        </message>
-        <message>
             <source>A folder changed or could not be read.</source>
             <translation>폴더가 변경되거나 읽을 수 없었습니다.</translation>
         </message>
@@ -2183,10 +2179,6 @@
         <message>
             <source>View unavailable; reopen the cloud drive.</source>
             <translation>표시가 불가능하다. 클라우드 드라이브를 다시 열기</translation>
-        </message>
-        <message>
-            <source>LIVE DIRECTORY PASS.</source>
-            <translation>LIVE DIRECTORY PASS.</translation>
         </message>
         <message>
             <source>Download refused.</source>
@@ -2229,10 +2221,6 @@
             <translation>선택된 폴더에 저장되어 있습니다.</translation>
         </message>
         <message>
-            <source>LIVE DOWNLOAD PASS: file saved.</source>
-            <translation>LIVE DOWNLOAD PASS: file saved.</translation>
-        </message>
-        <message>
             <source>Saved in Downloads, but no viewer could open this file.</source>
             <translation>다운로드에서 저장되어 있지만, 이 파일을 열 수 있는 시청자는 없습니다.</translation>
         </message>
@@ -2265,14 +2253,6 @@
             <translation>업로드 완료</translation>
         </message>
         <message>
-            <source>LIVE UPLOAD PASS: cloud file confirmed.</source>
-            <translation>LIVE UPLOAD PASS: cloud file confirmed.</translation>
-        </message>
-        <message>
-            <source>LIVE CREATE FOLDER PASS.</source>
-            <translation>LIVE CREATE FOLDER PASS.</translation>
-        </message>
-        <message>
             <source>Folder created.</source>
             <translation>폴더 생성</translation>
         </message>
@@ -2285,48 +2265,8 @@
             <translation>이 부분의 글쓰기 가능한 뿌리를 찾을 수 없었습니다.</translation>
         </message>
         <message>
-            <source>LIVE CLIPBOARD PICK PASS.</source>
-            <translation>LIVE CLIPBOARD PICK PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE CLIPBOARD CLEAR PASS.</source>
-            <translation>LIVE CLIPBOARD CLEAR PASS.</translation>
-        </message>
-        <message>
             <source>The selected item is no longer available.</source>
             <translation>선택된 항목은 더 이상 사용할 수 없습니다.</translation>
-        </message>
-        <message>
-            <source>LIVE PASTE PASS.</source>
-            <translation>LIVE PASTE PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE RENAME PASS.</source>
-            <translation>LIVE RENAME PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE MOVE PASS.</source>
-            <translation>LIVE MOVE PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE COPY PASS.</source>
-            <translation>LIVE COPY PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE FAVOURITE PASS.</source>
-            <translation>LIVE FAVOURITE PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE RESTORE PASS.</source>
-            <translation>LIVE RESTORE PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE BATCH TRASH PASS.</source>
-            <translation>LIVE BATCH TRASH PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE MOVE TO RUBBISH PASS.</source>
-            <translation>LIVE MOVE TO RUBBISH PASS.</translation>
         </message>
         <message>
             <source>Rubbish Bin emptied.</source>
@@ -2339,10 +2279,6 @@
         <message>
             <source>Selected items restored.</source>
             <translation>선택된 항목이 복원되었습니다.</translation>
-        </message>
-        <message>
-            <source>LIVE RUBBISH UPDATE PASS.</source>
-            <translation>LIVE RUBBISH UPDATE PASS.</translation>
         </message>
         <message numerus="yes">
             <source>%n item(s) placed in this folder.</source>
@@ -2379,8 +2315,8 @@
             <translation>클라우드 변경 거부: 이름 충돌, 변경된 항목 또는 사용할 수 없는 목적지</translation>
         </message>
         <message>
-            <source>LIVE REMOTE LOGOUT PASS.</source>
-            <translation>LIVE REMOTE LOGOUT PASS.</translation>
+            <source>Signed out of MEGA.</source>
+            <translation>MEGA에서 로그아웃했습니다.</translation>
         </message>
         <message>
             <source>No items</source>
@@ -2653,10 +2589,6 @@
         <message>
             <source>Yearly</source>
             <translation>연간</translation>
-        </message>
-        <message>
-            <source>LIVE ACCOUNT DETAILS PASS.</source>
-            <translation>LIVE ACCOUNT DETAILS PASS.</translation>
         </message>
         <message>
             <source>Could not bind offline storage to this account.</source>
@@ -3930,10 +3862,6 @@
             <translation>메가피쉬</translation>
         </message>
         <message>
-            <source>Private preview. Use a disposable test account.</source>
-            <translation>개인 미리보기, 일회용 테스트 계정을 사용하세요.</translation>
-        </message>
-        <message>
             <source>Sign in to upload your shared files.</source>
             <translation>공유된 파일을 업로드하기 위해 로그인하세요.</translation>
         </message>
@@ -4000,10 +3928,6 @@
         <message>
             <source>The cloud drive could not load.</source>
             <translation>클라우드 드라이브가 로드되지 않았습니다.</translation>
-        </message>
-        <message>
-            <source>Sign out and reopen DriveFish after updating. Error: QML_WORKSPACE.</source>
-            <translation>메가피쉬를 업데이트 후 다시 열기 위해 로그오프 종료합니다. 오류: QML_WORKSPACE</translation>
         </message>
         <message>
             <source>Sign out</source>
@@ -5443,12 +5367,12 @@
     <context>
         <name>StartupError</name>
         <message>
-            <source>DriveFish could not load its interface.
+            <source>DriveFish could not start.
 
-Close the app and update to the latest release.
+Close and reopen the app.</source>
+            <translation>DriveFish를 시작할 수 없습니다.
 
-Error: QML_STARTUP</source>
-            <translation>메가피쉬는 인터페이스를 로드 할 수 없었습니다. 앱을 닫고 최신 버전으로 업데이트하십시오. 오류: QML_STARTUP</translation>
+앱을 닫았다가 다시 여세요.</translation>
         </message>
     </context>
     <context>

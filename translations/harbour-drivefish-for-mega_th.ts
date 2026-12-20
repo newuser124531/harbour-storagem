@@ -2165,10 +2165,6 @@
             <translation>เข้าระบบ ไม่สามารถเปิดการเก็บข้อมูลที่ถูกรหัส</translation>
         </message>
         <message>
-            <source>LIVE LOGIN AND NODE FETCH PASS.</source>
-            <translation>LIVE LOGIN AND NODE FETCH PASS.</translation>
-        </message>
-        <message>
             <source>A folder changed or could not be read.</source>
             <translation>แฟลเดอร์เปลี่ยนหรือไม่สามารถอ่านได้</translation>
         </message>
@@ -2183,10 +2179,6 @@
         <message>
             <source>View unavailable; reopen the cloud drive.</source>
             <translation>ดูไม่ว่าง เปิดใหม่ดิสก์เมฆ</translation>
-        </message>
-        <message>
-            <source>LIVE DIRECTORY PASS.</source>
-            <translation>LIVE DIRECTORY PASS.</translation>
         </message>
         <message>
             <source>Download refused.</source>
@@ -2229,10 +2221,6 @@
             <translation>เก็บไว้ในโฟลเดอร์ที่เลือก</translation>
         </message>
         <message>
-            <source>LIVE DOWNLOAD PASS: file saved.</source>
-            <translation>LIVE DOWNLOAD PASS: file saved.</translation>
-        </message>
-        <message>
             <source>Saved in Downloads, but no viewer could open this file.</source>
             <translation>เก็บไว้ในดาวน์โหลด แต่ไม่มีผู้ดูเปิดไฟล์นี้ได้</translation>
         </message>
@@ -2265,14 +2253,6 @@
             <translation>โหลดเสร็จแล้ว</translation>
         </message>
         <message>
-            <source>LIVE UPLOAD PASS: cloud file confirmed.</source>
-            <translation>LIVE UPLOAD PASS: cloud file confirmed.</translation>
-        </message>
-        <message>
-            <source>LIVE CREATE FOLDER PASS.</source>
-            <translation>LIVE CREATE FOLDER PASS.</translation>
-        </message>
-        <message>
             <source>Folder created.</source>
             <translation>สร้างโฟลเดอร์</translation>
         </message>
@@ -2285,48 +2265,8 @@
             <translation>ไม่พบรากที่สามารถเขียนได้สําหรับส่วนนี้</translation>
         </message>
         <message>
-            <source>LIVE CLIPBOARD PICK PASS.</source>
-            <translation>LIVE CLIPBOARD PICK PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE CLIPBOARD CLEAR PASS.</source>
-            <translation>LIVE CLIPBOARD CLEAR PASS.</translation>
-        </message>
-        <message>
             <source>The selected item is no longer available.</source>
             <translation>สินค้าที่เลือกไม่ได้ใช้แล้ว</translation>
-        </message>
-        <message>
-            <source>LIVE PASTE PASS.</source>
-            <translation>LIVE PASTE PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE RENAME PASS.</source>
-            <translation>LIVE RENAME PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE MOVE PASS.</source>
-            <translation>LIVE MOVE PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE COPY PASS.</source>
-            <translation>LIVE COPY PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE FAVOURITE PASS.</source>
-            <translation>LIVE FAVOURITE PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE RESTORE PASS.</source>
-            <translation>LIVE RESTORE PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE BATCH TRASH PASS.</source>
-            <translation>LIVE BATCH TRASH PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE MOVE TO RUBBISH PASS.</source>
-            <translation>LIVE MOVE TO RUBBISH PASS.</translation>
         </message>
         <message>
             <source>Rubbish Bin emptied.</source>
@@ -2339,10 +2279,6 @@
         <message>
             <source>Selected items restored.</source>
             <translation>สินค้าที่ได้รับเลือกถูกฟื้นคืน</translation>
-        </message>
-        <message>
-            <source>LIVE RUBBISH UPDATE PASS.</source>
-            <translation>LIVE RUBBISH UPDATE PASS.</translation>
         </message>
         <message numerus="yes">
             <source>%n item(s) placed in this folder.</source>
@@ -2379,8 +2315,8 @@
             <translation>การเปลี่ยนแปลงเมฆปฏิเสธ: การชนชื่อ, รายการที่เปลี่ยนหรือจุดหมายที่ไม่ได้มี</translation>
         </message>
         <message>
-            <source>LIVE REMOTE LOGOUT PASS.</source>
-            <translation>LIVE REMOTE LOGOUT PASS.</translation>
+            <source>Signed out of MEGA.</source>
+            <translation>ออกจากระบบ MEGA แล้ว</translation>
         </message>
         <message>
             <source>No items</source>
@@ -2653,10 +2589,6 @@
         <message>
             <source>Yearly</source>
             <translation>ปีละ</translation>
-        </message>
-        <message>
-            <source>LIVE ACCOUNT DETAILS PASS.</source>
-            <translation>LIVE ACCOUNT DETAILS PASS.</translation>
         </message>
         <message>
             <source>Could not bind offline storage to this account.</source>
@@ -3930,10 +3862,6 @@
             <translation>ปลาเมกากลาง</translation>
         </message>
         <message>
-            <source>Private preview. Use a disposable test account.</source>
-            <translation>ดูแบบล่วงหน้าส่วนตัว ใช้บัญชีทดสอบแบบถอดทิ้ง</translation>
-        </message>
-        <message>
             <source>Sign in to upload your shared files.</source>
             <translation>เข้าระบบเพื่ออัพโหลดไฟล์ที่แบ่งปันของคุณ</translation>
         </message>
@@ -4000,10 +3928,6 @@
         <message>
             <source>The cloud drive could not load.</source>
             <translation>ไดรฟ์เมฆไม่สามารถชาร์จได้</translation>
-        </message>
-        <message>
-            <source>Sign out and reopen DriveFish after updating. Error: QML_WORKSPACE.</source>
-            <translation>ออกทะเบียนและเปิดใหม่ DriveFish หลังจากการปรับปรุง ความผิดพลาด: QML_WORKSPACE</translation>
         </message>
         <message>
             <source>Sign out</source>
@@ -5443,12 +5367,12 @@
     <context>
         <name>StartupError</name>
         <message>
-            <source>DriveFish could not load its interface.
+            <source>DriveFish could not start.
 
-Close the app and update to the latest release.
+Close and reopen the app.</source>
+            <translation>ไม่สามารถเปิด DriveFish ได้
 
-Error: QML_STARTUP</source>
-            <translation>เมกาฟิชไม่สามารถโหลดอินเตอร์เฟอชเนสได้ ปิดแอปและอัพเดทให้กับการปล่อยล่าสุด ความผิดพลาด: QML_STARTUP</translation>
+ปิดแอปแล้วเปิดใหม่</translation>
         </message>
     </context>
     <context>

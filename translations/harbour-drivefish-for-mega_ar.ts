@@ -2165,10 +2165,6 @@
             <translation>لا يمكن فتح التخزين المشفر خارج الاتصال</translation>
         </message>
         <message>
-            <source>LIVE LOGIN AND NODE FETCH PASS.</source>
-            <translation>LIVE LOGIN AND NODE FETCH PASS.</translation>
-        </message>
-        <message>
             <source>A folder changed or could not be read.</source>
             <translation>تم تغيير المجلد أو لم يتم قراءته.</translation>
         </message>
@@ -2183,10 +2179,6 @@
         <message>
             <source>View unavailable; reopen the cloud drive.</source>
             <translation>لا يمكن الوصول إلى عرض؛ إعادة فتح محرك السحابة.</translation>
-        </message>
-        <message>
-            <source>LIVE DIRECTORY PASS.</source>
-            <translation>LIVE DIRECTORY PASS.</translation>
         </message>
         <message>
             <source>Download refused.</source>
@@ -2229,10 +2221,6 @@
             <translation>تم حفظها في المجلد المختار.</translation>
         </message>
         <message>
-            <source>LIVE DOWNLOAD PASS: file saved.</source>
-            <translation>LIVE DOWNLOAD PASS: file saved.</translation>
-        </message>
-        <message>
             <source>Saved in Downloads, but no viewer could open this file.</source>
             <translation>تم حفظها في التنزيلات، لكن لا يمكن لأي مُشاهد فتح هذا الملف.</translation>
         </message>
@@ -2265,14 +2253,6 @@
             <translation>تحميل كامل</translation>
         </message>
         <message>
-            <source>LIVE UPLOAD PASS: cloud file confirmed.</source>
-            <translation>LIVE UPLOAD PASS: cloud file confirmed.</translation>
-        </message>
-        <message>
-            <source>LIVE CREATE FOLDER PASS.</source>
-            <translation>LIVE CREATE FOLDER PASS.</translation>
-        </message>
-        <message>
             <source>Folder created.</source>
             <translation>المجلد الذي تم إنشاؤه</translation>
         </message>
@@ -2285,48 +2265,8 @@
             <translation>لم أستطع إيجاد جذور مكتوبة لهذا المشاركة</translation>
         </message>
         <message>
-            <source>LIVE CLIPBOARD PICK PASS.</source>
-            <translation>LIVE CLIPBOARD PICK PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE CLIPBOARD CLEAR PASS.</source>
-            <translation>LIVE CLIPBOARD CLEAR PASS.</translation>
-        </message>
-        <message>
             <source>The selected item is no longer available.</source>
             <translation>البند المختار لم يعد متاحاً.</translation>
-        </message>
-        <message>
-            <source>LIVE PASTE PASS.</source>
-            <translation>LIVE PASTE PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE RENAME PASS.</source>
-            <translation>LIVE RENAME PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE MOVE PASS.</source>
-            <translation>LIVE MOVE PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE COPY PASS.</source>
-            <translation>LIVE COPY PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE FAVOURITE PASS.</source>
-            <translation>LIVE FAVOURITE PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE RESTORE PASS.</source>
-            <translation>LIVE RESTORE PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE BATCH TRASH PASS.</source>
-            <translation>LIVE BATCH TRASH PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE MOVE TO RUBBISH PASS.</source>
-            <translation>LIVE MOVE TO RUBBISH PASS.</translation>
         </message>
         <message>
             <source>Rubbish Bin emptied.</source>
@@ -2339,10 +2279,6 @@
         <message>
             <source>Selected items restored.</source>
             <translation>تم استعادة العناصر المختارة</translation>
-        </message>
-        <message>
-            <source>LIVE RUBBISH UPDATE PASS.</source>
-            <translation>LIVE RUBBISH UPDATE PASS.</translation>
         </message>
         <message numerus="yes">
             <source>%n item(s) placed in this folder.</source>
@@ -2384,8 +2320,8 @@
             <translation>تم رفض تغيير السحابة: اصطدام الاسم، وتغيير المادة أو عدم الوصول إلى الوجهة.</translation>
         </message>
         <message>
-            <source>LIVE REMOTE LOGOUT PASS.</source>
-            <translation>LIVE REMOTE LOGOUT PASS.</translation>
+            <source>Signed out of MEGA.</source>
+            <translation>تم تسجيل الخروج من MEGA.</translation>
         </message>
         <message>
             <source>No items</source>
@@ -2668,10 +2604,6 @@
         <message>
             <source>Yearly</source>
             <translation>سنوياً</translation>
-        </message>
-        <message>
-            <source>LIVE ACCOUNT DETAILS PASS.</source>
-            <translation>LIVE ACCOUNT DETAILS PASS.</translation>
         </message>
         <message>
             <source>Could not bind offline storage to this account.</source>
@@ -3965,10 +3897,6 @@
             <translation>سمك الكبيرة</translation>
         </message>
         <message>
-            <source>Private preview. Use a disposable test account.</source>
-            <translation>عرض شخصي، استخدم حساب اختبار ينفذ</translation>
-        </message>
-        <message>
             <source>Sign in to upload your shared files.</source>
             <translation>تسجيل الدخول لتحميل ملفاتك المشتركة.</translation>
         </message>
@@ -4035,10 +3963,6 @@
         <message>
             <source>The cloud drive could not load.</source>
             <translation>محرك السحابة لم يتمكن من تحميل</translation>
-        </message>
-        <message>
-            <source>Sign out and reopen DriveFish after updating. Error: QML_WORKSPACE.</source>
-            <translation>إزالة التسجيل وإعادة فتح ميغا فيش بعد التحديث. الخطأ: QML_WORKSPACE.</translation>
         </message>
         <message>
             <source>Sign out</source>
@@ -5478,12 +5402,12 @@
     <context>
         <name>StartupError</name>
         <message>
-            <source>DriveFish could not load its interface.
+            <source>DriveFish could not start.
 
-Close the app and update to the latest release.
+Close and reopen the app.</source>
+            <translation>تعذّر بدء تشغيل DriveFish.
 
-Error: QML_STARTUP</source>
-            <translation>لم يتمكن "ميغا فيش" من تحميل واجهته. أغلق التطبيق وتحديث إلى أحدث إصدار. الخطأ: QML_STARTUP</translation>
+أغلق التطبيق وافتحه من جديد.</translation>
         </message>
     </context>
     <context>

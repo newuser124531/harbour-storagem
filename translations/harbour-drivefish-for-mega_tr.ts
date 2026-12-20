@@ -2165,10 +2165,6 @@
             <translation>Şifreli çevrimdışı depolama açılamadı.</translation>
         </message>
         <message>
-            <source>LIVE LOGIN AND NODE FETCH PASS.</source>
-            <translation>LIVE LOGIN AND NODE FETCH PASS.</translation>
-        </message>
-        <message>
             <source>A folder changed or could not be read.</source>
             <translation>Bir klasör değiştirildi veya okunamadı.</translation>
         </message>
@@ -2183,10 +2179,6 @@
         <message>
             <source>View unavailable; reopen the cloud drive.</source>
             <translation>Gösterim bulunamadı; bulut sürücüsünü yeniden aç.</translation>
-        </message>
-        <message>
-            <source>LIVE DIRECTORY PASS.</source>
-            <translation>LIVE DIRECTORY PASS.</translation>
         </message>
         <message>
             <source>Download refused.</source>
@@ -2229,10 +2221,6 @@
             <translation>Seçilmiş klasörde kaydedildi.</translation>
         </message>
         <message>
-            <source>LIVE DOWNLOAD PASS: file saved.</source>
-            <translation>LIVE DOWNLOAD PASS: file saved.</translation>
-        </message>
-        <message>
             <source>Saved in Downloads, but no viewer could open this file.</source>
             <translation>İndirme'de kaydedildi, ama bu dosyayı açan kimse yoktu.</translation>
         </message>
@@ -2265,14 +2253,6 @@
             <translation>Yükleme tamamlandı.</translation>
         </message>
         <message>
-            <source>LIVE UPLOAD PASS: cloud file confirmed.</source>
-            <translation>LIVE UPLOAD PASS: cloud file confirmed.</translation>
-        </message>
-        <message>
-            <source>LIVE CREATE FOLDER PASS.</source>
-            <translation>LIVE CREATE FOLDER PASS.</translation>
-        </message>
-        <message>
             <source>Folder created.</source>
             <translation>Sıralama yapıldı.</translation>
         </message>
@@ -2285,48 +2265,8 @@
             <translation>Bu pay için yazılabilir bir kök bulamadım.</translation>
         </message>
         <message>
-            <source>LIVE CLIPBOARD PICK PASS.</source>
-            <translation>LIVE CLIPBOARD PICK PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE CLIPBOARD CLEAR PASS.</source>
-            <translation>LIVE CLIPBOARD CLEAR PASS.</translation>
-        </message>
-        <message>
             <source>The selected item is no longer available.</source>
             <translation>Seçilen madde artık kullanılamıyor.</translation>
-        </message>
-        <message>
-            <source>LIVE PASTE PASS.</source>
-            <translation>LIVE PASTE PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE RENAME PASS.</source>
-            <translation>LIVE RENAME PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE MOVE PASS.</source>
-            <translation>LIVE MOVE PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE COPY PASS.</source>
-            <translation>LIVE COPY PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE FAVOURITE PASS.</source>
-            <translation>LIVE FAVOURITE PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE RESTORE PASS.</source>
-            <translation>LIVE RESTORE PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE BATCH TRASH PASS.</source>
-            <translation>LIVE BATCH TRASH PASS.</translation>
-        </message>
-        <message>
-            <source>LIVE MOVE TO RUBBISH PASS.</source>
-            <translation>LIVE MOVE TO RUBBISH PASS.</translation>
         </message>
         <message>
             <source>Rubbish Bin emptied.</source>
@@ -2339,10 +2279,6 @@
         <message>
             <source>Selected items restored.</source>
             <translation>Seçilmiş eşyalar geri döndü.</translation>
-        </message>
-        <message>
-            <source>LIVE RUBBISH UPDATE PASS.</source>
-            <translation>LIVE RUBBISH UPDATE PASS.</translation>
         </message>
         <message numerus="yes">
             <source>%n item(s) placed in this folder.</source>
@@ -2379,8 +2315,8 @@
             <translation>Kölde değişimi reddedildi: isim çarpması, değiştirilmiş öğe veya bulunmayan bir hedef.</translation>
         </message>
         <message>
-            <source>LIVE REMOTE LOGOUT PASS.</source>
-            <translation>LIVE REMOTE LOGOUT PASS.</translation>
+            <source>Signed out of MEGA.</source>
+            <translation>MEGA oturumu kapatıldı.</translation>
         </message>
         <message>
             <source>No items</source>
@@ -2653,10 +2589,6 @@
         <message>
             <source>Yearly</source>
             <translation>Yıllık</translation>
-        </message>
-        <message>
-            <source>LIVE ACCOUNT DETAILS PASS.</source>
-            <translation>LIVE ACCOUNT DETAILS PASS.</translation>
         </message>
         <message>
             <source>Could not bind offline storage to this account.</source>
@@ -3930,10 +3862,6 @@
             <translation>Megabalık</translation>
         </message>
         <message>
-            <source>Private preview. Use a disposable test account.</source>
-            <translation>- Bir kullanımlık test hesabını kullan.</translation>
-        </message>
-        <message>
             <source>Sign in to upload your shared files.</source>
             <translation>paylaşılan dosyalarınızı yüklemek için giriş yapın.</translation>
         </message>
@@ -4000,10 +3928,6 @@
         <message>
             <source>The cloud drive could not load.</source>
             <translation>- Bölüm sürücüsü yüklenemedi.</translation>
-        </message>
-        <message>
-            <source>Sign out and reopen DriveFish after updating. Error: QML_WORKSPACE.</source>
-            <translation>Kayıt çıkıp, güncelleştirildikten sonra DriveFish'i yeniden aç. hata: QML_WORKSPACE.</translation>
         </message>
         <message>
             <source>Sign out</source>
@@ -5443,12 +5367,12 @@
     <context>
         <name>StartupError</name>
         <message>
-            <source>DriveFish could not load its interface.
+            <source>DriveFish could not start.
 
-Close the app and update to the latest release.
+Close and reopen the app.</source>
+            <translation>DriveFish başlatılamadı.
 
-Error: QML_STARTUP</source>
-            <translation>DriveFish arayüzünü yükleyemedi. uygulamayı kapat ve en son sürümüne güncelle. hata: QML_STARTUP</translation>
+Uygulamayı kapatıp yeniden açın.</translation>
         </message>
     </context>
     <context>

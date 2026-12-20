@@ -7,7 +7,7 @@ Rectangle {
     color: "#202225"
     Text {
         anchors { left: parent.left; right: parent.right; verticalCenter: parent.verticalCenter; margins: 32 }
-        text: qsTr("DriveFish could not load its interface.\n\nClose the app and update to the latest release.\n\nError: QML_STARTUP")
+        text: qsTr("DriveFish could not start.\n\nClose and reopen the app.")
         color: "#ffffff"
         font.pixelSize: 24
         wrapMode: Text.WordWrap

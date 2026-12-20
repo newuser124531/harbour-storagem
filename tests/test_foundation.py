@@ -88,6 +88,14 @@ class SourceTests(unittest.TestCase):
         self.assertNotIn('uploadFrom(', intake)
         self.assertIn('sharedUploadMessage_ = tr("Upload complete.")', replies)
 
+    def test_release_sign_in_copy(self):
+        page = (ROOT / 'qml/pages/LiveAccountPage.qml').read_text()
+        fallback = (ROOT / 'qml/StartupError.qml').read_text()
+        browser = (ROOT / 'src/livebrowser.inc').read_text()
+        self.assertNotIn('disposable test account', page)
+        self.assertNotIn('Error: QML_', page + fallback)
+        self.assertIn('stop(tr("Signed out of MEGA."),true)', browser)
+
     def test_icons(self):
         for n in (86, 108, 128, 256):
             data = (ROOT / f'icons/{n}x{n}/harbour-drivefish-for-mega.png').read_bytes()

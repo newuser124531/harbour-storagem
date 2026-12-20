@@ -4,7 +4,7 @@ Name: harbour-drivefish-for-mega
 %global __provides_exclude_from ^/usr/libexec/harbour-drivefish-for-mega/image-codecs/.*$
 # These exact shared libraries ship beside the preview executable.
 %global __requires_exclude ^lib(de265[.]so[.]0|heif[.]so[.]1|raw_r[.]so[.][0-9]+)([(]|$)
-Version: 0.38.4
+Version: 0.38.5
 Release: 1
 Summary: DriveFish for MEGA, a native cloud drive for Sailfish OS
 Group: Qt/Qt
@@ -30,11 +30,10 @@ BuildRequires: pkgconfig(Qt5DBus)
 BuildRequires: qt5-qttools-linguist
 
 %description
-Native cloud workspace with file search, photo browsing, folder access,
+Unofficial Sailfish OS client for MEGA with file search, photo browsing, folder access,
 public links, batch file actions and transfer queues. Includes protected
 sign-in, encrypted offline copies, two-way folder sync and camera backup.
 Supports saved accounts, File Requests and scheduled unattended sync.
-Private release candidate for device qualification.
 
 %prep
 %setup -q -n %{name}-%{version}
@@ -121,6 +120,9 @@ install -m 0644 COPYRIGHT %{buildroot}%{_datadir}/%{app_identity}/COPYRIGHT
 %{_datadir}/icons/hicolor/*/apps/%{app_identity}.png
 
 %changelog
+* Sun Dec 20 2026 DriveFish maintainers - 0.38.5-1
+- Use the approved launcher artwork and simplify sign-in and recovery wording.
+
 * Sun Dec 20 2026 DriveFish maintainers - 0.38.4-1
 - Buffer worker commands, reduce redundant progress notifications and verify release assets.
 

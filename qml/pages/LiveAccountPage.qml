@@ -148,12 +148,6 @@ WorkspacePage {
                 title: qsTr("MEGA accounts")
                 onClicked: pageStack.push(Qt.resolvedUrl("SavedAccountsPage.qml"))
             }
-            Label {
-                x: Theme.horizontalPageMargin; width: parent.width-2*x
-                visible: liveAccount.idle
-                text: qsTr("Private preview. Use a disposable test account.")
-                color: app.muted; wrapMode: Text.WordWrap; font.pixelSize: Theme.fontSizeSmall
-            }
         }
     }
     // Load the authenticated workspace independently of the sign-in form.
@@ -164,6 +158,7 @@ WorkspacePage {
         active: liveAccount.sessionActive
         visible: liveAccount.active && status === Loader.Ready
         source: Qt.resolvedUrl("CloudWorkspace.qml")
+        onStatusChanged: if (status === Loader.Error) console.warn("DRIVEFISH_WORKSPACE_LOAD_FAILED")
         onLoaded: item.ownerPage = page
     }
     Column {
@@ -174,11 +169,6 @@ WorkspacePage {
             x: Theme.horizontalPageMargin; width: parent.width-2*x
             text: qsTr("The cloud drive could not load.")
             font.pixelSize: Theme.fontSizeLarge; wrapMode: Text.WordWrap; color: app.ink
-        }
-        Label {
-            x: Theme.horizontalPageMargin; width: parent.width-2*x
-            text: qsTr("Sign out and reopen DriveFish after updating. Error: QML_WORKSPACE.")
-            color: app.muted; wrapMode: Text.WordWrap
         }
         Button { anchors.horizontalCenter: parent.horizontalCenter; enabled: !liveAccount.busy; text: qsTr("Sign out"); onClicked: liveAccount.logout() }
     }

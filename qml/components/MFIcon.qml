@@ -7,7 +7,7 @@ Item {
     width: 32
     height: width
 
-    // Code points in the Lucide subset used by the Quick Tabs prototype.
+    // Code points in the bundled Lucide icon subset.
     readonly property var codes: ({
         folder: 0xe0dc, document: 0xe0d0, pdf: 0xe0d0, sheet: 0xe0d0, archive: 0xe30c,
         image: 0xe0f9, photos: 0xe5c8, video: 0xe0d4, search: 0xe154, close: 0xe1b1,
