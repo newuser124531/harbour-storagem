@@ -6059,8 +6059,8 @@ Feche e volte a abrir a aplicação.</translation>
             <translation>Selecione um ficheiro até 8 GiB.</translation>
         </message>
         <message>
-            <source>Select up to eight files or folders. Open a folder to browse it, or tap its selection icon.</source>
-            <translation>Selecione até oito ficheiros ou pastas. Abra a pasta para explorar o conteúdo ou toque no ícone de seleção.</translation>
+            <source>Open a folder to browse it, or tap its selection icon.</source>
+            <translation>Abra a pasta para explorar o conteúdo ou toque no ícone de seleção.</translation>
         </message>
         <message>
             <source>Deselect folder</source>

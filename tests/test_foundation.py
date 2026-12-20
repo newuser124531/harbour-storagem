@@ -21,6 +21,7 @@ class SourceTests(unittest.TestCase):
         version = (ROOT / 'VERSION').read_text().strip()
         self.assertRegex(version, r'^\d+\.\d+\.\d+(?:\.\d+)?$')
         self.assertIn(f'Version: {version}', (ROOT / 'rpm/harbour-drivefish-for-mega.spec').read_text())
+        self.assertIn(f'setApplicationVersion(QStringLiteral("{version}"))', (ROOT / 'src/main.cpp').read_text())
         desktop = configparser.ConfigParser(interpolation=None)
         desktop.read(ROOT / 'harbour-drivefish-for-mega.desktop')
         self.assertEqual(desktop['X-Sailjail']['Permissions'].split(';'),

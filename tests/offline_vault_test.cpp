@@ -54,7 +54,11 @@ int main(int argc,char** argv){
     const auto rules=QJsonObject{{"rule",QJsonObject{{"name","private-sync-checkpoint"}}}};
     assert(!vault.setSyncRules(QStringLiteral("account-2"),rules));
     assert(vault.setSyncRules(QStringLiteral("account-1"),rules));
-    const auto batch=QJsonObject{{"label","private-upload-destination"}};
+    QJsonArray uploadPaths;
+    for (int i = 0; i < 20; ++i)
+        uploadPaths.append(QStringLiteral("/home/defaultuser/Documents/private-upload-%1.txt").arg(i));
+    const auto batch=QJsonObject{{"folder","0000000000000001"},{"label","private-upload-destination"},
+                                 {"paths",uploadPaths}};
     assert(vault.setUploadBatch(QStringLiteral("account-1"),batch));
     const QJsonArray queue{QJsonObject{{"name","private-queued-file"},{"kind","download"}}};
     assert(!vault.setTransferQueue(QStringLiteral("account-2"),queue));

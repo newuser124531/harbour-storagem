@@ -1,8 +1,8 @@
 // Included by liveaccount.cpp.
 namespace {
 bool exactDirectory(const QString& path, bool create);
-constexpr int maxSharedItems = 8;
 constexpr int maxSharedTextBytes = 256 * 1024;
+constexpr int maxSharedTextBatchBytes = 2 * 1024 * 1024;
 constexpr int removableLocation = 5;
 
 QString removableRoot()
@@ -121,7 +121,7 @@ QVariantMap LiveAccount::pickedDeviceFile(const QString& path)
 
 void LiveAccount::uploadDeviceFiles(const QStringList& paths,const QString& folderId)
 {
-    if (paths.isEmpty() || paths.size()>maxSharedItems || screenOff_ || touchLocked_) return;
+    if (paths.isEmpty() || screenOff_ || touchLocked_) return;
     if (canWriteShared() && viewTerm_==folderId && paths.size()==1 && !sharedUpload_ && sharedPaths_.isEmpty()) {
         const QFileInfo file(readableDeviceFile(paths.front()));
         if (file.isFile()) uploadFrom(file.absolutePath(),file.fileName(),file.fileName());
@@ -237,19 +237,24 @@ void LiveAccount::receiveSharedItems(const QVariantList& items)
 
     QStringList selected;
     std::unique_ptr<QTemporaryDir> textRam;
-    for (int i = 0; i < qMin(items.size(),maxSharedItems); ++i) {
+    QSet<QString> seenPaths;
+    int stagedTextBytes = 0;
+    for (int i = 0; i < items.size(); ++i) {
         const auto item = items.at(i).toMap();
         const auto path = item.value(QStringLiteral("path")).toString();
         if (!path.isEmpty()) {
             const auto canonical = readableSharedPath(path);
-            if (!canonical.isEmpty() && !selected.contains(canonical)) selected.append(canonical);
+            if (!canonical.isEmpty() && !seenPaths.contains(canonical)) {
+                seenPaths.insert(canonical);
+                selected.append(canonical);
+            }
             continue;
         }
 
         const auto text = item.value(QStringLiteral("text")).toString();
         if (text.isEmpty() || text.size() > maxSharedTextBytes || text.contains(QChar(0))) continue;
         auto bytes = text.toUtf8();
-        if (bytes.size() > maxSharedTextBytes) {
+        if (bytes.size() > maxSharedTextBytes || bytes.size() > maxSharedTextBatchBytes - stagedTextBytes) {
             wipe(bytes);
             continue;
         }
@@ -270,8 +275,11 @@ void LiveAccount::receiveSharedItems(const QVariantList& items)
         const bool staged = directory.mkdir(subdir) && file.open(QIODevice::WriteOnly) &&
             file.setPermissions(QFileDevice::ReadOwner | QFileDevice::WriteOwner) &&
             file.write(bytes) == bytes.size() && file.commit();
+        if (staged) {
+            stagedTextBytes += bytes.size();
+            selected.append(target);
+        }
         wipe(bytes);
-        if (staged) selected.append(target);
     }
     if (selected.isEmpty()) {
         setSharedUploadMessage(tr("DriveFish could not read the shared items. Share a file from Documents or Downloads, or send plain text."));
@@ -321,9 +329,10 @@ void LiveAccount::continueSharedFiles()
         return;
     }
     const QFileInfo file(sharedPaths_.first());
-    if (readableDeviceFile(file.absoluteFilePath()).isEmpty() &&
-        (!sharedTextRam_ || file.absolutePath()!=sharedTextRam_->path() ||
-         file.canonicalFilePath()!=file.absoluteFilePath())) {
+    // Shared text is staged in a separate private subdirectory for each item.
+    const bool stagedText = sharedTextRam_ && QFileInfo(file.absolutePath()).absolutePath()==sharedTextRam_->path() &&
+        file.canonicalFilePath()==file.absoluteFilePath();
+    if (!stagedText && readableDeviceFile(file.absoluteFilePath()).isEmpty()) {
         sharedUpload_ = false;
         sharedDestination_.clear();
         setSharedUploadMessage(tr("A shared file moved or changed. Discard this batch and share the files again."));
@@ -360,12 +369,15 @@ void LiveAccount::restoreUploadBatch()
     if (batch.isEmpty()) return;
     const auto folder = batch.value("folder").toString();
     const auto paths = batch.value("paths").toArray();
-    if (!mf::drive::id(folder.toStdString()) || paths.isEmpty() || paths.size() > 8) return;
+    if (!mf::drive::id(folder.toStdString()) || paths.isEmpty()) return;
     QStringList remaining;
+    QSet<QString> seenPaths;
+    remaining.reserve(paths.size());
     for (const auto& value : paths) {
         const auto path = value.toString();
         if (!QDir::isAbsolutePath(path) || path.size() > 4096 ||
-            !safeName(QFileInfo(path).fileName()) || remaining.contains(path)) return;
+            !safeName(QFileInfo(path).fileName()) || seenPaths.contains(path)) return;
+        seenPaths.insert(path);
         remaining.append(path);
     }
     const bool replacedSelection = !sharedPaths_.isEmpty() && sharedPaths_ != remaining;

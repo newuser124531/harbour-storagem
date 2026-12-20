@@ -142,11 +142,17 @@ void LiveAccount::queueUpload(const QString& filename)
 bool LiveAccount::queueDeviceUploads(const QStringList& paths,const QString& folderId)
 {
     if (!canMutate() || folderId != id_ || !offlineReady() || queueRunning_ ||
-        paths.isEmpty() || paths.size() > maxSharedItems) return false;
+        paths.isEmpty()) return false;
     auto jobs = offline_.transferQueue();
     if (paths.size() > OfflineVault::queueLimit - jobs.size()) {
         append(tr("The protected queue holds up to %1 items. Reduce the selection or run the queue.").arg(OfflineVault::queueLimit));
         return false;
+    }
+    QSet<QString> queuedNames;
+    for (const auto& value : jobs) {
+        const auto job = value.toObject();
+        if (job.value("kind") == "upload" && job.value("folder") == folderId)
+            queuedNames.insert(job.value("name").toString());
     }
     for (const auto& input : paths) {
         const auto path = readableDeviceFile(input);
@@ -156,13 +162,11 @@ bool LiveAccount::queueDeviceUploads(const QStringList& paths,const QString& fol
             return false;
         }
         const auto filename = file.fileName();
-        for (const auto& value : jobs) {
-            const auto job = value.toObject();
-            if (job.value("kind") == "upload" && job.value("folder") == id_ && job.value("name") == filename) {
-                append(tr("A file with that name is already queued for this folder."));
-                return false;
-            }
+        if (queuedNames.contains(filename)) {
+            append(tr("A file with that name is already queued for this folder."));
+            return false;
         }
+        queuedNames.insert(filename);
         QJsonObject job{{"kind","upload"},{"folder",id_},{"folderName",title_},{"name",filename},
             {"path",path},{"bytes",QString::number(file.size())}};
         if(file.size()>qint64(mf::download::maxBytes)){

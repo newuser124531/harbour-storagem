@@ -28,7 +28,7 @@ void setAppIdentity(QCoreApplication& app)
 {
     app.setOrganizationName(QStringLiteral("org.drivefish"));
     app.setApplicationName(QStringLiteral("DriveFishForMega"));
-    app.setApplicationVersion(QStringLiteral("0.38.5"));
+    app.setApplicationVersion(QStringLiteral("0.39.1"));
 }
 }
 

@@ -1,8 +1,8 @@
 # DriveFish for MEGA feature tracker
 
-Release version `0.39.0`
+Release version `0.39.1`
 
-Reviewed on **20 December 2026** against the **DriveFish for MEGA 0.39.0** source. The numbers follow the original 0.13.0 feature list. Streaming (#40) is allowed and optional. Chat and calls (#89) remain excluded. [Change history](../CHANGELOG.md) · [Jolla release checks](RELEASE-CHECKLIST.md)
+Reviewed on **20 December 2026** against the **DriveFish for MEGA 0.39.1** source. The numbers follow the original 0.13.0 feature list. Streaming (#40) is allowed and optional. Chat and calls (#89) remain excluded. [Change history](../CHANGELOG.md) · [Jolla release checks](RELEASE-CHECKLIST.md)
 
 The standalone DriveFish RPM has its own launcher, app data, Sailfish Secrets collections and share service. It starts with fresh settings, signed out. Installation beside the earlier app and the Sailfish chooser and share sheet still need device qualification.
 
@@ -13,7 +13,7 @@ The standalone DriveFish RPM has its own launcher, app data, Sailfish Secrets co
 
 **Implemented** means this version contains a user-facing workflow. **Partial** means a substantive part of the target remains open. **Missing** means the requested workflow is absent. Excluded #89 and release gate #90 are outside the totals.
 
-**Verification.** Earlier two-way sync was confirmed on the Jolla, and the 0.28.0 Drive, selection and Offline pages were reviewed on the Jolla. The 0.32.1 ARM64 build passed on GitHub Actions. The 0.33.0 candidate isolates media decoding after a Jolla report of an MP4 crash. A host H.264/AAC fixture rendered, paused and sought, and the host viewer stayed open when its decoder was killed. Host Qt checks covered Compact action tap targets, preference defaults and the guard for normal-close session cleanup. The 0.38.2 ARM64 RPM and its release evidence passed the local build checks. The 0.38.2 Qt share receiver accepted Browser URL, plain-text and URI-list payloads. The 0.38.3 and 0.38.4 ARM64 RPMs were published on private GitHub. The 0.38.5 ARM64 RPM was published privately. The 0.39.0 isolated decoder produced frames from 1080 × 2160 and 2560 × 1440 H.264 MP4 fixtures on the host. A native 0.39.0 build and Jolla checks for storage moves, secure storage recovery, native sharing, typography, PDF navigation and the reported MP4 remain pending. [Release checklist](RELEASE-CHECKLIST.md)
+**Verification.** Earlier two-way sync was confirmed on the Jolla, and the 0.28.0 Drive, selection and Offline pages were reviewed on the Jolla. The 0.32.1 ARM64 build passed on GitHub Actions. The 0.33.0 candidate isolates media decoding after a Jolla report of an MP4 crash. A host H.264/AAC fixture rendered, paused and sought, and the host viewer stayed open when its decoder was killed. Host Qt checks covered Compact action tap targets, preference defaults and the guard for normal-close session cleanup. The 0.38.2 ARM64 RPM and its release evidence passed the local build checks. The 0.38.2 Qt share receiver accepted Browser URL, plain-text and URI-list payloads. The 0.38.3 and 0.38.4 ARM64 RPMs were published on private GitHub. The 0.38.5 ARM64 RPM was published privately. The 0.39.0 isolated decoder produced frames from 1080 × 2160 and 2560 × 1440 H.264 MP4 fixtures on the host. The 0.39.0 ARM64 RPM was published privately. Host tests for 0.39.1 cover a 20-item picker selection, a 20-file share and a saved batch of 20 paths. A native 0.39.1 build and Jolla checks for larger upload batches, storage moves, secure storage recovery, native sharing, typography, PDF navigation and the reported MP4 remain pending. [Release checklist](RELEASE-CHECKLIST.md)
 
 ## Necessary features
 
@@ -58,7 +58,7 @@ Source evidence [Drive browser](../qml/pages/CloudWorkspace.qml) · [Search opti
 | 28 | Persist completed and failed transfer history | Implemented | The encrypted vault retains up to 60 history entries. Filter by transfers in either direction and by filename. Failed jobs also remain in the queue as applicable. |
 | 29 | View details for a queued or failed job | Implemented | Shows source, destination, size, status or error, and retry or queue actions. |
 | 30 | Queue more than 64 jobs | Implemented | The encrypted queue supports up to 256 jobs. |
-| 31 | Upload a local folder with its tree | Implemented | Select up to eight files and folders together. Folder copies run serially and preserve the hierarchy within scan and transfer limits. |
+| 31 | Upload a local folder with its tree | Implemented | Select files and folders together. Folder copies run serially and preserve the hierarchy within scan and transfer limits. |
 | 32 | Download a cloud folder directly | Implemented | One-shot download writes a normal directory tree to a selected supported device location. |
 | 33 | Choose a cloud destination during Upload | Implemented | Ordinary Upload can switch to an owned Drive destination without leaving the upload workflow. |
 | 34 | Pick from removable storage or system providers | Implemented | The upload dialog offers shared internal storage, mounted microSD folders and the Sailfish file picker. Sailjail limits visible internal folders. Other apps can hand off files through Sailfish Share. Provider access depends on what Sailfish and the provider expose. |
@@ -156,7 +156,7 @@ Source evidence [Image preview](../src/sharing.inc) · [Bundled image decoder](.
 
 ## Excluded features and release gate
 
-| # | Target | Scope | 0.39.0 status |
+| # | Target | Scope | 0.39.1 status |
 | ---: | --- | --- | --- |
 | 89 | Chat, voice calls and video calls | Excluded | **Removed in 0.21.0 and still excluded.** The app, worker and packaging omit chat, calling and meeting-link handling. |
 | 90 | Qualify for everyday use on a primary account | Release gate | **Pending.** Confirm native installation and live account isolation, recovery, offline edits, interruption handling, permissions and unattended sync on the Jolla. |
@@ -213,6 +213,7 @@ The selected account's journal reported `removing`, pending on the same boot. Th
 | 19 December 2026 | 0.36.0 | Preserved the offline key on MEGA sign-out and enabled device-authenticated recovery after an interrupted removal crosses a reboot. Shared Sailfish prompt diagnosis remains open. |
 | 19 December 2026 | 0.37.0 | Added About with installed build details and a copyable support report available from the sign-in screen. |
 | 20 December 2026 | 0.38.0 | Prepared the renamed GPL-3.0 candidate and corresponding source staging. |
+| 20 December 2026 | 0.39.1 | Removed the eight-item limit from upload selection, Sailfish Share, queue admission and upload restoration. |
 | 20 December 2026 | 0.39.0 | Added mixed uploads, folder settings and local vault moves. Reworked Offline navigation, filtering, preview zoom and PDF controls. Added scaling for high-resolution video. |
 | 20 December 2026 | 0.38.5 | Updated the launcher artwork and replaced development notices on the sign-in and recovery screens with release wording. |
 | 20 December 2026 | 0.38.4 | Buffered the worker command pipe, reduced duplicate transfer updates and documented the release and recovery workflow. |

@@ -15,7 +15,7 @@ Dialog {
     property bool sharedDestination: false
     property bool restoringDestination: false
     property var systemPicker: null
-    readonly property int selectionLimit: sharedDestination ? 1 : 8
+    readonly property bool canAddSelection: !sharedDestination || selected.length === 0
     readonly property bool containsFolders: selected.some(function(item) { return item.directory })
     readonly property var currentFolder: directories.length ? directories[directories.length - 1] : null
     readonly property bool destinationReady: liveAccount.sharedFileCount === 0 &&
@@ -52,7 +52,7 @@ Dialog {
             else if (next[i].name === item.name) return
         }
         if (at >= 0) next.splice(at, 1)
-        else if (next.length < selectionLimit) next.push(item)
+        else if (canAddSelection) next.push(item)
         selected = next
     }
 
@@ -144,7 +144,7 @@ Dialog {
                 kind: "document"
                 title: qsTr("Choose a file in Sailfish")
                 visible: dialog.systemPicker !== null && dialog.systemPicker.status === Component.Ready
-                enabled: dialog.destinationReady && dialog.selected.length < dialog.selectionLimit
+                enabled: dialog.destinationReady && dialog.canAddSelection
                 onClicked: dialog.pickSystemFile()
             }
             Label {
@@ -166,8 +166,7 @@ Dialog {
                 x: Theme.horizontalPageMargin
                 width: parent.width - 2*x
                 visible: !dialog.sharedDestination && !!dialog.currentFolder
-                enabled: dialog.destinationReady && (dialog.selected.length < dialog.selectionLimit ||
-                         dialog.selected.some(function(item) { return item.path === dialog.currentFolder.path }))
+                enabled: dialog.destinationReady && dialog.currentFolder !== null
                 kind: "folder"
                 text: dialog.currentFolder && dialog.selected.some(function(item) { return item.path === dialog.currentFolder.path }) ?
                       qsTr("Deselect this folder") : qsTr("Select this folder")
@@ -182,7 +181,7 @@ Dialog {
                 width: parent.width - 2*x
                 text: picker.count === 0 ? qsTr("No eligible files here.") :
                       dialog.sharedDestination ? qsTr("Select a file up to 8 GiB.") :
-                      qsTr("Select up to eight files or folders. Open a folder to browse it, or tap its selection icon.")
+                      qsTr("Open a folder to browse it, or tap its selection icon.")
                 color: app.muted
                 font.pixelSize: app.fileMetaSize
                 wrapMode: Text.Wrap
@@ -199,7 +198,7 @@ Dialog {
             readonly property bool chosen: dialog.selected.some(function(item) { return item.path === modelData.path })
             readonly property bool nameTaken: dialog.selected.some(function(item) { return item.name === modelData.name })
             readonly property bool canChoose: dialog.destinationReady && (chosen ||
-                                               (!nameTaken && dialog.selected.length < dialog.selectionLimit))
+                                               (!nameTaken && dialog.canAddSelection))
             HubRow {
                 id: entry
                 width: parent.width - (selectFolder.visible ? selectFolder.width + Theme.horizontalPageMargin : 0)

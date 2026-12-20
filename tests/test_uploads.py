@@ -61,6 +61,37 @@ int main(int argc,char** argv){
             subprocess.run([str(exe),str(p)],check=True,timeout=10)
             self.assertEqual(list((p/'cache').iterdir()),[])
 
+    @unittest.skipUnless(shutil.which('node'), 'JavaScript runtime required')
+    def test_select_and_share_more_than_eight_items(self):
+        picker = (ROOT / 'qml/pages/UploadDialog.qml').read_text()
+        choose = picker[picker.index('    function choose(item)'):picker.index('    onDirectoriesChanged:')]
+        can_add = next(line.split(': ', 1)[1] for line in picker.splitlines() if
+                       'readonly property bool canAddSelection:' in line)
+        native = (ROOT / 'qml/components/NativeSharing.qml').read_text()
+        share = native.split('onTriggered: {', 1)[1].split('if (bridge.hostWindow)', 1)[0]
+        subprocess.run(['node', '-e', '''
+const assert = require('node:assert/strict');
+let selected = [], sharedDestination = false;
+Object.defineProperty(globalThis, 'canAddSelection', {get: () => (''' + can_add + ''')});
+''' + choose + '''
+const entries = Array.from({length: 20}, (_, i) =>
+    ({path: '/local/item-' + i, name: 'item-' + i, directory: i % 2 === 0}));
+entries.forEach(choose);
+assert.deepEqual(selected, entries);
+choose(entries[12]);
+assert.equal(selected.length, 19);
+choose({path: '/other/item-0', name: 'item-0', directory: false});
+assert.equal(selected.length, 19);
+selected = [];
+sharedDestination = true;
+entries.forEach(choose);
+assert.deepEqual(selected, [entries[1]]);
+const ShareResource = {FilePathType: 'file', StringDataType: 'text'};
+const resources = entries.map(({path}) => ({type: 'file', filePath: path}));
+const liveAccount = {receiveSharedItems: items =>
+    assert.deepEqual(items.map(item => item.path), entries.map(entry => entry.path))};
+''' + share], check=True, timeout=10)
+
     def test_mutation_boundaries(self):
         backend=(ROOT/'sdk/backend/live_backend.h').read_text()
         for needle in ('destination(folder)','noCollision(parent.get(),name)','getChildNode(parent,name.c_str())','options.isSourceTemporary=false','confirmNode(handle,parent->getHandle()','api_->createFolder','code!=mf::ok||overridden'):

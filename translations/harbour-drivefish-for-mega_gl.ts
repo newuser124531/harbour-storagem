@@ -6059,8 +6059,8 @@ Pecha a aplicación e volve abrila.</translation>
             <translation>Select a file up to 8 GiB.</translation>
         </message>
         <message>
-            <source>Select up to eight files or folders. Open a folder to browse it, or tap its selection icon.</source>
-            <translation>Select up to eight files or folders. Open a folder to browse it, or tap its selection icon.</translation>
+            <source>Open a folder to browse it, or tap its selection icon.</source>
+            <translation>Open a folder to browse it, or tap its selection icon.</translation>
         </message>
         <message>
             <source>Deselect folder</source>

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.39.1
+
+- Remove the eight-item limit for Drive uploads, Sailfish Share and restored upload batches. The Transfers queue keeps its existing 256-job capacity.
+
 ## 0.39.0
 
 - Select files and folder trees together for upload. Browse shared phone storage and mounted memory cards.

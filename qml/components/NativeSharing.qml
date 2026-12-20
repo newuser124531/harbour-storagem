@@ -10,7 +10,7 @@ Item {
         registerName: false
         onTriggered: {
             var items = []
-            for (var i = 0; i < resources.length && items.length < 8; ++i) {
+            for (var i = 0; i < resources.length; ++i) {
                 var resource = resources[i]
                 if (resource.type === ShareResource.FilePathType)
                     items.push({"path": resource.filePath})
