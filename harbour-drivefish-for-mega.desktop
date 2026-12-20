@@ -1,0 +1,24 @@
+[Desktop Entry]
+Type=Application
+Name=DriveFish for MEGA
+Icon=harbour-drivefish-for-mega
+Exec=harbour-drivefish-for-mega %u
+MimeType=x-url-handler/mega.nz;x-url-handler/www.mega.nz;x-url-handler/mega.co.nz;x-url-handler/mega.app;x-scheme-handler/mega;
+Categories=Utility;
+X-Share-Methods=upload;importlink;
+
+[X-Sailjail]
+OrganizationName=org.drivefish
+ApplicationName=DriveFishForMega
+ExecDBus=/usr/bin/harbour-drivefish-for-mega --share
+Permissions=Internet;Secrets;Downloads;Documents;Pictures;Videos;Music;RemovableMedia;Sharing
+
+[X-Share Method upload]
+Description=Upload to DriveFish for MEGA
+Capabilities=*
+SupportsMultipleFiles=yes
+
+[X-Share Method importlink]
+Description=Open MEGA link in DriveFish
+Capabilities=text/x-url;text/uri-list;text/plain
+SupportsMultipleFiles=no

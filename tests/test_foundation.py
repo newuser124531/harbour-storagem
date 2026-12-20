@@ -1,0 +1,208 @@
+import configparser
+import json
+import os
+import pathlib
+import shutil
+import struct
+import subprocess
+import tempfile
+import unittest
+
+ROOT = pathlib.Path(__file__).resolve().parents[1]
+from hashlib import sha256
+
+
+def digest(path):
+    return sha256(path.read_bytes()).hexdigest()
+
+
+class SourceTests(unittest.TestCase):
+    def test_version_and_desktop(self):
+        version = (ROOT / 'VERSION').read_text().strip()
+        self.assertRegex(version, r'^\d+\.\d+\.\d+(?:\.\d+)?$')
+        self.assertIn(f'Version: {version}', (ROOT / 'rpm/harbour-drivefish-for-mega.spec').read_text())
+        desktop = configparser.ConfigParser(interpolation=None)
+        desktop.read(ROOT / 'harbour-drivefish-for-mega.desktop')
+        self.assertEqual(desktop['X-Sailjail']['Permissions'].split(';'),
+                         ['Internet', 'Secrets', 'Downloads', 'Documents', 'Pictures', 'Videos', 'Music', 'RemovableMedia', 'Sharing'])
+        self.assertEqual(desktop['Desktop Entry']['Name'], 'DriveFish for MEGA')
+        self.assertEqual(desktop['Desktop Entry']['Icon'], 'harbour-drivefish-for-mega')
+        self.assertEqual(desktop['Desktop Entry']['X-Share-Methods'], 'upload;importlink;')
+        self.assertEqual(desktop['X-Share Method upload']['SupportsMultipleFiles'], 'yes')
+        self.assertEqual(desktop['X-Sailjail']['OrganizationName'], 'org.drivefish')
+        self.assertEqual(desktop['X-Sailjail']['ApplicationName'], 'DriveFishForMega')
+        command = desktop['Desktop Entry']['Exec'].split()
+        self.assertEqual(command, ['harbour-drivefish-for-mega', '%u'])
+        self.assertEqual(desktop['Desktop Entry']['MimeType'].split(';')[:-1], [
+            'x-url-handler/mega.nz', 'x-url-handler/www.mega.nz',
+            'x-url-handler/mega.co.nz', 'x-url-handler/mega.app', 'x-scheme-handler/mega'])
+        self.assertEqual(desktop['X-Share Method importlink']['Capabilities'].split(';'),
+                         ['text/x-url', 'text/uri-list', 'text/plain'])
+        self.assertEqual(desktop['X-Sailjail']['ExecDBus'], '/usr/bin/' + command[0] + ' --share')
+        bus_name = '.'.join(desktop['X-Sailjail'][key] for key in ('OrganizationName', 'ApplicationName'))
+        main = (ROOT / 'src/main.cpp').read_text()
+        self.assertIn(f'const auto service=QStringLiteral("{bus_name}");', main)
+        self.assertIn('bus.registerService(service)', main)
+        self.assertIn('app->setApplicationDisplayName(QStringLiteral("DriveFish for MEGA"));', main)
+        self.assertIn('app.setApplicationName(QStringLiteral("DriveFishForMega"));', main)
+        self.assertIn('app.setOrganizationName(QStringLiteral("org.drivefish"));', main)
+        self.assertIn('bus.registerObject(QStringLiteral("/share/importlink"), &linkReceiver', main)
+        self.assertLess(main.index('view->setSource('), main.index('bus.registerService('))
+        sharing = (ROOT / 'qml/components/NativeSharing.qml').read_text()
+        self.assertIn('method: "upload"', sharing)
+        self.assertIn('registerName: false', sharing)
+        self.assertIn('ShareResource.FilePathType', sharing)
+        self.assertIn('ShareResource.StringDataType', sharing)
+
+    def test_fresh_app_keeps_independent_storage_and_services(self):
+        desktop = configparser.ConfigParser(interpolation=None)
+        desktop.read(ROOT / 'rpm/harbour-drivefish-for-mega-sync.desktop')
+        self.assertEqual(desktop['X-Sailjail']['OrganizationName'], 'org.drivefish')
+        self.assertEqual(desktop['X-Sailjail']['ApplicationName'], 'DriveFishForMega')
+        self.assertEqual(desktop['Desktop Entry']['Exec'], '/usr/bin/harbour-drivefish-for-mega --sync-watch')
+        main = (ROOT / 'src/main.cpp').read_text()
+        self.assertIn('app.setOrganizationName(QStringLiteral("org.drivefish"));', main)
+        self.assertIn('app.setApplicationName(QStringLiteral("DriveFishForMega"));', main)
+        activation = (ROOT / 'src/linkactivation.h').read_text()
+        self.assertIn('"org.drivefish.DriveFishForMega.Links"', activation)
+        self.assertIn('"org.drivefish.DriveFishForMega.Links"', main)
+        spec_text = (ROOT / 'rpm/harbour-drivefish-for-mega.spec').read_text()
+        self.assertNotRegex(spec_text, r'(?m)^(Provides|Obsoletes|Conflicts):.*harbour-megafish')
+        self.assertIn('QStringLiteral("DFM")', (ROOT / 'src/rememberedsession.cpp').read_text())
+        self.assertIn('".drivefish-for-mega-vault-"', (ROOT / 'src/vaultstorage.inc').read_text())
+        self.assertIn('"DriveFishForMega/Drive-"', (ROOT / 'src/foldersync.inc').read_text())
+
+    def test_shared_upload_review(self):
+        window = (ROOT / 'qml/harbour-drivefish-for-mega.qml').read_text()
+        review = (ROOT / 'qml/pages/SharedUploadPage.qml').read_text()
+        controller = (ROOT / 'src/sharing.inc').read_text()
+        replies = (ROOT / 'src/livebrowser.inc').read_text()
+        self.assertIn('onSharedUploadReviewRequested: app.reviewSharedUpload()', window)
+        self.assertIn('if (liveAccount.sharedFileCount > 0 && !liveAccount.active)', window)
+        self.assertIn('onChanged: app.scheduleSharedUploadReview()', window)
+        self.assertIn('onClicked: liveAccount.sendSharedFiles(liveAccount.folderId)', review)
+        self.assertIn('if (!canMutate() || folderId != id_', controller)
+        intake = controller.split('void LiveAccount::receiveSharedItems', 1)[1].split('void LiveAccount::sendSharedFiles', 1)[0]
+        self.assertIn('emit sharedUploadReviewRequested()', intake)
+        self.assertIn('liveAccount.expectSharedItems()', (ROOT / 'src/main.cpp').read_text())
+        self.assertNotIn('uploadFrom(', intake)
+        self.assertIn('sharedUploadMessage_ = tr("Upload complete.")', replies)
+
+    def test_icons(self):
+        for n in (86, 108, 128, 256):
+            data = (ROOT / f'icons/{n}x{n}/harbour-drivefish-for-mega.png').read_bytes()
+            self.assertEqual(data[:8], b'\x89PNG\r\n\x1a\n')
+            self.assertEqual(struct.unpack('>II', data[16:24]), (n, n))
+
+    def test_production_package_contains_only_runtime_workers(self):
+        spec = (ROOT / 'rpm/harbour-drivefish-for-mega.spec').read_text()
+        installed = spec.split('%install', 1)[1].split('%files', 1)[0]
+        for worker in ('drivefish-live-worker', 'drivefish-media-worker'):
+            self.assertIn(worker, installed)
+        for lab in ('demo-worker', 'sdk-probe', 'drivefish-sdk-check', 'DiagnosticsPage.qml'):
+            self.assertNotIn(lab, installed)
+        self.assertIn('SecretManager::OwnerOnlyMode', (ROOT / 'src/rememberedsession.cpp').read_text())
+
+    def test_docker_pipeline(self):
+        build = (ROOT / 'tools/ci-build.sh').read_text()
+        self.assertIn('git archive', build)
+        self.assertIn('buildrpm -p -s harbour-drivefish-for-mega.spec', build)
+        self.assertIn('--rm --pull=never --platform linux/arm64', build)
+        self.assertIn('docker image inspect --format', build)
+        self.assertNotIn('--privileged', build)
+        self.assertIn('docker network disconnect', build)
+
+    def test_sdk_pin(self):
+        lock = (ROOT / 'third_party/mega-sdk.lock').read_text()
+        self.assertIn('https://github.com/meganz/sdk.git', lock)
+        self.assertIn('MEGA_SDK_TAG=v10.22.0', lock)
+        self.assertIn('MEGA_SDK_COMMIT=76771e3b2603bbe0d1b61d0e70861e345ae96af5', lock)
+
+
+class PublishGuardTests(unittest.TestCase):
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.temp.cleanup)
+        self.root = pathlib.Path(self.temp.name)
+        tools = self.root / 'tools'
+        tools.mkdir()
+        for name in ('ci-publish.sh', 'publish-private.sh'):
+            shutil.copy(ROOT / 'tools' / name, tools / name)
+        self.version = '0.38.0'
+        (self.root / 'VERSION').write_text(self.version + '\n')
+        docs = self.root / 'docs'
+        docs.mkdir()
+        tracker = docs / 'FEATURE-TRACKER.md'
+        tracker.write_text(f'Release version `{self.version}`\n')
+        (docs / f'RELEASE-{self.version}.md').write_text('Release notes\n')
+        subprocess.run(['git', 'init', '-q', '-b', 'main'], cwd=self.root, check=True)
+        subprocess.run(['git', 'add', '.'], cwd=self.root, check=True)
+        subprocess.run(['git', '-c', 'user.name=Test', '-c', 'user.email=test@example.invalid',
+                        'commit', '-qm', 'Draft fixture'], cwd=self.root, check=True)
+        head = subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=self.root, text=True).strip()
+
+        output = self.root / 'dist/ci-release'
+        output.mkdir(parents=True)
+        rpm = output / f'harbour-drivefish-for-mega-{self.version}-1.aarch64.rpm'
+        rpm.write_bytes(b'fixture rpm')
+        self.codecs = output / f'drivefish-for-mega-{self.version}-corresponding-source.tar.gz'
+        self.codecs.write_bytes(b'fixture codec source')
+        provenance = output / 'sdk-provenance.json'
+        provenance.write_text('{}')
+        shutil.copy(tracker, output / f'drivefish-for-mega-{self.version}-feature-tracker.md')
+        for file in (rpm, self.codecs):
+            (output / (file.name + '.sha256')).write_text(f'{digest(file)}  {file.name}\n')
+        info = dict(version=self.version, commit=head, rpm=rpm.name, sha256=digest(rpm),
+                    corresponding_source=self.codecs.name, corresponding_source_sha256=digest(self.codecs),
+                    sdk_provenance_sha256=digest(provenance), feature_tracker_sha256=digest(tracker))
+        (output / 'build-info.json').write_text(json.dumps(info))
+
+        bin_dir = self.root / 'bin'
+        bin_dir.mkdir()
+        gh = bin_dir / 'gh'
+        gh.write_text("""#!/bin/sh
+case "$*" in
+  "api repos/newuser124531/drivefish-for-mega --jq .private") echo "$MOCK_PRIVATE";;
+  "api repos/newuser124531/drivefish-for-mega/git/ref/heads/main --jq .object.sha") echo "$MOCK_HEAD";;
+  "release view "*) exit 1;;
+  "release create "*) printf '%s\\n' "$*" >> "$MOCK_LOG";;
+  *) exit 71;;
+esac
+""")
+        gh.chmod(0o755)
+        self.log = self.root / 'mock.log'
+        self.env = dict(os.environ, PATH=str(bin_dir) + os.pathsep + os.environ['PATH'],
+                        MOCK_PRIVATE='true', MOCK_HEAD=head, MOCK_LOG=str(self.log))
+
+    def stage(self, *args):
+        return subprocess.run(['bash', 'tools/publish-private.sh', *args], cwd=self.root,
+                              env=self.env, capture_output=True, text=True, timeout=15)
+
+    def test_no_draft_confirmation_refused(self):
+        result = self.stage()
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn('--draft', result.stderr)
+        self.assertFalse(self.log.exists())
+
+    def test_public_repo_refused_before_staging(self):
+        self.env['MOCK_PRIVATE'] = 'false'
+        result = self.stage('--draft')
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn('not verified private', result.stderr)
+        self.assertFalse(self.log.exists())
+
+    def test_verified_draft_includes_corresponding_source(self):
+        result = self.stage('--draft')
+        self.assertEqual(result.returncode, 0, result.stderr)
+        args = self.log.read_text()
+        self.assertIn('--draft --prerelease', args)
+        self.assertIn(self.codecs.name, args)
+        self.assertIn(self.codecs.name + '.sha256', args)
+
+    def test_tampered_source_prevents_staging(self):
+        self.codecs.write_bytes(b'changed')
+        self.assertNotEqual(self.stage('--draft').returncode, 0)
+        self.assertFalse(self.log.exists())
+
+
+if __name__ == '__main__': unittest.main()

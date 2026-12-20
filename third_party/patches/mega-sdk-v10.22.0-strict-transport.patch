@@ -1,0 +1,127 @@
+diff --git a/src/posix/megafish_tls_policy.h b/src/posix/megafish_tls_policy.h
+new file mode 100644
+index 0000000..bea3853
+--- /dev/null
++++ b/src/posix/megafish_tls_policy.h
+@@ -0,0 +1,31 @@
++// MegaFish auth foundation: retain upstream SPKI pinning, add CA/hostname
++// verification, and fail closed before sending if any option is rejected.
++#pragma once
++#include <curl/curl.h>
++
++namespace megafish
++{
++inline bool configureHttps(CURL* curl, const char* pins, bool requirePin, bool pinningDisabled)
++{
++    if (!curl || pinningDisabled || (requirePin && (!pins || !*pins)))
++    {
++        return false;
++    }
++    // The reviewed target uses libcurl 8.20; no legacy or insecure fallback.
++    if (curl_easy_setopt(curl, CURLOPT_PROTOCOLS_STR, "https") != CURLE_OK ||
++        curl_easy_setopt(curl, CURLOPT_REDIR_PROTOCOLS_STR, "https") != CURLE_OK ||
++        curl_easy_setopt(curl, CURLOPT_FOLLOWLOCATION, 0L) != CURLE_OK ||
++        curl_easy_setopt(curl, CURLOPT_SSLVERSION, static_cast<long>(CURL_SSLVERSION_TLSv1_2)) != CURLE_OK ||
++        curl_easy_setopt(curl, CURLOPT_SSL_VERIFYPEER, 1L) != CURLE_OK ||
++        curl_easy_setopt(curl, CURLOPT_SSL_VERIFYHOST, 2L) != CURLE_OK ||
++        curl_easy_setopt(curl, CURLOPT_PROXY_SSL_VERIFYPEER, 1L) != CURLE_OK ||
++        curl_easy_setopt(curl, CURLOPT_PROXY_SSL_VERIFYHOST, 2L) != CURLE_OK)
++    {
++        return false;
++    }
++    // Keep libcurl's configured trust store. In particular do not clear CAINFO
++    // or CAPATH. A known pinned host must pass both checks, even if an SDK
++    // request forgot to set protect. An unknown protected host is rejected.
++    return !pins || (*pins && curl_easy_setopt(curl, CURLOPT_PINNEDPUBLICKEY, pins) == CURLE_OK);
++}
++}
+diff --git a/src/posix/net.cpp b/src/posix/net.cpp
+index 50cbd34..efce297 100644
+--- a/src/posix/net.cpp
++++ b/src/posix/net.cpp
+@@ -25,6 +25,11 @@
+ #include "mega/posix/meganet.h"
+ #include "mega/testhooks.h"
+ #include "mega/utils.h"
++#include "megafish_tls_policy.h"
++
++#ifdef MEGA_USE_WSUPLOAD
++#error "MegaFish auth transport requires MEGA_USE_WSUPLOAD=OFF until that transport is reviewed"
++#endif
+ 
+ #ifdef _WIN32
+ #define WIN32_LEAN_AND_MEAN // Reduce content pulled in by Windows.h -> speed up compile time
+@@ -1027,58 +1032,26 @@ void CurlHttpIO::send_request(CurlHttpContext* httpctx)
+             curl_easy_setopt(curl, CURLOPT_LOW_SPEED_LIMIT, 30L);
+         }
+ 
+-        if (!httpio->disablepkp && req->protect)
+-        {
+-        #if LIBCURL_VERSION_NUM >= 0x072c00 // At least cURL 7.44.0
+-            if (curl_easy_setopt(curl,
+-                                 CURLOPT_PINNEDPUBLICKEY,
+-                                 httpio->pubkeyForUrl(req->posturl)) == CURLE_OK)
+-            {
+-                curl_easy_setopt(curl, CURLOPT_SSL_VERIFYPEER, 0);
+-                if (httpio->pkpErrors)
+-                {
+-                    curl_easy_setopt(curl, CURLOPT_CERTINFO, 1L);
+-                }
+-            }
+-            else
+-        #endif
+-            {
+-            #ifdef USE_OPENSSL // options only available for OpenSSL
+-                if (curl_easy_setopt(curl, CURLOPT_SSL_CTX_FUNCTION, ssl_ctx_function) != CURLE_OK)
+-                {
+-                    LOG_err << "Could not set curl option CURLOPT_SSL_CTX_FUNCTION";
+-                }
+-                if (curl_easy_setopt(curl, CURLOPT_SSL_CTX_DATA, (void*)req) != CURLE_OK)
+-                {
+-                    LOG_err << "Could not set curl option CURLOPT_SSL_CTX_DATA";
+-                }
+-            #else
+-                LOG_fatal << "cURL built without support for public key pinning. Aborting.";
+-                throw std::runtime_error("ccURL built without support for public key pinning. Aborting.");
+-            #endif
+-
+-                if (curl_easy_setopt(curl, CURLOPT_SSL_VERIFYPEER, 1) != CURLE_OK)
+-                {
+-                    LOG_err << "Could not set curl option CURLOPT_SSL_VERIFYPEER";
+-                }
+-            }
+-        }
+-        else
++        // MegaFish: enforce authenticated HTTPS on the normal cURL path.
++        // In particular, some requests to APIURL carry auth even when
++        // req->protect is false (for example the account busy check).
++        const char* pins = httpio->pubkeyForUrl(req->posturl);
++        if (!megafish::configureHttps(curl, pins, req->protect, httpio->disablepkp))
+         {
+-            curl_easy_setopt(curl, CURLOPT_SSL_VERIFYPEER, 0);
+-            if (httpio->disablepkp)
+-            {
+-                LOG_warn << "Public key pinning disabled.";
+-            }
++            LOG_err << "MegaFish transport security policy rejected request";
++            req->status = REQ_FAILURE;
++            req->httpiohandle = NULL;
++            curl_easy_cleanup(curl);
++            curl_slist_free_all(httpctx->headers);
++            httpctx->req = NULL;
++            delete httpctx;
++            httpio->statechange = true;
++            return;
+         }
+ 
+-        curl_easy_setopt(curl, CURLOPT_SSL_VERIFYHOST, 0);
+-        curl_easy_setopt(curl, CURLOPT_CAINFO, NULL);
+-        curl_easy_setopt(curl, CURLOPT_CAPATH, NULL);
+-
+         curl_easy_setopt(curl, CURLOPT_DEBUGFUNCTION, debug_callback);
+         curl_easy_setopt(curl, CURLOPT_DEBUGDATA, (void*)req);
+-        curl_easy_setopt(curl, CURLOPT_VERBOSE, 1);
++        curl_easy_setopt(curl, CURLOPT_VERBOSE, 0L);
+ 
+         // An HTTPS request through any HTTP proxy is tunnelled with CONNECT; the proxy's own
+         // CONNECT response(s) ("HTTP/1.1 200 Connection established", preceded by a "407"

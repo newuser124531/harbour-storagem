@@ -1,0 +1,120 @@
+#include <sailfishapp.h>
+#include <QCoreApplication>
+#include <QTimer>
+#include <QLocale>
+#include <QTranslator>
+#include <cstring>
+#include <QGuiApplication>
+#include <QQuickView>
+#include <QQmlContext>
+#include <QQmlError>
+#include <QDebug>
+#include <QDBusConnection>
+#include <QDBusError>
+#include <QDBusConnectionInterface>
+#include <QDBusMessage>
+#include <QDBusReply>
+#include <QQuickItem>
+#include <memory>
+#include "liveaccount.h"
+#include "linkactivation.h"
+#include "uipreferences.h"
+#include "applanguage.h"
+#include "videopreview.h"
+#include <qqml.h>
+
+namespace {
+void setAppIdentity(QCoreApplication& app)
+{
+    app.setOrganizationName(QStringLiteral("org.drivefish"));
+    app.setApplicationName(QStringLiteral("DriveFishForMega"));
+    app.setApplicationVersion(QStringLiteral("0.38.2"));
+}
+}
+
+int main(int argc, char **argv)
+{
+    const bool watch=argc==2&&std::strcmp(argv[1],"--sync-watch")==0;
+    if(watch||(argc==2&&std::strcmp(argv[1],"--sync-once")==0)){
+        QCoreApplication app(argc,argv);
+        setAppIdentity(app);
+        UiPreferences preferences;
+        QTranslator translator;
+        mf::installAppLanguage(app,translator,preferences,QStringLiteral("/usr/share/harbour-drivefish-for-mega/translations"));
+        LiveAccount account(preferences, LiveAccount::Mode::BackgroundSync);
+        QTimer::singleShot(0,&account,[&account,watch]{account.runUnattended(watch);});
+        return app.exec();
+    }
+    std::unique_ptr<QGuiApplication> app(SailfishApp::application(argc, argv));
+    setAppIdentity(*app);
+    app->setApplicationDisplayName(QStringLiteral("DriveFish for MEGA"));
+    QTranslator translator;
+    UiPreferences uiPrefs;
+    const auto language=mf::installAppLanguage(*app,translator,uiPrefs,
+        SailfishApp::pathTo(QStringLiteral("translations")).toLocalFile());
+    const QStringList rtl{QStringLiteral("ar"),QStringLiteral("fa"),QStringLiteral("he"),QStringLiteral("ur")};
+    app->setLayoutDirection(rtl.contains(language)?Qt::RightToLeft:Qt::LeftToRight);
+    const auto arguments=app->arguments();
+    const bool incoming=arguments.size()==2&&!arguments.last().startsWith(QLatin1Char('-'));
+    auto bus=QDBusConnection::sessionBus();
+    const auto service=QStringLiteral("org.drivefish.DriveFishForMega");
+    const auto object=QStringLiteral("/links");
+    LinkActivation activation;
+    SharedLinkReceiver linkReceiver(activation);
+    const auto uri = incoming ? activation.normalize(arguments.last()) : QString();
+    const auto serviceRunning=[&]{
+        return bus.interface() && bus.interface()->isServiceRegistered(service).value();
+    };
+    const auto forwardLink=[&]{
+        auto call=QDBusMessage::createMethodCall(service,object,QStringLiteral("org.drivefish.DriveFishForMega.Links"),
+                                                 QStringLiteral("Open"));
+        call<<uri;
+        const QDBusReply<bool> reply=bus.call(call,QDBus::Block,3000);
+        return reply.isValid()&&reply.value()?0:2;
+    };
+    if(incoming && uri.isEmpty())return 2;
+    if(incoming && serviceRunning())return forwardLink();
+    qmlRegisterType<VideoPreview>("DriveFish.Media", 1, 0, "VideoPreview");
+    LiveAccount liveAccount(uiPrefs, LiveAccount::Mode::Interactive);
+    std::unique_ptr<QQuickView> view(SailfishApp::createView());
+    view->rootContext()->setContextProperty(QStringLiteral("liveAccount"), &liveAccount);
+    view->rootContext()->setContextProperty(QStringLiteral("linkActivation"), &activation);
+    view->rootContext()->setContextProperty(QStringLiteral("uiPrefs"), &uiPrefs);
+    view->setSource(SailfishApp::pathTo(QStringLiteral("qml/harbour-drivefish-for-mega.qml")));
+    if(view->status()!=QQuickView::Ready||!view->rootObject()){
+        for(const auto& error:view->errors())qWarning("DriveFish QML startup: %s",qPrintable(error.toString()));
+        view->setResizeMode(QQuickView::SizeRootObjectToView);
+        view->setSource(SailfishApp::pathTo(QStringLiteral("qml/StartupError.qml")));
+        if(view->status()!=QQuickView::Ready||!view->rootObject()){
+            qCritical("DriveFish QML startup fallback unavailable.");
+            return 2;
+        }
+    }
+    // Export the session entry points before claiming the app's D-Bus name.
+    const bool linksReady=bus.registerObject(object,&activation,QDBusConnection::ExportScriptableSlots);
+    const bool sharedLinksReady = bus.registerObject(QStringLiteral("/share/importlink"), &linkReceiver,
+                                                     QDBusConnection::ExportScriptableSlots);
+    const bool sharingReady=view->rootObject()->property("nativeSharingReady").toBool();
+    if ((linksReady || sharedLinksReady || sharingReady) && bus.registerService(service)) {
+        if (sharingReady) qInfo("DRIVEFISH_SHARE_READY");
+        else qWarning("DRIVEFISH_SHARE_PROVIDER_UNAVAILABLE");
+        if (linksReady && sharedLinksReady) qInfo("DRIVEFISH_LINK_HANDLERS_READY");
+        else qWarning("DRIVEFISH_LINK_HANDLERS_INCOMPLETE");
+    } else {
+        // Another activation can win the name while this process is loading its UI.
+        if(incoming && serviceRunning())return forwardLink();
+        qWarning() << "DRIVEFISH_SHARE_REGISTRATION_FAILED" << bus.lastError().name();
+    }
+    QObject::connect(&liveAccount,&LiveAccount::protectedContentClosed,&activation,&LinkActivation::clear);
+    QObject::connect(&linkReceiver,&SharedLinkReceiver::rejected,&liveAccount,&LiveAccount::rejectSharedLink);
+    QObject::connect(&activation,&LinkActivation::activated,view.get(),[&view,&liveAccount]{
+        liveAccount.noteSharedLink();
+        qInfo("DRIVEFISH_LINK_RECEIVED");
+        view->show();
+        view->requestActivate();
+    });
+    if (app->arguments().contains(QStringLiteral("--share"))) liveAccount.expectSharedItems();
+    view->show();
+    if (incoming) activation.Open(uri);
+    return app->exec();
+}

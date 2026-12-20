@@ -1,0 +1,42 @@
+import pathlib
+import shutil
+import subprocess
+import tempfile
+import unittest
+ROOT=pathlib.Path(__file__).resolve().parents[1]
+
+class LiveTests(unittest.TestCase):
+    @unittest.skipUnless(shutil.which('c++'),'C++ compiler required')
+    def test_protocol(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            exe=pathlib.Path(tmp)/'live-test'
+            subprocess.run(['c++','-std=c++17','-Wall','-Wextra','-Werror',str(ROOT/'sdk/worker/protocol_test.cpp'),'-o',str(exe)],check=True)
+            self.assertIn(b'LIVE PROTOCOL TESTS PASS',subprocess.check_output([str(exe)],timeout=10))
+    def test_gui_separation(self):
+        cpp=(ROOT/'src/liveaccount.cpp').read_text()+(ROOT/'src/livebrowser.inc').read_text()+(ROOT/'src/lifecycle.inc').read_text();qml=(ROOT/'qml/pages/LiveAccountPage.qml').read_text();worker=(ROOT/'sdk/worker/main.cpp').read_text();spec=(ROOT/'rpm/harbour-drivefish-for-mega.spec').read_text()
+        for needle in ('QProcess','PR_SET_DUMPABLE','RLIMIT_CORE','TMPFS_MAGIC','applicationStateChanged','p->kill()','entries_.clear()'):
+            self.assertIn(needle,cpp)
+        for needle in ('QSettings','StoreSecretRequest','dumpSession','qDebug'):
+            self.assertNotIn(needle,cpp)
+        self.assertIn('TextInput.Password',qml);self.assertIn('onClearInput',qml)
+        for needle in ('PR_SET_PDEATHSIG','PR_SET_NO_NEW_PRIVS','PR_SET_DUMPABLE','TMPFS_MAGIC','clearenv()'):
+            self.assertIn(needle,worker)
+        self.assertIn('/usr/libexec/harbour-drivefish-for-mega/drivefish-live-worker',spec)
+    def test_interactive_sign_in_guards(self):
+        page=(ROOT/'qml/pages/LiveAccountPage.qml').read_text()
+        controller=(ROOT/'src/liveaccount.cpp').read_text()+(ROOT/'src/lifecycle.inc').read_text()
+        app=(ROOT/'qml/harbour-drivefish-for-mega.qml').read_text()
+        self.assertIn('initialPage: Component { LiveAccountPage {} }',app)
+        self.assertIn('page.status === PageStatus.Active',page)
+        self.assertIn('onClicked: liveAccount.login(email.text,password.text,page.passwordSignIn)',page)
+        self.assertNotIn('PageStatus.Deactivating',page)
+        self.assertIn('applicationStateChanged',controller)
+        self.assertIn('backgroundTimer_.start',controller)
+        self.assertIn('display_status_ind',controller)
+        self.assertIn('tklock_mode_ind',controller)
+        self.assertIn('resumeForeground()',controller)
+        self.assertIn('LiveAccount liveAccount(uiPrefs, LiveAccount::Mode::Interactive);',(ROOT/'src/main.cpp').read_text())
+        arm=controller.split('void LiveAccount::arm(){',1)[1].split('void LiveAccount::send',1)[0]
+        self.assertLess(arm.index('!foreground()'),arm.index('setrlimit('))
+        self.assertLess(arm.index('!prepareCache()'),arm.index('new QProcess'))
+        self.assertNotIn('canBegin',arm)

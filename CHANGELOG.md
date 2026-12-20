@@ -1,0 +1,25 @@
+# Changelog
+
+## 0.38.2
+
+- Remove the demo sign-in, the retired diagnostics panel and its test worker. Settings → About still copies a support report.
+- Use DriveFish names for installed helpers, MEGA clients and build settings. Keep existing DriveFish sign-ins, offline vault and transfer checkpoints.
+- Use the pinned native build for local builds and private release artefacts. Keep the full feature tracker with each version.
+
+## 0.38.1
+
+- Install DriveFish with its own sign-in, offline storage, transfer queue and sync rules.
+- Register the Sailfish upload and link routes under the DriveFish identity and accept public links from `mega.app`.
+
+## 0.38.0
+
+- Prepare the private DriveFish for MEGA release candidate.
+- License the original application under GPL-3.0 and stage the corresponding source with the RPM.
+
+## Earlier development
+
+- 0.37.0 added app version and support diagnostics to About.
+- 0.36.0 preserved the offline encryption key after remote sign-out and improved recovery of interrupted secure-storage operations.
+- 0.35.0 introduced the DriveFish name, icon and Browser share support.
+- 0.33.0 isolated video decoding in a separate process. 0.32.0 added SD-card vault storage and local vault moves.
+- The [feature tracker](docs/FEATURE-TRACKER.md) records the full feature history and device validation.
