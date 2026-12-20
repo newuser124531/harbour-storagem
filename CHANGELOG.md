@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.38.3
+
+- Refresh the Sailfish launcher icon with a warmer blue background, a white cloud-fish, a larger eye and a larger M in the MEGA badge.
+
 ## 0.38.2
 
 - Remove the demo sign-in, the retired diagnostics panel and its test worker. Settings → About still copies a support report.

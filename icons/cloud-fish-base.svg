@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="86" height="86" viewBox="0 0 86 86">
   <!-- Jolla Sailfish Apps launcher template outline, rotated 90 degrees. CC BY 3.0. -->
   <defs>
-    <linearGradient id="petrol" x1="0.3" y1="0.3" x2="85.7" y2="85.7" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#1d5268"/>
-      <stop offset="1" stop-color="#103148"/>
+    <linearGradient id="blue" x1="0.3" y1="0.3" x2="85.7" y2="85.7" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#527bc5"/>
+      <stop offset="1" stop-color="#2c4989"/>
     </linearGradient>
   </defs>
-  <path fill="url(#petrol)" transform="rotate(90 43 43)" d="M84.277,0.3H43C19.417,0.3,0.3,19.418,0.3,43v41.277c0,0.786,0.637,1.423,1.423,1.423H43 c23.583,0,42.7-19.118,42.7-42.7V1.723C85.7,0.937,85.063,0.3,84.277,0.3z"/>
+  <path fill="url(#blue)" transform="rotate(90 43 43)" d="M84.277,0.3H43C19.417,0.3,0.3,19.418,0.3,43v41.277c0,0.786,0.637,1.423,1.423,1.423H43 c23.583,0,42.7-19.118,42.7-42.7V1.723C85.7,0.937,85.063,0.3,84.277,0.3z"/>
 
-  <path fill="#aaf2f1" fill-rule="evenodd" d="
+  <path fill="#ffffff" fill-rule="evenodd" d="
     M23.7 55.25
     C19.6 55.25 16.75 51.9 16.75 47.8
     C16.75 43 20.6 39.2 25.35 39.2
@@ -22,5 +22,5 @@
     C68.04 51.2 69.16 53.12 69.23 55.12
     Q66.3 55.14 63.72 53.01
     Q61.93 55.25 59.25 55.25Z
-    M24.75 46.08a1.4 1.4 0 1 1-2.8 0 1.4 1.4 0 1 1 2.8 0Z"/>
+    M25.15 46.08a1.8 1.8 0 1 1-3.6 0 1.8 1.8 0 1 1 3.6 0Z"/>
 </svg>
