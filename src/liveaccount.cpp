@@ -150,7 +150,7 @@ LiveAccount::LiveAccount(UiPreferences& prefs, Mode mode, QObject* parent)
     mediaTimer_.setInterval(40);
     connect(&mediaTimer_,&QTimer::timeout,this,&LiveAccount::pumpMedia);
     progressTimer_.setInterval(400);
-    connect(&progressTimer_,&QTimer::timeout,this,&LiveAccount::pollProgress);
+    connect(&progressTimer_, &QTimer::timeout, this, [this]{ pollProgress(); });
     connect(&deadline_,&QTimer::timeout,this,[this]{stop(tr("Worker deadline exceeded."));});
     connect(&remembered_,&RememberedSession::changed,this,&LiveAccount::changed);
     connect(&remembered_,&RememberedSession::diagnostic,this,&LiveAccount::storageDiagnostic);
@@ -727,8 +727,7 @@ void LiveAccount::toggleFilePause()
         return;
     }
     filePauseRequested_=!filePauseRequested_;
-    pollProgress();
-    emit progressChanged();
+    pollProgress(true);
 }
 void LiveAccount::cancelTransfer()
 {
@@ -868,51 +867,81 @@ void LiveAccount::stop(const QString& reason,bool revoked,bool retained){
     append(uncertain?message+tr(" Remote session may remain; revoke it in the official MEGA client."):message);
     if(backgroundSyncMode()&&!unattendedEnding_)finishUnattended(false);
 }
-bool LiveAccount::prepareProgress(quint64 bytes){
+bool LiveAccount::prepareProgress(quint64 bytes)
+{
     if (!cache_) return false;
     const auto directory = QFile::encodeName(cache_->path()).toStdString();
-    const auto marker = directory + "/" + mf::progress::cancellation;
-    if ((unlink(marker.c_str()) && errno != ENOENT) || !mf::progress::reset(directory)) return false;
-    cancelRequested_ = false;
-    filePauseRequested_=false;
-    copyingUpload_=false;
-    transferTotal_=bytes;transferBytes_=0;transferPercent_=-1;transferDetail_=tr("Preparing transfer…");emit progressChanged();return true;
+    if (!mf::progress::marker(mf::progress::path(directory, mf::progress::cancellation), false) ||
+        !mf::progress::reset(directory)) return false;
+
+    cancelRequested_ = filePauseRequested_ = copyingUpload_ = false;
+    transferTotal_ = bytes;
+    transferBytes_ = 0;
+    transferPercent_ = -1;
+    transferDetail_ = tr("Preparing transfer…");
+    emit progressChanged();
+    return true;
 }
-void LiveAccount::pollProgress(){
-    if(!transferring()||!cache_)return;
-    keepUploadProgress();
-    const auto directory=QFile::encodeName(cache_->path()).toStdString();
-    if(!access(mf::progress::path(directory,mf::progress::verifying).c_str(),F_OK)){
-        transferDetail_=cancelRequested_?tr("Stopping after verification…"):tr("Verifying downloaded file…");
+
+void LiveAccount::pollProgress(bool pauseChanged)
+{
+    const auto previousPercent = transferPercent_;
+    const auto previousDetail = transferDetail_;
+    if (transferring() && cache_) {
+        keepUploadProgress();
+        readProgressDisplay();
+    }
+    // The worker can report the same sample across several timer ticks.
+    if (pauseChanged || transferPercent_ != previousPercent || transferDetail_ != previousDetail)
         emit progressChanged();
+}
+
+void LiveAccount::readProgressDisplay()
+{
+    const auto directory = QFile::encodeName(cache_->path()).toStdString();
+    const auto hasMarker = [&directory](const char* name){
+        return access(mf::progress::path(directory, name).c_str(), F_OK) == 0;
+    };
+    if (hasMarker(mf::progress::verifying)) {
+        transferDetail_ = cancelRequested_ ? tr("Stopping after verification…") : tr("Verifying downloaded file…");
         return;
     }
-    const bool paused=!access(mf::progress::path(directory,mf::progress::pauseConfirmed).c_str(),F_OK);
-    if(!cancelRequested_&&(filePauseRequested_||paused)){
-        transferDetail_=paused?(filePauseRequested_?tr("Paused"):tr("Resuming…")):tr("Pausing…");
-        emit progressChanged();
+    const bool paused = hasMarker(mf::progress::pauseConfirmed);
+    if (!cancelRequested_ && (filePauseRequested_ || paused)) {
+        transferDetail_ = !paused ? tr("Pausing…") : filePauseRequested_ ? tr("Paused") : tr("Resuming…");
         return;
     }
-    const bool copying=!access(mf::progress::path(directory,mf::progress::copying).c_str(),F_OK);
-    if(copying!=copyingUpload_){
-        copyingUpload_=copying;
-        transferBytes_=0;
-        transferPercent_=-1;
-        transferDetail_=tr("Preparing transfer…");
-        emit progressChanged();
+
+    const bool copying = hasMarker(mf::progress::copying);
+    if (copying != copyingUpload_) {
+        copyingUpload_ = copying;
+        transferBytes_ = 0;
+        transferPercent_ = -1;
+        transferDetail_ = tr("Preparing transfer…");
     }
-    mf::progress::Sample s;
-    if(!mf::progress::read(directory,s)||s.total!=transferTotal_||s.bytes<transferBytes_)return;
-    transferBytes_=quint64(s.bytes);
-    transferPercent_=s.total?int(100*s.bytes/s.total):0;
-    transferDetail_=copying?tr("Copying %1 / %2 MiB").arg(double(s.bytes)/(1024*1024),0,'f',1)
-        .arg(double(s.total)/(1024*1024),0,'f',1):
-        tr("%1 / %2 MiB · %3 KiB/s").arg(double(s.bytes)/(1024*1024),0,'f',1).arg(double(s.total)/(1024*1024),0,'f',1).arg(double(s.speed)/1024,0,'f',0);
+    mf::progress::Sample sample;
+    if (!mf::progress::read(directory, sample) || sample.total != transferTotal_ || sample.bytes < transferBytes_)
+        return;
+
+    transferBytes_ = sample.bytes;
+    transferPercent_ = sample.total ? int(100 * sample.bytes / sample.total) : 0;
+    constexpr double MiB = 1024.0 * 1024.0;
+    transferDetail_ = copying
+        ? tr("Copying %1 / %2 MiB").arg(sample.bytes / MiB, 0, 'f', 1).arg(sample.total / MiB, 0, 'f', 1)
+        : tr("%1 / %2 MiB · %3 KiB/s").arg(sample.bytes / MiB, 0, 'f', 1)
+              .arg(sample.total / MiB, 0, 'f', 1).arg(sample.speed / 1024.0, 0, 'f', 0);
+}
+
+void LiveAccount::clearProgress()
+{
+    progressTimer_.stop();
+    filePauseRequested_ = copyingUpload_ = false;
+    transferTotal_ = transferBytes_ = 0;
+    transferPercent_ = -1;
+    transferDetail_.clear();
     emit progressChanged();
 }
-void LiveAccount::clearProgress(){
-    progressTimer_.stop();filePauseRequested_=copyingUpload_=false;transferTotal_=transferBytes_=0;transferPercent_=-1;transferDetail_.clear();emit progressChanged();
-}
+
 #include "livebrowser.inc"
 #include "lifecycle.inc"
 #include "accountgui.inc"

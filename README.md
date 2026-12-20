@@ -24,6 +24,7 @@ Download the matching ARM64 RPM and checksum from [GitHub Releases](https://gith
 | [Installation and updates](docs/INSTALLATION.md) | [Build and release](docs/BUILDING.md) |
 | [User guide](docs/USER-GUIDE.md) | [Architecture](docs/ARCHITECTURE.md) |
 | [Privacy](PRIVACY.md) | [Dependencies and source distribution](docs/DEPENDENCIES.md) |
+| [Feature tracker](docs/FEATURE-TRACKER.md) | [Publishing a release](docs/CI-RELEASES.md) |
 | [Security](SECURITY.md) | [Contributing](CONTRIBUTING.md) |
 
 [Changelog](CHANGELOG.md) · [Third-party notices](THIRD_PARTY_NOTICES.md)

@@ -1,51 +1,60 @@
 #!/usr/bin/env bash
-# Stage an explicitly requested private draft from verified native build artefacts.
+# Verify local build artefacts before staging or publishing a private release.
 set -euo pipefail
-[ "$#" -eq 1 ] && [ "$1" = --draft ] || { echo "Use --draft to stage a private release." >&2; exit 2; }
-cd "$(dirname "$0")/.."
+source "$(dirname "$0")/common.sh"
+[ "$#" -eq 1 ] && [[ "$1" = --draft || "$1" = --publish ]] ||
+    fail 'Use --draft to stage or --publish to publish the verified private release.'
+mode="$1"
 repo=newuser124531/drivefish-for-mega
-[ "$(gh api repos/$repo --jq .private)" = true ] || { echo "Repository is not verified private." >&2; exit 1; }
 head="$(git rev-parse HEAD)"
-test "$(gh api repos/$repo/git/ref/heads/main --jq .object.sha)" = "$head"
-version="$(cat VERSION)"
-tag="v$version"
-dir=dist/ci-release
-python3 - "$dir" "$version" "$head" <<'PY'
-import hashlib
-import json
-import pathlib
-import sys
+tag="v$VERSION"
+directory=dist/ci-release
 
-out = pathlib.Path(sys.argv[1])
-version, head = sys.argv[2:]
-info = json.loads((out / 'build-info.json').read_text())
-rpm, = out.glob('*.rpm')
-source = out / f'drivefish-for-mega-{version}-corresponding-source.tar.gz'
-tracker = out / f'drivefish-for-mega-{version}-feature-tracker.md'
+private_repository() {
+    [ "$(gh api "repos/$repo" --jq .private)" = true ] || fail 'Repository is not verified private.'
+}
 
-def digest(path):
-    value = hashlib.sha256()
-    with path.open('rb') as file:
-        for block in iter(lambda: file.read(1024 * 1024), b''):
-            value.update(block)
-    return value.hexdigest()
+release_info() {
+    gh api --paginate "repos/$repo/releases?per_page=100" --jq         ".[] | select(.tag_name == \"$tag\") | {draft, prerelease, html_url, assets: [.assets[] | {name, state, digest}]}"
+}
 
-assert info['version'] == version and info['commit'] == head
-assert info['rpm'] == rpm.name and info['corresponding_source'] == source.name
-assert rpm.name.startswith(f'harbour-drivefish-for-mega-{version}-') and rpm.name.endswith('.aarch64.rpm')
-for path, key in ((rpm, 'sha256'), (source, 'corresponding_source_sha256')):
-    assert info[key] == digest(path)
-    assert (out / (path.name + '.sha256')).read_text() == f'{info[key]}  {path.name}\n'
-assert info['sdk_provenance_sha256'] == digest(out / 'sdk-provenance.json')
-assert info['feature_tracker_sha256'] == digest(tracker)
-assert tracker.read_bytes() == pathlib.Path('docs/FEATURE-TRACKER.md').read_bytes()
-assert f'Release version `{version}`'.encode() in tracker.read_bytes().splitlines()
-assert len(list(out.iterdir())) == 7
-PY
-if gh release view "$tag" --repo "$repo" >/dev/null 2>&1; then
-    echo "Release $tag already exists. Preserving it." >&2
-    exit 1
+private_repository
+test "$(gh api "repos/$repo/git/ref/heads/main" --jq .object.sha)" = "$head" ||
+    fail 'Push the verified build commit to private main first.'
+if [ "$mode" = --publish ]; then
+    test "$(gh api "repos/$repo/git/ref/tags/$tag" --jq .object.sha)" = "$head" ||
+        fail "Push the lightweight tag $tag for the verified build commit first."
 fi
-[ "$(gh api repos/$repo --jq .private)" = true ] || { echo "Repository is not verified private." >&2; exit 1; }
-gh release create "$tag" --repo "$repo" --target "$head" --draft --prerelease \
-    --title "DriveFish for MEGA $version" --notes-file "docs/RELEASE-$version.md" "$dir"/*
+verified="$(python3 tools/release_assets.py verify "$directory" "$VERSION" "$head")"
+release="$(release_info)"
+if [ -z "$release" ]; then
+    notes="$(mktemp "dist/drivefish-notes.XXXXXXXX")"
+    trap 'rm -f -- "$notes"' EXIT
+    git show HEAD:CHANGELOG.md | awk -v heading="## $VERSION" '
+        $0 == heading { section = 1; next }
+        section && /^## / { section = 0 }
+        section
+    ' > "$notes"
+    test -n "$(tr -d '[:space:]' < "$notes")" || fail "Add changelog notes for $tag."
+    private_repository
+    gh release create "$tag" --repo "$repo" --target "$head" --draft --prerelease         --title "DriveFish for MEGA $VERSION" --notes-file "$notes" "$directory"/*
+else
+    missing="$(python3 tools/release_assets.py missing "$verified" "$release")"
+    if [ -n "$missing" ]; then
+        test "$(gh release view "$tag" --repo "$repo" --json isDraft --jq .isDraft)" = true ||
+            fail 'Published release assets are incomplete. Review the release on GitHub.'
+        uploads=()
+        while IFS= read -r filename; do uploads+=("$directory/$filename"); done <<< "$missing"
+        private_repository
+        gh release upload "$tag" --repo "$repo" "${uploads[@]}"
+    fi
+fi
+
+release="$(release_info)"
+missing="$(python3 tools/release_assets.py missing "$verified" "$release")"
+test -z "$missing" || fail 'The release is missing verified assets.'
+if [ "$mode" = --publish ]; then
+    private_repository
+    gh release edit "$tag" --repo "$repo" --verify-tag --draft=false --prerelease=false --latest
+fi
+gh release view "$tag" --repo "$repo" --json url,isDraft,assets     --jq '.url, (if .isDraft then "Draft" else "Published" end), (.assets[].name | select(endswith(".aarch64.rpm")))'

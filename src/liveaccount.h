@@ -629,7 +629,8 @@ private:
     void receive(QProcess* process,bool exited=false);
     bool prepareProgress(quint64 bytes);
     void finishCloudPreview(bool complete,bool cancelled);
-    void pollProgress();
+    void pollProgress(bool pauseChanged = false);
+    void readProgressDisplay();
     void clearProgress();
     void manage(QByteArray command,const QString& action);
     void list(const QString& id,int offset);

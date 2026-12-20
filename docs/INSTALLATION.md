@@ -10,7 +10,7 @@ The new app registers for MEGA links and appears in the Sailfish share sheet as 
 
 ## Harpoon
 
-Add `https://github.com/newuser124531/drivefish-for-mega` as the app’s release source. Private releases need repository access. The [Harpoon project](https://github.com/JuhaniLehtimaeki/Harpoon) documents repository access and pre-release discovery.
+Add `https://github.com/newuser124531/drivefish-for-mega` as the app’s release source. For the private repository, use **Settings → Access tokens** in Harpoon. Give a fine-grained GitHub token **Contents → Read-only** access to this repository. Refresh the app entry after publishing. [Harpoon documentation](https://github.com/JuhaniLehtimaeki/Harpoon)
 
 ## Report a problem
 

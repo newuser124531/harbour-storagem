@@ -54,6 +54,7 @@ int main(int argc,char** argv){
         self.assertIn('getTransferredBytes()',worker)
         self.assertIn('getSpeed()',worker)
         self.assertEqual(worker.count('make_unique<FileTransfer>(root_,bytes)'),2)
-        self.assertIn('s.total!=transferTotal_||s.bytes<transferBytes_',controller)
+        self.assertIn('sample.total != transferTotal_ || sample.bytes < transferBytes_',controller)
+        self.assertIn('pauseChanged || transferPercent_ != previousPercent || transferDetail_ != previousDetail',controller)
         self.assertIn('progressTimer_.stop()',controller)
         self.assertIn('630000',controller)

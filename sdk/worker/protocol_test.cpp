@@ -1,5 +1,6 @@
 #include "sync_decision.h"
 #include "protocol.h"
+#include "command_pipe.h"
 #include <cassert>
 #include <iostream>
 #include <functional>
@@ -315,7 +316,25 @@ struct IO {
     bool read(char* p,size_t max){if(index==input.size()||input[index].empty()||input[index].size()>max)return false;const auto& s=input[index++];std::memcpy(p,s.data(),s.size());p[s.size()]=0;return true;}
     bool reply(const std::string& s){output+=s;return true;}
 };
+static void checkCommandPipe()
+{
+    int descriptors[2];
+    assert(::pipe(descriptors) == 0);
+    mf::live::CommandPipe commands(descriptors[0], descriptors[1]);
+    const std::string longCommand(600, 'a');
+    assert(commands.reply("ACCOUNT\n" + longCommand + "\nSESSION\n"));
+    assert(::close(descriptors[1]) == 0);
+
+    mf::session::Input<600> line;
+    assert(commands.read(line.data(), line.capacity()) && std::strcmp(line.get(), "ACCOUNT") == 0);
+    assert(commands.read(line.data(), line.capacity()) && longCommand == line.get());
+    assert(commands.read(line.data(), line.capacity()) && std::strcmp(line.get(), "SESSION") == 0);
+    assert(!commands.read(line.data(), line.capacity()));
+    assert(::close(descriptors[0]) == 0);
+}
+
 int main(){
+    checkCommandPipe();
     const std::string login="LOGIN 75736572 736563726574",mfa="MFA 313233343536";
     {
         mf::views::Window window;

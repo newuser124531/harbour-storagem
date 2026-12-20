@@ -17,19 +17,26 @@
 #include "file_requests.h"
 #include "session_list.h"
 #include "transfer_batch.h"
+#include <algorithm>
 #include <array>
+#include <optional>
+#include <string_view>
 namespace mf { namespace live {
 // A bounded line protocol. Credentials are encoded as lowercase hex so the
 // caller cannot inject commands. Passwords and MFA codes are never returned.
 // Session tokens only cross the private parent pipe on explicit request.
 constexpr size_t maxInput=10304;
-inline bool credential(const char* begin,size_t length,char* out,size_t capacity){
-    if(!length||length%2||length/2>capacity)return false;
-    for(size_t i=0;i<length/2;++i){int a=drive::digit(begin[2*i]),b=drive::digit(begin[2*i+1]);
-        if(a<0||b<0||!(a||b))return false;
-        out[i]=static_cast<char>(a*16+b);
+inline bool credential(const char* begin, size_t length, char* out, size_t capacity)
+{
+    if (!length || length % 2 || length / 2 > capacity) return false;
+    for (size_t i = 0; i < length / 2; ++i) {
+        const auto high = drive::digit(begin[2 * i]);
+        const auto low = drive::digit(begin[2 * i + 1]);
+        if (high < 0 || low < 0 || !(high || low)) return false;
+        out[i] = static_cast<char>(high * 16 + low);
     }
-    out[length/2]=0;return true;
+    out[length / 2] = '\0';
+    return true;
 }
 template<std::size_t N> bool takeAccessField(const char*& next,session::Input<N>& field,bool last)
 {
@@ -40,6 +47,61 @@ template<std::size_t N> bool takeAccessField(const char*& next,session::Input<N>
     next=last?end:end+1;
     return true;
 }
+// Account enrolment and recovery are independent of a signed-in drive.
+// An empty result leaves the command for the session dispatcher.
+template<class Backend, class IO>
+std::optional<int> handleAccountAccess(Backend& sdk, IO& io, session::Input<maxInput>& line)
+{
+    using Result = download::Result;
+    constexpr std::array<std::string_view, 4> commands{
+        "ENROL ", "RECOVERY-EMAIL ", "ENROL-CONFIRM ", "RECOVERY-KEY "
+    };
+    const std::string_view frame(line.get());
+    const auto command = std::find_if(commands.begin(), commands.end(), [frame](std::string_view prefix){
+        return frame.substr(0, prefix.size()) == prefix;
+    });
+    if (command == commands.end()) return std::nullopt;
+
+    const char* next = line.get() + command->size();
+    Result result;
+    const char* reply;
+    if (*command == "ENROL ") {
+        session::Input<254> address;
+        session::Input<1024> secret;
+        session::Input<128> first, last;
+        if (!takeAccessField(next, address, false) || !takeAccessField(next, secret, false) ||
+            !takeAccessField(next, first, false) || !takeAccessField(next, last, true) ||
+            !cloud::shareEmail(address.get()) || std::strlen(secret.get()) < 8)
+            return 4;
+        line.clear();
+        result = sdk.createNewAccount(address.get(), secret.get(), first.get(), last.get());
+        reply = "ENROL-SENT\n";
+    } else if (*command == "RECOVERY-EMAIL ") {
+        session::Input<254> address;
+        if (!takeAccessField(next, address, true) || !cloud::shareEmail(address.get())) return 4;
+        line.clear();
+        result = sdk.sendRecoveryEmail(address.get());
+        reply = "RECOVERY-SENT\n";
+    } else {
+        const bool recovery = *command == "RECOVERY-KEY ";
+        session::Input<1024> link, secret;
+        session::Input<22> key;
+        if (!takeAccessField(next, link, !recovery) || !accountAccess::link(link.get(), recovery)) return 4;
+        if (recovery && (!takeAccessField(next, key, false) || !takeAccessField(next, secret, true) ||
+                        !accountAccess::recoveryKey(key.get()) || std::strlen(secret.get()) < 8))
+            return 4;
+        line.clear();
+        result = recovery ? sdk.recoverWithKey(link.get(), key.get(), secret.get())
+                          : sdk.confirmNewAccount(link.get());
+        reply = recovery ? "RECOVERY-DONE\n" : "ENROL-CONFIRMED\n";
+    }
+
+    if (result != Result::Complete)
+        reply = result == Result::Refused ? "ACCESS-REFUSED\n" : "ACCESS-FAILED\n";
+    if (!io.reply(reply)) return 3;
+    return result == Result::Fatal ? 7 : 0;
+}
+
 // Backend is duck-typed for tests; the SDK object remains owned by the caller.
 template<class B,class IO> int serve(B& sdk,IO& io,session::SettleTime settle=std::chrono::seconds(5)){
     session::Input<1024> email;session::Input<4096> password;session::Input<64> code;
@@ -59,46 +121,16 @@ template<class B,class IO> int serve(B& sdk,IO& io,session::SettleTime settle=st
         line.clear();if(!io.read(line.data(),line.capacity()))return 3;
         const char* cmd=line.get();
         bool resuming = false;
-        if(state==New&&(!std::strncmp(cmd,"ENROL ",6)||!std::strncmp(cmd,"ENROL-CONFIRM ",14)||
-                        !std::strncmp(cmd,"RECOVERY-EMAIL ",15)||!std::strncmp(cmd,"RECOVERY-KEY ",13))){
-            using Result=download::Result;
-            Result result=Result::Refused;
-            const char* success=nullptr;
-            if(!std::strncmp(cmd,"ENROL ",6)){
-                const char* next=cmd+6;
-                session::Input<254> address;
-                session::Input<1024> secret;
-                session::Input<128> first,last;
-                if(!takeAccessField(next,address,false)||!takeAccessField(next,secret,false)||
-                   !takeAccessField(next,first,false)||!takeAccessField(next,last,true)||
-                   !cloud::shareEmail(address.get())||std::strlen(secret.get())<8)return 4;
-                line.clear();
-                result=sdk.createNewAccount(address.get(),secret.get(),first.get(),last.get());
-                success="ENROL-SENT\n";
-            }else if(!std::strncmp(cmd,"RECOVERY-EMAIL ",15)){
-                const char* next=cmd+15;
-                session::Input<254> address;
-                if(!takeAccessField(next,address,true)||!cloud::shareEmail(address.get()))return 4;
-                line.clear();result=sdk.sendRecoveryEmail(address.get());success="RECOVERY-SENT\n";
-            }else{
-                const bool recovery=cmd[0]=='R';
-                const char* next=cmd+(recovery?13:14);
-                session::Input<1024> link;
-                session::Input<22> key;
-                session::Input<1024> secret;
-                if(!takeAccessField(next,link,!recovery)||!accountAccess::link(link.get(),recovery))return 4;
-                if(recovery&&(!takeAccessField(next,key,false)||!takeAccessField(next,secret,true)||
-                   !accountAccess::recoveryKey(key.get())||std::strlen(secret.get())<8))return 4;
-                line.clear();
-                result=recovery?sdk.recoverWithKey(link.get(),key.get(),secret.get()):sdk.confirmNewAccount(link.get());
-                success=recovery?"RECOVERY-DONE\n":"ENROL-CONFIRMED\n";
+        if (state == New) {
+            const auto access = handleAccountAccess(sdk, io, line);
+            if (access) {
+                if (*access != 0) return *access;
+                continue;
             }
-            if(!io.reply(result==Result::Complete?success:result==Result::Refused?"ACCESS-REFUSED\n":"ACCESS-FAILED\n"))return 3;
-            if(result==Result::Fatal)return 7;
-            continue;
-        }else if(state==New&&!std::strncmp(cmd,"LOGIN ",6)){
-            const char* a=cmd+6;const char* sep=std::strchr(a,' ');
-            if(!sep||!credential(a,size_t(sep-a),email.data(),email.capacity())||!credential(sep+1,std::strlen(sep+1),password.data(),password.capacity()))return 4;
+        }
+        if (state == New && !std::strncmp(cmd, "LOGIN ", 6)) {
+            const char* next = cmd + 6;
+            if (!takeAccessField(next, email, false) || !takeAccessField(next, password, true)) return 4;
             line.clear();auto r=sdk.perform(Operation::Login,email.get(),password.get());
             if(r.completed&&r.code==mfaRequired&&!sdk.loggedIn()){state=Mfa;if(!io.reply("MFA\n"))return 3;continue;}
             email.clear();password.clear();

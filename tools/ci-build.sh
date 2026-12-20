@@ -31,6 +31,10 @@ if "$local_build"; then
 fi
 transport="$root/third_party/patches/mega-sdk-v10.22.0-strict-transport.patch"
 version="$(cat VERSION)"
+grep -Fxq "Release version \`$version\`" docs/FEATURE-TRACKER.md || {
+    echo 'Update the feature tracker for this version before building.' >&2
+    exit 1
+}
 work="$(mktemp -d "$root/dist-ci.XXXXXXXX")"
 container=
 cleanup() {
@@ -207,31 +211,6 @@ cp "$stage/sdk-artifacts/sdk-provenance.json" "$release/"
 release_source="drivefish-for-mega-$version-corresponding-source"
 bash tools/package-release-source.sh "$sdk" "$archive" "$stage/sdk-artifacts/sdk-provenance.json" "$work/$release_source"
 tar -czf "$release/$release_source.tar.gz" -C "$work" "$release_source"
-python3 - "$release" "$version" "$(git rev-parse HEAD)" "$drivefish_fuse" "$stage/docs/FEATURE-TRACKER.md" "$release_source.tar.gz" <<'PY'
-import hashlib,json,pathlib,sys
-out=pathlib.Path(sys.argv[1])
-version,commit,fuse,tracker_source,release_source=sys.argv[2:]
-rpm,=out.glob('*.rpm')
-def digest(path):
-    result=hashlib.sha256()
-    with path.open('rb') as file:
-        for chunk in iter(lambda: file.read(1024*1024),b''):
-            result.update(chunk)
-    return result.hexdigest()
-rpm_digest,source_digest=digest(rpm),digest(out/release_source)
-for name,checksum in ((rpm.name,rpm_digest),(release_source,source_digest)):
-    (out/(name+'.sha256')).write_text(checksum+'  '+name+'\n')
-info=dict(version=version,commit=commit,target='SailfishOS-5.2.0.15-aarch64',rpm=rpm.name,
-          sha256=rpm_digest,sdk_provenance_sha256=digest(out/'sdk-provenance.json'),
-          corresponding_source=release_source,corresponding_source_sha256=source_digest,
-          fuse=fuse=='yes',kind='native-release-candidate')
-tracker_data=pathlib.Path(tracker_source).read_bytes()
-if f'Release version `{version}`'.encode() in tracker_data.splitlines():
-    tracker=out/f'drivefish-for-mega-{version}-feature-tracker.md'
-    tracker.write_bytes(tracker_data)
-    info['feature_tracker_sha256']=digest(tracker)
-else:
-    print(f'Review the feature tracker for {version} before publishing.')
-(out/'build-info.json').write_text(json.dumps(info,indent=2)+'\n')
-PY
+python3 tools/release_assets.py record "$release" "$version" "$(git rev-parse HEAD)" \
+    "$drivefish_fuse" "$stage/docs/FEATURE-TRACKER.md" "$release_source.tar.gz"
 echo 'Native RPM and release evidence verified.'

@@ -126,7 +126,7 @@ class PublishGuardTests(unittest.TestCase):
         self.root = pathlib.Path(self.temp.name)
         tools = self.root / 'tools'
         tools.mkdir()
-        for name in ('ci-publish.sh', 'publish-private.sh'):
+        for name in ('ci-publish.sh', 'publish-private.sh', 'common.sh', 'release_assets.py', 'build_inputs.py'):
             shutil.copy(ROOT / 'tools' / name, tools / name)
         self.version = '0.38.0'
         (self.root / 'VERSION').write_text(self.version + '\n')
@@ -134,7 +134,7 @@ class PublishGuardTests(unittest.TestCase):
         docs.mkdir()
         tracker = docs / 'FEATURE-TRACKER.md'
         tracker.write_text(f'Release version `{self.version}`\n')
-        (docs / f'RELEASE-{self.version}.md').write_text('Release notes\n')
+        (self.root / 'CHANGELOG.md').write_text(f'# Changelog\n\n## {self.version}\n\n- Release notes\n')
         subprocess.run(['git', 'init', '-q', '-b', 'main'], cwd=self.root, check=True)
         subprocess.run(['git', 'add', '.'], cwd=self.root, check=True)
         subprocess.run(['git', '-c', 'user.name=Test', '-c', 'user.email=test@example.invalid',
@@ -147,32 +147,66 @@ class PublishGuardTests(unittest.TestCase):
         rpm.write_bytes(b'fixture rpm')
         self.codecs = output / f'drivefish-for-mega-{self.version}-corresponding-source.tar.gz'
         self.codecs.write_bytes(b'fixture codec source')
-        provenance = output / 'sdk-provenance.json'
-        provenance.write_text('{}')
-        shutil.copy(tracker, output / f'drivefish-for-mega-{self.version}-feature-tracker.md')
-        for file in (rpm, self.codecs):
-            (output / (file.name + '.sha256')).write_text(f'{digest(file)}  {file.name}\n')
-        info = dict(version=self.version, commit=head, rpm=rpm.name, sha256=digest(rpm),
-                    corresponding_source=self.codecs.name, corresponding_source_sha256=digest(self.codecs),
-                    sdk_provenance_sha256=digest(provenance), feature_tracker_sha256=digest(tracker))
-        (output / 'build-info.json').write_text(json.dumps(info))
+        (output / 'sdk-provenance.json').write_text('{}')
+        subprocess.run(['python3', 'tools/release_assets.py', 'record', str(output), self.version,
+                        head, 'no', str(tracker), self.codecs.name], cwd=self.root, check=True)
 
         bin_dir = self.root / 'bin'
         bin_dir.mkdir()
         gh = bin_dir / 'gh'
-        gh.write_text("""#!/bin/sh
-case "$*" in
-  "api repos/newuser124531/drivefish-for-mega --jq .private") echo "$MOCK_PRIVATE";;
-  "api repos/newuser124531/drivefish-for-mega/git/ref/heads/main --jq .object.sha") echo "$MOCK_HEAD";;
-  "release view "*) exit 1;;
-  "release create "*) printf '%s\\n' "$*" >> "$MOCK_LOG";;
-  *) exit 71;;
-esac
+        gh.write_text("""#!/usr/bin/env python3
+import hashlib
+import json
+import os
+from pathlib import Path
+import sys
+
+args = sys.argv[1:]
+path = Path(os.environ['MOCK_RELEASE'])
+release = json.loads(path.read_text()) if path.exists() else None
+log = Path(os.environ['MOCK_LOG'])
+if args[0] == 'api':
+    if '--paginate' in args:
+        if release:
+            print(json.dumps(release))
+    elif args[1].endswith('/git/ref/heads/main'):
+        print(os.environ['MOCK_HEAD'])
+    elif '/git/ref/tags/' in args[1]:
+        print(os.environ.get('MOCK_TAG', os.environ['MOCK_HEAD']))
+    else:
+        print(os.environ['MOCK_PRIVATE'])
+elif args[:2] == ['release', 'view']:
+    if not release:
+        sys.exit(1)
+    print(str(release['draft']).lower())
+elif args[:2] in (['release', 'create'], ['release', 'upload']):
+    with log.open('a') as output:
+        print(' '.join(args), file=output)
+    if args[1] == 'create':
+        notes = Path(args[args.index('--notes-file') + 1]).read_text()
+        assert '- Release notes' in notes
+        release = {'draft': True, 'assets': []}
+    for name in args:
+        if name.startswith('dist/ci-release/'):
+            asset = Path(name)
+            assert asset.name not in [row['name'] for row in release['assets']]
+            checksum = hashlib.sha256(asset.read_bytes()).hexdigest()
+            release['assets'].append({'name': asset.name, 'state': 'uploaded', 'digest': 'sha256:' + checksum})
+    path.write_text(json.dumps(release))
+elif args[:2] == ['release', 'edit']:
+    with log.open('a') as output:
+        print(' '.join(args), file=output)
+    release['draft'] = False
+    path.write_text(json.dumps(release))
+else:
+    sys.exit(71)
 """)
         gh.chmod(0o755)
         self.log = self.root / 'mock.log'
+        self.release = self.root / 'release.json'
         self.env = dict(os.environ, PATH=str(bin_dir) + os.pathsep + os.environ['PATH'],
-                        MOCK_PRIVATE='true', MOCK_HEAD=head, MOCK_LOG=str(self.log))
+                        MOCK_PRIVATE='true', MOCK_HEAD=head, MOCK_LOG=str(self.log),
+                        MOCK_RELEASE=str(self.release))
 
     def stage(self, *args):
         return subprocess.run(['bash', 'tools/publish-private.sh', *args], cwd=self.root,
@@ -202,6 +236,34 @@ esac
     def test_tampered_source_prevents_staging(self):
         self.codecs.write_bytes(b'changed')
         self.assertNotEqual(self.stage('--draft').returncode, 0)
+        self.assertFalse(self.log.exists())
+
+    def test_publish_resumes_verified_draft(self):
+        asset = dict(name=self.codecs.name, state='uploaded', digest='sha256:' + digest(self.codecs))
+        self.release.write_text(json.dumps(dict(draft=True, assets=[asset])))
+        result = self.stage('--publish')
+        self.assertEqual(result.returncode, 0, result.stderr)
+        release = json.loads(self.release.read_text())
+        self.assertFalse(release['draft'])
+        self.assertEqual(len(release['assets']), 7)
+        log = self.log.read_text()
+        self.assertNotIn('release create', log)
+        self.assertIn('release upload', log)
+        self.assertIn('release edit', log)
+
+    def test_publish_preserves_conflicting_draft(self):
+        asset = dict(name=self.codecs.name, state='uploaded', digest='sha256:' + '0' * 64)
+        self.release.write_text(json.dumps(dict(draft=True, assets=[asset])))
+        result = self.stage('--publish')
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn('different or incomplete asset', result.stderr)
+        self.assertFalse(self.log.exists())
+
+    def test_publish_requires_matching_tag(self):
+        self.env['MOCK_TAG'] = '0' * 40
+        result = self.stage('--publish')
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn('lightweight tag', result.stderr)
         self.assertFalse(self.log.exists())
 
 

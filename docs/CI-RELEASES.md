@@ -1,7 +1,11 @@
-# Native builds and release artefacts
+# Publishing a private release
 
-The [Native Sailfish RPM workflow](../.github/workflows/native-rpm.yml) runs on an ARM64 runner when dispatched manually. It verifies the pinned builder, SDK and archive inputs, checks the RPM and uploads the assets. Follow the [build guide](BUILDING.md) to use the existing Mac builder.
+Build on the Mac using the pinned ARM64 image. The manually dispatched GitHub Actions workflow can also produce the same set of release artefacts. [Build guide](BUILDING.md) · [Native Sailfish RPM workflow](../.github/workflows/native-rpm.yml)
 
-Retain the RPM and its checksum, `build-info.json`, `sdk-provenance.json`, the versioned feature tracker, and the corresponding source archive and checksum. The GPL source, patched SDK and original dependency source archives travel alongside the RPM. Check the [release checklist](RELEASE-CHECKLIST.md) before promoting a build. The workflow uploads build artefacts without publishing a GitHub release.
+1. Keep the seven files from `dist/ci-release` with the checkout that built them. Include a heading for the version in the changelog and update the feature tracker.
+2. Push the built commit to private `main`. For a published release, push the lightweight `v<version>` tag at that same commit.
+3. From the build checkout, run `bash tools/ci-publish.sh --draft` to stage for review or `bash tools/ci-publish.sh --publish` to publish a regular release for Harpoon.
 
-The entire set is required for private draft staging. The build does not tag the source or publish a release. Retain the source archive wherever you offer the corresponding RPM.
+The publisher checks the local manifest and both checksum files. It uses the version's changelog entry for release notes and compares uploaded assets with the build checksums before publishing. If an upload is interrupted, rerun the publisher from the original checkout. It uploads missing assets to the draft and stops if an existing asset differs.
+
+If GitHub reports a different asset, locate the original build or inspect the draft before publishing. Keep the matching corresponding source available alongside every RPM. [Installation with Harpoon](INSTALLATION.md) · [Dependency and licence information](DEPENDENCIES.md)

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.38.4
+
+- Read worker commands in blocks and update the transfer display when its values change.
+- Publish private releases from verified local artefacts, with changelog notes and recovery for interrupted draft uploads.
+- Document the app, worker and sync boundaries and the Mac-to-Harpoon release workflow.
+
 ## 0.38.3
 
 - Refresh the Sailfish launcher icon with a warmer blue background, a white cloud-fish, a larger eye and a larger M in the MEGA badge.
