@@ -1,0 +1,30 @@
+{
+  "kind": "hardened-public-only-account-preview-v1",
+  "sdk_commit": "76771e3b2603bbe0d1b61d0e70861e345ae96af5",
+  "builder_image_id": "sha256:3238a8434d0c678a3865ea38f2e55c78cca1d86e8deb9a07c0603cb314787008",
+  "probe_directory": ".sdk-build/auth-v003.s6MiTE6M",
+  "probe_sha256": "5fab66e13d996980117cdd18c97c1355691c2badbc32fe22e34d4d54e3df6cdc",
+  "transport_patch_sha256": "82f946669e8abcfc2ed7fe612ec1f70b27ffeab0add33ca2ddf10b432ceea90e",
+  "source_sha256": {
+    "CMakeLists.txt": "5db1ba180c8ce329f2d9541c214981cf7649fb4ca64261c116a8c18a9f345dbf",
+    "session.h": "38930a00716df972e34b3e7986bcbe3276d355ff4b128ecdd9e1f15fc08c2e57",
+    "mega_backend.h": "e4178514063bbee148550766559867157400d57d3b42fb4c94a716267fd7be30",
+    "mega_backend.cpp": "beec1a8469b41e9bc87fa361b0cd73d69456600da22ec1162af0261a0b263c29",
+    "qualify.cpp": "3058559ef8ace677888dde4a0a8606ef7e8fa27f149a1af26c3bbf326a3b3f22",
+    "self_test.h": "9822755fa5f657e9b8cb3b6f83b3f01e8f3ce7e14d899a5e79f37e0cbfa43cf0",
+    "self_test.cpp": "cfe3e2b8fc4e4cd261ed67795792935128dc913f826820e6819a7679c7bb6bf9",
+    "test_main.cpp": "e610335090bdf243691a37a5f2a561d1be2fef1508138bda73f1b0b00a8d3c26"
+  },
+  "evidence_sha256": {
+    "source-sha256.txt": "08b6cabd7f718c2bd81c60524696a38ba484558742b76210b10a71e4f6cf5cbc",
+    "worker-sha256.txt": "274512dce5a2431e6d659b80d8a76c3ecf2321aa1d4d545cee232a088c6931b3",
+    "runtime-dependencies.txt": "879df2c17857bf5f4f833f14f77b075f71c4f99a6d9bda9e2cc23e507370aaae",
+    "elf-hardening.txt": "bbfc4c6e8b6ad8f803c6c0b2fccdb011716f70e3a6156e0cd72a5bd8ad152414",
+    "elf-versions.txt": "0711772f7307711572595349de7d624c992972e5543153d6318d4c76e1790c0a",
+    "version-caps.txt": "df1810f97f0cb9afe6a45fc60c3178c2e66953cffdad6d7f59d26c3a360ad232",
+    "sdk-commit.txt": "fd1e2c39e091bf8d790923c0e899a26d5d0900d3102fe8e5657fb17226dc32c7",
+    "transport-patch-sha256.txt": "931d402fa468b220943e5c23532eb67704155395e86084f87c9a1b144745c522",
+    "builder-image-id.txt": "8f70e7f86257a24c6be8e8c7df89a54b10dd7e9f3971770dd9ee2c159323958b"
+  },
+  "qualification": "Developer-reported device SSH qualification 2026-12-12; no authenticated account use; independent provenance unresolved."
+}

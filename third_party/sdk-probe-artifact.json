@@ -1,0 +1,36 @@
+{
+  "sdk_url": "https://github.com/meganz/sdk.git",
+  "sdk_tag": "v10.22.0",
+  "sdk_commit": "76771e3b2603bbe0d1b61d0e70861e345ae96af5",
+  "builder_image_id": "sha256:3238a8434d0c678a3865ea38f2e55c78cca1d86e8deb9a07c0603cb314787008",
+  "probe_directory": ".sdk-build/worker-v0021.O1S8aJqz",
+  "retained_container": "megafish-sdk-probe-verified-probe.KX1VS2",
+  "probe_sha256": "3aabd9db5fa2fe4f9add12562654656c8472d255361f2d432384906407a662ee",
+  "archives": {
+    "cryptopp890.zip": "4cc0ccc324625b80b695fcd3dee63a66f1a460d3e51b71640cdbfc4cd1a3779c",
+    "libsodium-1.0.22.tar.gz": "adbdd8f16149e81ac6078a03aca6fc03b592b89ef7b5ed83841c086191be3349",
+    "libuv-v1.53.0.tar.gz": "cb0d6dd2128d5a95bd242c6cc982a24fe608fa93da57b6b4ec763b0018c53e64"
+  },
+  "qualification": "Locally built in retained offline Sailfish builder; handle conversion and SDK construction/destruction tested there. Public SDK request and device lock observer pending. No independent signature or reproducibility approval.",
+  "probe_kind": "native-init-public-request-v1",
+  "previous_probe_sha256": "e99bc4d7371b156d9514b713b34d60f37a97c050af8c68129045f6e44a8aef6a",
+  "worker_source_sha256": "4fcd15efdde229757a029aef8a6845ff8f4afb1ff3a6337e327e23bd636b32e5",
+  "worker_target_sha256": "89bbacf5f8f1388bba9a6683d1c4400646d08e06d44318481dbabf8515301e32",
+  "elf_versions_sha256": "ab9b0c7b57d3995317cc933eea12a0e01b4afa8ad5183eaf1f0baab2193a83f0",
+  "runtime_sonames": [
+    "libc.so.6",
+    "libcrypto.so.3",
+    "libcurl.so.4",
+    "libgcc_s.so.1",
+    "libicudata.so.73",
+    "libicui18n.so.73",
+    "libicuuc.so.73",
+    "libm.so.6",
+    "libnghttp2.so.14",
+    "libpsl.so.5",
+    "libsqlite3.so.0",
+    "libssl.so.3",
+    "libstdc++.so.6",
+    "libz.so.1"
+  ]
+}

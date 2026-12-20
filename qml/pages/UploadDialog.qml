@@ -1,0 +1,217 @@
+import QtQuick 2.0
+import Sailfish.Silica 1.0
+import "../components"
+import "../layout.js" as Layout
+
+Dialog {
+    id: dialog
+    property string targetFolder: ""
+    property string targetName: ""
+    property var directories: []
+    property var selected: []
+    property var files: []
+    property bool initialized: false
+    property int locationIndex: 0
+    property bool sharedDestination: false
+    property bool restoringDestination: false
+    property var systemPicker: null
+    readonly property bool destinationReady: liveAccount.sharedFileCount === 0 &&
+        (sharedDestination ? liveAccount.canWriteShared && liveAccount.viewTerm === targetFolder :
+         liveAccount.canMutate && liveAccount.folderId === targetFolder)
+
+    canAccept: destinationReady && selected.length > 0
+    onAccepted: liveAccount.uploadDeviceFiles(selected.map(function(item) { return item.path }), targetFolder)
+
+    function pickSystemFile() {
+        if (systemPicker === null)
+            systemPicker = Qt.createComponent(Qt.resolvedUrl("../components/SystemFilePicker.qml"))
+        if (systemPicker.status !== Component.Ready) return
+        pageStack.push(systemPicker, {pickedFileCallback: function(path) {
+            if (!dialog.destinationReady) return
+            var item = liveAccount.pickedDeviceFile(path)
+            if (item.path && !dialog.selected.some(function(current) { return current.name === item.name }))
+                dialog.choose(item)
+        }})
+    }
+
+    function refresh() {
+        if (!initialized) return
+        var path = directories.length ? directories[directories.length - 1].path : ""
+        files = liveAccount.deviceUploadItems(locationIndex, path)
+        picker.positionViewAtBeginning()
+    }
+
+    function choose(item) {
+        if (item.directory) {
+            directories = directories.concat([item])
+            return
+        }
+        var next = selected.slice(0)
+        var at = -1
+        for (var i = 0; i < next.length; i++) {
+            if (next[i].path === item.path) at = i
+            else if (next[i].name === item.name) return
+        }
+        if (at >= 0) next.splice(at, 1)
+        else if (next.length < (sharedDestination ? 1 : 8)) next.push(item)
+        selected = next
+    }
+
+    onDirectoriesChanged: refresh()
+    onStatusChanged: {
+        if (status === PageStatus.Active && restoringDestination) restoreDestination()
+    }
+
+    function restoreDestination() {
+        if (status !== PageStatus.Active || !restoringDestination || liveAccount.busy) return
+        restoringDestination = false
+        if (!sharedDestination && targetFolder !== "" && liveAccount.active && !destinationReady)
+            liveAccount.revisitFolder(targetFolder)
+    }
+    Component.onCompleted: {
+        sharedDestination = liveAccount.viewMode === "SHARED"
+        targetFolder = sharedDestination ? liveAccount.viewTerm : liveAccount.folderId
+        targetName = liveAccount.driveTitle
+        initialized = true
+        refresh()
+        systemPicker = Qt.createComponent(Qt.resolvedUrl("../components/SystemFilePicker.qml"))
+    }
+    Connections {
+        target: liveAccount
+        onChanged: dialog.restoreDestination()
+        onClearInput: if (!liveAccount.active) {
+            dialog.targetFolder = ""
+            dialog.targetName = ""
+            dialog.directories = []
+            dialog.selected = []
+            dialog.files = []
+        }
+    }
+
+    SilicaListView {
+        id: picker
+        anchors { fill: parent; topMargin: app.topSafeInset; bottomMargin: app.bottomSafeInset }
+        clip: true
+        model: dialog.files
+        PullDownMenu {
+            MenuItem {
+                text: qsTr("Upload a folder")
+                visible: !dialog.sharedDestination
+                enabled: dialog.destinationReady
+                onClicked: pageStack.replace(Qt.resolvedUrl("FolderTransferDialog.qml"), {
+                    upload: true, folderId: dialog.targetFolder, folderName: dialog.targetName
+                })
+            }
+            MenuItem {
+                text: qsTr("Import MEGA link")
+                visible: !dialog.sharedDestination
+                enabled: dialog.destinationReady
+                onClicked: pageStack.replace(Qt.resolvedUrl("CloudActionDialog.qml"),
+                                             {importing: true, targetName: dialog.targetName})
+            }
+            MenuItem {
+                text: qsTr("Add selection to transfer queue")
+                visible: liveAccount.offlineReady && !dialog.sharedDestination
+                enabled: dialog.canAccept && !liveAccount.queueRunning
+                onClicked: {
+                    if (liveAccount.queueDeviceUploads(dialog.selected.map(function(item) { return item.path }),
+                                                       dialog.targetFolder))
+                        app.showTransfers()
+                }
+            }
+            MenuItem { text: qsTr("Refresh"); onClicked: dialog.refresh() }
+        }
+        header: Column {
+            width: picker.width
+            spacing: Theme.paddingSmall
+            DialogHeader {
+                title: dialog.sharedDestination ? qsTr("Upload to shared folder") : qsTr("Upload")
+                acceptText: dialog.selected.length ? qsTr("Upload %1").arg(dialog.selected.length) : qsTr("Upload")
+            }
+            HubRow {
+                kind: "folder"
+                title: qsTr("Destination")
+                detail: dialog.targetName
+                enabled: !dialog.sharedDestination && liveAccount.active && !liveAccount.busy
+                arrow: !dialog.sharedDestination
+                onClicked: {
+                    dialog.restoringDestination = true
+                    pageStack.push(Qt.resolvedUrl("CloudBrowserPage.qml"), {
+                        destinationMode: "upload", uploadDialog: dialog
+                    })
+                }
+            }
+            ComboBox {
+                id: location
+                width: parent.width
+                label: qsTr("Location")
+                currentIndex: dialog.locationIndex
+                onCurrentIndexChanged: if (currentIndex >= 0 && currentIndex !== dialog.locationIndex) {
+                    dialog.locationIndex = currentIndex
+                    dialog.directories = []
+                }
+                menu: ContextMenu {
+                    MenuItem { text: qsTr("Downloads") }
+                    MenuItem { text: qsTr("Documents") }
+                    MenuItem { text: qsTr("Pictures") }
+                    MenuItem { text: qsTr("Videos") }
+                    MenuItem { text: qsTr("Music") }
+                    MenuItem { text: qsTr("Removable storage"); enabled: liveAccount.deviceFolderRoot(5) !== "" }
+                }
+            }
+            HubRow {
+                kind: "document"
+                title: qsTr("Choose a file in Sailfish")
+                visible: dialog.systemPicker !== null && dialog.systemPicker.status === Component.Ready
+                enabled: dialog.destinationReady && dialog.selected.length < (dialog.sharedDestination ? 1 : 8)
+                onClicked: dialog.pickSystemFile()
+            }
+            Label {
+                x: Theme.horizontalPageMargin
+                width: parent.width - 2*x
+                color: app.muted
+                font.pixelSize: app.fileMetaSize
+                text: liveAccount.status
+                visible: text !== ""
+                textFormat: Text.PlainText
+                wrapMode: Text.Wrap
+            }
+            HubRow {
+                kind: "back"; title: qsTr("Up one folder")
+                visible: dialog.directories.length > 0
+                onClicked: dialog.directories = dialog.directories.slice(0, -1)
+            }
+            SectionHeader {
+                visible: picker.count > 0
+                text: dialog.directories.length ? dialog.directories[dialog.directories.length - 1].name : qsTr("Files and folders")
+            }
+            Label {
+                x: Theme.horizontalPageMargin
+                width: parent.width - 2*x
+                text: picker.count === 0 ? qsTr("No eligible files here.") :
+                      qsTr("Select up to eight files with distinct names, up to 8 GiB each.")
+                color: app.muted
+                font.pixelSize: app.fileMetaSize
+                wrapMode: Text.Wrap
+            }
+            HubRow {
+                kind: "close"; title: qsTr("Clear %1 selected").arg(dialog.selected.length)
+                visible: dialog.selected.length > 0
+                onClicked: dialog.selected = []
+            }
+        }
+        delegate: HubRow {
+            width: picker.width
+            readonly property bool chosen: dialog.selected.some(function(item) { return item.path === modelData.path })
+            readonly property bool nameTaken: dialog.selected.some(function(item) { return item.name === modelData.name })
+            kind: chosen ? "check" : Layout.fileKind(modelData)
+            tint: chosen || modelData.directory ? app.accent : app.muted
+            title: modelData.name
+            detail: chosen ? qsTr("Selected") : modelData.size
+            arrow: modelData.directory
+            enabled: dialog.destinationReady && (modelData.directory || chosen || (!nameTaken && dialog.selected.length < 8))
+            onClicked: dialog.choose(modelData)
+        }
+        VerticalScrollDecorator {}
+    }
+}

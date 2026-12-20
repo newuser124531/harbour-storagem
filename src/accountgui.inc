@@ -1,0 +1,445 @@
+// Account information and explicitly remembered sessions; included by liveaccount.cpp.
+namespace {
+QString readableSharedPath(const QString& value);
+QString storageSize(quint64 bytes){
+    const char* units[]={"B","KiB","MiB","GiB","TiB","PiB","EiB"};double amount=double(bytes);int unit=0;
+    while(amount>=1024&&unit<6){amount/=1024;++unit;}
+    return QStringLiteral("%1 %2").arg(QLocale().toString(amount,'f',unit?1:0),QString::fromLatin1(units[unit]));
+}
+QString planName(quint64 plan){
+    switch(plan){case 0:return QObject::tr("Free");case 1:return QObject::tr("Pro I");case 2:return QObject::tr("Pro II");case 3:return QObject::tr("Pro III");case 4:return QObject::tr("Lite");case 11:return QObject::tr("Starter");case 12:return QObject::tr("Basic");case 13:return QObject::tr("Essential");case 100:return QObject::tr("Business");case 101:return QObject::tr("Pro Flexi");default:return QObject::tr("Plan %1").arg(plan);}
+}
+}
+void LiveAccount::requestAccount(bool initial){
+    if((!active()&&!unattendedAuthorized_)||busy())return;
+    accountInitial_=initial;QByteArray command("ACCOUNT\n");send(command,AccountReply,35000);
+}
+void LiveAccount::refreshAccount(){requestAccount(false);}
+void LiveAccount::fetchAccountSessions()
+{
+    if(!active()||busy()||screenOff_||touchLocked_)return;
+    accountSessions_.clear();
+    cloudAction_=QStringLiteral("SESSIONS");
+    status_=tr("Loading MEGA sessions…");
+    QByteArray frame("SESSIONS\n");
+    send(frame,CloudReply,30000);
+}
+
+void LiveAccount::revokeAccountSession(const QString& session)
+{
+    if(!active()||busy()||screenOff_||touchLocked_||!mf::drive::id(session.toStdString()))return;
+    for(const auto& item:accountSessions_){
+        const auto row=item.toMap();
+        if(row.value("id").toString()!=session||row.value("current").toBool())continue;
+        cloudAction_=QStringLiteral("KILL-SESSION");
+        status_=tr("Signing out the selected MEGA session…");
+        QByteArray frame="KILL-SESSION "+session.toLatin1()+'\n';
+        send(frame,CloudReply,60000);
+        return;
+    }
+}
+
+void LiveAccount::remember(){
+    if(!canRemember())return;
+    silentRestoreAttempted_=true;
+    storageStatus_.clear();
+    QByteArray command("SESSION\n");send(command,SessionReply,35000);
+}
+void LiveAccount::selectAccount(const QString& profile)
+{
+    if(!foreground()||screenOff_||touchLocked_||busy()||!remembered_.canSelect(profile))return;
+    if(sessionActive()&&usingSavedSession_&&profile==remembered_.profile())return;
+    if(!sessionActive()){
+        if(!idle())stop(tr("Changing MEGA account."),false,true);
+        finishAccountSwitch(profile);
+        return;
+    }
+    switchingAccount_=true;
+    nextAccount_=profile;
+    silentRestoreAttempted_=true;
+    revokingForSwitch_=!usingSavedSession_;
+    QByteArray frame=revokingForSwitch_?"REVOKE\n":"SUSPEND\n";
+    status_=tr("Switching MEGA account…");
+    send(frame,SwitchReply,35000);
+}
+
+void LiveAccount::finishAccountSwitch(const QString& profile)
+{
+    savedDownloadRetry_.clear();
+    queueReconnectAccount_.clear();
+    folderCopyReconnectAttempted_=queueReconnectAttempted_=false;
+    offline_.lock();
+    storageStatus_.clear();
+    if(!foreground()||screenOff_||touchLocked_||!remembered_.select(profile))return;
+    silentRestoreAttempted_=false;
+    status_.clear();
+    emit accountSelectionChanged();
+    if(!profile.isEmpty())restoreSaved(true);
+    else emit changed();
+}
+
+void LiveAccount::renameSavedAccount(const QString& profile,const QString& label)
+{
+    if(!foreground()||screenOff_||touchLocked_||busy())return;
+    if(!remembered_.setLabel(profile,label))append(tr("Could not save this account label."));
+}
+
+void LiveAccount::setUnattendedSync(bool enabled)
+{
+    if(!foreground()||screenOff_||touchLocked_||busy())return;
+    if(enabled&&(!active()||!usingSavedSession_||!offlineReady()||offline_.syncRules().isEmpty())){
+        append(tr("Open a saved account with a sync pair before enabling unattended sync."));
+        return;
+    }
+    if(!remembered_.setBackgroundEnabled(enabled))append(tr("Could not update unattended sync for this account."));
+    else if(enabled&&!prefs_.automaticSync())prefs_.setAutomaticSync(true);
+}
+
+void LiveAccount::restoreSaved(){restoreSaved(true);}
+void LiveAccount::restoreSilently(){restoreSaved(false);}
+void LiveAccount::cancelSavedUnlock()
+{
+    if (!unlockingSavedSignIn()) return;
+    silentRestoreAttempted_ = true;
+    if (restoringSaved_) {
+        remembered_.invalidate();
+        offline_.lock();
+        stop(tr("Reconnect cancelled. You can retry or sign in with your password."), false, true);
+    } else {
+        remembered_.invalidate();
+    }
+}
+void LiveAccount::restoreSaved(bool interactive){
+    if(backgroundSyncMode()||!foreground()||screenOff_||touchLocked_)return;
+    if(!remembered_.reacquire()){
+        if(remembered_.waitingForJournal())journalRetry_.start(1000);
+        return;
+    }
+    if (!canRestoreSaved() || (!interactive && silentRestoreAttempted_)) return;
+    silentRestoreAttempted_=true;
+    storageStatus_.clear();
+    if (protectSavedMemory()) remembered_.restore(interactive);
+}
+
+bool LiveAccount::protectSavedMemory()
+{
+    rlimit core{0,0};
+    if(setrlimit(RLIMIT_CORE,&core)||prctl(PR_SET_DUMPABLE,0,0,0,0)){
+        storageStatus_=tr("Cannot protect memory before unlocking saved sign-in.");
+        append(storageStatus_);
+        return false;
+    }
+    return true;
+}
+
+bool LiveAccount::canUnlockOfflineStorage() const
+{
+    if (!foreground() || screenOff_ || touchLocked_ || storageBusy() || demoBusy()) return false;
+    if (offline_.ready()) return sessionActive() && accountIdentity_.isEmpty() && !busy();
+    return remembered_.canUnlockVault();
+}
+
+QString LiveAccount::offlineStorageMessage() const
+{
+    if (offlineMoveTimer_.isActive()) return tr("Moving encrypted offline storage…");
+    if (offline_.missingStorage()) return tr("Reinsert the SD card to open the offline vault.");
+    if (offlineReady()) return tr("Encrypted copies are stored on this device.");
+    if (remembered_.busy() && !remembered_.message().isEmpty()) return remembered_.message();
+    if (!secureStorageAvailable()) {
+        const auto message = storageMessage();
+        return message.isEmpty() ? tr("Sailfish secure storage is unavailable.") : message;
+    }
+    if (!hasSavedSession()) return tr("Set up Remember sign-in to use encrypted offline copies.");
+    if (offline_.ready() && sessionActive()) {
+        if (!accountIdentity_.isEmpty()) return tr("Encrypted copies belong to a different MEGA account.");
+        if (expected_ == AccountReply) return tr("Checking which MEGA account is signed in…");
+        return tr("The vault is open. Verify the signed-in MEGA account to access its copies.");
+    }
+    if (demoBusy()) return tr("Wait for the secure storage diagnostic to finish.");
+    const auto message = storageStatus_.isEmpty() ? remembered_.message() : storageStatus_;
+    return message.isEmpty() ? tr("Unlock the saved vault with Sailfish device authentication.") : message;
+}
+
+void LiveAccount::unlockOfflineStorage()
+{
+    if (!canUnlockOfflineStorage()) return;
+    if (offline_.ready()) {
+        requestAccount(false);
+        return;
+    }
+    silentRestoreAttempted_ = true;
+    storageStatus_.clear();
+    if (protectSavedMemory()) {
+        storageDiagnostic(QStringLiteral("MEGAFISH_OFFLINE_UNLOCK_REQUEST"));
+        remembered_.restore(true,true);
+    }
+}
+
+void LiveAccount::storageDiagnostic(const QString& marker)
+{
+    if (!backgroundSyncMode()) {
+        qWarning("MegaFish %s",qPrintable(marker));
+        const auto timestamp = QDateTime::currentDateTimeUtc().toString(Qt::ISODate);
+        storageLog_.append(timestamp + QLatin1Char(' ') + marker);
+        if (storageLog_.size() > 30) storageLog_.removeFirst();
+    }
+    append(marker,false);
+}
+
+QVariantMap LiveAccount::aboutInfo() const
+{
+    QFile build(QStringLiteral("/usr/share/harbour-megafish/build-version"));
+    const QString package = build.open(QIODevice::ReadOnly) ? QString::fromLatin1(build.read(96)).trimmed() : QString();
+    return {{QStringLiteral("packageVersion"),package},
+            {QStringLiteral("system"),QSysInfo::prettyProductName()},
+            {QStringLiteral("architecture"),QSysInfo::buildCpuArchitecture()},
+            {QStringLiteral("qt"),QString::fromLatin1(qVersion())}};
+}
+
+bool LiveAccount::copySupportReport() const
+{
+    auto* clipboard = QGuiApplication::clipboard();
+    if (!clipboard) return false;
+
+    const auto info = aboutInfo();
+    const auto version = QCoreApplication::applicationVersion();
+    const auto package = info.value(QStringLiteral("packageVersion")).toString();
+    const auto system = info.value(QStringLiteral("system")).toString();
+    const auto architecture = info.value(QStringLiteral("architecture")).toString();
+    const auto qt = info.value(QStringLiteral("qt")).toString();
+    QStringList report{
+        QStringLiteral("DriveFish for MEGA %1").arg(version),
+        QStringLiteral("Package: %1").arg(package.isEmpty() ? QStringLiteral("harbour-drivefish-for-mega %1").arg(version) : package),
+        QStringLiteral("System: %1 | Architecture: %2 | Qt: %3").arg(system,architecture,qt),
+        QStringLiteral("Captured: %1").arg(QDateTime::currentDateTimeUtc().toString(Qt::ISODate))
+    };
+    timespec uptime{};
+    if (clock_gettime(CLOCK_BOOTTIME,&uptime) == 0)
+        report.append(QStringLiteral("Device uptime: %1 s").arg(qlonglong(uptime.tv_sec)));
+    report.append(QStringLiteral("Display state: %1 | Touch lock: %2")
+        .arg(!displayKnown_ ? QStringLiteral("unknown") : screenOff_ ? QStringLiteral("off") : QStringLiteral("on"),
+             !lockKnown_ ? QStringLiteral("unknown") : touchLocked_ ? QStringLiteral("locked") : QStringLiteral("unlocked")));
+    report.append(remembered_.diagnosticState());
+    report.append(QStringLiteral("Recent secure storage events (this app run, UTC):"));
+    if (storageLog_.isEmpty()) report.append(QStringLiteral("No secure storage events recorded."));
+    else report += storageLog_;
+    clipboard->setText(report.join(QLatin1Char('\n')));
+    return true;
+}
+
+void LiveAccount::openSavedVault(const QString& slot,const QByteArray& key)
+{
+    if ((!foreground()&&!unattendedAuthorized_) || screenOff_ || touchLocked_) {
+        storageStatus_ = tr("Unlock interrupted. Keep DriveFish open and the display unlocked.");
+        storageDiagnostic(QStringLiteral("MEGAFISH_VAULT_OPEN_INTERRUPTED"));
+        return;
+    }
+    if (!offline_.unlock(slot,key)) {
+        storageStatus_ = offline_.missingStorage() ? tr("Reinsert the SD card to open the offline vault.") :
+            tr("The saved key could not open the offline vault. Your encrypted files were preserved.");
+        storageDiagnostic(QStringLiteral("MEGAFISH_VAULT_OPEN_FAILED"));
+        return;
+    }
+    storageStatus_ = tr("Encrypted offline storage unlocked.");
+    if (active() && offlineReady()) restoreUploadBatch();
+    storageDiagnostic(QStringLiteral("MEGAFISH_VAULT_OPEN_OK"));
+}
+void LiveAccount::forgetSaved(){
+    if(!canForgetSaved())return;
+    offline_.lock();
+    storageStatus_.clear();
+    remembered_.erase();
+}
+void LiveAccount::resumeRemembered(const QByteArray& token)
+{
+    if ((!foreground()&&!unattendedAuthorized_) || screenOff_ || touchLocked_) return;
+    if (!idle()) return;
+    if (!mf::account::token(token.constData(),std::size_t(token.size()))) {
+        storageStatus_ = tr("The saved MEGA session is invalid. Choose Sign in with password.");
+        emit changed();
+        return;
+    }
+
+    restoringSaved_ = true;
+    storageStatus_ = tr("Connecting to MEGA with the saved sign-in…");
+    QByteArray hex=token.toHex();
+    pendingLogin_="RESUME ";
+    pendingLogin_.append(hex).append('\n');
+    wipe(hex);
+    emit clearInput();
+    arm();
+    if (!process_) {
+        wipe(pendingLogin_);
+        restoringSaved_ = false;
+        storageStatus_ = status_;
+        emit changed();
+    }
+}
+bool LiveAccount::handleAccountReply(bool exited){
+    if(expected_==SwitchReply){
+        const QByteArray complete=revokingForSwitch_?"REVOKED\n":"SUSPENDED\n";
+        const QByteArray failure=revokingForSwitch_?"REVOKE-FAILED\n":"SUSPEND-FAILED\n";
+        if(output_==failure||(!complete.startsWith(output_)&&!failure.startsWith(output_))||
+           (exited&&output_!=complete)){
+            stop(tr("The previous MEGA session could not be closed cleanly."));
+            return true;
+        }
+        if(!exited)return true;
+        const auto profile=nextAccount_;
+        const bool revoked=revokingForSwitch_;
+        stop(tr("MEGA account closed on this device."),revoked,!revoked);
+        finishAccountSwitch(profile);
+        return true;
+    }
+    if(expected_==AccountReply){
+        const QByteArray header("ACCOUNT|"),identityHeader("ACCOUNT-ID|"),error("ACCOUNT-ERROR\n");
+        if(exited||output_.size()>int(mf::account::maxDetailsFrame)||(!header.startsWith(output_)&&!output_.startsWith(header)&&
+            !identityHeader.startsWith(output_)&&!output_.startsWith(identityHeader)&&!error.startsWith(output_))){stop(tr("Invalid account details reply."));return true;}
+        if(!output_.endsWith('\n'))return true;
+        mf::account::Details info;
+        if(output_==error){accountIdentity_.clear();accountInfo_.clear();append(tr("Account details unavailable."),false);}
+        else if(output_.startsWith(identityHeader)){
+            std::string identity;
+            if (!mf::account::decodeIdentity(output_.toStdString(),identity)) {
+                stop(tr("Invalid account identity."));
+                return true;
+            }
+            accountIdentity_=QString::fromStdString(identity);
+            append(tr("MEGA storage statistics are temporarily unavailable."),false);
+        }
+        else if(!mf::account::decode(output_.toStdString(),info)){stop(tr("Invalid account information."));return true;}
+        else {
+            accountIdentity_=QString::fromUtf8(info.identity.data(),int(info.identity.size()));
+            QVariantMap map;
+            map.insert(QStringLiteral("email"),displayName(info.email));map.insert(QStringLiteral("plan"),planName(info.plan));
+            map.insert(QStringLiteral("capacity"),QVariant::fromValue(qulonglong(info.capacity)));
+            map.insert(QStringLiteral("ratio"),info.capacity?double(info.used)/double(info.capacity):0.0);
+            map.insert(QStringLiteral("storage"),info.capacity?tr("%1 of %2 used").arg(storageSize(info.used),storageSize(info.capacity)):tr("%1 used · quota unavailable").arg(storageSize(info.used)));
+            map.insert(QStringLiteral("transfer"),info.transferCapacity?tr("Transfer quota: %1 of %2").arg(storageSize(info.transferUsed),storageSize(info.transferCapacity)):tr("Transfer quota: %1 used").arg(storageSize(info.transferUsed)));
+            map.insert(QStringLiteral("rubbish"),storageSize(info.rubbish));accountInfo_=map;
+            QVariantList subscriptions;
+            for(const auto& item:info.subscriptions){
+                const auto cycle=QString::fromStdString(item.cycle);
+                const auto status=item.status==1?tr("Automatic renewal"):item.status==2?tr("Payment method needs attention"):tr("Inactive");
+                subscriptions.append(QVariantMap{
+                    {"plan",planName(item.plan)},{"status",status},{"trial",item.trial},
+                    {"cycle",cycle=="1 M"?tr("Monthly"):cycle=="1 Y"?tr("Yearly"):displayName(item.cycle)},
+                    {"renewal",item.renewal?QLocale().toString(QDateTime::fromMSecsSinceEpoch(qint64(item.renewal)*1000).date(),QLocale::ShortFormat):QString()},
+                    {"method",displayName(item.method)},{"store",item.gateway==2?QStringLiteral("apple"):item.gateway==3?QStringLiteral("google"):QString()}
+                });
+            }
+            accountInfo_.insert(QStringLiteral("subscriptions"),subscriptions);
+            if(info.expiration)
+                accountInfo_.insert(QStringLiteral("expiration"),QLocale().toString(QDateTime::fromMSecsSinceEpoch(qint64(info.expiration)*1000).date(),QLocale::ShortFormat));
+            append(tr("LIVE ACCOUNT DETAILS PASS."),false);
+        }
+        if(!backgroundSyncMode()&&usingSavedSession_&&offline_.ready()&&!accountIdentity_.isEmpty()&&
+           offline_.accepts(accountIdentity_)&&!offline_.bind(accountIdentity_)){
+            offline_.lock();
+            storageStatus_=tr("Could not bind offline storage to this account.");
+        }
+        if (!backgroundSyncMode()&&!accountIdentity_.isEmpty()) restoreUploadBatch();
+        if (!backgroundSyncMode()&&prefs_.automaticSync()&&!accountIdentity_.isEmpty())remoteSyncTimer_.start();
+        if (offline_.ready() && !accountIdentity_.isEmpty() && !offline_.accepts(accountIdentity_))
+            storageStatus_ = tr("Encrypted offline files belong to a different MEGA account.");
+        const bool initial=accountInitial_;accountInitial_=false;expected_=None;deadline_.stop();wipe(output_);
+        if(backgroundSyncMode()){
+            unattendedReady_=!accountIdentity_.isEmpty()&&offline_.account()==accountIdentity_;
+            if(unattendedReady_)advanceUnattended();
+            else finishUnattended(false);
+        }else if(initial)root();
+        else emit changed();
+        return true;
+    }
+    if(expected_!=SessionReply)return false;
+    const QByteArray header("SESSION "),error("SESSION-ERROR\n");
+    if(output_.size()>int(2*mf::account::maxToken+9)||(!header.startsWith(output_)&&!output_.startsWith(header)&&!error.startsWith(output_))){stop(tr("Invalid session export reply."));return true;}
+    if(output_==error){stop(tr("Could not suspend the remote session locally."));return true;}
+    // Do not store credentials unless the native worker acknowledged local logout
+    // and exited successfully. The finished callback passes exited=true only then.
+    if(!exited)return true;
+    if(!foreground()||!output_.startsWith(header)||!output_.endsWith('\n')||output_.size()<11||(output_.size()-9)%2){stop(tr("Session save interrupted or invalid."));return true;}
+    QByteArray hex=output_.mid(8,output_.size()-9);
+    for(const auto c:hex){if(mf::drive::digit(c)<0){wipe(hex);stop(tr("Invalid session export encoding."));return true;}}
+    QByteArray token=QByteArray::fromHex(hex);wipe(hex);
+    if(!mf::account::token(token.constData(),std::size_t(token.size()))){wipe(token);stop(tr("Invalid exported session credential."));return true;}
+    const bool refreshSaved = remembered_.hasRecord();
+    stop(tr("Session suspended locally. Saving protected sign-in…"),false,true);
+    if (refreshSaved) remembered_.refresh(token,offline_.key_);
+    else remembered_.save(token);
+    wipe(token);
+    return true;
+}
+QVariantList LiveAccount::transferHistory() const
+{
+    if (!active()) return {};
+    auto history = transferHistory_;
+    if (!offlineReady() || !offline_.accepts(accountIdentity_)) return history;
+    QSet<QString> seen;
+    for (const auto& value : history) seen.insert(value.toMap().value("id").toString());
+    for (const auto& value : offline_.transferHistory()) {
+        if (history.size() >= OfflineVault::historyLimit) break;
+        const auto id = value.toObject().value("id").toString();
+        if (!id.isEmpty() && !seen.contains(id)) {
+            history.append(value.toVariant());
+            seen.insert(id);
+        }
+    }
+    return history;
+}
+
+void LiveAccount::clearTransferHistory()
+{
+    if (!active() || busy()) return;
+    if (offlineReady() && offline_.accepts(accountIdentity_) &&
+        !offline_.setTransfers(accountIdentity_,offline_.transferQueue(),QJsonArray())) {
+        append(tr("Could not clear protected transfer history."));
+        return;
+    }
+    transferHistory_.clear();
+    emit changed();
+}
+
+bool LiveAccount::recordTransfer(bool download,bool success,const QString& result,const QJsonArray* jobs){
+    if(transferName_.isEmpty())return false;
+    QVariantMap row;row.insert(QStringLiteral("kind"),download?QStringLiteral("download"):QStringLiteral("upload"));
+    row.insert(QStringLiteral("name"),transferName_);row.insert(QStringLiteral("result"),result);
+    row.insert(QStringLiteral("success"),success);
+    const auto source = success ? readableSharedPath(transferSource_) : QString();
+    row.insert(QStringLiteral("source"),source);
+    row.insert(QStringLiteral("openable"),success && (download || !source.isEmpty()));
+    row.insert(QStringLiteral("id"),QUuid::createUuid().toString());
+    row.insert(QStringLiteral("when"),QDateTime::currentDateTimeUtc().toString(Qt::ISODate));
+    transferHistory_.prepend(row);
+    while(transferHistory_.size()>OfflineVault::historyLimit)transferHistory_.removeLast();
+    const bool canSave=offlineReady()&&offline_.accepts(accountIdentity_);
+    const bool saved=canSave?offline_.setTransfers(accountIdentity_,jobs?*jobs:offline_.transferQueue(),
+                         QJsonArray::fromVariantList(transferHistory())):jobs==nullptr;
+    transferName_.clear();transferSource_.clear();
+    if (!queueRunning_ && success)
+        postNotification(download ? tr("Download complete") : tr("Upload complete"));
+    return saved;
+}
+
+bool LiveAccount::openDownload(const QString& name){
+    if(!foreground()||!safeName(name))return false;
+    const auto directory=QStandardPaths::writableLocation(QStandardPaths::DownloadLocation);
+    if(directory.isEmpty())return false;
+    const QFileInfo file(QDir(directory).filePath(name));
+    return file.isFile()&&!file.isSymLink()&&file.isReadable()&&
+        QDesktopServices::openUrl(QUrl::fromLocalFile(file.absoluteFilePath()));
+}
+void LiveAccount::openTransfer(const QString& id){
+    if(!active())return;
+    for(const auto& transfer:transferHistory()){
+        const auto row=transfer.toMap();
+        if(row.value(QStringLiteral("id")).toString()!=id)continue;
+        if(!row.value(QStringLiteral("success")).toBool() || !row.value(QStringLiteral("openable")).toBool())return;
+        const auto source=row.value(QStringLiteral("source")).toString();
+        const bool opened=source.isEmpty()?openDownload(row.value(QStringLiteral("name")).toString()):
+            readableSharedPath(source)==source && QDesktopServices::openUrl(QUrl::fromLocalFile(source));
+        if(!opened)
+            append(tr("The local file is missing or no installed viewer could open it."));
+        return;
+    }
+}

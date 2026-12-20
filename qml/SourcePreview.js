@@ -1,0 +1,79 @@
+.pragma library
+
+function suffix(name) {
+    var dot = name.lastIndexOf(".");
+    return dot < 0 ? "" : name.slice(dot + 1).toLowerCase();
+}
+
+function languageFor(name) {
+    var type = suffix(name);
+    if (/^(txt|log|csv|tsv)$/.test(type)) return "";
+    if (/^(py|pyw)$/.test(type)) return "python";
+    if (/^(tex|sty|cls|bib)$/.test(type)) return "latex";
+    if (/^(md|markdown|rst|adoc)$/.test(type)) return "markup";
+    if (/^(json|jsonl)$/.test(type)) return "json";
+    if (/^(yaml|yml|toml|ini|cfg|conf|sh|bash|zsh|fish|rb|r)$/.test(type)) return "hash";
+    if (/^(xml|svg|html|htm)$/.test(type)) return "tags";
+    return type ? "source" : "";
+}
+
+function invalidJson(name, contents) {
+    var type = suffix(name);
+    if (type !== "json" && type !== "jsonl") return false;
+    try {
+        if (type === "json") JSON.parse(contents);
+        else contents.split("\n").forEach(function(line) {
+            if (line.trim() !== "") JSON.parse(line);
+        });
+        return false;
+    } catch (error) {
+        return true;
+    }
+}
+
+function escapeText(text) {
+    return text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+               .replace(/\t/g, "    ")
+               .replace(/ {2,}/g, function(spaces) {
+                   return spaces.replace(/  /g, "&nbsp; ");
+               });
+}
+
+function highlight(contents, language, colors) {
+    var pattern;
+    if (language === "latex") pattern = /%.*$|\\(?:[A-Za-z@]+|[^\s])|[{}$]/g;
+    else if (language === "markup") pattern = /^\s{0,3}#{1,6}\s.*$|^\s*~~~.*$|^\s*```.*$|`[^`]+`|\*\*[^*]+\*\*|\[[^\]]+\]\([^)]+\)/g;
+    else if (language === "tags") pattern = /<!--.*?-->|<\/?[A-Za-z][^>]*>|&[A-Za-z]+;/g;
+    else if (language === "python" || language === "hash")
+        pattern = /#[^\n]*$|"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*'|\b(?:0[xX][\da-fA-F]+|\d+(?:\.\d+)?)\b|\b(?:and|as|assert|async|await|break|class|continue|def|del|elif|else|except|False|finally|for|from|if|import|in|is|lambda|None|not|or|pass|raise|return|True|try|while|with|yield)\b/g;
+    else if (language === "json")
+        pattern = /"(?:\\.|[^"\\])*"|\b(?:true|false|null)\b|-?\b\d+(?:\.\d+)?(?:[Ee][+-]?\d+)?/g;
+    else
+        pattern = /\/\/.*$|\/\*.*?\*\/|--\s.*$|#[A-Za-z]+|"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*'|`(?:\\.|[^`\\])*`|\b(?:0[xX][\da-fA-F]+|\d+(?:\.\d+)?)\b|\b(?:break|case|class|const|continue|default|def|delete|else|enum|export|false|for|function|if|import|let|null|package|public|return|select|struct|switch|throw|true|typedef|var|void|while)\b/gi;
+
+    var lines = contents.split("\n");
+    for (var i = 0; i < lines.length; ++i) {
+        var last = 0;
+        var line = lines[i].replace(/\r$/, "");
+        if (line.length > 4096) {
+            lines[i] = escapeText(line);
+            continue;
+        }
+        var output = "";
+        var token;
+        pattern.lastIndex = 0;
+        while ((token = pattern.exec(line))) {
+            var word = token[0];
+            var isComment = /^(\/\/|\/\*|<!--|--\s)/.test(word) ||
+                ((language === "python" || language === "hash") && word[0] === "#") ||
+                (language === "latex" && word[0] === "%");
+            var color = isComment ? colors.comment : /^[\"'`]/.test(word) ?
+                        colors.string : /^-?\d/.test(word) ? colors.number : colors.keyword;
+            output += escapeText(line.slice(last, token.index)) +
+                      '<span style="color:' + color + '">' + escapeText(word) + '</span>';
+            last = pattern.lastIndex;
+        }
+        lines[i] = output + escapeText(line.slice(last));
+    }
+    return "<div>" + lines.join("<br/>") + "</div>";
+}

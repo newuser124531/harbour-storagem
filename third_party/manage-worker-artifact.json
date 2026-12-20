@@ -1,0 +1,39 @@
+{
+  "kind": "disposable-gui-management-worker-v1",
+  "probe_directory": ".sdk-build/live.usEk0Yue",
+  "probe_sha256": "7647ce73b0fb2f2299457d3a3fcdde7f6f673bf4a8645d3a159742a54bb2d521",
+  "build_context": {
+    "target": "megafish-live-worker",
+    "builder_image_id": "sha256:3238a8434d0c678a3865ea38f2e55c78cca1d86e8deb9a07c0603cb314787008",
+    "sdk_commit": "76771e3b2603bbe0d1b61d0e70861e345ae96af5",
+    "transport_patch_sha256": "82f946669e8abcfc2ed7fe612ec1f70b27ffeab0add33ca2ddf10b432ceea90e",
+    "qualified_sha256": "5fab66e13d996980117cdd18c97c1355691c2badbc32fe22e34d4d54e3df6cdc"
+  },
+  "source_sha256": {
+    "auth-next/session.h": "38930a00716df972e34b3e7986bcbe3276d355ff4b128ecdd9e1f15fc08c2e57",
+    "auth-next/mega_backend.h": "e4178514063bbee148550766559867157400d57d3b42fb4c94a716267fd7be30",
+    "drive-next/drive.h": "added76acb453db06bac8c80ebf511109cf641bbc50bee1d1b4899891bd9c981",
+    "drive-next/mega_drive.h": "a14ab648b55510c8493bd336f6630b0f36916dc2d52d84cdae739fa6b1e5da32",
+    "drive-next/mega_drive.cpp": "e97accd100de8a6499e93853a8763f7bf042da3a10840efd7a0b1ba1f8a560aa",
+    "drive-next/download.h": "b14bb662b415e33938a5fa1ecbea06a3cd70c9efc3cdacdcd31cea79e6308e59",
+    "drive-next/upload.h": "9a11b582146d605594f0faf5f1f04f053b876da0c1fd215385585be35b182b82",
+    "disposable-account/main.cpp": "d533d17f2618529ad0b4c17f09c92430f8b90946ead828e745978ef66f38ee75",
+    "disposable-account/trial.h": "a6e47d00e0f96eda0ab3dc08a00c4f2f70dd87a4d13be54d2335c1938062db43",
+    "disposable-account/trial_test.cpp": "89f71fc488224df55cd85da851dbf7a4e9fabbec602a159efc84498b891abbb7",
+    "disposable-account/target.cmake": "0f575c61fcaf91c7141cdc4cf6533faaa99430761f2b4e8fb22e16b4bab3710d",
+    "disposable-account/live_backend.h": "c5dc14ae3a82575a050725098a9a72a70c4b653412527fe88ba1a4d522bc96a9",
+    "live-next/main.cpp": "b6a91d23ded2cda2d8f4fa7a469141cd4c176cfe8fe06cd39735671d389aa53e",
+    "live-next/protocol.h": "1586972c5a7d3cb2c097e1658f3ce2abff6739eb078d1efff7cbcab7d24d6066",
+    "live-next/protocol_test.cpp": "ee0cb30227e83abe2634ad58ef0b0d6c13d9b2826bd0da8386e383195fac37c7"
+  },
+  "evidence_sha256": {
+    "source-sha256.txt": "2f3849c81b3e3ce922e40596305f5e6394af0fa885aadcd3979269bd70b4b51c",
+    "trial-sha256.txt": "98ec25776777c8e09f1e02975b3835be5be997e158dcec4c3735d8f82e8cbb89",
+    "elf-hardening.txt": "dd580e038530a7a67213f008ee48dcb2af6bf37f67e0b3f38803fb184a16de84",
+    "runtime-dependencies.txt": "28d643285efa9c173789ac08521d4f787ec284708b55a4417012d335786c4676",
+    "elf-versions.txt": "f243db2a200db815c517734c48afb96466940e37ad2ff8164987c002bdc9341e",
+    "version-caps.txt": "df1810f97f0cb9afe6a45fc60c3178c2e66953cffdad6d7f59d26c3a360ad232",
+    "build-context.json": "12f9693fcc166143086662f8596d7b36b06ea3206eeeea33c6e66235689e1be6"
+  },
+  "qualification": "Local build integrity only; disposable GUI cloud operations pending device test; not production approved."
+}

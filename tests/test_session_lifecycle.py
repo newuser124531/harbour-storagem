@@ -1,0 +1,112 @@
+import pathlib
+import subprocess
+import tempfile
+import unittest
+import shutil
+ROOT=pathlib.Path(__file__).resolve().parents[1]
+
+class LifecycleTests(unittest.TestCase):
+    @unittest.skipUnless(shutil.which('c++'),'C++ compiler required')
+    def test_lifecycle_boundaries(self):
+        source=r'''
+#include "session_lifecycle.h"
+#include <cassert>
+int main(){
+    using namespace mf::lifecycle;
+    assert(!expired(-1,1000000));
+    assert(!expired(1000,1000)&&!expired(1000,300999));
+    assert(expired(1000,301000)&&expired(1000,999));
+    assert(screenOff("off")&&screenOff("lpm_off")&&!screenOff("on")&&!screenOff("dim"));
+    assert(touchLocked("locked")&&touchLocked("silent-locked")&&touchLocked("locked-delay"));
+    assert(!touchLocked("unlocked")&&!touchLocked("silent-unlocked")&&!touchLocked(""));
+}
+'''
+        with tempfile.TemporaryDirectory() as td:
+            p=pathlib.Path(td);(p/'test.cpp').write_text(source)
+            subprocess.run(['c++','-std=c++11','-Wall','-Wextra','-Werror','-I'+str(ROOT/'src'),str(p/'test.cpp'),'-o',str(p/'test')],check=True)
+            subprocess.run([str(p/'test')],check=True,timeout=10)
+    def test_deferred_replies_and_expiration(self):
+        life=(ROOT/'src/lifecycle.inc').read_text()
+        gui=(ROOT/'src/liveaccount.cpp').read_text()
+        reply=(ROOT/'src/livebrowser.inc').read_text()
+        self.assertIn('backgroundSince_<0',life)
+        self.assertIn('backgroundTimer_.start',life)
+        self.assertIn('if(process_)stop(reason)',life)
+        self.assertIn('if(!foreground()&&!backgroundCommand(expected_)&&!(syncing()&&canRunBackgroundSync())&&',reply)
+        self.assertIn('!(exited&&(expected_==LogoutReply||expected_==SessionReply||expected_==SwitchReply)))return;',reply)
+        self.assertIn('displayKnown_ && lockKnown_ && !screenOff_ && !touchLocked_',life)
+        self.assertIn('prefs_.automaticSync() && prefs_.backgroundSync()',life)
+        self.assertIn('if(process_&&process_->bytesAvailable()>0)receive(process_)',life)
+        self.assertIn('wipe(pendingLogin_)',gui)
+        self.assertIn('submitPendingLogin()',reply)
+        self.assertIn('openDownload(name)',reply)
+        self.assertIn('offline_.lock()',life)
+        self.assertNotIn('req_tklock_mode_change',life)
+        self.assertNotIn('req_display_state_',life)
+
+    def test_offline_unlock_keeps_saved_token_out_of_worker(self):
+        account=(ROOT/'src/accountgui.inc').read_text()
+        secrets=(ROOT/'src/rememberedsession.cpp').read_text()
+        app=(ROOT/'src/liveaccount.h').read_text()
+        offline=(ROOT/'qml/pages/OfflinePage.qml').read_text()
+        page=(ROOT/'qml/pages/LiveAccountPage.qml').read_text()
+
+        unlock=account.split('void LiveAccount::unlockOfflineStorage()',1)[1].split('void LiveAccount::storageDiagnostic',1)[0]
+        self.assertIn('remembered_.restore(true,true)',unlock)
+        self.assertNotIn('restoreSaved(',unlock)
+        self.assertNotIn('arm(',unlock)
+        delivery=secrets.split('else if (action == DeliverOffline)',1)[1].split('else if(action==Deliver ||',1)[0]
+        self.assertIn('emit vaultKey(id_,key)',delivery)
+        self.assertIn('eraseBytes(key)',delivery)
+        self.assertNotIn('emit restored',delivery)
+        self.assertIn('defer(offlineOnly ? DeliverOffline : DeliverSaved)',secrets)
+        self.assertIn('token_.swap(key)',secrets)
+        self.assertIn('!sessionActive() || offline_.accepts(accountIdentity_)',app)
+        self.assertIn('liveAccount.unlockOfflineStorage()',offline)
+        self.assertIn('visible: liveAccount.hasSavedSession || liveAccount.offlineReady',page)
+
+    def test_recovery_and_remote_signout_keep_the_existing_key(self):
+        secrets=(ROOT/'src/rememberedsession.cpp').read_text()
+        header=(ROOT/'src/rememberedsession.h').read_text()
+        browser=(ROOT/'src/livebrowser.inc').read_text()
+        guard=secrets.split('bool RememberedSession::canUnlockVault()',1)[1].split('bool RememberedSession::foregroundWaiting()',1)[0]
+        restore=secrets.split('void RememberedSession::restore(',1)[1].split('void RememberedSession::readSecret(',1)[0]
+        recover=secrets.split('}else if(phase_=="recovering"){',1)[1].split('}else',1)[0]
+        logout=browser.split('else if(kind==LogoutReply){',1)[1].split('\n    }',1)[0]
+
+        self.assertIn('!background_',guard)
+        self.assertIn('!pendingOnCurrentBoot()',guard)
+        self.assertIn('phase_==QStringLiteral("removing")',guard)
+        self.assertIn('phase_==QStringLiteral("revoked")',guard)
+        self.assertIn('interactive && foreground() && canUnlockVault()',restore)
+        self.assertIn('readSecret(true,true)',restore)
+        self.assertIn('readSecret(interactive,false)',restore)
+        self.assertIn('phase_==QStringLiteral("saved")',header.split('bool canRestore()',1)[1].split('\n',1)[0])
+        self.assertIn('persist(QStringLiteral("revoked"),false)',recover)
+        self.assertIn('remembered_.markRevoked()',logout)
+        self.assertNotIn('remembered_.erase',logout)
+
+    def test_about_support_report_can_be_copied_without_signing_in(self):
+        login=(ROOT/'qml/pages/LiveAccountPage.qml').read_text()
+        settings=(ROOT/'qml/pages/SettingsPage.qml').read_text()
+        page=(ROOT/'qml/pages/AboutPage.qml').read_text()
+        account=(ROOT/'src/accountgui.inc').read_text()
+        secrets=(ROOT/'src/rememberedsession.cpp').read_text()
+        spec=(ROOT/'rpm/harbour-drivefish-for-mega.spec').read_text()
+        copy_row=page.split('kind: "copy"',1)[1].split('HubRow',1)[0]
+        report=account.split('bool LiveAccount::copySupportReport()',1)[1].split('void LiveAccount::openSavedVault',1)[0]
+        journal=secrets.split('QString RememberedSession::diagnosticState()',1)[1].split('bool RememberedSession::foregroundWaiting',1)[0]
+
+        self.assertIn('Qt.resolvedUrl("SettingsPage.qml")',login)
+        self.assertIn('Qt.resolvedUrl("AboutPage.qml")',settings)
+        self.assertIn('liveAccount.copySupportReport()',copy_row)
+        self.assertNotIn('enabled:',copy_row)
+        self.assertIn('clipboard->setText',report)
+        self.assertIn('CLOCK_BOOTTIME',report)
+        self.assertIn('report += storageLog_',report)
+        self.assertIn('remembered_.diagnosticState()',report)
+        for private_data in ('log_', 'accountInfo_', 'accountIdentity_', 'offline_.', 'restore(', 'token_'):
+            self.assertNotIn(private_data,report)
+        for private_data in ('id_', 'boot_', 'message_', 'token_'):
+            self.assertNotIn(private_data,journal)
+        self.assertIn("'%{name} %{version}-%{release}' > %{buildroot}%{_datadir}/%{app_identity}/build-version",spec)

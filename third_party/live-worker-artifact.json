@@ -1,0 +1,37 @@
+{
+  "kind": "disposable-gui-worker-v1",
+  "probe_directory": ".sdk-build/live.xF9pgyC9",
+  "probe_sha256": "35fd2d983903c93c4fd0ec5030ab233aefcdce4bfae35161e68269e809766e09",
+  "build_context": {
+    "target": "megafish-live-worker",
+    "builder_image_id": "sha256:3238a8434d0c678a3865ea38f2e55c78cca1d86e8deb9a07c0603cb314787008",
+    "sdk_commit": "76771e3b2603bbe0d1b61d0e70861e345ae96af5",
+    "transport_patch_sha256": "82f946669e8abcfc2ed7fe612ec1f70b27ffeab0add33ca2ddf10b432ceea90e",
+    "qualified_sha256": "5fab66e13d996980117cdd18c97c1355691c2badbc32fe22e34d4d54e3df6cdc"
+  },
+  "source_sha256": {
+    "auth-next/session.h": "38930a00716df972e34b3e7986bcbe3276d355ff4b128ecdd9e1f15fc08c2e57",
+    "auth-next/mega_backend.h": "e4178514063bbee148550766559867157400d57d3b42fb4c94a716267fd7be30",
+    "drive-next/drive.h": "added76acb453db06bac8c80ebf511109cf641bbc50bee1d1b4899891bd9c981",
+    "drive-next/mega_drive.h": "a14ab648b55510c8493bd336f6630b0f36916dc2d52d84cdae739fa6b1e5da32",
+    "drive-next/mega_drive.cpp": "e97accd100de8a6499e93853a8763f7bf042da3a10840efd7a0b1ba1f8a560aa",
+    "disposable-account/main.cpp": "d533d17f2618529ad0b4c17f09c92430f8b90946ead828e745978ef66f38ee75",
+    "disposable-account/trial.h": "a6e47d00e0f96eda0ab3dc08a00c4f2f70dd87a4d13be54d2335c1938062db43",
+    "disposable-account/trial_test.cpp": "89f71fc488224df55cd85da851dbf7a4e9fabbec602a159efc84498b891abbb7",
+    "disposable-account/target.cmake": "0f575c61fcaf91c7141cdc4cf6533faaa99430761f2b4e8fb22e16b4bab3710d",
+    "disposable-account/live_backend.h": "c276b302eda871da0dee9e214c9a4d6b6a6b7e1c9569a6000da9a050938b2fe9",
+    "live-next/main.cpp": "818d08149e5f6b08b6df2acac674318166f23de00fee138b5d0be18705d2d6e3",
+    "live-next/protocol.h": "24fc2dc033277f22d4e88b41d34fa009770dd58712c2ff36eafa47f9b5461769",
+    "live-next/protocol_test.cpp": "65ab9d2ea426525a9e06e80283d7ae864a0e8f3d2c1b27c709085c8f28b313ca"
+  },
+  "evidence_sha256": {
+    "source-sha256.txt": "cb9e077c63c4506bfe1a10f36ad090671d048369f7387e8deecb018567b45275",
+    "trial-sha256.txt": "2b12dbee5e2c69bde95674506fe603e53f24edcfcd0507de49ffbe687052c039",
+    "elf-hardening.txt": "0f4b1bdae41302be6e3ca882f4d74f4e9deff0cf574678bedcb5d46026fcb296",
+    "runtime-dependencies.txt": "77d34ce563ad086ffc5457ac0ba0180253dc7bc21fc924dfecf4e783485b9cfe",
+    "elf-versions.txt": "5c4db69806cb36e40e966dff09a4c8cdbcdf1e429ac264b6eec28094ae30e1bd",
+    "version-caps.txt": "df1810f97f0cb9afe6a45fc60c3178c2e66953cffdad6d7f59d26c3a360ad232",
+    "build-context.json": "12f9693fcc166143086662f8596d7b36b06ea3206eeeea33c6e66235689e1be6"
+  },
+  "qualification": "Local build integrity only; disposable GUI authentication pending device test; not production approved."
+}

@@ -1,0 +1,211 @@
+import QtQuick 2.0
+import Sailfish.Silica 1.0
+import "../components"
+import "../SourcePreview.js" as SourcePreview
+
+Page {
+    id: page
+    property url imageUrl
+    property string fileText
+    property string fileName
+    objectName: "filePreviewPage"
+    property string copyId
+    property string itemId
+    property int previewTicket
+    property string requestedPhoto
+    readonly property bool offline: copyId !== ""
+    readonly property bool animated: /\.gif$/i.test(imageUrl.toString())
+    readonly property var photos: photo ? (offline ? liveAccount.offlineFiles(copyId) : liveAccount.browserEntries)
+        .filter(function(entry) { return liveAccount.canPreviewImage(entry) }) : []
+    readonly property int photoIndex: photos.map(function(entry) { return entry.id }).indexOf(itemId)
+
+    function showPhoto(image, name, id, ticket) {
+        previewTicket = ticket
+        imageUrl = image
+        fileName = name
+        itemId = id
+        requestedPhoto = ""
+        zoom = 1
+        viewer.contentX = 0
+        viewer.contentY = 0
+    }
+
+    function stepPhoto(step) {
+        var next = photoIndex + step
+        if (liveAccount.busy || photoIndex < 0 || next < 0 || next >= photos.length)
+            return
+        requestedPhoto = photos[next].id
+        if (offline) {
+            if (!liveAccount.previewOffline(copyId, requestedPhoto)) requestedPhoto = ""
+        } else liveAccount.previewNextPhoto(requestedPhoto, previewTicket)
+    }
+    readonly property bool photo: imageUrl.toString() !== ""
+    readonly property string sourceLanguage: photo ? "" : SourcePreview.languageFor(fileName)
+    readonly property bool invalidJson: !photo && fileText !== "" && SourcePreview.invalidJson(fileName, fileText)
+    property real zoom: 1
+
+    function toggleZoom() {
+        zoom = zoom === 1 ? 2 : 1
+        viewer.contentX = Math.max(0, (viewer.contentWidth - viewer.width) / 2)
+        viewer.contentY = Math.max(0, (viewer.contentHeight - viewer.height) / 2)
+    }
+
+    function closePreview() {
+        var ticket = previewTicket
+        previewTicket = 0
+        imageUrl = ""
+        fileText = ""
+        fileName = ""
+        requestedPhoto = ""
+        liveAccount.releasePreview(ticket)
+    }
+
+    onStatusChanged: if (status === PageStatus.Deactivating) closePreview()
+    Component.onDestruction: if (previewTicket) closePreview()
+    Connections {
+        target: liveAccount
+        onChanged: if (!(page.offline ? liveAccount.offlineReady : liveAccount.active)) page.closePreview()
+        onPreviewCleared: page.closePreview()
+    }
+
+    Rectangle { anchors.fill: parent; color: app.canvasColor; z: -1 }
+    Item {
+        anchors { fill: parent; topMargin: app.topSafeInset; bottomMargin: app.bottomSafeInset }
+        visible: page.photo
+
+        Column {
+            id: photoHeader
+            width: parent.width
+            PageHeader { title: qsTr("Photo") }
+            Label {
+                x: Theme.horizontalPageMargin
+                width: parent.width - 2*x
+                text: page.fileName
+                textFormat: Text.PlainText
+                wrapMode: Text.Wrap
+                maximumLineCount: 2
+                elide: Text.ElideRight
+                font.pixelSize: app.fileTitleSize
+            }
+        }
+        Flickable {
+            id: viewer
+            anchors { left: parent.left; right: parent.right; top: photoHeader.bottom; bottom: photoTools.top; margins: Theme.paddingMedium }
+            contentWidth: width * page.zoom
+            contentHeight: height * page.zoom
+            interactive: page.zoom > 1
+            boundsBehavior: Flickable.StopAtBounds
+            clip: true
+            Item {
+                width: viewer.contentWidth
+                height: viewer.contentHeight
+                Image {
+                    anchors.fill: parent
+                    visible: !page.animated
+                    source: visible ? page.imageUrl : ""
+                    fillMode: Image.PreserveAspectFit
+                    asynchronous: true
+                    cache: false
+                }
+                AnimatedImage {
+                    anchors.fill: parent
+                    visible: page.animated
+                    source: visible ? page.imageUrl : ""
+                    playing: visible && page.status === PageStatus.Active
+                    fillMode: Image.PreserveAspectFit
+                    cache: false
+                }
+                MouseArea {
+                    anchors.fill: parent
+                    property real pressedX
+                    property real pressedY
+                    onPressed: { pressedX = mouse.x; pressedY = mouse.y }
+                    onReleased: {
+                        var dx = mouse.x - pressedX
+                        var dy = mouse.y - pressedY
+                        if (page.zoom === 1 && Math.abs(dx) > Theme.itemSizeSmall && Math.abs(dx) > Math.abs(dy))
+                            page.stepPhoto(dx < 0 ? 1 : -1)
+                    }
+                    onDoubleClicked: page.toggleZoom()
+                }
+            }
+        }
+        Row {
+            id: photoTools
+            anchors { left: parent.left; right: parent.right; bottom: parent.bottom; margins: Theme.horizontalPageMargin }
+            spacing: Theme.paddingSmall
+            readonly property real buttonWidth: page.photos.length > 1 ? (width - 2 * spacing) / 3 : width
+            ActionControl {
+                width: photoTools.buttonWidth
+                text: qsTr("Previous")
+                kind: "back"
+                visible: page.photos.length > 1
+                enabled: !liveAccount.busy && page.photoIndex > 0
+                onClicked: page.stepPhoto(-1)
+            }
+            ActionControl {
+                width: photoTools.buttonWidth
+                text: qsTr("Next")
+                kind: "next"
+                visible: page.photos.length > 1
+                enabled: !liveAccount.busy && page.photoIndex >= 0 && page.photoIndex + 1 < page.photos.length
+                onClicked: page.stepPhoto(1)
+            }
+            ActionControl {
+                width: photoTools.buttonWidth
+                text: page.zoom === 1 ? qsTr("Zoom in") : qsTr("Fit image")
+                kind: page.zoom === 1 ? "plus" : "image"
+                onClicked: page.toggleZoom()
+            }
+        }
+    }
+    SilicaFlickable {
+        anchors { fill: parent; topMargin: app.topSafeInset; bottomMargin: app.bottomSafeInset }
+        visible: !page.photo
+        clip: true
+        contentHeight: content.height + Theme.paddingLarge
+        Column {
+            id: content
+            width: parent.width
+            spacing: Theme.paddingMedium
+            PageHeader { title: qsTr("Text preview") }
+            Label {
+                x: Theme.horizontalPageMargin
+                width: parent.width - 2*x
+                text: page.fileName
+                textFormat: Text.PlainText
+                wrapMode: Text.Wrap
+                maximumLineCount: 3
+                elide: Text.ElideRight
+                font.pixelSize: app.fileTitleSize
+            }
+            Label {
+                x: Theme.horizontalPageMargin
+                width: parent.width - 2*x
+                text: qsTr("Invalid JSON")
+                visible: page.invalidJson
+                color: palette.errorColor
+                wrapMode: Text.Wrap
+            }
+            TextEdit {
+                x: Theme.horizontalPageMargin
+                width: parent.width - 2*x
+                height: Math.ceil(contentHeight)
+                readOnly: true
+                text: page.sourceLanguage === "" ? page.fileText : SourcePreview.highlight(page.fileText,
+                    page.sourceLanguage, {
+                        keyword: app.dark ? "#8bc5ec" : "#155890",
+                        string: app.dark ? "#b9db9e" : "#35612e",
+                        number: app.dark ? "#f1ca8b" : "#8e4e16",
+                        comment: "#" + app.muted.toString().slice(-6)
+                    })
+                textFormat: page.sourceLanguage === "" ? TextEdit.PlainText : TextEdit.RichText
+                color: app.ink
+                font.family: page.sourceLanguage === "" ? Theme.fontFamily : "monospace"
+                font.pixelSize: app.fileTitleSize
+                wrapMode: TextEdit.Wrap
+            }
+        }
+        VerticalScrollDecorator {}
+    }
+}

@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=DriveFish background sync
+Exec=/usr/bin/harbour-megafish --sync-watch
+NoDisplay=true
+
+[X-Sailjail]
+OrganizationName=org.megafish
+ApplicationName=MegaFish
+Permissions=Internet;Secrets;Downloads;Documents;Pictures;Videos;Music;RemovableMedia

@@ -1,0 +1,29 @@
+name: Native Sailfish RPM
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: drivefish-for-mega-native-rpm
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Build pinned SDK and native RPM
+        run: bash tools/ci-build.sh
+      - name: Stage verified release inputs
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: native-rpm
+          path: dist/ci-release/
+          if-no-files-found: error
+          retention-days: 7

@@ -1,0 +1,103 @@
+import QtQuick 2.0
+import Sailfish.Silica 1.0
+import "../components"
+
+Page {
+    id: page
+    property url documentUrl
+    property int previewTicket
+    property string kind
+    property string fileName
+    property string copyId
+    property string itemId
+    readonly property bool available: documentUrl.toString() !== ""
+    readonly property bool failed: viewer.status === Loader.Error || (viewer.item ? viewer.item.failed : false)
+
+    function closeDocument() {
+        var ticket = previewTicket
+        previewTicket = 0
+        if (viewer.item && viewer.item.close) viewer.item.close()
+        viewer.source = ""
+        documentUrl = ""
+        fileName = ""
+        liveAccount.releasePreview(ticket)
+    }
+
+    Component.onCompleted: {
+        if (kind === "office") {
+            viewer.setSource(Qt.resolvedUrl("../viewers/OfficeTextViewport.qml"), {
+                preview: liveAccount.readOfficePreview(documentUrl)
+            })
+            return
+        }
+        var module = kind === "pdf" ? "PdfViewport" : "MediaViewport"
+        viewer.setSource(Qt.resolvedUrl("../viewers/" + module + ".qml"), {
+            documentUrl: page.documentUrl, kind: page.kind
+        })
+    }
+    onStatusChanged: if (status === PageStatus.Deactivating) closeDocument()
+    Component.onDestruction: if (previewTicket) liveAccount.releasePreview(previewTicket)
+    Connections {
+        target: liveAccount
+        onPreviewCleared: if (page.available) page.closeDocument()
+    }
+    Rectangle { anchors.fill: parent; color: app.canvasColor; z: -1 }
+    Column {
+        id: heading
+        width: parent.width
+        y: app.topSafeInset
+        PageHeader {
+            title: page.kind === "pdf" || page.kind === "office" ? qsTr("Document") :
+                   page.kind === "video" ? qsTr("Video") : qsTr("Audio")
+        }
+        Label {
+            x: Theme.horizontalPageMargin
+            width: parent.width - 2*x
+            text: page.fileName
+            textFormat: Text.PlainText
+            wrapMode: Text.Wrap
+            maximumLineCount: 2
+            elide: Text.ElideRight
+        }
+    }
+    Loader {
+        id: viewer
+        anchors { top: heading.bottom; bottom: parent.bottom; bottomMargin: app.bottomSafeInset
+                  left: parent.left; right: parent.right; topMargin: Theme.paddingMedium }
+        visible: page.available && !page.failed
+    }
+    Column {
+        anchors { top: heading.bottom; left: parent.left; right: parent.right; margins: Theme.horizontalPageMargin }
+        spacing: Theme.paddingMedium
+        visible: !page.available || page.failed
+        Label {
+            width: parent.width
+            text: !page.available ? qsTr("Preview closed.") :
+                  page.kind === "office" && viewer.status !== Loader.Error ?
+                  qsTr("This file has no readable text or could not be parsed.") :
+                  viewer.status === Loader.Error && page.kind === "pdf" ?
+                  qsTr("This PDF preview uses the Sailfish Documents PDF viewer.") :
+                  qsTr("This file could not be opened in DriveFish.")
+            color: app.muted
+            wrapMode: Text.Wrap
+        }
+        ActionControl {
+            text: qsTr("Open in Sailfish")
+            kind: "document"
+            visible: page.failed && page.itemId !== ""
+            enabled: page.copyId ? liveAccount.offlineReady : liveAccount.active && !liveAccount.busy
+            onClicked: {
+                if (page.copyId) liveAccount.exportOffline(page.copyId, page.itemId)
+                else liveAccount.openFile(page.itemId)
+            }
+        }
+        Label {
+            width: parent.width
+            visible: page.failed && liveAccount.status !== ""
+            text: liveAccount.status
+            textFormat: Text.PlainText
+            font.pixelSize: app.fileMetaSize
+            wrapMode: Text.Wrap
+        }
+    }
+}

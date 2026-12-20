@@ -1,0 +1,957 @@
+// Included by liveaccount.cpp.
+namespace {
+bool exactDirectory(const QString& path, bool create);
+constexpr int maxSharedItems = 8;
+constexpr int maxSharedTextBytes = 256 * 1024;
+constexpr int removableLocation = 5;
+
+QString removableRoot()
+{
+    const auto user=QFileInfo(QDir::homePath()).fileName();
+    if (user.isEmpty()) return {};
+    const auto path=QStringLiteral("/run/media/")+user;
+    return exactDirectory(path,false)?path:QString();
+}
+
+bool readableRemovableFile(const QString& path)
+{
+    const auto root=removableRoot();
+    if (root.isEmpty() || !path.startsWith(root+QLatin1Char('/'))) return false;
+    const auto relative=path.mid(root.size()+1);
+    const int separator=relative.indexOf(QLatin1Char('/'));
+    if (separator<=0) return false;
+    const auto mount=root+QLatin1Char('/')+relative.left(separator);
+    const QStorageInfo info(mount);
+    return info.isValid() && info.isReady() && info.rootPath()==mount;
+}
+
+QString readableSharedPath(const QString& value)
+{
+    const auto path = value.startsWith(QStringLiteral("file:")) ?
+        QUrl(value,QUrl::StrictMode).toLocalFile() : value;
+    const QFileInfo file(path);
+    if (!file.isAbsolute() || !file.isFile() || file.isSymLink() || !file.isReadable() ||
+        file.size() < 0 || quint64(file.size()) > mf::download::maxSavedBytes || !safeName(file.fileName()))
+        return {};
+
+    const auto canonical = file.canonicalFilePath();
+    if (canonical.isEmpty()) return {};
+    if (readableRemovableFile(canonical)) return canonical;
+    for (const auto location : {QStandardPaths::DocumentsLocation, QStandardPaths::DownloadLocation,
+                                QStandardPaths::PicturesLocation, QStandardPaths::MoviesLocation,
+                                QStandardPaths::MusicLocation}) {
+        const auto directory = QStandardPaths::writableLocation(location);
+        if (directory.isEmpty()) continue;
+        const auto root = QFileInfo(directory).canonicalFilePath();
+        if (!root.isEmpty() && canonical.startsWith(root + QLatin1Char('/'))) return canonical;
+    }
+    return {};
+}
+
+QString uploadLocation(int location)
+{
+    if (location==removableLocation) return removableRoot();
+    const QStandardPaths::StandardLocation locations[] = {
+        QStandardPaths::DownloadLocation, QStandardPaths::DocumentsLocation,
+        QStandardPaths::PicturesLocation, QStandardPaths::MoviesLocation, QStandardPaths::MusicLocation
+    };
+    if (location<0 || location>=int(sizeof(locations)/sizeof(locations[0]))) return {};
+    const auto path=QStandardPaths::writableLocation(locations[location]);
+    return path.isEmpty()?QString():QFileInfo(path).canonicalFilePath();
+}
+
+bool approvedDeviceDirectory(const QString& directory)
+{
+    if (!exactDirectory(directory,false)) return false;
+    for (int location=0; location<5; ++location) {
+        const auto root=uploadLocation(location);
+        if (!root.isEmpty() && (directory==root || directory.startsWith(root+QLatin1Char('/')))) return true;
+    }
+    return false;
+}
+}
+
+QString LiveAccount::deviceFolderRoot(int location) const
+{
+    return active() && !screenOff_ && !touchLocked_ ? uploadLocation(location) : QString();
+}
+
+QVariantList LiveAccount::deviceUploadItems(int location,const QString& path) const
+{
+    if (!active() || screenOff_ || touchLocked_) return {};
+    const auto root=uploadLocation(location);
+    if (root.isEmpty()) return {};
+    const auto directory=path.isEmpty()?root:path;
+    if ((directory!=root && !directory.startsWith(root+QLatin1Char('/'))) ||
+        !exactDirectory(directory,false)) return {};
+
+    QVariantList rows;
+    const auto items=QDir(directory).entryInfoList(QDir::AllEntries|QDir::NoDotAndDotDot|
+        QDir::Readable|QDir::NoSymLinks,QDir::DirsFirst|QDir::Name|QDir::IgnoreCase);
+    for (const auto& file:items) {
+        if (!safeName(file.fileName()) || (!file.isDir() && (!file.isFile() ||
+            file.size()<0 || quint64(file.size())>mf::download::maxSavedBytes))) continue;
+        rows.append(QVariantMap{{"name",file.fileName()}, {"path",file.absoluteFilePath()},
+            {"directory",file.isDir()}, {"size",file.isDir()?QString():storageSize(quint64(file.size()))}});
+    }
+    return rows;
+}
+
+QVariantMap LiveAccount::pickedDeviceFile(const QString& path)
+{
+    if (!active() || screenOff_ || touchLocked_) return {};
+    const auto canonical = readableSharedPath(path);
+    if (canonical.isEmpty()) {
+        append(tr("Choose a readable file from a device folder."));
+        return {};
+    }
+    const QFileInfo file(canonical);
+    return {{"name",file.fileName()},{"path",canonical},{"size",storageSize(quint64(file.size()))}};
+}
+
+void LiveAccount::uploadDeviceFiles(const QStringList& paths,const QString& folderId)
+{
+    if(canWriteShared()&&viewTerm_==folderId&&paths.size()==1&&!sharedUpload_&&sharedPaths_.isEmpty()){
+        const QFileInfo file(readableSharedPath(paths.front()));
+        if(file.isFile()&&(approvedDeviceDirectory(file.absolutePath())||readableRemovableFile(file.absoluteFilePath())))
+            uploadFrom(file.absolutePath(),file.fileName(),file.fileName());
+        else append(tr("Choose a readable file from a device folder."));
+        return;
+    }
+    if (!canMutate() || id_!=folderId || screenOff_ || touchLocked_ ||
+        paths.isEmpty() || paths.size()>maxSharedItems) {
+        append(tr("Open the destination folder before uploading."));
+        return;
+    }
+    if (sharedUpload_ || !sharedPaths_.isEmpty()) {
+        append(tr("Finish or discard the pending upload before adding more files."));
+        return;
+    }
+    QStringList selected;
+    QSet<QString> names;
+    for (const auto& path:paths) {
+        const auto canonical=readableSharedPath(path);
+        const auto name=QFileInfo(canonical).fileName();
+        if (canonical.isEmpty() || names.contains(name)) {
+            append(tr("Choose readable files with distinct names."));
+            return;
+        }
+        selected.append(canonical);
+        names.insert(name);
+    }
+    sharedPaths_=selected;
+    sendSharedFiles(folderId);
+}
+
+QStringList LiveAccount::sharedFileNames() const
+{
+    QStringList names;
+    if (!screenOff_ && !touchLocked_) {
+        for (const auto& path : sharedPaths_) names.append(QFileInfo(path).fileName());
+    }
+    return names;
+}
+
+void LiveAccount::setSharedUploadMessage(const QString& message)
+{
+    sharedUploadMessage_ = message;
+    if (message.isEmpty()) emit changed();
+    else append(message);
+}
+
+void LiveAccount::expectSharedItems()
+{
+    QTimer::singleShot(5000,this,[this] {
+        if (shareIntakeSeen_) return;
+        setSharedUploadMessage(tr("Sailfish Share opened DriveFish without delivering a file. Try sharing from Documents or Downloads."));
+        emit sharedUploadReviewRequested();
+    });
+}
+
+void LiveAccount::rejectSharedLink()
+{
+    noteSharedLink();
+    setSharedUploadMessage(tr("Share a MEGA file or folder link."));
+    emit sharedUploadReviewRequested();
+}
+
+void LiveAccount::receiveSharedItems(const QVariantList& items)
+{
+    shareIntakeSeen_ = true;
+    if (screenOff_ || touchLocked_) return;
+    if (sharedUpload_ || !sharedPaths_.isEmpty()) {
+        setSharedUploadMessage(tr("Finish or discard the pending shared upload before adding more files."));
+        emit sharedUploadReviewRequested();
+        return;
+    }
+
+    QStringList selected;
+    std::unique_ptr<QTemporaryDir> textRam;
+    for (int i = 0; i < qMin(items.size(),maxSharedItems); ++i) {
+        const auto item = items.at(i).toMap();
+        const auto path = item.value(QStringLiteral("path")).toString();
+        if (!path.isEmpty()) {
+            const auto canonical = readableSharedPath(path);
+            if (!canonical.isEmpty() && !selected.contains(canonical)) selected.append(canonical);
+            continue;
+        }
+
+        const auto text = item.value(QStringLiteral("text")).toString();
+        if (text.isEmpty() || text.size() > maxSharedTextBytes || text.contains(QChar(0))) continue;
+        auto bytes = text.toUtf8();
+        if (bytes.size() > maxSharedTextBytes) {
+            wipe(bytes);
+            continue;
+        }
+
+        if (!textRam) textRam = privateRamDirectory();
+        if (!textRam) {
+            wipe(bytes);
+            continue;
+        }
+        QString name = item.value(QStringLiteral("name")).toString();
+        if (safeName(name) && QFileInfo(name).suffix().isEmpty()) name += QStringLiteral(".txt");
+        if (!safeName(name)) name = QStringLiteral("Shared text.txt");
+
+        const QDir directory(textRam->path());
+        const auto subdir = QString::number(i);
+        const auto target = directory.filePath(subdir + QLatin1Char('/') + name);
+        QSaveFile file(target);
+        const bool staged = directory.mkdir(subdir) && file.open(QIODevice::WriteOnly) &&
+            file.setPermissions(QFileDevice::ReadOwner | QFileDevice::WriteOwner) &&
+            file.write(bytes) == bytes.size() && file.commit();
+        wipe(bytes);
+        if (staged) selected.append(target);
+    }
+    if (selected.isEmpty()) {
+        setSharedUploadMessage(tr("DriveFish could not read the shared items. Share a file from Documents or Downloads, or send plain text."));
+    } else {
+        sharedTextRam_ = std::move(textRam);
+        sharedPaths_ = selected;
+        setSharedUploadMessage(selected.size() < items.size() ?
+            tr("Some items could not be read. Review the files below before uploading.") : QString());
+    }
+    emit sharedUploadReviewRequested();
+}
+
+void LiveAccount::sendSharedFiles(const QString& folderId)
+{
+    if (sharedPaths_.isEmpty() || sharedUpload_) return;
+    if (!canMutate() || folderId != id_ || screenOff_ || touchLocked_) {
+        setSharedUploadMessage(tr("Wait for the destination folder to load, then try again."));
+        return;
+    }
+    if (!queuedUploadFolder_.isEmpty() && queuedUploadFolder_ != id_) {
+        setSharedUploadMessage(tr("Open the original destination folder to resume this upload."));
+        return;
+    }
+    const auto previousFolder = queuedUploadFolder_;
+    const auto previousLabel = queuedUploadLabel_;
+    queuedUploadFolder_ = folderId;
+    queuedUploadLabel_ = title_;
+    if (offlineReady() && !persistUploadBatch()) {
+        queuedUploadFolder_ = previousFolder;
+        queuedUploadLabel_ = previousLabel;
+        setSharedUploadMessage(tr("Could not save the protected upload queue."));
+        return;
+    }
+    sharedDestination_ = folderId;
+    sharedUpload_ = true;
+    sharedUploadMessage_ = tr("Uploading shared files…");
+    continueSharedFiles();
+}
+
+void LiveAccount::continueSharedFiles()
+{
+    if (!sharedUpload_) return;
+    if (!canMutate() || sharedPaths_.isEmpty() || id_ != sharedDestination_) {
+        sharedUpload_ = false;
+        sharedDestination_.clear();
+        setSharedUploadMessage(tr("Upload paused. Open the destination and tap Upload here to continue."));
+        return;
+    }
+    const QFileInfo file(sharedPaths_.first());
+    if (file.canonicalFilePath() != file.absoluteFilePath()) {
+        sharedUpload_ = false;
+        sharedDestination_.clear();
+        setSharedUploadMessage(tr("A shared file moved or changed. Discard this batch and share the files again."));
+        return;
+    }
+    uploadFrom(file.absolutePath(), file.fileName(), file.fileName());
+    if (expected_ != UploadReply && sharedUpload_) {
+        sharedUpload_ = false;
+        sharedDestination_.clear();
+        sharedUploadMessage_ = status_;
+        emit changed();
+    }
+}
+
+void LiveAccount::discardSharedFiles()
+{
+    if (sharedUpload_) return;
+    if (offlineReady() && !offline_.uploadBatch().isEmpty() &&
+        !offline_.setUploadBatch(accountIdentity_,QJsonObject())) {
+        setSharedUploadMessage(tr("Could not clear the protected upload queue."));
+        return;
+    }
+    sharedPaths_.clear();
+    sharedTextRam_.reset();
+    queuedUploadFolder_.clear();
+    queuedUploadLabel_.clear();
+    setSharedUploadMessage(tr("Shared upload discarded."));
+}
+
+void LiveAccount::restoreUploadBatch()
+{
+    if (sharedUpload_ || !offline_.accepts(accountIdentity_)) return;
+    const auto batch = offline_.uploadBatch();
+    if (batch.isEmpty()) return;
+    const auto folder = batch.value("folder").toString();
+    const auto paths = batch.value("paths").toArray();
+    if (!mf::drive::id(folder.toStdString()) || paths.isEmpty() || paths.size() > 8) return;
+    QStringList remaining;
+    for (const auto& value : paths) {
+        const auto path = value.toString();
+        if (!QDir::isAbsolutePath(path) || path.size() > 4096 ||
+            !safeName(QFileInfo(path).fileName()) || remaining.contains(path)) return;
+        remaining.append(path);
+    }
+    const bool replacedSelection = !sharedPaths_.isEmpty() && sharedPaths_ != remaining;
+    sharedTextRam_.reset();
+    sharedPaths_ = remaining;
+    queuedUploadFolder_ = folder;
+    queuedUploadLabel_ = batch.value("label").toString();
+    if (replacedSelection)
+        setSharedUploadMessage(tr("Restored an earlier upload. Finish or discard it, then share the new items again."));
+}
+
+bool LiveAccount::persistUploadBatch()
+{
+    if (!offlineReady()) return true;
+    QStringList persistent;
+    const auto temporary = sharedTextRam_ ? sharedTextRam_->path() + QLatin1Char('/') : QString();
+    for (const auto& path : sharedPaths_) {
+        if (temporary.isEmpty() || !path.startsWith(temporary)) persistent.append(path);
+    }
+    if (persistent.isEmpty())
+        return offline_.uploadBatch().isEmpty() || offline_.setUploadBatch(accountIdentity_,QJsonObject());
+    return offline_.setUploadBatch(accountIdentity_,QJsonObject{
+        {"folder",queuedUploadFolder_}, {"label",queuedUploadLabel_},
+        {"paths",QJsonArray::fromStringList(persistent)}});
+}
+
+void LiveAccount::shareFile(const QString& id)
+{
+    startDownload(id, false, true);
+}
+
+void LiveAccount::copyLink(const QString& link)
+{
+    const auto url=link.toStdString();
+    if (active() && !screenOff_ && !touchLocked_ &&
+        (mf::sharing::publicLink(url)||mf::sharing::protectedLink(url)||mf::sharing::albumLink(url)))
+        QGuiApplication::clipboard()->setText(link);
+}
+
+void LiveAccount::copyLinkPart(const QString& link,bool key)
+{
+    if (!active() || screenOff_ || touchLocked_ || !mf::sharing::publicLink(link.toStdString())) return;
+    const int separator=link.indexOf(QLatin1Char('#'));
+    QGuiApplication::clipboard()->setText(key?link.mid(separator+1):link.left(separator));
+}
+
+void LiveAccount::shareAlbum(const QString& id, bool remove)
+{
+    if (!active() || busy() || !mf::drive::id(id.toStdString())) return;
+    if (std::none_of(albums_.cbegin(),albums_.cend(),[&](const QVariant& row){
+        return row.toMap().value("id").toString()==id;
+    })) return;
+    linkItem_.clear();
+    QByteArray frame=(remove?"ALBUM-UNLINK ":"ALBUM-LINK ")+id.toLatin1()+'\n';
+    send(frame,LinkReply,35000);
+}
+
+void LiveAccount::shareLink(const QString& id, bool remove)
+{
+    if (!active() || busy() || viewMode_ == QStringLiteral("RUBBISH") ||
+        !displayed(id) || !mf::drive::id(id.toStdString())) return;
+    linkItem_=id;
+    QByteArray command = (remove ? "UNLINK " : "LINK ") + id.toLatin1() + '\n';
+    send(command, LinkReply, 35000);
+}
+
+void LiveAccount::protectPublicLink(const QString& id,const QString& password)
+{
+    if(!active()||busy()||viewMode_=="RUBBISH"||!displayed(id))return;
+    auto secret=password.toUtf8();
+    if(secret.isEmpty()||secret.size()>256||secret.contains('\0')){
+        wipe(secret);
+        append(tr("Enter a password of up to 256 UTF-8 bytes."));
+        return;
+    }
+    linkItem_=id;
+    auto command=QByteArray("LINK-PROTECT ")+id.toLatin1()+' '+secret.toHex()+'\n';
+    wipe(secret);
+    send(command,LinkReply,35000);
+}
+
+void LiveAccount::expirePublicLink(const QString& id,int days)
+{
+    if(!active()||busy()||viewMode_=="RUBBISH"||!displayed(id)||days<0||days>3650)return;
+    const auto expiry=days?QDateTime::currentMSecsSinceEpoch()/1000+qint64(days)*86400:0;
+    cloudAction_=QStringLiteral("LINK-EXPIRY");
+    auto frame=QByteArray("LINK-EXPIRY ")+id.toLatin1()+' '+QByteArray::number(expiry)+'\n';
+    send(frame,CloudReply,35000);
+}
+
+void LiveAccount::setThumbnailCandidates(const QStringList& ids)
+{
+    thumbnailCandidates_ = ids.mid(0, int(mf::drive::pageSize));
+    if (!thumbnailCandidates_.isEmpty() && thumbnailAttempts_.size()>=96) {
+        const auto previous=thumbnailAttempts_.values();
+        bool changed=false;
+        for (const auto& id:previous) {
+            if (id==thumbnailId_ || thumbnailCandidates_.contains(id)) continue;
+            thumbnailAttempts_.remove(id);
+            const auto url=thumbnails_.take(id);
+            if (!url.isEmpty()) {
+                QFile::remove(url.toLocalFile());
+                changed=true;
+            }
+        }
+        if (changed) emit thumbnailsChanged();
+    }
+    if (thumbnailCandidates_.isEmpty()) thumbnailTimer_.stop();
+    else if (!thumbnailTimer_.isActive()) thumbnailTimer_.start();
+}
+
+QUrl LiveAccount::thumbnail(const QString& id) const
+{
+    return active() && !screenOff_ && !touchLocked_ ? thumbnails_.value(id) : QUrl();
+}
+
+void LiveAccount::fetchNextThumbnail()
+{
+    if (!active() || busy() || screenOff_ || touchLocked_ || !cache_ ||
+        viewMode_ == QStringLiteral("RUBBISH")) return;
+    for (const auto& id : thumbnailCandidates_) {
+        if (thumbnailAttempts_.contains(id) || !displayed(id) || !mf::drive::id(id.toStdString()))
+            continue;
+        if (thumbnailAttempts_.size() >= 256) break;
+        thumbnailAttempts_.insert(id);
+        thumbnailId_ = id;
+        QByteArray command = "THUMBNAIL " + id.toLatin1() + '\n';
+        send(command, ThumbnailReply, 35000);
+        return;
+    }
+    thumbnailTimer_.stop();
+}
+
+namespace {
+const QString advancedPreviewWorker=QStringLiteral("/usr/libexec/harbour-megafish/image-codecs/megafish-preview");
+
+QString advancedImageKind(const QString& suffix)
+{
+    if(suffix=="heic"||suffix=="heif"||suffix=="hif")return QStringLiteral("heif");
+    static const QStringList raw={"dng","cr2","cr3","crw","nef","nrw","arw","raf","rw2","orf","pef","srw","raw"};
+    return raw.contains(suffix)?QStringLiteral("raw"):QString();
+}
+
+bool loadAdvancedPreview(const QString& source,const QString& kind,const QString& target)
+{
+    if(kind.isEmpty()||!QFileInfo(advancedPreviewWorker).isExecutable()||
+       QFileInfo(source).size()>160*1024*1024)return false;
+    QProcess decoder;
+    QProcessEnvironment environment;
+    environment.insert(QStringLiteral("LC_ALL"),QStringLiteral("C"));
+    decoder.setProcessEnvironment(environment);
+    decoder.setStandardInputFile(QStringLiteral("/dev/null"));
+    decoder.setStandardErrorFile(QStringLiteral("/dev/null"));
+    decoder.start(advancedPreviewWorker,QStringList{kind,source});
+    if(!decoder.waitForStarted(1500))return false;
+    if(!decoder.waitForFinished(14000)){
+        decoder.kill();
+        decoder.waitForFinished(1500);
+        return false;
+    }
+    if(decoder.exitStatus()!=QProcess::NormalExit||decoder.exitCode()!=0)return false;
+    auto encoded=decoder.readAllStandardOutput();
+    QImage decoded;
+    if(encoded.size()<=8*1024*1024){
+        QBuffer buffer(&encoded);
+        if(buffer.open(QIODevice::ReadOnly)){
+            QImageReader reader(&buffer);
+            const auto format=reader.format();
+            const auto size=reader.size();
+            if((format=="ppm"||format=="jpeg")&&size.isValid()&&size.width()<=16000&&size.height()<=16000&&
+               qint64(size.width())*size.height()<=64000000){
+                reader.setAutoTransform(true);
+                reader.setScaledSize(size.boundedTo(size.scaled(1600,1600,Qt::KeepAspectRatio)));
+                decoded=reader.read();
+            }
+        }
+    }
+    wipe(encoded);
+    return !decoded.isNull()&&decoded.save(target,"PNG");
+}
+
+bool loadPreview(const QString& source, const QString& destination, int maximumSide)
+{
+    QImageReader reader(source);
+    reader.setDecideFormatFromContent(true);
+    const auto format = reader.format().toLower();
+    if (format != "jpeg" && format != "png" && format != "webp" &&
+        format != "gif" && format != "heic" && format != "heif" &&
+        format != "avif" && format != "tiff" && format != "tif" &&
+        format != "dng" && format != "cr2" && format != "cr3" &&
+        format != "nef" && format != "arw" && format != "raf" &&
+        format != "rw2" && format != "orf" && format != "raw") return false;
+    const auto dim = reader.size();
+    const bool scaledJpeg = format=="jpeg" && reader.supportsOption(QImageIOHandler::ScaledSize);
+    const auto pixelLimit = scaledJpeg ? 120000000 : 12000000;
+    const auto sideLimit = scaledJpeg ? 20000 : 8192;
+    if (!dim.isValid() || dim.width() > sideLimit || dim.height() > sideLimit ||
+        qint64(dim.width()) * dim.height() > pixelLimit) return false;
+    reader.setAutoTransform(true);
+    if (dim.width() > maximumSide || dim.height() > maximumSide)
+        reader.setScaledSize(dim.scaled(maximumSide, maximumSide, Qt::KeepAspectRatio));
+    const auto image = reader.read();
+    return !image.isNull() && image.save(destination, "PNG");
+}
+
+bool previewImage(const QString& suffix)
+{
+    if (suffix=="jpg" || suffix=="jpeg" || suffix=="png" || suffix=="webp") return true;
+    if(QFileInfo(advancedPreviewWorker).isExecutable()&&!advancedImageKind(suffix).isEmpty())return true;
+    static const QStringList optional={"gif","heic","heif","avif","tiff","tif","dng","cr2","cr3","nef","arw","raf","rw2","orf","raw"};
+    return optional.contains(suffix) && QImageReader::supportedImageFormats().contains(suffix.toLatin1());
+}
+
+bool previewText(const QString& suffix)
+{
+    static const QStringList text = {
+        "txt","md","markdown","rst","adoc","csv","tsv","log",
+        "py","pyw","tex","sty","cls","bib","sh","bash","zsh","fish",
+        "js","mjs","cjs","ts","jsx","tsx","qml","json","jsonl","yaml","yml","toml","ini","cfg","conf",
+        "xml","svg","html","htm","css","scss","sql","c","cc","cpp","h","hpp","java","kt","rs","go","rb","r","lua"
+    };
+    return text.contains(suffix);
+}
+
+QString nativePreviewKind(const QString& suffix)
+{
+    if (suffix=="pdf") return QStringLiteral("pdf");
+    if (mf::supportsOfficePreview(suffix)) return QStringLiteral("office");
+    if (suffix=="mp4" || suffix=="m4v" || suffix=="webm" || suffix=="mkv" || suffix=="mov")
+        return QStringLiteral("video");
+    if (suffix=="mp3" || suffix=="wav" || suffix=="flac" || suffix=="ogg" || suffix=="opus" || suffix=="m4a")
+        return QStringLiteral("audio");
+    return {};
+}
+
+bool canPreviewLocalFile(const QString& name, quint64 bytes)
+{
+    if (!bytes || bytes > mf::download::maxBytes) return false;
+    const auto suffix = QFileInfo(name).suffix().toLower();
+    const auto kind = nativePreviewKind(suffix);
+    if (kind == "office") return bytes <= mf::maxOfficePreviewBytes;
+    return previewImage(suffix) || !kind.isEmpty() ||
+        (previewText(suffix) && bytes <= 256 * 1024);
+}
+
+QUrl stageNativePreview(const QString& source, const QString& suffix, quint64 bytes, const QDir& directory)
+{
+    const QFileInfo input(source);
+    if (!input.isFile() || input.isSymLink() || !bytes || quint64(input.size())!=bytes) return {};
+    const auto path=directory.filePath(QStringLiteral("preview.")+suffix);
+    return QFile::rename(source,path) ? QUrl::fromLocalFile(path) : QUrl();
+}
+
+bool readFilePreview(const QString& source, const QString& name, quint64 bytes,
+                     const QDir& directory, QUrl& url, QString& text)
+{
+    const QFileInfo inputInfo(source);
+    if (!inputInfo.isFile() || inputInfo.isSymLink() || quint64(inputInfo.size()) != bytes) return false;
+    const auto suffix = QFileInfo(name).suffix().toLower();
+    if (previewImage(suffix)) {
+        if (suffix=="gif" && bytes<=8*1024*1024) {
+            QImageReader reader(source);
+            const auto size=reader.size();
+            if (reader.format().toLower()=="gif" && size.isValid() && reader.supportsAnimation() &&
+                qint64(size.width())*size.height()<=2000000) {
+                const int frames=reader.imageCount();
+                const auto animated=directory.filePath(QStringLiteral("preview.gif"));
+                if (frames>1 && frames<=300 && QFile::copy(source,animated)) {
+                    url=QUrl::fromLocalFile(animated);
+                    return true;
+                }
+            }
+        }
+        const auto image = directory.filePath(QStringLiteral("preview.png"));
+        if (!loadAdvancedPreview(source,advancedImageKind(suffix),image)&&!loadPreview(source,image,1600))return false;
+        url = QUrl::fromLocalFile(image);
+        return true;
+    }
+    if (!previewText(suffix) || bytes > 256 * 1024) return false;
+    QFile input(source);
+    if (!input.open(QIODevice::ReadOnly)) return false;
+    auto data = input.read(qint64(bytes) + 1);
+    if (quint64(data.size()) != bytes) return false;
+    const QByteArray utf16le("\xff\xfe", 2), utf16be("\xfe\xff", 2);
+    if (data.startsWith(utf16le) || data.startsWith(utf16be)) {
+        if (data.size()<4 || data.size()%2) return false;
+        const auto codec=QTextCodec::codecForName(data.startsWith(utf16le)?"UTF-16LE":"UTF-16BE");
+        if (!codec) return false;
+        QTextCodec::ConverterState state;
+        text=codec->toUnicode(data.constData()+2,data.size()-2,&state);
+        return !state.invalidChars && !text.contains(QChar(0)) && !text.isEmpty();
+    }
+    if (data.startsWith(QByteArray("\xef\xbb\xbf", 3))) data.remove(0,3);
+    if (data.contains('\0')) return false;
+    text = QString::fromUtf8(data);
+    return text.toUtf8() == data && !text.isEmpty();
+}
+}
+
+bool LiveAccount::handleSharingReply(bool exited)
+{
+    if (expected_ != LinkReply && expected_ != ThumbnailReply) return false;
+    if (exited || output_.size() > 300) {
+        stop(tr("Invalid sharing or thumbnail reply."));
+        return true;
+    }
+    if (!output_.endsWith('\n')) return true;
+    const auto kind = expected_;
+    expected_ = None;
+    deadline_.stop();
+    if (kind == LinkReply) {
+        const auto line = output_.trimmed();
+        const auto id=linkItem_;
+        linkItem_.clear();
+        wipe(output_);
+        if (line == "LINK-REMOVED") {
+            if (viewMode_=="LINKS") refresh();
+            append(tr("Public link removed."));
+        }
+        else if (line == "LINK-REFUSED") append(tr("The public link could not be changed."));
+        else if (line.startsWith("LINK ") &&
+                 (mf::sharing::publicLink(line.mid(5).toStdString())||mf::sharing::protectedLink(line.mid(5).toStdString()))) {
+            emit changed();
+            if (active() && !screenOff_ && !touchLocked_) emit publicLinkReady(QString::fromLatin1(line.mid(5)),id);
+        } else if (line.startsWith("ALBUM-LINK ") && mf::sharing::albumLink(line.mid(11).toStdString())) {
+            emit changed();
+            if (active() && !screenOff_ && !touchLocked_) emit publicLinkReady(QString::fromLatin1(line.mid(11)),QString());
+        } else stop(tr("Invalid public link reply."));
+        return true;
+    }
+
+    const bool available = output_ == "THUMBNAIL-OK\n";
+    const bool missing = output_ == "THUMBNAIL-NONE\n";
+    wipe(output_);
+    if (!cache_ || (!available && !missing)) {
+        stop(tr("Invalid thumbnail reply."));
+        return true;
+    }
+    if (available) {
+        const QDir dir(cache_->path());
+        const auto source = dir.filePath(QString::fromLatin1(mf::sharing::thumbnailFile));
+        const auto destination = dir.filePath(QStringLiteral("thumbnail-") + thumbnailId_ + QStringLiteral(".png"));
+        if (loadPreview(source, destination, 240)) {
+            thumbnails_.insert(thumbnailId_, QUrl::fromLocalFile(destination));
+            emit thumbnailsChanged();
+        }
+        if (!QFile::remove(source)) {
+            stop(tr("Could not clear thumbnail staging."));
+            return true;
+        }
+    }
+    thumbnailId_.clear();
+    emit changed();
+    return true;
+}
+
+void LiveAccount::clearPreviews()
+{
+    thumbnailTimer_.stop();
+    thumbnailCandidates_.clear();
+    thumbnailAttempts_.clear();
+    thumbnails_.clear();
+    thumbnailId_.clear();
+    clearFilePreview();
+    mediaId_.clear();mediaName_.clear();mediaKind_.clear();mediaBytes_=mediaRequested_=0;
+    previewNode_.clear();
+    comparisonPending_=false;
+    comparisonRam_.reset();syncComparison_.clear();comparisonName_.clear();comparisonBytes_=0;
+    emit previewCleared();
+    emit thumbnailsChanged();
+}
+
+namespace {
+constexpr quint64 comparisonLimit=8*1024*1024;
+
+QVariantMap readComparisonSample(const QString& source,const QString& name,quint64 bytes,const QDir& dir)
+{
+    if(!bytes||bytes>comparisonLimit)return {};
+    const auto suffix=QFileInfo(name).suffix().toLower();
+    if(nativePreviewKind(suffix)=="office"){
+        const auto document=stageNativePreview(source,suffix,bytes,dir);
+        if(document.isEmpty())return {};
+        const auto preview=mf::readOfficePreview(document.toLocalFile());
+        return preview.text.isEmpty()?QVariantMap():QVariantMap{{"text",preview.text.left(20*1024)}};
+    }
+    QUrl image;
+    QString text;
+    if(!readFilePreview(source,name,bytes,dir,image,text))return {};
+    return {{"text",text.left(20*1024)},{"image",image}};
+}
+}
+
+void LiveAccount::clearSyncComparison()
+{
+    comparisonRam_.reset();
+    syncComparison_.clear();
+    emit changed();
+}
+
+void LiveAccount::compareSyncConflict(const QString& rule,const QString& path)
+{
+    if(!canSync()||comparisonPending_||!cache_)return;
+    QVariantMap conflict;
+    for(const auto& value:resolvableConflicts_){
+        const auto row=value.toMap();
+        if(row.value("path").toString()==path&&row.value("rule").toString()==rule){conflict=row;break;}
+    }
+    if(conflict.isEmpty()||conflict.value("deletion").toBool())return;
+    const auto name=QFileInfo(path).fileName();
+    if(!safeName(name))return;
+    auto ram=privateRamDirectory();
+    if(!ram){append(tr("Private RAM storage is unavailable."));return;}
+    const QDir dir(ram->path());
+    if(!dir.mkdir("local")||!dir.mkdir("cloud"))return;
+    const QDir local(dir.filePath("local"));
+    comparisonRam_=std::move(ram);
+    syncComparison_={{"path",path}};
+    const auto config=offline_.syncRules().value(rule).toObject();
+    const auto root=syncRoot(config);
+    const auto filename=QDir(root).filePath(path);
+    const auto parent=QFileInfo(filename).absolutePath();
+    const auto localBytes=conflict.value("localBytes").toULongLong();
+    std::uint64_t copied=0;
+    QVariantMap localSample;
+    if(!root.isEmpty()&&filename.startsWith(root+'/')&&approvedDeviceDirectory(parent)&&
+       localBytes<=comparisonLimit&&mf::upload::stage(QFile::encodeName(parent).toStdString(),
+           QFile::encodeName(name).toStdString(),QFile::encodeName(local.path()).toStdString(),copied)){
+        const auto staged=local.filePath(QString::fromLatin1(mf::upload::payload));
+        if(copied==localBytes&&fileHash(staged)==conflict.value("localHash").toByteArray())
+            localSample=readComparisonSample(staged,name,copied,local);
+    }
+    syncComparison_.insert("local",localSample);
+    const auto remote=conflict.value("cloud").toString(), folder=conflict.value("cloudParent").toString();
+    const auto bytes=conflict.value("cloudBytes").toULongLong();
+    if(!bytes||bytes>comparisonLimit||(prefs_.wifiTransfers()&&!wifiAvailable())||
+       !mf::drive::id(remote.toStdString())||!mf::drive::id(folder.toStdString())||!prepareProgress(bytes)){
+        emit changed();return;
+    }
+    comparisonBytes_=bytes;comparisonName_=name;comparisonPending_=true;
+    QByteArray frame="QUEUED-GET "+folder.toLatin1()+' '+remote.toLatin1()+' '+name.toUtf8().toHex()+' '+QByteArray::number(bytes)+'\n';
+    send(frame,DownloadReply,630000);
+}
+
+void LiveAccount::finishSyncComparison(bool success)
+{
+    comparisonPending_=false;
+    if(!cache_)return;
+    const auto payload=QDir(cache_->path()).filePath(QString::fromLatin1(mf::download::payload));
+    if(success&&comparisonRam_&&active()&&!screenOff_&&!touchLocked_){
+        const QDir dir(QDir(comparisonRam_->path()).filePath("cloud"));
+        syncComparison_.insert("cloud",readComparisonSample(payload,comparisonName_,comparisonBytes_,dir));
+    }
+    if(QFileInfo::exists(payload)&&!QFile::remove(payload)){
+        stop(tr("Could not clear the private comparison preview."));return;
+    }
+    comparisonName_.clear();comparisonBytes_=0;
+    emit changed();
+}
+
+void LiveAccount::clearFilePreview()
+{
+    previewTicket_ = 0;
+    nativePreviewSource_ = QUrl();
+    mediaTimer_.stop();
+    mediaStream_.reset();
+    previewRam_.reset();
+}
+
+void LiveAccount::releasePreview(int ticket)
+{
+    if (ticket && ticket == previewTicket_) clearFilePreview();
+}
+
+int LiveAccount::nextPreviewTicket()
+{
+    if (previewCounter_ == std::numeric_limits<int>::max()) previewCounter_ = 0;
+    return previewTicket_ = ++previewCounter_;
+}
+
+QVariantMap LiveAccount::readOfficePreview(const QUrl& source) const
+{
+    if (!previewRam_ || !source.isLocalFile() || source != nativePreviewSource_ ||
+        screenOff_ || touchLocked_ || !foreground()) return {};
+    const auto preview = mf::readOfficePreview(source.toLocalFile());
+    if (preview.text.isEmpty()) return {};
+    return {{QStringLiteral("text"), preview.text}, {QStringLiteral("table"), preview.table},
+        {QStringLiteral("truncated"), preview.truncated}};
+}
+
+bool LiveAccount::previewOffline(const QString& id, const QString& file)
+{
+    if (!offlineReady() || syncing() || !foreground() || screenOff_ || touchLocked_) return false;
+    const auto copy=offline_.copy(id);
+    quint64 expectedBytes = 0;
+    for(const auto& item:copy.files){
+        if (QString::fromLatin1(item.object) != file) continue;
+        if (!canPreviewLocalFile(item.path.last(), item.bytes)) break;
+        expectedBytes = item.bytes;
+        break;
+    }
+    if (!expectedBytes) return false;
+    auto ram = privateRamDirectory();
+    if (!ram) {
+        append(tr("Private RAM storage is unavailable."));
+        return false;
+    }
+    if (QStorageInfo(ram->path()).bytesAvailable() < qint64(expectedBytes + 8*1024*1024)) {
+        append(tr("Not enough private preview space."));
+        return false;
+    }
+    QString name;
+    quint64 bytes = 0;
+    const QDir directory(ram->path());
+    const auto source = directory.filePath(QStringLiteral("decrypted"));
+    if (!offline_.decrypt(id, file, source, name, bytes)) {
+        append(tr("Could not authenticate the offline copy."));
+        return false;
+    }
+
+    QString text;
+    QUrl url;
+    const auto suffix=QFileInfo(name).suffix().toLower();
+    const auto kind=nativePreviewKind(suffix);
+    const auto document=kind.isEmpty()?QUrl():stageNativePreview(source,suffix,bytes,directory);
+    if (document.isEmpty() && !readFilePreview(source, name, bytes, directory, url, text)) {
+        append(tr("Use Export and open to view this file in another app."));
+        return false;
+    }
+    if (document.isEmpty() && !QFile::remove(source)) {
+        append(tr("Could not clear private preview staging."));
+        return false;
+    }
+    clearFilePreview();
+    const int ticket = nextPreviewTicket();
+    nativePreviewSource_=document;
+    if (!document.isEmpty() || !url.isEmpty()) previewRam_ = std::move(ram);
+    if (document.isEmpty()) emit filePreviewReady(url, text, name, id, file, ticket);
+    else emit nativePreviewReady(document,kind,name,id,file,ticket);
+    return true;
+}
+
+bool LiveAccount::canPreview(const QVariantMap& entry) const
+{
+    if (!entry.value(QStringLiteral("canDownload")).toBool()) return false;
+    const auto bytes = entry.value(QStringLiteral("bytes")).toULongLong();
+    if (bytes > mf::download::maxBytes) return canStream(entry);
+    return canPreviewLocalFile(entry.value(QStringLiteral("name")).toString(), bytes);
+}
+
+bool LiveAccount::canPreviewImage(const QVariantMap& entry) const
+{
+    const auto suffix=QFileInfo(entry.value("name").toString()).suffix().toLower();
+    const auto bytes=entry.value("bytes").toULongLong();
+    return bytes && bytes<=mf::download::maxBytes && previewImage(suffix) &&
+        (entry.value("canDownload").toBool() || entry.value("previewable").toBool());
+}
+
+void LiveAccount::previewCloud(const QString& id)
+{
+    previewCloudFor(id, 0);
+}
+
+void LiveAccount::previewNextPhoto(const QString& id, int ticket)
+{
+    if (ticket && ticket == previewTicket_) previewCloudFor(id, ticket);
+}
+
+void LiveAccount::previewCloudFor(const QString& id, int owner)
+{
+    if (!active() || busy() || viewMode_ == QStringLiteral("RUBBISH")) return;
+    if(prefs_.wifiTransfers()&&!wifiAvailable()){append(tr("Connect to Wi-Fi to download this preview."));return;}
+    for (const auto& value : browserEntries_) {
+        const auto entry = value.toMap();
+        if (entry.value(QStringLiteral("id")).toString() != id || !canPreview(entry)) continue;
+        const auto bytes=entry.value(QStringLiteral("bytes")).toULongLong();
+        const auto free=cache_ ? QStorageInfo(cache_->path()).bytesAvailable() : 0;
+        if (bytes > mf::download::maxBytes || free < qint64(bytes + 8*1024*1024)) {
+            if (canStream(entry)) streamCloud(id);
+            else append(tr("Not enough private preview space."));
+            return;
+        }
+        previewNode_=id;
+        previewOwner_=owner;
+        previewAfterDownload_ = true;
+        if (!downloadItem(entry, false)) {
+            previewAfterDownload_ = false;
+            previewNode_.clear();
+            append(tr("Could not prepare a private preview."));
+        }
+        return;
+    }
+}
+
+void LiveAccount::finishCloudPreview(bool complete, bool cancelled)
+{
+    previewAfterDownload_ = false;
+    const auto id=previewNode_;
+    const int owner = previewOwner_;
+    previewOwner_ = 0;
+    previewNode_.clear();
+    const QString name = downloadName_;
+    const quint64 bytes = downloadBytes_;
+    downloadName_.clear();
+    downloadBytes_ = 0;
+    transferName_.clear();
+    if (!complete || !cache_) {
+        append(cancelled ? tr("Preview cancelled.") : tr("Could not download the preview."));
+        return;
+    }
+    const auto source = QDir(cache_->path()).filePath(QString::fromLatin1(mf::download::payload));
+    if (id.isEmpty() || (owner && owner != previewTicket_) || !foreground() || screenOff_ || touchLocked_) {
+        if (!QFile::remove(source)) stop(tr("Could not remove the private preview staging file."));
+        else emit changed();
+        return;
+    }
+    auto ram = privateRamDirectory();
+    QUrl url;
+    QString text;
+    const auto suffix=QFileInfo(name).suffix().toLower();
+    const auto kind=nativePreviewKind(suffix);
+    const auto document=ram && !kind.isEmpty()?stageNativePreview(source,suffix,bytes,QDir(ram->path())):QUrl();
+    const bool ready = !document.isEmpty() || (ram && readFilePreview(source, name, bytes, QDir(ram->path()), url, text));
+    if (document.isEmpty() && !QFile::remove(source)) {
+        stop(tr("Could not remove the private preview staging file."));
+        return;
+    }
+    if (!ready) {
+        append(tr("Preview unavailable. Use Open in Sailfish from the file's actions."));
+        return;
+    }
+    clearFilePreview();
+    const int ticket = nextPreviewTicket();
+    nativePreviewSource_=document;
+    if (!document.isEmpty() || !url.isEmpty()) previewRam_ = std::move(ram);
+    status_.clear();
+    emit changed();
+    if (active() && !screenOff_ && !touchLocked_) {
+        if (document.isEmpty()) emit filePreviewReady(url, text, name, QString(), id, ticket);
+        else emit nativePreviewReady(document,kind,name,QString(),id,ticket);
+    }
+}
