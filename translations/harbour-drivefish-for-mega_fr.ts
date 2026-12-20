@@ -737,10 +737,6 @@
             <translation>Des dossiers</translation>
         </message>
         <message>
-            <source>Search options</source>
-            <translation>Options de recherche</translation>
-        </message>
-        <message>
             <source>Photos</source>
             <translation>Les photos</translation>
         </message>
@@ -843,6 +839,14 @@
         <message>
             <source>File Requests</source>
             <translation>Les demandes de fichiers</translation>
+        </message>
+        <message>
+            <source>Offline</source>
+            <translation>En ligne</translation>
+        </message>
+        <message>
+            <source>Filters</source>
+            <translation>Filters</translation>
         </message>
     </context>
     <context>
@@ -980,40 +984,16 @@
     <context>
         <name>DeviceFolderPage</name>
         <message>
-            <source>Phone folder</source>
-            <translation>Dossier de téléphone</translation>
-        </message>
-        <message>
-            <source>Location</source>
-            <translation>Localisation</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Des téléchargements</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>Documents</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>Des photos</translation>
-        </message>
-        <message>
-            <source>Videos</source>
-            <translation>Vidéos</translation>
-        </message>
-        <message>
-            <source>Music</source>
-            <translation>Musique</translation>
-        </message>
-        <message>
             <source>Use this folder</source>
             <translation>Utilisez ce dossier</translation>
         </message>
         <message>
             <source>Up one folder</source>
             <translation>Un dossier à l'étage</translation>
+        </message>
+        <message>
+            <source>Choose folder</source>
+            <translation>Choose folder</translation>
         </message>
     </context>
     <context>
@@ -2886,10 +2866,6 @@
             <translation>Finissez ou rejetez le téléchargement en attente avant d'ajouter d'autres fichiers.</translation>
         </message>
         <message>
-            <source>Choose readable files with distinct names.</source>
-            <translation>Choisissez des fichiers lisibles avec des noms distincts.</translation>
-        </message>
-        <message>
             <source>Sailfish Share opened DriveFish without delivering a file. Try sharing from Documents or Downloads.</source>
             <translation>Sailfish La part a ouvert DriveFish sans fournir de fichier. Tentez de partager à partir de documents ou téléchargements.</translation>
         </message>
@@ -3564,10 +3540,6 @@
             <translation>Le téléchargement en file d'attente n'est pas disponible.</translation>
         </message>
         <message>
-            <source>Could not prepare the large queued download in Downloads.</source>
-            <translation>Ne pouvait pas préparer le téléchargement en grande file d'attente dans Les téléchargements.</translation>
-        </message>
-        <message>
             <source>Could not prepare the queued download.</source>
             <translation>Je n'ai pas pu préparer le téléchargement en file d'attente.</translation>
         </message>
@@ -3610,10 +3582,6 @@
             <translation>Résultats de transfert en file d'attente invalide.</translation>
         </message>
         <message>
-            <source>Saved in Downloads</source>
-            <translation>Enregistré dans les téléchargements</translation>
-        </message>
-        <message>
             <source>The transfer stopped or could not be saved.</source>
             <translation>Le transfert a été arrêté ou ne peut être sauvé.</translation>
         </message>
@@ -3640,10 +3608,6 @@
         <message>
             <source>Protected transfer queue unavailable.</source>
             <translation>La file de transfert protégée est indisponible.</translation>
-        </message>
-        <message>
-            <source>Could not save the file in Downloads.</source>
-            <translation>Je n'ai pas pu enregistrer le fichier dans les téléchargements.</translation>
         </message>
         <message>
             <source>Could not clear private transfer staging.</source>
@@ -3842,12 +3806,44 @@
             <translation>Impossible de déplacer le coffre hors ligne.</translation>
         </message>
         <message>
-            <source>Reinsert the SD card to open the offline vault.</source>
-            <translation>Réinsérez la carte SD pour ouvrir le coffre hors ligne.</translation>
-        </message>
-        <message>
             <source>Open DriveFish</source>
             <translation>Ouvrez le DriveFish</translation>
+        </message>
+        <message>
+            <source>Choose readable files or folders with distinct names.</source>
+            <translation>Choose readable files or folders with distinct names.</translation>
+        </message>
+        <message>
+            <source>Upload selection complete.</source>
+            <translation>Upload selection complete.</translation>
+        </message>
+        <message>
+            <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
+            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
+        </message>
+        <message>
+            <source>The default download folder is unavailable.</source>
+            <translation>The default download folder is unavailable.</translation>
+        </message>
+        <message>
+            <source>The queued download folder is unavailable.</source>
+            <translation>The queued download folder is unavailable.</translation>
+        </message>
+        <message>
+            <source>Could not prepare the queued download in its destination folder.</source>
+            <translation>Could not prepare the queued download in its destination folder.</translation>
+        </message>
+        <message>
+            <source>Saved in the destination folder</source>
+            <translation>Saved in the destination folder</translation>
+        </message>
+        <message>
+            <source>Could not save the file in the destination folder.</source>
+            <translation>Could not save the file in the destination folder.</translation>
+        </message>
+        <message>
+            <source>Reconnect the memory card or restore the offline storage folder.</source>
+            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
         </message>
     </context>
     <context>
@@ -4006,6 +4002,10 @@
             <source>Open in Sailfish</source>
             <translation>Ouvert dans le saumon</translation>
         </message>
+        <message>
+            <source>This video could not be played here. Try opening it in Sailfish.</source>
+            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
+        </message>
     </context>
     <context>
         <name>NewFileRequestDialog</name>
@@ -4142,6 +4142,14 @@
             <source>Not enough free space.</source>
             <translation>Espace libre insuffisant.</translation>
         </message>
+        <message>
+            <source>Choose a storage folder</source>
+            <translation>Choose a storage folder</translation>
+        </message>
+        <message>
+            <source>Internal storage</source>
+            <translation>Internal storage</translation>
+        </message>
     </context>
     <context>
         <name>OfflinePage</name>
@@ -4261,6 +4269,34 @@
             <source>Available offline</source>
             <translation>Disponible hors ligne</translation>
         </message>
+        <message>
+            <source>All files</source>
+            <translation>All files</translation>
+        </message>
+        <message>
+            <source>Photos</source>
+            <translation>Les photos</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Vidéos</translation>
+        </message>
+        <message>
+            <source>Audio</source>
+            <translation>Audio</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Documents</translation>
+        </message>
+        <message>
+            <source>Archives</source>
+            <translation>Les archives</translation>
+        </message>
+        <message>
+            <source>File type</source>
+            <translation>Type de fichier</translation>
+        </message>
     </context>
     <context>
         <name>OfflinePreviewPage</name>
@@ -4378,24 +4414,24 @@
             <translation>Déverrouillez le PDF</translation>
         </message>
         <message>
-            <source>Previous page</source>
-            <translation>Page précédente</translation>
-        </message>
-        <message>
             <source>%1 of %2</source>
             <translation>%1 sur %2</translation>
         </message>
         <message>
-            <source>Next page</source>
-            <translation>La page suivante</translation>
+            <source>Previous</source>
+            <translation>Précédent</translation>
         </message>
         <message>
-            <source>Zoom in</source>
-            <translation>Zoom dans</translation>
+            <source>Next</source>
+            <translation>- Je suis là.</translation>
         </message>
         <message>
-            <source>Fit width</source>
-            <translation>Largeur adaptée</translation>
+            <source>Continuous</source>
+            <translation>Continuous</translation>
+        </message>
+        <message>
+            <source>Single page</source>
+            <translation>Single page</translation>
         </message>
     </context>
     <context>
@@ -4867,8 +4903,8 @@
             <translation>Des téléchargements</translation>
         </message>
         <message>
-            <source>Use Downloads</source>
-            <translation>Utilisez les téléchargements</translation>
+            <source>Use default folder</source>
+            <translation>Utilisez le dossier par défaut</translation>
         </message>
     </context>
     <context>
@@ -5257,10 +5293,6 @@
             <translation>Copie du rapport de diagnostic</translation>
         </message>
         <message>
-            <source>Show Photos tab</source>
-            <translation>Afficher l’onglet Photos</translation>
-        </message>
-        <message>
             <source>MEGA account</source>
             <translation>Compte MEGA</translation>
         </message>
@@ -5269,24 +5301,20 @@
             <translation>Transfers</translation>
         </message>
         <message>
-            <source>Navigation</source>
-            <translation>Navigation</translation>
-        </message>
-        <message>
-            <source>Photos is in the bottom bar</source>
-            <translation>Photos est dans la barre inférieure</translation>
-        </message>
-        <message>
-            <source>Photos is a shortcut in Drive</source>
-            <translation>Photos est un raccourci dans le Drive</translation>
-        </message>
-        <message>
             <source>Account</source>
             <translation>Compte</translation>
         </message>
         <message>
             <source>Cloud storage</source>
             <translation>Stockage dans le cloud</translation>
+        </message>
+        <message>
+            <source>Storage</source>
+            <translation>Réservation</translation>
+        </message>
+        <message>
+            <source>Download and sync folders</source>
+            <translation>Download and sync folders</translation>
         </message>
     </context>
     <context>
@@ -5432,10 +5460,6 @@ Fermez l'application et rouvrez-la.</translation>
             <translation>Synchronisation uniquement pour téléchargement</translation>
         </message>
         <message>
-            <source>Choose an existing phone folder</source>
-            <translation>Choisissez un dossier téléphonique existant</translation>
-        </message>
-        <message>
             <source>Camera roll</source>
             <translation>Rouleau de caméra</translation>
         </message>
@@ -5462,6 +5486,10 @@ Fermez l'application et rouvrez-la.</translation>
         <message>
             <source>Sync changes in both directions. The local folder is readable by other apps. Use Offline files for an encrypted local copy.</source>
             <translation>Simuler les changements dans les deux sens. Le dossier local est lisible par d' autres applications. Utilisez des fichiers hors ligne pour une copie locale cryptée.</translation>
+        </message>
+        <message>
+            <source>Choose device or memory card folder</source>
+            <translation>Choose device or memory card folder</translation>
         </message>
     </context>
     <context>
@@ -5939,13 +5967,33 @@ Fermez l'application et rouvrez-la.</translation>
             <source>Resume folder copy</source>
             <translation>Reprendre la copie du dossier</translation>
         </message>
+        <message>
+            <source>Transfer type</source>
+            <translation>Transfer type</translation>
+        </message>
+        <message>
+            <source>All transfers</source>
+            <translation>All transfers</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Des téléchargements</translation>
+        </message>
+        <message>
+            <source>Uploads</source>
+            <translation>Uploads</translation>
+        </message>
+        <message>
+            <source>Filter by filename</source>
+            <translation>Filter by filename</translation>
+        </message>
+        <message>
+            <source>No matching transfers.</source>
+            <translation>No matching transfers.</translation>
+        </message>
     </context>
     <context>
         <name>UploadDialog</name>
-        <message>
-            <source>Upload a folder</source>
-            <translation>Télécharger un dossier</translation>
-        </message>
         <message>
             <source>Import MEGA link</source>
             <translation>Lien MEGA à l'importation</translation>
@@ -5975,34 +6023,6 @@ Fermez l'application et rouvrez-la.</translation>
             <translation>Destination</translation>
         </message>
         <message>
-            <source>Location</source>
-            <translation>Localisation</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Des téléchargements</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>Documents</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>Des photos</translation>
-        </message>
-        <message>
-            <source>Videos</source>
-            <translation>Vidéos</translation>
-        </message>
-        <message>
-            <source>Music</source>
-            <translation>Musique</translation>
-        </message>
-        <message>
-            <source>Removable storage</source>
-            <translation>Conservation amovible</translation>
-        </message>
-        <message>
             <source>Choose a file in Sailfish</source>
             <translation>Choisissez un fichier dans Sailfish</translation>
         </message>
@@ -6019,16 +6039,36 @@ Fermez l'application et rouvrez-la.</translation>
             <translation>Aucun dossier admissible ici.</translation>
         </message>
         <message>
-            <source>Select up to eight files with distinct names, up to 8 GiB each.</source>
-            <translation>Sélectionnez jusqu'à huit fichiers avec des noms distincts, chacun jusqu'à 8 GiB.</translation>
-        </message>
-        <message>
             <source>Clear %1 selected</source>
             <translation>Clé %1 sélectionné</translation>
         </message>
         <message>
             <source>Selected</source>
             <translation>Sélectionnée</translation>
+        </message>
+        <message>
+            <source>Deselect this folder</source>
+            <translation>Deselect this folder</translation>
+        </message>
+        <message>
+            <source>Select this folder</source>
+            <translation>Select this folder</translation>
+        </message>
+        <message>
+            <source>Select a file up to 8 GiB.</source>
+            <translation>Select a file up to 8 GiB.</translation>
+        </message>
+        <message>
+            <source>Select up to eight files or folders. Open a folder to browse it, or tap its selection icon.</source>
+            <translation>Select up to eight files or folders. Open a folder to browse it, or tap its selection icon.</translation>
+        </message>
+        <message>
+            <source>Deselect folder</source>
+            <translation>Deselect folder</translation>
+        </message>
+        <message>
+            <source>Select folder</source>
+            <translation>Select folder</translation>
         </message>
     </context>
     <context>
@@ -6255,34 +6295,16 @@ Fermez l'application et rouvrez-la.</translation>
             <translation>Sélection de sortie</translation>
         </message>
         <message>
-            <source>Clear selection</source>
-            <translation>Sélection claire</translation>
-        </message>
-        <message>
             <source>Actions</source>
             <translation>Les actions</translation>
         </message>
-    </context>
-    <context>
-        <name>WorkspaceDock</name>
         <message>
-            <source>Drive</source>
-            <translation>Cloud Drive</translation>
+            <source>All</source>
+            <translation>Tout le monde</translation>
         </message>
         <message>
-            <source>Photos</source>
-            <translation>Les photos</translation>
-        </message>
-        <message>
-            <source>Offline</source>
-            <translation>En ligne</translation>
-        </message>
-    </context>
-    <context>
-        <name>harbour-drivefish-for-mega</name>
-        <message>
-            <source>Photos</source>
-            <translation>Les photos</translation>
+            <source>Clear</source>
+            <translation>Clear</translation>
         </message>
     </context>
     <context>
@@ -6290,6 +6312,103 @@ Fermez l'application et rouvrez-la.</translation>
         <message>
             <source>Back</source>
             <translation>Retour</translation>
+        </message>
+    </context>
+    <context>
+        <name>DeviceLocations</name>
+        <message>
+            <source>Location</source>
+            <translation>Localisation</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Des téléchargements</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Documents</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Des photos</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Vidéos</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Musique</translation>
+        </message>
+        <message>
+            <source>Memory card</source>
+            <translation>Memory card</translation>
+        </message>
+        <message>
+            <source>Internal storage</source>
+            <translation>Internal storage</translation>
+        </message>
+        <message>
+            <source>Public</source>
+            <translation>Public</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewZoom</name>
+        <message>
+            <source>Zoom out</source>
+            <translation>Zoom out</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Reset zoom</source>
+            <translation>Reset zoom</translation>
+        </message>
+        <message>
+            <source>Zoom in</source>
+            <translation>Zoom dans</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageSettingsPage</name>
+        <message>
+            <source>Storage</source>
+            <translation>Réservation</translation>
+        </message>
+        <message>
+            <source>Default download folder</source>
+            <translation>Default download folder</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Des téléchargements</translation>
+        </message>
+        <message>
+            <source>Default sync folder</source>
+            <translation>Default sync folder</translation>
+        </message>
+        <message>
+            <source>Documents/DriveFishForMega</source>
+            <translation>Documents/DriveFishForMega</translation>
+        </message>
+        <message>
+            <source>DriveFish creates a subfolder here for each new sync pair unless you choose a folder when setting it up.</source>
+            <translation>DriveFish creates a subfolder here for each new sync pair unless you choose a folder when setting it up.</translation>
+        </message>
+        <message>
+            <source>Reset default folders</source>
+            <translation>Reset default folders</translation>
+        </message>
+        <message>
+            <source>Offline storage</source>
+            <translation>Stockage hors ligne</translation>
+        </message>
+        <message>
+            <source>Unlock offline storage</source>
+            <translation>Débloquer le stockage hors connexion</translation>
         </message>
     </context>
 </TS>

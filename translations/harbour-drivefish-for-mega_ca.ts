@@ -737,10 +737,6 @@
             <translation>Carregadisses</translation>
         </message>
         <message>
-            <source>Search options</source>
-            <translation>Opcions de cerca</translation>
-        </message>
-        <message>
             <source>Photos</source>
             <translation>Fotografies</translation>
         </message>
@@ -843,6 +839,14 @@
         <message>
             <source>File Requests</source>
             <translation>Solicitations de fitxers</translation>
+        </message>
+        <message>
+            <source>Offline</source>
+            <translation>Offline</translation>
+        </message>
+        <message>
+            <source>Filters</source>
+            <translation>Filters</translation>
         </message>
     </context>
     <context>
@@ -980,40 +984,16 @@
     <context>
         <name>DeviceFolderPage</name>
         <message>
-            <source>Phone folder</source>
-            <translation>Carregador de telèfon</translation>
-        </message>
-        <message>
-            <source>Location</source>
-            <translation>L'ubicació</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Descargues</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>Documents</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>Fotografies</translation>
-        </message>
-        <message>
-            <source>Videos</source>
-            <translation>Vídeos</translation>
-        </message>
-        <message>
-            <source>Music</source>
-            <translation>Música</translation>
-        </message>
-        <message>
             <source>Use this folder</source>
             <translation>Utilitzeu aquesta carpeta</translation>
         </message>
         <message>
             <source>Up one folder</source>
             <translation>Un cartell</translation>
+        </message>
+        <message>
+            <source>Choose folder</source>
+            <translation>Choose folder</translation>
         </message>
     </context>
     <context>
@@ -2886,10 +2866,6 @@
             <translation>Acabar o descartar la submissió pendent abans d'ajustar més arxius.</translation>
         </message>
         <message>
-            <source>Choose readable files with distinct names.</source>
-            <translation>Seleccioneu arxius legibles amb noms diferents.</translation>
-        </message>
-        <message>
             <source>Sailfish Share opened DriveFish without delivering a file. Try sharing from Documents or Downloads.</source>
             <translation>Sailfish Share va obrir DriveFish sense lliurar un fitxer.</translation>
         </message>
@@ -3564,10 +3540,6 @@
             <translation>La descàrrega en fila no està disponible.</translation>
         </message>
         <message>
-            <source>Could not prepare the large queued download in Downloads.</source>
-            <translation>No es va poder preparar la gran fila de descarregues en Descarregats.</translation>
-        </message>
-        <message>
             <source>Could not prepare the queued download.</source>
             <translation>No vaig poder preparar la descarga en fila.</translation>
         </message>
@@ -3610,10 +3582,6 @@
             <translation>Resultats de transferència en fila invalides.</translation>
         </message>
         <message>
-            <source>Saved in Downloads</source>
-            <translation>Salvades en descarregues</translation>
-        </message>
-        <message>
             <source>The transfer stopped or could not be saved.</source>
             <translation>La transferència s'ha aturat o no es pot salvar.</translation>
         </message>
@@ -3640,10 +3608,6 @@
         <message>
             <source>Protected transfer queue unavailable.</source>
             <translation>La fila de transferència protegida no està disponible.</translation>
-        </message>
-        <message>
-            <source>Could not save the file in Downloads.</source>
-            <translation>No es va aconseguir guardar el fitxer en Descargues.</translation>
         </message>
         <message>
             <source>Could not clear private transfer staging.</source>
@@ -3842,12 +3806,44 @@
             <translation>No s'ha pogut moure el dipòsit fora de línia.</translation>
         </message>
         <message>
-            <source>Reinsert the SD card to open the offline vault.</source>
-            <translation>Torneu a inserir la targeta SD per obrir el dipòsit fora de línia.</translation>
-        </message>
-        <message>
             <source>Open DriveFish</source>
             <translation>Desfer DriveFish</translation>
+        </message>
+        <message>
+            <source>Choose readable files or folders with distinct names.</source>
+            <translation>Choose readable files or folders with distinct names.</translation>
+        </message>
+        <message>
+            <source>Upload selection complete.</source>
+            <translation>Upload selection complete.</translation>
+        </message>
+        <message>
+            <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
+            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
+        </message>
+        <message>
+            <source>The default download folder is unavailable.</source>
+            <translation>The default download folder is unavailable.</translation>
+        </message>
+        <message>
+            <source>The queued download folder is unavailable.</source>
+            <translation>The queued download folder is unavailable.</translation>
+        </message>
+        <message>
+            <source>Could not prepare the queued download in its destination folder.</source>
+            <translation>Could not prepare the queued download in its destination folder.</translation>
+        </message>
+        <message>
+            <source>Saved in the destination folder</source>
+            <translation>Saved in the destination folder</translation>
+        </message>
+        <message>
+            <source>Could not save the file in the destination folder.</source>
+            <translation>Could not save the file in the destination folder.</translation>
+        </message>
+        <message>
+            <source>Reconnect the memory card or restore the offline storage folder.</source>
+            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
         </message>
     </context>
     <context>
@@ -4006,6 +4002,10 @@
             <source>Open in Sailfish</source>
             <translation>Apert en la mar</translation>
         </message>
+        <message>
+            <source>This video could not be played here. Try opening it in Sailfish.</source>
+            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
+        </message>
     </context>
     <context>
         <name>NewFileRequestDialog</name>
@@ -4142,6 +4142,14 @@
             <source>Not enough free space.</source>
             <translation>No hi ha prou espai lliure.</translation>
         </message>
+        <message>
+            <source>Choose a storage folder</source>
+            <translation>Choose a storage folder</translation>
+        </message>
+        <message>
+            <source>Internal storage</source>
+            <translation>Internal storage</translation>
+        </message>
     </context>
     <context>
         <name>OfflinePage</name>
@@ -4261,6 +4269,34 @@
             <source>Available offline</source>
             <translation>Disponible fora de línia</translation>
         </message>
+        <message>
+            <source>All files</source>
+            <translation>All files</translation>
+        </message>
+        <message>
+            <source>Photos</source>
+            <translation>Fotografies</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Vídeos</translation>
+        </message>
+        <message>
+            <source>Audio</source>
+            <translation>Àudio</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Documents</translation>
+        </message>
+        <message>
+            <source>Archives</source>
+            <translation>Arxius</translation>
+        </message>
+        <message>
+            <source>File type</source>
+            <translation>Tip de fitxer</translation>
+        </message>
     </context>
     <context>
         <name>OfflinePreviewPage</name>
@@ -4378,24 +4414,24 @@
             <translation>Desbloquejar PDF</translation>
         </message>
         <message>
-            <source>Previous page</source>
-            <translation>Pàgina anterior</translation>
-        </message>
-        <message>
             <source>%1 of %2</source>
             <translation>%1 de les %2</translation>
         </message>
         <message>
-            <source>Next page</source>
-            <translation>La següent pàgina</translation>
+            <source>Previous</source>
+            <translation>Anterior</translation>
         </message>
         <message>
-            <source>Zoom in</source>
-            <translation>Enxumeu</translation>
+            <source>Next</source>
+            <translation>Seguint</translation>
         </message>
         <message>
-            <source>Fit width</source>
-            <translation>Largesa adequada</translation>
+            <source>Continuous</source>
+            <translation>Continuous</translation>
+        </message>
+        <message>
+            <source>Single page</source>
+            <translation>Single page</translation>
         </message>
     </context>
     <context>
@@ -4867,8 +4903,8 @@
             <translation>Descargues</translation>
         </message>
         <message>
-            <source>Use Downloads</source>
-            <translation>Utilitzar descarregats</translation>
+            <source>Use default folder</source>
+            <translation>Utilitzar carpeta predeterminada</translation>
         </message>
     </context>
     <context>
@@ -5257,10 +5293,6 @@
             <translation>Copia del informe de diagnòstic</translation>
         </message>
         <message>
-            <source>Show Photos tab</source>
-            <translation>Mostra la pestanya Fotos</translation>
-        </message>
-        <message>
             <source>MEGA account</source>
             <translation>Conta MEGA</translation>
         </message>
@@ -5269,24 +5301,20 @@
             <translation>Transferències</translation>
         </message>
         <message>
-            <source>Navigation</source>
-            <translation>Navegació</translation>
-        </message>
-        <message>
-            <source>Photos is in the bottom bar</source>
-            <translation>Fotos és a la barra inferior</translation>
-        </message>
-        <message>
-            <source>Photos is a shortcut in Drive</source>
-            <translation>Fotos és una drecera a la Unitat</translation>
-        </message>
-        <message>
             <source>Account</source>
             <translation>Compte</translation>
         </message>
         <message>
             <source>Cloud storage</source>
             <translation>Emmagatzematge al núvol</translation>
+        </message>
+        <message>
+            <source>Storage</source>
+            <translation>Emmagatzematge</translation>
+        </message>
+        <message>
+            <source>Download and sync folders</source>
+            <translation>Download and sync folders</translation>
         </message>
     </context>
     <context>
@@ -5432,10 +5460,6 @@ Tanqueu l'aplicació i torneu-la a obrir.</translation>
             <translation>Sincronizació només per descarregar</translation>
         </message>
         <message>
-            <source>Choose an existing phone folder</source>
-            <translation>Seleccioneu una carpeta de telèfon existent</translation>
-        </message>
-        <message>
             <source>Camera roll</source>
             <translation>Roll de càmera</translation>
         </message>
@@ -5462,6 +5486,10 @@ Tanqueu l'aplicació i torneu-la a obrir.</translation>
         <message>
             <source>Sync changes in both directions. The local folder is readable by other apps. Use Offline files for an encrypted local copy.</source>
             <translation>Sincroniza canvis en les dues direccions. La carpeta local és llegible per altres aplicacions. Utilitzeu arxius Offline per una còpia local codificada.</translation>
+        </message>
+        <message>
+            <source>Choose device or memory card folder</source>
+            <translation>Choose device or memory card folder</translation>
         </message>
     </context>
     <context>
@@ -5939,13 +5967,33 @@ Tanqueu l'aplicació i torneu-la a obrir.</translation>
             <source>Resume folder copy</source>
             <translation>Reprèn la còpia de la carpeta</translation>
         </message>
+        <message>
+            <source>Transfer type</source>
+            <translation>Transfer type</translation>
+        </message>
+        <message>
+            <source>All transfers</source>
+            <translation>All transfers</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Descargues</translation>
+        </message>
+        <message>
+            <source>Uploads</source>
+            <translation>Uploads</translation>
+        </message>
+        <message>
+            <source>Filter by filename</source>
+            <translation>Filter by filename</translation>
+        </message>
+        <message>
+            <source>No matching transfers.</source>
+            <translation>No matching transfers.</translation>
+        </message>
     </context>
     <context>
         <name>UploadDialog</name>
-        <message>
-            <source>Upload a folder</source>
-            <translation>Carregar una carpeta</translation>
-        </message>
         <message>
             <source>Import MEGA link</source>
             <translation>Import de MEGA enllaç</translation>
@@ -5975,34 +6023,6 @@ Tanqueu l'aplicació i torneu-la a obrir.</translation>
             <translation>Destinat</translation>
         </message>
         <message>
-            <source>Location</source>
-            <translation>L'ubicació</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Descargues</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>Documents</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>Fotografies</translation>
-        </message>
-        <message>
-            <source>Videos</source>
-            <translation>Vídeos</translation>
-        </message>
-        <message>
-            <source>Music</source>
-            <translation>Música</translation>
-        </message>
-        <message>
-            <source>Removable storage</source>
-            <translation>Emmagatzematge extraïble</translation>
-        </message>
-        <message>
             <source>Choose a file in Sailfish</source>
             <translation>Seleccioneu un fitxer en Sailfish</translation>
         </message>
@@ -6019,16 +6039,36 @@ Tanqueu l'aplicació i torneu-la a obrir.</translation>
             <translation>No hi ha fitxers elegibles.</translation>
         </message>
         <message>
-            <source>Select up to eight files with distinct names, up to 8 GiB each.</source>
-            <translation>Seleccioneu fins a vuit arxius amb noms diferents, fins a 8 GiB cadascun.</translation>
-        </message>
-        <message>
             <source>Clear %1 selected</source>
             <translation>Curat %1 seleccionat</translation>
         </message>
         <message>
             <source>Selected</source>
             <translation>Seleccionat</translation>
+        </message>
+        <message>
+            <source>Deselect this folder</source>
+            <translation>Deselect this folder</translation>
+        </message>
+        <message>
+            <source>Select this folder</source>
+            <translation>Select this folder</translation>
+        </message>
+        <message>
+            <source>Select a file up to 8 GiB.</source>
+            <translation>Select a file up to 8 GiB.</translation>
+        </message>
+        <message>
+            <source>Select up to eight files or folders. Open a folder to browse it, or tap its selection icon.</source>
+            <translation>Select up to eight files or folders. Open a folder to browse it, or tap its selection icon.</translation>
+        </message>
+        <message>
+            <source>Deselect folder</source>
+            <translation>Deselect folder</translation>
+        </message>
+        <message>
+            <source>Select folder</source>
+            <translation>Select folder</translation>
         </message>
     </context>
     <context>
@@ -6255,34 +6295,16 @@ Tanqueu l'aplicació i torneu-la a obrir.</translation>
             <translation>Selecció de sortida</translation>
         </message>
         <message>
-            <source>Clear selection</source>
-            <translation>Selecció clara</translation>
-        </message>
-        <message>
             <source>Actions</source>
             <translation>Accions</translation>
         </message>
-    </context>
-    <context>
-        <name>WorkspaceDock</name>
         <message>
-            <source>Drive</source>
-            <translation>Condueix</translation>
+            <source>All</source>
+            <translation>Tots ells</translation>
         </message>
         <message>
-            <source>Photos</source>
-            <translation>Fotografies</translation>
-        </message>
-        <message>
-            <source>Offline</source>
-            <translation>Offline</translation>
-        </message>
-    </context>
-    <context>
-        <name>harbour-drivefish-for-mega</name>
-        <message>
-            <source>Photos</source>
-            <translation>Fotografies</translation>
+            <source>Clear</source>
+            <translation>Clear</translation>
         </message>
     </context>
     <context>
@@ -6290,6 +6312,103 @@ Tanqueu l'aplicació i torneu-la a obrir.</translation>
         <message>
             <source>Back</source>
             <translation>Enrere</translation>
+        </message>
+    </context>
+    <context>
+        <name>DeviceLocations</name>
+        <message>
+            <source>Location</source>
+            <translation>L'ubicació</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Descargues</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Documents</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Fotografies</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Vídeos</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Música</translation>
+        </message>
+        <message>
+            <source>Memory card</source>
+            <translation>Memory card</translation>
+        </message>
+        <message>
+            <source>Internal storage</source>
+            <translation>Internal storage</translation>
+        </message>
+        <message>
+            <source>Public</source>
+            <translation>Public</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewZoom</name>
+        <message>
+            <source>Zoom out</source>
+            <translation>Zoom out</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Reset zoom</source>
+            <translation>Reset zoom</translation>
+        </message>
+        <message>
+            <source>Zoom in</source>
+            <translation>Enxumeu</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageSettingsPage</name>
+        <message>
+            <source>Storage</source>
+            <translation>Emmagatzematge</translation>
+        </message>
+        <message>
+            <source>Default download folder</source>
+            <translation>Default download folder</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Descargues</translation>
+        </message>
+        <message>
+            <source>Default sync folder</source>
+            <translation>Default sync folder</translation>
+        </message>
+        <message>
+            <source>Documents/DriveFishForMega</source>
+            <translation>Documents/DriveFishForMega</translation>
+        </message>
+        <message>
+            <source>DriveFish creates a subfolder here for each new sync pair unless you choose a folder when setting it up.</source>
+            <translation>DriveFish creates a subfolder here for each new sync pair unless you choose a folder when setting it up.</translation>
+        </message>
+        <message>
+            <source>Reset default folders</source>
+            <translation>Reset default folders</translation>
+        </message>
+        <message>
+            <source>Offline storage</source>
+            <translation>Emmagatzematge a la xarxa</translation>
+        </message>
+        <message>
+            <source>Unlock offline storage</source>
+            <translation>Desbloquejar el almacenament offline</translation>
         </message>
     </context>
 </TS>

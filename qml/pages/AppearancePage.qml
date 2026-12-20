@@ -2,14 +2,13 @@ import QtQuick 2.0
 import Sailfish.Silica 1.0
 import "../components"
 
-WorkspacePage {
+Page {
     id: page
-    resumeSource: Qt.resolvedUrl("AppearancePage.qml")
 
     Rectangle { anchors.fill: parent; color: app.canvasColor; z: -1 }
 
     SilicaFlickable {
-        anchors { fill: parent; topMargin: app.topSafeInset; bottomMargin: page.tabBottomInset }
+        anchors { fill: parent; topMargin: app.topSafeInset; bottomMargin: app.bottomSafeInset }
         contentHeight: contents.height + app.units(18)
         clip: true
 

@@ -261,7 +261,12 @@ void LiveAccount::addSyncPair(const QString& folder,int mode,const QString& loca
         append(tr("That folder already has a sync pair."));
         return;
     }
-    if(!localFolder.isEmpty()&&!approvedDeviceDirectory(localFolder)){
+    const auto base=prefs_.syncFolder();
+    const auto local=localFolder.isEmpty()&&!camera&&!base.isEmpty()?
+        QDir(base).filePath(QFileInfo(mirrorDirectory(folder,driveMirror)).fileName()):localFolder;
+    const bool create=localFolder.isEmpty()&&!camera;
+    if ((!localFolder.isEmpty()&&!approvedDeviceDirectory(localFolder)) ||
+        (create&&!base.isEmpty()&&!approvedDeviceDirectory(base))) {
         append(tr("The selected device folder is unavailable."));
         return;
     }
@@ -271,9 +276,9 @@ void LiveAccount::addSyncPair(const QString& folder,int mode,const QString& loca
     }
     QJsonObject rule{{"cloud",folder},{"name",name},{"camera",camera},{"uploadOnly",uploadOnly},
                      {"downloadOnly",downloadOnly}};
-    if(!localFolder.isEmpty())rule.insert(camera?"cameraSource":"local",localFolder);
+    if (!local.isEmpty()) rule.insert(camera?"cameraSource":"local",local);
     if(driveMirror)rule.insert("driveMirror",true);
-    const auto chosen=camera?QString():syncRoot(rule);
+    const auto chosen=camera?QString():local.isEmpty()?syncRoot(rule):local;
     for(auto other=rules.begin();!camera&&other!=rules.end();++other){
         const auto candidate=other.value().toObject();
         if(!candidate.value("camera").toBool()&&overlaps(chosen,syncRoot(candidate))){
@@ -281,7 +286,7 @@ void LiveAccount::addSyncPair(const QString& folder,int mode,const QString& loca
             return;
         }
     }
-    if ((!camera && !exactDirectory(chosen,localFolder.isEmpty())) || !savePairRule(key,rule)) {
+    if ((!camera && (!exactDirectory(chosen,create) || !approvedDeviceDirectory(chosen))) || !savePairRule(key,rule)) {
         append(tr("Could not create the sync pair. Check folder access and the sync-pair limit."));
         return;
     }
@@ -517,7 +522,7 @@ void LiveAccount::copyFolderToDevice(const QString& folder,const QString& device
         }
     }
     const auto destination=deviceDirectory.isEmpty()?
-        QStandardPaths::writableLocation(QStandardPaths::DownloadLocation):deviceDirectory;
+        downloadDestination():deviceDirectory;
     if(!safeName(name)||!startFolderCopy(destination,false))return;
     const auto directory=QDir(destination);
     const auto target=directory.filePath(name);
@@ -1242,6 +1247,10 @@ void LiveAccount::endFolderSync(const QString& message, bool restorePage)
     if (restorePage) restoreSyncView();
     if (!saved) append(tr("Could not save the sync checkpoint and history."));
     else if (!message.isEmpty()) append(message);
+    if (!deviceUploadDestination_.isEmpty()) {
+        if (!saved || paused || !job->completed || job->conflicts) stopDeviceUpload();
+        else if (!busy()) QTimer::singleShot(0,this,&LiveAccount::advanceDeviceUpload);
+    }
 }
 
 void LiveAccount::restoreSyncView()

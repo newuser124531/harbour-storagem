@@ -2,17 +2,15 @@ import QtQuick 2.0
 import Sailfish.Silica 1.0
 import "../components"
 
-WorkspacePage {
+Page {
     id: page
-    resumeSource: Qt.resolvedUrl("SyncsPage.qml")
-    resumeProperties: ({cameraOnly: cameraOnly})
     property bool cameraOnly: false
     property string selectedRule: ""
     readonly property var visiblePairs: liveAccount.syncPairs.filter(function(pair) { return !page.cameraOnly || pair.camera })
     RemorsePopup { id: remove }
     Rectangle { anchors.fill: parent; color: app.canvasColor; z: -1 }
     SilicaFlickable {
-        anchors { fill: parent; topMargin: app.topSafeInset; bottomMargin: page.tabBottomInset }
+        anchors { fill: parent; topMargin: app.topSafeInset; bottomMargin: app.bottomSafeInset }
         contentHeight: content.height + Theme.paddingLarge
         PullDownMenu {
             highlightColor: active ? app.accent : "transparent"

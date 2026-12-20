@@ -16,7 +16,9 @@ Column {
                 {kind: "heart", title: qsTr("Favourites"), key: "favourites"},
                 {kind: "history", title: qsTr("Recent files"), key: "recent"},
                 {kind: "people", title: qsTr("Shared"), key: "shared"},
-                {kind: "trash", title: qsTr("Rubbish Bin"), key: "rubbish"}
+                {kind: "trash", title: qsTr("Rubbish Bin"), key: "rubbish"},
+                {kind: "photos", title: qsTr("Photos"), key: "photos"},
+                {kind: "settings", title: qsTr("Settings"), key: "settings"}
             ]
             delegate: ActionControl {
                 width: shortcuts.columnWidth
@@ -24,32 +26,9 @@ Column {
                 iconColor: app.accent
                 kind: modelData.kind
                 text: modelData.title
-                enabled: shortcuts.available && !liveAccount.busy
+                enabled: shortcuts.available && (modelData.key === "settings" || !liveAccount.busy)
                 onClicked: shortcuts.activated(modelData.key)
             }
-        }
-    }
-    Row {
-        width: shortcuts.width
-        spacing: shortcuts.spacing
-        ActionControl {
-            width: shortcuts.columnWidth
-            leading: true
-            kind: "photos"
-            text: qsTr("Photos")
-            iconColor: app.accent
-            visible: !uiPrefs.photosTab
-            enabled: shortcuts.available && !liveAccount.busy
-            onClicked: shortcuts.activated("photos")
-        }
-        ActionControl {
-            width: uiPrefs.photosTab ? shortcuts.width : shortcuts.columnWidth
-            leading: true
-            kind: "settings"
-            text: qsTr("Settings")
-            iconColor: app.accent
-            enabled: shortcuts.available
-            onClicked: shortcuts.activated("settings")
         }
     }
 }

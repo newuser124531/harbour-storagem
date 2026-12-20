@@ -737,10 +737,6 @@
             <translation>المجلدات</translation>
         </message>
         <message>
-            <source>Search options</source>
-            <translation>خيارات البحث</translation>
-        </message>
-        <message>
             <source>Photos</source>
             <translation>الصور</translation>
         </message>
@@ -843,6 +839,14 @@
         <message>
             <source>File Requests</source>
             <translation>طلبات الملف</translation>
+        </message>
+        <message>
+            <source>Offline</source>
+            <translation>خارج الإنترنت</translation>
+        </message>
+        <message>
+            <source>Filters</source>
+            <translation>Filters</translation>
         </message>
     </context>
     <context>
@@ -980,40 +984,16 @@
     <context>
         <name>DeviceFolderPage</name>
         <message>
-            <source>Phone folder</source>
-            <translation>المجلد الهاتف</translation>
-        </message>
-        <message>
-            <source>Location</source>
-            <translation>الموقع</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>التنزيل</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>الوثائق</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>الصور</translation>
-        </message>
-        <message>
-            <source>Videos</source>
-            <translation>الفيديوهات</translation>
-        </message>
-        <message>
-            <source>Music</source>
-            <translation>الموسيقى</translation>
-        </message>
-        <message>
             <source>Use this folder</source>
             <translation>استخدم هذا المجلد</translation>
         </message>
         <message>
             <source>Up one folder</source>
             <translation>إرفع المجلد</translation>
+        </message>
+        <message>
+            <source>Choose folder</source>
+            <translation>Choose folder</translation>
         </message>
     </context>
     <context>
@@ -2898,10 +2878,6 @@
             <translation>إنهاء أو التخلص من تحميل المنتظر قبل إضافة المزيد من الملفات.</translation>
         </message>
         <message>
-            <source>Choose readable files with distinct names.</source>
-            <translation>اختر الملفات القراءة التي تحتوي على أسماء مختلفة.</translation>
-        </message>
-        <message>
             <source>Sailfish Share opened DriveFish without delivering a file. Try sharing from Documents or Downloads.</source>
             <translation>فتح "ميكافيش" من دون تسليم ملف، حاول مشاركة من الوثائق أو التنزيلات.</translation>
         </message>
@@ -3584,10 +3560,6 @@
             <translation>التنزيل المتسلسل غير متوفر</translation>
         </message>
         <message>
-            <source>Could not prepare the large queued download in Downloads.</source>
-            <translation>لم يتمكن من إعداد التنزيل الكبير في الصف في التنزيلات.</translation>
-        </message>
-        <message>
             <source>Could not prepare the queued download.</source>
             <translation>لم أستطع إعداد التنزيل المتسلسل</translation>
         </message>
@@ -3638,10 +3610,6 @@
             <translation>نتائج نقل صف غير صالحة</translation>
         </message>
         <message>
-            <source>Saved in Downloads</source>
-            <translation>تم حفظها في التنزيل</translation>
-        </message>
-        <message>
             <source>The transfer stopped or could not be saved.</source>
             <translation>تمّ إيقاف النقل أو لم يتمّ إنقاذها</translation>
         </message>
@@ -3668,10 +3636,6 @@
         <message>
             <source>Protected transfer queue unavailable.</source>
             <translation>قطار نقل محمّن غير متوفر</translation>
-        </message>
-        <message>
-            <source>Could not save the file in Downloads.</source>
-            <translation>لم يتمكن من حفظ الملف في التنزيلات.</translation>
         </message>
         <message>
             <source>Could not clear private transfer staging.</source>
@@ -3870,12 +3834,44 @@
             <translation>تعذر نقل خزنة الملفات بلا اتصال.</translation>
         </message>
         <message>
-            <source>Reinsert the SD card to open the offline vault.</source>
-            <translation>أعد إدخال بطاقة SD لفتح خزنة الملفات بلا اتصال.</translation>
-        </message>
-        <message>
             <source>Open DriveFish</source>
             <translation>فتح سمك ميغا</translation>
+        </message>
+        <message>
+            <source>Choose readable files or folders with distinct names.</source>
+            <translation>Choose readable files or folders with distinct names.</translation>
+        </message>
+        <message>
+            <source>Upload selection complete.</source>
+            <translation>Upload selection complete.</translation>
+        </message>
+        <message>
+            <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
+            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
+        </message>
+        <message>
+            <source>The default download folder is unavailable.</source>
+            <translation>The default download folder is unavailable.</translation>
+        </message>
+        <message>
+            <source>The queued download folder is unavailable.</source>
+            <translation>The queued download folder is unavailable.</translation>
+        </message>
+        <message>
+            <source>Could not prepare the queued download in its destination folder.</source>
+            <translation>Could not prepare the queued download in its destination folder.</translation>
+        </message>
+        <message>
+            <source>Saved in the destination folder</source>
+            <translation>Saved in the destination folder</translation>
+        </message>
+        <message>
+            <source>Could not save the file in the destination folder.</source>
+            <translation>Could not save the file in the destination folder.</translation>
+        </message>
+        <message>
+            <source>Reconnect the memory card or restore the offline storage folder.</source>
+            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
         </message>
     </context>
     <context>
@@ -4034,6 +4030,10 @@
             <source>Open in Sailfish</source>
             <translation>مفتوحة في السلاح</translation>
         </message>
+        <message>
+            <source>This video could not be played here. Try opening it in Sailfish.</source>
+            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
+        </message>
     </context>
     <context>
         <name>NewFileRequestDialog</name>
@@ -4170,6 +4170,14 @@
             <source>Not enough free space.</source>
             <translation>المساحة الحرة غير كافية.</translation>
         </message>
+        <message>
+            <source>Choose a storage folder</source>
+            <translation>Choose a storage folder</translation>
+        </message>
+        <message>
+            <source>Internal storage</source>
+            <translation>Internal storage</translation>
+        </message>
     </context>
     <context>
         <name>OfflinePage</name>
@@ -4289,6 +4297,34 @@
             <source>Available offline</source>
             <translation>متاح خارج الاتصال</translation>
         </message>
+        <message>
+            <source>All files</source>
+            <translation>All files</translation>
+        </message>
+        <message>
+            <source>Photos</source>
+            <translation>الصور</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>الفيديوهات</translation>
+        </message>
+        <message>
+            <source>Audio</source>
+            <translation>صوتي</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>الوثائق</translation>
+        </message>
+        <message>
+            <source>Archives</source>
+            <translation>الملفات</translation>
+        </message>
+        <message>
+            <source>File type</source>
+            <translation>نوع الملف</translation>
+        </message>
     </context>
     <context>
         <name>OfflinePreviewPage</name>
@@ -4406,24 +4442,24 @@
             <translation>إفتح الملفات</translation>
         </message>
         <message>
-            <source>Previous page</source>
-            <translation>الصفحة السابقة</translation>
-        </message>
-        <message>
             <source>%1 of %2</source>
             <translation>%1 من %2</translation>
         </message>
         <message>
-            <source>Next page</source>
-            <translation>الصفحة التالية</translation>
+            <source>Previous</source>
+            <translation>السابق</translation>
         </message>
         <message>
-            <source>Zoom in</source>
-            <translation>زوم في</translation>
+            <source>Next</source>
+            <translation>التالي</translation>
         </message>
         <message>
-            <source>Fit width</source>
-            <translation>عرض مناسب</translation>
+            <source>Continuous</source>
+            <translation>Continuous</translation>
+        </message>
+        <message>
+            <source>Single page</source>
+            <translation>Single page</translation>
         </message>
     </context>
     <context>
@@ -4895,8 +4931,8 @@
             <translation>التنزيل</translation>
         </message>
         <message>
-            <source>Use Downloads</source>
-            <translation>استخدام التنزيلات</translation>
+            <source>Use default folder</source>
+            <translation>استخدم المجلد الافتراضي</translation>
         </message>
     </context>
     <context>
@@ -5285,10 +5321,6 @@
             <translation>نسخة من تقرير التشخيص</translation>
         </message>
         <message>
-            <source>Show Photos tab</source>
-            <translation>إظهار علامة تبويب الصور</translation>
-        </message>
-        <message>
             <source>MEGA account</source>
             <translation>حساب MEGA</translation>
         </message>
@@ -5297,24 +5329,20 @@
             <translation>التحويلات</translation>
         </message>
         <message>
-            <source>Navigation</source>
-            <translation>التنقل</translation>
-        </message>
-        <message>
-            <source>Photos is in the bottom bar</source>
-            <translation>الصور في الشريط السفلي</translation>
-        </message>
-        <message>
-            <source>Photos is a shortcut in Drive</source>
-            <translation>الصور اختصار في Drive</translation>
-        </message>
-        <message>
             <source>Account</source>
             <translation>الحساب</translation>
         </message>
         <message>
             <source>Cloud storage</source>
             <translation>التخزين السحابي</translation>
+        </message>
+        <message>
+            <source>Storage</source>
+            <translation>التخزين</translation>
+        </message>
+        <message>
+            <source>Download and sync folders</source>
+            <translation>Download and sync folders</translation>
         </message>
     </context>
     <context>
@@ -5460,10 +5488,6 @@ Close and reopen the app.</source>
             <translation>التزام المزامن فقط للتحميل</translation>
         </message>
         <message>
-            <source>Choose an existing phone folder</source>
-            <translation>اختر مجلد الهاتف الموجود</translation>
-        </message>
-        <message>
             <source>Camera roll</source>
             <translation>طائرة الكاميرا</translation>
         </message>
@@ -5490,6 +5514,10 @@ Close and reopen the app.</source>
         <message>
             <source>Sync changes in both directions. The local folder is readable by other apps. Use Offline files for an encrypted local copy.</source>
             <translation>مزامنة التغييرات في كلا الاتجاهين. المجلد المحلي يمكن قراءته من قبل تطبيقات أخرى. استخدم ملفات خارج الإنترنت لنسخة محلية مشفرة.</translation>
+        </message>
+        <message>
+            <source>Choose device or memory card folder</source>
+            <translation>Choose device or memory card folder</translation>
         </message>
     </context>
     <context>
@@ -5967,13 +5995,33 @@ Close and reopen the app.</source>
             <source>Resume folder copy</source>
             <translation>استئناف نسخ المجلد</translation>
         </message>
+        <message>
+            <source>Transfer type</source>
+            <translation>Transfer type</translation>
+        </message>
+        <message>
+            <source>All transfers</source>
+            <translation>All transfers</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>التنزيل</translation>
+        </message>
+        <message>
+            <source>Uploads</source>
+            <translation>Uploads</translation>
+        </message>
+        <message>
+            <source>Filter by filename</source>
+            <translation>Filter by filename</translation>
+        </message>
+        <message>
+            <source>No matching transfers.</source>
+            <translation>No matching transfers.</translation>
+        </message>
     </context>
     <context>
         <name>UploadDialog</name>
-        <message>
-            <source>Upload a folder</source>
-            <translation>تحميل المجلد</translation>
-        </message>
         <message>
             <source>Import MEGA link</source>
             <translation>وصلة إيراد MEGA</translation>
@@ -6003,34 +6051,6 @@ Close and reopen the app.</source>
             <translation>الوجهة</translation>
         </message>
         <message>
-            <source>Location</source>
-            <translation>الموقع</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>التنزيل</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>الوثائق</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>الصور</translation>
-        </message>
-        <message>
-            <source>Videos</source>
-            <translation>الفيديوهات</translation>
-        </message>
-        <message>
-            <source>Music</source>
-            <translation>الموسيقى</translation>
-        </message>
-        <message>
-            <source>Removable storage</source>
-            <translation>تخزين قابل للإزالة</translation>
-        </message>
-        <message>
             <source>Choose a file in Sailfish</source>
             <translation>اختر ملف في Sailfish</translation>
         </message>
@@ -6047,16 +6067,36 @@ Close and reopen the app.</source>
             <translation>لا توجد ملفات مؤهلة هنا</translation>
         </message>
         <message>
-            <source>Select up to eight files with distinct names, up to 8 GiB each.</source>
-            <translation>اختر ما يصل إلى ثمانية ملفات ذات أسماء مختلفة، ما يصل إلى 8 جيبي لكل منها.</translation>
-        </message>
-        <message>
             <source>Clear %1 selected</source>
             <translation>إزالة %1 تم اختيارها</translation>
         </message>
         <message>
             <source>Selected</source>
             <translation>المختار</translation>
+        </message>
+        <message>
+            <source>Deselect this folder</source>
+            <translation>Deselect this folder</translation>
+        </message>
+        <message>
+            <source>Select this folder</source>
+            <translation>Select this folder</translation>
+        </message>
+        <message>
+            <source>Select a file up to 8 GiB.</source>
+            <translation>Select a file up to 8 GiB.</translation>
+        </message>
+        <message>
+            <source>Select up to eight files or folders. Open a folder to browse it, or tap its selection icon.</source>
+            <translation>Select up to eight files or folders. Open a folder to browse it, or tap its selection icon.</translation>
+        </message>
+        <message>
+            <source>Deselect folder</source>
+            <translation>Deselect folder</translation>
+        </message>
+        <message>
+            <source>Select folder</source>
+            <translation>Select folder</translation>
         </message>
     </context>
     <context>
@@ -6283,34 +6323,16 @@ Close and reopen the app.</source>
             <translation>اختيار الخروج</translation>
         </message>
         <message>
-            <source>Clear selection</source>
-            <translation>اختيار واضح</translation>
-        </message>
-        <message>
             <source>Actions</source>
             <translation>الإجراءات</translation>
         </message>
-    </context>
-    <context>
-        <name>WorkspaceDock</name>
         <message>
-            <source>Drive</source>
-            <translation>القيادة</translation>
+            <source>All</source>
+            <translation>كلّهم</translation>
         </message>
         <message>
-            <source>Photos</source>
-            <translation>الصور</translation>
-        </message>
-        <message>
-            <source>Offline</source>
-            <translation>خارج الإنترنت</translation>
-        </message>
-    </context>
-    <context>
-        <name>harbour-drivefish-for-mega</name>
-        <message>
-            <source>Photos</source>
-            <translation>الصور</translation>
+            <source>Clear</source>
+            <translation>Clear</translation>
         </message>
     </context>
     <context>
@@ -6318,6 +6340,103 @@ Close and reopen the app.</source>
         <message>
             <source>Back</source>
             <translation>رجوع</translation>
+        </message>
+    </context>
+    <context>
+        <name>DeviceLocations</name>
+        <message>
+            <source>Location</source>
+            <translation>الموقع</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>التنزيل</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>الوثائق</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>الصور</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>الفيديوهات</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>الموسيقى</translation>
+        </message>
+        <message>
+            <source>Memory card</source>
+            <translation>Memory card</translation>
+        </message>
+        <message>
+            <source>Internal storage</source>
+            <translation>Internal storage</translation>
+        </message>
+        <message>
+            <source>Public</source>
+            <translation>Public</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewZoom</name>
+        <message>
+            <source>Zoom out</source>
+            <translation>Zoom out</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Reset zoom</source>
+            <translation>Reset zoom</translation>
+        </message>
+        <message>
+            <source>Zoom in</source>
+            <translation>زوم في</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageSettingsPage</name>
+        <message>
+            <source>Storage</source>
+            <translation>التخزين</translation>
+        </message>
+        <message>
+            <source>Default download folder</source>
+            <translation>Default download folder</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>التنزيل</translation>
+        </message>
+        <message>
+            <source>Default sync folder</source>
+            <translation>Default sync folder</translation>
+        </message>
+        <message>
+            <source>Documents/DriveFishForMega</source>
+            <translation>Documents/DriveFishForMega</translation>
+        </message>
+        <message>
+            <source>DriveFish creates a subfolder here for each new sync pair unless you choose a folder when setting it up.</source>
+            <translation>DriveFish creates a subfolder here for each new sync pair unless you choose a folder when setting it up.</translation>
+        </message>
+        <message>
+            <source>Reset default folders</source>
+            <translation>Reset default folders</translation>
+        </message>
+        <message>
+            <source>Offline storage</source>
+            <translation>تخزين خارج الإنترنت</translation>
+        </message>
+        <message>
+            <source>Unlock offline storage</source>
+            <translation>إفتح التخزين خارج الاتصال</translation>
         </message>
     </context>
 </TS>

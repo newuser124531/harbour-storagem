@@ -737,10 +737,6 @@
             <translation>แฟลเดอร์</translation>
         </message>
         <message>
-            <source>Search options</source>
-            <translation>ตัวเลือกค้นหา</translation>
-        </message>
-        <message>
             <source>Photos</source>
             <translation>รูปภาพ</translation>
         </message>
@@ -843,6 +839,14 @@
         <message>
             <source>File Requests</source>
             <translation>คําขอไฟล์</translation>
+        </message>
+        <message>
+            <source>Offline</source>
+            <translation>ออฟไลน์</translation>
+        </message>
+        <message>
+            <source>Filters</source>
+            <translation>Filters</translation>
         </message>
     </context>
     <context>
@@ -980,40 +984,16 @@
     <context>
         <name>DeviceFolderPage</name>
         <message>
-            <source>Phone folder</source>
-            <translation>โฟล์ดโทรศัพท์</translation>
-        </message>
-        <message>
-            <source>Location</source>
-            <translation>ที่ตั้ง</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>การดาวน์โหลด</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>เอกสาร</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>รูปภาพ</translation>
-        </message>
-        <message>
-            <source>Videos</source>
-            <translation>วิดีโอ</translation>
-        </message>
-        <message>
-            <source>Music</source>
-            <translation>เพลง</translation>
-        </message>
-        <message>
             <source>Use this folder</source>
             <translation>ใช้โฟลเดอร์นี้</translation>
         </message>
         <message>
             <source>Up one folder</source>
             <translation>โปรดใส่โฟลเดอร์หนึ่ง</translation>
+        </message>
+        <message>
+            <source>Choose folder</source>
+            <translation>Choose folder</translation>
         </message>
     </context>
     <context>
@@ -2883,10 +2863,6 @@
             <translation>จบหรือทิ้งการอัพโหลดที่รออยู่ ก่อนที่จะเพิ่มไฟล์เพิ่ม</translation>
         </message>
         <message>
-            <source>Choose readable files with distinct names.</source>
-            <translation>เลือกไฟล์ที่สามารถอ่านได้ที่มีชื่อต่าง ๆ</translation>
-        </message>
-        <message>
             <source>Sailfish Share opened DriveFish without delivering a file. Try sharing from Documents or Downloads.</source>
             <translation>Sailfish แบ่งเปิด DriveFish โดยไม่ส่งไฟล์ ลองแบ่งจากเอกสารหรือการดาวน์โหลด</translation>
         </message>
@@ -3559,10 +3535,6 @@
             <translation>การดาวน์โหลดแบบแถวไม่ได้</translation>
         </message>
         <message>
-            <source>Could not prepare the large queued download in Downloads.</source>
-            <translation>ไม่สามารถเตรียมการโหลดแถวใหญ่ในโหลด</translation>
-        </message>
-        <message>
             <source>Could not prepare the queued download.</source>
             <translation>ไม่สามารถเตรียมการดาวน์โหลดแบบคิวได้</translation>
         </message>
@@ -3603,10 +3575,6 @@
             <translation>ผลการโอนแบบแถวไม่ถูกต้อง</translation>
         </message>
         <message>
-            <source>Saved in Downloads</source>
-            <translation>ถอนข้อมูล</translation>
-        </message>
-        <message>
             <source>The transfer stopped or could not be saved.</source>
             <translation>การโอนเงินหยุดหรือไม่สามารถบันทึกได้</translation>
         </message>
@@ -3633,10 +3601,6 @@
         <message>
             <source>Protected transfer queue unavailable.</source>
             <translation>สายส่งที่คุ้มกันไม่ได้</translation>
-        </message>
-        <message>
-            <source>Could not save the file in Downloads.</source>
-            <translation>ไม่สามารถบันทึกไฟล์ในการดาวน์โหลดได้</translation>
         </message>
         <message>
             <source>Could not clear private transfer staging.</source>
@@ -3835,12 +3799,44 @@
             <translation>ย้ายตู้นิรภัยออฟไลน์ไม่สำเร็จ</translation>
         </message>
         <message>
-            <source>Reinsert the SD card to open the offline vault.</source>
-            <translation>ใส่การ์ด SD อีกครั้งเพื่อเปิดตู้นิรภัยออฟไลน์</translation>
-        </message>
-        <message>
             <source>Open DriveFish</source>
             <translation>เปิดเมกากล่อง</translation>
+        </message>
+        <message>
+            <source>Choose readable files or folders with distinct names.</source>
+            <translation>Choose readable files or folders with distinct names.</translation>
+        </message>
+        <message>
+            <source>Upload selection complete.</source>
+            <translation>Upload selection complete.</translation>
+        </message>
+        <message>
+            <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
+            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
+        </message>
+        <message>
+            <source>The default download folder is unavailable.</source>
+            <translation>The default download folder is unavailable.</translation>
+        </message>
+        <message>
+            <source>The queued download folder is unavailable.</source>
+            <translation>The queued download folder is unavailable.</translation>
+        </message>
+        <message>
+            <source>Could not prepare the queued download in its destination folder.</source>
+            <translation>Could not prepare the queued download in its destination folder.</translation>
+        </message>
+        <message>
+            <source>Saved in the destination folder</source>
+            <translation>Saved in the destination folder</translation>
+        </message>
+        <message>
+            <source>Could not save the file in the destination folder.</source>
+            <translation>Could not save the file in the destination folder.</translation>
+        </message>
+        <message>
+            <source>Reconnect the memory card or restore the offline storage folder.</source>
+            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
         </message>
     </context>
     <context>
@@ -3999,6 +3995,10 @@
             <source>Open in Sailfish</source>
             <translation>เปิดใน Sailfish</translation>
         </message>
+        <message>
+            <source>This video could not be played here. Try opening it in Sailfish.</source>
+            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
+        </message>
     </context>
     <context>
         <name>NewFileRequestDialog</name>
@@ -4135,6 +4135,14 @@
             <source>Not enough free space.</source>
             <translation>พื้นที่ว่างไม่เพียงพอ</translation>
         </message>
+        <message>
+            <source>Choose a storage folder</source>
+            <translation>Choose a storage folder</translation>
+        </message>
+        <message>
+            <source>Internal storage</source>
+            <translation>Internal storage</translation>
+        </message>
     </context>
     <context>
         <name>OfflinePage</name>
@@ -4254,6 +4262,34 @@
             <source>Available offline</source>
             <translation>มีการใช้งานนอกระบบ</translation>
         </message>
+        <message>
+            <source>All files</source>
+            <translation>All files</translation>
+        </message>
+        <message>
+            <source>Photos</source>
+            <translation>รูปภาพ</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>วิดีโอ</translation>
+        </message>
+        <message>
+            <source>Audio</source>
+            <translation>เสียงเสียง</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>เอกสาร</translation>
+        </message>
+        <message>
+            <source>Archives</source>
+            <translation>อาร์คไฮฟ</translation>
+        </message>
+        <message>
+            <source>File type</source>
+            <translation>ประเภทไฟล์</translation>
+        </message>
     </context>
     <context>
         <name>OfflinePreviewPage</name>
@@ -4371,24 +4407,24 @@
             <translation>เปิดล็อค พีดีเอฟ</translation>
         </message>
         <message>
-            <source>Previous page</source>
-            <translation>หน้าก่อนหน้านี้</translation>
-        </message>
-        <message>
             <source>%1 of %2</source>
             <translation>%1 ของ %2</translation>
         </message>
         <message>
-            <source>Next page</source>
-            <translation>หน้าต่อไปนี้</translation>
+            <source>Previous</source>
+            <translation>ก่อนหน้านี้</translation>
         </message>
         <message>
-            <source>Zoom in</source>
-            <translation>ผู้นําเข้า</translation>
+            <source>Next</source>
+            <translation>ต่อไป</translation>
         </message>
         <message>
-            <source>Fit width</source>
-            <translation>ความกว้างที่เหมาะสม</translation>
+            <source>Continuous</source>
+            <translation>Continuous</translation>
+        </message>
+        <message>
+            <source>Single page</source>
+            <translation>Single page</translation>
         </message>
     </context>
     <context>
@@ -4860,8 +4896,8 @@
             <translation>การดาวน์โหลด</translation>
         </message>
         <message>
-            <source>Use Downloads</source>
-            <translation>ใช้การดาวน์โหลด</translation>
+            <source>Use default folder</source>
+            <translation>ใช้โฟลเดอร์ตามปกติ</translation>
         </message>
     </context>
     <context>
@@ -5250,10 +5286,6 @@
             <translation>สําเนารายงานการวินิจฉัย</translation>
         </message>
         <message>
-            <source>Show Photos tab</source>
-            <translation>แสดงแท็บรูปภาพ</translation>
-        </message>
-        <message>
             <source>MEGA account</source>
             <translation>บัญชี MEGA</translation>
         </message>
@@ -5262,24 +5294,20 @@
             <translation>การโอนเงิน</translation>
         </message>
         <message>
-            <source>Navigation</source>
-            <translation>การนำทาง</translation>
-        </message>
-        <message>
-            <source>Photos is in the bottom bar</source>
-            <translation>รูปภาพอยู่ในแถบด้านล่าง</translation>
-        </message>
-        <message>
-            <source>Photos is a shortcut in Drive</source>
-            <translation>รูปภาพเป็นทางลัดในไดรฟ์</translation>
-        </message>
-        <message>
             <source>Account</source>
             <translation>บัญชี</translation>
         </message>
         <message>
             <source>Cloud storage</source>
             <translation>พื้นที่เก็บข้อมูลบนคลาวด์</translation>
+        </message>
+        <message>
+            <source>Storage</source>
+            <translation>การเก็บ</translation>
+        </message>
+        <message>
+            <source>Download and sync folders</source>
+            <translation>Download and sync folders</translation>
         </message>
     </context>
     <context>
@@ -5425,10 +5453,6 @@ Close and reopen the app.</source>
             <translation>ซินคอนแกร่งเพียงการดาวน์โหลด</translation>
         </message>
         <message>
-            <source>Choose an existing phone folder</source>
-            <translation>เลือกโฟลเดอร์โทรศัพท์ที่มีอยู่</translation>
-        </message>
-        <message>
             <source>Camera roll</source>
             <translation>รูเลอร์กล้อง</translation>
         </message>
@@ -5455,6 +5479,10 @@ Close and reopen the app.</source>
         <message>
             <source>Sync changes in both directions. The local folder is readable by other apps. Use Offline files for an encrypted local copy.</source>
             <translation>สอนวิกเปลี่ยนในทั้งสองทิศทาง โฟลเดอร์ท้องถิ่นสามารถอ่านได้จากแอพอื่นๆ ใช้ไฟล์นอกระบบเพื่อสําเนาท้องถิ่นที่ถูกรหัส</translation>
+        </message>
+        <message>
+            <source>Choose device or memory card folder</source>
+            <translation>Choose device or memory card folder</translation>
         </message>
     </context>
     <context>
@@ -5932,13 +5960,33 @@ Close and reopen the app.</source>
             <source>Resume folder copy</source>
             <translation>คัดลอกโฟลเดอร์ต่อ</translation>
         </message>
+        <message>
+            <source>Transfer type</source>
+            <translation>Transfer type</translation>
+        </message>
+        <message>
+            <source>All transfers</source>
+            <translation>All transfers</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>การดาวน์โหลด</translation>
+        </message>
+        <message>
+            <source>Uploads</source>
+            <translation>Uploads</translation>
+        </message>
+        <message>
+            <source>Filter by filename</source>
+            <translation>Filter by filename</translation>
+        </message>
+        <message>
+            <source>No matching transfers.</source>
+            <translation>No matching transfers.</translation>
+        </message>
     </context>
     <context>
         <name>UploadDialog</name>
-        <message>
-            <source>Upload a folder</source>
-            <translation>โหลดโฟลเดอร์</translation>
-        </message>
         <message>
             <source>Import MEGA link</source>
             <translation>ส งการนําเข้า MEGA</translation>
@@ -5968,34 +6016,6 @@ Close and reopen the app.</source>
             <translation>ที่มา</translation>
         </message>
         <message>
-            <source>Location</source>
-            <translation>ที่ตั้ง</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>การดาวน์โหลด</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>เอกสาร</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>รูปภาพ</translation>
-        </message>
-        <message>
-            <source>Videos</source>
-            <translation>วิดีโอ</translation>
-        </message>
-        <message>
-            <source>Music</source>
-            <translation>เพลง</translation>
-        </message>
-        <message>
-            <source>Removable storage</source>
-            <translation>การเก็บของที่สามารถถอดได้</translation>
-        </message>
-        <message>
             <source>Choose a file in Sailfish</source>
             <translation>เลือกไฟล์ใน Sailfish</translation>
         </message>
@@ -6012,16 +6032,36 @@ Close and reopen the app.</source>
             <translation>ไม่มีไฟล์ที่สมควรที่นี่</translation>
         </message>
         <message>
-            <source>Select up to eight files with distinct names, up to 8 GiB each.</source>
-            <translation>เลือกไฟล์ได้ถึง 8 รายการที่มีชื่อต่าง ๆ</translation>
-        </message>
-        <message>
             <source>Clear %1 selected</source>
             <translation>ส่ง %1 ได้เลือก</translation>
         </message>
         <message>
             <source>Selected</source>
             <translation>เลือก</translation>
+        </message>
+        <message>
+            <source>Deselect this folder</source>
+            <translation>Deselect this folder</translation>
+        </message>
+        <message>
+            <source>Select this folder</source>
+            <translation>Select this folder</translation>
+        </message>
+        <message>
+            <source>Select a file up to 8 GiB.</source>
+            <translation>Select a file up to 8 GiB.</translation>
+        </message>
+        <message>
+            <source>Select up to eight files or folders. Open a folder to browse it, or tap its selection icon.</source>
+            <translation>Select up to eight files or folders. Open a folder to browse it, or tap its selection icon.</translation>
+        </message>
+        <message>
+            <source>Deselect folder</source>
+            <translation>Deselect folder</translation>
+        </message>
+        <message>
+            <source>Select folder</source>
+            <translation>Select folder</translation>
         </message>
     </context>
     <context>
@@ -6248,34 +6288,16 @@ Close and reopen the app.</source>
             <translation>การเลือกออก</translation>
         </message>
         <message>
-            <source>Clear selection</source>
-            <translation>การเลือกชัดเจน</translation>
-        </message>
-        <message>
             <source>Actions</source>
             <translation>การดําเนินการ</translation>
         </message>
-    </context>
-    <context>
-        <name>WorkspaceDock</name>
         <message>
-            <source>Drive</source>
-            <translation>ขับรถ</translation>
+            <source>All</source>
+            <translation>ทุกคน</translation>
         </message>
         <message>
-            <source>Photos</source>
-            <translation>รูปภาพ</translation>
-        </message>
-        <message>
-            <source>Offline</source>
-            <translation>ออฟไลน์</translation>
-        </message>
-    </context>
-    <context>
-        <name>harbour-drivefish-for-mega</name>
-        <message>
-            <source>Photos</source>
-            <translation>รูปภาพ</translation>
+            <source>Clear</source>
+            <translation>Clear</translation>
         </message>
     </context>
     <context>
@@ -6283,6 +6305,103 @@ Close and reopen the app.</source>
         <message>
             <source>Back</source>
             <translation>ย้อนกลับ</translation>
+        </message>
+    </context>
+    <context>
+        <name>DeviceLocations</name>
+        <message>
+            <source>Location</source>
+            <translation>ที่ตั้ง</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>การดาวน์โหลด</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>เอกสาร</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>รูปภาพ</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>วิดีโอ</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>เพลง</translation>
+        </message>
+        <message>
+            <source>Memory card</source>
+            <translation>Memory card</translation>
+        </message>
+        <message>
+            <source>Internal storage</source>
+            <translation>Internal storage</translation>
+        </message>
+        <message>
+            <source>Public</source>
+            <translation>Public</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewZoom</name>
+        <message>
+            <source>Zoom out</source>
+            <translation>Zoom out</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Reset zoom</source>
+            <translation>Reset zoom</translation>
+        </message>
+        <message>
+            <source>Zoom in</source>
+            <translation>ผู้นําเข้า</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageSettingsPage</name>
+        <message>
+            <source>Storage</source>
+            <translation>การเก็บ</translation>
+        </message>
+        <message>
+            <source>Default download folder</source>
+            <translation>Default download folder</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>การดาวน์โหลด</translation>
+        </message>
+        <message>
+            <source>Default sync folder</source>
+            <translation>Default sync folder</translation>
+        </message>
+        <message>
+            <source>Documents/DriveFishForMega</source>
+            <translation>Documents/DriveFishForMega</translation>
+        </message>
+        <message>
+            <source>DriveFish creates a subfolder here for each new sync pair unless you choose a folder when setting it up.</source>
+            <translation>DriveFish creates a subfolder here for each new sync pair unless you choose a folder when setting it up.</translation>
+        </message>
+        <message>
+            <source>Reset default folders</source>
+            <translation>Reset default folders</translation>
+        </message>
+        <message>
+            <source>Offline storage</source>
+            <translation>การเก็บของนอกระบบ</translation>
+        </message>
+        <message>
+            <source>Unlock offline storage</source>
+            <translation>เปิดล็อคการเก็บของนอกระบบ</translation>
         </message>
     </context>
 </TS>

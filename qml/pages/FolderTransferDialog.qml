@@ -32,8 +32,8 @@ Dialog {
             }
             HubRow {
                 kind: "folder"; title: dialog.upload ? qsTr("Choose phone source") : qsTr("Choose phone destination")
-                detail: dialog.localFolder || (dialog.upload ? "" : qsTr("Downloads"))
-                onClicked: pageStack.push(Qt.resolvedUrl("DeviceFolderPage.qml"), {ownerDialog: dialog})
+                detail: dialog.localFolder || (dialog.upload ? "" : uiPrefs.downloadFolder || qsTr("Downloads"))
+                onClicked: pageStack.push(Qt.resolvedUrl("DeviceFolderPage.qml"), {ownerDialog: dialog, writable: !dialog.upload})
             }
             Label {
                 x: Theme.horizontalPageMargin

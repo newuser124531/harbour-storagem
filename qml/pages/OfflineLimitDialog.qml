@@ -1,9 +1,17 @@
 import QtQuick 2.0
 import Sailfish.Silica 1.0
+import "../components"
 
 Dialog {
     id: dialog
-    property var storage: liveAccount.offlineStorage()
+    property string chosenFolder: ""
+    property var storage: liveAccount.offlineStorage(chosenFolder)
+    function selectFolder(path) {
+        chosenFolder = path
+        for (var i = 0; i < drives.length; ++i) {
+            if (drives[i].id === path) { drivePicker.currentIndex = i; return }
+        }
+    }
     property var drives: storage.drives || []
     readonly property var drive: drives[drivePicker.currentIndex] || ({})
     readonly property int minimum: storage.minimum || 512
@@ -35,6 +43,13 @@ Dialog {
                     for (var i = 0; i < dialog.drives.length; ++i)
                         if (dialog.drives[i].current) { currentIndex = i; return }
                 }
+            }
+            HubRow {
+                kind: "folder"; title: qsTr("Choose a storage folder")
+                detail: dialog.drive.id || qsTr("Internal storage")
+                onClicked: pageStack.push(Qt.resolvedUrl("DeviceFolderPage.qml"), {
+                    pickedFolder: dialog.selectFolder
+                })
             }
             Slider {
                 id: capacity

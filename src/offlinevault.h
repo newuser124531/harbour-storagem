@@ -41,9 +41,9 @@ public:
     bool unlock(const QString& slot, const QByteArray& key);
     void lock();
     bool ready() const;
-    bool missingStorage() const { return missingStorage_ || (!volume_.isEmpty() && !storagePresent()); }
+    bool missingStorage() const { return missingStorage_ || (!storageFolder_.isEmpty() && !storagePresent()); }
     static QStringList removableVolumes();
-    QString volume() const { return volume_; }
+    QString storageFolder() const { return storageFolder_; }
     static quint64 volumeFreeBytes(const QString& volume);
     quint64 moveCapacity(const QString& volume) const;
     bool startMove(const QString& volume);
@@ -108,7 +108,7 @@ private:
     struct Move;
     bool storagePresent() const;
     void cancelMove();
-    QString directory_, slot_, volume_;
+    QString directory_, slot_, volume_, storageFolder_;
     quint64 device_ = 0, inode_ = 0;
     bool missingStorage_ = false;
     std::unique_ptr<Move> move_;

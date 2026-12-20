@@ -139,6 +139,10 @@ void LiveAccount::receive(QProcess* p,bool exited){
         }
         wipe(output_);
         if (sharedUpload_) continueSharedFiles();
+        else if (!deviceUploadDestination_.isEmpty()) {
+            if (unavailable) stopDeviceUpload();
+            else advanceDeviceUpload();
+        }
         else if (unavailable) append(tr("View unavailable; reopen the cloud drive."));
         else append(QStringLiteral("DRIVEFISH_DIRECTORY_LOADED"),false);
         return;
@@ -275,6 +279,7 @@ void LiveAccount::receive(QProcess* p,bool exited){
             recordTransfer(false,false,tr("Refused"));
             sharedUpload_ = false;
             sharedDestination_.clear();
+            stopDeviceUpload();
         }
         append(cancelled ? tr("Transfer cancelled.") :
             tr("Cloud change not confirmed."));

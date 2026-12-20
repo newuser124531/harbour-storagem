@@ -15,6 +15,9 @@ Dialog {
     property bool sharedDestination: false
     property bool restoringDestination: false
     property var systemPicker: null
+    readonly property int selectionLimit: sharedDestination ? 1 : 8
+    readonly property bool containsFolders: selected.some(function(item) { return item.directory })
+    readonly property var currentFolder: directories.length ? directories[directories.length - 1] : null
     readonly property bool destinationReady: liveAccount.sharedFileCount === 0 &&
         (sharedDestination ? liveAccount.canWriteShared && liveAccount.viewTerm === targetFolder :
          liveAccount.canMutate && liveAccount.folderId === targetFolder)
@@ -29,8 +32,7 @@ Dialog {
         pageStack.push(systemPicker, {pickedFileCallback: function(path) {
             if (!dialog.destinationReady) return
             var item = liveAccount.pickedDeviceFile(path)
-            if (item.path && !dialog.selected.some(function(current) { return current.name === item.name }))
-                dialog.choose(item)
+            if (item.path) dialog.choose(item)
         }})
     }
 
@@ -42,10 +44,7 @@ Dialog {
     }
 
     function choose(item) {
-        if (item.directory) {
-            directories = directories.concat([item])
-            return
-        }
+        if (sharedDestination && item.directory) return
         var next = selected.slice(0)
         var at = -1
         for (var i = 0; i < next.length; i++) {
@@ -53,13 +52,14 @@ Dialog {
             else if (next[i].name === item.name) return
         }
         if (at >= 0) next.splice(at, 1)
-        else if (next.length < (sharedDestination ? 1 : 8)) next.push(item)
+        else if (next.length < selectionLimit) next.push(item)
         selected = next
     }
 
     onDirectoriesChanged: refresh()
-    onStatusChanged: {
-        if (status === PageStatus.Active && restoringDestination) restoreDestination()
+    onStatusChanged: if (status === PageStatus.Active) {
+        if (restoringDestination) restoreDestination()
+        refresh()
     }
 
     function restoreDestination() {
@@ -95,14 +95,6 @@ Dialog {
         model: dialog.files
         PullDownMenu {
             MenuItem {
-                text: qsTr("Upload a folder")
-                visible: !dialog.sharedDestination
-                enabled: dialog.destinationReady
-                onClicked: pageStack.replace(Qt.resolvedUrl("FolderTransferDialog.qml"), {
-                    upload: true, folderId: dialog.targetFolder, folderName: dialog.targetName
-                })
-            }
-            MenuItem {
                 text: qsTr("Import MEGA link")
                 visible: !dialog.sharedDestination
                 enabled: dialog.destinationReady
@@ -112,7 +104,7 @@ Dialog {
             MenuItem {
                 text: qsTr("Add selection to transfer queue")
                 visible: liveAccount.offlineReady && !dialog.sharedDestination
-                enabled: dialog.canAccept && !liveAccount.queueRunning
+                enabled: dialog.canAccept && !dialog.containsFolders && !liveAccount.queueRunning
                 onClicked: {
                     if (liveAccount.queueDeviceUploads(dialog.selected.map(function(item) { return item.path }),
                                                        dialog.targetFolder))
@@ -141,29 +133,18 @@ Dialog {
                     })
                 }
             }
-            ComboBox {
-                id: location
-                width: parent.width
-                label: qsTr("Location")
+            DeviceLocations {
                 currentIndex: dialog.locationIndex
                 onCurrentIndexChanged: if (currentIndex >= 0 && currentIndex !== dialog.locationIndex) {
                     dialog.locationIndex = currentIndex
                     dialog.directories = []
-                }
-                menu: ContextMenu {
-                    MenuItem { text: qsTr("Downloads") }
-                    MenuItem { text: qsTr("Documents") }
-                    MenuItem { text: qsTr("Pictures") }
-                    MenuItem { text: qsTr("Videos") }
-                    MenuItem { text: qsTr("Music") }
-                    MenuItem { text: qsTr("Removable storage"); enabled: liveAccount.deviceFolderRoot(5) !== "" }
                 }
             }
             HubRow {
                 kind: "document"
                 title: qsTr("Choose a file in Sailfish")
                 visible: dialog.systemPicker !== null && dialog.systemPicker.status === Component.Ready
-                enabled: dialog.destinationReady && dialog.selected.length < (dialog.sharedDestination ? 1 : 8)
+                enabled: dialog.destinationReady && dialog.selected.length < dialog.selectionLimit
                 onClicked: dialog.pickSystemFile()
             }
             Label {
@@ -181,6 +162,17 @@ Dialog {
                 visible: dialog.directories.length > 0
                 onClicked: dialog.directories = dialog.directories.slice(0, -1)
             }
+            ActionControl {
+                x: Theme.horizontalPageMargin
+                width: parent.width - 2*x
+                visible: !dialog.sharedDestination && !!dialog.currentFolder
+                enabled: dialog.destinationReady && (dialog.selected.length < dialog.selectionLimit ||
+                         dialog.selected.some(function(item) { return item.path === dialog.currentFolder.path }))
+                kind: "folder"
+                text: dialog.currentFolder && dialog.selected.some(function(item) { return item.path === dialog.currentFolder.path }) ?
+                      qsTr("Deselect this folder") : qsTr("Select this folder")
+                onClicked: dialog.choose(dialog.currentFolder)
+            }
             SectionHeader {
                 visible: picker.count > 0
                 text: dialog.directories.length ? dialog.directories[dialog.directories.length - 1].name : qsTr("Files and folders")
@@ -189,7 +181,8 @@ Dialog {
                 x: Theme.horizontalPageMargin
                 width: parent.width - 2*x
                 text: picker.count === 0 ? qsTr("No eligible files here.") :
-                      qsTr("Select up to eight files with distinct names, up to 8 GiB each.")
+                      dialog.sharedDestination ? qsTr("Select a file up to 8 GiB.") :
+                      qsTr("Select up to eight files or folders. Open a folder to browse it, or tap its selection icon.")
                 color: app.muted
                 font.pixelSize: app.fileMetaSize
                 wrapMode: Text.Wrap
@@ -200,17 +193,36 @@ Dialog {
                 onClicked: dialog.selected = []
             }
         }
-        delegate: HubRow {
+        delegate: Item {
             width: picker.width
+            height: entry.height
             readonly property bool chosen: dialog.selected.some(function(item) { return item.path === modelData.path })
             readonly property bool nameTaken: dialog.selected.some(function(item) { return item.name === modelData.name })
-            kind: chosen ? "check" : Layout.fileKind(modelData)
-            tint: chosen || modelData.directory ? app.accent : app.muted
-            title: modelData.name
-            detail: chosen ? qsTr("Selected") : modelData.size
-            arrow: modelData.directory
-            enabled: dialog.destinationReady && (modelData.directory || chosen || (!nameTaken && dialog.selected.length < 8))
-            onClicked: dialog.choose(modelData)
+            readonly property bool canChoose: dialog.destinationReady && (chosen ||
+                                               (!nameTaken && dialog.selected.length < dialog.selectionLimit))
+            HubRow {
+                id: entry
+                width: parent.width - (selectFolder.visible ? selectFolder.width + Theme.horizontalPageMargin : 0)
+                kind: parent.chosen ? "check" : Layout.fileKind(modelData)
+                tint: parent.chosen || modelData.directory ? app.accent : app.muted
+                title: modelData.name
+                detail: parent.chosen ? qsTr("Selected") : modelData.size
+                arrow: modelData.directory && dialog.sharedDestination
+                enabled: modelData.directory || parent.canChoose
+                onClicked: {
+                    if (modelData.directory) dialog.directories = dialog.directories.concat([modelData])
+                    else dialog.choose(modelData)
+                }
+            }
+            HeaderAction {
+                id: selectFolder
+                anchors { right: parent.right; rightMargin: Theme.horizontalPageMargin; verticalCenter: parent.verticalCenter }
+                visible: modelData.directory && !dialog.sharedDestination
+                kind: parent.chosen ? "circle-check" : "plus"
+                description: parent.chosen ? qsTr("Deselect folder") : qsTr("Select folder")
+                enabled: parent.canChoose
+                onClicked: dialog.choose(modelData)
+            }
         }
         VerticalScrollDecorator {}
     }

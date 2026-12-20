@@ -737,10 +737,6 @@
             <translation>ফোল্ডার</translation>
         </message>
         <message>
-            <source>Search options</source>
-            <translation>অনুসন্ধান বিকল্প</translation>
-        </message>
-        <message>
             <source>Photos</source>
             <translation>ছবি</translation>
         </message>
@@ -843,6 +839,14 @@
         <message>
             <source>File Requests</source>
             <translation>ফাইল অনুরোধ</translation>
+        </message>
+        <message>
+            <source>Offline</source>
+            <translation>অফলাইন</translation>
+        </message>
+        <message>
+            <source>Filters</source>
+            <translation>Filters</translation>
         </message>
     </context>
     <context>
@@ -980,40 +984,16 @@
     <context>
         <name>DeviceFolderPage</name>
         <message>
-            <source>Phone folder</source>
-            <translation>ফোন ফোল্ডার</translation>
-        </message>
-        <message>
-            <source>Location</source>
-            <translation>অবস্থান</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>ডাউনলোড</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>নথিপত্র</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>ছবি</translation>
-        </message>
-        <message>
-            <source>Videos</source>
-            <translation>ভিডিও</translation>
-        </message>
-        <message>
-            <source>Music</source>
-            <translation>সঙ্গীত</translation>
-        </message>
-        <message>
             <source>Use this folder</source>
             <translation>এই ফোল্ডারটি ব্যবহার করুন</translation>
         </message>
         <message>
             <source>Up one folder</source>
             <translation>এক ফোল্ডার আপ</translation>
+        </message>
+        <message>
+            <source>Choose folder</source>
+            <translation>Choose folder</translation>
         </message>
     </context>
     <context>
@@ -2886,10 +2866,6 @@
             <translation>আরো ফাইল যোগ করার আগে অবিলম্বে আপলোড শেষ করুন বা বাতিল করুন।</translation>
         </message>
         <message>
-            <source>Choose readable files with distinct names.</source>
-            <translation>বিভিন্ন নাম সহ পাঠযোগ্য ফাইল নির্বাচন করুন।</translation>
-        </message>
-        <message>
             <source>Sailfish Share opened DriveFish without delivering a file. Try sharing from Documents or Downloads.</source>
             <translation>Sailfish শেয়ার মেগাফিশ খুলল ফাইল প্রদান না করে। ডকুমেন্টস বা ডাউনলোড থেকে শেয়ার করার চেষ্টা করুন।</translation>
         </message>
@@ -3564,10 +3540,6 @@
             <translation>ক্রম ডাউনলোড করা যাবে না।</translation>
         </message>
         <message>
-            <source>Could not prepare the large queued download in Downloads.</source>
-            <translation>ডাউনলোডের বড় ক্যোয়ারে ডাউনলোড প্রস্তুত করতে পারিনি।</translation>
-        </message>
-        <message>
             <source>Could not prepare the queued download.</source>
             <translation>ক্রম ডাউনলোড করতে পারিনি।</translation>
         </message>
@@ -3610,10 +3582,6 @@
             <translation>অনবদ্য ক্যু ট্রান্সফার ফলাফল।</translation>
         </message>
         <message>
-            <source>Saved in Downloads</source>
-            <translation>ডাউনলোডের মাধ্যমে সংরক্ষিত</translation>
-        </message>
-        <message>
             <source>The transfer stopped or could not be saved.</source>
             <translation>স্থানান্তর বন্ধ হয়ে গেছে অথবা সংরক্ষণ করা যায়নি।</translation>
         </message>
@@ -3640,10 +3608,6 @@
         <message>
             <source>Protected transfer queue unavailable.</source>
             <translation>সুরক্ষিত ট্রান্সফার কায়া অ্যাক্সেসযোগ্য।</translation>
-        </message>
-        <message>
-            <source>Could not save the file in Downloads.</source>
-            <translation>ডাউনলোডের মধ্যে ফাইল সংরক্ষণ করা যায়নি।</translation>
         </message>
         <message>
             <source>Could not clear private transfer staging.</source>
@@ -3842,12 +3806,44 @@
             <translation>অফলাইন ভল্ট সরানো যায়নি।</translation>
         </message>
         <message>
-            <source>Reinsert the SD card to open the offline vault.</source>
-            <translation>অফলাইন ভল্ট খুলতে SD কার্ডটি আবার ঢোকান।</translation>
-        </message>
-        <message>
             <source>Open DriveFish</source>
             <translation>মেগাফিশ ওপেন</translation>
+        </message>
+        <message>
+            <source>Choose readable files or folders with distinct names.</source>
+            <translation>Choose readable files or folders with distinct names.</translation>
+        </message>
+        <message>
+            <source>Upload selection complete.</source>
+            <translation>Upload selection complete.</translation>
+        </message>
+        <message>
+            <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
+            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
+        </message>
+        <message>
+            <source>The default download folder is unavailable.</source>
+            <translation>The default download folder is unavailable.</translation>
+        </message>
+        <message>
+            <source>The queued download folder is unavailable.</source>
+            <translation>The queued download folder is unavailable.</translation>
+        </message>
+        <message>
+            <source>Could not prepare the queued download in its destination folder.</source>
+            <translation>Could not prepare the queued download in its destination folder.</translation>
+        </message>
+        <message>
+            <source>Saved in the destination folder</source>
+            <translation>Saved in the destination folder</translation>
+        </message>
+        <message>
+            <source>Could not save the file in the destination folder.</source>
+            <translation>Could not save the file in the destination folder.</translation>
+        </message>
+        <message>
+            <source>Reconnect the memory card or restore the offline storage folder.</source>
+            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
         </message>
     </context>
     <context>
@@ -4006,6 +4002,10 @@
             <source>Open in Sailfish</source>
             <translation>সাউলফিশে খোলা</translation>
         </message>
+        <message>
+            <source>This video could not be played here. Try opening it in Sailfish.</source>
+            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
+        </message>
     </context>
     <context>
         <name>NewFileRequestDialog</name>
@@ -4142,6 +4142,14 @@
             <source>Not enough free space.</source>
             <translation>পর্যাপ্ত খালি জায়গা নেই।</translation>
         </message>
+        <message>
+            <source>Choose a storage folder</source>
+            <translation>Choose a storage folder</translation>
+        </message>
+        <message>
+            <source>Internal storage</source>
+            <translation>Internal storage</translation>
+        </message>
     </context>
     <context>
         <name>OfflinePage</name>
@@ -4261,6 +4269,34 @@
             <source>Available offline</source>
             <translation>অফলাইনে পাওয়া যায়</translation>
         </message>
+        <message>
+            <source>All files</source>
+            <translation>All files</translation>
+        </message>
+        <message>
+            <source>Photos</source>
+            <translation>ছবি</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>ভিডিও</translation>
+        </message>
+        <message>
+            <source>Audio</source>
+            <translation>অডিও</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>নথিপত্র</translation>
+        </message>
+        <message>
+            <source>Archives</source>
+            <translation>আর্কাইভ</translation>
+        </message>
+        <message>
+            <source>File type</source>
+            <translation>ফাইলের ধরন</translation>
+        </message>
     </context>
     <context>
         <name>OfflinePreviewPage</name>
@@ -4378,24 +4414,24 @@
             <translation>পিডিএফ আনলক করুন</translation>
         </message>
         <message>
-            <source>Previous page</source>
-            <translation>পূর্ববর্তী পাতা</translation>
-        </message>
-        <message>
             <source>%1 of %2</source>
             <translation>%2টির মধ্যে %1</translation>
         </message>
         <message>
-            <source>Next page</source>
-            <translation>পরবর্তী পৃষ্ঠা</translation>
+            <source>Previous</source>
+            <translation>পূর্ববর্তী</translation>
         </message>
         <message>
-            <source>Zoom in</source>
-            <translation>জুম ইন</translation>
+            <source>Next</source>
+            <translation>পরবর্তী</translation>
         </message>
         <message>
-            <source>Fit width</source>
-            <translation>উপযুক্ত প্রস্থ</translation>
+            <source>Continuous</source>
+            <translation>Continuous</translation>
+        </message>
+        <message>
+            <source>Single page</source>
+            <translation>Single page</translation>
         </message>
     </context>
     <context>
@@ -4867,8 +4903,8 @@
             <translation>ডাউনলোড</translation>
         </message>
         <message>
-            <source>Use Downloads</source>
-            <translation>ডাউনলোড ব্যবহার করুন</translation>
+            <source>Use default folder</source>
+            <translation>ডিফল্ট ফোল্ডার ব্যবহার করুন</translation>
         </message>
     </context>
     <context>
@@ -5257,10 +5293,6 @@
             <translation>ডায়াগনস্টিক রিপোর্ট কপি</translation>
         </message>
         <message>
-            <source>Show Photos tab</source>
-            <translation>ছবির ট্যাব দেখান</translation>
-        </message>
-        <message>
             <source>MEGA account</source>
             <translation>মেগা অ্যাকাউন্ট</translation>
         </message>
@@ -5269,24 +5301,20 @@
             <translation>স্থানান্তর</translation>
         </message>
         <message>
-            <source>Navigation</source>
-            <translation>নেভিগেশন</translation>
-        </message>
-        <message>
-            <source>Photos is in the bottom bar</source>
-            <translation>ছবি নিচের বারে আছে</translation>
-        </message>
-        <message>
-            <source>Photos is a shortcut in Drive</source>
-            <translation>ছবি ড্রাইভে একটি শর্টকাট</translation>
-        </message>
-        <message>
             <source>Account</source>
             <translation>অ্যাকাউন্ট</translation>
         </message>
         <message>
             <source>Cloud storage</source>
             <translation>ক্লাউড স্টোরেজ</translation>
+        </message>
+        <message>
+            <source>Storage</source>
+            <translation>সঞ্চয়</translation>
+        </message>
+        <message>
+            <source>Download and sync folders</source>
+            <translation>Download and sync folders</translation>
         </message>
     </context>
     <context>
@@ -5432,10 +5460,6 @@ Close and reopen the app.</source>
             <translation>ডাউনলোড-শুধুমাত্র সিঙ্ক</translation>
         </message>
         <message>
-            <source>Choose an existing phone folder</source>
-            <translation>একটি বিদ্যমান ফোন ফোল্ডার নির্বাচন করুন</translation>
-        </message>
-        <message>
             <source>Camera roll</source>
             <translation>ক্যামেরা রোল</translation>
         </message>
@@ -5462,6 +5486,10 @@ Close and reopen the app.</source>
         <message>
             <source>Sync changes in both directions. The local folder is readable by other apps. Use Offline files for an encrypted local copy.</source>
             <translation>উভয় দিকের পরিবর্তনগুলি সিঙ্ক করুন। স্থানীয় ফোল্ডারটি অন্যান্য অ্যাপ্লিকেশন দ্বারা পাঠযোগ্য। এনক্রিপ্ট করা স্থানীয় অনুলিপি জন্য অফলাইন ফাইল ব্যবহার করুন।</translation>
+        </message>
+        <message>
+            <source>Choose device or memory card folder</source>
+            <translation>Choose device or memory card folder</translation>
         </message>
     </context>
     <context>
@@ -5939,13 +5967,33 @@ Close and reopen the app.</source>
             <source>Resume folder copy</source>
             <translation>ফোল্ডার কপি আবার চালু করুন</translation>
         </message>
+        <message>
+            <source>Transfer type</source>
+            <translation>Transfer type</translation>
+        </message>
+        <message>
+            <source>All transfers</source>
+            <translation>All transfers</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>ডাউনলোড</translation>
+        </message>
+        <message>
+            <source>Uploads</source>
+            <translation>Uploads</translation>
+        </message>
+        <message>
+            <source>Filter by filename</source>
+            <translation>Filter by filename</translation>
+        </message>
+        <message>
+            <source>No matching transfers.</source>
+            <translation>No matching transfers.</translation>
+        </message>
     </context>
     <context>
         <name>UploadDialog</name>
-        <message>
-            <source>Upload a folder</source>
-            <translation>একটি ফোল্ডার আপলোড করুন</translation>
-        </message>
         <message>
             <source>Import MEGA link</source>
             <translation>আমদানি মেগা লিঙ্ক</translation>
@@ -5975,34 +6023,6 @@ Close and reopen the app.</source>
             <translation>গন্তব্য</translation>
         </message>
         <message>
-            <source>Location</source>
-            <translation>অবস্থান</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>ডাউনলোড</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>নথিপত্র</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>ছবি</translation>
-        </message>
-        <message>
-            <source>Videos</source>
-            <translation>ভিডিও</translation>
-        </message>
-        <message>
-            <source>Music</source>
-            <translation>সঙ্গীত</translation>
-        </message>
-        <message>
-            <source>Removable storage</source>
-            <translation>অপসারণযোগ্য স্টোরেজ</translation>
-        </message>
-        <message>
             <source>Choose a file in Sailfish</source>
             <translation>Sailfish এ একটি ফাইল নির্বাচন করুন</translation>
         </message>
@@ -6019,16 +6039,36 @@ Close and reopen the app.</source>
             <translation>এখানে কোনো যোগ্য ফাইল নেই।</translation>
         </message>
         <message>
-            <source>Select up to eight files with distinct names, up to 8 GiB each.</source>
-            <translation>8টি ফাইলের নাম নির্বাচন করুন, যার প্রত্যেকটি 8 গিগাবাইট পর্যন্ত।</translation>
-        </message>
-        <message>
             <source>Clear %1 selected</source>
             <translation>ক্লিয়ার %1 নির্বাচন করা হয়েছে</translation>
         </message>
         <message>
             <source>Selected</source>
             <translation>নির্বাচিত</translation>
+        </message>
+        <message>
+            <source>Deselect this folder</source>
+            <translation>Deselect this folder</translation>
+        </message>
+        <message>
+            <source>Select this folder</source>
+            <translation>Select this folder</translation>
+        </message>
+        <message>
+            <source>Select a file up to 8 GiB.</source>
+            <translation>Select a file up to 8 GiB.</translation>
+        </message>
+        <message>
+            <source>Select up to eight files or folders. Open a folder to browse it, or tap its selection icon.</source>
+            <translation>Select up to eight files or folders. Open a folder to browse it, or tap its selection icon.</translation>
+        </message>
+        <message>
+            <source>Deselect folder</source>
+            <translation>Deselect folder</translation>
+        </message>
+        <message>
+            <source>Select folder</source>
+            <translation>Select folder</translation>
         </message>
     </context>
     <context>
@@ -6255,34 +6295,16 @@ Close and reopen the app.</source>
             <translation>প্রস্থান নির্বাচন</translation>
         </message>
         <message>
-            <source>Clear selection</source>
-            <translation>পরিষ্কার নির্বাচন</translation>
-        </message>
-        <message>
             <source>Actions</source>
             <translation>কর্মকাণ্ড</translation>
         </message>
-    </context>
-    <context>
-        <name>WorkspaceDock</name>
         <message>
-            <source>Drive</source>
-            <translation>ড্রাইভ</translation>
+            <source>All</source>
+            <translation>সকল</translation>
         </message>
         <message>
-            <source>Photos</source>
-            <translation>ছবি</translation>
-        </message>
-        <message>
-            <source>Offline</source>
-            <translation>অফলাইন</translation>
-        </message>
-    </context>
-    <context>
-        <name>harbour-drivefish-for-mega</name>
-        <message>
-            <source>Photos</source>
-            <translation>ছবি</translation>
+            <source>Clear</source>
+            <translation>Clear</translation>
         </message>
     </context>
     <context>
@@ -6290,6 +6312,103 @@ Close and reopen the app.</source>
         <message>
             <source>Back</source>
             <translation>ফিরে যান</translation>
+        </message>
+    </context>
+    <context>
+        <name>DeviceLocations</name>
+        <message>
+            <source>Location</source>
+            <translation>অবস্থান</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>ডাউনলোড</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>নথিপত্র</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>ছবি</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>ভিডিও</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>সঙ্গীত</translation>
+        </message>
+        <message>
+            <source>Memory card</source>
+            <translation>Memory card</translation>
+        </message>
+        <message>
+            <source>Internal storage</source>
+            <translation>Internal storage</translation>
+        </message>
+        <message>
+            <source>Public</source>
+            <translation>Public</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewZoom</name>
+        <message>
+            <source>Zoom out</source>
+            <translation>Zoom out</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Reset zoom</source>
+            <translation>Reset zoom</translation>
+        </message>
+        <message>
+            <source>Zoom in</source>
+            <translation>জুম ইন</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageSettingsPage</name>
+        <message>
+            <source>Storage</source>
+            <translation>সঞ্চয়</translation>
+        </message>
+        <message>
+            <source>Default download folder</source>
+            <translation>Default download folder</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>ডাউনলোড</translation>
+        </message>
+        <message>
+            <source>Default sync folder</source>
+            <translation>Default sync folder</translation>
+        </message>
+        <message>
+            <source>Documents/DriveFishForMega</source>
+            <translation>Documents/DriveFishForMega</translation>
+        </message>
+        <message>
+            <source>DriveFish creates a subfolder here for each new sync pair unless you choose a folder when setting it up.</source>
+            <translation>DriveFish creates a subfolder here for each new sync pair unless you choose a folder when setting it up.</translation>
+        </message>
+        <message>
+            <source>Reset default folders</source>
+            <translation>Reset default folders</translation>
+        </message>
+        <message>
+            <source>Offline storage</source>
+            <translation>অফলাইন স্টোরেজ</translation>
+        </message>
+        <message>
+            <source>Unlock offline storage</source>
+            <translation>অফলাইন স্টোরেজ আনলক করুন</translation>
         </message>
     </context>
 </TS>

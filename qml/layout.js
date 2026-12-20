@@ -3,8 +3,8 @@
 function appearanceScales(density, text, icons) {
     return {
         density: [0.72, 1, 1.35][density],
-        text: [0.82, 1, 1.35][text],
-        icons: [0.72, 1, 1.45][icons]
+        text: [0.82, 1, 1.26][text],
+        icons: [1, 1.45, 1.85][icons]
     };
 }
 // Rectangles are expressed in native portrait screen coordinates. A portrait

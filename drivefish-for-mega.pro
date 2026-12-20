@@ -9,7 +9,7 @@ VAULT_CRYPTO = $$PWD/sdk-artifacts/vault-crypto
 INCLUDEPATH += $$VAULT_CRYPTO/include
 LIBS += $$VAULT_CRYPTO/libsodium.a -pthread
 SOURCES += src/videopreview.cpp src/officereader.cpp src/mediastream.cpp src/offlinevault.cpp src/rememberedsession.cpp src/liveaccount.cpp src/main.cpp
-HEADERS += src/videopreview.h src/mediaworkerprotocol.h src/officereader.h src/mediastream.h src/offlinevault.h src/rememberedsession.h src/uipreferences.h src/session_lifecycle.h src/liveaccount.h src/workerreply.h sdk/drive/drive.h sdk/drive/download.h sdk/drive/upload.h sdk/drive/views.h sdk/drive/progress.h
+HEADERS += src/devicefolders.h src/videopreview.h src/mediaworkerprotocol.h src/officereader.h src/mediastream.h src/offlinevault.h src/rememberedsession.h src/uipreferences.h src/session_lifecycle.h src/liveaccount.h src/workerreply.h sdk/drive/drive.h sdk/drive/download.h sdk/drive/upload.h sdk/drive/views.h sdk/drive/progress.h
 
 # Install the Sailjail profile and native application resources.
 target.path = /usr/bin
@@ -47,7 +47,6 @@ DISTFILES += qml/pages/DrivePullDownMenu.qml \
              qml/pages/FolderOptionsPage.qml qml/pages/ItemDetailsPage.qml \
              qml/pages/AppearancePage.qml qml/pages/CloudAccountPage.qml
 DISTFILES += qml/components/ActionControl.qml qml/components/SegmentedControl.qml \
-             qml/components/WorkspacePage.qml qml/components/WorkspaceDock.qml \
              qml/components/DriveShortcuts.qml qml/components/SelectionControls.qml
 DISTFILES += qml/components/WorkspaceHeading.qml qml/components/WorkspaceSection.qml \
              qml/assets/lucide.ttf qml/assets/lucide-LICENSE.txt qml/SourcePreview.js
@@ -96,3 +95,5 @@ DISTFILES += qml/pages/SyncComparisonPage.qml
 DISTFILES += src/apppasscode.inc qml/pages/AppPasscodePage.qml qml/pages/AppUnlock.qml
 DISTFILES += qml/pages/AboutPage.qml
 TRANSLATIONS += $$files(translations/harbour-drivefish-for-mega_*.ts)
+
+DISTFILES += qml/pages/StorageSettingsPage.qml qml/components/DeviceLocations.qml qml/components/PreviewZoom.qml

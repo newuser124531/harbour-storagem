@@ -737,10 +737,6 @@
             <translation>Ordre</translation>
         </message>
         <message>
-            <source>Search options</source>
-            <translation>Søkmuligheter</translation>
-        </message>
-        <message>
             <source>Photos</source>
             <translation>Bildene</translation>
         </message>
@@ -843,6 +839,14 @@
         <message>
             <source>File Requests</source>
             <translation>Filerforespørsler</translation>
+        </message>
+        <message>
+            <source>Offline</source>
+            <translation>Offline</translation>
+        </message>
+        <message>
+            <source>Filters</source>
+            <translation>Filters</translation>
         </message>
     </context>
     <context>
@@ -980,40 +984,16 @@
     <context>
         <name>DeviceFolderPage</name>
         <message>
-            <source>Phone folder</source>
-            <translation>Telefonmappe</translation>
-        </message>
-        <message>
-            <source>Location</source>
-            <translation>Sted</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Nedlastinger</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>Dokumenter</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>Bildene</translation>
-        </message>
-        <message>
-            <source>Videos</source>
-            <translation>Videoer</translation>
-        </message>
-        <message>
-            <source>Music</source>
-            <translation>Musikk</translation>
-        </message>
-        <message>
             <source>Use this folder</source>
             <translation>Bruk denne mappen</translation>
         </message>
         <message>
             <source>Up one folder</source>
             <translation>Opp en mappe</translation>
+        </message>
+        <message>
+            <source>Choose folder</source>
+            <translation>Choose folder</translation>
         </message>
     </context>
     <context>
@@ -2886,10 +2866,6 @@
             <translation>Fullfør eller kaster ut den ventende opplastingen før du legger til flere filer.</translation>
         </message>
         <message>
-            <source>Choose readable files with distinct names.</source>
-            <translation>Velg lesbare filer med forskjellige navn.</translation>
-        </message>
-        <message>
             <source>Sailfish Share opened DriveFish without delivering a file. Try sharing from Documents or Downloads.</source>
             <translation>Sailfish Share åpnet DriveFish uten å levere en fil. Prøv å dele fra Dokumenter eller Nedlastinger.</translation>
         </message>
@@ -3564,10 +3540,6 @@
             <translation>Den kø nedlasting er ikke tilgjengelig.</translation>
         </message>
         <message>
-            <source>Could not prepare the large queued download in Downloads.</source>
-            <translation>Jeg klarte ikke den store kø nedlasting i Downloads.</translation>
-        </message>
-        <message>
             <source>Could not prepare the queued download.</source>
             <translation>Jeg klarte ikke å lage nedlastingen.</translation>
         </message>
@@ -3610,10 +3582,6 @@
             <translation>Ugyldige overførselsresultater i kø.</translation>
         </message>
         <message>
-            <source>Saved in Downloads</source>
-            <translation>Lagret i nedlasting</translation>
-        </message>
-        <message>
             <source>The transfer stopped or could not be saved.</source>
             <translation>Overføringen stoppet eller ikke kunne reddes.</translation>
         </message>
@@ -3640,10 +3608,6 @@
         <message>
             <source>Protected transfer queue unavailable.</source>
             <translation>Beskyttet overføringslinje ikke tilgjengelig.</translation>
-        </message>
-        <message>
-            <source>Could not save the file in Downloads.</source>
-            <translation>Kan ikke lagre filen i nedlastinger.</translation>
         </message>
         <message>
             <source>Could not clear private transfer staging.</source>
@@ -3842,12 +3806,44 @@
             <translation>Kunne ikke flytte frakoblet hvelv.</translation>
         </message>
         <message>
-            <source>Reinsert the SD card to open the offline vault.</source>
-            <translation>Sett inn SD-kortet på nytt for å åpne det frakoblede hvelvet.</translation>
-        </message>
-        <message>
             <source>Open DriveFish</source>
             <translation>Åpne Megafisk</translation>
+        </message>
+        <message>
+            <source>Choose readable files or folders with distinct names.</source>
+            <translation>Choose readable files or folders with distinct names.</translation>
+        </message>
+        <message>
+            <source>Upload selection complete.</source>
+            <translation>Upload selection complete.</translation>
+        </message>
+        <message>
+            <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
+            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
+        </message>
+        <message>
+            <source>The default download folder is unavailable.</source>
+            <translation>The default download folder is unavailable.</translation>
+        </message>
+        <message>
+            <source>The queued download folder is unavailable.</source>
+            <translation>The queued download folder is unavailable.</translation>
+        </message>
+        <message>
+            <source>Could not prepare the queued download in its destination folder.</source>
+            <translation>Could not prepare the queued download in its destination folder.</translation>
+        </message>
+        <message>
+            <source>Saved in the destination folder</source>
+            <translation>Saved in the destination folder</translation>
+        </message>
+        <message>
+            <source>Could not save the file in the destination folder.</source>
+            <translation>Could not save the file in the destination folder.</translation>
+        </message>
+        <message>
+            <source>Reconnect the memory card or restore the offline storage folder.</source>
+            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
         </message>
     </context>
     <context>
@@ -4006,6 +4002,10 @@
             <source>Open in Sailfish</source>
             <translation>Åpnet i segelfiske</translation>
         </message>
+        <message>
+            <source>This video could not be played here. Try opening it in Sailfish.</source>
+            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
+        </message>
     </context>
     <context>
         <name>NewFileRequestDialog</name>
@@ -4142,6 +4142,14 @@
             <source>Not enough free space.</source>
             <translation>Ikke nok ledig plass.</translation>
         </message>
+        <message>
+            <source>Choose a storage folder</source>
+            <translation>Choose a storage folder</translation>
+        </message>
+        <message>
+            <source>Internal storage</source>
+            <translation>Internal storage</translation>
+        </message>
     </context>
     <context>
         <name>OfflinePage</name>
@@ -4261,6 +4269,34 @@
             <source>Available offline</source>
             <translation>Tilgjengelig offline</translation>
         </message>
+        <message>
+            <source>All files</source>
+            <translation>All files</translation>
+        </message>
+        <message>
+            <source>Photos</source>
+            <translation>Bildene</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Videoer</translation>
+        </message>
+        <message>
+            <source>Audio</source>
+            <translation>Lyd</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Dokumenter</translation>
+        </message>
+        <message>
+            <source>Archives</source>
+            <translation>Arkiver</translation>
+        </message>
+        <message>
+            <source>File type</source>
+            <translation>Filtype</translation>
+        </message>
     </context>
     <context>
         <name>OfflinePreviewPage</name>
@@ -4378,24 +4414,24 @@
             <translation>Å låse opp PDF</translation>
         </message>
         <message>
-            <source>Previous page</source>
-            <translation>Forrige side</translation>
-        </message>
-        <message>
             <source>%1 of %2</source>
             <translation>%1 av %2</translation>
         </message>
         <message>
-            <source>Next page</source>
-            <translation>Neste side</translation>
+            <source>Previous</source>
+            <translation>Tidligere</translation>
         </message>
         <message>
-            <source>Zoom in</source>
-            <translation>Zoom inn</translation>
+            <source>Next</source>
+            <translation>Neste</translation>
         </message>
         <message>
-            <source>Fit width</source>
-            <translation>Fitt bredde</translation>
+            <source>Continuous</source>
+            <translation>Continuous</translation>
+        </message>
+        <message>
+            <source>Single page</source>
+            <translation>Single page</translation>
         </message>
     </context>
     <context>
@@ -4867,8 +4903,8 @@
             <translation>Nedlastinger</translation>
         </message>
         <message>
-            <source>Use Downloads</source>
-            <translation>Bruk nedlastinger</translation>
+            <source>Use default folder</source>
+            <translation>Bruk standard mappe</translation>
         </message>
     </context>
     <context>
@@ -5257,10 +5293,6 @@
             <translation>Kopi av diagnostisk rapport</translation>
         </message>
         <message>
-            <source>Show Photos tab</source>
-            <translation>Vis fanen Bilder</translation>
-        </message>
-        <message>
             <source>MEGA account</source>
             <translation>MEGA-konto</translation>
         </message>
@@ -5269,24 +5301,20 @@
             <translation>Overførsler</translation>
         </message>
         <message>
-            <source>Navigation</source>
-            <translation>Navigering</translation>
-        </message>
-        <message>
-            <source>Photos is in the bottom bar</source>
-            <translation>Bilder vises på den nederste linjen</translation>
-        </message>
-        <message>
-            <source>Photos is a shortcut in Drive</source>
-            <translation>Bilder er en snarvei i Disken</translation>
-        </message>
-        <message>
             <source>Account</source>
             <translation>Konto</translation>
         </message>
         <message>
             <source>Cloud storage</source>
             <translation>Skylagring</translation>
+        </message>
+        <message>
+            <source>Storage</source>
+            <translation>Lagring</translation>
+        </message>
+        <message>
+            <source>Download and sync folders</source>
+            <translation>Download and sync folders</translation>
         </message>
     </context>
     <context>
@@ -5432,10 +5460,6 @@ Lukk appen og åpne den på nytt.</translation>
             <translation>Bare nedlasting synkronisering</translation>
         </message>
         <message>
-            <source>Choose an existing phone folder</source>
-            <translation>Velg en eksisterende telefon mappe</translation>
-        </message>
-        <message>
             <source>Camera roll</source>
             <translation>Kamera ruller</translation>
         </message>
@@ -5462,6 +5486,10 @@ Lukk appen og åpne den på nytt.</translation>
         <message>
             <source>Sync changes in both directions. The local folder is readable by other apps. Use Offline files for an encrypted local copy.</source>
             <translation>Synkronisere endringer i begge retninger. Den lokale mappen er lesbar av andre apper. Bruk Offline-filer for en kryptert lokal kopi.</translation>
+        </message>
+        <message>
+            <source>Choose device or memory card folder</source>
+            <translation>Choose device or memory card folder</translation>
         </message>
     </context>
     <context>
@@ -5939,13 +5967,33 @@ Lukk appen og åpne den på nytt.</translation>
             <source>Resume folder copy</source>
             <translation>Gjenoppta mappekopiering</translation>
         </message>
+        <message>
+            <source>Transfer type</source>
+            <translation>Transfer type</translation>
+        </message>
+        <message>
+            <source>All transfers</source>
+            <translation>All transfers</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Nedlastinger</translation>
+        </message>
+        <message>
+            <source>Uploads</source>
+            <translation>Uploads</translation>
+        </message>
+        <message>
+            <source>Filter by filename</source>
+            <translation>Filter by filename</translation>
+        </message>
+        <message>
+            <source>No matching transfers.</source>
+            <translation>No matching transfers.</translation>
+        </message>
     </context>
     <context>
         <name>UploadDialog</name>
-        <message>
-            <source>Upload a folder</source>
-            <translation>Last opp en mappe</translation>
-        </message>
         <message>
             <source>Import MEGA link</source>
             <translation>Import MEGA-kobling</translation>
@@ -5975,34 +6023,6 @@ Lukk appen og åpne den på nytt.</translation>
             <translation>Destinasjon</translation>
         </message>
         <message>
-            <source>Location</source>
-            <translation>Sted</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Nedlastinger</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>Dokumenter</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>Bildene</translation>
-        </message>
-        <message>
-            <source>Videos</source>
-            <translation>Videoer</translation>
-        </message>
-        <message>
-            <source>Music</source>
-            <translation>Musikk</translation>
-        </message>
-        <message>
-            <source>Removable storage</source>
-            <translation>Fjernbar lagring</translation>
-        </message>
-        <message>
             <source>Choose a file in Sailfish</source>
             <translation>Velg en fil i Sailfish</translation>
         </message>
@@ -6019,16 +6039,36 @@ Lukk appen og åpne den på nytt.</translation>
             <translation>Ingen kvalifiserte filer her.</translation>
         </message>
         <message>
-            <source>Select up to eight files with distinct names, up to 8 GiB each.</source>
-            <translation>Velg opp til åtte filer med forskjellige navn, opptil 8 GiB hver.</translation>
-        </message>
-        <message>
             <source>Clear %1 selected</source>
             <translation>Klar %1 valgt</translation>
         </message>
         <message>
             <source>Selected</source>
             <translation>Utvalgt</translation>
+        </message>
+        <message>
+            <source>Deselect this folder</source>
+            <translation>Deselect this folder</translation>
+        </message>
+        <message>
+            <source>Select this folder</source>
+            <translation>Select this folder</translation>
+        </message>
+        <message>
+            <source>Select a file up to 8 GiB.</source>
+            <translation>Select a file up to 8 GiB.</translation>
+        </message>
+        <message>
+            <source>Select up to eight files or folders. Open a folder to browse it, or tap its selection icon.</source>
+            <translation>Select up to eight files or folders. Open a folder to browse it, or tap its selection icon.</translation>
+        </message>
+        <message>
+            <source>Deselect folder</source>
+            <translation>Deselect folder</translation>
+        </message>
+        <message>
+            <source>Select folder</source>
+            <translation>Select folder</translation>
         </message>
     </context>
     <context>
@@ -6255,34 +6295,16 @@ Lukk appen og åpne den på nytt.</translation>
             <translation>Utgangssalget</translation>
         </message>
         <message>
-            <source>Clear selection</source>
-            <translation>Klar valg</translation>
-        </message>
-        <message>
             <source>Actions</source>
             <translation>Handlinger</translation>
         </message>
-    </context>
-    <context>
-        <name>WorkspaceDock</name>
         <message>
-            <source>Drive</source>
-            <translation>Kjør</translation>
+            <source>All</source>
+            <translation>Alle</translation>
         </message>
         <message>
-            <source>Photos</source>
-            <translation>Bildene</translation>
-        </message>
-        <message>
-            <source>Offline</source>
-            <translation>Offline</translation>
-        </message>
-    </context>
-    <context>
-        <name>harbour-drivefish-for-mega</name>
-        <message>
-            <source>Photos</source>
-            <translation>Bildene</translation>
+            <source>Clear</source>
+            <translation>Clear</translation>
         </message>
     </context>
     <context>
@@ -6290,6 +6312,103 @@ Lukk appen og åpne den på nytt.</translation>
         <message>
             <source>Back</source>
             <translation>Tilbake</translation>
+        </message>
+    </context>
+    <context>
+        <name>DeviceLocations</name>
+        <message>
+            <source>Location</source>
+            <translation>Sted</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Nedlastinger</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Dokumenter</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Bildene</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Videoer</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Musikk</translation>
+        </message>
+        <message>
+            <source>Memory card</source>
+            <translation>Memory card</translation>
+        </message>
+        <message>
+            <source>Internal storage</source>
+            <translation>Internal storage</translation>
+        </message>
+        <message>
+            <source>Public</source>
+            <translation>Public</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewZoom</name>
+        <message>
+            <source>Zoom out</source>
+            <translation>Zoom out</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Reset zoom</source>
+            <translation>Reset zoom</translation>
+        </message>
+        <message>
+            <source>Zoom in</source>
+            <translation>Zoom inn</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageSettingsPage</name>
+        <message>
+            <source>Storage</source>
+            <translation>Lagring</translation>
+        </message>
+        <message>
+            <source>Default download folder</source>
+            <translation>Default download folder</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Nedlastinger</translation>
+        </message>
+        <message>
+            <source>Default sync folder</source>
+            <translation>Default sync folder</translation>
+        </message>
+        <message>
+            <source>Documents/DriveFishForMega</source>
+            <translation>Documents/DriveFishForMega</translation>
+        </message>
+        <message>
+            <source>DriveFish creates a subfolder here for each new sync pair unless you choose a folder when setting it up.</source>
+            <translation>DriveFish creates a subfolder here for each new sync pair unless you choose a folder when setting it up.</translation>
+        </message>
+        <message>
+            <source>Reset default folders</source>
+            <translation>Reset default folders</translation>
+        </message>
+        <message>
+            <source>Offline storage</source>
+            <translation>Oppbevaring uten nett</translation>
+        </message>
+        <message>
+            <source>Unlock offline storage</source>
+            <translation>Løsning av offline lagring</translation>
         </message>
     </context>
 </TS>

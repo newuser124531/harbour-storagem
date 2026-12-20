@@ -737,10 +737,6 @@
             <translation>Foldárok</translation>
         </message>
         <message>
-            <source>Search options</source>
-            <translation>A keresési lehetőségek</translation>
-        </message>
-        <message>
             <source>Photos</source>
             <translation>A fotók</translation>
         </message>
@@ -843,6 +839,14 @@
         <message>
             <source>File Requests</source>
             <translation>Adatkezelési kérelmek</translation>
+        </message>
+        <message>
+            <source>Offline</source>
+            <translation>A hálózaton kívül</translation>
+        </message>
+        <message>
+            <source>Filters</source>
+            <translation>Filters</translation>
         </message>
     </context>
     <context>
@@ -980,40 +984,16 @@
     <context>
         <name>DeviceFolderPage</name>
         <message>
-            <source>Phone folder</source>
-            <translation>A telefonlap</translation>
-        </message>
-        <message>
-            <source>Location</source>
-            <translation>A hely</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Letöltések</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>A dokumentumok</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>Képek</translation>
-        </message>
-        <message>
-            <source>Videos</source>
-            <translation>Vídeók</translation>
-        </message>
-        <message>
-            <source>Music</source>
-            <translation>Zene</translation>
-        </message>
-        <message>
             <source>Use this folder</source>
             <translation>A következő pultot használd</translation>
         </message>
         <message>
             <source>Up one folder</source>
             <translation>Egy tároló</translation>
+        </message>
+        <message>
+            <source>Choose folder</source>
+            <translation>Choose folder</translation>
         </message>
     </context>
     <context>
@@ -2883,10 +2863,6 @@
             <translation>A további fájlok hozzáadásával befejezze vagy dobja el a várható feltöltést.</translation>
         </message>
         <message>
-            <source>Choose readable files with distinct names.</source>
-            <translation>Válassza ki a különböző nevekkel rendelkező olvasható fájlokot.</translation>
-        </message>
-        <message>
             <source>Sailfish Share opened DriveFish without delivering a file. Try sharing from Documents or Downloads.</source>
             <translation>SailFish megosztás megnyílt a DriveFish anélkül, hogy egy fájlt küldene.</translation>
         </message>
@@ -3559,10 +3535,6 @@
             <translation>A sorban lévő letöltés nem elérhető.</translation>
         </message>
         <message>
-            <source>Could not prepare the large queued download in Downloads.</source>
-            <translation>Nem sikerült elkészíteni a nagy sorú letöltést a Letöltéseinkben.</translation>
-        </message>
-        <message>
             <source>Could not prepare the queued download.</source>
             <translation>Nem tudtam előkészíteni a sorban lévő letöltést.</translation>
         </message>
@@ -3603,10 +3575,6 @@
             <translation>Hamis sorú átadási eredmények.</translation>
         </message>
         <message>
-            <source>Saved in Downloads</source>
-            <translation>Letöltésekben mentett</translation>
-        </message>
-        <message>
             <source>The transfer stopped or could not be saved.</source>
             <translation>A szállítás megállt, vagy nem menthetett.</translation>
         </message>
@@ -3633,10 +3601,6 @@
         <message>
             <source>Protected transfer queue unavailable.</source>
             <translation>A védett átviteli sor nem áll rendelkezésre.</translation>
-        </message>
-        <message>
-            <source>Could not save the file in Downloads.</source>
-            <translation>Nem menthettem meg a fájlt letöltésekben.</translation>
         </message>
         <message>
             <source>Could not clear private transfer staging.</source>
@@ -3835,12 +3799,44 @@
             <translation>Az offline tárolót nem sikerült áthelyezni.</translation>
         </message>
         <message>
-            <source>Reinsert the SD card to open the offline vault.</source>
-            <translation>Az offline tároló megnyitásához helyezze vissza az SD-kártyát.</translation>
-        </message>
-        <message>
             <source>Open DriveFish</source>
             <translation>Nyissa meg a megahalot</translation>
+        </message>
+        <message>
+            <source>Choose readable files or folders with distinct names.</source>
+            <translation>Choose readable files or folders with distinct names.</translation>
+        </message>
+        <message>
+            <source>Upload selection complete.</source>
+            <translation>Upload selection complete.</translation>
+        </message>
+        <message>
+            <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
+            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
+        </message>
+        <message>
+            <source>The default download folder is unavailable.</source>
+            <translation>The default download folder is unavailable.</translation>
+        </message>
+        <message>
+            <source>The queued download folder is unavailable.</source>
+            <translation>The queued download folder is unavailable.</translation>
+        </message>
+        <message>
+            <source>Could not prepare the queued download in its destination folder.</source>
+            <translation>Could not prepare the queued download in its destination folder.</translation>
+        </message>
+        <message>
+            <source>Saved in the destination folder</source>
+            <translation>Saved in the destination folder</translation>
+        </message>
+        <message>
+            <source>Could not save the file in the destination folder.</source>
+            <translation>Could not save the file in the destination folder.</translation>
+        </message>
+        <message>
+            <source>Reconnect the memory card or restore the offline storage folder.</source>
+            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
         </message>
     </context>
     <context>
@@ -3999,6 +3995,10 @@
             <source>Open in Sailfish</source>
             <translation>Nyitva a repedés</translation>
         </message>
+        <message>
+            <source>This video could not be played here. Try opening it in Sailfish.</source>
+            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
+        </message>
     </context>
     <context>
         <name>NewFileRequestDialog</name>
@@ -4135,6 +4135,14 @@
             <source>Not enough free space.</source>
             <translation>Nincs elegendő szabad hely.</translation>
         </message>
+        <message>
+            <source>Choose a storage folder</source>
+            <translation>Choose a storage folder</translation>
+        </message>
+        <message>
+            <source>Internal storage</source>
+            <translation>Internal storage</translation>
+        </message>
     </context>
     <context>
         <name>OfflinePage</name>
@@ -4254,6 +4262,34 @@
             <source>Available offline</source>
             <translation>Kész offline</translation>
         </message>
+        <message>
+            <source>All files</source>
+            <translation>All files</translation>
+        </message>
+        <message>
+            <source>Photos</source>
+            <translation>A fotók</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Vídeók</translation>
+        </message>
+        <message>
+            <source>Audio</source>
+            <translation>Híres</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>A dokumentumok</translation>
+        </message>
+        <message>
+            <source>Archives</source>
+            <translation>Arkiv</translation>
+        </message>
+        <message>
+            <source>File type</source>
+            <translation>Adattípus</translation>
+        </message>
     </context>
     <context>
         <name>OfflinePreviewPage</name>
@@ -4371,24 +4407,24 @@
             <translation>Kinyitja a pdf-t</translation>
         </message>
         <message>
-            <source>Previous page</source>
-            <translation>A korábbi oldal</translation>
-        </message>
-        <message>
             <source>%1 of %2</source>
             <translation>%1 a %2</translation>
         </message>
         <message>
-            <source>Next page</source>
-            <translation>Következő oldalt</translation>
+            <source>Previous</source>
+            <translation>Az előző</translation>
         </message>
         <message>
-            <source>Zoom in</source>
-            <translation>Gyorsabban</translation>
+            <source>Next</source>
+            <translation>Következő</translation>
         </message>
         <message>
-            <source>Fit width</source>
-            <translation>A megfelelő szélesség</translation>
+            <source>Continuous</source>
+            <translation>Continuous</translation>
+        </message>
+        <message>
+            <source>Single page</source>
+            <translation>Single page</translation>
         </message>
     </context>
     <context>
@@ -4860,8 +4896,8 @@
             <translation>Letöltések</translation>
         </message>
         <message>
-            <source>Use Downloads</source>
-            <translation>Képzelje le a letöltéseket</translation>
+            <source>Use default folder</source>
+            <translation>A szabványos tároló használatával</translation>
         </message>
     </context>
     <context>
@@ -5250,10 +5286,6 @@
             <translation>Képes diagnosztikai jelentés</translation>
         </message>
         <message>
-            <source>Show Photos tab</source>
-            <translation>A Fotók lap megjelenítése</translation>
-        </message>
-        <message>
             <source>MEGA account</source>
             <translation>MEGA számla</translation>
         </message>
@@ -5262,24 +5294,20 @@
             <translation>Áthelyezések</translation>
         </message>
         <message>
-            <source>Navigation</source>
-            <translation>Navigáció</translation>
-        </message>
-        <message>
-            <source>Photos is in the bottom bar</source>
-            <translation>A Fotók az alsó sávban található</translation>
-        </message>
-        <message>
-            <source>Photos is a shortcut in Drive</source>
-            <translation>A Fotók parancsikon a Meghajtóban</translation>
-        </message>
-        <message>
             <source>Account</source>
             <translation>Fiók</translation>
         </message>
         <message>
             <source>Cloud storage</source>
             <translation>Felhőtárhely</translation>
+        </message>
+        <message>
+            <source>Storage</source>
+            <translation>A tárolás</translation>
+        </message>
+        <message>
+            <source>Download and sync folders</source>
+            <translation>Download and sync folders</translation>
         </message>
     </context>
     <context>
@@ -5425,10 +5453,6 @@ Zárja be az alkalmazást, majd nyissa meg újra.</translation>
             <translation>A letöltéshez való szinkronizálás</translation>
         </message>
         <message>
-            <source>Choose an existing phone folder</source>
-            <translation>Válassza ki a meglévő telefonlapot</translation>
-        </message>
-        <message>
             <source>Camera roll</source>
             <translation>A kamerát</translation>
         </message>
@@ -5455,6 +5479,10 @@ Zárja be az alkalmazást, majd nyissa meg újra.</translation>
         <message>
             <source>Sync changes in both directions. The local folder is readable by other apps. Use Offline files for an encrypted local copy.</source>
             <translation>A helyi tároló más alkalmazások is olvasható.</translation>
+        </message>
+        <message>
+            <source>Choose device or memory card folder</source>
+            <translation>Choose device or memory card folder</translation>
         </message>
     </context>
     <context>
@@ -5932,13 +5960,33 @@ Zárja be az alkalmazást, majd nyissa meg újra.</translation>
             <source>Resume folder copy</source>
             <translation>Mappamásolás folytatása</translation>
         </message>
+        <message>
+            <source>Transfer type</source>
+            <translation>Transfer type</translation>
+        </message>
+        <message>
+            <source>All transfers</source>
+            <translation>All transfers</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Letöltések</translation>
+        </message>
+        <message>
+            <source>Uploads</source>
+            <translation>Uploads</translation>
+        </message>
+        <message>
+            <source>Filter by filename</source>
+            <translation>Filter by filename</translation>
+        </message>
+        <message>
+            <source>No matching transfers.</source>
+            <translation>No matching transfers.</translation>
+        </message>
     </context>
     <context>
         <name>UploadDialog</name>
-        <message>
-            <source>Upload a folder</source>
-            <translation>Felvesszük a mapát</translation>
-        </message>
         <message>
             <source>Import MEGA link</source>
             <translation>MEGA import link</translation>
@@ -5968,34 +6016,6 @@ Zárja be az alkalmazást, majd nyissa meg újra.</translation>
             <translation>Célpont</translation>
         </message>
         <message>
-            <source>Location</source>
-            <translation>A hely</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Letöltések</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>A dokumentumok</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>Képek</translation>
-        </message>
-        <message>
-            <source>Videos</source>
-            <translation>Vídeók</translation>
-        </message>
-        <message>
-            <source>Music</source>
-            <translation>Zene</translation>
-        </message>
-        <message>
-            <source>Removable storage</source>
-            <translation>A kivitelre alkalmas tárolás</translation>
-        </message>
-        <message>
             <source>Choose a file in Sailfish</source>
             <translation>Válassza ki a fájlt SailFish-ben</translation>
         </message>
@@ -6012,16 +6032,36 @@ Zárja be az alkalmazást, majd nyissa meg újra.</translation>
             <translation>Nem jogosult fájlok.</translation>
         </message>
         <message>
-            <source>Select up to eight files with distinct names, up to 8 GiB each.</source>
-            <translation>Válassza ki nyolc fájlt különféle nevekmel, mindegyik 8 GiB-ig.</translation>
-        </message>
-        <message>
             <source>Clear %1 selected</source>
             <translation>Kész %1 kiválasztott</translation>
         </message>
         <message>
             <source>Selected</source>
             <translation>Választott</translation>
+        </message>
+        <message>
+            <source>Deselect this folder</source>
+            <translation>Deselect this folder</translation>
+        </message>
+        <message>
+            <source>Select this folder</source>
+            <translation>Select this folder</translation>
+        </message>
+        <message>
+            <source>Select a file up to 8 GiB.</source>
+            <translation>Select a file up to 8 GiB.</translation>
+        </message>
+        <message>
+            <source>Select up to eight files or folders. Open a folder to browse it, or tap its selection icon.</source>
+            <translation>Select up to eight files or folders. Open a folder to browse it, or tap its selection icon.</translation>
+        </message>
+        <message>
+            <source>Deselect folder</source>
+            <translation>Deselect folder</translation>
+        </message>
+        <message>
+            <source>Select folder</source>
+            <translation>Select folder</translation>
         </message>
     </context>
     <context>
@@ -6248,34 +6288,16 @@ Zárja be az alkalmazást, majd nyissa meg újra.</translation>
             <translation>Kijárati kiválasztás</translation>
         </message>
         <message>
-            <source>Clear selection</source>
-            <translation>Nyilvános kiválasztás</translation>
-        </message>
-        <message>
             <source>Actions</source>
             <translation>A cselekmények</translation>
         </message>
-    </context>
-    <context>
-        <name>WorkspaceDock</name>
         <message>
-            <source>Drive</source>
-            <translation>A vezetés</translation>
+            <source>All</source>
+            <translation>- A többiek.</translation>
         </message>
         <message>
-            <source>Photos</source>
-            <translation>A fotók</translation>
-        </message>
-        <message>
-            <source>Offline</source>
-            <translation>A hálózaton kívül</translation>
-        </message>
-    </context>
-    <context>
-        <name>harbour-drivefish-for-mega</name>
-        <message>
-            <source>Photos</source>
-            <translation>A fotók</translation>
+            <source>Clear</source>
+            <translation>Clear</translation>
         </message>
     </context>
     <context>
@@ -6283,6 +6305,103 @@ Zárja be az alkalmazást, majd nyissa meg újra.</translation>
         <message>
             <source>Back</source>
             <translation>Vissza</translation>
+        </message>
+    </context>
+    <context>
+        <name>DeviceLocations</name>
+        <message>
+            <source>Location</source>
+            <translation>A hely</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Letöltések</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>A dokumentumok</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Képek</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Vídeók</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Zene</translation>
+        </message>
+        <message>
+            <source>Memory card</source>
+            <translation>Memory card</translation>
+        </message>
+        <message>
+            <source>Internal storage</source>
+            <translation>Internal storage</translation>
+        </message>
+        <message>
+            <source>Public</source>
+            <translation>Public</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewZoom</name>
+        <message>
+            <source>Zoom out</source>
+            <translation>Zoom out</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Reset zoom</source>
+            <translation>Reset zoom</translation>
+        </message>
+        <message>
+            <source>Zoom in</source>
+            <translation>Gyorsabban</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageSettingsPage</name>
+        <message>
+            <source>Storage</source>
+            <translation>A tárolás</translation>
+        </message>
+        <message>
+            <source>Default download folder</source>
+            <translation>Default download folder</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Letöltések</translation>
+        </message>
+        <message>
+            <source>Default sync folder</source>
+            <translation>Default sync folder</translation>
+        </message>
+        <message>
+            <source>Documents/DriveFishForMega</source>
+            <translation>Documents/DriveFishForMega</translation>
+        </message>
+        <message>
+            <source>DriveFish creates a subfolder here for each new sync pair unless you choose a folder when setting it up.</source>
+            <translation>DriveFish creates a subfolder here for each new sync pair unless you choose a folder when setting it up.</translation>
+        </message>
+        <message>
+            <source>Reset default folders</source>
+            <translation>Reset default folders</translation>
+        </message>
+        <message>
+            <source>Offline storage</source>
+            <translation>A tárolás offline</translation>
+        </message>
+        <message>
+            <source>Unlock offline storage</source>
+            <translation>Kiszárulása offline tárolás</translation>
         </message>
     </context>
 </TS>

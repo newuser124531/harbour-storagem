@@ -11,7 +11,8 @@ class UiPreferences final : public QObject {
     Q_PROPERTY(int iconSize READ iconSize WRITE setIconSize NOTIFY changed)
     Q_PROPERTY(int defaultIconSize READ defaultIconSize CONSTANT)
     Q_PROPERTY(bool outlineIcons READ outlineIcons WRITE setOutlineIcons NOTIFY changed)
-    Q_PROPERTY(bool photosTab READ photosTab WRITE setPhotosTab NOTIFY changed)
+    Q_PROPERTY(QString downloadFolder READ downloadFolder NOTIFY changed)
+    Q_PROPERTY(QString syncFolder READ syncFolder NOTIFY changed)
     Q_PROPERTY(bool automaticSync READ automaticSync WRITE setAutomaticSync NOTIFY changed)
     Q_PROPERTY(bool syncWifiOnly READ syncWifiOnly WRITE setSyncWifiOnly NOTIFY changed)
     Q_PROPERTY(bool backgroundSync READ backgroundSync WRITE setBackgroundSync NOTIFY changed)
@@ -67,10 +68,12 @@ public:
         settings_.sync();
         emit changed();
     }
-    bool photosTab() const { return settings_.value(QStringLiteral("photosTab"), false).toBool(); }
-    void setPhotosTab(bool enabled) {
-        if (enabled == photosTab()) return;
-        settings_.setValue(QStringLiteral("photosTab"), enabled);
+    QString downloadFolder() const { return settings_.value(QStringLiteral("downloadFolder")).toString(); }
+    QString syncFolder() const { return settings_.value(QStringLiteral("syncFolder")).toString(); }
+    void setStorageFolder(bool sync, const QString& folder) {
+        const auto key = sync ? QStringLiteral("syncFolder") : QStringLiteral("downloadFolder");
+        if (folder.isEmpty()) settings_.remove(key);
+        else settings_.setValue(key, folder);
         settings_.sync();
         emit changed();
     }

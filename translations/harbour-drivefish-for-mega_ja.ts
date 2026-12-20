@@ -737,10 +737,6 @@
             <translation>フォルダ</translation>
         </message>
         <message>
-            <source>Search options</source>
-            <translation>検索オプション</translation>
-        </message>
-        <message>
             <source>Photos</source>
             <translation>写真は</translation>
         </message>
@@ -843,6 +839,14 @@
         <message>
             <source>File Requests</source>
             <translation>ファイル要求</translation>
+        </message>
+        <message>
+            <source>Offline</source>
+            <translation>オンライン</translation>
+        </message>
+        <message>
+            <source>Filters</source>
+            <translation>Filters</translation>
         </message>
     </context>
     <context>
@@ -980,40 +984,16 @@
     <context>
         <name>DeviceFolderPage</name>
         <message>
-            <source>Phone folder</source>
-            <translation>電話フォルダ</translation>
-        </message>
-        <message>
-            <source>Location</source>
-            <translation>場所</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>ダウンロード</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>文書</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>画像</translation>
-        </message>
-        <message>
-            <source>Videos</source>
-            <translation>ビデオ</translation>
-        </message>
-        <message>
-            <source>Music</source>
-            <translation>音楽</translation>
-        </message>
-        <message>
             <source>Use this folder</source>
             <translation>このフォルダを使用</translation>
         </message>
         <message>
             <source>Up one folder</source>
             <translation>1つのフォルダをアップ</translation>
+        </message>
+        <message>
+            <source>Choose folder</source>
+            <translation>Choose folder</translation>
         </message>
     </context>
     <context>
@@ -2883,10 +2863,6 @@
             <translation>追加前に,待機中のアップロードを終了または廃棄します.</translation>
         </message>
         <message>
-            <source>Choose readable files with distinct names.</source>
-            <translation>異なる名前を持つ読みやすいファイルを選択します.</translation>
-        </message>
-        <message>
             <source>Sailfish Share opened DriveFish without delivering a file. Try sharing from Documents or Downloads.</source>
             <translation>ファイルを送信せずにDriveFishを開いた.ドキュメントやダウンロードから共有してみてください.</translation>
         </message>
@@ -3559,10 +3535,6 @@
             <translation>排列のダウンロードは利用できません.</translation>
         </message>
         <message>
-            <source>Could not prepare the large queued download in Downloads.</source>
-            <translation>ダウンロードで大きな列のダウンロードを準備できませんでした.</translation>
-        </message>
-        <message>
             <source>Could not prepare the queued download.</source>
             <translation>列を並べてダウンロードする準備ができませんでした</translation>
         </message>
@@ -3603,10 +3575,6 @@
             <translation>順番の転送結果は無効です</translation>
         </message>
         <message>
-            <source>Saved in Downloads</source>
-            <translation>ダウンロード に 保存 さ れ た</translation>
-        </message>
-        <message>
             <source>The transfer stopped or could not be saved.</source>
             <translation>転送は停止したか保存できなかった</translation>
         </message>
@@ -3633,10 +3601,6 @@
         <message>
             <source>Protected transfer queue unavailable.</source>
             <translation>保護された転送列が利用できない</translation>
-        </message>
-        <message>
-            <source>Could not save the file in Downloads.</source>
-            <translation>ダウンロードでファイル保存できませんでした.</translation>
         </message>
         <message>
             <source>Could not clear private transfer staging.</source>
@@ -3835,12 +3799,44 @@
             <translation>オフライン保管庫を移動できませんでした。</translation>
         </message>
         <message>
-            <source>Reinsert the SD card to open the offline vault.</source>
-            <translation>オフライン保管庫を開くには SD カードを挿し直してください。</translation>
-        </message>
-        <message>
             <source>Open DriveFish</source>
             <translation>メガフィッシュを開ける</translation>
+        </message>
+        <message>
+            <source>Choose readable files or folders with distinct names.</source>
+            <translation>Choose readable files or folders with distinct names.</translation>
+        </message>
+        <message>
+            <source>Upload selection complete.</source>
+            <translation>Upload selection complete.</translation>
+        </message>
+        <message>
+            <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
+            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
+        </message>
+        <message>
+            <source>The default download folder is unavailable.</source>
+            <translation>The default download folder is unavailable.</translation>
+        </message>
+        <message>
+            <source>The queued download folder is unavailable.</source>
+            <translation>The queued download folder is unavailable.</translation>
+        </message>
+        <message>
+            <source>Could not prepare the queued download in its destination folder.</source>
+            <translation>Could not prepare the queued download in its destination folder.</translation>
+        </message>
+        <message>
+            <source>Saved in the destination folder</source>
+            <translation>Saved in the destination folder</translation>
+        </message>
+        <message>
+            <source>Could not save the file in the destination folder.</source>
+            <translation>Could not save the file in the destination folder.</translation>
+        </message>
+        <message>
+            <source>Reconnect the memory card or restore the offline storage folder.</source>
+            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
         </message>
     </context>
     <context>
@@ -3999,6 +3995,10 @@
             <source>Open in Sailfish</source>
             <translation>帆魚で開いている</translation>
         </message>
+        <message>
+            <source>This video could not be played here. Try opening it in Sailfish.</source>
+            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
+        </message>
     </context>
     <context>
         <name>NewFileRequestDialog</name>
@@ -4135,6 +4135,14 @@
             <source>Not enough free space.</source>
             <translation>空き容量が足りません。</translation>
         </message>
+        <message>
+            <source>Choose a storage folder</source>
+            <translation>Choose a storage folder</translation>
+        </message>
+        <message>
+            <source>Internal storage</source>
+            <translation>Internal storage</translation>
+        </message>
     </context>
     <context>
         <name>OfflinePage</name>
@@ -4254,6 +4262,34 @@
             <source>Available offline</source>
             <translation>オフラインで利用可能</translation>
         </message>
+        <message>
+            <source>All files</source>
+            <translation>All files</translation>
+        </message>
+        <message>
+            <source>Photos</source>
+            <translation>写真は</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>ビデオ</translation>
+        </message>
+        <message>
+            <source>Audio</source>
+            <translation>音声</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>文書</translation>
+        </message>
+        <message>
+            <source>Archives</source>
+            <translation>資料庫</translation>
+        </message>
+        <message>
+            <source>File type</source>
+            <translation>ファイルタイプ</translation>
+        </message>
     </context>
     <context>
         <name>OfflinePreviewPage</name>
@@ -4371,24 +4407,24 @@
             <translation>解鎖する</translation>
         </message>
         <message>
-            <source>Previous page</source>
-            <translation>前ページ</translation>
-        </message>
-        <message>
             <source>%1 of %2</source>
             <translation>%1 のうち%2</translation>
         </message>
         <message>
-            <source>Next page</source>
-            <translation>次のページ</translation>
+            <source>Previous</source>
+            <translation>前記</translation>
         </message>
         <message>
-            <source>Zoom in</source>
-            <translation>拡大する</translation>
+            <source>Next</source>
+            <translation>次は</translation>
         </message>
         <message>
-            <source>Fit width</source>
-            <translation>適当な幅</translation>
+            <source>Continuous</source>
+            <translation>Continuous</translation>
+        </message>
+        <message>
+            <source>Single page</source>
+            <translation>Single page</translation>
         </message>
     </context>
     <context>
@@ -4860,8 +4896,8 @@
             <translation>ダウンロード</translation>
         </message>
         <message>
-            <source>Use Downloads</source>
-            <translation>ダウンロードを使用する</translation>
+            <source>Use default folder</source>
+            <translation>デフォルトフォルダを使用</translation>
         </message>
     </context>
     <context>
@@ -5250,10 +5286,6 @@
             <translation>診断報告のコピー</translation>
         </message>
         <message>
-            <source>Show Photos tab</source>
-            <translation>「写真」タブを表示</translation>
-        </message>
-        <message>
             <source>MEGA account</source>
             <translation>メガ口座</translation>
         </message>
@@ -5262,24 +5294,20 @@
             <translation>移転</translation>
         </message>
         <message>
-            <source>Navigation</source>
-            <translation>ナビゲーション</translation>
-        </message>
-        <message>
-            <source>Photos is in the bottom bar</source>
-            <translation>「写真」は下部バーにあります</translation>
-        </message>
-        <message>
-            <source>Photos is a shortcut in Drive</source>
-            <translation>「写真」はドライブ内のショートカットです</translation>
-        </message>
-        <message>
             <source>Account</source>
             <translation>アカウント</translation>
         </message>
         <message>
             <source>Cloud storage</source>
             <translation>クラウドストレージ</translation>
+        </message>
+        <message>
+            <source>Storage</source>
+            <translation>貯蔵</translation>
+        </message>
+        <message>
+            <source>Download and sync folders</source>
+            <translation>Download and sync folders</translation>
         </message>
     </context>
     <context>
@@ -5425,10 +5453,6 @@ Close and reopen the app.</source>
             <translation>ダウンロードのみの同期</translation>
         </message>
         <message>
-            <source>Choose an existing phone folder</source>
-            <translation>既存の電話フォルダを選択</translation>
-        </message>
-        <message>
             <source>Camera roll</source>
             <translation>カメラロール</translation>
         </message>
@@ -5455,6 +5479,10 @@ Close and reopen the app.</source>
         <message>
             <source>Sync changes in both directions. The local folder is readable by other apps. Use Offline files for an encrypted local copy.</source>
             <translation>ローカルフォルダは他のアプリで読み取れる.暗号化されたローカルコピーのためにオフラインファイルを使用します.</translation>
+        </message>
+        <message>
+            <source>Choose device or memory card folder</source>
+            <translation>Choose device or memory card folder</translation>
         </message>
     </context>
     <context>
@@ -5932,13 +5960,33 @@ Close and reopen the app.</source>
             <source>Resume folder copy</source>
             <translation>フォルダーのコピーを再開</translation>
         </message>
+        <message>
+            <source>Transfer type</source>
+            <translation>Transfer type</translation>
+        </message>
+        <message>
+            <source>All transfers</source>
+            <translation>All transfers</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>ダウンロード</translation>
+        </message>
+        <message>
+            <source>Uploads</source>
+            <translation>Uploads</translation>
+        </message>
+        <message>
+            <source>Filter by filename</source>
+            <translation>Filter by filename</translation>
+        </message>
+        <message>
+            <source>No matching transfers.</source>
+            <translation>No matching transfers.</translation>
+        </message>
     </context>
     <context>
         <name>UploadDialog</name>
-        <message>
-            <source>Upload a folder</source>
-            <translation>フォルダをアップロードする</translation>
-        </message>
         <message>
             <source>Import MEGA link</source>
             <translation>輸入MEGAリンク</translation>
@@ -5968,34 +6016,6 @@ Close and reopen the app.</source>
             <translation>目的地</translation>
         </message>
         <message>
-            <source>Location</source>
-            <translation>場所</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>ダウンロード</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>文書</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>画像</translation>
-        </message>
-        <message>
-            <source>Videos</source>
-            <translation>ビデオ</translation>
-        </message>
-        <message>
-            <source>Music</source>
-            <translation>音楽</translation>
-        </message>
-        <message>
-            <source>Removable storage</source>
-            <translation>持ち運び可能な貯蔵</translation>
-        </message>
-        <message>
             <source>Choose a file in Sailfish</source>
             <translation>Sailfish でファイルを選択する</translation>
         </message>
@@ -6012,16 +6032,36 @@ Close and reopen the app.</source>
             <translation>ファイルは入らない</translation>
         </message>
         <message>
-            <source>Select up to eight files with distinct names, up to 8 GiB each.</source>
-            <translation>異なる名前を持つ最大8つのファイルを選択します</translation>
-        </message>
-        <message>
             <source>Clear %1 selected</source>
             <translation>クリア %1 選択</translation>
         </message>
         <message>
             <source>Selected</source>
             <translation>選択した</translation>
+        </message>
+        <message>
+            <source>Deselect this folder</source>
+            <translation>Deselect this folder</translation>
+        </message>
+        <message>
+            <source>Select this folder</source>
+            <translation>Select this folder</translation>
+        </message>
+        <message>
+            <source>Select a file up to 8 GiB.</source>
+            <translation>Select a file up to 8 GiB.</translation>
+        </message>
+        <message>
+            <source>Select up to eight files or folders. Open a folder to browse it, or tap its selection icon.</source>
+            <translation>Select up to eight files or folders. Open a folder to browse it, or tap its selection icon.</translation>
+        </message>
+        <message>
+            <source>Deselect folder</source>
+            <translation>Deselect folder</translation>
+        </message>
+        <message>
+            <source>Select folder</source>
+            <translation>Select folder</translation>
         </message>
     </context>
     <context>
@@ -6248,34 +6288,16 @@ Close and reopen the app.</source>
             <translation>出口選択</translation>
         </message>
         <message>
-            <source>Clear selection</source>
-            <translation>選択が明確</translation>
-        </message>
-        <message>
             <source>Actions</source>
             <translation>行動</translation>
         </message>
-    </context>
-    <context>
-        <name>WorkspaceDock</name>
         <message>
-            <source>Drive</source>
-            <translation>ドライブ</translation>
+            <source>All</source>
+            <translation>どれも</translation>
         </message>
         <message>
-            <source>Photos</source>
-            <translation>写真は</translation>
-        </message>
-        <message>
-            <source>Offline</source>
-            <translation>オンライン</translation>
-        </message>
-    </context>
-    <context>
-        <name>harbour-drivefish-for-mega</name>
-        <message>
-            <source>Photos</source>
-            <translation>写真は</translation>
+            <source>Clear</source>
+            <translation>Clear</translation>
         </message>
     </context>
     <context>
@@ -6283,6 +6305,103 @@ Close and reopen the app.</source>
         <message>
             <source>Back</source>
             <translation>戻る</translation>
+        </message>
+    </context>
+    <context>
+        <name>DeviceLocations</name>
+        <message>
+            <source>Location</source>
+            <translation>場所</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>ダウンロード</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>文書</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>画像</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>ビデオ</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>音楽</translation>
+        </message>
+        <message>
+            <source>Memory card</source>
+            <translation>Memory card</translation>
+        </message>
+        <message>
+            <source>Internal storage</source>
+            <translation>Internal storage</translation>
+        </message>
+        <message>
+            <source>Public</source>
+            <translation>Public</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewZoom</name>
+        <message>
+            <source>Zoom out</source>
+            <translation>Zoom out</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Reset zoom</source>
+            <translation>Reset zoom</translation>
+        </message>
+        <message>
+            <source>Zoom in</source>
+            <translation>拡大する</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageSettingsPage</name>
+        <message>
+            <source>Storage</source>
+            <translation>貯蔵</translation>
+        </message>
+        <message>
+            <source>Default download folder</source>
+            <translation>Default download folder</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>ダウンロード</translation>
+        </message>
+        <message>
+            <source>Default sync folder</source>
+            <translation>Default sync folder</translation>
+        </message>
+        <message>
+            <source>Documents/DriveFishForMega</source>
+            <translation>Documents/DriveFishForMega</translation>
+        </message>
+        <message>
+            <source>DriveFish creates a subfolder here for each new sync pair unless you choose a folder when setting it up.</source>
+            <translation>DriveFish creates a subfolder here for each new sync pair unless you choose a folder when setting it up.</translation>
+        </message>
+        <message>
+            <source>Reset default folders</source>
+            <translation>Reset default folders</translation>
+        </message>
+        <message>
+            <source>Offline storage</source>
+            <translation>オフライン貯蔵</translation>
+        </message>
+        <message>
+            <source>Unlock offline storage</source>
+            <translation>オフラインストレージを解除</translation>
         </message>
     </context>
 </TS>

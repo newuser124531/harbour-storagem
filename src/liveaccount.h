@@ -379,12 +379,15 @@ public:
     void noteSharedLink(){shareIntakeSeen_=true;}
     Q_INVOKABLE QVariantList deviceUploadItems(int location,const QString& path) const;
     Q_INVOKABLE QString deviceFolderRoot(int location) const;
+    Q_INVOKABLE bool selectableDeviceFolder(const QString& path, bool writable) const;
+    Q_INVOKABLE bool setDefaultStorageFolder(bool sync,const QString& path);
     Q_INVOKABLE void uploadDeviceFiles(const QStringList& paths,const QString& folderId);
     Q_INVOKABLE QVariantMap pickedDeviceFile(const QString& path);
     Q_INVOKABLE void sendSharedFiles(const QString& folderId);
     Q_INVOKABLE void discardSharedFiles();
     Q_INVOKABLE bool previewOffline(const QString& id,const QString& file);
     Q_INVOKABLE bool canPreview(const QVariantMap& entry) const;
+    Q_INVOKABLE bool canAddToAlbum(const QVariantMap& entry) const;
     Q_INVOKABLE bool canPreviewImage(const QVariantMap& entry) const;
     Q_INVOKABLE void previewCloud(const QString& id);
     Q_INVOKABLE bool canStream(const QVariantMap& entry) const;
@@ -403,7 +406,7 @@ public:
     Q_INVOKABLE QString offlineUsage() const;
     qreal offlineUsageRatio() const;
     Q_INVOKABLE int offlineLimitMiB() const;
-    Q_INVOKABLE QVariantMap offlineStorage() const;
+    Q_INVOKABLE QVariantMap offlineStorage(const QString& chosen=QString()) const;
     Q_INVOKABLE void changeOfflineStorage(const QString& volume, int limit);
     Q_INVOKABLE void setOfflineLimitMiB(int limit);
     Q_INVOKABLE void saveLocalEdit(const QString& filename);
@@ -518,6 +521,9 @@ private:
     void finishSyncComparison(bool success);
     bool handleSyncReply(bool exited);
     void syncPairWrite(const QString& resultId);
+    void advanceDeviceUpload();
+    void stopDeviceUpload();
+    QString downloadDestination() const;
     void endFolderSync(const QString& message,bool restorePage=true);
     bool savePairRule(const QString& id,const QJsonObject& rule);
     void restoreSyncView();
@@ -752,6 +758,8 @@ private:
     bool openAfterDownload_=false;
     bool cancelRequested_=false;
     bool shareAfterDownload_=false;
+    QStringList deviceUploadPaths_;
+    QString deviceUploadDestination_;
     bool sharedUpload_=false;
     bool shareIntakeSeen_=false;
     QString sharedDestination_, queuedUploadFolder_, queuedUploadLabel_;

@@ -737,10 +737,6 @@
             <translation>Складки</translation>
         </message>
         <message>
-            <source>Search options</source>
-            <translation>Обявител на търсене</translation>
-        </message>
-        <message>
             <source>Photos</source>
             <translation>Фотографии</translation>
         </message>
@@ -843,6 +839,14 @@
         <message>
             <source>File Requests</source>
             <translation>Документи за запитване</translation>
+        </message>
+        <message>
+            <source>Offline</source>
+            <translation>Офлайн</translation>
+        </message>
+        <message>
+            <source>Filters</source>
+            <translation>Filters</translation>
         </message>
     </context>
     <context>
@@ -980,40 +984,16 @@
     <context>
         <name>DeviceFolderPage</name>
         <message>
-            <source>Phone folder</source>
-            <translation>Телефонна папка</translation>
-        </message>
-        <message>
-            <source>Location</source>
-            <translation>Местоположение</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Изтегляне</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>Документи</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>Снимки</translation>
-        </message>
-        <message>
-            <source>Videos</source>
-            <translation>Видеоклипове</translation>
-        </message>
-        <message>
-            <source>Music</source>
-            <translation>Музика</translation>
-        </message>
-        <message>
             <source>Use this folder</source>
             <translation>Използвайте този папка</translation>
         </message>
         <message>
             <source>Up one folder</source>
             <translation>Включете един папка</translation>
+        </message>
+        <message>
+            <source>Choose folder</source>
+            <translation>Choose folder</translation>
         </message>
     </context>
     <context>
@@ -2886,10 +2866,6 @@
             <translation>Завърши или изхвърли чакащото качване преди да добавите още файлове.</translation>
         </message>
         <message>
-            <source>Choose readable files with distinct names.</source>
-            <translation>Изберете четливи файлове с различни имена.</translation>
-        </message>
-        <message>
             <source>Sailfish Share opened DriveFish without delivering a file. Try sharing from Documents or Downloads.</source>
             <translation>Sailfish споделяне отвори Мегафиш без да доставя файл.</translation>
         </message>
@@ -3564,10 +3540,6 @@
             <translation>Записването в опаковка не е достъпно.</translation>
         </message>
         <message>
-            <source>Could not prepare the large queued download in Downloads.</source>
-            <translation>Не можах да подготвя голямата опаковка за изтегляне в Изтегляния.</translation>
-        </message>
-        <message>
             <source>Could not prepare the queued download.</source>
             <translation>Не можах да подготвя изтеглянето в опаковка.</translation>
         </message>
@@ -3610,10 +3582,6 @@
             <translation>Невалидни резултати от прехвърлянето на опаковки.</translation>
         </message>
         <message>
-            <source>Saved in Downloads</source>
-            <translation>Запазени в изтегляне</translation>
-        </message>
-        <message>
             <source>The transfer stopped or could not be saved.</source>
             <translation>Прехвърлянето е спряно или не може да бъде спасявано.</translation>
         </message>
@@ -3640,10 +3608,6 @@
         <message>
             <source>Protected transfer queue unavailable.</source>
             <translation>Защитена опашка за трансфер не е достъпна.</translation>
-        </message>
-        <message>
-            <source>Could not save the file in Downloads.</source>
-            <translation>Не можах да запазя файла в "Downloads".</translation>
         </message>
         <message>
             <source>Could not clear private transfer staging.</source>
@@ -3842,12 +3806,44 @@
             <translation>Офлайн хранилището не можа да бъде преместено.</translation>
         </message>
         <message>
-            <source>Reinsert the SD card to open the offline vault.</source>
-            <translation>Поставете отново SD картата, за да отворите офлайн хранилището.</translation>
-        </message>
-        <message>
             <source>Open DriveFish</source>
             <translation>Отворете Мегафиш</translation>
+        </message>
+        <message>
+            <source>Choose readable files or folders with distinct names.</source>
+            <translation>Choose readable files or folders with distinct names.</translation>
+        </message>
+        <message>
+            <source>Upload selection complete.</source>
+            <translation>Upload selection complete.</translation>
+        </message>
+        <message>
+            <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
+            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
+        </message>
+        <message>
+            <source>The default download folder is unavailable.</source>
+            <translation>The default download folder is unavailable.</translation>
+        </message>
+        <message>
+            <source>The queued download folder is unavailable.</source>
+            <translation>The queued download folder is unavailable.</translation>
+        </message>
+        <message>
+            <source>Could not prepare the queued download in its destination folder.</source>
+            <translation>Could not prepare the queued download in its destination folder.</translation>
+        </message>
+        <message>
+            <source>Saved in the destination folder</source>
+            <translation>Saved in the destination folder</translation>
+        </message>
+        <message>
+            <source>Could not save the file in the destination folder.</source>
+            <translation>Could not save the file in the destination folder.</translation>
+        </message>
+        <message>
+            <source>Reconnect the memory card or restore the offline storage folder.</source>
+            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
         </message>
     </context>
     <context>
@@ -4006,6 +4002,10 @@
             <source>Open in Sailfish</source>
             <translation>Отворен в плавателния риб</translation>
         </message>
+        <message>
+            <source>This video could not be played here. Try opening it in Sailfish.</source>
+            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
+        </message>
     </context>
     <context>
         <name>NewFileRequestDialog</name>
@@ -4142,6 +4142,14 @@
             <source>Not enough free space.</source>
             <translation>Няма достатъчно свободно място.</translation>
         </message>
+        <message>
+            <source>Choose a storage folder</source>
+            <translation>Choose a storage folder</translation>
+        </message>
+        <message>
+            <source>Internal storage</source>
+            <translation>Internal storage</translation>
+        </message>
     </context>
     <context>
         <name>OfflinePage</name>
@@ -4261,6 +4269,34 @@
             <source>Available offline</source>
             <translation>Достъпно извън интернет</translation>
         </message>
+        <message>
+            <source>All files</source>
+            <translation>All files</translation>
+        </message>
+        <message>
+            <source>Photos</source>
+            <translation>Фотографии</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Видеоклипове</translation>
+        </message>
+        <message>
+            <source>Audio</source>
+            <translation>Аудио</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Документи</translation>
+        </message>
+        <message>
+            <source>Archives</source>
+            <translation>Архиви</translation>
+        </message>
+        <message>
+            <source>File type</source>
+            <translation>Тип файла</translation>
+        </message>
     </context>
     <context>
         <name>OfflinePreviewPage</name>
@@ -4378,24 +4414,24 @@
             <translation>Отключете файловете</translation>
         </message>
         <message>
-            <source>Previous page</source>
-            <translation>Предишна страница</translation>
-        </message>
-        <message>
             <source>%1 of %2</source>
             <translation>%1 от %2</translation>
         </message>
         <message>
-            <source>Next page</source>
-            <translation>Следваща страница</translation>
+            <source>Previous</source>
+            <translation>Предишна</translation>
         </message>
         <message>
-            <source>Zoom in</source>
-            <translation>Зъмни се.</translation>
+            <source>Next</source>
+            <translation>Следващият</translation>
         </message>
         <message>
-            <source>Fit width</source>
-            <translation>Подходяща ширина</translation>
+            <source>Continuous</source>
+            <translation>Continuous</translation>
+        </message>
+        <message>
+            <source>Single page</source>
+            <translation>Single page</translation>
         </message>
     </context>
     <context>
@@ -4867,8 +4903,8 @@
             <translation>Изтегляне</translation>
         </message>
         <message>
-            <source>Use Downloads</source>
-            <translation>Използвайте изтегляне</translation>
+            <source>Use default folder</source>
+            <translation>Използвайте подразбирания папка</translation>
         </message>
     </context>
     <context>
@@ -5257,10 +5293,6 @@
             <translation>Копие диагностичен доклад</translation>
         </message>
         <message>
-            <source>Show Photos tab</source>
-            <translation>Показване на раздела „Снимки“</translation>
-        </message>
-        <message>
             <source>MEGA account</source>
             <translation>Сметка в MEGA</translation>
         </message>
@@ -5269,24 +5301,20 @@
             <translation>Прехвърляне</translation>
         </message>
         <message>
-            <source>Navigation</source>
-            <translation>Навигация</translation>
-        </message>
-        <message>
-            <source>Photos is in the bottom bar</source>
-            <translation>Снимки е в долната лента</translation>
-        </message>
-        <message>
-            <source>Photos is a shortcut in Drive</source>
-            <translation>Снимки е пряк път в Диск</translation>
-        </message>
-        <message>
             <source>Account</source>
             <translation>Акаунт</translation>
         </message>
         <message>
             <source>Cloud storage</source>
             <translation>Облачно хранилище</translation>
+        </message>
+        <message>
+            <source>Storage</source>
+            <translation>Съхранение</translation>
+        </message>
+        <message>
+            <source>Download and sync folders</source>
+            <translation>Download and sync folders</translation>
         </message>
     </context>
     <context>
@@ -5432,10 +5460,6 @@ Close and reopen the app.</source>
             <translation>Синхронизиране само за изтегляне</translation>
         </message>
         <message>
-            <source>Choose an existing phone folder</source>
-            <translation>Изберете съществуващ телефонен папка</translation>
-        </message>
-        <message>
             <source>Camera roll</source>
             <translation>Камерен рол</translation>
         </message>
@@ -5462,6 +5486,10 @@ Close and reopen the app.</source>
         <message>
             <source>Sync changes in both directions. The local folder is readable by other apps. Use Offline files for an encrypted local copy.</source>
             <translation>Синхронизирайте промените в двете посоки. Локалната папка е четлива от други приложения. Използвайте офлайн файлове за шифрована локална копия.</translation>
+        </message>
+        <message>
+            <source>Choose device or memory card folder</source>
+            <translation>Choose device or memory card folder</translation>
         </message>
     </context>
     <context>
@@ -5939,13 +5967,33 @@ Close and reopen the app.</source>
             <source>Resume folder copy</source>
             <translation>Продължаване на копирането на папката</translation>
         </message>
+        <message>
+            <source>Transfer type</source>
+            <translation>Transfer type</translation>
+        </message>
+        <message>
+            <source>All transfers</source>
+            <translation>All transfers</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Изтегляне</translation>
+        </message>
+        <message>
+            <source>Uploads</source>
+            <translation>Uploads</translation>
+        </message>
+        <message>
+            <source>Filter by filename</source>
+            <translation>Filter by filename</translation>
+        </message>
+        <message>
+            <source>No matching transfers.</source>
+            <translation>No matching transfers.</translation>
+        </message>
     </context>
     <context>
         <name>UploadDialog</name>
-        <message>
-            <source>Upload a folder</source>
-            <translation>Закачете папка</translation>
-        </message>
         <message>
             <source>Import MEGA link</source>
             <translation>Внос на MEGA връзка</translation>
@@ -5975,34 +6023,6 @@ Close and reopen the app.</source>
             <translation>Начало на пътуването</translation>
         </message>
         <message>
-            <source>Location</source>
-            <translation>Местоположение</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Изтегляне</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>Документи</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>Снимки</translation>
-        </message>
-        <message>
-            <source>Videos</source>
-            <translation>Видеоклипове</translation>
-        </message>
-        <message>
-            <source>Music</source>
-            <translation>Музика</translation>
-        </message>
-        <message>
-            <source>Removable storage</source>
-            <translation>Съхраняване на събираемо</translation>
-        </message>
-        <message>
             <source>Choose a file in Sailfish</source>
             <translation>Изберете файл в Sailfish</translation>
         </message>
@@ -6019,16 +6039,36 @@ Close and reopen the app.</source>
             <translation>Няма подходящи файлове тук.</translation>
         </message>
         <message>
-            <source>Select up to eight files with distinct names, up to 8 GiB each.</source>
-            <translation>Изберете до осем файла с различни имена, до 8 GiB всеки.</translation>
-        </message>
-        <message>
             <source>Clear %1 selected</source>
             <translation>Отмяна на избора на %1 елемента</translation>
         </message>
         <message>
             <source>Selected</source>
             <translation>Избрани</translation>
+        </message>
+        <message>
+            <source>Deselect this folder</source>
+            <translation>Deselect this folder</translation>
+        </message>
+        <message>
+            <source>Select this folder</source>
+            <translation>Select this folder</translation>
+        </message>
+        <message>
+            <source>Select a file up to 8 GiB.</source>
+            <translation>Select a file up to 8 GiB.</translation>
+        </message>
+        <message>
+            <source>Select up to eight files or folders. Open a folder to browse it, or tap its selection icon.</source>
+            <translation>Select up to eight files or folders. Open a folder to browse it, or tap its selection icon.</translation>
+        </message>
+        <message>
+            <source>Deselect folder</source>
+            <translation>Deselect folder</translation>
+        </message>
+        <message>
+            <source>Select folder</source>
+            <translation>Select folder</translation>
         </message>
     </context>
     <context>
@@ -6255,34 +6295,16 @@ Close and reopen the app.</source>
             <translation>Избор на изхода</translation>
         </message>
         <message>
-            <source>Clear selection</source>
-            <translation>Ясен избор</translation>
-        </message>
-        <message>
             <source>Actions</source>
             <translation>Действия</translation>
         </message>
-    </context>
-    <context>
-        <name>WorkspaceDock</name>
         <message>
-            <source>Drive</source>
-            <translation>Двигане</translation>
+            <source>All</source>
+            <translation>Всички</translation>
         </message>
         <message>
-            <source>Photos</source>
-            <translation>Фотографии</translation>
-        </message>
-        <message>
-            <source>Offline</source>
-            <translation>Офлайн</translation>
-        </message>
-    </context>
-    <context>
-        <name>harbour-drivefish-for-mega</name>
-        <message>
-            <source>Photos</source>
-            <translation>Фотографии</translation>
+            <source>Clear</source>
+            <translation>Clear</translation>
         </message>
     </context>
     <context>
@@ -6290,6 +6312,103 @@ Close and reopen the app.</source>
         <message>
             <source>Back</source>
             <translation>Назад</translation>
+        </message>
+    </context>
+    <context>
+        <name>DeviceLocations</name>
+        <message>
+            <source>Location</source>
+            <translation>Местоположение</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Изтегляне</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Документи</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Снимки</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Видеоклипове</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Музика</translation>
+        </message>
+        <message>
+            <source>Memory card</source>
+            <translation>Memory card</translation>
+        </message>
+        <message>
+            <source>Internal storage</source>
+            <translation>Internal storage</translation>
+        </message>
+        <message>
+            <source>Public</source>
+            <translation>Public</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewZoom</name>
+        <message>
+            <source>Zoom out</source>
+            <translation>Zoom out</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Reset zoom</source>
+            <translation>Reset zoom</translation>
+        </message>
+        <message>
+            <source>Zoom in</source>
+            <translation>Зъмни се.</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageSettingsPage</name>
+        <message>
+            <source>Storage</source>
+            <translation>Съхранение</translation>
+        </message>
+        <message>
+            <source>Default download folder</source>
+            <translation>Default download folder</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Изтегляне</translation>
+        </message>
+        <message>
+            <source>Default sync folder</source>
+            <translation>Default sync folder</translation>
+        </message>
+        <message>
+            <source>Documents/DriveFishForMega</source>
+            <translation>Documents/DriveFishForMega</translation>
+        </message>
+        <message>
+            <source>DriveFish creates a subfolder here for each new sync pair unless you choose a folder when setting it up.</source>
+            <translation>DriveFish creates a subfolder here for each new sync pair unless you choose a folder when setting it up.</translation>
+        </message>
+        <message>
+            <source>Reset default folders</source>
+            <translation>Reset default folders</translation>
+        </message>
+        <message>
+            <source>Offline storage</source>
+            <translation>Складен материал</translation>
+        </message>
+        <message>
+            <source>Unlock offline storage</source>
+            <translation>Отключете офлайн съхранението</translation>
         </message>
     </context>
 </TS>

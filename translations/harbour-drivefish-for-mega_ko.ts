@@ -737,10 +737,6 @@
             <translation>폴더</translation>
         </message>
         <message>
-            <source>Search options</source>
-            <translation>검색 옵션</translation>
-        </message>
-        <message>
             <source>Photos</source>
             <translation>사진</translation>
         </message>
@@ -843,6 +839,14 @@
         <message>
             <source>File Requests</source>
             <translation>파일 요청</translation>
+        </message>
+        <message>
+            <source>Offline</source>
+            <translation>오프라인</translation>
+        </message>
+        <message>
+            <source>Filters</source>
+            <translation>Filters</translation>
         </message>
     </context>
     <context>
@@ -980,40 +984,16 @@
     <context>
         <name>DeviceFolderPage</name>
         <message>
-            <source>Phone folder</source>
-            <translation>전화 폴더</translation>
-        </message>
-        <message>
-            <source>Location</source>
-            <translation>위치</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>다운로드</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>문서</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>사진</translation>
-        </message>
-        <message>
-            <source>Videos</source>
-            <translation>비디오</translation>
-        </message>
-        <message>
-            <source>Music</source>
-            <translation>음악</translation>
-        </message>
-        <message>
             <source>Use this folder</source>
             <translation>이 폴더를 사용</translation>
         </message>
         <message>
             <source>Up one folder</source>
             <translation>한 폴더를 올려</translation>
+        </message>
+        <message>
+            <source>Choose folder</source>
+            <translation>Choose folder</translation>
         </message>
     </context>
     <context>
@@ -2883,10 +2863,6 @@
             <translation>추가 파일을 추가하기 전에 대기중의 업로드를 완료하거나 폐기하십시오.</translation>
         </message>
         <message>
-            <source>Choose readable files with distinct names.</source>
-            <translation>다른 이름들을 가진 가독 가능한 파일을 선택하십시오.</translation>
-        </message>
-        <message>
             <source>Sailfish Share opened DriveFish without delivering a file. Try sharing from Documents or Downloads.</source>
             <translation>Sailfish 공유는 메가피쉬를 열고 파일을 제공하지 않고서 공유하는 데 사용하세요.</translation>
         </message>
@@ -3559,10 +3535,6 @@
             <translation>줄을 서서 다운로드 할 수 없습니다.</translation>
         </message>
         <message>
-            <source>Could not prepare the large queued download in Downloads.</source>
-            <translation>다운로드에서 큰 줄을 다운로드를 준비할 수 없었습니다.</translation>
-        </message>
-        <message>
             <source>Could not prepare the queued download.</source>
             <translation>큐를 준비할 수 없었습니다.</translation>
         </message>
@@ -3603,10 +3575,6 @@
             <translation>비효율적인 큐 전송 결과</translation>
         </message>
         <message>
-            <source>Saved in Downloads</source>
-            <translation>다운로드 에서 저장</translation>
-        </message>
-        <message>
             <source>The transfer stopped or could not be saved.</source>
             <translation>이송이 중단되었거나 구제되지 않았습니다.</translation>
         </message>
@@ -3633,10 +3601,6 @@
         <message>
             <source>Protected transfer queue unavailable.</source>
             <translation>보호된 전송 줄을 사용할 수 없습니다.</translation>
-        </message>
-        <message>
-            <source>Could not save the file in Downloads.</source>
-            <translation>다운로드 파일에서 파일을 저장할 수 없었습니다.</translation>
         </message>
         <message>
             <source>Could not clear private transfer staging.</source>
@@ -3835,12 +3799,44 @@
             <translation>오프라인 보관함을 이동할 수 없습니다.</translation>
         </message>
         <message>
-            <source>Reinsert the SD card to open the offline vault.</source>
-            <translation>오프라인 보관함을 열려면 SD 카드를 다시 삽입하세요.</translation>
-        </message>
-        <message>
             <source>Open DriveFish</source>
             <translation>메가피쉬를 열</translation>
+        </message>
+        <message>
+            <source>Choose readable files or folders with distinct names.</source>
+            <translation>Choose readable files or folders with distinct names.</translation>
+        </message>
+        <message>
+            <source>Upload selection complete.</source>
+            <translation>Upload selection complete.</translation>
+        </message>
+        <message>
+            <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
+            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
+        </message>
+        <message>
+            <source>The default download folder is unavailable.</source>
+            <translation>The default download folder is unavailable.</translation>
+        </message>
+        <message>
+            <source>The queued download folder is unavailable.</source>
+            <translation>The queued download folder is unavailable.</translation>
+        </message>
+        <message>
+            <source>Could not prepare the queued download in its destination folder.</source>
+            <translation>Could not prepare the queued download in its destination folder.</translation>
+        </message>
+        <message>
+            <source>Saved in the destination folder</source>
+            <translation>Saved in the destination folder</translation>
+        </message>
+        <message>
+            <source>Could not save the file in the destination folder.</source>
+            <translation>Could not save the file in the destination folder.</translation>
+        </message>
+        <message>
+            <source>Reconnect the memory card or restore the offline storage folder.</source>
+            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
         </message>
     </context>
     <context>
@@ -3999,6 +3995,10 @@
             <source>Open in Sailfish</source>
             <translation>⁇ 어에서 열리는</translation>
         </message>
+        <message>
+            <source>This video could not be played here. Try opening it in Sailfish.</source>
+            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
+        </message>
     </context>
     <context>
         <name>NewFileRequestDialog</name>
@@ -4135,6 +4135,14 @@
             <source>Not enough free space.</source>
             <translation>여유 공간이 부족합니다.</translation>
         </message>
+        <message>
+            <source>Choose a storage folder</source>
+            <translation>Choose a storage folder</translation>
+        </message>
+        <message>
+            <source>Internal storage</source>
+            <translation>Internal storage</translation>
+        </message>
     </context>
     <context>
         <name>OfflinePage</name>
@@ -4254,6 +4262,34 @@
             <source>Available offline</source>
             <translation>오프라인에서 사용할 수 있습니다</translation>
         </message>
+        <message>
+            <source>All files</source>
+            <translation>All files</translation>
+        </message>
+        <message>
+            <source>Photos</source>
+            <translation>사진</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>비디오</translation>
+        </message>
+        <message>
+            <source>Audio</source>
+            <translation>음향</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>문서</translation>
+        </message>
+        <message>
+            <source>Archives</source>
+            <translation>기록물</translation>
+        </message>
+        <message>
+            <source>File type</source>
+            <translation>파일 타입</translation>
+        </message>
     </context>
     <context>
         <name>OfflinePreviewPage</name>
@@ -4371,24 +4407,24 @@
             <translation>엽록 파일</translation>
         </message>
         <message>
-            <source>Previous page</source>
-            <translation>이전 페이지</translation>
-        </message>
-        <message>
             <source>%1 of %2</source>
             <translation>%1의 %2</translation>
         </message>
         <message>
-            <source>Next page</source>
-            <translation>다음 페이지</translation>
+            <source>Previous</source>
+            <translation>이전</translation>
         </message>
         <message>
-            <source>Zoom in</source>
-            <translation>확대</translation>
+            <source>Next</source>
+            <translation>다음</translation>
         </message>
         <message>
-            <source>Fit width</source>
-            <translation>적당한 너비</translation>
+            <source>Continuous</source>
+            <translation>Continuous</translation>
+        </message>
+        <message>
+            <source>Single page</source>
+            <translation>Single page</translation>
         </message>
     </context>
     <context>
@@ -4860,8 +4896,8 @@
             <translation>다운로드</translation>
         </message>
         <message>
-            <source>Use Downloads</source>
-            <translation>다운로드 를 사용</translation>
+            <source>Use default folder</source>
+            <translation>기본 폴더를 사용</translation>
         </message>
     </context>
     <context>
@@ -5250,10 +5286,6 @@
             <translation>진단 보고서를 복사</translation>
         </message>
         <message>
-            <source>Show Photos tab</source>
-            <translation>사진 탭 표시</translation>
-        </message>
-        <message>
             <source>MEGA account</source>
             <translation>메가 계좌</translation>
         </message>
@@ -5262,24 +5294,20 @@
             <translation>환승</translation>
         </message>
         <message>
-            <source>Navigation</source>
-            <translation>탐색</translation>
-        </message>
-        <message>
-            <source>Photos is in the bottom bar</source>
-            <translation>사진은 하단 표시줄에 있습니다</translation>
-        </message>
-        <message>
-            <source>Photos is a shortcut in Drive</source>
-            <translation>사진은 드라이브의 바로가기입니다</translation>
-        </message>
-        <message>
             <source>Account</source>
             <translation>계정</translation>
         </message>
         <message>
             <source>Cloud storage</source>
             <translation>클라우드 저장 공간</translation>
+        </message>
+        <message>
+            <source>Storage</source>
+            <translation>저장</translation>
+        </message>
+        <message>
+            <source>Download and sync folders</source>
+            <translation>Download and sync folders</translation>
         </message>
     </context>
     <context>
@@ -5425,10 +5453,6 @@ Close and reopen the app.</source>
             <translation>다운로드만 동기화</translation>
         </message>
         <message>
-            <source>Choose an existing phone folder</source>
-            <translation>기존 전화 폴더를 선택</translation>
-        </message>
-        <message>
             <source>Camera roll</source>
             <translation>카메라 롤</translation>
         </message>
@@ -5455,6 +5479,10 @@ Close and reopen the app.</source>
         <message>
             <source>Sync changes in both directions. The local folder is readable by other apps. Use Offline files for an encrypted local copy.</source>
             <translation>두 방향으로 변경 사항을 동기화하십시오. 로컬 폴더는 다른 앱에서 읽을 수 있습니다. 암호화된 로컬 복사본을 위해 오프라인 파일을 사용하세요.</translation>
+        </message>
+        <message>
+            <source>Choose device or memory card folder</source>
+            <translation>Choose device or memory card folder</translation>
         </message>
     </context>
     <context>
@@ -5932,13 +5960,33 @@ Close and reopen the app.</source>
             <source>Resume folder copy</source>
             <translation>폴더 복사 이어서 진행</translation>
         </message>
+        <message>
+            <source>Transfer type</source>
+            <translation>Transfer type</translation>
+        </message>
+        <message>
+            <source>All transfers</source>
+            <translation>All transfers</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>다운로드</translation>
+        </message>
+        <message>
+            <source>Uploads</source>
+            <translation>Uploads</translation>
+        </message>
+        <message>
+            <source>Filter by filename</source>
+            <translation>Filter by filename</translation>
+        </message>
+        <message>
+            <source>No matching transfers.</source>
+            <translation>No matching transfers.</translation>
+        </message>
     </context>
     <context>
         <name>UploadDialog</name>
-        <message>
-            <source>Upload a folder</source>
-            <translation>폴더를 업로드</translation>
-        </message>
         <message>
             <source>Import MEGA link</source>
             <translation>수입 MEGA 링크</translation>
@@ -5968,34 +6016,6 @@ Close and reopen the app.</source>
             <translation>목적지</translation>
         </message>
         <message>
-            <source>Location</source>
-            <translation>위치</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>다운로드</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>문서</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>사진</translation>
-        </message>
-        <message>
-            <source>Videos</source>
-            <translation>비디오</translation>
-        </message>
-        <message>
-            <source>Music</source>
-            <translation>음악</translation>
-        </message>
-        <message>
-            <source>Removable storage</source>
-            <translation>추출 가능한 저장</translation>
-        </message>
-        <message>
             <source>Choose a file in Sailfish</source>
             <translation>Sailfish에서 파일을 선택</translation>
         </message>
@@ -6012,16 +6032,36 @@ Close and reopen the app.</source>
             <translation>여기에는 자격증 파일도 없습니다.</translation>
         </message>
         <message>
-            <source>Select up to eight files with distinct names, up to 8 GiB each.</source>
-            <translation>8개의 파일까지 선택하여 각 이름과 최대 8GB를 선택하세요.</translation>
-        </message>
-        <message>
             <source>Clear %1 selected</source>
             <translation>클리어 %1 선택</translation>
         </message>
         <message>
             <source>Selected</source>
             <translation>선택</translation>
+        </message>
+        <message>
+            <source>Deselect this folder</source>
+            <translation>Deselect this folder</translation>
+        </message>
+        <message>
+            <source>Select this folder</source>
+            <translation>Select this folder</translation>
+        </message>
+        <message>
+            <source>Select a file up to 8 GiB.</source>
+            <translation>Select a file up to 8 GiB.</translation>
+        </message>
+        <message>
+            <source>Select up to eight files or folders. Open a folder to browse it, or tap its selection icon.</source>
+            <translation>Select up to eight files or folders. Open a folder to browse it, or tap its selection icon.</translation>
+        </message>
+        <message>
+            <source>Deselect folder</source>
+            <translation>Deselect folder</translation>
+        </message>
+        <message>
+            <source>Select folder</source>
+            <translation>Select folder</translation>
         </message>
     </context>
     <context>
@@ -6248,34 +6288,16 @@ Close and reopen the app.</source>
             <translation>출구 선택</translation>
         </message>
         <message>
-            <source>Clear selection</source>
-            <translation>명확한 선택</translation>
-        </message>
-        <message>
             <source>Actions</source>
             <translation>행동</translation>
         </message>
-    </context>
-    <context>
-        <name>WorkspaceDock</name>
         <message>
-            <source>Drive</source>
-            <translation>운전</translation>
+            <source>All</source>
+            <translation>모두</translation>
         </message>
         <message>
-            <source>Photos</source>
-            <translation>사진</translation>
-        </message>
-        <message>
-            <source>Offline</source>
-            <translation>오프라인</translation>
-        </message>
-    </context>
-    <context>
-        <name>harbour-drivefish-for-mega</name>
-        <message>
-            <source>Photos</source>
-            <translation>사진</translation>
+            <source>Clear</source>
+            <translation>Clear</translation>
         </message>
     </context>
     <context>
@@ -6283,6 +6305,103 @@ Close and reopen the app.</source>
         <message>
             <source>Back</source>
             <translation>뒤로</translation>
+        </message>
+    </context>
+    <context>
+        <name>DeviceLocations</name>
+        <message>
+            <source>Location</source>
+            <translation>위치</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>다운로드</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>문서</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>사진</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>비디오</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>음악</translation>
+        </message>
+        <message>
+            <source>Memory card</source>
+            <translation>Memory card</translation>
+        </message>
+        <message>
+            <source>Internal storage</source>
+            <translation>Internal storage</translation>
+        </message>
+        <message>
+            <source>Public</source>
+            <translation>Public</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewZoom</name>
+        <message>
+            <source>Zoom out</source>
+            <translation>Zoom out</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Reset zoom</source>
+            <translation>Reset zoom</translation>
+        </message>
+        <message>
+            <source>Zoom in</source>
+            <translation>확대</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageSettingsPage</name>
+        <message>
+            <source>Storage</source>
+            <translation>저장</translation>
+        </message>
+        <message>
+            <source>Default download folder</source>
+            <translation>Default download folder</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>다운로드</translation>
+        </message>
+        <message>
+            <source>Default sync folder</source>
+            <translation>Default sync folder</translation>
+        </message>
+        <message>
+            <source>Documents/DriveFishForMega</source>
+            <translation>Documents/DriveFishForMega</translation>
+        </message>
+        <message>
+            <source>DriveFish creates a subfolder here for each new sync pair unless you choose a folder when setting it up.</source>
+            <translation>DriveFish creates a subfolder here for each new sync pair unless you choose a folder when setting it up.</translation>
+        </message>
+        <message>
+            <source>Reset default folders</source>
+            <translation>Reset default folders</translation>
+        </message>
+        <message>
+            <source>Offline storage</source>
+            <translation>오프라인 저장</translation>
+        </message>
+        <message>
+            <source>Unlock offline storage</source>
+            <translation>오프라인 저장소를 잠금 해제</translation>
         </message>
     </context>
 </TS>

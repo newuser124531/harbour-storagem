@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.39.0
+
+- Select files and folder trees together for upload. Browse shared phone storage and mounted memory cards.
+- Choose default download and sync folders, and move encrypted offline storage to a chosen folder.
+- Open Offline from Drive. Filter offline files and transfer history, use larger icons and selection controls, and add pictures to albums.
+- Zoom text, source and Office previews. Read PDFs in continuous or single-page mode with larger page controls.
+- Scale high-resolution video frames in the isolated decoder and offer Sailfish playback if decoding fails.
+
 ## 0.38.5
 
 - Use the approved launcher icon with the larger white cloud-fish and MEGA badge.

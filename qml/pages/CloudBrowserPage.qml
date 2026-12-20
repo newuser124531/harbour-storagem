@@ -2,15 +2,9 @@ import QtQuick 2.0
 import Sailfish.Silica 1.0
 import "../components"
 
-WorkspacePage {
+Page {
     id: page
-    showQuickTabs: destinationMode === "" && !browser.selecting
-    resumeSource: destinationMode === "" ? Qt.resolvedUrl("CloudBrowserPage.qml") : ""
-    resumeProperties: ({
-        section: section, folder: browser.folderRoute, view: view, title: title, parentTitle: parentTitle,
-        searchLocation: searchLocation, searchLocationName: searchLocationName, initialSearchScope: initialSearchScope,
-        browserState: browser.navigationState()
-    })
+
     property var browserState: null
     property string section: "drive"
     property string destinationMode: ""

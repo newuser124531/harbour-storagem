@@ -21,6 +21,8 @@ Rectangle {
         HeaderAction {
             id: exitSelection
             anchors.verticalCenter: parent.verticalCenter
+            width: Math.max(app.controlSize, Theme.itemSizeSmall)
+            glyphSize: app.iconUnits(25)
             kind: "close"
             description: qsTr("Exit selection")
             onClicked: controls.browser.clearFields()
@@ -28,20 +30,20 @@ Rectangle {
         ActionControl {
             id: all
             quiet: true
-            width: commands.buttonsWidth * 0.30
+            width: commands.buttonsWidth * 0.26
             height: commands.height
             horizontalPadding: app.units(6)
-            text: controls.browser.selectAllLabel
+            text: qsTr("All")
             enabled: controls.browser.canSelectMore
             onClicked: controls.browser.selectVisible()
         }
         ActionControl {
             id: clear
             quiet: true
-            width: commands.buttonsWidth * 0.39
+            width: commands.buttonsWidth * 0.28
             height: commands.height
             horizontalPadding: app.units(6)
-            text: qsTr("Clear selection")
+            text: qsTr("Clear")
             enabled: controls.browser.batchIds.length > 0
             onClicked: controls.browser.clearSelection()
         }

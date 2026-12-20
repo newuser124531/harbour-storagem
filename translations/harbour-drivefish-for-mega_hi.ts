@@ -737,10 +737,6 @@
             <translation>फ़ोल्डर</translation>
         </message>
         <message>
-            <source>Search options</source>
-            <translation>खोज विकल्प</translation>
-        </message>
-        <message>
             <source>Photos</source>
             <translation>तस्वीरें</translation>
         </message>
@@ -843,6 +839,14 @@
         <message>
             <source>File Requests</source>
             <translation>फ़ाइल अनुरोध</translation>
+        </message>
+        <message>
+            <source>Offline</source>
+            <translation>ऑफ़लाइन</translation>
+        </message>
+        <message>
+            <source>Filters</source>
+            <translation>Filters</translation>
         </message>
     </context>
     <context>
@@ -980,40 +984,16 @@
     <context>
         <name>DeviceFolderPage</name>
         <message>
-            <source>Phone folder</source>
-            <translation>फ़ोन फ़ोल्डर</translation>
-        </message>
-        <message>
-            <source>Location</source>
-            <translation>स्थान</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>डाउनलोड</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>दस्तावेज</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>चित्र</translation>
-        </message>
-        <message>
-            <source>Videos</source>
-            <translation>वीडियो</translation>
-        </message>
-        <message>
-            <source>Music</source>
-            <translation>संगीत</translation>
-        </message>
-        <message>
             <source>Use this folder</source>
             <translation>इस फ़ोल्डर का उपयोग करें</translation>
         </message>
         <message>
             <source>Up one folder</source>
             <translation>एक फ़ोल्डर ऊपर</translation>
+        </message>
+        <message>
+            <source>Choose folder</source>
+            <translation>Choose folder</translation>
         </message>
     </context>
     <context>
@@ -2886,10 +2866,6 @@
             <translation>अतिरिक्त फ़ाइलें जोड़ने से पहले लंबित अपलोड को समाप्त या त्याग दें।</translation>
         </message>
         <message>
-            <source>Choose readable files with distinct names.</source>
-            <translation>अलग-अलग नामों वाली पठनीय फ़ाइलें चुनें।</translation>
-        </message>
-        <message>
             <source>Sailfish Share opened DriveFish without delivering a file. Try sharing from Documents or Downloads.</source>
             <translation>Sailfish शेयर ने मेगाफिश को फ़ाइल भेजने के बिना खोला। दस्तावेज़ या डाउनलोड से साझा करने का प्रयास करें।</translation>
         </message>
@@ -3564,10 +3540,6 @@
             <translation>कतार डाउनलोड अनुपलब्ध है।</translation>
         </message>
         <message>
-            <source>Could not prepare the large queued download in Downloads.</source>
-            <translation>डाउनलोड में बड़ी कतार डाउनलोड तैयार नहीं कर सका।</translation>
-        </message>
-        <message>
             <source>Could not prepare the queued download.</source>
             <translation>लाइन डाउनलोड तैयार नहीं कर सका।</translation>
         </message>
@@ -3610,10 +3582,6 @@
             <translation>अमान्य कतार हस्तांतरण परिणाम।</translation>
         </message>
         <message>
-            <source>Saved in Downloads</source>
-            <translation>डाउनलोड में सहेजा गया</translation>
-        </message>
-        <message>
             <source>The transfer stopped or could not be saved.</source>
             <translation>स्थानांतरण रोक दिया गया या बचाया नहीं जा सका।</translation>
         </message>
@@ -3640,10 +3608,6 @@
         <message>
             <source>Protected transfer queue unavailable.</source>
             <translation>संरक्षित स्थानांतरण कतार अनुपलब्ध है।</translation>
-        </message>
-        <message>
-            <source>Could not save the file in Downloads.</source>
-            <translation>डाउनलोड में फ़ाइल सहेज नहीं सका।</translation>
         </message>
         <message>
             <source>Could not clear private transfer staging.</source>
@@ -3842,12 +3806,44 @@
             <translation>ऑफ़लाइन वॉल्ट को स्थानांतरित नहीं किया जा सका।</translation>
         </message>
         <message>
-            <source>Reinsert the SD card to open the offline vault.</source>
-            <translation>ऑफ़लाइन वॉल्ट खोलने के लिए SD कार्ड फिर से लगाएँ।</translation>
-        </message>
-        <message>
             <source>Open DriveFish</source>
             <translation>मेगाफिश खोलें</translation>
+        </message>
+        <message>
+            <source>Choose readable files or folders with distinct names.</source>
+            <translation>Choose readable files or folders with distinct names.</translation>
+        </message>
+        <message>
+            <source>Upload selection complete.</source>
+            <translation>Upload selection complete.</translation>
+        </message>
+        <message>
+            <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
+            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
+        </message>
+        <message>
+            <source>The default download folder is unavailable.</source>
+            <translation>The default download folder is unavailable.</translation>
+        </message>
+        <message>
+            <source>The queued download folder is unavailable.</source>
+            <translation>The queued download folder is unavailable.</translation>
+        </message>
+        <message>
+            <source>Could not prepare the queued download in its destination folder.</source>
+            <translation>Could not prepare the queued download in its destination folder.</translation>
+        </message>
+        <message>
+            <source>Saved in the destination folder</source>
+            <translation>Saved in the destination folder</translation>
+        </message>
+        <message>
+            <source>Could not save the file in the destination folder.</source>
+            <translation>Could not save the file in the destination folder.</translation>
+        </message>
+        <message>
+            <source>Reconnect the memory card or restore the offline storage folder.</source>
+            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
         </message>
     </context>
     <context>
@@ -4006,6 +4002,10 @@
             <source>Open in Sailfish</source>
             <translation>साइलफ़िश में खुला</translation>
         </message>
+        <message>
+            <source>This video could not be played here. Try opening it in Sailfish.</source>
+            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
+        </message>
     </context>
     <context>
         <name>NewFileRequestDialog</name>
@@ -4142,6 +4142,14 @@
             <source>Not enough free space.</source>
             <translation>पर्याप्त खाली जगह नहीं है।</translation>
         </message>
+        <message>
+            <source>Choose a storage folder</source>
+            <translation>Choose a storage folder</translation>
+        </message>
+        <message>
+            <source>Internal storage</source>
+            <translation>Internal storage</translation>
+        </message>
     </context>
     <context>
         <name>OfflinePage</name>
@@ -4261,6 +4269,34 @@
             <source>Available offline</source>
             <translation>ऑफ़लाइन उपलब्ध</translation>
         </message>
+        <message>
+            <source>All files</source>
+            <translation>All files</translation>
+        </message>
+        <message>
+            <source>Photos</source>
+            <translation>तस्वीरें</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>वीडियो</translation>
+        </message>
+        <message>
+            <source>Audio</source>
+            <translation>ऑडियो</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>दस्तावेज</translation>
+        </message>
+        <message>
+            <source>Archives</source>
+            <translation>अभिलेखागार</translation>
+        </message>
+        <message>
+            <source>File type</source>
+            <translation>फ़ाइल प्रकार</translation>
+        </message>
     </context>
     <context>
         <name>OfflinePreviewPage</name>
@@ -4378,24 +4414,24 @@
             <translation>पीडीएफ अनलॉक करें</translation>
         </message>
         <message>
-            <source>Previous page</source>
-            <translation>पिछला पृष्ठ</translation>
-        </message>
-        <message>
             <source>%1 of %2</source>
             <translation>%1 में से %2</translation>
         </message>
         <message>
-            <source>Next page</source>
-            <translation>अगला पृष्ठ</translation>
+            <source>Previous</source>
+            <translation>पूर्व</translation>
         </message>
         <message>
-            <source>Zoom in</source>
-            <translation>ज़ूम इन</translation>
+            <source>Next</source>
+            <translation>अगला</translation>
         </message>
         <message>
-            <source>Fit width</source>
-            <translation>फिट चौड़ाई</translation>
+            <source>Continuous</source>
+            <translation>Continuous</translation>
+        </message>
+        <message>
+            <source>Single page</source>
+            <translation>Single page</translation>
         </message>
     </context>
     <context>
@@ -4867,8 +4903,8 @@
             <translation>डाउनलोड</translation>
         </message>
         <message>
-            <source>Use Downloads</source>
-            <translation>डाउनलोड का उपयोग करें</translation>
+            <source>Use default folder</source>
+            <translation>डिफ़ॉल्ट फ़ोल्डर का उपयोग करें</translation>
         </message>
     </context>
     <context>
@@ -5257,10 +5293,6 @@
             <translation>डायग्नोस्टिक रिपोर्ट की प्रतिलिपि</translation>
         </message>
         <message>
-            <source>Show Photos tab</source>
-            <translation>फ़ोटो टैब दिखाएँ</translation>
-        </message>
-        <message>
             <source>MEGA account</source>
             <translation>मेगा खाता</translation>
         </message>
@@ -5269,24 +5301,20 @@
             <translation>हस्तांतरण</translation>
         </message>
         <message>
-            <source>Navigation</source>
-            <translation>नेविगेशन</translation>
-        </message>
-        <message>
-            <source>Photos is in the bottom bar</source>
-            <translation>फ़ोटो नीचे की पट्टी में है</translation>
-        </message>
-        <message>
-            <source>Photos is a shortcut in Drive</source>
-            <translation>फ़ोटो ड्राइव में एक शॉर्टकट है</translation>
-        </message>
-        <message>
             <source>Account</source>
             <translation>खाता</translation>
         </message>
         <message>
             <source>Cloud storage</source>
             <translation>क्लाउड संग्रहण</translation>
+        </message>
+        <message>
+            <source>Storage</source>
+            <translation>भंडारण</translation>
+        </message>
+        <message>
+            <source>Download and sync folders</source>
+            <translation>Download and sync folders</translation>
         </message>
     </context>
     <context>
@@ -5432,10 +5460,6 @@ Close and reopen the app.</source>
             <translation>डाउनलोड-केवल सिंक</translation>
         </message>
         <message>
-            <source>Choose an existing phone folder</source>
-            <translation>एक मौजूदा फ़ोन फ़ोल्डर चुनें</translation>
-        </message>
-        <message>
             <source>Camera roll</source>
             <translation>कैमरा रोल</translation>
         </message>
@@ -5462,6 +5486,10 @@ Close and reopen the app.</source>
         <message>
             <source>Sync changes in both directions. The local folder is readable by other apps. Use Offline files for an encrypted local copy.</source>
             <translation>दोनों दिशाओं में परिवर्तनों को समक्रमण करें. स्थानीय फ़ोल्डर अन्य ऐप्स द्वारा पठनीय है. एन्क्रिप्टेड स्थानीय प्रतिलिपि के लिए ऑफ़लाइन फ़ाइलों का उपयोग करें।</translation>
+        </message>
+        <message>
+            <source>Choose device or memory card folder</source>
+            <translation>Choose device or memory card folder</translation>
         </message>
     </context>
     <context>
@@ -5939,13 +5967,33 @@ Close and reopen the app.</source>
             <source>Resume folder copy</source>
             <translation>फ़ोल्डर की कॉपी जारी रखें</translation>
         </message>
+        <message>
+            <source>Transfer type</source>
+            <translation>Transfer type</translation>
+        </message>
+        <message>
+            <source>All transfers</source>
+            <translation>All transfers</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>डाउनलोड</translation>
+        </message>
+        <message>
+            <source>Uploads</source>
+            <translation>Uploads</translation>
+        </message>
+        <message>
+            <source>Filter by filename</source>
+            <translation>Filter by filename</translation>
+        </message>
+        <message>
+            <source>No matching transfers.</source>
+            <translation>No matching transfers.</translation>
+        </message>
     </context>
     <context>
         <name>UploadDialog</name>
-        <message>
-            <source>Upload a folder</source>
-            <translation>फ़ोल्डर अपलोड करें</translation>
-        </message>
         <message>
             <source>Import MEGA link</source>
             <translation>आयात मेगा लिंक</translation>
@@ -5975,34 +6023,6 @@ Close and reopen the app.</source>
             <translation>गंतव्य</translation>
         </message>
         <message>
-            <source>Location</source>
-            <translation>स्थान</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>डाउनलोड</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>दस्तावेज</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>चित्र</translation>
-        </message>
-        <message>
-            <source>Videos</source>
-            <translation>वीडियो</translation>
-        </message>
-        <message>
-            <source>Music</source>
-            <translation>संगीत</translation>
-        </message>
-        <message>
-            <source>Removable storage</source>
-            <translation>हटाने योग्य भंडारण</translation>
-        </message>
-        <message>
             <source>Choose a file in Sailfish</source>
             <translation>Sailfish में फ़ाइल चुनें</translation>
         </message>
@@ -6019,16 +6039,36 @@ Close and reopen the app.</source>
             <translation>कोई योग्य फ़ाइलें यहाँ नहीं हैं.</translation>
         </message>
         <message>
-            <source>Select up to eight files with distinct names, up to 8 GiB each.</source>
-            <translation>अलग-अलग नामों के साथ आठ तक फ़ाइलें चुनें, प्रत्येक में 8 GiB तक।</translation>
-        </message>
-        <message>
             <source>Clear %1 selected</source>
             <translation>साफ %1 चयनित</translation>
         </message>
         <message>
             <source>Selected</source>
             <translation>चयनित</translation>
+        </message>
+        <message>
+            <source>Deselect this folder</source>
+            <translation>Deselect this folder</translation>
+        </message>
+        <message>
+            <source>Select this folder</source>
+            <translation>Select this folder</translation>
+        </message>
+        <message>
+            <source>Select a file up to 8 GiB.</source>
+            <translation>Select a file up to 8 GiB.</translation>
+        </message>
+        <message>
+            <source>Select up to eight files or folders. Open a folder to browse it, or tap its selection icon.</source>
+            <translation>Select up to eight files or folders. Open a folder to browse it, or tap its selection icon.</translation>
+        </message>
+        <message>
+            <source>Deselect folder</source>
+            <translation>Deselect folder</translation>
+        </message>
+        <message>
+            <source>Select folder</source>
+            <translation>Select folder</translation>
         </message>
     </context>
     <context>
@@ -6255,34 +6295,16 @@ Close and reopen the app.</source>
             <translation>प्रस्थान चयन</translation>
         </message>
         <message>
-            <source>Clear selection</source>
-            <translation>स्पष्ट चयन</translation>
-        </message>
-        <message>
             <source>Actions</source>
             <translation>कार्रवाई</translation>
         </message>
-    </context>
-    <context>
-        <name>WorkspaceDock</name>
         <message>
-            <source>Drive</source>
-            <translation>ड्राइव करें</translation>
+            <source>All</source>
+            <translation>सब</translation>
         </message>
         <message>
-            <source>Photos</source>
-            <translation>तस्वीरें</translation>
-        </message>
-        <message>
-            <source>Offline</source>
-            <translation>ऑफ़लाइन</translation>
-        </message>
-    </context>
-    <context>
-        <name>harbour-drivefish-for-mega</name>
-        <message>
-            <source>Photos</source>
-            <translation>तस्वीरें</translation>
+            <source>Clear</source>
+            <translation>Clear</translation>
         </message>
     </context>
     <context>
@@ -6290,6 +6312,103 @@ Close and reopen the app.</source>
         <message>
             <source>Back</source>
             <translation>वापस</translation>
+        </message>
+    </context>
+    <context>
+        <name>DeviceLocations</name>
+        <message>
+            <source>Location</source>
+            <translation>स्थान</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>डाउनलोड</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>दस्तावेज</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>चित्र</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>वीडियो</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>संगीत</translation>
+        </message>
+        <message>
+            <source>Memory card</source>
+            <translation>Memory card</translation>
+        </message>
+        <message>
+            <source>Internal storage</source>
+            <translation>Internal storage</translation>
+        </message>
+        <message>
+            <source>Public</source>
+            <translation>Public</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewZoom</name>
+        <message>
+            <source>Zoom out</source>
+            <translation>Zoom out</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Reset zoom</source>
+            <translation>Reset zoom</translation>
+        </message>
+        <message>
+            <source>Zoom in</source>
+            <translation>ज़ूम इन</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageSettingsPage</name>
+        <message>
+            <source>Storage</source>
+            <translation>भंडारण</translation>
+        </message>
+        <message>
+            <source>Default download folder</source>
+            <translation>Default download folder</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>डाउनलोड</translation>
+        </message>
+        <message>
+            <source>Default sync folder</source>
+            <translation>Default sync folder</translation>
+        </message>
+        <message>
+            <source>Documents/DriveFishForMega</source>
+            <translation>Documents/DriveFishForMega</translation>
+        </message>
+        <message>
+            <source>DriveFish creates a subfolder here for each new sync pair unless you choose a folder when setting it up.</source>
+            <translation>DriveFish creates a subfolder here for each new sync pair unless you choose a folder when setting it up.</translation>
+        </message>
+        <message>
+            <source>Reset default folders</source>
+            <translation>Reset default folders</translation>
+        </message>
+        <message>
+            <source>Offline storage</source>
+            <translation>ऑफ़लाइन भंडारण</translation>
+        </message>
+        <message>
+            <source>Unlock offline storage</source>
+            <translation>ऑफ़लाइन भंडारण अनलॉक करें</translation>
         </message>
     </context>
 </TS>

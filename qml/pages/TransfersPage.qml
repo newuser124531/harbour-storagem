@@ -2,12 +2,15 @@ import QtQuick 2.0
 import Sailfish.Silica 1.0
 import "../components"
 
-WorkspacePage {
+Page {
     id: page
-    resumeSource: Qt.resolvedUrl("TransfersPage.qml")
-    resumeProperties: ({history: history})
     property bool history: false
-    readonly property var rows: history ? liveAccount.transferHistory : liveAccount.transferQueue
+    property string historyFilter: "all"
+    property string historyQuery: ""
+    readonly property var rows: !history ? liveAccount.transferQueue : liveAccount.transferHistory.filter(function(row) {
+        return (historyFilter === "all" || row.kind === historyFilter) &&
+            row.name.toLowerCase().indexOf(historyQuery.trim().toLowerCase()) >= 0
+    })
 
     RemorsePopup { id: clearHistory }
     RemorsePopup { id: forgetCopy }
@@ -18,7 +21,7 @@ WorkspacePage {
         anchors {
             fill: parent
             topMargin: app.topSafeInset
-            bottomMargin: page.tabBottomInset
+            bottomMargin: app.bottomSafeInset
         }
         clip: true
         model: page.rows
@@ -68,6 +71,25 @@ WorkspacePage {
                     page.history = key === "history"
                     transfers.positionViewAtBeginning()
                 }
+            }
+            ComboBox {
+                width: parent.width
+                visible: page.history
+                label: qsTr("Transfer type")
+                onCurrentIndexChanged: page.historyFilter = ["all", "download", "upload"][currentIndex] || "all"
+                menu: ContextMenu {
+                    MenuItem { text: qsTr("All transfers") }
+                    MenuItem { text: qsTr("Downloads") }
+                    MenuItem { text: qsTr("Uploads") }
+                }
+            }
+            SearchField {
+                width: parent.width
+                visible: page.history
+                placeholderText: qsTr("Filter by filename")
+                text: page.historyQuery
+                onTextChanged: page.historyQuery = text
+                EnterKey.onClicked: focus = false
             }
             Column {
                 width: parent.width
@@ -166,7 +188,8 @@ WorkspacePage {
                 x: Theme.horizontalPageMargin
                 width: parent.width - 2 * x
                 visible: page.rows.length === 0
-                text: page.history ? qsTr("Finished transfers appear here.") :
+                text: page.history ? (liveAccount.transferHistory.length ? qsTr("No matching transfers.") :
+                      qsTr("Finished transfers appear here.")) :
                       liveAccount.offlineReady ? qsTr("No files in the queue.") :
                       qsTr("Unlock offline storage to use the transfer queue.")
                 color: app.muted

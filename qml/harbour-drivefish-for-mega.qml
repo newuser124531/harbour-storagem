@@ -49,78 +49,32 @@ ApplicationWindow {
     readonly property real topSafeInset: safeInsets.top
     readonly property real bottomSafeInset: safeInsets.bottom
     FontLoader { id: workspaceIcons; source: "assets/lucide.ttf" }
-    property var workspaceHistory: ({})
-    readonly property string currentWorkspaceTab: {
-        var page = pageStack.currentPage
-        while (page) {
-            if (page.workspaceTabRoot) return page.workspaceTabRoot
-            page = pageStack.previousPage(page)
-        }
-        return "drive"
+    function offlineRoot() {
+        return pageStack.find(function(page) { return page.objectName === "offlineRoot" })
     }
 
     function showTransfers() {
         if (pageStack.busy || !liveAccount.active) return
-        var url = Qt.resolvedUrl("pages/TransfersPage.qml")
-        if (currentWorkspaceTab === "offline") pageStack.replace(url)
-        else switchWorkspaceTab("offline", url)
+        var route = {page: Qt.resolvedUrl("pages/TransfersPage.qml")}
+        var offline = offlineRoot()
+        if (offline) {
+            if (pageStack.currentPage !== offline) pageStack.pop(offline, PageStackAction.Immediate)
+            pageStack.push(route.page)
+        } else pageStack.push([{page: Qt.resolvedUrl("pages/OfflinePage.qml")}, route])
     }
 
     function showOffline(copyId) {
         if (pageStack.busy || !liveAccount.active) return
         var url = Qt.resolvedUrl("pages/OfflinePage.qml")
-        if (currentWorkspaceTab === "offline" && copyId) {
-            pageStack.push(url, {copyId: copyId})
-            return
-        }
-        var nextPage = copyId ? {page: url, properties: {copyId: copyId}} : null
-        switchWorkspaceTab("offline", nextPage, false)
+        var offline = offlineRoot()
+        if (offline) {
+            if (pageStack.currentPage !== offline) pageStack.pop(offline, PageStackAction.Immediate)
+            if (copyId) pageStack.push(url, {copyId: copyId})
+        } else if (copyId) {
+            pageStack.push([{page: url}, {page: url, properties: {copyId: copyId}}])
+        } else pageStack.push(url)
     }
 
-    function switchWorkspaceTab(target, nextPage, resume) {
-        if (!liveAccount.active || pageStack.busy) return
-        if (target !== "drive" && target !== "offline" && (target !== "photos" || !uiPrefs.photosTab)) return
-        var rootPage = pageStack.find(function(page) { return page.objectName === "liveAccountPage" })
-        if (!rootPage) return
-        var origin = currentWorkspaceTab
-        if (origin === target) {
-            var home = pageStack.find(function(page) { return page.workspaceTabRoot === target })
-            if (home && home !== pageStack.currentPage) pageStack.pop(home)
-            return
-        }
-
-        var path = []
-        var page = pageStack.currentPage
-        while (page && page !== rootPage) {
-            var route = page.workspaceRoute ? page.workspaceRoute() : null
-            // Folder pickers, prompts and transient actions are not resumed as tab history.
-            if (route) path.unshift(route)
-            else path = []
-            page = pageStack.previousPage(page)
-        }
-        workspaceHistory[origin] = path
-        var destination = nextPage || resume === false ? null : workspaceHistory[target]
-        if (!destination || destination.length === 0) {
-            if (target === "drive") {
-                pageStack.pop(rootPage, PageStackAction.Immediate)
-                return
-            }
-            destination = target === "offline" ?
-                [{page: Qt.resolvedUrl("pages/OfflinePage.qml"), properties: {workspaceTabRoot: "offline"}}] :
-                [{page: Qt.resolvedUrl("pages/CloudBrowserPage.qml"),
-                  properties: {workspaceTabRoot: "photos", section: "media", title: qsTr("Photos")}}]
-        }
-        if (nextPage) destination.push(typeof nextPage === "object" ? nextPage : {page: nextPage})
-        if (pageStack.currentPage === rootPage)
-            pageStack.push(destination, {}, PageStackAction.Immediate)
-        else
-            pageStack.replaceAbove(rootPage, destination, {}, PageStackAction.Immediate)
-    }
-
-    Connections {
-        target: uiPrefs
-        onChanged: if (!uiPrefs.photosTab) delete app.workspaceHistory.photos
-    }
     Component.onCompleted: {
         if (typeof app.defaultPageCutoutMode !== "undefined") app.defaultPageCutoutMode = CutoutMode.AvoidLandscapeCutout
     }
@@ -211,7 +165,6 @@ ApplicationWindow {
     Connections {
         target: liveAccount
         onChanged: {
-            if (!liveAccount.sessionActive || liveAccount.appLocked) app.workspaceHistory = ({})
             app.showPublicPreview()
             incomingLinkTimer.start()
         }

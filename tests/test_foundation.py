@@ -24,7 +24,7 @@ class SourceTests(unittest.TestCase):
         desktop = configparser.ConfigParser(interpolation=None)
         desktop.read(ROOT / 'harbour-drivefish-for-mega.desktop')
         self.assertEqual(desktop['X-Sailjail']['Permissions'].split(';'),
-                         ['Internet', 'Secrets', 'Downloads', 'Documents', 'Pictures', 'Videos', 'Music', 'RemovableMedia', 'Sharing'])
+                         ['Internet', 'Secrets', 'Downloads', 'Documents', 'Pictures', 'Videos', 'Music', 'RemovableMedia', 'Sharing', 'PublicDir', 'Audio'])
         self.assertEqual(desktop['Desktop Entry']['Name'], 'DriveFish for MEGA')
         self.assertEqual(desktop['Desktop Entry']['Icon'], 'harbour-drivefish-for-mega')
         self.assertEqual(desktop['Desktop Entry']['X-Share-Methods'], 'upload;importlink;')

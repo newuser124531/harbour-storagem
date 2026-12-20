@@ -737,10 +737,6 @@
             <translation>Pildid</translation>
         </message>
         <message>
-            <source>Search options</source>
-            <translation>Otsinguvälised</translation>
-        </message>
-        <message>
             <source>Photos</source>
             <translation>Fotoid</translation>
         </message>
@@ -843,6 +839,14 @@
         <message>
             <source>File Requests</source>
             <translation>Faili taotlused</translation>
+        </message>
+        <message>
+            <source>Offline</source>
+            <translation>OFFLINE</translation>
+        </message>
+        <message>
+            <source>Filters</source>
+            <translation>Filters</translation>
         </message>
     </context>
     <context>
@@ -980,40 +984,16 @@
     <context>
         <name>DeviceFolderPage</name>
         <message>
-            <source>Phone folder</source>
-            <translation>Telefonikord</translation>
-        </message>
-        <message>
-            <source>Location</source>
-            <translation>Asukoht</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Lase alla</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>Dokumendid</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>Pilted</translation>
-        </message>
-        <message>
-            <source>Videos</source>
-            <translation>Videod</translation>
-        </message>
-        <message>
-            <source>Music</source>
-            <translation>Muusika</translation>
-        </message>
-        <message>
             <source>Use this folder</source>
             <translation>Kasuta seda kaarti</translation>
         </message>
         <message>
             <source>Up one folder</source>
             <translation>Ühe kande üles</translation>
+        </message>
+        <message>
+            <source>Choose folder</source>
+            <translation>Choose folder</translation>
         </message>
     </context>
     <context>
@@ -2886,10 +2866,6 @@
             <translation>Lõpetage või jäta välja oodatavat üleslaadimist enne, kui lisate täiendavaid failid.</translation>
         </message>
         <message>
-            <source>Choose readable files with distinct names.</source>
-            <translation>Valige loetavaid failid, millel on erinevad nimed.</translation>
-        </message>
-        <message>
             <source>Sailfish Share opened DriveFish without delivering a file. Try sharing from Documents or Downloads.</source>
             <translation>Sailfish-i jagamine avas DriveFish'i ilma faili edastamata. Proovi jagamist dokumendist või alla laadimisest.</translation>
         </message>
@@ -3564,10 +3540,6 @@
             <translation>- Korditud laadimine ei ole saadaval.</translation>
         </message>
         <message>
-            <source>Could not prepare the large queued download in Downloads.</source>
-            <translation>Ma ei suutnud ette valmistada suurde rida alla laadimine Downloads.</translation>
-        </message>
-        <message>
             <source>Could not prepare the queued download.</source>
             <translation>Ma ei suutnud teha linti alla laadimist.</translation>
         </message>
@@ -3610,10 +3582,6 @@
             <translation>Valedad järjekorras tehtud ülekande tulemused.</translation>
         </message>
         <message>
-            <source>Saved in Downloads</source>
-            <translation>Salvestatud alla laadimises</translation>
-        </message>
-        <message>
             <source>The transfer stopped or could not be saved.</source>
             <translation>Ülemkord peatati või seda ei saanud päästa.</translation>
         </message>
@@ -3640,10 +3608,6 @@
         <message>
             <source>Protected transfer queue unavailable.</source>
             <translation>Kaitsetud ülekande reed ei ole saadaval.</translation>
-        </message>
-        <message>
-            <source>Could not save the file in Downloads.</source>
-            <translation>Faili ei saanud salvestada Downloads.</translation>
         </message>
         <message>
             <source>Could not clear private transfer staging.</source>
@@ -3842,12 +3806,44 @@
             <translation>Võrguühenduseta hoidlat ei õnnestunud teisaldada.</translation>
         </message>
         <message>
-            <source>Reinsert the SD card to open the offline vault.</source>
-            <translation>Võrguühenduseta hoidla avamiseks sisesta SD-kaart uuesti.</translation>
-        </message>
-        <message>
             <source>Open DriveFish</source>
             <translation>Avatud DriveFish</translation>
+        </message>
+        <message>
+            <source>Choose readable files or folders with distinct names.</source>
+            <translation>Choose readable files or folders with distinct names.</translation>
+        </message>
+        <message>
+            <source>Upload selection complete.</source>
+            <translation>Upload selection complete.</translation>
+        </message>
+        <message>
+            <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
+            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
+        </message>
+        <message>
+            <source>The default download folder is unavailable.</source>
+            <translation>The default download folder is unavailable.</translation>
+        </message>
+        <message>
+            <source>The queued download folder is unavailable.</source>
+            <translation>The queued download folder is unavailable.</translation>
+        </message>
+        <message>
+            <source>Could not prepare the queued download in its destination folder.</source>
+            <translation>Could not prepare the queued download in its destination folder.</translation>
+        </message>
+        <message>
+            <source>Saved in the destination folder</source>
+            <translation>Saved in the destination folder</translation>
+        </message>
+        <message>
+            <source>Could not save the file in the destination folder.</source>
+            <translation>Could not save the file in the destination folder.</translation>
+        </message>
+        <message>
+            <source>Reconnect the memory card or restore the offline storage folder.</source>
+            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
         </message>
     </context>
     <context>
@@ -4006,6 +4002,10 @@
             <source>Open in Sailfish</source>
             <translation>Päris lahti</translation>
         </message>
+        <message>
+            <source>This video could not be played here. Try opening it in Sailfish.</source>
+            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
+        </message>
     </context>
     <context>
         <name>NewFileRequestDialog</name>
@@ -4142,6 +4142,14 @@
             <source>Not enough free space.</source>
             <translation>Vaba ruumi pole piisavalt.</translation>
         </message>
+        <message>
+            <source>Choose a storage folder</source>
+            <translation>Choose a storage folder</translation>
+        </message>
+        <message>
+            <source>Internal storage</source>
+            <translation>Internal storage</translation>
+        </message>
     </context>
     <context>
         <name>OfflinePage</name>
@@ -4261,6 +4269,34 @@
             <source>Available offline</source>
             <translation>OFFLINE</translation>
         </message>
+        <message>
+            <source>All files</source>
+            <translation>All files</translation>
+        </message>
+        <message>
+            <source>Photos</source>
+            <translation>Fotoid</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Videod</translation>
+        </message>
+        <message>
+            <source>Audio</source>
+            <translation>Audio</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Dokumendid</translation>
+        </message>
+        <message>
+            <source>Archives</source>
+            <translation>Arhiivid</translation>
+        </message>
+        <message>
+            <source>File type</source>
+            <translation>Faili tüüp</translation>
+        </message>
     </context>
     <context>
         <name>OfflinePreviewPage</name>
@@ -4378,24 +4414,24 @@
             <translation>PDF lukust lahti</translation>
         </message>
         <message>
-            <source>Previous page</source>
-            <translation>Eelmine lehekülg</translation>
-        </message>
-        <message>
             <source>%1 of %2</source>
             <translation>%1 neist %2</translation>
         </message>
         <message>
-            <source>Next page</source>
-            <translation>Järgmine lehekülg</translation>
+            <source>Previous</source>
+            <translation>Eelmine</translation>
         </message>
         <message>
-            <source>Zoom in</source>
-            <translation>Suurendage</translation>
+            <source>Next</source>
+            <translation>Järgmine</translation>
         </message>
         <message>
-            <source>Fit width</source>
-            <translation>Õiglane laius</translation>
+            <source>Continuous</source>
+            <translation>Continuous</translation>
+        </message>
+        <message>
+            <source>Single page</source>
+            <translation>Single page</translation>
         </message>
     </context>
     <context>
@@ -4867,8 +4903,8 @@
             <translation>Lase alla</translation>
         </message>
         <message>
-            <source>Use Downloads</source>
-            <translation>Kasuta alla laadida</translation>
+            <source>Use default folder</source>
+            <translation>Kasuta eelotselist kaarti</translation>
         </message>
     </context>
     <context>
@@ -5257,10 +5293,6 @@
             <translation>Diagnostikaaruande koopia</translation>
         </message>
         <message>
-            <source>Show Photos tab</source>
-            <translation>Kuva fotode vahekaart</translation>
-        </message>
-        <message>
             <source>MEGA account</source>
             <translation>MEGA konto</translation>
         </message>
@@ -5269,24 +5301,20 @@
             <translation>Ülemkordused</translation>
         </message>
         <message>
-            <source>Navigation</source>
-            <translation>Navigeerimine</translation>
-        </message>
-        <message>
-            <source>Photos is in the bottom bar</source>
-            <translation>Fotod on alumisel ribal</translation>
-        </message>
-        <message>
-            <source>Photos is a shortcut in Drive</source>
-            <translation>Fotod on Kettal otsetee</translation>
-        </message>
-        <message>
             <source>Account</source>
             <translation>Konto</translation>
         </message>
         <message>
             <source>Cloud storage</source>
             <translation>Pilvesalvestusruum</translation>
+        </message>
+        <message>
+            <source>Storage</source>
+            <translation>Säilitamine</translation>
+        </message>
+        <message>
+            <source>Download and sync folders</source>
+            <translation>Download and sync folders</translation>
         </message>
     </context>
     <context>
@@ -5432,10 +5460,6 @@ Sulgege rakendus ja avage see uuesti.</translation>
             <translation>Sinkroniseerimine ainult alla laadimiseks</translation>
         </message>
         <message>
-            <source>Choose an existing phone folder</source>
-            <translation>Vali olemasolev telefonistik</translation>
-        </message>
-        <message>
             <source>Camera roll</source>
             <translation>Kamera rullid</translation>
         </message>
@@ -5462,6 +5486,10 @@ Sulgege rakendus ja avage see uuesti.</translation>
         <message>
             <source>Sync changes in both directions. The local folder is readable by other apps. Use Offline files for an encrypted local copy.</source>
             <translation>Sinkroonida muudatusi mõlema suunda. Kohaliku kaard on loetav teistest rakendustest. Kasuta lokaalkoopia krüpteeritud koopia jaoks offline-faile.</translation>
+        </message>
+        <message>
+            <source>Choose device or memory card folder</source>
+            <translation>Choose device or memory card folder</translation>
         </message>
     </context>
     <context>
@@ -5939,13 +5967,33 @@ Sulgege rakendus ja avage see uuesti.</translation>
             <source>Resume folder copy</source>
             <translation>Jätka kausta kopeerimist</translation>
         </message>
+        <message>
+            <source>Transfer type</source>
+            <translation>Transfer type</translation>
+        </message>
+        <message>
+            <source>All transfers</source>
+            <translation>All transfers</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Lase alla</translation>
+        </message>
+        <message>
+            <source>Uploads</source>
+            <translation>Uploads</translation>
+        </message>
+        <message>
+            <source>Filter by filename</source>
+            <translation>Filter by filename</translation>
+        </message>
+        <message>
+            <source>No matching transfers.</source>
+            <translation>No matching transfers.</translation>
+        </message>
     </context>
     <context>
         <name>UploadDialog</name>
-        <message>
-            <source>Upload a folder</source>
-            <translation>Laadige üles kaarti</translation>
-        </message>
         <message>
             <source>Import MEGA link</source>
             <translation>Impordi MEGA sidem</translation>
@@ -5975,34 +6023,6 @@ Sulgege rakendus ja avage see uuesti.</translation>
             <translation>Kohtsepääs</translation>
         </message>
         <message>
-            <source>Location</source>
-            <translation>Asukoht</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Lase alla</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>Dokumendid</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>Pilted</translation>
-        </message>
-        <message>
-            <source>Videos</source>
-            <translation>Videod</translation>
-        </message>
-        <message>
-            <source>Music</source>
-            <translation>Muusika</translation>
-        </message>
-        <message>
-            <source>Removable storage</source>
-            <translation>Võtetav ladustamine</translation>
-        </message>
-        <message>
             <source>Choose a file in Sailfish</source>
             <translation>Vali faili Sailfishis</translation>
         </message>
@@ -6019,16 +6039,36 @@ Sulgege rakendus ja avage see uuesti.</translation>
             <translation>Siin pole sobivaid failid.</translation>
         </message>
         <message>
-            <source>Select up to eight files with distinct names, up to 8 GiB each.</source>
-            <translation>Valige kuni kaheksa erineva nimega faili, iga üks kuni kaheksa GiB.</translation>
-        </message>
-        <message>
             <source>Clear %1 selected</source>
             <translation>Valitud valmida %1</translation>
         </message>
         <message>
             <source>Selected</source>
             <translation>Valitud</translation>
+        </message>
+        <message>
+            <source>Deselect this folder</source>
+            <translation>Deselect this folder</translation>
+        </message>
+        <message>
+            <source>Select this folder</source>
+            <translation>Select this folder</translation>
+        </message>
+        <message>
+            <source>Select a file up to 8 GiB.</source>
+            <translation>Select a file up to 8 GiB.</translation>
+        </message>
+        <message>
+            <source>Select up to eight files or folders. Open a folder to browse it, or tap its selection icon.</source>
+            <translation>Select up to eight files or folders. Open a folder to browse it, or tap its selection icon.</translation>
+        </message>
+        <message>
+            <source>Deselect folder</source>
+            <translation>Deselect folder</translation>
+        </message>
+        <message>
+            <source>Select folder</source>
+            <translation>Select folder</translation>
         </message>
     </context>
     <context>
@@ -6255,34 +6295,16 @@ Sulgege rakendus ja avage see uuesti.</translation>
             <translation>Väljaõppemissüsteem</translation>
         </message>
         <message>
-            <source>Clear selection</source>
-            <translation>Selge valik</translation>
-        </message>
-        <message>
             <source>Actions</source>
             <translation>Meetmed</translation>
         </message>
-    </context>
-    <context>
-        <name>WorkspaceDock</name>
         <message>
-            <source>Drive</source>
-            <translation>Sõitmine</translation>
+            <source>All</source>
+            <translation>Kõik</translation>
         </message>
         <message>
-            <source>Photos</source>
-            <translation>Fotoid</translation>
-        </message>
-        <message>
-            <source>Offline</source>
-            <translation>OFFLINE</translation>
-        </message>
-    </context>
-    <context>
-        <name>harbour-drivefish-for-mega</name>
-        <message>
-            <source>Photos</source>
-            <translation>Fotoid</translation>
+            <source>Clear</source>
+            <translation>Clear</translation>
         </message>
     </context>
     <context>
@@ -6290,6 +6312,103 @@ Sulgege rakendus ja avage see uuesti.</translation>
         <message>
             <source>Back</source>
             <translation>Tagasi</translation>
+        </message>
+    </context>
+    <context>
+        <name>DeviceLocations</name>
+        <message>
+            <source>Location</source>
+            <translation>Asukoht</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Lase alla</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Dokumendid</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Pilted</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Videod</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Muusika</translation>
+        </message>
+        <message>
+            <source>Memory card</source>
+            <translation>Memory card</translation>
+        </message>
+        <message>
+            <source>Internal storage</source>
+            <translation>Internal storage</translation>
+        </message>
+        <message>
+            <source>Public</source>
+            <translation>Public</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewZoom</name>
+        <message>
+            <source>Zoom out</source>
+            <translation>Zoom out</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Reset zoom</source>
+            <translation>Reset zoom</translation>
+        </message>
+        <message>
+            <source>Zoom in</source>
+            <translation>Suurendage</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageSettingsPage</name>
+        <message>
+            <source>Storage</source>
+            <translation>Säilitamine</translation>
+        </message>
+        <message>
+            <source>Default download folder</source>
+            <translation>Default download folder</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Lase alla</translation>
+        </message>
+        <message>
+            <source>Default sync folder</source>
+            <translation>Default sync folder</translation>
+        </message>
+        <message>
+            <source>Documents/DriveFishForMega</source>
+            <translation>Documents/DriveFishForMega</translation>
+        </message>
+        <message>
+            <source>DriveFish creates a subfolder here for each new sync pair unless you choose a folder when setting it up.</source>
+            <translation>DriveFish creates a subfolder here for each new sync pair unless you choose a folder when setting it up.</translation>
+        </message>
+        <message>
+            <source>Reset default folders</source>
+            <translation>Reset default folders</translation>
+        </message>
+        <message>
+            <source>Offline storage</source>
+            <translation>Süsteemide välistöötamine</translation>
+        </message>
+        <message>
+            <source>Unlock offline storage</source>
+            <translation>Lükka välja offline ladustamine</translation>
         </message>
     </context>
 </TS>

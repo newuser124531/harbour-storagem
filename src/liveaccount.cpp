@@ -1,3 +1,4 @@
+#include "devicefolders.h"
 #include "liveaccount.h"
 #include <QtEndian>
 #include "mediastream.h"
@@ -70,7 +71,7 @@ QString removableRoot();
 QString syncRoot(const QJsonObject& rule);
 QByteArray fileHash(const QString& path,QString* stamp=nullptr);
 bool readableRemovableFile(const QString& path);
-QString readableSharedPath(const QString& path);
+QString readableDeviceFile(const QString& path);
 bool canPreviewLocalFile(const QString& name, quint64 bytes);
 void wipe(QByteArray& data){data.detach();volatile char* p=data.data();for(int i=0;i<data.size();++i)p[i]=0;data.clear();}
 bool valid(const QByteArray& data,int limit){return !data.isEmpty()&&data.size()<=limit&&!data.contains('\0');}
@@ -327,7 +328,7 @@ void LiveAccount::downloadTo(const QString& id,const QString& folder,const QStri
         append(tr("Choose an available device folder and a valid filename."));
         return;
     }
-    startDownload(id,false,false,folder,name,resume);
+    startDownload(id,false,false,folder.isEmpty()?downloadDestination():folder,name,resume);
 }
 void LiveAccount::startDownload(const QString& id,bool openAfter,bool shareAfter,
                                 const QString& folder,const QString& name,bool resume){
@@ -346,7 +347,8 @@ void LiveAccount::startDownload(const QString& id,bool openAfter,bool shareAfter
             shareAfterDownload_ = shareAfter;
             const bool keep=resume||((openAfter||shareAfter||name.isEmpty())&&prefs_.resumeQueuedDownloads()&&
                                      row.value("bytes").toULongLong()>0);
-            if(!downloadItem(row,openAfter,folder,name,keep)){
+            const auto destination=folder.isEmpty()&&!openAfter&&!shareAfter?downloadDestination():folder;
+            if(!downloadItem(row,openAfter,destination,name,keep)){
                 shareAfterDownload_ = false;
                 append(tr("Could not prepare this download. Check the file, destination and available space."));
             }
@@ -362,6 +364,7 @@ bool LiveAccount::downloadItem(const QVariantMap& row,bool openAfter,const QStri
     auto name=saveName.isEmpty()?original:saveName;
     const auto bytes=row.value(QStringLiteral("bytes")).toULongLong();
     if(!safeName(original)||!safeName(name)||bytes>mf::download::maxSavedBytes)return false;
+    if (!folder.isEmpty() && !approvedDeviceDirectory(folder)) return false;
     QByteArray command;
     const bool large=bytes>mf::download::maxBytes;
     if(large||resume){
@@ -522,7 +525,7 @@ QString LiveAccount::downloadCheckpoint(const QString& directory,const QString& 
 void LiveAccount::discardDownloadProgress(const QString& id,const QString& folder,const QString& name)
 {
     if(!active()||busy()||!displayed(id))return;
-    const auto directory=folder.isEmpty()?QStandardPaths::writableLocation(QStandardPaths::DownloadLocation):folder;
+    const auto directory=folder.isEmpty()?downloadDestination():folder;
     for(const auto& item:browserEntries_){
         const auto row=item.toMap();
         if(row.value("id").toString()!=id)continue;
@@ -653,7 +656,7 @@ void LiveAccount::uploadFrom(const QString& directory,const QString& filename,co
     const auto folder=canWriteShared()?viewTerm_:id_;
     const auto source=QDir(directory).filePath(filename);
     const auto size=QFileInfo(source).size();
-    const bool resumable=size>0&&prefs_.resumeQueuedUploads()&&offlineReady()&&readableSharedPath(source)==source;
+    const bool resumable=size>0&&prefs_.resumeQueuedUploads()&&offlineReady()&&readableDeviceFile(source)==source;
     if(resumable||size>qint64(mf::download::maxBytes)){
         const auto stamp=resumable?largeUploadStamp(source,quint64(size)):QString();
         auto command=resumable&&stamp.isEmpty()?QByteArray():
@@ -829,6 +832,8 @@ void LiveAccount::stop(const QString& reason,bool revoked,bool retained){
     albums_.clear();albumOffset_=albumTotal_=0;incomingAccess_.clear();
     folderAccessId_.clear();folderAccess_.clear();folderAccessReady_=false;
     if (!sharedPaths_.isEmpty()) sharedUploadMessage_ = reason;
+    deviceUploadPaths_.clear();
+    deviceUploadDestination_.clear();
     sharedUpload_ = false;
     sharedDestination_.clear();
     queuedUploadFolder_.clear();

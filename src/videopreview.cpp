@@ -158,6 +158,10 @@ void VideoPreview::readWorker()
             if (!startedPlayback_) qInfo("DRIVEFISH_MEDIA first-frame %dx%d", frameWidth_, frameHeight_);
             startedPlayback_ = true;
             startupTimer_.stop();
+            if (loading_) {
+                loading_ = false;
+                emit playbackChanged();
+            }
             frameBytes_ = 0;
             update();
             continue;

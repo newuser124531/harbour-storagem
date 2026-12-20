@@ -17,9 +17,9 @@ class EditorialTests(unittest.TestCase):
         js=(ROOT/'qml/layout.js').read_text().replace('.pragma library','',1)
         js+=r'''
 const assert=require('node:assert/strict');
-assert.deepEqual(appearanceScales(0, 0, 0), {density:0.72, text:0.82, icons:0.72});
-assert.deepEqual(appearanceScales(1, 1, 2), {density:1, text:1, icons:1.45});
-assert.deepEqual(appearanceScales(2, 2, 2), {density:1.35, text:1.35, icons:1.45});
+assert.deepEqual(appearanceScales(0, 0, 0), {density:0.72, text:0.82, icons:1});
+assert.deepEqual(appearanceScales(1, 1, 1), {density:1, text:1, icons:1.45});
+assert.deepEqual(appearanceScales(2, 2, 2), {density:1.35, text:1.26, icons:1.85});
 let top={x:20,y:0,width:70,height:35}, bottom={x:20,y:780,width:70,height:20};
 assert.deepEqual(safeInsets(true,false,800,top,bottom),{top:35,bottom:20});
 assert.deepEqual(safeInsets(true,true,800,top,bottom),{top:20,bottom:35});
@@ -104,62 +104,47 @@ assert.deepEqual(batchIds, []);
 '''
         subprocess.run(['node','-e',js],check=True,timeout=10)
     @unittest.skipUnless(shutil.which('node'),'JavaScript runtime required')
-    def test_workspace_tabs_restore_browsing_branches(self):
+    def test_offline_shortcut_uses_current_page_stack(self):
         shell=(ROOT/'qml/harbour-drivefish-for-mega.qml').read_text()
-        navigation=shell[shell.index('    function showTransfers()'):shell.index('    Connections {')]
+        navigation=shell[shell.index('    function offlineRoot()'):shell.index('    Component.onCompleted:')]
         js=r'''
 const assert = require('node:assert/strict');
-const Qt = {resolvedUrl: path => path, qsTr: text => text};
-const qsTr = Qt.qsTr;
+const Qt = {resolvedUrl: path => path};
 const PageStackAction = {Immediate: 0};
-const makePage = (url, properties = {}) => ({...properties, workspaceRoute: () => ({page: url, properties})});
-const root = {objectName: 'liveAccountPage', workspaceTabRoot: 'drive'};
-let stack = [root, makePage('folder', {folder: 'saved-folder'})];
+const offline = 'pages/OfflinePage.qml', transfers = 'pages/TransfersPage.qml';
+function makePage(url, properties = {}) {
+    return {url, ...properties, objectName: url === offline && !properties.copyId ? 'offlineRoot' : ''};
+}
+const root = makePage('drive'), folder = makePage('folder');
+let stack = [root, folder];
 const pageStack = {
     busy: false,
     get currentPage() { return stack[stack.length - 1]; },
     find: fn => stack.slice().reverse().find(fn),
-    previousPage: page => stack[stack.indexOf(page) - 1],
     pop: page => { stack.length = stack.indexOf(page) + 1; },
-    push: pages => { stack.push(...pages.map(route => makePage(route.page, route.properties))); },
-    replaceAbove: (page, pages) => { pageStack.pop(page); pageStack.push(pages); },
-    replace: url => { stack.pop(); stack.push(makePage(url)); }
+    push: (pages, properties) => {
+        if (typeof pages === 'string') stack.push(makePage(pages, properties));
+        else stack.push(...pages.map(route => makePage(route.page, route.properties)));
+    }
 };
 const liveAccount = {active: true};
-const uiPrefs = {photosTab: false};
-const workspaceHistory = {};
-Object.defineProperty(globalThis, 'currentWorkspaceTab', {
-    get: () => stack.slice().reverse().find(page => page.workspaceTabRoot).workspaceTabRoot
-});
 ''' + navigation + r'''
-switchWorkspaceTab('photos');
-assert.equal(pageStack.currentPage.folder, 'saved-folder');
-switchWorkspaceTab('offline');
-assert.equal(currentWorkspaceTab, 'offline');
-stack.push(makePage('queue', {history: true}));
-switchWorkspaceTab('drive');
-assert.equal(pageStack.currentPage.folder, 'saved-folder');
-switchWorkspaceTab('offline');
-assert.equal(pageStack.currentPage.history, true);
-uiPrefs.photosTab = true;
-switchWorkspaceTab('photos');
-assert.equal(currentWorkspaceTab, 'photos');
-assert.equal(pageStack.currentPage.section, 'media');
-switchWorkspaceTab('drive');
-showTransfers();
-assert.equal(currentWorkspaceTab, 'offline');
-assert.equal(pageStack.currentPage.workspaceRoute().page, 'pages/TransfersPage.qml');
-assert.equal(pageStack.previousPage(pageStack.currentPage).workspaceTabRoot, 'offline');
-switchWorkspaceTab('drive');
 showOffline('saved-file');
-assert.equal(currentWorkspaceTab, 'offline');
 assert.equal(pageStack.currentPage.copyId, 'saved-file');
-assert.equal(pageStack.previousPage(pageStack.currentPage).workspaceTabRoot, 'offline');
+assert.equal(stack[2].objectName, 'offlineRoot');
+showTransfers();
+assert.equal(pageStack.currentPage.url, transfers);
+assert.equal(stack.length, 4);
 showOffline();
-assert.equal(pageStack.currentPage.workspaceTabRoot, 'offline');
+assert.equal(pageStack.currentPage.objectName, 'offlineRoot');
+assert.equal(stack[1], folder);
+pageStack.pop(folder);
+showTransfers();
+assert.equal(stack[2].objectName, 'offlineRoot');
+assert.equal(pageStack.currentPage.url, transfers);
 liveAccount.active = false;
-switchWorkspaceTab('drive');
-assert.equal(currentWorkspaceTab, 'offline');
+showOffline();
+assert.equal(pageStack.currentPage.url, transfers);
 '''
         subprocess.run(['node','-e',js],check=True,timeout=10)
 
@@ -191,11 +176,10 @@ assert.equal(currentWorkspaceTab, 'offline');
         self.assertLess(worker.index('Operation::Suspend'),worker.index('io.reply(reply)'))
         self.assertIn('remembered_.invalidate()', (ROOT/'src/lifecycle.inc').read_text())
         offline=(ROOT/'qml/pages/OfflinePage.qml').read_text()
-        dock=(ROOT/'qml/components/WorkspaceDock.qml').read_text()
-        self.assertIn('uiPrefs.photosTab',dock)
+        self.assertIn('onClicked: app.showOffline()',workspace)
+        self.assertNotIn('WorkspaceDock',shell)
         for destination in ('TransfersPage.qml','SyncsPage.qml'):
             self.assertIn('pageStack.push(Qt.resolvedUrl("'+destination+'"))',offline)
-        self.assertIn('pageStack.replaceAbove(rootPage, destination',shell)
         self.assertIn('property string section: "drive"',workspace)
         self.assertIn('if(initial)root();',gui)
         self.assertIn('topMargin: app.topSafeInset',workspace)

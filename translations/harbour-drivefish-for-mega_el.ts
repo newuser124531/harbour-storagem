@@ -737,10 +737,6 @@
             <translation>Σφαιρίδια</translation>
         </message>
         <message>
-            <source>Search options</source>
-            <translation>Επιλογές αναζήτησης</translation>
-        </message>
-        <message>
             <source>Photos</source>
             <translation>Φωτογραφίες</translation>
         </message>
@@ -843,6 +839,14 @@
         <message>
             <source>File Requests</source>
             <translation>Ζητήσεις αρχείου</translation>
+        </message>
+        <message>
+            <source>Offline</source>
+            <translation>Απαλλαγή</translation>
+        </message>
+        <message>
+            <source>Filters</source>
+            <translation>Filters</translation>
         </message>
     </context>
     <context>
@@ -980,40 +984,16 @@
     <context>
         <name>DeviceFolderPage</name>
         <message>
-            <source>Phone folder</source>
-            <translation>Φωτολόγιο τηλεφώνου</translation>
-        </message>
-        <message>
-            <source>Location</source>
-            <translation>Τοποθεσία</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Κατεβάσεις</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>Δοκίμαση</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>Εικόνες</translation>
-        </message>
-        <message>
-            <source>Videos</source>
-            <translation>Βίντεο</translation>
-        </message>
-        <message>
-            <source>Music</source>
-            <translation>Μουσική</translation>
-        </message>
-        <message>
             <source>Use this folder</source>
             <translation>Χρησιμοποιήστε αυτό το φάκελο</translation>
         </message>
         <message>
             <source>Up one folder</source>
             <translation>Επάνω σε ένα φάκελο</translation>
+        </message>
+        <message>
+            <source>Choose folder</source>
+            <translation>Choose folder</translation>
         </message>
     </context>
     <context>
@@ -2886,10 +2866,6 @@
             <translation>Τελειώστε ή απορρίψτε την αναμενόμενη φόρτωση πριν προστεθεί περισσότερα αρχεία.</translation>
         </message>
         <message>
-            <source>Choose readable files with distinct names.</source>
-            <translation>Επιλέξτε αναγνωρίσιμα αρχεία με διαφορετικά ονόματα.</translation>
-        </message>
-        <message>
             <source>Sailfish Share opened DriveFish without delivering a file. Try sharing from Documents or Downloads.</source>
             <translation>Το SailfishShare άνοιξε το MegFish χωρίς να παραδώσει αρχείο.</translation>
         </message>
@@ -3564,10 +3540,6 @@
             <translation>Η παρακολούθηση δεν είναι διαθέσιμη.</translation>
         </message>
         <message>
-            <source>Could not prepare the large queued download in Downloads.</source>
-            <translation>Δεν μπορούσα να προετοιμάσω την μεγάλη σειρά λήψης σε λήψεις.</translation>
-        </message>
-        <message>
             <source>Could not prepare the queued download.</source>
             <translation>Δεν μπορούσα να προετοιμάσω την παραδομή λήψης.</translation>
         </message>
@@ -3610,10 +3582,6 @@
             <translation>Απαράβλητα αποτελέσματα μεταφοράς σε ουρά.</translation>
         </message>
         <message>
-            <source>Saved in Downloads</source>
-            <translation>Αποθηκευμένα σε λήψεις</translation>
-        </message>
-        <message>
             <source>The transfer stopped or could not be saved.</source>
             <translation>Η μεταφορά σταμάτησε ή δεν μπορούσε να σωθεί.</translation>
         </message>
@@ -3640,10 +3608,6 @@
         <message>
             <source>Protected transfer queue unavailable.</source>
             <translation>Προστατευμένη ουρά μεταφοράς απουσία.</translation>
-        </message>
-        <message>
-            <source>Could not save the file in Downloads.</source>
-            <translation>Δεν μπόρεσα να αποθηκεύσω το αρχείο σε λήψεις.</translation>
         </message>
         <message>
             <source>Could not clear private transfer staging.</source>
@@ -3842,12 +3806,44 @@
             <translation>Δεν ήταν δυνατή η μετακίνηση της θυρίδας εκτός σύνδεσης.</translation>
         </message>
         <message>
-            <source>Reinsert the SD card to open the offline vault.</source>
-            <translation>Τοποθετήστε ξανά την κάρτα SD για να ανοίξετε τη θυρίδα εκτός σύνδεσης.</translation>
-        </message>
-        <message>
             <source>Open DriveFish</source>
             <translation>Ανοίξτε Μεγαψαρά</translation>
+        </message>
+        <message>
+            <source>Choose readable files or folders with distinct names.</source>
+            <translation>Choose readable files or folders with distinct names.</translation>
+        </message>
+        <message>
+            <source>Upload selection complete.</source>
+            <translation>Upload selection complete.</translation>
+        </message>
+        <message>
+            <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
+            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
+        </message>
+        <message>
+            <source>The default download folder is unavailable.</source>
+            <translation>The default download folder is unavailable.</translation>
+        </message>
+        <message>
+            <source>The queued download folder is unavailable.</source>
+            <translation>The queued download folder is unavailable.</translation>
+        </message>
+        <message>
+            <source>Could not prepare the queued download in its destination folder.</source>
+            <translation>Could not prepare the queued download in its destination folder.</translation>
+        </message>
+        <message>
+            <source>Saved in the destination folder</source>
+            <translation>Saved in the destination folder</translation>
+        </message>
+        <message>
+            <source>Could not save the file in the destination folder.</source>
+            <translation>Could not save the file in the destination folder.</translation>
+        </message>
+        <message>
+            <source>Reconnect the memory card or restore the offline storage folder.</source>
+            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
         </message>
     </context>
     <context>
@@ -4006,6 +4002,10 @@
             <source>Open in Sailfish</source>
             <translation>Ανοίγουμε σε πλέγμα</translation>
         </message>
+        <message>
+            <source>This video could not be played here. Try opening it in Sailfish.</source>
+            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
+        </message>
     </context>
     <context>
         <name>NewFileRequestDialog</name>
@@ -4142,6 +4142,14 @@
             <source>Not enough free space.</source>
             <translation>Δεν υπάρχει αρκετός ελεύθερος χώρος.</translation>
         </message>
+        <message>
+            <source>Choose a storage folder</source>
+            <translation>Choose a storage folder</translation>
+        </message>
+        <message>
+            <source>Internal storage</source>
+            <translation>Internal storage</translation>
+        </message>
     </context>
     <context>
         <name>OfflinePage</name>
@@ -4261,6 +4269,34 @@
             <source>Available offline</source>
             <translation>Διαθέσιμο εκτός σύνδεσης</translation>
         </message>
+        <message>
+            <source>All files</source>
+            <translation>All files</translation>
+        </message>
+        <message>
+            <source>Photos</source>
+            <translation>Φωτογραφίες</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Βίντεο</translation>
+        </message>
+        <message>
+            <source>Audio</source>
+            <translation>Ακοή</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Δοκίμαση</translation>
+        </message>
+        <message>
+            <source>Archives</source>
+            <translation>Αρχεία</translation>
+        </message>
+        <message>
+            <source>File type</source>
+            <translation>Τύπος αρχείου</translation>
+        </message>
     </context>
     <context>
         <name>OfflinePreviewPage</name>
@@ -4378,24 +4414,24 @@
             <translation>Ανοίξτε το ΠΔΠ</translation>
         </message>
         <message>
-            <source>Previous page</source>
-            <translation>Επόμενη σελίδα</translation>
-        </message>
-        <message>
             <source>%1 of %2</source>
             <translation>%1 από τα %2</translation>
         </message>
         <message>
-            <source>Next page</source>
-            <translation>Επόμενη σελίδα</translation>
+            <source>Previous</source>
+            <translation>Προηγούμενο</translation>
         </message>
         <message>
-            <source>Zoom in</source>
-            <translation>Μεταχύνετε</translation>
+            <source>Next</source>
+            <translation>Επόμενο</translation>
         </message>
         <message>
-            <source>Fit width</source>
-            <translation>Φωτογραφία</translation>
+            <source>Continuous</source>
+            <translation>Continuous</translation>
+        </message>
+        <message>
+            <source>Single page</source>
+            <translation>Single page</translation>
         </message>
     </context>
     <context>
@@ -4867,8 +4903,8 @@
             <translation>Κατεβάσεις</translation>
         </message>
         <message>
-            <source>Use Downloads</source>
-            <translation>Χρησιμοποιήστε τις λήψεις</translation>
+            <source>Use default folder</source>
+            <translation>Χρησιμοποιήστε προεπιλεγμένο φάκελο</translation>
         </message>
     </context>
     <context>
@@ -5257,10 +5293,6 @@
             <translation>Αντίγραφο της αναφοράς διάγνωσης</translation>
         </message>
         <message>
-            <source>Show Photos tab</source>
-            <translation>Εμφάνιση καρτέλας φωτογραφιών</translation>
-        </message>
-        <message>
             <source>MEGA account</source>
             <translation>Λογαριασμός MEGA</translation>
         </message>
@@ -5269,24 +5301,20 @@
             <translation>Μεταφορές</translation>
         </message>
         <message>
-            <source>Navigation</source>
-            <translation>Πλοήγηση</translation>
-        </message>
-        <message>
-            <source>Photos is in the bottom bar</source>
-            <translation>Οι Φωτογραφίες είναι στην κάτω γραμμή</translation>
-        </message>
-        <message>
-            <source>Photos is a shortcut in Drive</source>
-            <translation>Οι Φωτογραφίες είναι συντόμευση στον Δίσκο</translation>
-        </message>
-        <message>
             <source>Account</source>
             <translation>Λογαριασμός</translation>
         </message>
         <message>
             <source>Cloud storage</source>
             <translation>Αποθήκευση στο cloud</translation>
+        </message>
+        <message>
+            <source>Storage</source>
+            <translation>Αποθήκευση</translation>
+        </message>
+        <message>
+            <source>Download and sync folders</source>
+            <translation>Download and sync folders</translation>
         </message>
     </context>
     <context>
@@ -5432,10 +5460,6 @@ Close and reopen the app.</source>
             <translation>Συγχρονισμός μόνο για λήψη</translation>
         </message>
         <message>
-            <source>Choose an existing phone folder</source>
-            <translation>Επιλέξτε έναν υπάρχοντα φακέλιο τηλεφώνου</translation>
-        </message>
-        <message>
             <source>Camera roll</source>
             <translation>Ρολ κάμερας</translation>
         </message>
@@ -5462,6 +5486,10 @@ Close and reopen the app.</source>
         <message>
             <source>Sync changes in both directions. The local folder is readable by other apps. Use Offline files for an encrypted local copy.</source>
             <translation>Συγχρονίστε τις αλλαγές και στις δύο κατευθύνσεις. Το τοπικό φάκελο είναι αναγνώσιμο από άλλες εφαρμογές. Χρησιμοποιήστε εκτός σύνδεσης αρχεία για ένα κρυπτογραφημένο τοπικό αντίγραφο.</translation>
+        </message>
+        <message>
+            <source>Choose device or memory card folder</source>
+            <translation>Choose device or memory card folder</translation>
         </message>
     </context>
     <context>
@@ -5939,13 +5967,33 @@ Close and reopen the app.</source>
             <source>Resume folder copy</source>
             <translation>Συνέχιση αντιγραφής φακέλου</translation>
         </message>
+        <message>
+            <source>Transfer type</source>
+            <translation>Transfer type</translation>
+        </message>
+        <message>
+            <source>All transfers</source>
+            <translation>All transfers</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Κατεβάσεις</translation>
+        </message>
+        <message>
+            <source>Uploads</source>
+            <translation>Uploads</translation>
+        </message>
+        <message>
+            <source>Filter by filename</source>
+            <translation>Filter by filename</translation>
+        </message>
+        <message>
+            <source>No matching transfers.</source>
+            <translation>No matching transfers.</translation>
+        </message>
     </context>
     <context>
         <name>UploadDialog</name>
-        <message>
-            <source>Upload a folder</source>
-            <translation>Κατέβασε ένα φάκελο</translation>
-        </message>
         <message>
             <source>Import MEGA link</source>
             <translation>Εισαγωγή MEGA σύνδεσμος</translation>
@@ -5975,34 +6023,6 @@ Close and reopen the app.</source>
             <translation>Ο προορισμός</translation>
         </message>
         <message>
-            <source>Location</source>
-            <translation>Τοποθεσία</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Κατεβάσεις</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>Δοκίμαση</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>Εικόνες</translation>
-        </message>
-        <message>
-            <source>Videos</source>
-            <translation>Βίντεο</translation>
-        </message>
-        <message>
-            <source>Music</source>
-            <translation>Μουσική</translation>
-        </message>
-        <message>
-            <source>Removable storage</source>
-            <translation>Αποθηκεύσιμη από τοποθεσία</translation>
-        </message>
-        <message>
             <source>Choose a file in Sailfish</source>
             <translation>Επιλέξτε ένα αρχείο στο Sailfish</translation>
         </message>
@@ -6019,16 +6039,36 @@ Close and reopen the app.</source>
             <translation>Δεν υπάρχουν κατάλληλα αρχεία εδώ.</translation>
         </message>
         <message>
-            <source>Select up to eight files with distinct names, up to 8 GiB each.</source>
-            <translation>Επιλέξτε μέχρι 8 αρχεία με διαφορετικά ονόματα, έως 8 GiB καθένα.</translation>
-        </message>
-        <message>
             <source>Clear %1 selected</source>
             <translation>Διαγραφή %1 επιλεγμένη</translation>
         </message>
         <message>
             <source>Selected</source>
             <translation>Επιλεγμένα</translation>
+        </message>
+        <message>
+            <source>Deselect this folder</source>
+            <translation>Deselect this folder</translation>
+        </message>
+        <message>
+            <source>Select this folder</source>
+            <translation>Select this folder</translation>
+        </message>
+        <message>
+            <source>Select a file up to 8 GiB.</source>
+            <translation>Select a file up to 8 GiB.</translation>
+        </message>
+        <message>
+            <source>Select up to eight files or folders. Open a folder to browse it, or tap its selection icon.</source>
+            <translation>Select up to eight files or folders. Open a folder to browse it, or tap its selection icon.</translation>
+        </message>
+        <message>
+            <source>Deselect folder</source>
+            <translation>Deselect folder</translation>
+        </message>
+        <message>
+            <source>Select folder</source>
+            <translation>Select folder</translation>
         </message>
     </context>
     <context>
@@ -6255,34 +6295,16 @@ Close and reopen the app.</source>
             <translation>Επιλογή εξόδου</translation>
         </message>
         <message>
-            <source>Clear selection</source>
-            <translation>Διαφάνεια επιλογής</translation>
-        </message>
-        <message>
             <source>Actions</source>
             <translation>Δράσεις</translation>
         </message>
-    </context>
-    <context>
-        <name>WorkspaceDock</name>
         <message>
-            <source>Drive</source>
-            <translation>Οδήγηση</translation>
+            <source>All</source>
+            <translation>Όλοι</translation>
         </message>
         <message>
-            <source>Photos</source>
-            <translation>Φωτογραφίες</translation>
-        </message>
-        <message>
-            <source>Offline</source>
-            <translation>Απαλλαγή</translation>
-        </message>
-    </context>
-    <context>
-        <name>harbour-drivefish-for-mega</name>
-        <message>
-            <source>Photos</source>
-            <translation>Φωτογραφίες</translation>
+            <source>Clear</source>
+            <translation>Clear</translation>
         </message>
     </context>
     <context>
@@ -6290,6 +6312,103 @@ Close and reopen the app.</source>
         <message>
             <source>Back</source>
             <translation>Πίσω</translation>
+        </message>
+    </context>
+    <context>
+        <name>DeviceLocations</name>
+        <message>
+            <source>Location</source>
+            <translation>Τοποθεσία</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Κατεβάσεις</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Δοκίμαση</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Εικόνες</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Βίντεο</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Μουσική</translation>
+        </message>
+        <message>
+            <source>Memory card</source>
+            <translation>Memory card</translation>
+        </message>
+        <message>
+            <source>Internal storage</source>
+            <translation>Internal storage</translation>
+        </message>
+        <message>
+            <source>Public</source>
+            <translation>Public</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewZoom</name>
+        <message>
+            <source>Zoom out</source>
+            <translation>Zoom out</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Reset zoom</source>
+            <translation>Reset zoom</translation>
+        </message>
+        <message>
+            <source>Zoom in</source>
+            <translation>Μεταχύνετε</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageSettingsPage</name>
+        <message>
+            <source>Storage</source>
+            <translation>Αποθήκευση</translation>
+        </message>
+        <message>
+            <source>Default download folder</source>
+            <translation>Default download folder</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Κατεβάσεις</translation>
+        </message>
+        <message>
+            <source>Default sync folder</source>
+            <translation>Default sync folder</translation>
+        </message>
+        <message>
+            <source>Documents/DriveFishForMega</source>
+            <translation>Documents/DriveFishForMega</translation>
+        </message>
+        <message>
+            <source>DriveFish creates a subfolder here for each new sync pair unless you choose a folder when setting it up.</source>
+            <translation>DriveFish creates a subfolder here for each new sync pair unless you choose a folder when setting it up.</translation>
+        </message>
+        <message>
+            <source>Reset default folders</source>
+            <translation>Reset default folders</translation>
+        </message>
+        <message>
+            <source>Offline storage</source>
+            <translation>Αποθήκευση εκτός σύνδεσης</translation>
+        </message>
+        <message>
+            <source>Unlock offline storage</source>
+            <translation>Ανοίξτε την αποθήκευση εκτός σύνδεσης</translation>
         </message>
     </context>
 </TS>

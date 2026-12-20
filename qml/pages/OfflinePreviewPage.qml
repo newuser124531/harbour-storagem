@@ -159,53 +159,78 @@ Page {
             }
         }
     }
-    SilicaFlickable {
+    Item {
         anchors { fill: parent; topMargin: app.topSafeInset; bottomMargin: app.bottomSafeInset }
         visible: !page.photo
-        clip: true
-        contentHeight: content.height + Theme.paddingLarge
-        Column {
-            id: content
-            width: parent.width
-            spacing: Theme.paddingMedium
-            PageHeader { title: qsTr("Text preview") }
-            Label {
-                x: Theme.horizontalPageMargin
-                width: parent.width - 2*x
-                text: page.fileName
-                textFormat: Text.PlainText
-                wrapMode: Text.Wrap
-                maximumLineCount: 3
-                elide: Text.ElideRight
-                font.pixelSize: app.fileTitleSize
-            }
-            Label {
-                x: Theme.horizontalPageMargin
-                width: parent.width - 2*x
-                text: qsTr("Invalid JSON")
-                visible: page.invalidJson
-                color: palette.errorColor
-                wrapMode: Text.Wrap
-            }
-            TextEdit {
-                x: Theme.horizontalPageMargin
-                width: parent.width - 2*x
-                height: Math.ceil(contentHeight)
-                readOnly: true
-                text: page.sourceLanguage === "" ? page.fileText : SourcePreview.highlight(page.fileText,
-                    page.sourceLanguage, {
-                        keyword: app.dark ? "#8bc5ec" : "#155890",
-                        string: app.dark ? "#b9db9e" : "#35612e",
-                        number: app.dark ? "#f1ca8b" : "#8e4e16",
-                        comment: "#" + app.muted.toString().slice(-6)
-                    })
-                textFormat: page.sourceLanguage === "" ? TextEdit.PlainText : TextEdit.RichText
-                color: app.ink
-                font.family: page.sourceLanguage === "" ? Theme.fontFamily : "monospace"
-                font.pixelSize: app.fileTitleSize
-                wrapMode: TextEdit.Wrap
+        property real textZoom: 1
+
+        function resizeText(value) {
+            var limit = Math.max(0, textView.contentHeight - textView.height)
+            var position = limit ? textView.contentY / limit : 0
+            textZoom = Math.max(0.75, Math.min(3, value))
+            textView.contentY = position * Math.max(0, textView.contentHeight - textView.height)
+        }
+
+        PreviewZoom {
+            id: zoomTools
+            anchors { left: parent.left; right: parent.right; bottom: parent.bottom; margins: Theme.horizontalPageMargin }
+            zoom: parent.textZoom
+            onRequested: parent.resizeText(value)
+        }
+        PinchArea {
+            anchors { left: parent.left; right: parent.right; top: parent.top; bottom: zoomTools.top }
+            property real startZoom
+            onPinchStarted: startZoom = parent.textZoom
+            onPinchUpdated: parent.resizeText(startZoom * pinch.scale)
+            SilicaFlickable {
+                id: textView
+                anchors.fill: parent
+                clip: true
+                contentHeight: content.height + Theme.paddingLarge
+                Column {
+                    id: content
+                    width: parent.width
+                    spacing: Theme.paddingMedium
+                    PageHeader { title: qsTr("Text preview") }
+                    Label {
+                        x: Theme.horizontalPageMargin
+                        width: parent.width - 2*x
+                        text: page.fileName
+                        textFormat: Text.PlainText
+                        wrapMode: Text.Wrap
+                        maximumLineCount: 3
+                        elide: Text.ElideRight
+                        font.pixelSize: app.fileTitleSize
+                    }
+                    Label {
+                        x: Theme.horizontalPageMargin
+                        width: parent.width - 2*x
+                        text: qsTr("Invalid JSON")
+                        visible: page.invalidJson
+                        color: palette.errorColor
+                        wrapMode: Text.Wrap
+                    }
+                    TextEdit {
+                        x: Theme.horizontalPageMargin
+                        width: parent.width - 2*x
+                        height: Math.ceil(contentHeight)
+                        readOnly: true
+                        text: page.sourceLanguage === "" ? page.fileText : SourcePreview.highlight(page.fileText,
+                            page.sourceLanguage, {
+                                keyword: app.dark ? "#8bc5ec" : "#155890",
+                                string: app.dark ? "#b9db9e" : "#35612e",
+                                number: app.dark ? "#f1ca8b" : "#8e4e16",
+                                comment: "#" + app.muted.toString().slice(-6)
+                            })
+                        textFormat: page.sourceLanguage === "" ? TextEdit.PlainText : TextEdit.RichText
+                        color: app.ink
+                        font.family: page.sourceLanguage === "" ? Theme.fontFamily : "monospace"
+                        font.pixelSize: Math.round(app.fileTitleSize * zoomTools.zoom)
+                        wrapMode: TextEdit.Wrap
+                    }
+                }
+                VerticalScrollDecorator {}
             }
         }
-        VerticalScrollDecorator {}
     }
 }

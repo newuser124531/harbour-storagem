@@ -91,9 +91,22 @@ void LiveAccount::finishUploadProgress(bool success)
     uploadProgressId_.clear();
 }
 
+namespace {
+QString queuedDownloadDirectory(const QJsonObject& job)
+{
+    return job.contains("destination")?job.value("destination").toString():
+        QStandardPaths::writableLocation(QStandardPaths::DownloadLocation);
+}
+}
+
 void LiveAccount::queueDownloads(const QStringList& ids)
 {
     if (!canMutate() || ids.isEmpty() || !offlineReady() || queueRunning_) return;
+    const auto destination=downloadDestination();
+    if (!approvedDeviceDirectory(destination)) {
+        append(tr("The default download folder is unavailable."));
+        return;
+    }
     auto jobs = offline_.transferQueue();
     for (const auto& value : selectedBrowserEntries(ids)) {
         const auto row = value.toMap();
@@ -109,7 +122,7 @@ void LiveAccount::queueDownloads(const QStringList& ids)
             return;
         }
         jobs.append(QJsonObject{{"kind", "download"}, {"folder", id_}, {"folderName", title_}, {"id", id},
-            {"name", name}, {"bytes", row.value("bytes").toString()}});
+            {"name", name}, {"bytes", row.value("bytes").toString()}, {"destination",destination}});
     }
     const int added = jobs.size() - offline_.transferQueue().size();
     if (!added) {
@@ -136,7 +149,7 @@ bool LiveAccount::queueDeviceUploads(const QStringList& paths,const QString& fol
         return false;
     }
     for (const auto& input : paths) {
-        const auto path = readableSharedPath(input);
+        const auto path = readableDeviceFile(input);
         const QFileInfo file(path);
         if (path.isEmpty() || path.size() > 4096) {
             append(tr("Choose readable files of up to 8 GiB."));
@@ -194,7 +207,7 @@ void LiveAccount::discardQueuedDownloadProgress(int index)
     if(index<0||index>=jobs.size())return;
     const auto row=jobs.at(index).toObject();
     if(row.value("kind")!="download")return;
-    const auto directory=QStandardPaths::writableLocation(QStandardPaths::DownloadLocation);
+    const auto directory=queuedDownloadDirectory(row);
     discardCheckpoint(downloadCheckpoint(directory,row.value("id").toString(),row.value("name").toString(),
                                          row.value("bytes").toString().toULongLong()));
 }
@@ -364,7 +377,7 @@ void LiveAccount::advanceTransferQueue()
             const auto downloads = QStandardPaths::writableLocation(QStandardPaths::DownloadLocation);
             if (!downloads.isEmpty()) path = QDir(downloads).filePath(name);
         }
-        if (path.isEmpty() || path.size() > 4096 || readableSharedPath(path) != path || QFileInfo(path).fileName() != name) {
+        if (path.isEmpty() || path.size() > 4096 || readableDeviceFile(path) != path || QFileInfo(path).fileName() != name) {
             endTransferQueue(false);
             append(tr("The queued source is unavailable. Remove this item and add the file again."));
             return;
@@ -448,14 +461,19 @@ void LiveAccount::advanceTransferQueue()
             append(tr("The queued download is unavailable."));
             return;
         }
+        const auto directory=queuedDownloadDirectory(job);
+        if (!approvedDeviceDirectory(directory)) {
+            endTransferQueue(false);
+            append(tr("The queued download folder is unavailable."));
+            return;
+        }
         const bool resume=bytes&&prefs_.resumeQueuedDownloads();
         if(large||resume){
-            const auto directory=QStandardPaths::writableLocation(QStandardPaths::DownloadLocation);
             const bool prepared=resume?prepareResumableDownload(directory,QString::fromLatin1(id),name,bytes):
                 prepareLargeDownload(directory,bytes);
             if(!prepared){
                 endTransferQueue(false);
-                append(tr("Could not prepare the large queued download in Downloads."));
+                append(tr("Could not prepare the queued download in its destination folder."));
                 return;
             }
             const auto stage=resume?resumedDownloadStage_:savedDownloadStage_->path();
@@ -487,7 +505,8 @@ bool LiveAccount::startTransferBatch(const QJsonArray& jobs)
     if(!upload&&kind!="download")return false;
     const bool keepProgress=upload?prefs_.resumeQueuedUploads():prefs_.resumeQueuedDownloads();
     const bool resume=keepProgress&&jobs.at(0).toObject().value("bytes").toString().toULongLong()>0;
-    const auto directory=QStandardPaths::writableLocation(QStandardPaths::DownloadLocation);
+    const auto directory=upload?QStandardPaths::writableLocation(QStandardPaths::DownloadLocation):
+        queuedDownloadDirectory(jobs.at(0).toObject());
     if(!approvedDeviceDirectory(directory))return false;
     QByteArray frame(resume?"BATCH-RESUME-":"BATCH-");
     frame+=upload?"PUT":"GET";
@@ -504,13 +523,14 @@ bool LiveAccount::startTransferBatch(const QJsonArray& jobs)
         bool valid=false;
         const auto bytes=row.value("bytes").toString().toULongLong(&valid);
         const auto key=upload?QString::fromLatin1(folder)+QLatin1Char(':')+name:name;
-        if(row.value("kind")!=kind||!valid||bytes>mf::download::maxSavedBytes-total||
+        if(row.value("kind")!=kind||(!upload&&queuedDownloadDirectory(row)!=directory)||
+           !valid||bytes>mf::download::maxSavedBytes-total||
            row.contains("checkStamp")||(keepProgress&&(bytes>0)!=resume)||
            !safeName(name)||seenNames.contains(key)||!mf::drive::id(folder.toStdString()))break;
         QByteArray stamp,source;
         if(upload){
             const auto path=row.contains("path")?row.value("path").toString():QDir(directory).filePath(name);
-            if(readableSharedPath(path)!=path||QFileInfo(path).fileName()!=name)break;
+            if(readableDeviceFile(path)!=path||QFileInfo(path).fileName()!=name)break;
             QString checkedStamp;
             if(bytes>mf::download::maxBytes){
                 checkedStamp=largeUploadStamp(path,bytes);
@@ -639,7 +659,6 @@ bool LiveAccount::handleTransferBatchReply(bool exited)
     wipe(output_);
     keepUploadProgress();
     clearProgress();
-    const auto directory=QStandardPaths::writableLocation(QStandardPaths::DownloadLocation);
     const bool wait=!queuePause_&&!cancelRequested_&&!transferNetworkReady();
     const bool skip=prefs_.skipFailedTransfers()&&!queuePause_&&!wait;
     bool failedAny=false;
@@ -651,11 +670,11 @@ bool LiveAccount::handleTransferBatchReply(bool exited)
         const auto bytes=job.value("bytes").toString().toULongLong();
         auto saved=mf::download::Save::Error;
         if(results.at(i)=='1')saved=upload?mf::download::Save::Complete:
-            publishLargeDownload(queueBatchPaths_.at(i),directory,name,bytes);
+            publishLargeDownload(queueBatchPaths_.at(i),queuedDownloadDirectory(job),name,bytes);
         const bool ok=saved==mf::download::Save::Complete;
-        const auto result=ok?(upload?tr("Cloud file confirmed"):tr("Saved in Downloads")):
+        const auto result=ok?(upload?tr("Cloud file confirmed"):tr("Saved in the destination folder")):
             results.at(i)=='2'?tr("Queued upload could not be confirmed. Inspect its cloud destination before retrying."):
-            saved==mf::download::Save::Exists?tr("A file with that name already exists in Downloads."):
+            saved==mf::download::Save::Exists?tr("A file with that name already exists in the destination folder."):
             tr("The transfer stopped or could not be saved.");
         if(ok)jobs.removeAt(first);
         else{
@@ -666,7 +685,7 @@ bool LiveAccount::handleTransferBatchReply(bool exited)
             else jobs.replace(first++,job);
         }
         transferName_=name;
-        transferSource_=upload?job.value("path").toString():QString();
+        transferSource_=upload?job.value("path").toString():QDir(queuedDownloadDirectory(job)).filePath(name);
         if(!recordTransfer(!upload,ok,result,&jobs)){
             stop(tr("The transfer queue could not be saved. Check the destination before retrying."));
             return true;
@@ -782,16 +801,17 @@ void LiveAccount::finishQueuedTransfer(bool success, const QString& failure)
         download ? mf::download::payload : mf::upload::payload));
     QString result = failure;
     if (success && download) {
-        const auto directory = QStandardPaths::writableLocation(QStandardPaths::DownloadLocation);
+        const auto directory = queuedDownloadDirectory(job);
         const auto bytes=job.value("bytes").toString().toULongLong();
         const auto saved=!resumedDownloadStage_.isEmpty()?
             publishLargeDownload(resumedDownloadStage_,directory,transferName_,bytes):
             savedDownloadStage_?
             publishLargeDownload(savedDownloadStage_->path(),directory,transferName_,bytes):
-            directory.isEmpty()?mf::download::Save::Error:publishDownload(payload,directory,transferName_,bytes,false);
+            !approvedDeviceDirectory(directory)?mf::download::Save::Error:publishDownload(payload,directory,transferName_,bytes,false);
         success = saved == mf::download::Save::Complete;
-        result = saved == mf::download::Save::Exists ? tr("A file with that name already exists in Downloads.") :
-            tr("Could not save the file in Downloads.");
+        if (success) transferSource_=QDir(directory).filePath(transferName_);
+        result = saved == mf::download::Save::Exists ? tr("A file with that name already exists in the destination folder.") :
+            tr("Could not save the file in the destination folder.");
     }
     if(success&&!resumedDownloadStage_.isEmpty()){
         QFile::remove(QDir(resumedDownloadStage_).filePath(QString::fromLatin1(mf::download::payload)));
@@ -821,7 +841,7 @@ void LiveAccount::finishQueuedTransfer(bool success, const QString& failure)
         return;
     }
     jobs.removeAt(0);
-    if (!recordTransfer(download,true,download ? tr("Saved in Downloads") : tr("Cloud file confirmed"),&jobs)) {
+    if (!recordTransfer(download,true,download ? tr("Saved in the destination folder") : tr("Cloud file confirmed"),&jobs)) {
         endTransferQueue(false);
         append(tr("The file transferred but the queue could not be saved. Check the destination before retrying."));
         return;

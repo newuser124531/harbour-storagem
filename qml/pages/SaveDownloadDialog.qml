@@ -48,11 +48,11 @@ Dialog {
             }
             HubRow {
                 kind: "folder"; title: qsTr("Choose destination")
-                detail: dialog.localFolder || qsTr("Downloads")
+                detail: dialog.localFolder || uiPrefs.downloadFolder || qsTr("Downloads")
                 onClicked: pageStack.push(Qt.resolvedUrl("DeviceFolderPage.qml"), {ownerDialog: dialog})
             }
             HubRow {
-                kind: "back"; title: qsTr("Use Downloads")
+                kind: "back"; title: qsTr("Use default folder")
                 visible: dialog.localFolder !== ""
                 onClicked: dialog.localFolder = ""
             }

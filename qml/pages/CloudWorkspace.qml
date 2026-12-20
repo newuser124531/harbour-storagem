@@ -368,7 +368,7 @@ Item {
         anchors {
             fill: parent
             topMargin: app.topSafeInset
-            bottomMargin: workspace.ownerPage ? workspace.ownerPage.tabBottomInset : app.bottomSafeInset
+            bottomMargin: app.bottomSafeInset
         }
 
         Component {
@@ -498,6 +498,18 @@ Item {
                     }
                 }
                 Item { width: 1; height: app.units(8 * app.density); visible: driveCommands.visible }
+                ActionControl {
+                    x: app.workspaceMargin
+                    width: parent.width - 2*x
+                    visible: workspace.driveHome && !workspace.selecting && !workspace.pickingFolder
+                    text: qsTr("Offline")
+                    kind: "download"
+                    leading: true
+                    iconColor: app.accent
+                    enabled: liveAccount.active && !pageStack.busy
+                    onClicked: app.showOffline()
+                }
+                Item { width: 1; height: app.units(8 * app.density); visible: workspace.driveHome && !workspace.selecting }
                 DriveShortcuts {
                     x: app.workspaceMargin
                     width: parent.width - 2*x
@@ -514,6 +526,7 @@ Item {
                     onClicked: workspace.beginSelection(null)
                 }
                 SearchField {
+                    id: driveSearch
                     width: parent.width
                     visible: workspace.searching
                     text: workspace.searchDraft
@@ -545,23 +558,30 @@ Item {
                     }
                 }
                 Row {
-                    x: Theme.horizontalPageMargin
+                    x: app.workspaceMargin
                     width: parent.width - 2*x
                     visible: workspace.searching
                     spacing: Theme.paddingSmall
-                    Button {
+                    ActionControl {
                         width: (parent.width - parent.spacing) / 2
-                        text: qsTr("Search options")
+                        text: qsTr("Filters")
+                        kind: "sort"
                         enabled: !liveAccount.busy
                         onClicked: pageStack.push(Qt.resolvedUrl("SearchOptionsDialog.qml"), {browser: workspace})
                     }
-                    Button {
+                    ActionControl {
                         width: (parent.width - parent.spacing) / 2
                         text: qsTr("Search")
+                        kind: "search"
+                        primary: true
                         enabled: !liveAccount.busy && (workspace.searchDraft.trim() !== "" ||
                             workspace.searchScope !== "ROOT" || workspace.searchNodes !== "ALL" ||
-                            workspace.searchCategory || workspace.searchDays || workspace.searchMinimumMiB || workspace.searchLabel)
-                        onClicked: workspace.runSearch()
+                            workspace.searchCategory || workspace.searchDays || workspace.searchMinimumMiB ||
+                            workspace.searchLabel || workspace.searchDescriptions)
+                        onClicked: {
+                            driveSearch.focus = false
+                            workspace.runSearch()
+                        }
                     }
                 }
                 SegmentedControl {

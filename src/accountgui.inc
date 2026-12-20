@@ -1,6 +1,6 @@
 // Account information and explicitly remembered sessions; included by liveaccount.cpp.
 namespace {
-QString readableSharedPath(const QString& value);
+QString readableDeviceFile(const QString& value);
 QString storageSize(quint64 bytes){
     const char* units[]={"B","KiB","MiB","GiB","TiB","PiB","EiB"};double amount=double(bytes);int unit=0;
     while(amount>=1024&&unit<6){amount/=1024;++unit;}
@@ -142,7 +142,7 @@ bool LiveAccount::canUnlockOfflineStorage() const
 QString LiveAccount::offlineStorageMessage() const
 {
     if (offlineMoveTimer_.isActive()) return tr("Moving encrypted offline storage…");
-    if (offline_.missingStorage()) return tr("Reinsert the SD card to open the offline vault.");
+    if (offline_.missingStorage()) return tr("Reconnect the memory card or restore the offline storage folder.");
     if (offlineReady()) return tr("Encrypted copies are stored on this device.");
     if (remembered_.busy() && !remembered_.message().isEmpty()) return remembered_.message();
     if (!secureStorageAvailable()) {
@@ -234,7 +234,7 @@ void LiveAccount::openSavedVault(const QString& slot,const QByteArray& key)
         return;
     }
     if (!offline_.unlock(slot,key)) {
-        storageStatus_ = offline_.missingStorage() ? tr("Reinsert the SD card to open the offline vault.") :
+        storageStatus_ = offline_.missingStorage() ? tr("Reconnect the memory card or restore the offline storage folder.") :
             tr("The saved key could not open the offline vault. Your encrypted files were preserved.");
         storageDiagnostic(QStringLiteral("DRIVEFISH_VAULT_OPEN_FAILED"));
         return;
@@ -404,7 +404,7 @@ bool LiveAccount::recordTransfer(bool download,bool success,const QString& resul
     QVariantMap row;row.insert(QStringLiteral("kind"),download?QStringLiteral("download"):QStringLiteral("upload"));
     row.insert(QStringLiteral("name"),transferName_);row.insert(QStringLiteral("result"),result);
     row.insert(QStringLiteral("success"),success);
-    const auto source = success ? readableSharedPath(transferSource_) : QString();
+    const auto source = success ? readableDeviceFile(transferSource_) : QString();
     row.insert(QStringLiteral("source"),source);
     row.insert(QStringLiteral("openable"),success && (download || !source.isEmpty()));
     row.insert(QStringLiteral("id"),QUuid::createUuid().toString());
@@ -436,7 +436,7 @@ void LiveAccount::openTransfer(const QString& id){
         if(!row.value(QStringLiteral("success")).toBool() || !row.value(QStringLiteral("openable")).toBool())return;
         const auto source=row.value(QStringLiteral("source")).toString();
         const bool opened=source.isEmpty()?openDownload(row.value(QStringLiteral("name")).toString()):
-            readableSharedPath(source)==source && QDesktopServices::openUrl(QUrl::fromLocalFile(source));
+            readableDeviceFile(source)==source && QDesktopServices::openUrl(QUrl::fromLocalFile(source));
         if(!opened)
             append(tr("The local file is missing or no installed viewer could open it."));
         return;

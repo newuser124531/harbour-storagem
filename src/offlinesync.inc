@@ -122,7 +122,7 @@ int LiveAccount::offlineLimitMiB() const
         std::numeric_limits<int>::max())):512;
 }
 
-QVariantMap LiveAccount::offlineStorage() const
+QVariantMap LiveAccount::offlineStorage(const QString& chosen) const
 {
     if (!offlineReady()) return {};
     constexpr quint64 MiB = 1024 * 1024;
@@ -131,7 +131,7 @@ QVariantMap LiveAccount::offlineStorage() const
     const auto cap = quint64(std::numeric_limits<int>::max());
     QVariantList drives;
     auto addDrive = [&](const QString& volume, const QString& name) {
-        const bool current = volume == offline_.volume();
+        const bool current = volume == offline_.storageFolder();
         const auto capacity = offline_.moveCapacity(volume);
         const auto maximum = qMax(minimum, ((current ? used : 0) + capacity) / MiB);
         drives.append(QVariantMap{{"id", volume}, {"name", name}, {"current", current},
@@ -139,10 +139,15 @@ QVariantMap LiveAccount::offlineStorage() const
             {"maximum", int(qMin(maximum, cap))}, {"canMove", current || capacity > used}});
     };
     addDrive(QString(), tr("Phone"));
-    for (const auto& volume : OfflineVault::removableVolumes()) {
+    const auto volumes = OfflineVault::removableVolumes();
+    for (const auto& volume : volumes) {
         const auto name = QStorageInfo(volume).displayName();
         addDrive(volume, name.isEmpty() ? QFileInfo(volume).fileName() : name);
     }
+    const auto current = offline_.storageFolder();
+    if (!current.isEmpty() && !volumes.contains(current)) addDrive(current, current);
+    if (!chosen.isEmpty() && chosen != current && !volumes.contains(chosen) && approvedDeviceDirectory(chosen))
+        addDrive(chosen, chosen);
     return {{"minimum", int(qMin(minimum, cap))}, {"selected", offlineLimitMiB()},
         {"used", storageSize(used)}, {"drives", drives}};
 }
@@ -150,11 +155,18 @@ QVariantMap LiveAccount::offlineStorage() const
 void LiveAccount::changeOfflineStorage(const QString& volume, int limit)
 {
     if (!offlineReady() || busy() || !remembered_.ownsJournal()) return;
-    if (volume == offline_.volume()) {
+    if (volume == offline_.storageFolder()) {
         setOfflineLimitMiB(limit);
         return;
     }
-    if (!offline_.startMove(volume)) {
+    const auto storage = offlineStorage(volume);
+    bool eligible = false;
+    for (const auto& row : storage.value("drives").toList()) {
+        const auto drive = row.toMap();
+        if (drive.value("id").toString() == volume && drive.value("canMove").toBool())
+            eligible = limit >= storage.value("minimum").toInt() && limit <= drive.value("maximum").toInt();
+    }
+    if (!eligible || !offline_.startMove(volume)) {
         append(tr("Could not move the offline vault."));
         return;
     }
@@ -291,7 +303,7 @@ void LiveAccount::publishOfflineEdit(const QString& copyId,const QString& object
     const auto downloads=QStandardPaths::writableLocation(QStandardPaths::DownloadLocation);
     const auto path=QDir(downloads).filePath(filename);
     const QFileInfo source(path);
-    if (!approvedDeviceDirectory(downloads) || readableSharedPath(path)!=path || source.size()<0) {
+    if (!approvedDeviceDirectory(downloads) || readableDeviceFile(path)!=path || source.size()<0) {
         append(tr("Choose a readable edited file in Downloads."));
         return;
     }

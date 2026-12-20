@@ -5,37 +5,33 @@ import "../components"
 Page {
     id: page
     property var ownerDialog
+    property var pickedFolder
+    property bool writable: true
     property var folders: []
-    property int locationIndex: 1
-    readonly property string currentFolder: !liveAccount.active ? "" : folders.length ?
-        folders[folders.length - 1].path : liveAccount.deviceFolderRoot(locationIndex)
+    property int locationIndex: 6
+    property int refreshCount: 0
+    readonly property string currentFolder: (liveAccount.appLocked || !refreshCount) ? "" :
+        folders.length ? folders[folders.length - 1].path : liveAccount.deviceFolderRoot(locationIndex)
     readonly property var directories: currentFolder ?
         liveAccount.deviceUploadItems(locationIndex, currentFolder).filter(function(row) { return row.directory }) : []
 
+    onStatusChanged: if (status === PageStatus.Active) ++refreshCount
+
     SilicaListView {
         id: list
-        anchors { fill: parent; bottomMargin: app.bottomSafeInset }
+        anchors { fill: parent; topMargin: app.topSafeInset; bottomMargin: app.bottomSafeInset }
         clip: true
         model: page.directories
         header: Column {
             width: list.width
             spacing: Theme.paddingMedium
-            PageHeader { title: qsTr("Phone folder") }
-            ComboBox {
-                id: location
-                width: parent.width
-                label: qsTr("Location")
+            WorkspaceHeading { title: qsTr("Choose folder"); backButton: true }
+            DeviceLocations {
                 currentIndex: page.locationIndex
                 onCurrentIndexChanged: if (currentIndex >= 0 && currentIndex !== page.locationIndex) {
                     page.locationIndex = currentIndex
                     page.folders = []
-                }
-                menu: ContextMenu {
-                    MenuItem { text: qsTr("Downloads") }
-                    MenuItem { text: qsTr("Documents") }
-                    MenuItem { text: qsTr("Pictures") }
-                    MenuItem { text: qsTr("Videos") }
-                    MenuItem { text: qsTr("Music") }
+                    list.positionViewAtBeginning()
                 }
             }
             Label {
@@ -48,18 +44,24 @@ Page {
             }
             ActionControl {
                 x: Theme.horizontalPageMargin
+                width: parent.width - 2*x
                 text: qsTr("Use this folder")
                 primary: true
-                enabled: page.currentFolder !== "" && liveAccount.active
+                enabled: liveAccount.selectableDeviceFolder(page.currentFolder, page.writable)
                 onClicked: {
-                    page.ownerDialog.localFolder = page.currentFolder
+                    if (!liveAccount.selectableDeviceFolder(page.currentFolder, page.writable)) return
+                    if (page.pickedFolder && page.pickedFolder(page.currentFolder) === false) return
+                    if (page.ownerDialog) page.ownerDialog.localFolder = page.currentFolder
                     pageStack.pop()
                 }
             }
             HubRow {
                 kind: "back"; title: qsTr("Up one folder")
                 visible: page.folders.length > 0
-                onClicked: page.folders = page.folders.slice(0,-1)
+                onClicked: {
+                    page.folders = page.folders.slice(0, -1)
+                    list.positionViewAtBeginning()
+                }
             }
         }
         delegate: HubRow {

@@ -1,3 +1,4 @@
+#include "devicefolders.h"
 #include "offlinevault.h"
 #include "../sdk/drive/download.h"
 #include "../sdk/worker/file_requests.h"
@@ -212,7 +213,7 @@ bool OfflineVault::unlock(const QString& slot, const QByteArray& key)
     const auto opening = locateVault(base, slot, active);
     const auto path = opening.path;
     if (path.isEmpty()) {
-        missingStorage_ = active.card;
+        missingStorage_ = active.card || !active.folder.isEmpty();
         return false;
     }
     const auto native = QFile::encodeName(path);
@@ -281,6 +282,7 @@ bool OfflineVault::unlock(const QString& slot, const QByteArray& key)
     }
     directory_ = path;
     volume_ = opening.volume;
+    storageFolder_ = active.folder.isEmpty() ? volume_ : QFileInfo(path).absolutePath();
     device_ = quint64(identity.st_dev);
     inode_ = quint64(identity.st_ino);
     slot_ = slot;
@@ -312,6 +314,7 @@ void OfflineVault::lock()
     account_.clear();
     directory_.clear();
     volume_.clear();
+    storageFolder_.clear();
     slot_.clear();
 }
 

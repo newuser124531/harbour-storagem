@@ -3,15 +3,25 @@ import Sailfish.Silica 1.0
 import "../components"
 import "../layout.js" as Layout
 
-WorkspacePage {
+Page {
     id: page
-    resumeSource: Qt.resolvedUrl("OfflinePage.qml")
-    resumeProperties: ({copyId: copyId, folderPath: folderPath, query: query, searchOpen: searchOpen,
-                         resumeOffset: Math.max(0, items.contentY - items.originY)})
-    property real resumeOffset: 0
+
+    objectName: offlineHome ? "offlineRoot" : "offlineFolder"
     readonly property bool offlineHome: copyId === ""
     property string copyId: ""
     property string query: ""
+    property string fileType: "all"
+    readonly property bool filtering: fileType !== "all"
+    readonly property var fileTypes: [
+        {key: "all", title: qsTr("All files")}, {key: "image", title: qsTr("Photos")},
+        {key: "video", title: qsTr("Videos")}, {key: "audio", title: qsTr("Audio")},
+        {key: "document", title: qsTr("Documents")}, {key: "archive", title: qsTr("Archives")}
+    ]
+    function matchesType(name) {
+        var kind = Layout.fileKind({name: name})
+        return !filtering || kind === fileType ||
+            (fileType === "document" && (kind === "pdf" || kind === "sheet"))
+    }
     property bool searchOpen: false
     property var folderPath: []
     readonly property bool offlineBrowser: true
@@ -19,7 +29,7 @@ WorkspacePage {
     readonly property bool selecting: false
     readonly property bool pickingFolder: false
     readonly property var batchIds: []
-    readonly property bool showCopies: copyId === "" && query.trim() === ""
+    readonly property bool showCopies: copyId === "" && query.trim() === "" && !filtering
     readonly property bool copyRoot: copyId !== "" && folderPath.length === 0
     readonly property var copies: liveAccount.offlineCopies
     readonly property var snapshotRows: Layout.groupedEntries(copies.map(function(copy) {
@@ -59,14 +69,16 @@ WorkspacePage {
     readonly property var displayedFiles: {
         var term = query.trim().toLowerCase()
         var rows = []
-        if (term.length > 0) {
+        if (term.length > 0 || filtering) {
+            var scope = folderPath.length ? folderPath.join("/") + "/" : ""
             var searchable = copyId !== "" ? copies.filter(function(copy) { return copy.id === copyId }) : copies
             for (var c = 0; c < searchable.length; ++c) {
                 var copy = searchable[c]
                 var contents = liveAccount.offlineFiles(copy.id)
                 for (var i = 0; i < contents.length; ++i) {
                     var item = contents[i]
-                    if (item.name.toLowerCase().indexOf(term) >= 0 || copy.name.toLowerCase().indexOf(term) >= 0)
+                    if (item.name.indexOf(scope) === 0 && matchesType(item.name) &&
+                        (item.name.toLowerCase().indexOf(term) >= 0 || copy.name.toLowerCase().indexOf(term) >= 0))
                         rows.push({id: item.id, copy: copy.id, name: item.path[item.path.length - 1],
                                    detail: item.path.length > 1 ? item.path.slice(0, -1).join("/") :
                                            liveAccount.transferSize(item.bytes),
@@ -111,7 +123,7 @@ WorkspacePage {
 
     Connections {
         target: liveAccount
-        onChanged: if (!liveAccount.offlineReady) { page.query = ""; page.folderPath = []; page.searchOpen = false }
+        onChanged: if (!liveAccount.offlineReady) { page.query = ""; page.folderPath = []; page.searchOpen = false; page.fileType = "all" }
     }
 
     RemorsePopup { id: actionRemorse }
@@ -119,19 +131,9 @@ WorkspacePage {
 
     SilicaListView {
         id: items
-        anchors { fill: parent; topMargin: app.topSafeInset; bottomMargin: page.tabBottomInset }
+        anchors { fill: parent; topMargin: app.topSafeInset; bottomMargin: app.bottomSafeInset }
         clip: true
         model: liveAccount.offlineReady ? (page.showCopies ? page.snapshotRows : page.displayedFiles) : []
-        Component.onCompleted: if (page.resumeOffset > 0) restoreOffset.start()
-        Timer {
-            id: restoreOffset
-            interval: 0
-            onTriggered: {
-                items.positionViewAtBeginning()
-                items.contentY += Math.min(page.resumeOffset, Math.max(0, items.contentHeight - items.height))
-            }
-        }
-
         PullDownMenu {
             highlightColor: active ? app.accent : "transparent"
             backgroundColor: app.dockColor
@@ -194,7 +196,7 @@ WorkspacePage {
 
             WorkspaceHeading {
                 pulley: true
-                backButton: !page.offlineHome
+                backButton: true
                 title: page.offlineHome ? qsTr("Offline") :
                        page.copyRoot ? page.copyName : page.folderPath[page.folderPath.length - 1]
                 description: page.folderPath.length > 0 ? page.copyName : ""
@@ -272,6 +274,19 @@ WorkspacePage {
                 onTextChanged: if (visible) page.query = text
                 EnterKey.onClicked: focus = false
             }
+            ComboBox {
+                width: parent.width
+                visible: liveAccount.offlineReady && page.copies.length > 0
+                label: qsTr("File type")
+                currentIndex: 0
+                onCurrentIndexChanged: if (currentIndex >= 0) page.fileType = page.fileTypes[currentIndex].key
+                menu: ContextMenu {
+                    Repeater {
+                        model: page.fileTypes
+                        MenuItem { text: modelData.title }
+                    }
+                }
+            }
             WorkspaceSection {
                 visible: page.showCopies && items.count > 0
                 text: qsTr("Saved on this phone")
@@ -290,7 +305,7 @@ WorkspacePage {
                 x: app.workspaceMargin
                 width: parent.width - 2 * x
                 visible: liveAccount.offlineReady && items.count === 0
-                text: page.query.trim() !== "" ? qsTr("No matching offline files.") :
+                text: (page.query.trim() !== "" || page.filtering) ? qsTr("No matching offline files.") :
                       page.showCopies ? qsTr("In Drive, use an item's actions to save it for offline access. Tap Sync now here to refresh a copy.") :
                       qsTr("Nothing here yet.")
                 textFormat: Text.PlainText

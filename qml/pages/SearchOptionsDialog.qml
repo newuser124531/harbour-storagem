@@ -22,11 +22,12 @@ Dialog {
     }
 
     SilicaFlickable {
-        anchors { fill: parent; bottomMargin: app.bottomSafeInset }
+        anchors { fill: parent; topMargin: app.topSafeInset; bottomMargin: app.bottomSafeInset }
         contentHeight: form.height + Theme.paddingLarge
         Column {
             id: form
             width: parent.width
+            spacing: Theme.paddingSmall
             DialogHeader { title: qsTr("Search options"); acceptText: qsTr("Apply") }
             ComboBox {
                 id: scope

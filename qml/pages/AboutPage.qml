@@ -2,16 +2,15 @@ import QtQuick 2.0
 import Sailfish.Silica 1.0
 import "../components"
 
-WorkspacePage {
+Page {
     id: page
-    resumeSource: Qt.resolvedUrl("AboutPage.qml")
     readonly property var build: liveAccount.aboutInfo
     property bool copied: false
 
     Rectangle { anchors.fill: parent; color: app.canvasColor; z: -1 }
 
     SilicaFlickable {
-        anchors { fill: parent; topMargin: app.topSafeInset; bottomMargin: page.tabBottomInset }
+        anchors { fill: parent; topMargin: app.topSafeInset; bottomMargin: app.bottomSafeInset }
         contentHeight: content.height + Theme.paddingLarge
         clip: true
 

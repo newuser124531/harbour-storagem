@@ -90,16 +90,20 @@ struct Player {
         if (software) flags |= ForceSoftware;
         if (!video) flags &= ~PlayVideo;
         if (video) {
-            sink = gst_element_factory_make("appsink", nullptr);
+            // Negotiate the source size upstream of the bounded frame transport.
+            // High-resolution portrait and landscape videos both need a scaler.
+            auto* output = gst_parse_bin_from_description("videoconvert ! videoscale ! appsink name=frames",
+                                                         TRUE, nullptr);
+            if (!output) fail(mfmedia::MissingBackend);
+            sink = gst_bin_get_by_name(GST_BIN(output), "frames");
             if (!sink) fail(mfmedia::MissingBackend);
-            gst_object_ref_sink(sink);
             auto* caps = gst_caps_new_simple("video/x-raw", "format", G_TYPE_STRING, "BGRx",
                                              "width", GST_TYPE_INT_RANGE, 1, mfmedia::MaxEdge,
                                              "height", GST_TYPE_INT_RANGE, 1, mfmedia::MaxEdge, nullptr);
             g_object_set(sink, "caps", caps, "max-buffers", 1u, "drop", TRUE,
                          "enable-last-sample", FALSE, "wait-on-eos", FALSE, nullptr);
             gst_caps_unref(caps);
-            g_object_set(pipeline, "video-sink", sink, nullptr);
+            g_object_set(pipeline, "video-sink", output, nullptr);
         }
         g_signal_connect(pipeline, "source-setup", G_CALLBACK(+[](GstElement*, GstElement* http, gpointer) {
             if (g_object_class_find_property(G_OBJECT_GET_CLASS(http), "automatic-redirect"))

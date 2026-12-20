@@ -5,9 +5,11 @@ const QString noLocation = QStringLiteral("-");
 struct VaultLocation {
     QString token = noLocation;
     bool card = false;
+    QString folder;
     VaultLocation() = default;
-    VaultLocation(const QString& value, bool onCard) : token(value), card(onCard) {}
-    bool operator==(const VaultLocation& other) const { return token == other.token && card == other.card; }
+    VaultLocation(const QString& value, bool onCard, const QString& parent = {})
+        : token(value), card(onCard), folder(parent) {}
+    bool operator==(const VaultLocation& other) const { return token == other.token && card == other.card && folder == other.folder; }
 };
 struct VaultPath {
     QString path;
@@ -44,7 +46,13 @@ bool decodeLocation(const QJsonValue& value, VaultLocation& location)
     const auto card = object.value("card");
     if (!card.isBool() || (token.isEmpty() ? card.toBool() :
         !QRegularExpression("^[0-9a-f]{32}$").match(token).hasMatch())) return false;
-    location = VaultLocation(token, card.toBool());
+    const auto storedFolder = object.value("folder");
+    if (!storedFolder.isUndefined() && !storedFolder.isString()) return false;
+    const auto folder = storedFolder.toString();
+    if (!folder.isEmpty() && (token.isEmpty() || folder.size() > 4096 ||
+        QDir::cleanPath(folder) != folder || QDir::isAbsolutePath(folder) == card.toBool() ||
+        folder.split(QLatin1Char('/')).contains(QStringLiteral("..")))) return false;
+    location = VaultLocation(token, card.toBool(), folder);
     return true;
 }
 
@@ -58,9 +66,9 @@ bool readLocation(const QString& base, const QString& slot, VaultLocation& activ
     struct stat st{};
     QFile file;
     if (fstat(fd.get(), &st) || !S_ISREG(st.st_mode) || st.st_uid != geteuid() ||
-        (st.st_mode & 0077) || st.st_nlink != 1 || st.st_size > 1024 ||
+        (st.st_mode & 0077) || st.st_nlink != 1 || st.st_size > 32768 ||
         !file.open(fd.get(), QIODevice::ReadOnly)) return false;
-    const auto object = QJsonDocument::fromJson(file.read(1025)).object();
+    const auto object = QJsonDocument::fromJson(file.read(32769)).object();
     if (!decodeLocation(object.value("active"), active)) return false;
     return !object.contains("leftover") || decodeLocation(object.value("leftover"), leftover);
 }
@@ -69,11 +77,14 @@ bool writeLocation(const QString& base, const QString& slot,
                    const VaultLocation& active, const VaultLocation& leftover)
 {
     const auto encodeLocation = [](const VaultLocation& where) {
-        return QJsonObject{{"token", where.token}, {"card", where.card}};
+        QJsonObject object{{"token", where.token}, {"card", where.card}};
+        if (!where.folder.isEmpty()) object.insert("folder", where.folder);
+        return object;
     };
     QJsonObject data{{"active", encodeLocation(active)}};
     if (leftover.token != noLocation) data.insert("leftover", encodeLocation(leftover));
     const auto bytes = QJsonDocument(data).toJson(QJsonDocument::Compact);
+    if (bytes.size() > 32768) return false;
     QSaveFile out(locationFile(base, slot));
     out.setDirectWriteFallback(false);
     if (!out.open(QIODevice::WriteOnly) || !out.setPermissions(QFileDevice::ReadOwner | QFileDevice::WriteOwner) ||
@@ -95,10 +106,16 @@ QString vaultDirectoryName(const QString& slot, const VaultLocation& location)
 VaultPath locateVault(const QString& base, const QString& slot, const VaultLocation& location)
 {
     const auto name = vaultDirectoryName(slot, location);
-    if (!location.card) return {QDir(base).filePath(name), QString()};
+    if (!location.card) {
+        const auto root = location.folder.isEmpty() ? base : location.folder;
+        if (!location.folder.isEmpty() && !deviceFolders::publicPath(root)) return {};
+        return {QDir(root).filePath(name), QString()};
+    }
     VaultPath match;
     for (const auto& volume : OfflineVault::removableVolumes()) {
-        const auto path = QDir(volume).filePath(name);
+        const auto root = location.folder.isEmpty() ? volume : QDir(volume).filePath(location.folder);
+        if (!deviceFolders::publicPath(root) || deviceFolders::cardMount(root) != volume) continue;
+        const auto path = QDir(root).filePath(name);
         const QFileInfo info(path);
         if (info.isSymLink() || !info.isDir()) continue;
         if (!match.path.isEmpty()) return {};
@@ -191,7 +208,7 @@ bool copyVault(const VaultPath& source, const VaultPath& destination, quint64 de
     struct stat st{};
     if (from.get() < 0 || parent.get() < 0 || fstat(from.get(), &st) ||
         quint64(st.st_dev) != device || quint64(st.st_ino) != inode || cancel) return false;
-    if (!destination.volume.isEmpty() && QStorageInfo(root).rootPath() != root) return false;
+    if (!destination.volume.isEmpty() && deviceFolders::cardMount(root) != destination.volume) return false;
     const auto name = QFile::encodeName(QFileInfo(destination.path).fileName());
     if (fdFreeBytes(parent.get()) < reserve || mkdirat(parent.get(), name.constData(), 0700)) return false;
     const VaultFd to(openat(parent.get(), name.constData(), O_RDONLY | O_DIRECTORY | O_NOFOLLOW | O_CLOEXEC));
@@ -249,7 +266,8 @@ bool OfflineVault::ready() const
 
 quint64 OfflineVault::moveCapacity(const QString& volume) const
 {
-    if (volume == volume_) return writableBytes();
+    if (volume == storageFolder_) return writableBytes();
+    if (!volume.isEmpty() && (!deviceFolders::publicPath(volume) || !QFileInfo(volume).isDir())) return 0;
     const auto free = volumeFreeBytes(volume);
     const auto reserve = freeSpaceReserve_ + stagingAllowance;
     return free > reserve ? free - reserve : 0;
@@ -257,8 +275,11 @@ quint64 OfflineVault::moveCapacity(const QString& volume) const
 
 bool OfflineVault::startMove(const QString& volume)
 {
-    if (!ready() || volume == volume_ || account_.isEmpty() ||
-        (!volume.isEmpty() && !removableVolumes().contains(volume))) return false;
+    if (!ready() || volume == storageFolder_ || account_.isEmpty() ||
+        (!volume.isEmpty() && (volume.size() > 4096 || !deviceFolders::publicPath(volume) ||
+        !QFileInfo(volume).isDir() || !QFileInfo(volume).isWritable()))) return false;
+    const auto mount = deviceFolders::cardMount(volume);
+    if (!mount.isEmpty() && !removableVolumes().contains(mount)) return false;
     const auto base = vaultBase();
     VaultLocation active, leftover;
     if (!readLocation(base, slot_, active, leftover) ||
@@ -283,9 +304,10 @@ bool OfflineVault::startMove(const QString& volume)
 
     std::unique_ptr<Move> job(new Move);
     job->original = active;
-    job->destination = VaultLocation(QString::fromLatin1(QUuid::createUuid().toRfc4122().toHex()), !volume.isEmpty());
+    const auto relative = mount.isEmpty() ? volume : volume.mid(mount.size() + 1);
+    job->destination = VaultLocation(QString::fromLatin1(QUuid::createUuid().toRfc4122().toHex()), !mount.isEmpty(), relative);
     job->target = VaultPath(QDir(volume.isEmpty() ? base : volume)
-                           .filePath(vaultDirectoryName(slot_, job->destination)), volume);
+                           .filePath(vaultDirectoryName(slot_, job->destination)), mount);
     if (!writeLocation(base, slot_, active, job->destination)) return false;
     const auto target = job->target;
     const auto device = device_, inode = inode_, reserve = freeSpaceReserve_ + stagingAllowance;
@@ -332,6 +354,7 @@ OfflineVault::MoveResult OfflineVault::finishMove()
     }
     directory_ = job->target.path;
     volume_ = job->target.volume;
+    storageFolder_ = job->destination.folder.isEmpty() ? volume_ : QFileInfo(directory_).absolutePath();
     device_ = quint64(st.st_dev);
     inode_ = quint64(st.st_ino);
     return MoveResult::Moved;

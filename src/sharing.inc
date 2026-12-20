@@ -7,43 +7,35 @@ constexpr int removableLocation = 5;
 
 QString removableRoot()
 {
-    const auto user=QFileInfo(QDir::homePath()).fileName();
-    if (user.isEmpty()) return {};
-    const auto path=QStringLiteral("/run/media/")+user;
+    const auto path=deviceFolders::cardRoot();
     return exactDirectory(path,false)?path:QString();
 }
 
 bool readableRemovableFile(const QString& path)
 {
-    const auto root=removableRoot();
-    if (root.isEmpty() || !path.startsWith(root+QLatin1Char('/'))) return false;
-    const auto relative=path.mid(root.size()+1);
-    const int separator=relative.indexOf(QLatin1Char('/'));
-    if (separator<=0) return false;
-    const auto mount=root+QLatin1Char('/')+relative.left(separator);
-    const QStorageInfo info(mount);
-    return info.isValid() && info.isReady() && info.rootPath()==mount;
+    return !deviceFolders::cardMount(path).isEmpty() && deviceFolders::publicPath(path);
 }
 
-QString readableSharedPath(const QString& value)
+QString readableDeviceFile(const QString& value)
 {
     const auto path = value.startsWith(QStringLiteral("file:")) ?
         QUrl(value,QUrl::StrictMode).toLocalFile() : value;
     const QFileInfo file(path);
-    if (!file.isAbsolute() || !file.isFile() || file.isSymLink() || !file.isReadable() ||
-        file.size() < 0 || quint64(file.size()) > mf::download::maxSavedBytes || !safeName(file.fileName()))
-        return {};
+    if (!file.isAbsolute() || !file.isFile() || !file.isReadable() ||
+        file.size() < 0 || quint64(file.size()) > mf::download::maxSavedBytes ||
+        !safeName(file.fileName()) || !deviceFolders::publicPath(path)) return {};
+    return path;
+}
 
-    const auto canonical = file.canonicalFilePath();
-    if (canonical.isEmpty()) return {};
-    if (readableRemovableFile(canonical)) return canonical;
+QString readableSharedPath(const QString& value)
+{
+    const auto path=readableDeviceFile(value);
+    if (path.isEmpty() || readableRemovableFile(path)) return path;
     for (const auto location : {QStandardPaths::DocumentsLocation, QStandardPaths::DownloadLocation,
                                 QStandardPaths::PicturesLocation, QStandardPaths::MoviesLocation,
                                 QStandardPaths::MusicLocation}) {
-        const auto directory = QStandardPaths::writableLocation(location);
-        if (directory.isEmpty()) continue;
-        const auto root = QFileInfo(directory).canonicalFilePath();
-        if (!root.isEmpty() && canonical.startsWith(root + QLatin1Char('/'))) return canonical;
+        const auto root=QFileInfo(QStandardPaths::writableLocation(location)).canonicalFilePath();
+        if (deviceFolders::inside(path,root)) return path;
     }
     return {};
 }
@@ -51,6 +43,8 @@ QString readableSharedPath(const QString& value)
 QString uploadLocation(int location)
 {
     if (location==removableLocation) return removableRoot();
+    if (location==6) return QFileInfo(QDir::homePath()).canonicalFilePath();
+    if (location==7) return QFileInfo(QDir::home().filePath(QStringLiteral("Public"))).canonicalFilePath();
     const QStandardPaths::StandardLocation locations[] = {
         QStandardPaths::DownloadLocation, QStandardPaths::DocumentsLocation,
         QStandardPaths::PicturesLocation, QStandardPaths::MoviesLocation, QStandardPaths::MusicLocation
@@ -62,34 +56,50 @@ QString uploadLocation(int location)
 
 bool approvedDeviceDirectory(const QString& directory)
 {
-    if (!exactDirectory(directory,false)) return false;
-    for (int location=0; location<5; ++location) {
-        const auto root=uploadLocation(location);
-        if (!root.isEmpty() && (directory==root || directory.startsWith(root+QLatin1Char('/')))) return true;
-    }
-    return false;
+    return !directory.isEmpty() && QFileInfo(directory).isDir() && deviceFolders::publicPath(directory);
 }
+
 }
 
 QString LiveAccount::deviceFolderRoot(int location) const
 {
-    return active() && !screenOff_ && !touchLocked_ ? uploadLocation(location) : QString();
+    return !appLocked() && !screenOff_ && !touchLocked_ ? uploadLocation(location) : QString();
+}
+
+bool LiveAccount::selectableDeviceFolder(const QString& path,bool writable) const
+{
+    return !screenOff_ && !touchLocked_ && !appLocked() && approvedDeviceDirectory(path) &&
+        QFileInfo(path).isReadable() && (!writable || QFileInfo(path).isWritable());
+}
+
+bool LiveAccount::setDefaultStorageFolder(bool sync,const QString& path)
+{
+    if (screenOff_ || touchLocked_ || appLocked() || (!path.isEmpty() && !selectableDeviceFolder(path,true)))
+        return false;
+    prefs_.setStorageFolder(sync,path);
+    return true;
+}
+
+QString LiveAccount::downloadDestination() const
+{
+    const auto custom=prefs_.downloadFolder();
+    return custom.isEmpty()?QStandardPaths::writableLocation(QStandardPaths::DownloadLocation):custom;
 }
 
 QVariantList LiveAccount::deviceUploadItems(int location,const QString& path) const
 {
-    if (!active() || screenOff_ || touchLocked_) return {};
+    if (screenOff_ || touchLocked_ || appLocked()) return {};
     const auto root=uploadLocation(location);
     if (root.isEmpty()) return {};
     const auto directory=path.isEmpty()?root:path;
     if ((directory!=root && !directory.startsWith(root+QLatin1Char('/'))) ||
-        !exactDirectory(directory,false)) return {};
+        (directory!=removableRoot() && !approvedDeviceDirectory(directory))) return {};
 
     QVariantList rows;
     const auto items=QDir(directory).entryInfoList(QDir::AllEntries|QDir::NoDotAndDotDot|
         QDir::Readable|QDir::NoSymLinks,QDir::DirsFirst|QDir::Name|QDir::IgnoreCase);
     for (const auto& file:items) {
-        if (!safeName(file.fileName()) || (!file.isDir() && (!file.isFile() ||
+        if (!deviceFolders::publicPath(file.absoluteFilePath()) || !safeName(file.fileName()) || (!file.isDir() && (!file.isFile() ||
             file.size()<0 || quint64(file.size())>mf::download::maxSavedBytes))) continue;
         rows.append(QVariantMap{{"name",file.fileName()}, {"path",file.absoluteFilePath()},
             {"directory",file.isDir()}, {"size",file.isDir()?QString():storageSize(quint64(file.size()))}});
@@ -100,7 +110,7 @@ QVariantList LiveAccount::deviceUploadItems(int location,const QString& path) co
 QVariantMap LiveAccount::pickedDeviceFile(const QString& path)
 {
     if (!active() || screenOff_ || touchLocked_) return {};
-    const auto canonical = readableSharedPath(path);
+    const auto canonical = readableDeviceFile(path);
     if (canonical.isEmpty()) {
         append(tr("Choose a readable file from a device folder."));
         return {};
@@ -111,36 +121,76 @@ QVariantMap LiveAccount::pickedDeviceFile(const QString& path)
 
 void LiveAccount::uploadDeviceFiles(const QStringList& paths,const QString& folderId)
 {
-    if(canWriteShared()&&viewTerm_==folderId&&paths.size()==1&&!sharedUpload_&&sharedPaths_.isEmpty()){
-        const QFileInfo file(readableSharedPath(paths.front()));
-        if(file.isFile()&&(approvedDeviceDirectory(file.absolutePath())||readableRemovableFile(file.absoluteFilePath())))
-            uploadFrom(file.absolutePath(),file.fileName(),file.fileName());
+    if (paths.isEmpty() || paths.size()>maxSharedItems || screenOff_ || touchLocked_) return;
+    if (canWriteShared() && viewTerm_==folderId && paths.size()==1 && !sharedUpload_ && sharedPaths_.isEmpty()) {
+        const QFileInfo file(readableDeviceFile(paths.front()));
+        if (file.isFile()) uploadFrom(file.absolutePath(),file.fileName(),file.fileName());
         else append(tr("Choose a readable file from a device folder."));
         return;
     }
-    if (!canMutate() || id_!=folderId || screenOff_ || touchLocked_ ||
-        paths.isEmpty() || paths.size()>maxSharedItems) {
+    if (!canMutate() || id_!=folderId) {
         append(tr("Open the destination folder before uploading."));
         return;
     }
-    if (sharedUpload_ || !sharedPaths_.isEmpty()) {
+    if (sharedUpload_ || !sharedPaths_.isEmpty() || !deviceUploadDestination_.isEmpty()) {
         append(tr("Finish or discard the pending upload before adding more files."));
         return;
     }
-    QStringList selected;
+    bool hasFolder=false;
     QSet<QString> names;
-    for (const auto& path:paths) {
-        const auto canonical=readableSharedPath(path);
-        const auto name=QFileInfo(canonical).fileName();
-        if (canonical.isEmpty() || names.contains(name)) {
-            append(tr("Choose readable files with distinct names."));
+    for (const auto& path : paths) {
+        const QFileInfo item(path);
+        const bool folder=selectableDeviceFolder(path,false) && safeName(item.fileName());
+        if ((!folder && readableDeviceFile(path).isEmpty()) || names.contains(item.fileName())) {
+            append(tr("Choose readable files or folders with distinct names."));
             return;
         }
-        selected.append(canonical);
-        names.insert(name);
+        names.insert(item.fileName());
+        hasFolder |= folder;
     }
-    sharedPaths_=selected;
-    sendSharedFiles(folderId);
+    if (!hasFolder) {
+        sharedPaths_=paths;
+        sendSharedFiles(folderId);
+        return;
+    }
+    if (!pendingFolderCopy().isEmpty()) {
+        append(tr("Resume or remove the interrupted folder copy in Transfers."));
+        return;
+    }
+    // Folder copies have their own journal. Run one at a time alongside ordinary files.
+    deviceUploadPaths_=paths;
+    deviceUploadDestination_=folderId;
+    advanceDeviceUpload();
+}
+
+void LiveAccount::advanceDeviceUpload()
+{
+    if (deviceUploadDestination_.isEmpty()) return;
+    if (deviceUploadPaths_.isEmpty()) {
+        deviceUploadDestination_.clear();
+        append(tr("Upload selection complete."));
+        return;
+    }
+    if (!canMutate() || id_!=deviceUploadDestination_ || screenOff_ || touchLocked_) {
+        stopDeviceUpload();
+        return;
+    }
+    const auto path=deviceUploadPaths_.takeFirst();
+    if (selectableDeviceFolder(path,false))
+        copyFolderFromDevice(deviceUploadDestination_,path);
+    else if (!readableDeviceFile(path).isEmpty()) {
+        const QFileInfo file(path);
+        uploadFrom(file.absolutePath(),file.fileName(),file.fileName());
+    }
+    if (!folderSync_ && expected_!=UploadReply) stopDeviceUpload();
+}
+
+void LiveAccount::stopDeviceUpload()
+{
+    const bool remaining=!deviceUploadPaths_.isEmpty();
+    deviceUploadPaths_.clear();
+    deviceUploadDestination_.clear();
+    if (remaining) append(tr("Upload stopped. Items already copied were kept. Select the remaining items to try again."));
 }
 
 QStringList LiveAccount::sharedFileNames() const
@@ -271,7 +321,9 @@ void LiveAccount::continueSharedFiles()
         return;
     }
     const QFileInfo file(sharedPaths_.first());
-    if (file.canonicalFilePath() != file.absoluteFilePath()) {
+    if (readableDeviceFile(file.absoluteFilePath()).isEmpty() &&
+        (!sharedTextRam_ || file.absolutePath()!=sharedTextRam_->path() ||
+         file.canonicalFilePath()!=file.absoluteFilePath())) {
         sharedUpload_ = false;
         sharedDestination_.clear();
         setSharedUploadMessage(tr("A shared file moved or changed. Discard this batch and share the files again."));
@@ -861,6 +913,12 @@ bool LiveAccount::canPreview(const QVariantMap& entry) const
     const auto bytes = entry.value(QStringLiteral("bytes")).toULongLong();
     if (bytes > mf::download::maxBytes) return canStream(entry);
     return canPreviewLocalFile(entry.value(QStringLiteral("name")).toString(), bytes);
+}
+
+bool LiveAccount::canAddToAlbum(const QVariantMap& entry) const
+{
+    return !entry.value("directory").toBool() &&
+        previewImage(QFileInfo(entry.value("name").toString()).suffix().toLower());
 }
 
 bool LiveAccount::canPreviewImage(const QVariantMap& entry) const

@@ -2,11 +2,9 @@ import QtQuick 2.0
 import Sailfish.Silica 1.0
 import "../components"
 
-WorkspacePage {
+Page {
     id: page
-    workspaceTabRoot: "drive"
     readonly property string workspaceFolderName: qsTr("Cloud drive")
-    showQuickTabs: !workspaceLoader.item || !workspaceLoader.item.selecting
     property bool passwordSignIn: false
     readonly property bool showPasswordForm: (!liveAccount.hasSavedSession || passwordSignIn) &&
                                               !liveAccount.storageBusy && (liveAccount.idle || liveAccount.ready)

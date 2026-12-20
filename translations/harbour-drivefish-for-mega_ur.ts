@@ -737,10 +737,6 @@
             <translation>فولڈر</translation>
         </message>
         <message>
-            <source>Search options</source>
-            <translation>تلاش کے اختیارات</translation>
-        </message>
-        <message>
             <source>Photos</source>
             <translation>تصاویر</translation>
         </message>
@@ -843,6 +839,14 @@
         <message>
             <source>File Requests</source>
             <translation>فائل کی درخواستیں</translation>
+        </message>
+        <message>
+            <source>Offline</source>
+            <translation>آف لائن</translation>
+        </message>
+        <message>
+            <source>Filters</source>
+            <translation>Filters</translation>
         </message>
     </context>
     <context>
@@ -980,40 +984,16 @@
     <context>
         <name>DeviceFolderPage</name>
         <message>
-            <source>Phone folder</source>
-            <translation>فون فولڈر</translation>
-        </message>
-        <message>
-            <source>Location</source>
-            <translation>مقام</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>ڈاؤن لوڈ</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>دستاویزات</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>تصاویر</translation>
-        </message>
-        <message>
-            <source>Videos</source>
-            <translation>ویڈیوز</translation>
-        </message>
-        <message>
-            <source>Music</source>
-            <translation>موسیقی</translation>
-        </message>
-        <message>
             <source>Use this folder</source>
             <translation>اس فولڈر کا استعمال کریں</translation>
         </message>
         <message>
             <source>Up one folder</source>
             <translation>ایک فولڈر اپ</translation>
+        </message>
+        <message>
+            <source>Choose folder</source>
+            <translation>Choose folder</translation>
         </message>
     </context>
     <context>
@@ -2886,10 +2866,6 @@
             <translation>مزید فائلیں شامل کرنے سے پہلے انتظار میں اپ لوڈ کو ختم یا خارج کردیں۔</translation>
         </message>
         <message>
-            <source>Choose readable files with distinct names.</source>
-            <translation>مختلف ناموں والی پڑھنے کی قابل فائلیں منتخب کریں۔</translation>
-        </message>
-        <message>
             <source>Sailfish Share opened DriveFish without delivering a file. Try sharing from Documents or Downloads.</source>
             <translation>سیلفش شیئر نے میگا فش کو فائل فراہم کیے بغیر کھول دیا ہے۔ دستاویزات یا ڈاؤن لوڈ سے شیئر کرنے کی کوشش کریں۔</translation>
         </message>
@@ -3564,10 +3540,6 @@
             <translation>قطار میں ڈاؤن لوڈ دستیاب نہیں ہے.</translation>
         </message>
         <message>
-            <source>Could not prepare the large queued download in Downloads.</source>
-            <translation>ڈاؤن لوڈ میں بڑی قطار ڈاؤن لوڈ تیار نہیں کیا جا سکا.</translation>
-        </message>
-        <message>
             <source>Could not prepare the queued download.</source>
             <translation>قطار ڈاؤن لوڈ کرنے کی تیاری نہیں کر سکا.</translation>
         </message>
@@ -3610,10 +3582,6 @@
             <translation>قطار منتقلی کے غلط نتائج.</translation>
         </message>
         <message>
-            <source>Saved in Downloads</source>
-            <translation>ڈاؤن لوڈ میں محفوظ</translation>
-        </message>
-        <message>
             <source>The transfer stopped or could not be saved.</source>
             <translation>منتقلی روک دی گئی یا محفوظ نہیں کی جا سکی۔</translation>
         </message>
@@ -3640,10 +3608,6 @@
         <message>
             <source>Protected transfer queue unavailable.</source>
             <translation>محفوظ منتقلی قطار دستیاب نہیں ہے.</translation>
-        </message>
-        <message>
-            <source>Could not save the file in Downloads.</source>
-            <translation>فائل کو ڈاؤن لوڈ میں محفوظ نہیں کیا جا سکا.</translation>
         </message>
         <message>
             <source>Could not clear private transfer staging.</source>
@@ -3842,12 +3806,44 @@
             <translation>آف لائن والٹ منتقل نہیں ہو سکا۔</translation>
         </message>
         <message>
-            <source>Reinsert the SD card to open the offline vault.</source>
-            <translation>آف لائن والٹ کھولنے کے لیے SD کارڈ دوبارہ لگائیں۔</translation>
-        </message>
-        <message>
             <source>Open DriveFish</source>
             <translation>میگا فش کھولیں</translation>
+        </message>
+        <message>
+            <source>Choose readable files or folders with distinct names.</source>
+            <translation>Choose readable files or folders with distinct names.</translation>
+        </message>
+        <message>
+            <source>Upload selection complete.</source>
+            <translation>Upload selection complete.</translation>
+        </message>
+        <message>
+            <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
+            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
+        </message>
+        <message>
+            <source>The default download folder is unavailable.</source>
+            <translation>The default download folder is unavailable.</translation>
+        </message>
+        <message>
+            <source>The queued download folder is unavailable.</source>
+            <translation>The queued download folder is unavailable.</translation>
+        </message>
+        <message>
+            <source>Could not prepare the queued download in its destination folder.</source>
+            <translation>Could not prepare the queued download in its destination folder.</translation>
+        </message>
+        <message>
+            <source>Saved in the destination folder</source>
+            <translation>Saved in the destination folder</translation>
+        </message>
+        <message>
+            <source>Could not save the file in the destination folder.</source>
+            <translation>Could not save the file in the destination folder.</translation>
+        </message>
+        <message>
+            <source>Reconnect the memory card or restore the offline storage folder.</source>
+            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
         </message>
     </context>
     <context>
@@ -4006,6 +4002,10 @@
             <source>Open in Sailfish</source>
             <translation>سیلفش میں کھل</translation>
         </message>
+        <message>
+            <source>This video could not be played here. Try opening it in Sailfish.</source>
+            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
+        </message>
     </context>
     <context>
         <name>NewFileRequestDialog</name>
@@ -4142,6 +4142,14 @@
             <source>Not enough free space.</source>
             <translation>کافی خالی جگہ نہیں ہے۔</translation>
         </message>
+        <message>
+            <source>Choose a storage folder</source>
+            <translation>Choose a storage folder</translation>
+        </message>
+        <message>
+            <source>Internal storage</source>
+            <translation>Internal storage</translation>
+        </message>
     </context>
     <context>
         <name>OfflinePage</name>
@@ -4261,6 +4269,34 @@
             <source>Available offline</source>
             <translation>آف لائن دستیاب</translation>
         </message>
+        <message>
+            <source>All files</source>
+            <translation>All files</translation>
+        </message>
+        <message>
+            <source>Photos</source>
+            <translation>تصاویر</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>ویڈیوز</translation>
+        </message>
+        <message>
+            <source>Audio</source>
+            <translation>آڈیو</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>دستاویزات</translation>
+        </message>
+        <message>
+            <source>Archives</source>
+            <translation>آرکائیو</translation>
+        </message>
+        <message>
+            <source>File type</source>
+            <translation>فائل کی قسم</translation>
+        </message>
     </context>
     <context>
         <name>OfflinePreviewPage</name>
@@ -4378,24 +4414,24 @@
             <translation>پی ڈی ایف کھولیں</translation>
         </message>
         <message>
-            <source>Previous page</source>
-            <translation>پچھلا صفحہ</translation>
-        </message>
-        <message>
             <source>%1 of %2</source>
             <translation>%1 سے %2</translation>
         </message>
         <message>
-            <source>Next page</source>
-            <translation>اگلا صفحہ</translation>
+            <source>Previous</source>
+            <translation>پچھلا</translation>
         </message>
         <message>
-            <source>Zoom in</source>
-            <translation>زوم میں</translation>
+            <source>Next</source>
+            <translation>اگلا</translation>
         </message>
         <message>
-            <source>Fit width</source>
-            <translation>مناسب چوڑائی</translation>
+            <source>Continuous</source>
+            <translation>Continuous</translation>
+        </message>
+        <message>
+            <source>Single page</source>
+            <translation>Single page</translation>
         </message>
     </context>
     <context>
@@ -4867,8 +4903,8 @@
             <translation>ڈاؤن لوڈ</translation>
         </message>
         <message>
-            <source>Use Downloads</source>
-            <translation>ڈاؤن لوڈ کا استعمال کریں</translation>
+            <source>Use default folder</source>
+            <translation>ڈیفالٹ فولڈر کا استعمال کریں</translation>
         </message>
     </context>
     <context>
@@ -5257,10 +5293,6 @@
             <translation>تشخیصی رپورٹ کاپی کریں</translation>
         </message>
         <message>
-            <source>Show Photos tab</source>
-            <translation>تصاویر کا ٹیب دکھائیں</translation>
-        </message>
-        <message>
             <source>MEGA account</source>
             <translation>میگا اکاؤنٹ</translation>
         </message>
@@ -5269,24 +5301,20 @@
             <translation>منتقلی</translation>
         </message>
         <message>
-            <source>Navigation</source>
-            <translation>نیویگیشن</translation>
-        </message>
-        <message>
-            <source>Photos is in the bottom bar</source>
-            <translation>تصاویر نیچے کی پٹی میں ہے</translation>
-        </message>
-        <message>
-            <source>Photos is a shortcut in Drive</source>
-            <translation>تصاویر ڈرائیو میں ایک شارٹ کٹ ہے</translation>
-        </message>
-        <message>
             <source>Account</source>
             <translation>اکاؤنٹ</translation>
         </message>
         <message>
             <source>Cloud storage</source>
             <translation>کلاؤڈ ذخیرہ</translation>
+        </message>
+        <message>
+            <source>Storage</source>
+            <translation>ذخیرہ</translation>
+        </message>
+        <message>
+            <source>Download and sync folders</source>
+            <translation>Download and sync folders</translation>
         </message>
     </context>
     <context>
@@ -5432,10 +5460,6 @@ Close and reopen the app.</source>
             <translation>ڈاؤن لوڈ کے لئے صرف مطابقت پذیری</translation>
         </message>
         <message>
-            <source>Choose an existing phone folder</source>
-            <translation>موجودہ فون فولڈر منتخب کریں</translation>
-        </message>
-        <message>
             <source>Camera roll</source>
             <translation>کیمرہ رول</translation>
         </message>
@@ -5462,6 +5486,10 @@ Close and reopen the app.</source>
         <message>
             <source>Sync changes in both directions. The local folder is readable by other apps. Use Offline files for an encrypted local copy.</source>
             <translation>دونوں سمتوں میں تبدیلیاں مطابقت پذیر کریں۔ مقامی فولڈر دوسرے ایپس کے ذریعہ قابل پڑھنے والا ہے۔ خفیہ کردہ مقامی کاپی کے لئے آف لائن فائلیں استعمال کریں۔</translation>
+        </message>
+        <message>
+            <source>Choose device or memory card folder</source>
+            <translation>Choose device or memory card folder</translation>
         </message>
     </context>
     <context>
@@ -5939,13 +5967,33 @@ Close and reopen the app.</source>
             <source>Resume folder copy</source>
             <translation>فولڈر کی کاپی جاری رکھیں</translation>
         </message>
+        <message>
+            <source>Transfer type</source>
+            <translation>Transfer type</translation>
+        </message>
+        <message>
+            <source>All transfers</source>
+            <translation>All transfers</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>ڈاؤن لوڈ</translation>
+        </message>
+        <message>
+            <source>Uploads</source>
+            <translation>Uploads</translation>
+        </message>
+        <message>
+            <source>Filter by filename</source>
+            <translation>Filter by filename</translation>
+        </message>
+        <message>
+            <source>No matching transfers.</source>
+            <translation>No matching transfers.</translation>
+        </message>
     </context>
     <context>
         <name>UploadDialog</name>
-        <message>
-            <source>Upload a folder</source>
-            <translation>ایک فولڈر اپ لوڈ کریں</translation>
-        </message>
         <message>
             <source>Import MEGA link</source>
             <translation>MEGA لنک درآمد کریں</translation>
@@ -5975,34 +6023,6 @@ Close and reopen the app.</source>
             <translation>منزل</translation>
         </message>
         <message>
-            <source>Location</source>
-            <translation>مقام</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>ڈاؤن لوڈ</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>دستاویزات</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>تصاویر</translation>
-        </message>
-        <message>
-            <source>Videos</source>
-            <translation>ویڈیوز</translation>
-        </message>
-        <message>
-            <source>Music</source>
-            <translation>موسیقی</translation>
-        </message>
-        <message>
-            <source>Removable storage</source>
-            <translation>ہٹنے والا ذخیرہ</translation>
-        </message>
-        <message>
             <source>Choose a file in Sailfish</source>
             <translation>Sailfish میں ایک فائل منتخب کریں</translation>
         </message>
@@ -6019,16 +6039,36 @@ Close and reopen the app.</source>
             <translation>یہاں کوئی قابل فائلیں نہیں ہیں.</translation>
         </message>
         <message>
-            <source>Select up to eight files with distinct names, up to 8 GiB each.</source>
-            <translation>مختلف ناموں کے ساتھ آٹھ تک فائلیں منتخب کریں، ہر ایک 8 جی بی تک.</translation>
-        </message>
-        <message>
             <source>Clear %1 selected</source>
             <translation>صاف %1 منتخب</translation>
         </message>
         <message>
             <source>Selected</source>
             <translation>منتخب</translation>
+        </message>
+        <message>
+            <source>Deselect this folder</source>
+            <translation>Deselect this folder</translation>
+        </message>
+        <message>
+            <source>Select this folder</source>
+            <translation>Select this folder</translation>
+        </message>
+        <message>
+            <source>Select a file up to 8 GiB.</source>
+            <translation>Select a file up to 8 GiB.</translation>
+        </message>
+        <message>
+            <source>Select up to eight files or folders. Open a folder to browse it, or tap its selection icon.</source>
+            <translation>Select up to eight files or folders. Open a folder to browse it, or tap its selection icon.</translation>
+        </message>
+        <message>
+            <source>Deselect folder</source>
+            <translation>Deselect folder</translation>
+        </message>
+        <message>
+            <source>Select folder</source>
+            <translation>Select folder</translation>
         </message>
     </context>
     <context>
@@ -6255,34 +6295,16 @@ Close and reopen the app.</source>
             <translation>نکلنے کا انتخاب</translation>
         </message>
         <message>
-            <source>Clear selection</source>
-            <translation>واضح انتخاب</translation>
-        </message>
-        <message>
             <source>Actions</source>
             <translation>اقدامات</translation>
         </message>
-    </context>
-    <context>
-        <name>WorkspaceDock</name>
         <message>
-            <source>Drive</source>
-            <translation>ڈرائیو</translation>
+            <source>All</source>
+            <translation>سب</translation>
         </message>
         <message>
-            <source>Photos</source>
-            <translation>تصاویر</translation>
-        </message>
-        <message>
-            <source>Offline</source>
-            <translation>آف لائن</translation>
-        </message>
-    </context>
-    <context>
-        <name>harbour-drivefish-for-mega</name>
-        <message>
-            <source>Photos</source>
-            <translation>تصاویر</translation>
+            <source>Clear</source>
+            <translation>Clear</translation>
         </message>
     </context>
     <context>
@@ -6290,6 +6312,103 @@ Close and reopen the app.</source>
         <message>
             <source>Back</source>
             <translation>واپس</translation>
+        </message>
+    </context>
+    <context>
+        <name>DeviceLocations</name>
+        <message>
+            <source>Location</source>
+            <translation>مقام</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>ڈاؤن لوڈ</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>دستاویزات</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>تصاویر</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>ویڈیوز</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>موسیقی</translation>
+        </message>
+        <message>
+            <source>Memory card</source>
+            <translation>Memory card</translation>
+        </message>
+        <message>
+            <source>Internal storage</source>
+            <translation>Internal storage</translation>
+        </message>
+        <message>
+            <source>Public</source>
+            <translation>Public</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewZoom</name>
+        <message>
+            <source>Zoom out</source>
+            <translation>Zoom out</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Reset zoom</source>
+            <translation>Reset zoom</translation>
+        </message>
+        <message>
+            <source>Zoom in</source>
+            <translation>زوم میں</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageSettingsPage</name>
+        <message>
+            <source>Storage</source>
+            <translation>ذخیرہ</translation>
+        </message>
+        <message>
+            <source>Default download folder</source>
+            <translation>Default download folder</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>ڈاؤن لوڈ</translation>
+        </message>
+        <message>
+            <source>Default sync folder</source>
+            <translation>Default sync folder</translation>
+        </message>
+        <message>
+            <source>Documents/DriveFishForMega</source>
+            <translation>Documents/DriveFishForMega</translation>
+        </message>
+        <message>
+            <source>DriveFish creates a subfolder here for each new sync pair unless you choose a folder when setting it up.</source>
+            <translation>DriveFish creates a subfolder here for each new sync pair unless you choose a folder when setting it up.</translation>
+        </message>
+        <message>
+            <source>Reset default folders</source>
+            <translation>Reset default folders</translation>
+        </message>
+        <message>
+            <source>Offline storage</source>
+            <translation>آف لائن اسٹوریج</translation>
+        </message>
+        <message>
+            <source>Unlock offline storage</source>
+            <translation>آف لائن اسٹوریج کو غیر مقفل کریں</translation>
         </message>
     </context>
 </TS>

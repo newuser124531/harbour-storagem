@@ -2,16 +2,14 @@ import QtQuick 2.0
 import Sailfish.Silica 1.0
 import "../components"
 
-WorkspacePage {
+Page {
     id: page
     property bool preferences: false
-    resumeSource: Qt.resolvedUrl("SettingsPage.qml")
-    resumeProperties: ({preferences: preferences})
 
     Rectangle { anchors.fill: parent; color: app.canvasColor; z: -1 }
 
     SilicaFlickable {
-        anchors { fill: parent; topMargin: app.topSafeInset; bottomMargin: page.tabBottomInset }
+        anchors { fill: parent; topMargin: app.topSafeInset; bottomMargin: app.bottomSafeInset }
         contentHeight: settings.height + app.units(18)
         clip: true
 
@@ -21,7 +19,7 @@ WorkspacePage {
             visible: !page.preferences
             MenuItem {
                 text: qsTr("Preferences")
-                onClicked: pageStack.push(page.resumeSource, {preferences: true})
+                onClicked: pageStack.push(Qt.resolvedUrl("SettingsPage.qml"), {preferences: true})
             }
             MenuItem {
                 text: qsTr("Copy diagnostic report")
@@ -43,23 +41,18 @@ WorkspacePage {
                 width: parent.width
                 visible: !page.preferences
 
-                WorkspaceSection { text: qsTr("Navigation") }
-                TextSwitch {
-                    width: parent.width
-                    leftMargin: app.workspaceMargin
-                    rightMargin: app.workspaceMargin
-                    text: qsTr("Show Photos tab")
-                    description: checked ? qsTr("Photos is in the bottom bar") : qsTr("Photos is a shortcut in Drive")
-                    checked: uiPrefs.photosTab
-                    automaticCheck: false
-                    onClicked: uiPrefs.photosTab = !checked
-                }
                 WorkspaceSection { text: qsTr("Appearance") }
                 HubRow {
                     kind: "appearance"
                     title: qsTr("Appearance")
                     detail: qsTr("Ambience, file layout and text size")
                     onClicked: pageStack.push(Qt.resolvedUrl("AppearancePage.qml"))
+                }
+                HubRow {
+                    kind: "storage"
+                    title: qsTr("Storage")
+                    detail: qsTr("Download and sync folders")
+                    onClicked: pageStack.push(Qt.resolvedUrl("StorageSettingsPage.qml"))
                 }
                 WorkspaceSection { text: qsTr("Account") }
                 HubRow {

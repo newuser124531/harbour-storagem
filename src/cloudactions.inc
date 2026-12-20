@@ -385,6 +385,11 @@ void LiveAccount::changeAlbum(const QString& operation,const QString& id,const Q
         if(!mf::drive::id(id.toStdString())||!displayed(value))return;
         if(operation=="ADD"){
             if(viewMode_=="RUBBISH"||viewMode_=="INCOMING"||viewMode_=="SHARED")return;
+            const auto eligible = std::any_of(browserEntries_.cbegin(),browserEntries_.cend(),[&](const QVariant& row) {
+                const auto entry=row.toMap();
+                return entry.value("id").toString()==value && canAddToAlbum(entry);
+            });
+            if (!eligible) return;
         }else if(viewMode_!="ALBUM"||viewTerm_!=id)return;
         argument=value.toLatin1();
     }else return;

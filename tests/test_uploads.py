@@ -76,9 +76,10 @@ int main(int argc,char** argv){
         self.assertIn('liveAccount.uploadDeviceFiles(selected.map(',qml)
         self.assertIn('liveAccount.queueDeviceUploads(dialog.selected.map(',qml)
         sharing=(ROOT/'src/sharing.inc').read_text()
-        self.assertIn('!exactDirectory(directory,false)',sharing)
-        self.assertIn('const auto canonical=readableSharedPath(path)',sharing)
-        self.assertIn('names.contains(name)',sharing)
+        self.assertIn('!approvedDeviceDirectory(directory)',sharing)
+        self.assertIn('const auto canonical = readableSharedPath(path)',sharing)
+        self.assertIn('readableDeviceFile(path).isEmpty()',sharing)
+        self.assertIn('names.contains(item.fileName())',sharing)
         self.assertIn('liveAccount.makeFolder(nameField.text)',qml)
         self.assertIn('Permissions=Internet;Secrets;Downloads',(ROOT/'harbour-drivefish-for-mega.desktop').read_text())
 

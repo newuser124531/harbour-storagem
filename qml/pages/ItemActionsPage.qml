@@ -1,7 +1,6 @@
 import QtQuick 2.0
 import Sailfish.Silica 1.0
 import "../components"
-import "../layout.js" as Layout
 
 Page {
     id:page
@@ -124,7 +123,7 @@ Page {
                     onClicked: pageStack.replace(Qt.resolvedUrl("VersionsPage.qml"), {itemId: itemId, itemName: entry.name})
                 }
                 HubRow { compactAction: true; arrow: false;
-                    visible: !entry.directory && !shared && !rubbish
+                    visible: !shared && !rubbish && liveAccount.canAddToAlbum(entry)
                     kind: "image"; title: qsTr("Add to album")
                     onClicked: pageStack.replace(Qt.resolvedUrl("AlbumsPage.qml"), {itemId: itemId, itemName: entry.name})
                 }
