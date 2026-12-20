@@ -2,24 +2,23 @@
 #include <QtEndian>
 #include "mediastream.h"
 #include "officereader.h"
-#include "../sdk-probe/live-next/media_wire.h"
-#include "../sdk-probe/live-next/transfer_batch.h"
-#include "../sdk-probe/live-next/upload_checkpoint.h"
-#include "../sdk-probe/live-next/mirror_wire.h"
-#include "../sdk-probe/live-next/file_requests.h"
-#include "../sdk-probe/live-next/session_list.h"
+#include "../sdk/worker/media_wire.h"
+#include "../sdk/worker/transfer_batch.h"
+#include "../sdk/worker/upload_checkpoint.h"
+#include "../sdk/worker/mirror_wire.h"
+#include "../sdk/worker/file_requests.h"
+#include "../sdk/worker/session_list.h"
 #include "foldersync.h"
-#include "../sdk-probe/live-next/sync_decision.h"
+#include "../sdk/worker/sync_decision.h"
 #include "uipreferences.h"
 #include <QCryptographicHash>
 #include <QRegExp>
 #include <QSaveFile>
-#include "accountpreview.h"
 #include <cerrno>
 #include "workerreply.h"
 #include "session_lifecycle.h"
-#include "../sdk-probe/live-next/account_wire.h"
-#include "../sdk-probe/live-next/account_access.h"
+#include "../sdk/worker/account_wire.h"
+#include "../sdk/worker/account_access.h"
 #include <QLocale>
 #include <QDBusConnection>
 #include <QDBusMessage>
@@ -29,10 +28,10 @@
 #include <QDesktopServices>
 #include <QUrl>
 #include <QUuid>
-#include "../sdk-probe/drive-next/download.h"
-#include "../sdk-probe/drive-next/upload.h"
-#include "../sdk-probe/drive-next/views.h"
-#include "../sdk-probe/drive-next/progress.h"
+#include "../sdk/drive/download.h"
+#include "../sdk/drive/upload.h"
+#include "../sdk/drive/views.h"
+#include "../sdk/drive/progress.h"
 #include <QDirIterator>
 #include <QFileInfo>
 #include <QDir>
@@ -48,10 +47,10 @@
 #include <QTextCodec>
 #include <QJsonArray>
 #include <QJsonDocument>
-#include "../sdk-probe/live-next/sharing.h"
-#include "../sdk-probe/live-next/cloud_actions.h"
-#include "../sdk-probe/live-next/device_centre.h"
-#include "../sdk-probe/live-next/plans.h"
+#include "../sdk/worker/sharing.h"
+#include "../sdk/worker/cloud_actions.h"
+#include "../sdk/worker/device_centre.h"
+#include "../sdk/worker/plans.h"
 #include <QDateTime>
 #include <QProcessEnvironment>
 #include <limits>
@@ -122,13 +121,9 @@ mf::download::Save publishDownload(const QString& source, const QString& directo
 }
 
 }
-LiveAccount::LiveAccount(AccountPreview& demo,UiPreferences& prefs,QObject* parent)
-    : LiveAccount(&demo,prefs,parent)
-{}
-LiveAccount::LiveAccount(UiPreferences& prefs):LiveAccount(nullptr,prefs,nullptr)
-{}
-LiveAccount::LiveAccount(AccountPreview* demo,UiPreferences& prefs,QObject* parent)
-    : QObject(parent), demo_(demo), prefs_(prefs), remembered_(nullptr,demo==nullptr), status_(QString())
+LiveAccount::LiveAccount(UiPreferences& prefs, Mode mode, QObject* parent)
+    : QObject(parent), mode_(mode), prefs_(prefs),
+      remembered_(nullptr, mode == Mode::BackgroundSync)
 {
     appLocked_=!backgroundSyncMode()&&appPasscodeEnabled();
     journalRetry_.setSingleShot(true);
@@ -241,7 +236,7 @@ std::unique_ptr<QTemporaryDir> LiveAccount::privateRamDirectory() const{
     QStringList parents;parents<<QStringLiteral("/run/user/%1").arg(qulonglong(geteuid()))<<QStringLiteral("/dev/shm")<<QStringLiteral("/tmp");
     for(const auto& parent:parents){struct statfs fs{};struct stat st{};const auto name=parent.toLocal8Bit();
         if(statfs(name.constData(),&fs)||fs.f_type!=TMPFS_MAGIC||lstat(name.constData(),&st)||!S_ISDIR(st.st_mode)||(st.st_uid!=geteuid()&&!(st.st_uid==0&&(st.st_mode&S_ISVTX))))continue;
-        std::unique_ptr<QTemporaryDir> candidate(new QTemporaryDir(parent+QStringLiteral("/megafish-live-XXXXXX")));
+        std::unique_ptr<QTemporaryDir> candidate(new QTemporaryDir(parent+QStringLiteral("/drivefish-live-XXXXXX")));
         if(!candidate->isValid())continue;
         const auto path=candidate->path().toLocal8Bit();
         if(lstat(path.constData(),&st)||!S_ISDIR(st.st_mode)||st.st_uid!=geteuid()||(st.st_mode&0777)!=0700||statfs(path.constData(),&fs)||fs.f_type!=TMPFS_MAGIC)continue;
@@ -266,11 +261,9 @@ void LiveAccount::writeTransferLimits()
        file.write(values)!=values.size()||!file.commit())
         append(tr("Could not apply transfer speed settings."));
 }
-bool LiveAccount::demoBusy()const{return demo_&&demo_->busy();}
 void LiveAccount::arm(){
     if(process_)return;
-    if(!foreground()&&!unattendedAuthorized_){append(tr("Start the trial in the active foreground as the normal app user."));return;}
-    if(demo_&&!demo_->prepareLiveTrial()){append(tr("A demo operation is still in progress. Finish it before starting the trial."));return;}
+    if(!foreground()&&!unattendedAuthorized_){append(tr("Open DriveFish"));return;}
     rlimit core{0,0};
     if(setrlimit(RLIMIT_CORE,&core)){const int code=errno;append(tr("Cannot disable core dumps (errno %1). No login attempted.").arg(code));return;}
     if(prctl(PR_SET_DUMPABLE,0,0,0,0)){const int code=errno;append(tr("Cannot protect process memory (errno %1). No login attempted.").arg(code));return;}
@@ -293,7 +286,10 @@ void LiveAccount::arm(){
         if (process_ == p)
             stop(tr("Worker exited (code %1, status %2).").arg(code).arg(int(exitStatus)));
     });
-    notify(tr("Starting disposable account worker."),tr("Preparing secure connection…"));deadline_.start(15000);p->start(QStringLiteral("/usr/libexec/harbour-megafish/megafish-live-worker"),QStringList()<<QStringLiteral("--disposable-gui")<<cache_->path(),QIODevice::ReadWrite);
+    append(tr("Preparing secure connection…"));
+    deadline_.start(15000);
+    p->start(QStringLiteral("/usr/libexec/harbour-drivefish-for-mega/drivefish-live-worker"),
+             {QStringLiteral("--session"), cache_->path()}, QIODevice::ReadWrite);
 }
 void LiveAccount::send(QByteArray& data,Expected expected,int timeout){
     if(!process_||(!foreground()&&!backgroundCommand(expected)&&!(syncing()&&canRunBackgroundSync()))||!started_||expected_!=None||process_->state()!=QProcess::Running){wipe(data);stop(tr("Worker not ready."));return;}

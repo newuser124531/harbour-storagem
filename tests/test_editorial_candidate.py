@@ -11,7 +11,7 @@ class EditorialTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as td:
             binary=pathlib.Path(td)/'export'
             subprocess.run(['c++','-std=c++17','-Wall','-Wextra','-Werror',str(ROOT/'tests/session_export_test.cpp'),'-o',str(binary)],check=True)
-            self.assertIn(b'MEGAFISH SESSION EXPORT TESTS PASS',subprocess.check_output([str(binary)],timeout=10))
+            self.assertIn(b'DRIVEFISH SESSION EXPORT TESTS PASS',subprocess.check_output([str(binary)],timeout=10))
     @unittest.skipUnless(shutil.which('node'),'JavaScript runtime required')
     def test_layout(self):
         js=(ROOT/'qml/layout.js').read_text().replace('.pragma library','',1)
@@ -105,7 +105,7 @@ assert.deepEqual(batchIds, []);
         subprocess.run(['node','-e',js],check=True,timeout=10)
     @unittest.skipUnless(shutil.which('node'),'JavaScript runtime required')
     def test_workspace_tabs_restore_browsing_branches(self):
-        shell=(ROOT/'qml/harbour-megafish.qml').read_text()
+        shell=(ROOT/'qml/harbour-drivefish-for-mega.qml').read_text()
         navigation=shell[shell.index('    function showTransfers()'):shell.index('    Connections {')]
         js=r'''
 const assert = require('node:assert/strict');
@@ -166,9 +166,9 @@ assert.equal(currentWorkspaceTab, 'offline');
     def test_storage_and_ui_boundaries(self):
         storage=(ROOT/'src/rememberedsession.cpp').read_text()
         gui=(ROOT/'src/accountgui.inc').read_text()
-        worker=(ROOT/'sdk-probe/live-next/session_export.h').read_text()
+        worker=(ROOT/'sdk/worker/session_export.h').read_text()
         workspace=(ROOT/'qml/pages/CloudWorkspace.qml').read_text()
-        shell=(ROOT/'qml/harbour-megafish.qml').read_text()
+        shell=(ROOT/'qml/harbour-drivefish-for-mega.qml').read_text()
         for marker in ('org.sailfishos.secrets.plugin.encryptedstorage.sqlcipher','SecretManager::OwnerOnlyMode','SecretManager::DeviceLockKeepUnlocked','SecretManager::PreventInteraction','SecretManager::SystemInteraction','inflight-boot','epoch==epoch_','DeleteCollectionRequest'):
             self.assertIn(marker,storage)
         self.assertIn('return !pending.isEmpty()&&pending==boot_;',storage)
@@ -209,4 +209,4 @@ assert.equal(currentWorkspaceTab, 'offline');
         self.assertIn('row.value(QStringLiteral("success")).toBool()',gui[i:])
         self.assertIn('!file.isSymLink()',gui)
         self.assertIn('Screen.bottomCutout',shell)
-        self.assertIn('sdk-probe/vault/envelope_test.cpp',(ROOT/'tools/ci-sdk.sh').read_text())
+        self.assertIn('sdk/vault/envelope_test.cpp',(ROOT/'tools/ci-sdk.sh').read_text())

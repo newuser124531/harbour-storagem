@@ -1,4 +1,4 @@
-<p align="center"><img src="icons/256x256/harbour-megafish.png" width="112" alt="DriveFish for MEGA icon"></p>
+<p align="center"><img src="icons/256x256/harbour-drivefish-for-mega.png" width="112" alt="DriveFish for MEGA icon"></p>
 
 # DriveFish for MEGA
 
@@ -11,11 +11,11 @@ DriveFish for MEGA is an independent, native Sailfish OS client for MEGA cloud s
 - Keep encrypted offline copies on the phone or a microSD card. Configure two-way folder sync or camera backup where supported.
 - Use MEGA two-factor authentication, switch between saved accounts and manage links and File Requests.
 
-**Release status.** The first `harbour-drivefish-for-mega` build is a private release candidate for Sailfish OS 5.2 on ARM64. The renamed upgrade, intermittent system authentication and Jolla compatibility remain under qualification. See the [release checklist](docs/RELEASE-CHECKLIST.md) and [feature tracker](docs/MegaFish-feature-tracker.md).
+**Release status.** `harbour-drivefish-for-mega` is a private release candidate for Sailfish OS 5.2 on ARM64. It installs as a separate app with its own sign-in and storage. Jolla installation, Sailfish sharing and intermittent system authentication remain under qualification. See the [release checklist](docs/RELEASE-CHECKLIST.md) and [feature tracker](docs/FEATURE-TRACKER.md).
 
 ## Install
 
-Download the matching ARM64 RPM and checksum from [GitHub Releases](https://github.com/newuser124531/drivefish-for-mega/releases) when a build is available. Close DriveFish before installing or upgrading. The [installation guide](docs/INSTALLATION.md) covers Harpoon, the change from the original RPM and device checks.
+Download the matching ARM64 RPM and checksum from [GitHub Releases](https://github.com/newuser124531/drivefish-for-mega/releases) when a build is available. Close DriveFish before installing or upgrading. The [installation guide](docs/INSTALLATION.md) covers Harpoon, sign-in and device checks.
 
 ## Documentation
 

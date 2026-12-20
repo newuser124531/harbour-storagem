@@ -18,10 +18,8 @@
 #include <QHash>
 #include <QSet>
 class MediaStream;
-class AccountPreview;
 class UiPreferences;
 struct FolderSync;
-// Disposable accounts only until security qualification is complete.
 // Saved tokens use Sailfish Secrets. Offline data uses the account-bound vault.
 class LiveAccount : public QObject {
     Q_OBJECT
@@ -145,8 +143,8 @@ class LiveAccount : public QObject {
     Q_PROPERTY(bool canSync READ canSync NOTIFY changed)
     Q_PROPERTY(QVariantList offlineCopies READ offlineCopies NOTIFY changed)
 public:
-    explicit LiveAccount(AccountPreview& demo, UiPreferences& prefs, QObject* parent=nullptr);
-    explicit LiveAccount(UiPreferences& prefs);
+    enum class Mode { Interactive, BackgroundSync };
+    explicit LiveAccount(UiPreferences& prefs, Mode mode, QObject* parent = nullptr);
     void runUnattended(bool watch);
     ~LiveAccount() override;
     QString status()const{return status_;}
@@ -224,7 +222,7 @@ public:
     bool hasSavedSession()const{return remembered_.hasRecord();}
     bool canRestoreSaved()const {
         return idle() && !switchingAccount_ && foreground() && !screenOff_ && !touchLocked_ &&
-               remembered_.canRestore() && !demoBusy();
+               remembered_.canRestore();
     }
     bool canForgetSaved()const{return foreground()&&!busy()&&(idle()||active())&&remembered_.canErase();}
     bool canRemember()const {
@@ -489,11 +487,10 @@ private slots:
     void touchLockState(const QString& value);
     void chargerState(const QString& value);
 private:
-    LiveAccount(AccountPreview* demo,UiPreferences& prefs,QObject* parent);
     void advanceUnattended();
     void checkUnattended();
     void finishUnattended(bool ok);
-    bool backgroundSyncMode() const{return demo_==nullptr;}
+    bool backgroundSyncMode() const{return mode_ == Mode::BackgroundSync;}
     enum Phase{Idle,Starting,Ready,Mfa,Active};
     enum Expected{None,ReadyReply,LoginReply,PageReply,LogoutReply,DownloadReply,UploadReply,FolderReply,ManageReply,AccountReply,SessionReply,LinkReply,ThumbnailReply,SyncPageReply,SyncWriteReply,CloudReply,QueuedUploadReply,MediaOpenReply,MediaReadReply,SwitchReply,FileRequestReply,VaultOpenReply,VaultReadReply,TransferBatchReply,FileRequestCatalogReply,AccountAccessReply,QueueUploadCheckReply};
     bool handleAccountAccessReply(bool exited);
@@ -524,7 +521,6 @@ private:
     void endFolderSync(const QString& message,bool restorePage=true);
     bool savePairRule(const QString& id,const QJsonObject& rule);
     void restoreSyncView();
-    bool demoBusy()const;
     void finishAccountSwitch(const QString& profile);
     void requestAccount(bool initial);
     bool handleAccountReply(bool exited);
@@ -642,7 +638,7 @@ private:
     void extraManagement(QByteArray command,const QString& action,int deadline);
     bool displayed(const QString& id)const;
     bool acceptPage();
-    AccountPreview* const demo_;
+    const Mode mode_;
     UiPreferences& prefs_;
     void rebuildSyncWatches(const QJsonObject& rules);
     void noteLocalSyncChange(const QString& path);

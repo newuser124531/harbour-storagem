@@ -27,6 +27,7 @@ QByteArray LiveAccount::uploadProgressId(const QJsonObject& job)const
     QJsonArray identity{accountIdentity_,job.value("folder"),job.value("name"),job.value("path"),
         job.value("bytes"),job.value("hash"),job.value("stamp")};
     if(job.contains("replacing"))identity.append(job.value("replacing"));
+    // Keep the format tag so existing encrypted upload checkpoints still match.
     return QCryptographicHash::hash("MegaFish upload v1\n"+QJsonDocument(identity).toJson(QJsonDocument::Compact),
                                     QCryptographicHash::Sha256);
 }
@@ -833,7 +834,7 @@ void LiveAccount::postNotification(const QString& message)
     const auto service = QStringLiteral("org.freedesktop.Notifications");
     auto call = QDBusMessage::createMethodCall(service, QStringLiteral("/org/freedesktop/Notifications"),
                                                service, QStringLiteral("Notify"));
-    call.setArguments(QVariantList{QStringLiteral("DriveFish for MEGA"), uint(0), QStringLiteral("harbour-megafish"),
-        message, QString(), QVariant::fromValue(QStringList()), QVariantMap{{"desktop-entry", "harbour-megafish"}}, -1});
+    call.setArguments(QVariantList{QStringLiteral("DriveFish for MEGA"), uint(0), QStringLiteral("harbour-drivefish-for-mega"),
+        message, QString(), QVariant::fromValue(QStringList()), QVariantMap{{"desktop-entry", "harbour-drivefish-for-mega"}}, -1});
     QDBusConnection::sessionBus().asyncCall(call, 2000);
 }

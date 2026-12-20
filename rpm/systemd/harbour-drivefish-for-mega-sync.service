@@ -1,0 +1,8 @@
+[Unit]
+Description=DriveFish for MEGA unattended sync
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/sailjail -p harbour-drivefish-for-mega-sync.desktop -- /usr/bin/harbour-drivefish-for-mega --sync-watch
+TimeoutStartSec=110min
+KillMode=control-group

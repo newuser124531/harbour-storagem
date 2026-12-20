@@ -48,7 +48,7 @@ cmake --install "$work/heif-build"
 c++ -std=c++20 $flags -fPIE -pie $link_flags -Wall -Wextra -Werror \
     -isystem "$prefix/include" -L"$prefix/lib" -Wl,-rpath,'$ORIGIN' \
     -Wl,-rpath-link,"$prefix/lib" "$source_root/image-preview/main.cpp" \
-    -lheif -lraw_r -o "$output/megafish-preview"
+    -lheif -lraw_r -o "$output/drivefish-preview"
 for library in libde265 libheif libraw_r; do
     shared="$prefix/lib/$library.so"
     soname="$(readelf -d "$shared" | sed -n '/(SONAME)/s/.*\[\(.*\)\].*/\1/p')"

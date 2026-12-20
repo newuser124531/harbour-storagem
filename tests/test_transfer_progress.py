@@ -44,11 +44,11 @@ int main(int argc,char** argv){
 '''
         with tempfile.TemporaryDirectory() as td:
             p=pathlib.Path(td);(p/'test.cpp').write_text(source)
-            subprocess.run(['c++','-std=c++11','-Wall','-Wextra','-Werror','-I'+str(ROOT/'sdk-probe/drive-next'),str(p/'test.cpp'),'-o',str(p/'test')],check=True)
+            subprocess.run(['c++','-std=c++11','-Wall','-Wextra','-Werror','-I'+str(ROOT/'sdk/drive'),str(p/'test.cpp'),'-o',str(p/'test')],check=True)
             subprocess.run([str(p/'test'),str(p)],check=True,timeout=10)
 
     def test_actual_sdk_callback_and_ui_deadline(self):
-        worker=(ROOT/'sdk-probe/disposable-account/live_backend.h').read_text()
+        worker=(ROOT/'sdk/backend/live_backend.h').read_text()
         controller=(ROOT/'src/liveaccount.cpp').read_text()
         self.assertIn('void onTransferUpdate(',worker)
         self.assertIn('getTransferredBytes()',worker)

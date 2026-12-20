@@ -1,8 +1,8 @@
 #include "offlinevault.h"
-#include "../sdk-probe/drive-next/download.h"
-#include "../sdk-probe/live-next/file_requests.h"
-#include "../sdk-probe/live-next/upload_checkpoint.h"
-#include "../sdk-probe/vault/envelope.h"
+#include "../sdk/drive/download.h"
+#include "../sdk/worker/file_requests.h"
+#include "../sdk/worker/upload_checkpoint.h"
+#include "../sdk/vault/envelope.h"
 
 #include <QDateTime>
 #include <QDir>

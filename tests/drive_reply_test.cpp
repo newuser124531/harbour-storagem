@@ -1,5 +1,5 @@
 #include "../src/workerreply.h"
-#include "../sdk-probe/drive-next/demo_drive.h"
+#include "drive_fixture.h"
 #include <cassert>
 #include <iostream>
 using namespace mf;
@@ -38,5 +38,5 @@ int main() {
     assert(demo.list("ROOT",0,p));p.entries[0].name=std::string(drive::maxName+1,'a');assert(drive::encode(p)=="DRIVE-ERROR\n");
     assert(demo.list("ROOT",0,p));p.entries[0].name=std::string("x\0y",3);assert(drive::encode(p)=="DRIVE-ERROR\n");
     assert(!drive::decode("DRIVE|0000000000000001|-|0|1|61\nEND\n",q));
-    std::cout<<"MEGAFISH DRIVE/REPLY PASS\n";
+    std::cout<<"DRIVEFISH DRIVE/REPLY PASS\n";
 }

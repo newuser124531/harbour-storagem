@@ -6,4 +6,4 @@ Run `bash tools/test.sh` for host checks and `python3 tools/check-translations.p
 
 Build artefacts are staged under `dist/ci-release`. Retain the RPM, SHA-256 files, SDK provenance, feature tracker and the GPL corresponding source. The native GitHub Actions workflow can be dispatched manually to build the same artefacts. Follow the [release checklist](RELEASE-CHECKLIST.md).
 
-Build the optional FUSE feature with `MEGAFISH_ENABLE_FUSE=yes` and the matching runtime. The standard build remains free of FUSE runtime dependencies.
+The standard RPM has no FUSE dependency. For the optional read-only mount, build with `DRIVEFISH_ENABLE_FUSE=yes` and install the matching FUSE runtime on the phone. Set `DRIVEFISH_FUSE_API=2` or `3` when the phone requires that version.

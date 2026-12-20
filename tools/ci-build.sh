@@ -10,15 +10,15 @@ case "${1-}" in
     --local) local_build=true ;;
     *) echo 'Usage: tools/ci-build.sh [--local]' >&2; exit 2 ;;
 esac
-case "${MEGAFISH_ENABLE_FUSE:-no}" in
-    yes) megafish_fuse=yes ;;
-    no|auto) megafish_fuse=no ;;
-    *) echo 'Set MEGAFISH_ENABLE_FUSE to yes or no.' >&2; exit 2 ;;
+case "${DRIVEFISH_ENABLE_FUSE:-no}" in
+    yes) drivefish_fuse=yes ;;
+    no) drivefish_fuse=no ;;
+    *) echo 'Set DRIVEFISH_ENABLE_FUSE to yes or no.' >&2; exit 2 ;;
 esac
-megafish_fuse_api="${MEGAFISH_FUSE_API:-auto}"
-case "$megafish_fuse_api" in
+drivefish_fuse_api="${DRIVEFISH_FUSE_API:-auto}"
+case "$drivefish_fuse_api" in
     auto|2|3) ;;
-    *) echo 'Set MEGAFISH_FUSE_API to auto, 2 or 3.' >&2; exit 2 ;;
+    *) echo 'Set DRIVEFISH_FUSE_API to auto, 2 or 3.' >&2; exit 2 ;;
 esac
 test -z "$(git status --porcelain)"
 source third_party/mega-sdk.lock
@@ -29,7 +29,7 @@ if "$local_build"; then
     image_id="$(docker image inspect --format '{{.Id}}' "$image_digest")"
     test "$image_id" = "$image_digest"
 fi
-transport="$root/third_party/patches/megafish-sdk-v10.22.0-strict-transport.patch"
+transport="$root/third_party/patches/mega-sdk-v10.22.0-strict-transport.patch"
 version="$(cat VERSION)"
 work="$(mktemp -d "$root/dist-ci.XXXXXXXX")"
 container=
@@ -54,9 +54,9 @@ if grep -Eq '^[-+U]' "$work/output/submodules.txt"; then exit 1; fi
 if [ ! -s "$work/output/submodules.txt" ]; then
     printf 'No submodules at the pinned SDK revision.\n' > "$work/output/submodules.txt"
 fi
-MEGAFISH_SDK_SOURCE_DIR="$sdk" bash tools/review-auth-foundation.sh
+DRIVEFISH_SDK_SOURCE_DIR="$sdk" bash tools/review-auth-foundation.sh
 if ! "$local_build"; then
-    MEGAFISH_SDK_SOURCE_DIR="$sdk" bash tools/check-drive-api.sh
+    DRIVEFISH_SDK_SOURCE_DIR="$sdk" bash tools/check-drive-api.sh
 fi
 bash tools/test.sh
 archive="$root/.deps/source-archives"
@@ -115,15 +115,15 @@ container="$(docker create --rm --pull=never --platform linux/arm64 --network br
     -v "$work/app:/input/app:ro" \
     "$image_id" -c 'exec sleep 2147483647')"
 docker start "$container" >/dev/null
-docker exec -e "MEGAFISH_ENABLE_FUSE=$megafish_fuse" -e "MEGAFISH_FUSE_API=$megafish_fuse_api" "$container" /bin/bash -c '
+docker exec -e "DRIVEFISH_ENABLE_FUSE=$drivefish_fuse" -e "DRIVEFISH_FUSE_API=$drivefish_fuse_api" "$container" /bin/bash -c '
     set -euo pipefail
     mkdir -p /output
     zypper --non-interactive refresh
     zypper --non-interactive install --no-recommends cmake openssl-devel libcurl-devel sqlite-devel zlib-devel c-ares-devel "pkgconfig(icu-i18n)" "pkgconfig(icu-uc)"
     zypper --non-interactive install --no-recommends "pkgconfig(gstreamer-1.0)" \
         "pkgconfig(gstreamer-app-1.0)" "pkgconfig(gstreamer-video-1.0)"
-    if [ "$MEGAFISH_ENABLE_FUSE" = yes ]; then
-        case "$MEGAFISH_FUSE_API" in
+    if [ "$DRIVEFISH_ENABLE_FUSE" = yes ]; then
+        case "$DRIVEFISH_FUSE_API" in
             2) zypper --non-interactive install --no-recommends "pkgconfig(fuse)" ;;
             3) zypper --non-interactive install --no-recommends "pkgconfig(fuse3)" ;;
             auto) zypper --non-interactive install --no-recommends "pkgconfig(fuse3)" ||
@@ -134,10 +134,10 @@ docker exec -e "MEGAFISH_ENABLE_FUSE=$megafish_fuse" -e "MEGAFISH_FUSE_API=$mega
 '
 docker network disconnect bridge "$container"
 test "$(docker inspect --format '{{len .NetworkSettings.Networks}}' "$container")" = 0
-docker exec -e "MEGAFISH_ENABLE_FUSE=$megafish_fuse" -e "MEGAFISH_FUSE_API=$megafish_fuse_api" \
+docker exec -e "DRIVEFISH_ENABLE_FUSE=$drivefish_fuse" -e "DRIVEFISH_FUSE_API=$drivefish_fuse_api" \
     "$container" /bin/bash /input/app/tools/ci-sdk.sh
 docker exec "$container" /bin/bash /input/app/tools/build-image-codecs.sh \
-    /input/archives /megafish-image-codec-build /output/image-codecs
+    /input/archives /drivefish-image-codec-build /output/image-codecs
 # Unpack on the host as the build user so the host can remove the staging tree.
 docker exec "$container" tar -C /output -cf - . |
     tar --no-same-owner -xf - -C "$work/output"
@@ -160,27 +160,45 @@ metadata="$(docker run --rm --pull=never --network none --platform linux/arm64 -
 test "$metadata" = "harbour-drivefish-for-mega $version aarch64"
 obsoletes="$(docker run --rm --pull=never --network none --platform linux/arm64 --entrypoint /usr/bin/rpm \
     -v "$rpm:/candidate.rpm:ro" "$image_id" -qp --obsoletes /candidate.rpm)"
-grep -Fxq "harbour-megafish < $version" <<< "$obsoletes"
+provides="$(docker run --rm --pull=never --network none --platform linux/arm64 --entrypoint /usr/bin/rpm \
+    -v "$rpm:/candidate.rpm:ro" "$image_id" -qp --provides /candidate.rpm)"
+if grep -Eq '^harbour-megafish([[:space:]]|$)' <<< "$obsoletes"$'\n'"$provides"; then
+    echo 'DriveFish must install independently of the original MegaFish package.' >&2
+    exit 1
+fi
 contents="$(docker run --rm --pull=never --network none --platform linux/arm64 --entrypoint /usr/bin/rpm \
     -v "$rpm:/candidate.rpm:ro" "$image_id" -qpl /candidate.rpm)"
-grep -Fxq "/usr/bin/harbour-megafish" <<< "$contents"
-grep -Fxq "/usr/share/applications/harbour-megafish.desktop" <<< "$contents"
-grep -Fxq "/usr/libexec/harbour-megafish/megafish-media-worker" <<< "$contents"
-for codec in "$work/output/image-codecs/megafish-preview" "$work/output/image-codecs/"*.so.*; do
+grep -Fxq "/usr/bin/harbour-drivefish-for-mega" <<< "$contents"
+grep -Fxq "/usr/share/applications/harbour-drivefish-for-mega.desktop" <<< "$contents"
+grep -Fxq "/usr/share/applications/harbour-drivefish-for-mega-sync.desktop" <<< "$contents"
+grep -Fxq "/usr/lib/systemd/user/harbour-drivefish-for-mega-sync.service" <<< "$contents"
+grep -Fxq "/usr/lib/systemd/user/harbour-drivefish-for-mega-sync.timer" <<< "$contents"
+if grep -Eq '/harbour-megafish([./-]|$)' <<< "$contents"; then
+    echo 'The RPM contains files under the original MegaFish identity.' >&2
+    exit 1
+fi
+for helper in drivefish-live-worker drivefish-media-worker; do
+    grep -Fxq "/usr/libexec/harbour-drivefish-for-mega/$helper" <<< "$contents"
+done
+if grep -Eq '/(AccountPage\.qml|DiagnosticsPage\.qml|drivefish-sdk-check|megafish-[^/]*)$' <<< "$contents"; then
+    echo 'The RPM contains retired helpers or pages.' >&2
+    exit 1
+fi
+for codec in "$work/output/image-codecs/drivefish-preview" "$work/output/image-codecs/"*.so.*; do
     test -f "$codec"
-    grep -Fxq "/usr/libexec/harbour-megafish/image-codecs/${codec##*/}" <<< "$contents"
+    grep -Fxq "/usr/libexec/harbour-drivefish-for-mega/image-codecs/${codec##*/}" <<< "$contents"
 done
 requires="$(docker run --rm --pull=never --network none --platform linux/arm64 --entrypoint /usr/bin/rpm \
     -v "$rpm:/candidate.rpm:ro" "$image_id" -qp --requires /candidate.rpm)"
-if [ "$megafish_fuse" = no ]; then
+if [ "$drivefish_fuse" = no ]; then
     if grep -Ei '^libfuse([0-9]+)?[.]so([.()]|[[:space:]]|$)' <<< "$requires"; then
-        echo 'Standard MegaFish RPM unexpectedly requires the FUSE runtime.' >&2
+        echo 'Standard DriveFish RPM unexpectedly requires the FUSE runtime.' >&2
         exit 1
     fi
     echo 'Standard RPM verified without FUSE runtime requirements.'
-elif [ "$megafish_fuse_api" = 2 ]; then
+elif [ "$drivefish_fuse_api" = 2 ]; then
     grep -E '^libfuse[.]so[.]2([.(]|[[:space:]]|$)' <<< "$requires"
-elif [ "$megafish_fuse_api" = 3 ]; then
+elif [ "$drivefish_fuse_api" = 3 ]; then
     grep -E '^libfuse3[.]so[.]' <<< "$requires"
 fi
 release="$root/dist/ci-release"
@@ -189,7 +207,7 @@ cp "$stage/sdk-artifacts/sdk-provenance.json" "$release/"
 release_source="drivefish-for-mega-$version-corresponding-source"
 bash tools/package-release-source.sh "$sdk" "$archive" "$stage/sdk-artifacts/sdk-provenance.json" "$work/$release_source"
 tar -czf "$release/$release_source.tar.gz" -C "$work" "$release_source"
-python3 - "$release" "$version" "$(git rev-parse HEAD)" "$megafish_fuse" "$stage/docs/MegaFish-feature-tracker.md" "$release_source.tar.gz" <<'PY'
+python3 - "$release" "$version" "$(git rev-parse HEAD)" "$drivefish_fuse" "$stage/docs/FEATURE-TRACKER.md" "$release_source.tar.gz" <<'PY'
 import hashlib,json,pathlib,sys
 out=pathlib.Path(sys.argv[1])
 version,commit,fuse,tracker_source,release_source=sys.argv[2:]

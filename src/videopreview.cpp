@@ -5,8 +5,8 @@
 #include <QPainter>
 #include <QProcess>
 
-#ifndef MEGAFISH_MEDIA_WORKER_PATH
-#define MEGAFISH_MEDIA_WORKER_PATH "/usr/libexec/harbour-megafish/megafish-media-worker"
+#ifndef DRIVEFISH_MEDIA_WORKER_PATH
+#define DRIVEFISH_MEDIA_WORKER_PATH "/usr/libexec/harbour-drivefish-for-mega/drivefish-media-worker"
 #endif
 
 VideoPreview::VideoPreview(QQuickItem* parent) : QQuickPaintedItem(parent)
@@ -85,7 +85,7 @@ void VideoPreview::start(bool software)
     auto* process = new QProcess(QCoreApplication::instance());
     worker_ = process;
     process->setStandardErrorFile(QProcess::nullDevice());
-    process->setProgram(QStringLiteral(MEGAFISH_MEDIA_WORKER_PATH));
+    process->setProgram(QStringLiteral(DRIVEFISH_MEDIA_WORKER_PATH));
     const auto options = video_ ? (software ? "VIDEO SW " : "VIDEO AUTO ") : "AUDIO AUTO ";
     connect(process, &QProcess::started, this, [this, process, options] {
         process->write(options + source_.toEncoded() + '\n');
@@ -105,7 +105,7 @@ void VideoPreview::start(bool software)
     });
     loading_ = true;
     startupTimer_.start(source_.isLocalFile() ? 15000 : 45000);
-    qInfo("MEGAFISH_MEDIA start kind=%s decoder=%s source=%s", video_ ? "video" : "audio",
+    qInfo("DRIVEFISH_MEDIA start kind=%s decoder=%s source=%s", video_ ? "video" : "audio",
           software ? "software" : "system", source_.isLocalFile() ? "local" : "stream");
     process->start();
     emit playbackChanged();
@@ -114,7 +114,7 @@ void VideoPreview::start(bool software)
 void VideoPreview::failedAttempt(const char* reason)
 {
     const bool retry = software_ && !startedPlayback_;
-    qWarning("MEGAFISH_MEDIA failure reason=%s retry=%d", reason, int(retry));
+    qWarning("DRIVEFISH_MEDIA failure reason=%s retry=%d", reason, int(retry));
     reset();
     if (retry) {
         start(false);
@@ -155,7 +155,7 @@ void VideoPreview::readWorker()
                                 frameHeight_, frameWidth_ * 4, QImage::Format_RGB32).copy();
                 displaySize_ = QSize(displayWidth_, frameHeight_);
             }
-            if (!startedPlayback_) qInfo("MEGAFISH_MEDIA first-frame %dx%d", frameWidth_, frameHeight_);
+            if (!startedPlayback_) qInfo("DRIVEFISH_MEDIA first-frame %dx%d", frameWidth_, frameHeight_);
             startedPlayback_ = true;
             startupTimer_.stop();
             frameBytes_ = 0;

@@ -85,10 +85,10 @@ void LiveAccount::receive(QProcess* p,bool exited){
             return;
         } else if (restoringSaved_ && (expired.startsWith(output_) || unavailable.startsWith(output_))) {
             if (output_==expired) {
-                append(QStringLiteral("MEGAFISH_SAVED_SESSION_EXPIRED"),false);
+                append(QStringLiteral("DRIVEFISH_SAVED_SESSION_EXPIRED"),false);
                 stop(tr("The saved MEGA session has expired. Choose Sign in with password to reconnect."),false,true);
             } else if (output_==unavailable) {
-                append(QStringLiteral("MEGAFISH_SAVED_SESSION_UNAVAILABLE"),false);
+                append(QStringLiteral("DRIVEFISH_SAVED_SESSION_UNAVAILABLE"),false);
                 stop(tr("Could not reconnect to MEGA. Check your connection and retry."),false,true);
             }
             return;
@@ -100,7 +100,7 @@ void LiveAccount::receive(QProcess* p,bool exited){
     if(kind==DownloadReply||kind==UploadReply)clearProgress();
     const bool cancelled = cancelRequested_ && (output_ == "DOWNLOAD-REFUSED\n" || output_ == "UPLOAD-REFUSED\n");
     if (kind == DownloadReply || kind == UploadReply) cancelRequested_ = false;
-    if(kind==ReadyReply){phase_=Ready;notify(tr("Ready for disposable account sign-in."),QString());if(!pendingLogin_.isEmpty()){wipe(output_);submitPendingLogin();return;}}
+    if(kind==ReadyReply){phase_=Ready;notify(QStringLiteral("DRIVEFISH_WORKER_READY"),QString());if(!pendingLogin_.isEmpty()){wipe(output_);submitPendingLogin();return;}}
     else if(kind==LoginReply){
         if(output_=="MFA\n"){
             phase_=Mfa;
@@ -115,7 +115,7 @@ void LiveAccount::receive(QProcess* p,bool exited){
             if (restored) storageStatus_ = offline_.ready() ? tr("Saved sign-in and encrypted offline storage unlocked.") :
                                                            tr("Signed in. Encrypted offline storage could not be opened.");
             requestAccount(true);
-            append(restored ? QStringLiteral("MEGAFISH_SAVED_SESSION_CONNECTED") :
+            append(restored ? QStringLiteral("DRIVEFISH_SAVED_SESSION_CONNECTED") :
                                tr("LIVE LOGIN AND NODE FETCH PASS."),false);
             return;
         }
@@ -202,7 +202,7 @@ void LiveAccount::receive(QProcess* p,bool exited){
             }else{
                 if(!directory.isEmpty()&&(downloadFolder_.isEmpty()||approvedDeviceDirectory(directory)))
                     saved=publishDownload(source,directory,downloadName_,downloadBytes_,openAfterDownload_||shareAfterDownload_);
-                if(!QFile::remove(source)){stop(tr("Could not remove private download staging file; trial stopped."));return;}
+                if(!QFile::remove(source)){stop(tr("Could not clear private download staging."));return;}
             }
             if(saved==mf::download::Save::Complete){
                 transferName_=downloadName_;
@@ -278,7 +278,7 @@ void LiveAccount::receive(QProcess* p,bool exited){
             sharedDestination_.clear();
         }
         append(cancelled ? tr("Transfer cancelled.") :
-            tr("Cloud change refused: name already exists, destination changed or trial limit reached."));
+            tr("Cloud change not confirmed."));
     }
     else if(kind==ManageReply){
         const QString action=managementAction_;

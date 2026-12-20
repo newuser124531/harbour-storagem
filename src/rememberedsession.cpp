@@ -1,6 +1,6 @@
 #include "rememberedsession.h"
 #include "offlinevault.h"
-#include "../sdk-probe/live-next/account_wire.h"
+#include "../sdk/worker/account_wire.h"
 #include <Secrets/createcollectionrequest.h>
 #include <Secrets/storesecretrequest.h>
 #include <Secrets/storedsecretrequest.h>
@@ -235,7 +235,7 @@ bool RememberedSession::foreground() const{
     return !background_&&getuid()!=0&&getuid()==geteuid()&&getgid()==getegid()&&
         QGuiApplication::applicationState()==Qt::ApplicationActive;
 }
-QString RememberedSession::collection() const{QString s=id_;s.remove(QLatin1Char('-'));return QStringLiteral("MFS")+s.left(28);}
+QString RememberedSession::collection() const{QString s=id_;s.remove(QLatin1Char('-'));return QStringLiteral("DFM")+s.left(28);}
 void RememberedSession::tell(const QString& text){message_=text;emit changed();}
 void RememberedSession::clearToken(){eraseBytes(token_);}
 bool RememberedSession::syncJournal()
@@ -293,14 +293,14 @@ void RememberedSession::requestTimedOut()
     if (!request_) return;
     if (reading_) {
         abandonRead();
-        emit diagnostic(QStringLiteral("MEGAFISH_SECRETS_READ_TIMEOUT"));
+        emit diagnostic(QStringLiteral("DRIVEFISH_SECRETS_READ_TIMEOUT"));
         tell(tr("Secure storage did not respond. Try the saved sign-in again."));
         return;
     }
     timedOut_=true;
     available_=false;
     clearToken();
-    emit diagnostic(QStringLiteral("MEGAFISH_SECRETS_MUTATION_TIMEOUT %1").arg(phase_));
+    emit diagnostic(QStringLiteral("DRIVEFISH_SECRETS_MUTATION_TIMEOUT %1").arg(phase_));
     tell(tr("Secure storage did not confirm the change. Restart the phone before recovery."));
 }
 
@@ -324,16 +324,16 @@ void RememberedSession::run(Request* r,bool mutating,Done done,bool deleting,boo
         const auto result=r->result();
         const bool ok=result.code()==Result::Succeeded||(deleting&&result.errorCode()==Result::InvalidCollectionError);
         if(timedOut_||(mutating&&!ok)){
-            emit diagnostic(QStringLiteral("MEGAFISH_SECRETS_MUTATION_FAILED %1 %2")
+            emit diagnostic(QStringLiteral("DRIVEFISH_SECRETS_MUTATION_FAILED %1 %2")
                                 .arg(phase_).arg(int(result.errorCode())));
             available_=false;clearToken();tell(tr("Secure storage outcome uncertain (service code %1). Restart the phone before recovery. Revoke uncertain remote sessions in the official client.").arg(int(result.errorCode())));
         }else if(!mutating&&!ok){
             clearToken();
-            emit diagnostic(QStringLiteral("MEGAFISH_SECRETS_READ_FAILED %1").arg(int(result.errorCode())));
+            emit diagnostic(QStringLiteral("DRIVEFISH_SECRETS_READ_FAILED %1").arg(int(result.errorCode())));
             if (epoch == epoch_) {
                 if (vaultOnly && (result.errorCode()==Result::InvalidCollectionError ||
                                   result.errorCode()==Result::InvalidSecretError)) {
-                    emit diagnostic(QStringLiteral("MEGAFISH_VAULT_KEY_MISSING"));
+                    emit diagnostic(QStringLiteral("DRIVEFISH_VAULT_KEY_MISSING"));
                     tell(tr("This saved sign-in has no offline storage key."));
                 } else if (silent && (result.errorCode()==Result::CollectionIsLockedError ||
                                result.errorCode()==Result::OperationRequiresUserInteraction ||
@@ -342,7 +342,7 @@ void RememberedSession::run(Request* r,bool mutating,Done done,bool deleting,boo
                 else tell(tr("Secure storage could not unlock the saved sign-in (service code %1). You can retry.").arg(int(result.errorCode())));
             }
         }else if(!mutating||persist(phase_,false)){
-            if (mutating) emit diagnostic(QStringLiteral("MEGAFISH_SECRETS_MUTATION_OK %1").arg(phase_));
+            if (mutating) emit diagnostic(QStringLiteral("DRIVEFISH_SECRETS_MUTATION_OK %1").arg(phase_));
             done(true,epoch==epoch_);
         }
         r->deleteLater();
@@ -353,9 +353,9 @@ void RememberedSession::run(Request* r,bool mutating,Done done,bool deleting,boo
     deadline_.start(silent ? 8000 : mutating ? 60000 : 35000);
     // Emit diagnostics after installing the handler. Finished may be reported
     // synchronously if the daemon is unavailable.
-    if (mutating) emit diagnostic(QStringLiteral("MEGAFISH_SECRETS_MUTATION_START %1").arg(phase_));
-    else emit diagnostic(silent ? QStringLiteral("MEGAFISH_SECRETS_READ_AUTO") :
-                                  QStringLiteral("MEGAFISH_SECRETS_READ_INTERACTIVE"));
+    if (mutating) emit diagnostic(QStringLiteral("DRIVEFISH_SECRETS_MUTATION_START %1").arg(phase_));
+    else emit diagnostic(silent ? QStringLiteral("DRIVEFISH_SECRETS_READ_AUTO") :
+                                  QStringLiteral("DRIVEFISH_SECRETS_READ_INTERACTIVE"));
     r->startRequest();
     QTimer::singleShot(0,r,finish);
     emit changed();
@@ -429,7 +429,7 @@ void RememberedSession::readSecret(bool interactive, bool offlineOnly){
         if (offlineOnly) {
             if (!hasVaultKey) {
                 clearToken();
-                emit diagnostic(QStringLiteral("MEGAFISH_VAULT_KEY_MISSING"));
+                emit diagnostic(QStringLiteral("DRIVEFISH_VAULT_KEY_MISSING"));
                 tell(tr("This saved sign-in has no offline storage key."));
                 return;
             }
@@ -442,7 +442,7 @@ void RememberedSession::readSecret(bool interactive, bool offlineOnly){
             tell(tr("The saved MEGA session is invalid. Choose Sign in with password."));
             return;
         }
-        emit diagnostic(QStringLiteral("MEGAFISH_SECRETS_READ_OK"));
+        emit diagnostic(QStringLiteral("DRIVEFISH_SECRETS_READ_OK"));
         defer(offlineOnly ? DeliverOffline : DeliverSaved);
         if (!foreground()&&!background_) tell(tr("Return to DriveFish to finish unlocking."));
     },false,!interactive,offlineOnly);

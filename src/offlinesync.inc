@@ -241,7 +241,7 @@ void LiveAccount::exportOfflineFolder(const QString& id)
         append(tr("That folder already exists in Downloads."));
         return;
     }
-    QTemporaryDir pending(QDir(downloads).filePath(QStringLiteral(".megafish-export-XXXXXX")));
+    QTemporaryDir pending(QDir(downloads).filePath(QStringLiteral(".drivefish-export-XXXXXX")));
     if (!pending.isValid()) {
         append(tr("Could not prepare a folder in Downloads."));
         return;

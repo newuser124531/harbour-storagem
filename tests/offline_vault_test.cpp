@@ -24,7 +24,7 @@ QByteArray read(const QString& path){
 
 int main(int argc,char** argv){
     QCoreApplication app(argc,argv);
-    QCoreApplication::setApplicationName(QStringLiteral("MegaFishOfflineTest"));
+    QCoreApplication::setApplicationName(QStringLiteral("DriveFishOfflineTest"));
     QTemporaryDir tmp;
     assert(tmp.isValid());
     qputenv("XDG_DATA_HOME",QFile::encodeName(tmp.path()));

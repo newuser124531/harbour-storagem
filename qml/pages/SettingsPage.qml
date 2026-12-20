@@ -119,7 +119,6 @@ WorkspacePage {
                     color: app.muted
                     wrapMode: Text.Wrap
                 }
-                HubRow { kind:"settings";title:qsTr("Advanced diagnostics");enabled:liveAccount.idle&&!liveAccount.storageBusy;onClicked:pageStack.push(Qt.resolvedUrl("AccountPage.qml")) }
             }
         }
         VerticalScrollDecorator {}

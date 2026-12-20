@@ -15,6 +15,6 @@ class QmlReleaseGateTests(unittest.TestCase):
         self.assertIn('test "$version" = 5.6.3',checker)
         self.assertIn('view->status()!=QQuickView::Ready||!view->rootObject()',main)
         self.assertIn('qml/StartupError.qml',main)
-        self.assertIn('QStringLiteral("--check-qml")',main)
+        self.assertNotIn('QStringLiteral("--check-qml")',main)
         self.assertIn('source: Qt.resolvedUrl("CloudWorkspace.qml")',page)
         self.assertNotIn('}; Label {',(ROOT/'qml/pages/CloudWorkspace.qml').read_text())

@@ -50,13 +50,6 @@ WorkspacePage {
                     textFormat: Text.PlainText
                     wrapMode: Text.Wrap
                 }
-                Label {
-                    width: parent.width
-                    text: qsTranslate("SettingsPage", "Private development candidate")
-                    font.pixelSize: app.fileMetaSize
-                    color: app.muted
-                    wrapMode: Text.Wrap
-                }
             }
 
             Item { width: parent.width; height: Theme.paddingLarge }
@@ -67,12 +60,6 @@ WorkspacePage {
                 detail: page.copied ? qsTr("Diagnostic report copied") : ""
                 arrow: false
                 onClicked: page.copied = liveAccount.copySupportReport()
-            }
-            HubRow {
-                kind: "settings"
-                title: qsTranslate("SettingsPage", "Advanced diagnostics")
-                enabled: liveAccount.idle && !liveAccount.storageBusy
-                onClicked: pageStack.push(Qt.resolvedUrl("DiagnosticsPage.qml"))
             }
         }
         VerticalScrollDecorator {}

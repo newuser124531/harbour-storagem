@@ -1,3 +1,0 @@
-# MegaFish 0.8.0
-
-Private disposable-account preview. Sign in directly. Switch to a password manager and back within five minutes; the input and session should remain. Test screen locking and display blanking separately: they should clear the session. The MCE signal behaviour still requires device qualification. The browser now uses neutral theme-aware surfaces, an icon-based navigation bar and direct folder/upload actions. Tapping an eligible file downloads it to Downloads without overwriting and requests a system viewer. Test navigation, menus, file operations and both light/dark ambiences. Transfers remain limited to 64 MiB and available RAM. Real session persistence, complete sharing, offline sync and production qualification remain outstanding.

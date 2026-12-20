@@ -1,5 +1,5 @@
 import QtQuick 2.0
-import MegaFish.Media 1.0
+import DriveFish.Media 1.0
 import Sailfish.Silica 1.0
 import "../components"
 

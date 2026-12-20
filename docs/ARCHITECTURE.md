@@ -6,6 +6,6 @@ Sailfish Secrets holds each remembered account’s session and offline key. Sett
 
 Unattended sync uses a Sailfish user service and timer. It can work when the phone is awake and the platform supplies the saved credential, subject to the selected sync rules. Hardware suspend, network availability and platform authentication affect when work runs.
 
-The new RPM name is `harbour-drivefish-for-mega`. The executable, desktop entry, Qt organisation and application identifiers, D-Bus identity and systemd unit names remain stable. In particular, Sailfish Secrets can identify an application using its executable path, so changing the filesystem name is distinct from changing the RPM name.
+DriveFish installs under `harbour-drivefish-for-mega` with the Sailjail and session-bus identity `org.drivefish.DriveFishForMega`. The Qt identity scopes the configuration and internal vault, and the SD-card vault and Secrets collections are scoped to DriveFish. The foreground app and background sync share this identity. Sailfish sends shared uploads to `/share/upload` and shared links to `/share/importlink` on the session service. Link chooser launches use the same executable.
 
 [Privacy](../PRIVACY.md) · [Security](../SECURITY.md) · [Dependencies](DEPENDENCIES.md)

@@ -17,7 +17,7 @@ CoverBackground {
             width: Theme.iconSizeLarge
             height: width
             fillMode: Image.PreserveAspectFit
-            source: "file:///usr/share/icons/hicolor/128x128/apps/harbour-megafish.png"
+            source: "file:///usr/share/icons/hicolor/128x128/apps/harbour-drivefish-for-mega.png"
         }
         Label {
             width: parent.width

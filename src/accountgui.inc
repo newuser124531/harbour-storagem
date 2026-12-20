@@ -134,7 +134,7 @@ bool LiveAccount::protectSavedMemory()
 
 bool LiveAccount::canUnlockOfflineStorage() const
 {
-    if (!foreground() || screenOff_ || touchLocked_ || storageBusy() || demoBusy()) return false;
+    if (!foreground() || screenOff_ || touchLocked_ || storageBusy()) return false;
     if (offline_.ready()) return sessionActive() && accountIdentity_.isEmpty() && !busy();
     return remembered_.canUnlockVault();
 }
@@ -155,7 +155,6 @@ QString LiveAccount::offlineStorageMessage() const
         if (expected_ == AccountReply) return tr("Checking which MEGA account is signed in…");
         return tr("The vault is open. Verify the signed-in MEGA account to access its copies.");
     }
-    if (demoBusy()) return tr("Wait for the secure storage diagnostic to finish.");
     const auto message = storageStatus_.isEmpty() ? remembered_.message() : storageStatus_;
     return message.isEmpty() ? tr("Unlock the saved vault with Sailfish device authentication.") : message;
 }
@@ -170,7 +169,7 @@ void LiveAccount::unlockOfflineStorage()
     silentRestoreAttempted_ = true;
     storageStatus_.clear();
     if (protectSavedMemory()) {
-        storageDiagnostic(QStringLiteral("MEGAFISH_OFFLINE_UNLOCK_REQUEST"));
+        storageDiagnostic(QStringLiteral("DRIVEFISH_OFFLINE_UNLOCK_REQUEST"));
         remembered_.restore(true,true);
     }
 }
@@ -178,7 +177,7 @@ void LiveAccount::unlockOfflineStorage()
 void LiveAccount::storageDiagnostic(const QString& marker)
 {
     if (!backgroundSyncMode()) {
-        qWarning("MegaFish %s",qPrintable(marker));
+        qWarning("DriveFish %s",qPrintable(marker));
         const auto timestamp = QDateTime::currentDateTimeUtc().toString(Qt::ISODate);
         storageLog_.append(timestamp + QLatin1Char(' ') + marker);
         if (storageLog_.size() > 30) storageLog_.removeFirst();
@@ -188,7 +187,7 @@ void LiveAccount::storageDiagnostic(const QString& marker)
 
 QVariantMap LiveAccount::aboutInfo() const
 {
-    QFile build(QStringLiteral("/usr/share/harbour-megafish/build-version"));
+    QFile build(QStringLiteral("/usr/share/harbour-drivefish-for-mega/build-version"));
     const QString package = build.open(QIODevice::ReadOnly) ? QString::fromLatin1(build.read(96)).trimmed() : QString();
     return {{QStringLiteral("packageVersion"),package},
             {QStringLiteral("system"),QSysInfo::prettyProductName()},
@@ -231,18 +230,18 @@ void LiveAccount::openSavedVault(const QString& slot,const QByteArray& key)
 {
     if ((!foreground()&&!unattendedAuthorized_) || screenOff_ || touchLocked_) {
         storageStatus_ = tr("Unlock interrupted. Keep DriveFish open and the display unlocked.");
-        storageDiagnostic(QStringLiteral("MEGAFISH_VAULT_OPEN_INTERRUPTED"));
+        storageDiagnostic(QStringLiteral("DRIVEFISH_VAULT_OPEN_INTERRUPTED"));
         return;
     }
     if (!offline_.unlock(slot,key)) {
         storageStatus_ = offline_.missingStorage() ? tr("Reinsert the SD card to open the offline vault.") :
             tr("The saved key could not open the offline vault. Your encrypted files were preserved.");
-        storageDiagnostic(QStringLiteral("MEGAFISH_VAULT_OPEN_FAILED"));
+        storageDiagnostic(QStringLiteral("DRIVEFISH_VAULT_OPEN_FAILED"));
         return;
     }
     storageStatus_ = tr("Encrypted offline storage unlocked.");
     if (active() && offlineReady()) restoreUploadBatch();
-    storageDiagnostic(QStringLiteral("MEGAFISH_VAULT_OPEN_OK"));
+    storageDiagnostic(QStringLiteral("DRIVEFISH_VAULT_OPEN_OK"));
 }
 void LiveAccount::forgetSaved(){
     if(!canForgetSaved())return;

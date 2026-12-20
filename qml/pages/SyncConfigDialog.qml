@@ -30,7 +30,7 @@ Dialog {
         }
         HubRow {
             kind: "folder"; title: qsTr("Choose an existing phone folder")
-            detail: dialog.localFolder || (modes.currentIndex === 1 ? qsTr("Camera roll") : qsTr("New folder in Documents/MegaFish"))
+            detail: dialog.localFolder || (modes.currentIndex === 1 ? qsTr("Camera roll") : qsTr("New folder in Documents/DriveFishForMega"))
             onClicked: pageStack.push(Qt.resolvedUrl("DeviceFolderPage.qml"), {ownerDialog: dialog})
         }
         HubRow {

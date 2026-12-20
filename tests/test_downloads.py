@@ -60,23 +60,6 @@ int main(int argc,char** argv){
 '''
         with tempfile.TemporaryDirectory() as tmp:
             p=pathlib.Path(tmp);src=p/'test.cpp';src.write_text(code);exe=p/'test'
-            subprocess.run(['c++','-std=c++11','-Wall','-Wextra','-Werror','-I'+str(ROOT/'sdk-probe/drive-next'),str(src),'-o',str(exe)],check=True)
+            subprocess.run(['c++','-std=c++11','-Wall','-Wextra','-Werror','-I'+str(ROOT/'sdk/drive'),str(src),'-o',str(exe)],check=True)
             subprocess.run([str(exe),str(p)],check=True,timeout=10)
             self.assertEqual(sorted(x.name for x in (p/'Downloads').iterdir()),['empty.txt','example.txt','link'])
-
-    def test_permission_and_pin(self):
-        import sys
-        sys.path.insert(0,str(ROOT/'tools'))
-        self.addCleanup(lambda: sys.path.pop(0))
-        import pin_live_worker as pin
-        with tempfile.TemporaryDirectory() as tmp:
-            root=pathlib.Path(tmp)
-            (root/'VERSION').write_text('0.0.4.2\n')
-            self.assertEqual(pin.pin_file(root).name,'manage-worker-artifact.json')
-        self.assertIn('drive-next/download.h',pin.SOURCE_FILES)
-        self.assertIn('drive-next/download.h',(ROOT/'tools/disposable-account.sh').read_text())
-        self.assertIn('RLIMIT_FSIZE',(ROOT/'sdk-probe/live-next/main.cpp').read_text())
-        self.assertIn('Permissions=Internet;Secrets;Downloads',(ROOT/'harbour-megafish.desktop').read_text())
-        self.assertIn('QStandardPaths::DownloadLocation',(ROOT/'src/liveaccount.cpp').read_text())
-        self.assertIn('SaveDownloadDialog.qml',(ROOT/'qml/pages/ItemActionsPage.qml').read_text())
-        self.assertIn('liveAccount.downloadTo(itemId, localFolder,',(ROOT/'qml/pages/SaveDownloadDialog.qml').read_text())

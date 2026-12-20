@@ -38,7 +38,7 @@ for path, key in ((rpm, 'sha256'), (source, 'corresponding_source_sha256')):
     assert (out / (path.name + '.sha256')).read_text() == f'{info[key]}  {path.name}\n'
 assert info['sdk_provenance_sha256'] == digest(out / 'sdk-provenance.json')
 assert info['feature_tracker_sha256'] == digest(tracker)
-assert tracker.read_bytes() == pathlib.Path('docs/MegaFish-feature-tracker.md').read_bytes()
+assert tracker.read_bytes() == pathlib.Path('docs/FEATURE-TRACKER.md').read_bytes()
 assert f'Release version `{version}`'.encode() in tracker.read_bytes().splitlines()
 assert len(list(out.iterdir())) == 7
 PY

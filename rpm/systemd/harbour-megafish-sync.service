@@ -1,8 +1,0 @@
-[Unit]
-Description=MegaFish unattended sync
-
-[Service]
-Type=oneshot
-ExecStart=/usr/bin/sailjail -p harbour-megafish-sync.desktop -- /usr/bin/harbour-megafish --sync-watch
-TimeoutStartSec=110min
-KillMode=control-group

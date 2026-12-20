@@ -134,7 +134,7 @@ void LiveAccount::finishUnattended(bool ok)
     offline_.lock();
     if(ok){
         if(unattendedCompleted_&&!unattendedWatch_)
-            qInfo("MEGAFISH_UNATTENDED_SYNC_COMPLETE %d",unattendedCompleted_);
-    }else qWarning("MEGAFISH_UNATTENDED_SYNC_STOPPED");
+            qInfo("DRIVEFISH_UNATTENDED_SYNC_COMPLETE %d",unattendedCompleted_);
+    }else qWarning("DRIVEFISH_UNATTENDED_SYNC_STOPPED");
     QCoreApplication::exit(ok?0:1);
 }

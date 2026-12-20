@@ -4,6 +4,6 @@ Report suspected security defects privately to the maintainer. Use [GitHub’s p
 
 DriveFish runs under its Sailjail profile. The MEGA and media helpers inherit the application’s permissions. They provide process separation within that profile. Sailfish Secrets protects remembered sessions and vault keys. The app stores its offline catalogue and protected copies in the encrypted vault. Exports and local mirrors are governed by the target filesystem and Sailfish permissions.
 
-Cloud sync can write to both endpoints. Keep independent backups and review conflicts and uncertain transfer outcomes before retrying. Device coverage, including the intermittent Sailfish authentication prompt failure, is recorded in the [feature tracker](docs/MegaFish-feature-tracker.md) and [release checklist](docs/RELEASE-CHECKLIST.md).
+Cloud sync can write to both endpoints. Keep independent backups and review conflicts and uncertain transfer outcomes before retrying. Device coverage, including the intermittent Sailfish authentication prompt failure, is recorded in the [feature tracker](docs/FEATURE-TRACKER.md) and [release checklist](docs/RELEASE-CHECKLIST.md).
 
 For ordinary troubleshooting, open **Settings → About → Copy diagnostic report**. Copy it before restarting after a failure. [Privacy details](PRIVACY.md)

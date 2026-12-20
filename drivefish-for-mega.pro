@@ -1,5 +1,5 @@
 TEMPLATE = app
-TARGET = harbour-megafish
+TARGET = harbour-drivefish-for-mega
 QT += core gui quick qml network dbus
 CONFIG += c++11 link_pkgconfig
 PKGCONFIG += sailfishapp sailfishsecrets zlib
@@ -8,39 +8,39 @@ VAULT_CRYPTO = $$PWD/sdk-artifacts/vault-crypto
 !exists($$VAULT_CRYPTO/libsodium.a): error("Missing verified vault crypto build inputs")
 INCLUDEPATH += $$VAULT_CRYPTO/include
 LIBS += $$VAULT_CRYPTO/libsodium.a -pthread
-SOURCES += src/videopreview.cpp src/officereader.cpp src/mediastream.cpp src/offlinevault.cpp src/rememberedsession.cpp src/liveaccount.cpp src/main.cpp src/diagnostics.cpp src/accountpreview.cpp
-HEADERS += src/videopreview.h src/mediaworkerprotocol.h src/officereader.h src/mediastream.h src/offlinevault.h src/rememberedsession.h src/uipreferences.h src/session_lifecycle.h src/liveaccount.h src/diagnostics.h src/accountpreview.h src/workerreply.h sdk-probe/drive-next/drive.h sdk-probe/drive-next/download.h sdk-probe/drive-next/upload.h sdk-probe/drive-next/views.h sdk-probe/drive-next/progress.h
+SOURCES += src/videopreview.cpp src/officereader.cpp src/mediastream.cpp src/offlinevault.cpp src/rememberedsession.cpp src/liveaccount.cpp src/main.cpp
+HEADERS += src/videopreview.h src/mediaworkerprotocol.h src/officereader.h src/mediastream.h src/offlinevault.h src/rememberedsession.h src/uipreferences.h src/session_lifecycle.h src/liveaccount.h src/workerreply.h sdk/drive/drive.h sdk/drive/download.h sdk/drive/upload.h sdk/drive/views.h sdk/drive/progress.h
 
 # Install the Sailjail profile and native application resources.
 target.path = /usr/bin
 appqml.files = qml
-appqml.path = /usr/share/harbour-megafish
-desktop.files = harbour-megafish.desktop
+appqml.path = /usr/share/harbour-drivefish-for-mega
+desktop.files = harbour-drivefish-for-mega.desktop
 desktop.path = /usr/share/applications
 INSTALLS += target appqml desktop
-icon86.files = icons/86x86/harbour-megafish.png
+icon86.files = icons/86x86/harbour-drivefish-for-mega.png
 icon86.path = /usr/share/icons/hicolor/86x86/apps
 INSTALLS += icon86
-icon108.files = icons/108x108/harbour-megafish.png
+icon108.files = icons/108x108/harbour-drivefish-for-mega.png
 icon108.path = /usr/share/icons/hicolor/108x108/apps
 INSTALLS += icon108
-icon128.files = icons/128x128/harbour-megafish.png
+icon128.files = icons/128x128/harbour-drivefish-for-mega.png
 icon128.path = /usr/share/icons/hicolor/128x128/apps
 INSTALLS += icon128
-icon256.files = icons/256x256/harbour-megafish.png
+icon256.files = icons/256x256/harbour-drivefish-for-mega.png
 icon256.path = /usr/share/icons/hicolor/256x256/apps
 INSTALLS += icon256
-DISTFILES += qml/StartupError.qml tests/qml_syntax.cpp tools/check-qml.sh src/lifecycle.inc src/livebrowser.inc qml/pages/CloudWorkspace.qml qml/pages/CloudFileRow.qml qml/pages/FileActionDialog.qml qml/pages/UploadDialog.qml qml/pages/SettingsPage.qml qml/pages/LiveAccountPage.qml qml/harbour-megafish.qml qml/pages/DiagnosticsPage.qml qml/pages/AccountPage.qml qml/cover/CoverPage.qml harbour-megafish.desktop rpm/harbour-drivefish-for-mega.spec
+DISTFILES += qml/StartupError.qml tests/qml_syntax.cpp tools/check-qml.sh src/lifecycle.inc src/livebrowser.inc qml/pages/CloudWorkspace.qml qml/pages/CloudFileRow.qml qml/pages/FileActionDialog.qml qml/pages/UploadDialog.qml qml/pages/SettingsPage.qml qml/pages/LiveAccountPage.qml qml/harbour-drivefish-for-mega.qml qml/cover/CoverPage.qml harbour-drivefish-for-mega.desktop rpm/harbour-drivefish-for-mega.spec
 
-DISTFILES += src/vaultstorage.inc src/offlinesync.inc sdk-probe/vault/envelope.h qml/pages/OfflinePage.qml qml/pages/CloudBrowserPage.qml src/accountgui.inc qml/layout.js qml/components/MFIcon.qml qml/components/HubRow.qml qml/components/HeaderAction.qml qml/components/AccountCard.qml qml/pages/CloudGridTile.qml qml/pages/ItemActionsPage.qml qml/pages/CreatePage.qml qml/pages/TransfersPage.qml qml/pages/SessionDialog.qml
+DISTFILES += src/vaultstorage.inc src/offlinesync.inc sdk/vault/envelope.h qml/pages/OfflinePage.qml qml/pages/CloudBrowserPage.qml src/accountgui.inc qml/layout.js qml/components/MFIcon.qml qml/components/HubRow.qml qml/components/HeaderAction.qml qml/components/AccountCard.qml qml/pages/CloudGridTile.qml qml/pages/ItemActionsPage.qml qml/pages/CreatePage.qml qml/pages/TransfersPage.qml qml/pages/SessionDialog.qml
 
-HEADERS += src/foldersync.h sdk-probe/live-next/sync_decision.h sdk-probe/live-next/mirror_wire.h sdk-probe/live-next/sharing.h
-DISTFILES += src/foldersync.inc src/sharing.inc sdk-probe/disposable-account/live_sharing.inc
+HEADERS += src/foldersync.h sdk/worker/sync_decision.h sdk/worker/mirror_wire.h sdk/worker/sharing.h
+DISTFILES += src/foldersync.inc src/sharing.inc sdk/backend/live_sharing.inc
 DISTFILES += qml/components/NativeSharing.qml qml/pages/RememberedSignInPage.qml qml/pages/LinkDialog.qml \
              qml/pages/ShareLinkPage.qml qml/pages/SharedUploadPage.qml qml/pages/OfflineFilePage.qml \
              qml/pages/OfflinePreviewPage.qml qml/pages/SyncConfigDialog.qml qml/pages/SyncsPage.qml
-HEADERS += sdk-probe/live-next/cloud_actions.h
-DISTFILES += src/cloudactions.inc src/transferqueue.inc sdk-probe/disposable-account/live_cloud_actions.inc \
+HEADERS += sdk/worker/cloud_actions.h
+DISTFILES += src/cloudactions.inc src/transferqueue.inc sdk/backend/live_cloud_actions.inc \
              qml/pages/CloudActionDialog.qml qml/pages/VersionsPage.qml qml/pages/SaveEditDialog.qml \
              qml/pages/SyncConflictDialog.qml qml/pages/SyncOptionsDialog.qml
 DISTFILES += qml/pages/DrivePullDownMenu.qml \
@@ -66,33 +66,33 @@ DISTFILES += qml/pages/SyncHistoryPage.qml
 DISTFILES += qml/pages/FolderTransferDialog.qml qml/pages/DriveFilesPage.qml
 DISTFILES += qml/pages/OfflineLimitDialog.qml
 
-DISTFILES += sdk-probe/disposable-account/live_albums.inc qml/pages/AlbumsPage.qml qml/pages/AlbumNameDialog.qml
+DISTFILES += sdk/backend/live_albums.inc qml/pages/AlbumsPage.qml qml/pages/AlbumNameDialog.qml
 DISTFILES += qml/pages/PublicLinkPreviewPage.qml
-DISTFILES += sdk-probe/disposable-account/live_activity.inc qml/pages/AccountActivityPage.qml
+DISTFILES += sdk/backend/live_activity.inc qml/pages/AccountActivityPage.qml
 
-DISTFILES += sdk-probe/live-next/media_wire.h sdk-probe/disposable-account/live_media.inc src/mediapreview.inc
+DISTFILES += sdk/worker/media_wire.h sdk/backend/live_media.inc src/mediapreview.inc
 DISTFILES += qml/pages/TransferLimitsDialog.qml
 
 DISTFILES += qml/pages/SavedAccountsPage.qml
 
-DISTFILES += src/unattendedsync.inc rpm/harbour-megafish-sync.desktop rpm/systemd/harbour-megafish-sync.service rpm/systemd/harbour-megafish-sync.timer
+DISTFILES += src/unattendedsync.inc rpm/harbour-drivefish-for-mega-sync.desktop rpm/systemd/harbour-drivefish-for-mega-sync.service rpm/systemd/harbour-drivefish-for-mega-sync.timer
 
-DISTFILES += sdk-probe/live-next/file_requests.h sdk-probe/disposable-account/live_file_requests.inc sdk-probe/disposable-account/live_request_actions.inc src/filerequestgui.inc qml/pages/FileRequestsPage.qml qml/pages/NewFileRequestDialog.qml
+DISTFILES += sdk/worker/file_requests.h sdk/backend/live_file_requests.inc sdk/backend/live_request_actions.inc src/filerequestgui.inc qml/pages/FileRequestsPage.qml qml/pages/NewFileRequestDialog.qml
 
-DISTFILES += sdk-probe/live-next/session_list.h sdk-probe/disposable-account/live_sessions.inc qml/pages/AccountSessionsPage.qml
-HEADERS += src/linkactivation.h sdk-probe/live-next/transfer_batch.h
+DISTFILES += sdk/worker/session_list.h sdk/backend/live_sessions.inc qml/pages/AccountSessionsPage.qml
+HEADERS += src/linkactivation.h sdk/worker/transfer_batch.h
 HEADERS += src/applanguage.h
-HEADERS += sdk-probe/live-next/upload_checkpoint.h
-DISTFILES += sdk-probe/live-next/drive_mount.inc sdk-probe/disposable-account/live_upload_checkpoint.inc
+HEADERS += sdk/worker/upload_checkpoint.h
+DISTFILES += sdk/worker/drive_mount.inc sdk/backend/live_upload_checkpoint.inc
 DISTFILES += qml/pages/EditFileRequestDialog.qml
 DISTFILES += qml/pages/ContactSecurityPage.qml
-HEADERS += sdk-probe/live-next/device_centre.h
-DISTFILES += sdk-probe/disposable-account/live_devices.inc qml/pages/DeviceCentrePage.qml
-DISTFILES += sdk-probe/disposable-account/live_security.inc qml/pages/AccountSecurityPage.qml
-HEADERS += sdk-probe/live-next/account_access.h sdk-probe/live-next/plans.h
+HEADERS += sdk/worker/device_centre.h
+DISTFILES += sdk/backend/live_devices.inc qml/pages/DeviceCentrePage.qml
+DISTFILES += sdk/backend/live_security.inc qml/pages/AccountSecurityPage.qml
+HEADERS += sdk/worker/account_access.h sdk/worker/plans.h
 DISTFILES += src/accountaccess.inc qml/pages/AccountAccessPage.qml qml/pages/PlansPage.qml
 DISTFILES += qml/pages/PasteDialog.qml
 DISTFILES += qml/pages/SyncComparisonPage.qml
 DISTFILES += src/apppasscode.inc qml/pages/AppPasscodePage.qml qml/pages/AppUnlock.qml
 DISTFILES += qml/pages/AboutPage.qml
-TRANSLATIONS += $$files(translations/harbour-megafish_*.ts)
+TRANSLATIONS += $$files(translations/harbour-drivefish-for-mega_*.ts)

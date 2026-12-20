@@ -2,7 +2,7 @@
 
 The native build records dependency versions, the RPM inventory, linked libraries and source hashes in `sdk-provenance.json` and the RPM’s `sdk-notices` directory. [Third-party notices](../THIRD_PARTY_NOTICES.md) describe the components and their licensing terms.
 
-- The MEGA SDK is pinned by tag and commit in [mega-sdk.lock](../third_party/mega-sdk.lock). [The transport patch](../third_party/patches/megafish-sdk-v10.22.0-strict-transport.patch) is applied during the build.
+- The MEGA SDK is pinned by tag and commit in [mega-sdk.lock](../third_party/mega-sdk.lock). [The transport patch](../third_party/patches/mega-sdk-v10.22.0-strict-transport.patch) is applied during the build.
 - Crypto++, libsodium and the historical libuv archive are checked by SHA-256. The builder packages their upstream notice files.
 - [image-codecs.lock](../third_party/image-codecs.lock) pins libheif, libde265 and LibRaw. The [image build script](../tools/build-image-codecs.sh) controls the compiled decoders and optional components.
 - Sailfish supplies Qt and system services. The standard RPM does not require FUSE. The optional read-only FUSE mirror requires a compatible runtime.

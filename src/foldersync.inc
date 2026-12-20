@@ -24,7 +24,7 @@ QString mirrorDirectory(const QString& id,bool driveMirror)
     if (!mf::drive::id(id.toStdString())) return {};
     const auto documents = QStandardPaths::writableLocation(QStandardPaths::DocumentsLocation);
     return documents.isEmpty() ? QString() :
-        QDir(documents).filePath((driveMirror?QStringLiteral("MegaFish/Drive-"):QStringLiteral("MegaFish/"))+id);
+        QDir(documents).filePath((driveMirror?QStringLiteral("DriveFishForMega/Drive-"):QStringLiteral("DriveFishForMega/"))+id);
 }
 
 bool exactDirectory(const QString& path, bool create)
@@ -1234,7 +1234,7 @@ void LiveAccount::endFolderSync(const QString& message, bool restorePage)
         }
         if(job->completed){
             ++unattendedCompleted_;
-            if(unattendedWatch_)qInfo("MEGAFISH_UNATTENDED_SYNC_COMPLETE %d",unattendedCompleted_);
+            if(unattendedWatch_)qInfo("DRIVEFISH_UNATTENDED_SYNC_COMPLETE %d",unattendedCompleted_);
         }
         QTimer::singleShot(0,this,&LiveAccount::advanceUnattended);
         return;

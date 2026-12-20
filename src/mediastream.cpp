@@ -1,5 +1,5 @@
 #include "mediastream.h"
-#include "../sdk-probe/live-next/media_wire.h"
+#include "../sdk/worker/media_wire.h"
 #include <QFileInfo>
 #include <QHostAddress>
 #include <QMimeDatabase>

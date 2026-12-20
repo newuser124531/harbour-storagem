@@ -6,4 +6,4 @@
 - **Sync** can change both the phone and the cloud. Review the linked folders, direction and conflict settings before enabling it. Keep an independent backup of important files.
 - **Remember sign-in** stores the session and offline key through Sailfish Secrets. Signing out of MEGA keeps the offline key. **Remove saved sign-in** removes that profile’s saved credential and offline key.
 - **Public links** let others access the linked files. Sharing or exporting local copies can make them available to other apps via Sailfish permissions.
-- **Settings → About** shows the installed build and can copy a report for troubleshooting. The [feature tracker](MegaFish-feature-tracker.md) records compatibility and known limits.
+- **Settings → About** shows the installed build and can copy a report for troubleshooting. The [feature tracker](FEATURE-TRACKER.md) records compatibility and known limits.

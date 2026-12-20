@@ -448,7 +448,7 @@ void LiveAccount::fetchNextThumbnail()
 }
 
 namespace {
-const QString advancedPreviewWorker=QStringLiteral("/usr/libexec/harbour-megafish/image-codecs/megafish-preview");
+const QString advancedPreviewWorker=QStringLiteral("/usr/libexec/harbour-drivefish-for-mega/image-codecs/drivefish-preview");
 
 QString advancedImageKind(const QString& suffix)
 {

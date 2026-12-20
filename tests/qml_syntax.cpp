@@ -1,5 +1,5 @@
 // Build-time syntax gate against the target's Qt 5.6 QML parser.
-// The private parser is used only by this disposable test executable.
+// The private parser is used only by this build-time syntax check.
 #include <QCoreApplication>
 #include <QDirIterator>
 #include <QFile>
@@ -45,6 +45,6 @@ int main(int argc,char** argv){
         if(!parse(QString::fromUtf8(source.readAll()),path,true))ok=false;
     }
     if(!ok||!count)return 1;
-    qInfo("MEGAFISH QML SYNTAX PASS: %d files (Qt %s)",count,qVersion());
+    qInfo("DRIVEFISH QML SYNTAX PASS: %d files (Qt %s)",count,qVersion());
     return 0;
 }

@@ -87,7 +87,7 @@ bool writeLocation(const QString& base, const QString& slot,
 
 QString vaultDirectoryName(const QString& slot, const VaultLocation& location)
 {
-    if (location.card) return QStringLiteral(".megafish-vault-") + location.token;
+    if (location.card) return QStringLiteral(".drivefish-for-mega-vault-") + location.token;
     const auto name = QStringLiteral("offline-") + slot;
     return location.token.isEmpty() ? name : name + QLatin1Char('-') + location.token;
 }

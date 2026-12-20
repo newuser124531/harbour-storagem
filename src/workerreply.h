@@ -1,6 +1,6 @@
 #pragma once
 #include <string>
-#include "../sdk-probe/drive-next/drive.h"
+#include "../sdk/drive/drive.h"
 namespace mf {
 enum class Reply { Wait, Complete, Invalid };
 // READY may be read before Qt delivers QProcess::started. Terminal acknowledgements

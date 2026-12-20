@@ -6,11 +6,11 @@
 #include <QStringList>
 #include <QVariantMap>
 #include <QString>
-#include "../sdk-probe/live-next/sharing.h"
+#include "../sdk/worker/sharing.h"
 
 class LinkActivation final : public QObject {
     Q_OBJECT
-    Q_CLASSINFO("D-Bus Interface","org.megafish.MegaFish.Links")
+    Q_CLASSINFO("D-Bus Interface","org.drivefish.DriveFishForMega.Links")
     Q_PROPERTY(QString pending READ pending NOTIFY pendingChanged)
 public:
     QString pending()const{return pending_;}

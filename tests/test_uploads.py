@@ -57,15 +57,15 @@ int main(int argc,char** argv){
 '''
         with tempfile.TemporaryDirectory() as tmp:
             p=pathlib.Path(tmp);src=p/'test.cpp';src.write_text(code);exe=p/'test'
-            subprocess.run(['c++','-std=c++11','-Wall','-Wextra','-Werror','-I'+str(ROOT/'sdk-probe/drive-next'),str(src),'-o',str(exe)],check=True)
+            subprocess.run(['c++','-std=c++11','-Wall','-Wextra','-Werror','-I'+str(ROOT/'sdk/drive'),str(src),'-o',str(exe)],check=True)
             subprocess.run([str(exe),str(p)],check=True,timeout=10)
             self.assertEqual(list((p/'cache').iterdir()),[])
 
     def test_mutation_boundaries(self):
-        backend=(ROOT/'sdk-probe/disposable-account/live_backend.h').read_text()
+        backend=(ROOT/'sdk/backend/live_backend.h').read_text()
         for needle in ('destination(folder)','noCollision(parent.get(),name)','getChildNode(parent,name.c_str())','options.isSourceTemporary=false','confirmNode(handle,parent->getHandle()','api_->createFolder','code!=mf::ok||overridden'):
             self.assertIn(needle,backend)
-        protocol=(ROOT/'sdk-probe/live-next/protocol.h').read_text()
+        protocol=(ROOT/'sdk/worker/protocol.h').read_text()
         self.assertIn('viewKind.empty()&&folder==current.id',protocol)
         self.assertIn('viewKind=="SHARED"&&folder==viewTarget',protocol)
         self.assertIn('!shared&&!owned?download::Result::Refused',protocol)
@@ -80,13 +80,11 @@ int main(int argc,char** argv){
         self.assertIn('const auto canonical=readableSharedPath(path)',sharing)
         self.assertIn('names.contains(name)',sharing)
         self.assertIn('liveAccount.makeFolder(nameField.text)',qml)
-        self.assertIn('Permissions=Internet;Secrets;Downloads',(ROOT/'harbour-megafish.desktop').read_text())
-        self.assertIn('drive-next/upload.h',(ROOT/'tools/disposable-account.sh').read_text())
-        self.assertIn('drive-next/upload.h',(ROOT/'tools/pin_live_worker.py').read_text())
+        self.assertIn('Permissions=Internet;Secrets;Downloads',(ROOT/'harbour-drivefish-for-mega.desktop').read_text())
 
     def test_management_guards(self):
-        backend=(ROOT/'sdk-probe/disposable-account/live_backend.h').read_text()
-        management=(ROOT/'sdk-probe/disposable-account/live_management.inc').read_text().split('manageNode(const',1)[1].split('bool browse(',1)[0]
+        backend=(ROOT/'sdk/backend/live_backend.h').read_text()
+        management=(ROOT/'sdk/backend/live_management.inc').read_text().split('manageNode(const',1)[1].split('bool browse(',1)[0]
         backend+=management
         for needle in ('mf::manage::allowed(page,command)','destination(page.id)','selected->name!=node->getName()','node->getParentHandle()!=parent->getHandle()','noCollision(target.get(),name)','api_->getRubbishNode()','api_->renameNode','api_->moveNode','returned!=handle','confirmNode(copy?returned:handle,target.getHandle()'):
             self.assertIn(needle,management)
@@ -95,7 +93,7 @@ int main(int argc,char** argv){
         self.assertEqual(backend.count('api_->remove('),1)
         self.assertLess(shared.index('mega::MegaShare::ACCESS_FULL'),shared.index('api_->remove('))
         self.assertLess(shared.index('command.action==Action::Trash'),shared.index('api_->remove('))
-        protocol=(ROOT/'sdk-probe/live-next/protocol.h').read_text()
+        protocol=(ROOT/'sdk/worker/protocol.h').read_text()
         self.assertIn('manage::allowed(page,command)?sdk.manageNode(page,command)',protocol)
         qml='\n'.join((ROOT/'qml/pages'/name).read_text() for name in ('CloudWorkspace.qml','CloudFileRow.qml','FileActionDialog.qml','UploadDialog.qml'))
         self.assertIn('onAccepted:',qml)

@@ -53,7 +53,7 @@ WorkspacePage {
                 onClicked: pageStack.push(Qt.resolvedUrl("SessionDialog.qml"), {operation: "forget"})
             }
             MenuItem {
-                text: qsTr("Settings and diagnostics")
+                text: qsTranslate("SettingsPage", "Settings")
                 onClicked: pageStack.push(Qt.resolvedUrl("SettingsPage.qml"))
             }
         }
@@ -79,7 +79,7 @@ WorkspacePage {
                 anchors.horizontalCenter: parent.horizontalCenter
                 width: parent.width-2*Theme.horizontalPageMargin
                 visible: liveAccount.idle && liveAccount.hasSavedSession && !page.passwordSignIn
-                enabled: liveAccount.canRestoreSaved && !accountPreview.busy
+                enabled: liveAccount.canRestoreSaved
                 text: qsTr("Retry saved sign-in"); onClicked: liveAccount.restoreSaved()
             }
             Button {
@@ -94,7 +94,7 @@ WorkspacePage {
             Button {
                 anchors.horizontalCenter: parent.horizontalCenter
                 visible: liveAccount.idle && liveAccount.hasSavedSession
-                enabled: !liveAccount.storageBusy && !accountPreview.busy
+                enabled: !liveAccount.storageBusy
                 text: page.passwordSignIn ? qsTr("Use saved sign-in") : qsTr("Sign in with password")
                 onClicked: {
                     page.passwordSignIn = !page.passwordSignIn
@@ -122,7 +122,7 @@ WorkspacePage {
             Button {
                 anchors.horizontalCenter: parent.horizontalCenter
                 width: parent.width-2*Theme.horizontalPageMargin
-                visible: page.showPasswordForm; enabled: !accountPreview.busy && page.status === PageStatus.Active && email.text.length>0 && password.text.length>0
+                visible: page.showPasswordForm; enabled: page.status === PageStatus.Active && email.text.length>0 && password.text.length>0
                 text: qsTr("Sign in"); onClicked: liveAccount.login(email.text,password.text,page.passwordSignIn)
             }
             TextField {
