@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.39.3
+
+- Reuse the open DriveFish window when launched again and keep native Sailfish link and file sharing in the foreground app.
+- Keep validated local file paths throughout an upload and use the packaged version in About and diagnostics.
+- Verify native build metadata and the published release state. Refresh installation, architecture and release documentation.
+
 ## 0.39.1
 
 - Remove the eight-item limit for Drive uploads, Sailfish Share and restored upload batches. The Transfers queue keeps its existing 256-job capacity.

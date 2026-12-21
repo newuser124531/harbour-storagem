@@ -29,6 +29,11 @@ public:
         emit pendingChanged();
     }
 public slots:
+    Q_SCRIPTABLE bool Activate(bool expectingShare) {
+        emit activationRequested(expectingShare);
+        return true;
+    }
+
     Q_SCRIPTABLE bool Open(const QString& uri){
         const auto valid = normalize(uri);
         if (valid.isEmpty()) return false;
@@ -38,6 +43,7 @@ public slots:
         return true;
     }
 signals:
+    void activationRequested(bool expectingShare);
     void pendingChanged();
     void activated();
 private:

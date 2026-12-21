@@ -138,18 +138,22 @@ void LiveAccount::uploadDeviceFiles(const QStringList& paths,const QString& fold
     }
     bool hasFolder=false;
     QSet<QString> names;
+    QStringList sources;
+    sources.reserve(paths.size());
     for (const auto& path : paths) {
-        const QFileInfo item(path);
-        const bool folder=selectableDeviceFolder(path,false) && safeName(item.fileName());
-        if ((!folder && readableDeviceFile(path).isEmpty()) || names.contains(item.fileName())) {
+        const bool folder=selectableDeviceFolder(path,false) && safeName(QFileInfo(path).fileName());
+        const auto source=folder ? path : readableDeviceFile(path);
+        const auto name=QFileInfo(source).fileName();
+        if (source.isEmpty() || names.contains(name)) {
             append(tr("Choose readable files or folders with distinct names."));
             return;
         }
-        names.insert(item.fileName());
+        names.insert(name);
+        sources.append(source);
         hasFolder |= folder;
     }
     if (!hasFolder) {
-        sharedPaths_=paths;
+        sharedPaths_=sources;
         sendSharedFiles(folderId);
         return;
     }
@@ -158,7 +162,7 @@ void LiveAccount::uploadDeviceFiles(const QStringList& paths,const QString& fold
         return;
     }
     // Folder copies have their own journal. Run one at a time alongside ordinary files.
-    deviceUploadPaths_=paths;
+    deviceUploadPaths_=sources;
     deviceUploadDestination_=folderId;
     advanceDeviceUpload();
 }

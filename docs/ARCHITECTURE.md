@@ -6,7 +6,7 @@ The Sailfish Silica interface talks to `LiveAccount` on Qt's event loop. The con
 
 Sailfish Secrets holds the remembered session and offline key for each account. A boot-aware journal records unfinished credential operations. The encrypted vault holds offline files, transfer checkpoints and sync rules. Explicit exports and local mirrors use ordinary files under the destination's permissions.
 
-The foreground app and the background sync service share the identity `org.drivefish.DriveFishForMega`. Sailfish sends file shares to `/share/upload` and link shares to `/share/importlink`. Both open an in-app review before writing to MEGA.
+The foreground app and background sync service share the Sailjail identity `org.drivefish.DriveFishForMega`. The foreground app owns the D-Bus service of the same name. Subsequent launcher and link invocations forward to that process. Sailfish sends files to `/share/upload` and links to `/share/importlink`. Both routes show a review before writing to MEGA.
 
 ## Transfers and sync
 

@@ -1,16 +1,16 @@
 # Installation and updates
 
-DriveFish targets Sailfish OS 5.2 on ARM64, initially the Jolla Phone (2026). See the [release checklist](RELEASE-CHECKLIST.md) for validation status.
+DriveFish targets Sailfish OS 5.2 on ARM64, initially the Jolla Phone (2026). [Release checklist](RELEASE-CHECKLIST.md)
 
-Download the `harbour-drivefish-for-mega-…aarch64.rpm` and its SHA-256 file from [DriveFish releases](https://github.com/newuser124531/drivefish-for-mega/releases). Verify the checksum before installing. On a phone with Developer Mode, use `devel-su rpm -Uvh <path-to-rpm>` after closing the app.
+For manual installation, download the `harbour-drivefish-for-mega-…aarch64.rpm` and its SHA-256 file. Verify the checksum before installing. Close DriveFish, then run `devel-su rpm -Uvh <path-to-rpm>` on a phone with Developer Mode. [GitHub Releases](https://github.com/newuser124531/drivefish-for-mega/releases)
 
-On first launch, sign in and set up any offline folders or sync rules. Upgrades to DriveFish keep its saved sign-ins, offline files and settings. The earlier application is installed separately.
+On first launch, sign in to MEGA. You can set up offline folders and sync rules from **Offline**. Install upgrades over the existing package to keep saved sign-ins, offline files and settings.
 
-The new app registers for MEGA links and appears in the Sailfish share sheet as **Open MEGA link in DriveFish for MEGA** and **Upload to DriveFish for MEGA**. The upload route opens a review and destination picker before sending any file.
+DriveFish registers as a handler for MEGA links. The native Sailfish share sheet offers **Open MEGA link in DriveFish for MEGA** and **Upload to DriveFish for MEGA** for supported shares. Review shared files and choose a destination before uploading.
 
 ## Harpoon
 
-Add `https://github.com/newuser124531/drivefish-for-mega` as the app’s release source. For the private repository, use **Settings → Access tokens** in Harpoon. Give a fine-grained GitHub token **Contents → Read-only** access to this repository. Refresh the app entry after publishing. [Harpoon documentation](https://github.com/JuhaniLehtimaeki/Harpoon)
+Add the DriveFish repository as a release source. To access private releases, add a fine-grained GitHub token under **Settings → Access tokens**. Give the token **Contents → Read-only** permission for this repository. Refresh the app entry to find a published update. [DriveFish repository](https://github.com/newuser124531/drivefish-for-mega) · [Harpoon documentation](https://github.com/JuhaniLehtimaeki/Harpoon)
 
 ## Report a problem
 

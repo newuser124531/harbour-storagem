@@ -12,7 +12,13 @@ int main(int argc, char** argv)
     LinkActivation link;
     SharedLinkReceiver receiver(link);
     int rejected = 0;
+    int activations = 0;
+    bool expectingShare = false;
     QObject::connect(&receiver, &SharedLinkReceiver::rejected, [&]{ ++rejected; });
+    QObject::connect(&link, &LinkActivation::activationRequested, [&](bool share){
+        ++activations;
+        expectingShare = share;
+    });
 
     const auto canonical = QStringLiteral("https://mega.nz/file/abcdefgh");
     const auto browserUrl = QStringLiteral("https://mega.app/file/abcdefgh");
@@ -22,6 +28,8 @@ int main(int argc, char** argv)
     };
 
     assert(link.Open(QStringLiteral("mega://file/abcdefgh")));
+    assert(link.Activate(true) && activations == 1 && expectingShare);
+    assert(link.Activate(false) && activations == 2 && !expectingShare);
     assert(link.take() == canonical && link.pending().isEmpty());
     share(QStringLiteral("text/x-url"), {{QStringLiteral("type"), QStringLiteral("text/x-url")},
                                         {QStringLiteral("status"), browserUrl}});
@@ -39,6 +47,7 @@ int main(int argc, char** argv)
 
     // Run this path under dbus-run-session to exercise real D-Bus marshalling.
     if (app.arguments().contains(QStringLiteral("--session-bus"))) {
+        activations = 0;
         auto server = QDBusConnection::sessionBus();
         const auto client = QDBusConnection::connectToBus(QDBusConnection::SessionBus, QStringLiteral("drivefish-test-client"));
         const auto service = QStringLiteral("org.drivefish.DriveFishForMega");
@@ -57,6 +66,12 @@ int main(int argc, char** argv)
         };
         auto reply = call(QStringLiteral("/links"), service + QStringLiteral(".Links"), QStringLiteral("Open"), browserUrl);
         assert(reply.type() == QDBusMessage::ReplyMessage && reply.arguments().value(0).toBool());
+        reply = call(QStringLiteral("/links"), service + QStringLiteral(".Links"), QStringLiteral("Activate"), true);
+        assert(reply.type() == QDBusMessage::ReplyMessage && reply.arguments().value(0).toBool());
+        assert(activations == 1 && expectingShare);
+        reply = call(QStringLiteral("/links"), service + QStringLiteral(".Links"), QStringLiteral("Activate"), false);
+        assert(reply.type() == QDBusMessage::ReplyMessage && reply.arguments().value(0).toBool());
+        assert(activations == 2 && !expectingShare);
         assert(link.take() == canonical);
         const QVariantMap resource{{QStringLiteral("type"), QStringLiteral("text/x-url")},
                                    {QStringLiteral("status"), browserUrl}};

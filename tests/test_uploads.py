@@ -109,8 +109,10 @@ const liveAccount = {receiveSharedItems: items =>
         sharing=(ROOT/'src/sharing.inc').read_text()
         self.assertIn('!approvedDeviceDirectory(directory)',sharing)
         self.assertIn('const auto canonical = readableSharedPath(path)',sharing)
-        self.assertIn('readableDeviceFile(path).isEmpty()',sharing)
-        self.assertIn('names.contains(item.fileName())',sharing)
+        self.assertIn('folder ? path : readableDeviceFile(path)',sharing)
+        self.assertIn('names.contains(name)',sharing)
+        self.assertIn('sharedPaths_=sources;',sharing)
+        self.assertIn('deviceUploadPaths_=sources;',sharing)
         self.assertIn('liveAccount.makeFolder(nameField.text)',qml)
         self.assertIn('Permissions=Internet;Secrets;Downloads',(ROOT/'harbour-drivefish-for-mega.desktop').read_text())
 

@@ -28,7 +28,7 @@ void setAppIdentity(QCoreApplication& app)
 {
     app.setOrganizationName(QStringLiteral("org.drivefish"));
     app.setApplicationName(QStringLiteral("DriveFishForMega"));
-    app.setApplicationVersion(QStringLiteral("0.39.1"));
+    app.setApplicationVersion(QStringLiteral(QT_STRINGIFY(DRIVEFISH_VERSION)));
 }
 }
 
@@ -48,14 +48,10 @@ int main(int argc, char **argv)
     std::unique_ptr<QGuiApplication> app(SailfishApp::application(argc, argv));
     setAppIdentity(*app);
     app->setApplicationDisplayName(QStringLiteral("DriveFish for MEGA"));
-    QTranslator translator;
-    UiPreferences uiPrefs;
-    const auto language=mf::installAppLanguage(*app,translator,uiPrefs,
-        SailfishApp::pathTo(QStringLiteral("translations")).toLocalFile());
-    const QStringList rtl{QStringLiteral("ar"),QStringLiteral("fa"),QStringLiteral("he"),QStringLiteral("ur")};
-    app->setLayoutDirection(rtl.contains(language)?Qt::RightToLeft:Qt::LeftToRight);
+
     const auto arguments=app->arguments();
     const bool incoming=arguments.size()==2&&!arguments.last().startsWith(QLatin1Char('-'));
+    const bool expectingShare=arguments.contains(QStringLiteral("--share"));
     auto bus=QDBusConnection::sessionBus();
     const auto service=QStringLiteral("org.drivefish.DriveFishForMega");
     const auto object=QStringLiteral("/links");
@@ -65,15 +61,24 @@ int main(int argc, char **argv)
     const auto serviceRunning=[&]{
         return bus.interface() && bus.interface()->isServiceRegistered(service).value();
     };
-    const auto forwardLink=[&]{
+    const auto forwardActivation=[&]{
+        const auto method=incoming ? QStringLiteral("Open") : QStringLiteral("Activate");
         auto call=QDBusMessage::createMethodCall(service,object,QStringLiteral("org.drivefish.DriveFishForMega.Links"),
-                                                 QStringLiteral("Open"));
-        call<<uri;
+                                                 method);
+        if (incoming) call << uri;
+        else call << expectingShare;
         const QDBusReply<bool> reply=bus.call(call,QDBus::Block,3000);
         return reply.isValid()&&reply.value()?0:2;
     };
     if(incoming && uri.isEmpty())return 2;
-    if(incoming && serviceRunning())return forwardLink();
+    if(serviceRunning())return forwardActivation();
+
+    QTranslator translator;
+    UiPreferences uiPrefs;
+    const auto language=mf::installAppLanguage(*app,translator,uiPrefs,
+        SailfishApp::pathTo(QStringLiteral("translations")).toLocalFile());
+    const QStringList rtl{QStringLiteral("ar"),QStringLiteral("fa"),QStringLiteral("he"),QStringLiteral("ur")};
+    app->setLayoutDirection(rtl.contains(language)?Qt::RightToLeft:Qt::LeftToRight);
     qmlRegisterType<VideoPreview>("DriveFish.Media", 1, 0, "VideoPreview");
     LiveAccount liveAccount(uiPrefs, LiveAccount::Mode::Interactive);
     std::unique_ptr<QQuickView> view(SailfishApp::createView());
@@ -90,7 +95,23 @@ int main(int argc, char **argv)
             return 2;
         }
     }
-    // Export the session entry points before claiming the app's D-Bus name.
+    const auto showWindow=[&view]{
+        view->show();
+        view->requestActivate();
+    };
+    QObject::connect(&liveAccount,&LiveAccount::protectedContentClosed,&activation,&LinkActivation::clear);
+    QObject::connect(&linkReceiver,&SharedLinkReceiver::rejected,&liveAccount,&LiveAccount::rejectSharedLink);
+    QObject::connect(&activation,&LinkActivation::activated,view.get(),[&liveAccount,showWindow]{
+        liveAccount.noteSharedLink();
+        qInfo("DRIVEFISH_LINK_RECEIVED");
+        showWindow();
+    });
+    QObject::connect(&activation,&LinkActivation::activationRequested,view.get(),[&liveAccount,showWindow](bool share){
+        if (share) liveAccount.expectSharedItems();
+        showWindow();
+    });
+
+    // Export the native share and link handlers before accepting D-Bus calls.
     const bool linksReady=bus.registerObject(object,&activation,QDBusConnection::ExportScriptableSlots);
     const bool sharedLinksReady = bus.registerObject(QStringLiteral("/share/importlink"), &linkReceiver,
                                                      QDBusConnection::ExportScriptableSlots);
@@ -102,18 +123,10 @@ int main(int argc, char **argv)
         else qWarning("DRIVEFISH_LINK_HANDLERS_INCOMPLETE");
     } else {
         // Another activation can win the name while this process is loading its UI.
-        if(incoming && serviceRunning())return forwardLink();
+        if(serviceRunning())return forwardActivation();
         qWarning() << "DRIVEFISH_SHARE_REGISTRATION_FAILED" << bus.lastError().name();
     }
-    QObject::connect(&liveAccount,&LiveAccount::protectedContentClosed,&activation,&LinkActivation::clear);
-    QObject::connect(&linkReceiver,&SharedLinkReceiver::rejected,&liveAccount,&LiveAccount::rejectSharedLink);
-    QObject::connect(&activation,&LinkActivation::activated,view.get(),[&view,&liveAccount]{
-        liveAccount.noteSharedLink();
-        qInfo("DRIVEFISH_LINK_RECEIVED");
-        view->show();
-        view->requestActivate();
-    });
-    if (app->arguments().contains(QStringLiteral("--share"))) liveAccount.expectSharedItems();
+    if (expectingShare) liveAccount.expectSharedItems();
     view->show();
     if (incoming) activation.Open(uri);
     return app->exec();

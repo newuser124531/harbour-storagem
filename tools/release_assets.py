@@ -8,6 +8,9 @@ import sys
 
 from build_inputs import sha256
 
+TARGET = 'SailfishOS-5.2.0.15-aarch64'
+BUILD_KIND = 'native-rpm-build'
+
 
 def check(condition, message):
     if not condition:
@@ -27,21 +30,25 @@ def record(directory, version, head, fuse, tracker_source, source_name):
         (root / (name + '.sha256')).write_text(f'{digest}  {name}\n')
     tracker_path = root / f'drivefish-for-mega-{version}-feature-tracker.md'
     tracker_path.write_bytes(tracker)
-    data = dict(version=version, commit=head, target='SailfishOS-5.2.0.15-aarch64',
+    data = dict(version=version, commit=head, target=TARGET,
                 rpm=rpm.name, sha256=rpm_hash, corresponding_source=source_name,
                 corresponding_source_sha256=source_hash,
                 sdk_provenance_sha256=sha256(root / 'sdk-provenance.json'),
                 feature_tracker_sha256=sha256(tracker_path), fuse=fuse == 'yes',
-                kind='native-rpm-build')
+                kind=BUILD_KIND)
     (root / 'build-info.json').write_text(json.dumps(data, indent=2) + '\n')
 
 
 def verify(directory, version, head):
     root = Path(directory)
     manifest = root / 'build-info.json'
+    check(manifest.is_file() and not manifest.is_symlink(),
+          'Expected a regular file: build-info.json.')
     data = json.loads(manifest.read_text())
     check(data['version'] == version and data['commit'] == head,
           'The staged build belongs to a different version or commit.')
+    check(data['target'] == TARGET and data['kind'] == BUILD_KIND and isinstance(data['fuse'], bool),
+          'Build metadata does not describe the expected native target.')
 
     rpm = data['rpm']
     source = f'drivefish-for-mega-{version}-corresponding-source.tar.gz'
@@ -91,6 +98,6 @@ if __name__ == '__main__':
         elif operation == 'missing':
             print('\n'.join(missing(*args)))
         else:
-            raise ValueError('Expected verify or missing.')
+            raise ValueError('Expected record, verify or missing.')
     except (AttributeError, KeyError, OSError, TypeError, ValueError) as error:
         raise SystemExit(f'Release verification failed: {error}')

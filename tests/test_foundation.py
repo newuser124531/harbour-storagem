@@ -21,7 +21,11 @@ class SourceTests(unittest.TestCase):
         version = (ROOT / 'VERSION').read_text().strip()
         self.assertRegex(version, r'^\d+\.\d+\.\d+(?:\.\d+)?$')
         self.assertIn(f'Version: {version}', (ROOT / 'rpm/harbour-drivefish-for-mega.spec').read_text())
-        self.assertIn(f'setApplicationVersion(QStringLiteral("{version}"))', (ROOT / 'src/main.cpp').read_text())
+        project = (ROOT / 'drivefish-for-mega.pro').read_text()
+        self.assertIn('DRIVEFISH_VERSION = $$cat($$PWD/VERSION)', project)
+        self.assertIn('DEFINES += DRIVEFISH_VERSION=$$DRIVEFISH_VERSION', project)
+        self.assertIn('setApplicationVersion(QStringLiteral(QT_STRINGIFY(DRIVEFISH_VERSION)))',
+                      (ROOT / 'src/main.cpp').read_text())
         desktop = configparser.ConfigParser(interpolation=None)
         desktop.read(ROOT / 'harbour-drivefish-for-mega.desktop')
         self.assertEqual(desktop['X-Sailjail']['Permissions'].split(';'),
@@ -187,14 +191,15 @@ if args[0] == 'api':
 elif args[:2] == ['release', 'view']:
     if not release:
         sys.exit(1)
-    print(str(release['draft']).lower())
+    print(str(release['draft'] or (
+        'isDraft,isPrerelease' in args and release.get('prerelease', False))).lower())
 elif args[:2] in (['release', 'create'], ['release', 'upload']):
     with log.open('a') as output:
         print(' '.join(args), file=output)
     if args[1] == 'create':
         notes = Path(args[args.index('--notes-file') + 1]).read_text()
         assert '- Release notes' in notes
-        release = {'draft': True, 'assets': []}
+        release = {'draft': True, 'prerelease': True, 'assets': []}
     for name in args:
         if name.startswith('dist/ci-release/'):
             asset = Path(name)
@@ -206,6 +211,7 @@ elif args[:2] == ['release', 'edit']:
     with log.open('a') as output:
         print(' '.join(args), file=output)
     release['draft'] = False
+    release['prerelease'] = os.environ.get('MOCK_STICKY_PRERELEASE') == 'true'
     path.write_text(json.dumps(release))
 else:
     sys.exit(71)
@@ -247,6 +253,16 @@ else:
         self.assertNotEqual(self.stage('--draft').returncode, 0)
         self.assertFalse(self.log.exists())
 
+    def test_build_target_mismatch_prevents_staging(self):
+        manifest = self.codecs.parent / 'build-info.json'
+        data = json.loads(manifest.read_text())
+        data['target'] = 'SailfishOS-x86_64'
+        manifest.write_text(json.dumps(data))
+        result = self.stage('--draft')
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn('expected native target', result.stderr)
+        self.assertFalse(self.log.exists())
+
     def test_publish_resumes_verified_draft(self):
         asset = dict(name=self.codecs.name, state='uploaded', digest='sha256:' + digest(self.codecs))
         self.release.write_text(json.dumps(dict(draft=True, assets=[asset])))
@@ -259,6 +275,12 @@ else:
         self.assertNotIn('release create', log)
         self.assertIn('release upload', log)
         self.assertIn('release edit', log)
+
+    def test_publish_requires_a_regular_release(self):
+        self.env['MOCK_STICKY_PRERELEASE'] = 'true'
+        result = self.stage('--publish')
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn('did not confirm a regular published release', result.stderr)
 
     def test_publish_preserves_conflicting_draft(self):
         asset = dict(name=self.codecs.name, state='uploaded', digest='sha256:' + '0' * 64)

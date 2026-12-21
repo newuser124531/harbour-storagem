@@ -15,7 +15,10 @@ private_repository() {
 }
 
 release_info() {
-    gh api --paginate "repos/$repo/releases?per_page=100" --jq         ".[] | select(.tag_name == \"$tag\") | {draft, prerelease, html_url, assets: [.assets[] | {name, state, digest}]}"
+    gh api --paginate "repos/$repo/releases?per_page=100" --jq "
+        .[] | select(.tag_name == \"$tag\") |
+        {draft, prerelease, assets: [.assets[] | {name, state, digest}]}
+    "
 }
 
 private_repository
@@ -37,14 +40,17 @@ if [ -z "$release" ]; then
     ' > "$notes"
     test -n "$(tr -d '[:space:]' < "$notes")" || fail "Add changelog notes for $tag."
     private_repository
-    gh release create "$tag" --repo "$repo" --target "$head" --draft --prerelease         --title "DriveFish for MEGA $VERSION" --notes-file "$notes" "$directory"/*
+    gh release create "$tag" --repo "$repo" --target "$head" --draft --prerelease \
+        --title "DriveFish for MEGA $VERSION" --notes-file "$notes" "$directory"/*
 else
     missing="$(python3 tools/release_assets.py missing "$verified" "$release")"
     if [ -n "$missing" ]; then
         test "$(gh release view "$tag" --repo "$repo" --json isDraft --jq .isDraft)" = true ||
             fail 'Published release assets are incomplete. Review the release on GitHub.'
         uploads=()
-        while IFS= read -r filename; do uploads+=("$directory/$filename"); done <<< "$missing"
+        while IFS= read -r filename; do
+            uploads+=("$directory/$filename")
+        done <<< "$missing"
         private_repository
         gh release upload "$tag" --repo "$repo" "${uploads[@]}"
     fi
@@ -56,5 +62,10 @@ test -z "$missing" || fail 'The release is missing verified assets.'
 if [ "$mode" = --publish ]; then
     private_repository
     gh release edit "$tag" --repo "$repo" --verify-tag --draft=false --prerelease=false --latest
+    status="$(gh release view "$tag" --repo "$repo" --json isDraft,isPrerelease --jq '.isDraft or .isPrerelease')"
+    [ "$status" = false ] || fail 'GitHub did not confirm a regular published release.'
 fi
-gh release view "$tag" --repo "$repo" --json url,isDraft,assets     --jq '.url, (if .isDraft then "Draft" else "Published" end), (.assets[].name | select(endswith(".aarch64.rpm")))'
+gh release view "$tag" --repo "$repo" --json url,isDraft,isPrerelease,assets \
+    --jq '.url,
+          (if .isDraft then "Draft" elif .isPrerelease then "Prerelease" else "Published" end),
+          (.assets[].name | select(endswith(".aarch64.rpm")))'

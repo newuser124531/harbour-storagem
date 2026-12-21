@@ -4,7 +4,7 @@ Name: harbour-drivefish-for-mega
 %global __provides_exclude_from ^/usr/libexec/harbour-drivefish-for-mega/image-codecs/.*$
 # These exact shared libraries ship beside the preview executable.
 %global __requires_exclude ^lib(de265[.]so[.]0|heif[.]so[.]1|raw_r[.]so[.][0-9]+)([(]|$)
-Version: 0.39.1
+Version: 0.39.3
 Release: 1
 Summary: DriveFish for MEGA, a native cloud drive for Sailfish OS
 Group: Qt/Qt
@@ -54,7 +54,7 @@ c++ -std=c++11 -O2 -fPIC -fstack-protector-strong -D_FORTIFY_SOURCE=2 -Wall -Wex
 %check
 # Reject malformed QML from the actual RPM staging tree before publication.
 bash tools/check-qml.sh %{buildroot}%{_datadir}/%{app_identity}/qml
-# Check the receiver with Browser, URI-list and text payloads on target Qt.
+# Check native activation and Browser, URI-list and text payloads on target Qt.
 qt_host_bins="$(qmake -qt=5 -query QT_HOST_BINS)"
 "$qt_host_bins/moc" src/linkactivation.h -o moc_linkactivation_test.cpp
 c++ -std=c++11 -fPIC -I. tests/link_activation_test.cpp moc_linkactivation_test.cpp \
@@ -120,6 +120,9 @@ install -m 0644 COPYRIGHT %{buildroot}%{_datadir}/%{app_identity}/COPYRIGHT
 %{_datadir}/icons/hicolor/*/apps/%{app_identity}.png
 
 %changelog
+* Tue Dec 22 2026 DriveFish maintainers - 0.39.3-1
+- Refine native activation, use validated upload paths and verify release metadata.
+
 * Sun Dec 20 2026 DriveFish maintainers - 0.39.1-1
 - Remove the eight-item upload selection limit.
 

@@ -7,13 +7,14 @@ DriveFish for MEGA is an independent, native Sailfish OS client for MEGA cloud s
 ## Use DriveFish
 
 - Browse and search your drive, recent files, favourites, photos, shared folders and the Rubbish Bin.
-- Upload, download and organise files. View supported documents, photos and media, and open MEGA links through Sailfish.
+- Upload, download and organise files. Open public MEGA links and receive files from the native Sailfish share sheet.
+- View supported documents, photos and media inside the app.
 - Keep encrypted offline copies on the phone or a microSD card. Configure two-way folder sync or camera backup where supported.
 - Use MEGA two-factor authentication, switch between saved accounts and manage links and File Requests.
 
 ## Install
 
-`harbour-drivefish-for-mega` targets Sailfish OS 5.2 on ARM64. It has its own saved sign-ins and offline storage. Close DriveFish before upgrading, then get the matching RPM through Harpoon or verify the checksum and install it manually. The private repository requires access to download releases. [Installation and updates](docs/INSTALLATION.md) · [GitHub Releases](https://github.com/newuser124531/drivefish-for-mega/releases)
+`harbour-drivefish-for-mega` targets Sailfish OS 5.2 on ARM64. Install or update it with Harpoon, or verify the RPM checksum and install it manually. Close DriveFish before upgrading. [Installation and updates](docs/INSTALLATION.md) · [GitHub Releases](https://github.com/newuser124531/drivefish-for-mega/releases)
 
 ## Documentation
 
@@ -29,4 +30,4 @@ DriveFish for MEGA is an independent, native Sailfish OS client for MEGA cloud s
 
 ## Credits and licence
 
-DriveFish for MEGA is independent of MEGA Limited and Jolla. MEGA provides the cloud service. Its trademarks and service terms remain applicable. The app uses the official [MEGA C++ SDK](https://github.com/meganz/sdk) and Sailfish Silica. The original application code is licensed under [GPL-3.0](LICENSE). Bundled components keep their own licences. See [copyright](COPYRIGHT) and [third-party notices](THIRD_PARTY_NOTICES.md).
+DriveFish for MEGA is independent of MEGA Limited and Jolla. It uses Sailfish Silica and the official MEGA C++ SDK. The original application code is licensed under GPL-3.0. Bundled components keep their own licences. MEGA’s trademarks and service terms apply. [MEGA C++ SDK](https://github.com/meganz/sdk) · [Licence](LICENSE) · [Copyright](COPYRIGHT) · [Third-party notices](THIRD_PARTY_NOTICES.md)

@@ -2,6 +2,10 @@ TEMPLATE = app
 TARGET = harbour-drivefish-for-mega
 QT += core gui quick qml network dbus
 CONFIG += c++11 link_pkgconfig
+DRIVEFISH_VERSION = $$cat($$PWD/VERSION)
+isEmpty(DRIVEFISH_VERSION): error("Missing application version")
+DEFINES += DRIVEFISH_VERSION=$$DRIVEFISH_VERSION
+DISTFILES += VERSION
 PKGCONFIG += sailfishapp sailfishsecrets zlib
 INCLUDEPATH += /usr/include/Sailfish
 VAULT_CRYPTO = $$PWD/sdk-artifacts/vault-crypto
