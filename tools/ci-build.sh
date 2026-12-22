@@ -29,7 +29,7 @@ if "$local_build"; then
     image_id="$(docker image inspect --format '{{.Id}}' "$image_digest")"
     test "$image_id" = "$image_digest"
 fi
-transport="$root/third_party/patches/mega-sdk-v10.22.0-strict-transport.patch"
+transport="$root/third_party/patches/mega-sdk-strict-transport.patch"
 version="$(cat VERSION)"
 grep -Fxq "Release version \`$version\`" docs/FEATURE-TRACKER.md || {
     echo 'Update the feature tracker for this version before building.' >&2
@@ -105,7 +105,7 @@ while read -r name digest url; do
 done < third_party/image-codecs.lock
 git archive HEAD | tar -xf - -C "$work/app"
 git -C "$sdk" apply "$transport"
-test "$(git -C "$sdk" status --porcelain --untracked-files=all)" = "$(printf ' M src/posix/net.cpp\n?? src/posix/megafish_tls_policy.h')"
+test "$(git -C "$sdk" status --porcelain --untracked-files=all)" = "$(printf ' M src/posix/net.cpp\n?? src/posix/drivefish_tls_policy.h')"
 if ! "$local_build"; then
     docker pull --platform linux/arm64 "$image"
     image_id="$(docker image inspect --format '{{.Id}}' "$image")"
@@ -192,8 +192,22 @@ for codec in "$work/output/image-codecs/drivefish-preview" "$work/output/image-c
     test -f "$codec"
     grep -Fxq "/usr/libexec/harbour-drivefish-for-mega/image-codecs/${codec##*/}" <<< "$contents"
 done
+for notice in COPYRIGHT THIRD_PARTY_NOTICES.md qml/assets/lucide-LICENSE.txt \
+    sdk-notices/image-codecs/LibRaw-COPYRIGHT sdk-notices/image-codecs/LibRaw-LICENSE.LGPL \
+    sdk-notices/mega-sdk/LICENSE; do
+    grep -Fxq "/usr/share/harbour-drivefish-for-mega/$notice" <<< "$contents"
+done
+grep -Eq '/harbour-drivefish-for-mega/LICENSE$' <<< "$contents"
+if grep -Ei '/lib(de265|heif|x265)[.]so([.]|$)' <<< "$contents"; then
+    echo 'The RPM contains an unexpected HEVC decoder library.' >&2
+    exit 1
+fi
 requires="$(docker run --rm --pull=never --network none --platform linux/arm64 --entrypoint /usr/bin/rpm \
     -v "$rpm:/candidate.rpm:ro" "$image_id" -qp --requires /candidate.rpm)"
+if grep -Ei '^lib(de265|heif|x265)[.]so' <<< "$requires"; then
+    echo 'The RPM unexpectedly requires an HEVC decoder library.' >&2
+    exit 1
+fi
 if [ "$drivefish_fuse" = no ]; then
     if grep -Ei '^libfuse([0-9]+)?[.]so([.()]|[[:space:]]|$)' <<< "$requires"; then
         echo 'Standard DriveFish RPM unexpectedly requires the FUSE runtime.' >&2

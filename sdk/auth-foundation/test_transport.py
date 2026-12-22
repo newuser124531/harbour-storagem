@@ -20,7 +20,7 @@ with tempfile.TemporaryDirectory(prefix='drivefish-tls-test-') as temp:
     pub = subprocess.check_output(['openssl','pkey','-in',str(d/'server.key'),'-pubout','-outform','DER'])
     pin = 'sha256//' + base64.b64encode(hashlib.sha256(pub).digest()).decode()
     wrong = 'sha256//' + base64.b64encode(b'\0'*32).decode()
-    (d/'probe.cpp').write_text(r'''#include "megafish_tls_policy.h"
+    (d/'probe.cpp').write_text(r'''#include "drivefish_tls_policy.h"
 #include <cstdio>
 #include <cstring>
 static size_t discard(char*, size_t a, size_t b, void*) {return a*b;}
@@ -29,7 +29,7 @@ int main(int argc,char** argv) {
     if (curl_global_init(CURL_GLOBAL_DEFAULT) != CURLE_OK) return 99;
     CURL* c = curl_easy_init(); if(!c) return 99;
     const char* p = std::strcmp(argv[3],"-") ? argv[3] : nullptr;
-    if (!megafish::configureHttps(c,p,argv[4][0]=='1',argv[5][0]=='1')) {curl_easy_cleanup(c);curl_global_cleanup();return 97;}
+    if (!drivefish::configureHttps(c,p,argv[4][0]=='1',argv[5][0]=='1')) {curl_easy_cleanup(c);curl_global_cleanup();return 97;}
     if (curl_easy_setopt(c,CURLOPT_URL,argv[1]) != CURLE_OK ||
         curl_easy_setopt(c,CURLOPT_CAINFO,argv[2]) != CURLE_OK ||
         curl_easy_setopt(c,CURLOPT_PROXY,"") != CURLE_OK ||

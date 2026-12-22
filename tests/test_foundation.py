@@ -128,8 +128,8 @@ class SourceTests(unittest.TestCase):
     def test_sdk_pin(self):
         lock = (ROOT / 'third_party/mega-sdk.lock').read_text()
         self.assertIn('https://github.com/meganz/sdk.git', lock)
-        self.assertIn('MEGA_SDK_TAG=v10.22.0', lock)
-        self.assertIn('MEGA_SDK_COMMIT=76771e3b2603bbe0d1b61d0e70861e345ae96af5', lock)
+        self.assertIn('MEGA_SDK_TAG=v10.23.0', lock)
+        self.assertIn('MEGA_SDK_COMMIT=8576e539c973fb718951ce7e0f36025b3f39833b', lock)
 
 
 class PublishGuardTests(unittest.TestCase):
@@ -141,7 +141,7 @@ class PublishGuardTests(unittest.TestCase):
         tools.mkdir()
         for name in ('ci-publish.sh', 'publish-private.sh', 'common.sh', 'release_assets.py', 'build_inputs.py'):
             shutil.copy(ROOT / 'tools' / name, tools / name)
-        self.version = '0.38.0'
+        self.version = '0.39.4'
         (self.root / 'VERSION').write_text(self.version + '\n')
         docs = self.root / 'docs'
         docs.mkdir()
@@ -180,7 +180,10 @@ release = json.loads(path.read_text()) if path.exists() else None
 log = Path(os.environ['MOCK_LOG'])
 if args[0] == 'api':
     if '--paginate' in args:
-        if release:
+        if 'test("^v0' in args[-1]:
+            if os.environ.get('MOCK_LEGACY'):
+                print(os.environ['MOCK_LEGACY'])
+        elif release:
             print(json.dumps(release))
     elif args[1].endswith('/git/ref/heads/main'):
         print(os.environ['MOCK_HEAD'])
@@ -223,8 +226,8 @@ else:
                         MOCK_PRIVATE='true', MOCK_HEAD=head, MOCK_LOG=str(self.log),
                         MOCK_RELEASE=str(self.release))
 
-    def stage(self, *args):
-        return subprocess.run(['bash', 'tools/publish-private.sh', *args], cwd=self.root,
+    def stage(self, *args, script='publish-private.sh'):
+        return subprocess.run(['bash', f'tools/{script}', *args], cwd=self.root,
                               env=self.env, capture_output=True, text=True, timeout=15)
 
     def test_no_draft_confirmation_refused(self):
@@ -281,6 +284,27 @@ else:
         result = self.stage('--publish')
         self.assertNotEqual(result.returncode, 0)
         self.assertIn('did not confirm a regular published release', result.stderr)
+
+    def test_public_check_flags_old_assets_without_writes(self):
+        self.env['MOCK_LEGACY'] = 'v0.39.3'
+        result = self.stage('--check-public', script='ci-publish.sh')
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn('v0.39.3', result.stderr)
+        self.assertFalse(self.log.exists())
+
+    def test_public_publish_checks_visibility_and_legacy_assets(self):
+        result = self.stage('--publish-public', script='ci-publish.sh')
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn('not verified public', result.stderr)
+        self.env.update(MOCK_PRIVATE='false', MOCK_LEGACY='v0.39.3')
+        result = self.stage('--publish-public', script='ci-publish.sh')
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn('v0.39.3', result.stderr)
+        self.assertFalse(self.log.exists())
+        del self.env['MOCK_LEGACY']
+        result = self.stage('--publish-public', script='ci-publish.sh')
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertFalse(json.loads(self.release.read_text())['draft'])
 
     def test_publish_preserves_conflicting_draft(self):
         asset = dict(name=self.codecs.name, state='uploaded', digest='sha256:' + '0' * 64)

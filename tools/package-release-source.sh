@@ -14,7 +14,7 @@ git -C "$root" archive --format=tar.gz --prefix=drivefish/ --output="$dest/drive
 # Read tracked files from the working tree to include modifications and submodule sources.
 {
     git -C "$sdk" ls-files --recurse-submodules -z
-    printf '%s\0' 'src/posix/megafish_tls_policy.h'
+    printf '%s\0' 'src/posix/drivefish_tls_policy.h'
 } | tar -czf "$dest/mega-sdk-source.tar.gz" -C "$sdk" --null -T -
 git -C "$sdk" submodule status --recursive > "$dest/sdk-submodules.txt"
 cp "$provenance" "$dest/sdk-provenance.json"

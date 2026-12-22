@@ -2,13 +2,13 @@ Name: harbour-drivefish-for-mega
 # Keep the launcher, executable and installed resources under the package identity.
 %global app_identity %{name}
 %global __provides_exclude_from ^/usr/libexec/harbour-drivefish-for-mega/image-codecs/.*$
-# These exact shared libraries ship beside the preview executable.
-%global __requires_exclude ^lib(de265[.]so[.]0|heif[.]so[.]1|raw_r[.]so[.][0-9]+)([(]|$)
-Version: 0.39.3
+# LibRaw ships beside the preview executable.
+%global __requires_exclude ^libraw_r[.]so[.][0-9]+([(]|$)
+Version: 0.39.4
 Release: 1
 Summary: DriveFish for MEGA, a native cloud drive for Sailfish OS
 Group: Qt/Qt
-License: GPL-3.0-only AND BSD-2-Clause AND BSD-3-Clause AND BSL-1.0 AND ISC AND MIT AND LGPL-3.0-or-later AND LGPL-2.1-only AND CC-BY-3.0
+License: GPL-3.0-only AND BSD-2-Clause AND BSD-3-Clause AND BSL-1.0 AND ISC AND MIT AND LGPL-2.1-only AND CC-BY-3.0
 Source0: %{name}-%{version}.tar.bz2
 URL: https://github.com/newuser124531/drivefish-for-mega
 Requires: sailfishsilica-qt5
@@ -120,6 +120,10 @@ install -m 0644 COPYRIGHT %{buildroot}%{_datadir}/%{app_identity}/COPYRIGHT
 %{_datadir}/icons/hicolor/*/apps/%{app_identity}.png
 
 %changelog
+* Tue Dec 22 2026 DriveFish maintainers - 0.39.4-1
+- Update the MEGA SDK and package RAW previews with LibRaw.
+- Use installed Sailfish support for HEIC previews and verify the release contents.
+
 * Tue Dec 22 2026 DriveFish maintainers - 0.39.3-1
 - Refine native activation, use validated upload paths and verify release metadata.
 

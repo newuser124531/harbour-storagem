@@ -1,17 +1,38 @@
 #!/usr/bin/env bash
-# Verify local build artefacts before staging or publishing a private release.
+# Verify the build and GitHub assets before staging or publishing a release.
 set -euo pipefail
 source "$(dirname "$0")/common.sh"
-[ "$#" -eq 1 ] && [[ "$1" = --draft || "$1" = --publish ]] ||
-    fail 'Use --draft to stage or --publish to publish the verified private release.'
+[ "$#" -eq 1 ] || fail 'Use --draft, --publish, --check-public or --publish-public.'
 mode="$1"
+case "$mode" in
+    --draft|--publish) visibility=true ;;
+    --check-public|--publish-public) visibility=false ;;
+    *) fail 'Use --draft, --publish, --check-public or --publish-public.' ;;
+esac
 repo=newuser124531/drivefish-for-mega
 head="$(git rev-parse HEAD)"
 tag="v$VERSION"
 directory=dist/ci-release
 
-private_repository() {
-    [ "$(gh api "repos/$repo" --jq .private)" = true ] || fail 'Repository is not verified private.'
+verify_visibility() {
+    local actual
+    actual="$(gh api "repos/$repo" --jq .private)"
+    [ "$actual" = "$visibility" ] && return
+    if [ "$visibility" = true ]; then fail 'Repository is not verified private.'; fi
+    fail 'Repository is not verified public.'
+}
+
+# Earlier private builds bundle an HEVC decoder. Keep their binaries and
+# corresponding-source archives out of the first public release inventory.
+check_legacy_releases() {
+    local legacy
+    legacy="$(gh api --paginate "repos/$repo/releases?per_page=100" --jq '
+        .[] | select(.draft == false and (.tag_name | test("^v0[.](38[.][0-9]+|39[.][0-3])$"))) |
+        select(any(.assets[]; .name | endswith(".rpm") or endswith("-corresponding-source.tar.gz"))) |
+        .tag_name
+    ')"
+    [ -z "$legacy" ] || fail "Private-build release assets still present:
+$legacy"
 }
 
 release_info() {
@@ -21,10 +42,17 @@ release_info() {
     "
 }
 
-private_repository
+if [ "$mode" = --check-public ]; then
+    check_legacy_releases
+    printf '%s\n' 'No legacy release binaries or corresponding-source archives found.'
+    exit 0
+fi
+
+verify_visibility
+if [ "$mode" = --publish-public ]; then check_legacy_releases; fi
 test "$(gh api "repos/$repo/git/ref/heads/main" --jq .object.sha)" = "$head" ||
-    fail 'Push the verified build commit to private main first.'
-if [ "$mode" = --publish ]; then
+    fail 'Push the verified build commit to main first.'
+if [ "$mode" != --draft ]; then
     test "$(gh api "repos/$repo/git/ref/tags/$tag" --jq .object.sha)" = "$head" ||
         fail "Push the lightweight tag $tag for the verified build commit first."
 fi
@@ -39,7 +67,7 @@ if [ -z "$release" ]; then
         section
     ' > "$notes"
     test -n "$(tr -d '[:space:]' < "$notes")" || fail "Add changelog notes for $tag."
-    private_repository
+    verify_visibility
     gh release create "$tag" --repo "$repo" --target "$head" --draft --prerelease \
         --title "DriveFish for MEGA $VERSION" --notes-file "$notes" "$directory"/*
 else
@@ -51,7 +79,7 @@ else
         while IFS= read -r filename; do
             uploads+=("$directory/$filename")
         done <<< "$missing"
-        private_repository
+        verify_visibility
         gh release upload "$tag" --repo "$repo" "${uploads[@]}"
     fi
 fi
@@ -59,9 +87,13 @@ fi
 release="$(release_info)"
 missing="$(python3 tools/release_assets.py missing "$verified" "$release")"
 test -z "$missing" || fail 'The release is missing verified assets.'
-if [ "$mode" = --publish ]; then
-    private_repository
-    gh release edit "$tag" --repo "$repo" --verify-tag --draft=false --prerelease=false --latest
+if [ "$mode" != --draft ]; then
+    verify_visibility
+    if [ "$mode" = --publish-public ]; then check_legacy_releases; fi
+    status="$(gh release view "$tag" --repo "$repo" --json isDraft,isPrerelease --jq '.isDraft or .isPrerelease')"
+    if [ "$status" = true ]; then
+        gh release edit "$tag" --repo "$repo" --verify-tag --draft=false --prerelease=false --latest
+    fi
     status="$(gh release view "$tag" --repo "$repo" --json isDraft,isPrerelease --jq '.isDraft or .isPrerelease')"
     [ "$status" = false ] || fail 'GitHub did not confirm a regular published release.'
 fi

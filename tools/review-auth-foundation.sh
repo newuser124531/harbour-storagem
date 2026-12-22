@@ -1,16 +1,15 @@
 #!/usr/bin/env bash
-# Credential-free source applicability check. No changes to the SDK checkout,
-# Docker container, installed application or production artifact pin.
+# Check the pinned SDK and the transport patch without changing the source checkout.
 set -euo pipefail
 umask 077
 root="$(cd "$(dirname "$0")/.." && pwd -P)"
 sdk="${DRIVEFISH_SDK_SOURCE_DIR:-$root/.deps/mega-sdk}"
-commit=76771e3b2603bbe0d1b61d0e70861e345ae96af5
-patch="$root/third_party/patches/mega-sdk-v10.22.0-strict-transport.patch"
-[ "$(git -C "$sdk" rev-parse HEAD)" = "$commit" ]
+source "$root/third_party/mega-sdk.lock"
+patch="$root/third_party/patches/mega-sdk-strict-transport.patch"
+[ "$(git -C "$sdk" rev-parse HEAD)" = "$MEGA_SDK_COMMIT" ]
 [ -z "$(git -C "$sdk" status --porcelain --untracked-files=normal)" ]
-[ "$(shasum -a 256 "$sdk/src/posix/net.cpp" | awk '{print $1}')" = 7ceff0576bac2be502466b15c4859cef14a892329edef2bbb32df0f0c8bc2660 ]
-[ "$(shasum -a 256 "$sdk/include/megaapi.h" | awk '{print $1}')" = 9d375545abcc49ac93a777636096043316df598df48e2101bea9a5bc7489d0ce ]
+[ "$(shasum -a 256 "$sdk/src/posix/net.cpp" | awk '{print $1}')" = "$MEGA_SDK_NET_SHA256" ]
+[ "$(shasum -a 256 "$sdk/include/megaapi.h" | awk '{print $1}')" = "$MEGA_SDK_API_SHA256" ]
 git -C "$sdk" apply --check "$patch"
 echo 'AUTH FOUNDATION: patch applicability and reviewed source hashes PASS.'
 echo 'Not applied to the SDK checkout. No account operation performed.'

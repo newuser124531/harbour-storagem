@@ -13,7 +13,7 @@ from build_inputs import archive_notices, require_aarch64, require_hash, sdk_not
 ROOT = Path(__file__).resolve().parents[1]
 BUILDER = ('ghcr.io/sailfishos-open/docker-sailfishos-builder-aarch64@'
            'sha256:3238a8434d0c678a3865ea38f2e55c78cca1d86e8deb9a07c0603cb314787008')
-SDK_REVISION = '76771e3b2603bbe0d1b61d0e70861e345ae96af5'
+SDK_LOCK = (ROOT / 'third_party/mega-sdk.lock').read_text()
 ARCHIVE_PINS = {
     'cryptopp890.zip': '4cc0ccc324625b80b695fcd3dee63a66f1a460d3e51b71640cdbfc4cd1a3779c',
     'libsodium-1.0.22.tar.gz': 'adbdd8f16149e81ac6078a03aca6fc03b592b89ef7b5ed83841c086191be3349',
@@ -37,7 +37,7 @@ def main():
     if image_ref != BUILDER or not re.fullmatch(r'sha256:[0-9a-f]{64}', image_id):
         raise SystemExit('Unexpected builder identity.')
     revision = subprocess.check_output(['git', '-C', str(sdk), 'rev-parse', 'HEAD'], text=True).strip()
-    if revision != SDK_REVISION:
+    if not re.fullmatch(r'[0-9a-f]{40}', revision) or f'MEGA_SDK_COMMIT={revision}' not in SDK_LOCK.splitlines():
         raise SystemExit('Unexpected MEGA SDK revision.')
 
     dest.mkdir()
@@ -70,10 +70,8 @@ def main():
     codecs = out / 'image-codecs'
     target = dest / 'image-codecs'
     target.mkdir()
-    binaries = [codecs / 'drivefish-preview']
-    for name in ('libde265', 'libheif', 'libraw_r'):
-        library, = codecs.glob(name + '.so.*')
-        binaries.append(library)
+    library, = codecs.glob('libraw_r.so.*')
+    binaries = [codecs / 'drivefish-preview', library]
     codec_files = {binary.name: stage_binary(binary, target) for binary in binaries}
     shutil.copytree(codecs / 'notices', notices / 'image-codecs')
 
@@ -84,7 +82,7 @@ def main():
         'builder_image_ref': image_ref,
         'builder_image_id': image_id,
         'source_commit': subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=ROOT, text=True).strip(),
-        'transport_patch_sha256': sha256(ROOT / 'third_party/patches/mega-sdk-v10.22.0-strict-transport.patch'),
+        'transport_patch_sha256': sha256(ROOT / 'third_party/patches/mega-sdk-strict-transport.patch'),
         'archive_sha256': ARCHIVE_PINS,
         'notices': counts,
         'workers': {worker: dict(sha256=worker_checksum,

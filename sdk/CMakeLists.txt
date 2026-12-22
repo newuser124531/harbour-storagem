@@ -10,7 +10,7 @@ foreach(opt ENABLE_SDKLIB_EXAMPLES ENABLE_SDKLIB_TESTS ENABLE_SDKLIB_WERROR ENAB
 endforeach()
 set(ENABLE_CHAT OFF CACHE BOOL "" FORCE)
 set(USE_OPENSSL ON CACHE BOOL "" FORCE)
-if(NOT EXISTS "${DRIVEFISH_SDK_SOURCE}/src/posix/megafish_tls_policy.h")
+if(NOT EXISTS "${DRIVEFISH_SDK_SOURCE}/src/posix/drivefish_tls_policy.h")
     message(FATAL_ERROR "Strict transport patch required")
 endif()
 add_subdirectory("${DRIVEFISH_SDK_SOURCE}" "${CMAKE_CURRENT_BINARY_DIR}/upstream")

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.39.4
+
+- Update the pinned MEGA SDK to 10.23.0 and retain DriveFish’s authenticated HTTPS policy.
+- Keep the bundled RAW decoder. HEIC viewing uses the image support available in Sailfish.
+- Check the licence notices during package verification and add a preflight for publishing the tested RPM.
+
 ## 0.39.3
 
 - Reuse the open DriveFish window when launched again and keep native Sailfish link and file sharing in the foreground app.

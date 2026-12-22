@@ -1,5 +1,6 @@
-# Upstream release and full commit established in the successful target build.
+# Upstream release, full commit and source inputs for the transport check.
 MEGA_SDK_URL=https://github.com/meganz/sdk.git
-MEGA_SDK_TAG=v10.22.0
-MEGA_SDK_COMMIT_PREFIX=76771e3
-MEGA_SDK_COMMIT=76771e3b2603bbe0d1b61d0e70861e345ae96af5
+MEGA_SDK_TAG=v10.23.0
+MEGA_SDK_COMMIT=8576e539c973fb718951ce7e0f36025b3f39833b
+MEGA_SDK_NET_SHA256=fc29c3bbb2aabe823f4649f5b1953bfd4996c97e2de209a7411caf0f214040bf
+MEGA_SDK_API_SHA256=0676678326138adce68875270e128ec90ba1ed80616b9f636256b16345fb0aab

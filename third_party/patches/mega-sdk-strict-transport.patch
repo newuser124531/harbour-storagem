@@ -1,15 +1,15 @@
-diff --git a/src/posix/megafish_tls_policy.h b/src/posix/megafish_tls_policy.h
+diff --git a/src/posix/drivefish_tls_policy.h b/src/posix/drivefish_tls_policy.h
 new file mode 100644
-index 0000000..bea3853
+index 0000000..eeaac27
 --- /dev/null
-+++ b/src/posix/megafish_tls_policy.h
++++ b/src/posix/drivefish_tls_policy.h
 @@ -0,0 +1,31 @@
-+// MegaFish auth foundation: retain upstream SPKI pinning, add CA/hostname
++// DriveFish auth foundation: retain upstream SPKI pinning, add CA/hostname
 +// verification, and fail closed before sending if any option is rejected.
 +#pragma once
 +#include <curl/curl.h>
 +
-+namespace megafish
++namespace drivefish
 +{
 +inline bool configureHttps(CURL* curl, const char* pins, bool requirePin, bool pinningDisabled)
 +{
@@ -36,22 +36,22 @@ index 0000000..bea3853
 +}
 +}
 diff --git a/src/posix/net.cpp b/src/posix/net.cpp
-index 50cbd34..efce297 100644
+index 3d2349a..999b0aa 100644
 --- a/src/posix/net.cpp
 +++ b/src/posix/net.cpp
-@@ -25,6 +25,11 @@
- #include "mega/posix/meganet.h"
+@@ -26,6 +26,11 @@
  #include "mega/testhooks.h"
+ #include "mega/transfer/ws/ws_restore_policy.h" // ws::wsUrlHash8 (WS builds)
  #include "mega/utils.h"
-+#include "megafish_tls_policy.h"
++#include "drivefish_tls_policy.h"
 +
 +#ifdef MEGA_USE_WSUPLOAD
-+#error "MegaFish auth transport requires MEGA_USE_WSUPLOAD=OFF until that transport is reviewed"
++#error "DriveFish auth transport requires MEGA_USE_WSUPLOAD=OFF until that transport is reviewed"
 +#endif
  
  #ifdef _WIN32
  #define WIN32_LEAN_AND_MEAN // Reduce content pulled in by Windows.h -> speed up compile time
-@@ -1027,58 +1032,26 @@ void CurlHttpIO::send_request(CurlHttpContext* httpctx)
+@@ -1060,58 +1065,26 @@ void CurlHttpIO::send_request(CurlHttpContext* httpctx)
              curl_easy_setopt(curl, CURLOPT_LOW_SPEED_LIMIT, 30L);
          }
  
@@ -92,18 +92,18 @@ index 50cbd34..efce297 100644
 -            }
 -        }
 -        else
-+        // MegaFish: enforce authenticated HTTPS on the normal cURL path.
++        // DriveFish: enforce authenticated HTTPS on the normal cURL path.
 +        // In particular, some requests to APIURL carry auth even when
 +        // req->protect is false (for example the account busy check).
 +        const char* pins = httpio->pubkeyForUrl(req->posturl);
-+        if (!megafish::configureHttps(curl, pins, req->protect, httpio->disablepkp))
++        if (!drivefish::configureHttps(curl, pins, req->protect, httpio->disablepkp))
          {
 -            curl_easy_setopt(curl, CURLOPT_SSL_VERIFYPEER, 0);
 -            if (httpio->disablepkp)
 -            {
 -                LOG_warn << "Public key pinning disabled.";
 -            }
-+            LOG_err << "MegaFish transport security policy rejected request";
++            LOG_err << "DriveFish transport security policy rejected request";
 +            req->status = REQ_FAILURE;
 +            req->httpiohandle = NULL;
 +            curl_easy_cleanup(curl);

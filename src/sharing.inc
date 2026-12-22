@@ -516,26 +516,24 @@ void LiveAccount::fetchNextThumbnail()
 }
 
 namespace {
-const QString advancedPreviewWorker=QStringLiteral("/usr/libexec/harbour-drivefish-for-mega/image-codecs/drivefish-preview");
+const QString rawPreviewWorker=QStringLiteral("/usr/libexec/harbour-drivefish-for-mega/image-codecs/drivefish-preview");
 
-QString advancedImageKind(const QString& suffix)
+bool canPreviewRaw(const QString& suffix)
 {
-    if(suffix=="heic"||suffix=="heif"||suffix=="hif")return QStringLiteral("heif");
     static const QStringList raw={"dng","cr2","cr3","crw","nef","nrw","arw","raf","rw2","orf","pef","srw","raw"};
-    return raw.contains(suffix)?QStringLiteral("raw"):QString();
+    return raw.contains(suffix) && QFileInfo(rawPreviewWorker).isExecutable();
 }
 
-bool loadAdvancedPreview(const QString& source,const QString& kind,const QString& target)
+bool loadRawPreview(const QString& source,const QString& target)
 {
-    if(kind.isEmpty()||!QFileInfo(advancedPreviewWorker).isExecutable()||
-       QFileInfo(source).size()>160*1024*1024)return false;
+    if(QFileInfo(source).size()>160*1024*1024)return false;
     QProcess decoder;
     QProcessEnvironment environment;
     environment.insert(QStringLiteral("LC_ALL"),QStringLiteral("C"));
     decoder.setProcessEnvironment(environment);
     decoder.setStandardInputFile(QStringLiteral("/dev/null"));
     decoder.setStandardErrorFile(QStringLiteral("/dev/null"));
-    decoder.start(advancedPreviewWorker,QStringList{kind,source});
+    decoder.start(rawPreviewWorker,QStringList{source});
     if(!decoder.waitForStarted(1500))return false;
     if(!decoder.waitForFinished(14000)){
         decoder.kill();
@@ -569,7 +567,7 @@ bool loadPreview(const QString& source, const QString& destination, int maximumS
     reader.setDecideFormatFromContent(true);
     const auto format = reader.format().toLower();
     if (format != "jpeg" && format != "png" && format != "webp" &&
-        format != "gif" && format != "heic" && format != "heif" &&
+        format != "gif" && format != "heic" && format != "heif" && format != "hif" &&
         format != "avif" && format != "tiff" && format != "tif" &&
         format != "dng" && format != "cr2" && format != "cr3" &&
         format != "nef" && format != "arw" && format != "raf" &&
@@ -590,7 +588,11 @@ bool loadPreview(const QString& source, const QString& destination, int maximumS
 bool previewImage(const QString& suffix)
 {
     if (suffix=="jpg" || suffix=="jpeg" || suffix=="png" || suffix=="webp") return true;
-    if(QFileInfo(advancedPreviewWorker).isExecutable()&&!advancedImageKind(suffix).isEmpty())return true;
+    if(canPreviewRaw(suffix))return true;
+    if (suffix=="hif") {
+        const auto formats = QImageReader::supportedImageFormats();
+        return formats.contains("hif") || formats.contains("heif") || formats.contains("heic");
+    }
     static const QStringList optional={"gif","heic","heif","avif","tiff","tif","dng","cr2","cr3","nef","arw","raf","rw2","orf","raw"};
     return optional.contains(suffix) && QImageReader::supportedImageFormats().contains(suffix.toLatin1());
 }
@@ -656,7 +658,7 @@ bool readFilePreview(const QString& source, const QString& name, quint64 bytes,
             }
         }
         const auto image = directory.filePath(QStringLiteral("preview.png"));
-        if (!loadAdvancedPreview(source,advancedImageKind(suffix),image)&&!loadPreview(source,image,1600))return false;
+        if (!(canPreviewRaw(suffix)&&loadRawPreview(source,image))&&!loadPreview(source,image,1600))return false;
         url = QUrl::fromLocalFile(image);
         return true;
     }

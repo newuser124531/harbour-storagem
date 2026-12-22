@@ -1,11 +1,9 @@
-#include <libheif/heif.h>
 #include <libraw/libraw.h>
 
 #include <algorithm>
 #include <cerrno>
 #include <cstdint>
 #include <cstdio>
-#include <cstring>
 #include <fcntl.h>
 #include <memory>
 #include <sys/prctl.h>
@@ -77,31 +75,6 @@ bool sendBitmap(const std::uint8_t* image,int width,int height,std::size_t strid
     return true;
 }
 
-bool decodeHeif(const std::vector<std::uint8_t>& bytes)
-{
-    std::unique_ptr<heif_context,decltype(&heif_context_free)> context(heif_context_alloc(),heif_context_free);
-    if(!context)return false;
-    auto* limits=heif_context_get_security_limits(context.get());
-    if(!limits)return false;
-    limits->max_image_size_pixels=maximumPixels;
-    heif_context_set_max_decoding_threads(context.get(),1);
-    if(heif_context_read_from_memory_without_copy(context.get(),bytes.data(),bytes.size(),nullptr).code!=heif_error_Ok)
-        return false;
-    heif_image_handle* primary=nullptr;
-    auto result=heif_context_get_primary_image_handle(context.get(),&primary);
-    const std::unique_ptr<heif_image_handle,decltype(&heif_image_handle_release)> handle(primary,heif_image_handle_release);
-    if(result.code!=heif_error_Ok||!handle||
-       !dimensions(heif_image_handle_get_width(primary),heif_image_handle_get_height(primary)))return false;
-    heif_image* decoded=nullptr;
-    result=heif_decode_image(primary,&decoded,heif_colorspace_RGB,heif_chroma_interleaved_RGB,nullptr);
-    const std::unique_ptr<heif_image,decltype(&heif_image_release)> image(decoded,heif_image_release);
-    if(result.code!=heif_error_Ok||!image)return false;
-    std::size_t stride=0;
-    const auto* data=heif_image_get_plane_readonly2(decoded,heif_channel_interleaved,&stride);
-    return sendBitmap(data,heif_image_get_width(decoded,heif_channel_interleaved),
-                      heif_image_get_height(decoded,heif_channel_interleaved),stride,3);
-}
-
 bool rawBitmap(const libraw_processed_image_t* image)
 {
     if(!image||image->type!=LIBRAW_IMAGE_BITMAP||!dimensions(image->width,image->height)||
@@ -134,11 +107,9 @@ bool decodeRaw(std::vector<std::uint8_t>& bytes)
 
 int main(int argc,char** argv)
 {
-    if(argc!=3||getuid()==0||getuid()!=geteuid()||getgid()!=getegid()||!restrictResources())return 2;
-    const bool heif=std::strcmp(argv[1],"heif")==0;
-    if(!heif&&std::strcmp(argv[1],"raw")!=0)return 2;
+    if(argc!=2||getuid()==0||getuid()!=geteuid()||getgid()!=getegid()||!restrictResources())return 2;
     try{
-        auto bytes=readImage(argv[2]);
-        return !bytes.empty()&&(heif?decodeHeif(bytes):decodeRaw(bytes))&&std::fflush(stdout)==0?0:3;
+        auto bytes=readImage(argv[1]);
+        return !bytes.empty()&&decodeRaw(bytes)&&std::fflush(stdout)==0?0:3;
     }catch(...){return 3;}
 }
