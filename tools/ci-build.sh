@@ -197,7 +197,13 @@ for notice in COPYRIGHT THIRD_PARTY_NOTICES.md qml/assets/lucide-LICENSE.txt \
     sdk-notices/mega-sdk/LICENSE; do
     grep -Fxq "/usr/share/harbour-drivefish-for-mega/$notice" <<< "$contents"
 done
-grep -Eq '/harbour-drivefish-for-mega/LICENSE$' <<< "$contents"
+licences="$(docker run --rm --pull=never --network none --platform linux/arm64 --entrypoint /usr/bin/rpm \
+    -v "$rpm:/candidate.rpm:ro" "$image_id" -qp --licensefiles /candidate.rpm)"
+if ! grep -Fxq -e "/usr/share/licenses/harbour-drivefish-for-mega-$version/LICENSE" \
+        -e '/usr/share/licenses/harbour-drivefish-for-mega/LICENSE' <<< "$licences"; then
+    echo 'The RPM is missing the DriveFish GPL licence.' >&2
+    exit 1
+fi
 if grep -Ei '/lib(de265|heif|x265)[.]so([.]|$)' <<< "$contents"; then
     echo 'The RPM contains an unexpected HEVC decoder library.' >&2
     exit 1

@@ -30,10 +30,10 @@ BuildRequires: pkgconfig(Qt5DBus)
 BuildRequires: qt5-qttools-linguist
 
 %description
-Unofficial Sailfish OS client for MEGA with file search, photo browsing, folder access,
-public links, batch file actions and transfer queues. Includes protected
-sign-in, encrypted offline copies, two-way folder sync and camera backup.
-Supports saved accounts, File Requests and scheduled unattended sync.
+Unofficial Sailfish OS client for MEGA. Browse photos and folders, search
+files, manage public links and run batch actions. Supports transfer
+queues, saved accounts, protected sign-in, encrypted offline copies,
+two-way folder sync, camera backup, File Requests and scheduled sync.
 
 %prep
 %setup -q -n %{name}-%{version}

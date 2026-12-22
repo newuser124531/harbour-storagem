@@ -5,6 +5,7 @@
 - Update the pinned MEGA SDK to 10.23.0 and retain DriveFish’s authenticated HTTPS policy.
 - Keep the bundled RAW decoder. HEIC viewing uses the image support available in Sailfish.
 - Check the licence notices during package verification and add a preflight for publishing the tested RPM.
+- Recognise the versioned licence directory used by Sailfish RPMs.
 
 ## 0.39.3
 

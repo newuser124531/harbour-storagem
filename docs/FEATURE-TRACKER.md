@@ -13,7 +13,7 @@ DriveFish’s platform integration covers native Sailfish link handling and shar
 
 **Implemented** means this version contains a user-facing workflow. **Partial** means a substantive part of the target remains open. **Missing** means the requested workflow is absent. Excluded #89 and release gate #90 are outside the totals.
 
-**Verification.** Earlier versions passed two-way sync on the Jolla and host checks for isolated MP4 decoding, native share payloads and 20-item upload batches. The 0.39.3 ARM64 RPM is available privately. For 0.39.4, host tests, Qt and SDK worker syntax checks, translation validation and a RAW sample preview passed. The 0.39.4 ARM64 build and Jolla checks remain pending, including native sharing, saved sign-in recovery, offline storage moves and playback of the MP4 that failed on device. [Release checklist](RELEASE-CHECKLIST.md)
+**Verification.** Earlier versions passed two-way sync on the Jolla and host checks for isolated MP4 decoding, native share payloads and 20-item upload batches. The 0.39.3 ARM64 RPM is available privately. For 0.39.4, host tests, Qt and SDK worker syntax checks, translation validation and a RAW sample preview passed. The Mac build produced an ARM64 RPM and passed its native tests. Release staging stopped at the licence path check, which now accepts the versioned directory reported by Sailfish. Rebuild and verify the corrected package before the Jolla checks. [Release checklist](RELEASE-CHECKLIST.md)
 
 ## Necessary features
 
