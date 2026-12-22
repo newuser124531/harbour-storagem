@@ -135,6 +135,7 @@ docker exec -e "DRIVEFISH_ENABLE_FUSE=$drivefish_fuse" -e "DRIVEFISH_FUSE_API=$d
         esac
     fi
     rpm -qa --qf "%{NAME}-%{VERSION}-%{RELEASE}.%{ARCH}\n" | LC_ALL=C sort > /output/native-rpm-inventory.txt
+    bash /input/app/tools/report-sailfish-security.sh > /output/platform-security.txt
 '
 docker network disconnect bridge "$container"
 test "$(docker inspect --format '{{len .NetworkSettings.Networks}}' "$container")" = 0
@@ -194,7 +195,8 @@ for codec in "$work/output/image-codecs/drivefish-preview" "$work/output/image-c
 done
 for notice in COPYRIGHT THIRD_PARTY_NOTICES.md qml/assets/lucide-LICENSE.txt \
     sdk-notices/image-codecs/LibRaw-COPYRIGHT sdk-notices/image-codecs/LibRaw-LICENSE.LGPL \
-    sdk-notices/mega-sdk/LICENSE; do
+    sdk-notices/image-codecs/LibRaw-patches.sha256 sdk-notices/mega-sdk/LICENSE \
+    sdk-notices/ci-build-evidence/platform-security.txt; do
     grep -Fxq "/usr/share/harbour-drivefish-for-mega/$notice" <<< "$contents"
 done
 licences="$(docker run --rm --pull=never --network none --platform linux/arm64 --entrypoint /usr/bin/rpm \
@@ -228,6 +230,7 @@ fi
 release="$root/dist/ci-release"
 cp "$rpm" "$release/"
 cp "$stage/sdk-artifacts/sdk-provenance.json" "$release/"
+cp "$work/output/platform-security.txt" "$root/dist/platform-security.txt"
 release_source="drivefish-for-mega-$version-corresponding-source"
 bash tools/package-release-source.sh "$sdk" "$archive" "$stage/sdk-artifacts/sdk-provenance.json" "$work/$release_source"
 tar -czf "$release/$release_source.tar.gz" -C "$work" "$release_source"

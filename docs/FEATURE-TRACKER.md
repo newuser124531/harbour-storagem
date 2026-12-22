@@ -1,8 +1,8 @@
 # DriveFish for MEGA feature tracker
 
-Release version `0.39.4`
+Release version `0.39.5`
 
-Reviewed on **22 December 2026** against the **DriveFish for MEGA 0.39.4** source. Feature numbers follow the original 0.13.0 list. Streaming (#40) is optional. Chat and calls (#89) remain excluded. [Changelog](../CHANGELOG.md) · [Jolla release checks](RELEASE-CHECKLIST.md)
+Reviewed on **22 December 2026** against the **DriveFish for MEGA 0.39.5** source. Feature numbers follow the original 0.13.0 list. Streaming (#40) is optional. Chat and calls (#89) remain excluded. [Changelog](../CHANGELOG.md) · [Jolla release checks](RELEASE-CHECKLIST.md)
 
 DriveFish’s platform integration covers native Sailfish link handling and sharing. Confirm both paths with the app closed and running on the Jolla before the public release.
 
@@ -13,7 +13,7 @@ DriveFish’s platform integration covers native Sailfish link handling and shar
 
 **Implemented** means this version contains a user-facing workflow. **Partial** means a substantive part of the target remains open. **Missing** means the requested workflow is absent. Excluded #89 and release gate #90 are outside the totals.
 
-**Verification.** Earlier versions passed two-way sync on the Jolla and host checks for isolated MP4 decoding, native share payloads and 20-item upload batches. The 0.39.3 ARM64 RPM is available privately. For 0.39.4, host tests, Qt and SDK worker syntax checks, translation validation and a RAW sample preview passed. The Mac build produced an ARM64 RPM and passed its native tests. Release staging stopped at the licence path check, which now accepts the versioned directory reported by Sailfish. Rebuild and verify the corrected package before the Jolla checks. [Release checklist](RELEASE-CHECKLIST.md)
+**Verification.** Earlier versions passed two-way sync on the Jolla and host checks for isolated MP4 decoding, native share payloads and 20-item upload batches. The 0.39.4 ARM64 RPM and release checks passed on the Mac. For 0.39.5, the patched LibRaw built on the host, reproduced the existing DNG preview and extracted a preview from a Fujifilm X-T20 RAF. The ARM64 build and Jolla checks remain pending. [Release checklist](RELEASE-CHECKLIST.md)
 
 ## Necessary features
 
@@ -50,7 +50,7 @@ Source evidence [Drive browser](../qml/pages/CloudWorkspace.qml) · [Search opti
 | ---: | --- | --- | --- |
 | 21 | Transfer files larger than 256 MiB | Implemented | Supported upload and saved-download paths handle up to 8 GiB with disk staging. |
 | 22 | Resume interrupted files at byte progress | Implemented | With progress retention enabled, supported nonempty saved downloads, saved earlier versions, parallel queues and regular sync use per-file checkpoints. With an unlocked account vault, one-shot folder copies can reopen the same destination and retain each file’s progress. Upload checkpoints require an unchanged source and a session MEGA still accepts. Private previews and encrypted offline ingestion keep their own ephemeral paths. |
-| 23 | Retry when the connection returns | Partial | Running queues and eligible folder copies can recover after reconnect or relaunch. Active SDK transfers receive a reconnect signal. Each queued and one-shot folder upload records its intent after local staging and before the worker can begin the cloud upload. Interruptions before this point can retry automatically. A byte-identical cloud match can finish an interrupted upload. An inconclusive result after cloud submission was authorized still needs explicit retry. |
+| 23 | Retry when the connection returns | Partial | Running queues and eligible folder copies can recover after reconnect or relaunch. Active SDK transfers receive a reconnect signal. Each queued and one-shot folder upload records its intent after local staging and before the worker can begin the cloud upload. Interruptions before this point can retry automatically. A byte-identical cloud match can finish an interrupted upload. An inconclusive result after cloud submission was authorised still needs explicit retry. |
 | 24 | Pause and resume an individual active file | Implemented | The single-file transfer path supports both. Parallel transfers have their own queue controls. |
 | 25 | Reorder transfer queue | Implemented | Jobs can move to the front or the end. |
 | 26 | Skip a failed job and continue | Implemented | The skip-failed setting continues past eligible failures. An uncertain write stops for review. |
@@ -156,7 +156,7 @@ Source evidence [Image preview](../src/sharing.inc) · [Bundled image decoder](.
 
 ## Excluded features and release gate
 
-| # | Target | Scope | 0.39.4 status |
+| # | Target | Scope | 0.39.5 status |
 | ---: | --- | --- | --- |
 | 89 | Chat, voice calls and video calls | Excluded | **Removed in 0.21.0 and still excluded.** The app, worker and packaging omit chat, calling and meeting-link handling. |
 | 90 | Qualify for everyday use on a primary account | Release gate | **Pending.** Confirm native installation and live account isolation, recovery, offline edits, interruption handling, permissions and unattended sync on the Jolla. |
@@ -222,6 +222,7 @@ The selected account's journal reported `removing`, pending on the same boot. Th
 | 20 December 2026 | 0.38.1 | Separated app data and Secrets from the earlier app and registered the Sailfish link and upload routes under the new identity. |
 | 22 December 2026 | 0.39.3 | Reused the foreground instance for native launches, retained validated upload paths and tightened release verification. |
 | 22 December 2026 | 0.39.4 | Updated to MEGA SDK 10.23.0, kept RAW preview, switched HEIC to device-provided support and added package notice and public-release checks. |
+| 22 December 2026 | 0.39.5 | Patched LibRaw, recognised HEIC aliases and H.265 files, and added Sailfish signing and package evidence. |
 
 For each new release, update the release version, source revision, affected feature rows, totals and update history. Record a device pass only for the build and workflow that actually passed. Keep the original feature numbers and keep #90 open until the release qualification checks pass on the Jolla.
 

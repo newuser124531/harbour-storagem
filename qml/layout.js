@@ -23,7 +23,7 @@ function fileKind(entry) {
     if (entry.directory) return "folder"
     var n = String(entry.name || "").toLowerCase()
     if (/\.(jpg|jpeg|png|gif|webp|heic|heif|hif|avif|dng|cr2|cr3|crw|nef|nrw|arw|raf|rw2|orf|pef|srw|raw|bmp|tif|tiff|svg)$/.test(n)) return "image"
-    if (/\.(mp4|mkv|webm|mov|avi|m4v)$/.test(n)) return "video"
+    if (/\.(mp4|mkv|webm|mov|avi|m4v|hevc|h265)$/.test(n)) return "video"
     if (/\.(mp3|flac|ogg|wav|m4a|aac|opus)$/.test(n)) return "audio"
     if (/\.(xlsx|xls|ods|csv)$/.test(n)) return "sheet"
     if (/\.pdf$/.test(n)) return "pdf"

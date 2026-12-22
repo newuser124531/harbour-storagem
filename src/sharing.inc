@@ -589,11 +589,11 @@ bool previewImage(const QString& suffix)
 {
     if (suffix=="jpg" || suffix=="jpeg" || suffix=="png" || suffix=="webp") return true;
     if(canPreviewRaw(suffix))return true;
-    if (suffix=="hif") {
+    if (suffix=="heic" || suffix=="heif" || suffix=="hif") {
         const auto formats = QImageReader::supportedImageFormats();
         return formats.contains("hif") || formats.contains("heif") || formats.contains("heic");
     }
-    static const QStringList optional={"gif","heic","heif","avif","tiff","tif","dng","cr2","cr3","nef","arw","raf","rw2","orf","raw"};
+    static const QStringList optional={"gif","avif","tiff","tif","dng","cr2","cr3","nef","arw","raf","rw2","orf","raw"};
     return optional.contains(suffix) && QImageReader::supportedImageFormats().contains(suffix.toLatin1());
 }
 
@@ -612,7 +612,8 @@ QString nativePreviewKind(const QString& suffix)
 {
     if (suffix=="pdf") return QStringLiteral("pdf");
     if (mf::supportsOfficePreview(suffix)) return QStringLiteral("office");
-    if (suffix=="mp4" || suffix=="m4v" || suffix=="webm" || suffix=="mkv" || suffix=="mov")
+    if (suffix=="mp4" || suffix=="m4v" || suffix=="webm" || suffix=="mkv" || suffix=="mov" ||
+        suffix=="hevc" || suffix=="h265")
         return QStringLiteral("video");
     if (suffix=="mp3" || suffix=="wav" || suffix=="flac" || suffix=="ogg" || suffix=="opus" || suffix=="m4a")
         return QStringLiteral("audio");

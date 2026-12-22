@@ -22,12 +22,11 @@ verify_visibility() {
     fail 'Repository is not verified public.'
 }
 
-# Earlier private builds bundle an HEVC decoder. Keep their binaries and
-# corresponding-source archives out of the first public release inventory.
+# Keep earlier builds containing HEVC libraries or unpatched LibRaw private.
 check_legacy_releases() {
     local legacy
     legacy="$(gh api --paginate "repos/$repo/releases?per_page=100" --jq '
-        .[] | select(.draft == false and (.tag_name | test("^v0[.](38[.][0-9]+|39[.][0-3])$"))) |
+        .[] | select(.draft == false and (.tag_name | test("^v0[.](38[.][0-9]+|39[.][0-4])$"))) |
         select(any(.assets[]; .name | endswith(".rpm") or endswith("-corresponding-source.tar.gz"))) |
         .tag_name
     ')"

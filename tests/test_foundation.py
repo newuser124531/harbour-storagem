@@ -141,7 +141,7 @@ class PublishGuardTests(unittest.TestCase):
         tools.mkdir()
         for name in ('ci-publish.sh', 'publish-private.sh', 'common.sh', 'release_assets.py', 'build_inputs.py'):
             shutil.copy(ROOT / 'tools' / name, tools / name)
-        self.version = '0.39.4'
+        self.version = '0.39.5'
         (self.root / 'VERSION').write_text(self.version + '\n')
         docs = self.root / 'docs'
         docs.mkdir()
@@ -286,20 +286,20 @@ else:
         self.assertIn('did not confirm a regular published release', result.stderr)
 
     def test_public_check_flags_old_assets_without_writes(self):
-        self.env['MOCK_LEGACY'] = 'v0.39.3'
+        self.env['MOCK_LEGACY'] = 'v0.39.4'
         result = self.stage('--check-public', script='ci-publish.sh')
         self.assertNotEqual(result.returncode, 0)
-        self.assertIn('v0.39.3', result.stderr)
+        self.assertIn('v0.39.4', result.stderr)
         self.assertFalse(self.log.exists())
 
     def test_public_publish_checks_visibility_and_legacy_assets(self):
         result = self.stage('--publish-public', script='ci-publish.sh')
         self.assertNotEqual(result.returncode, 0)
         self.assertIn('not verified public', result.stderr)
-        self.env.update(MOCK_PRIVATE='false', MOCK_LEGACY='v0.39.3')
+        self.env.update(MOCK_PRIVATE='false', MOCK_LEGACY='v0.39.4')
         result = self.stage('--publish-public', script='ci-publish.sh')
         self.assertNotEqual(result.returncode, 0)
-        self.assertIn('v0.39.3', result.stderr)
+        self.assertIn('v0.39.4', result.stderr)
         self.assertFalse(self.log.exists())
         del self.env['MOCK_LEGACY']
         result = self.stage('--publish-public', script='ci-publish.sh')

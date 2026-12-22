@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.39.5
+
+- Patch the bundled LibRaw decoder and retain previews for supported camera RAW files.
+- Recognise HEIC aliases and H.265 files for preview and camera backup using the codecs available in Sailfish.
+- Record Sailfish package changelogs, RPM keyring entries and signature results during local builds.
+
 ## 0.39.4
 
 - Update the pinned MEGA SDK to 10.23.0 and retain DriveFish’s authenticated HTTPS policy.

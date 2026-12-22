@@ -31,6 +31,8 @@ assert.equal(fileKind({directory:false,name:'REPORT.PDF'}),'pdf');
 assert.equal(fileKind({directory:false,name:'table.xlsx'}),'sheet');
 assert.equal(fileKind({directory:false,name:'photo.JPEG'}),'image');
 assert.equal(fileKind({directory:false,name:'photo.HEIC'}),'image');
+assert.equal(fileKind({directory:false,name:'clip.HEVC'}),'video');
+assert.equal(fileKind({directory:false,name:'clip.h265'}),'video');
 assert.equal(fileKind({directory:false,name:'camera.CR3'}),'image');
 assert.equal(fileKind({directory:false,name:'movie.mp4'}),'video');
 assert.equal(gridColumns(360, 160),2);

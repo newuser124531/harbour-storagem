@@ -6,7 +6,7 @@ Use the existing ARM64 Sailfish builder image `ghcr.io/sailfishos-open/docker-sa
 bash tools/ci-build.sh --local
 ```
 
-The script checks the local image ID and uses `--rm --pull=never --platform linux/arm64`. It installs build dependencies inside disposable containers, verifies the pinned source archives and stages the release files in `dist/ci-release`. Keep that directory with the checkout that built it for publishing.
+The script checks the local image ID and uses `--rm --pull=never --platform linux/arm64`. It installs build dependencies inside disposable containers, verifies the pinned source archives and stages the release files in `dist/ci-release`. Keep that directory with the checkout that built it for publishing. The platform package and signing report is in `dist/platform-security.txt`. [Platform evidence](../SECURITY.md#sailfish-platform-evidence)
 
 Run `bash tools/test.sh` for host checks and `python3 tools/check-translations.py --require-all` for translation coverage. The RPM build also checks QML, the worker protocol, Office readers and the vault. Use the release checklist on a Jolla to record device results for the installed version. [Release checklist](RELEASE-CHECKLIST.md)
 

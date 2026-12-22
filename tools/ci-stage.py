@@ -89,7 +89,9 @@ def main():
                                  evidence={check: sha256(out / f'{worker}-{check}.txt') for check in checks})},
         'vault_library_sha256': sha256(crypto / 'libsodium.a'),
         'qualification': 'Pinned-source build with offline checks. Input hashes may differ after RPM stripping.',
-        'image_codecs': dict(sources=codec_sources, binaries=codec_files),
+        'image_codecs': dict(sources=codec_sources, binaries=codec_files,
+                             patches={patch.name: sha256(patch) for patch in sorted(
+                                 (ROOT / 'third_party/patches/libraw').glob('*.patch'))}),
     }
     (dest / 'sdk-provenance.json').write_text(json.dumps(manifest, indent=2) + '\n')
 

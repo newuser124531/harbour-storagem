@@ -1,4 +1,4 @@
-// Transfer jobs are metadata in the encrypted, account-bound offline catalog.
+// Transfer jobs are metadata in the encrypted, account-bound offline catalogue.
 QVariantList LiveAccount::transferQueue() const
 {
     return offlineReady() && offline_.accepts(accountIdentity_) ?

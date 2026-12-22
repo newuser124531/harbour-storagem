@@ -21,6 +21,11 @@ flags='-O2 -fPIC -fstack-protector-strong -D_FORTIFY_SOURCE=2'
 link_flags='-Wl,-z,relro,-z,now,-z,noexecstack'
 (
     cd "$work/LibRaw-0.22.3"
+    # Match the line endings of the upstream CRX source backport.
+    sed -i 's/\r$//' src/decoders/crx.cpp
+    for fix in "$source_root"/third_party/patches/libraw/*.patch; do
+        GIT_CEILING_DIRECTORIES="$work" git apply --whitespace=nowarn "$fix"
+    done
     CFLAGS="$flags" CXXFLAGS="$flags" LDFLAGS="$link_flags" \
         ./configure --prefix="$prefix" --libdir="$prefix/lib" --enable-shared --disable-static \
         --disable-openmp --disable-examples --disable-lcms --disable-jpeg --enable-zlib
@@ -40,3 +45,7 @@ for notice in COPYRIGHT LICENSE.LGPL LICENSE.CDDL; do
     install -D -m 0644 "$work/LibRaw-0.22.3/$notice" "$output/notices/LibRaw-$notice"
 done
 install -m 0644 "$source_root/third_party/image-codecs.lock" "$output/notices/sources.txt"
+(
+    cd "$source_root"
+    sha256sum third_party/patches/libraw/*.patch
+) > "$output/notices/LibRaw-patches.sha256"

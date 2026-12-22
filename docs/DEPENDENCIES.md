@@ -4,7 +4,8 @@ The native build records dependency versions, the RPM inventory, linked librarie
 
 - The MEGA SDK is pinned by tag and commit. The builder checks the source hashes and applies DriveFish’s transport policy before compiling the SDK. [SDK lock](../third_party/mega-sdk.lock) · [Transport patch](../third_party/patches/mega-sdk-strict-transport.patch)
 - Crypto++, libsodium and the historical libuv archive are checked by SHA-256. The builder packages their upstream notice files.
-- The RAW preview helper ships with LibRaw. HEIC viewing uses formats available through Sailfish. [Image lock](../third_party/image-codecs.lock) · [RAW build script](../tools/build-image-codecs.sh)
+- The RAW preview helper ships with LibRaw 0.22.3 and fixes for CVE-2026-135167, CVE-2026-135176, CVE-2026-135177, CVE-2026-150694 and CVE-2026-150718. Four fixes come from upstream. DriveFish adds the X-Trans buffer bounds check. The package records the patch digests. [Image lock](../third_party/image-codecs.lock) · [Patch series](../third_party/patches/libraw) · [RAW build script](../tools/build-image-codecs.sh)
+- HEIC preview uses the installed Qt image readers. The media player uses the installed GStreamer decoders for HEVC. The RPM includes the RAW helper and its LibRaw library.
 - Sailfish supplies Qt and system services. The standard RPM does not require FUSE. The optional read-only FUSE mirror requires a compatible runtime.
 
 ## GPL corresponding source

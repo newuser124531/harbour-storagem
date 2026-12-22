@@ -90,8 +90,8 @@ bool replaceLocalFile(const QString& source, const QString& target, const QByteA
 bool cameraMedia(const QFileInfo& file,int include)
 {
     const auto ext = file.suffix().toLower();
-    const bool photo=ext=="jpg"||ext=="jpeg"||ext=="png"||ext=="heic"||ext=="dng";
-    const bool video=ext=="mp4"||ext=="mov"||ext=="mkv"||ext=="3gp";
+    const bool photo=ext=="jpg"||ext=="jpeg"||ext=="png"||ext=="heic"||ext=="heif"||ext=="hif"||ext=="dng";
+    const bool video=ext=="mp4"||ext=="mov"||ext=="mkv"||ext=="3gp"||ext=="hevc"||ext=="h265";
     return (photo&&include!=2)||(video&&include!=1);
 }
 
