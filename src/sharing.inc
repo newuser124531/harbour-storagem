@@ -217,7 +217,7 @@ void LiveAccount::expectSharedItems()
 {
     QTimer::singleShot(5000,this,[this] {
         if (shareIntakeSeen_) return;
-        setSharedUploadMessage(tr("Sailfish Share opened DriveFish without delivering a file. Try sharing from Documents or Downloads."));
+        setSharedUploadMessage(tr("Sailfish Share opened DriveFish M without delivering a file. Try sharing from Documents or Downloads."));
         emit sharedUploadReviewRequested();
     });
 }
@@ -286,7 +286,7 @@ void LiveAccount::receiveSharedItems(const QVariantList& items)
         wipe(bytes);
     }
     if (selected.isEmpty()) {
-        setSharedUploadMessage(tr("DriveFish could not read the shared items. Share a file from Documents or Downloads, or send plain text."));
+        setSharedUploadMessage(tr("DriveFish M could not read the shared items. Share a file from Documents or Downloads, or send plain text."));
     } else {
         sharedTextRam_ = std::move(textRam);
         sharedPaths_ = selected;
@@ -516,7 +516,7 @@ void LiveAccount::fetchNextThumbnail()
 }
 
 namespace {
-const QString rawPreviewWorker=QStringLiteral("/usr/libexec/harbour-drivefish-for-mega/image-codecs/drivefish-preview");
+const QString rawPreviewWorker=QStringLiteral("/usr/libexec/harbour-drivefishm/image-codecs/drivefish-preview");
 
 bool canPreviewRaw(const QString& suffix)
 {

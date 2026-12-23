@@ -4,7 +4,7 @@ ROOT=pathlib.Path(__file__).resolve().parents[1]
 
 class QmlReleaseGateTests(unittest.TestCase):
     def test_startup_and_packaging(self):
-        spec=(ROOT/'rpm/harbour-drivefish-for-mega.spec').read_text()
+        spec=(ROOT/'rpm/harbour-drivefishm.spec').read_text()
         parser=(ROOT/'tests/qml_syntax.cpp').read_text()
         checker=(ROOT/'tools/check-qml.sh').read_text()
         main=(ROOT/'src/main.cpp').read_text()

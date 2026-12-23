@@ -334,7 +334,7 @@ private:
         const auto directory=root_+"/public-"+std::to_string(++publicFolderImports_);
         if(mkdir(directory.c_str(),0700))return {};
         // This anonymous client never receives the signed-in account's session.
-        auto source=std::make_unique<mega::MegaApi>("",directory.c_str(),"DriveFish for MEGA/public-folder");
+        auto source=std::make_unique<mega::MegaApi>("",directory.c_str(),"DriveFish M/public-folder");
         source->setPublicKeyPinning(true);
         source->retrySSLerrors(false);
         source->setDefaultFilePermissions(0600);

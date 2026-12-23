@@ -20,24 +20,25 @@ class SourceTests(unittest.TestCase):
     def test_version_and_desktop(self):
         version = (ROOT / 'VERSION').read_text().strip()
         self.assertRegex(version, r'^\d+\.\d+\.\d+(?:\.\d+)?$')
-        self.assertIn(f'Version: {version}', (ROOT / 'rpm/harbour-drivefish-for-mega.spec').read_text())
-        project = (ROOT / 'drivefish-for-mega.pro').read_text()
+        self.assertIn(f'Version: {version}', (ROOT / 'rpm/harbour-drivefishm.spec').read_text())
+        project = (ROOT / 'drivefishm.pro').read_text()
         self.assertIn('DRIVEFISH_VERSION = $$cat($$PWD/VERSION)', project)
         self.assertIn('DEFINES += DRIVEFISH_VERSION=$$DRIVEFISH_VERSION', project)
         self.assertIn('setApplicationVersion(QStringLiteral(QT_STRINGIFY(DRIVEFISH_VERSION)))',
                       (ROOT / 'src/main.cpp').read_text())
         desktop = configparser.ConfigParser(interpolation=None)
-        desktop.read(ROOT / 'harbour-drivefish-for-mega.desktop')
+        desktop.read(ROOT / 'harbour-drivefishm.desktop')
         self.assertEqual(desktop['X-Sailjail']['Permissions'].split(';'),
                          ['Internet', 'Secrets', 'Downloads', 'Documents', 'Pictures', 'Videos', 'Music', 'RemovableMedia', 'Sharing', 'PublicDir', 'Audio'])
-        self.assertEqual(desktop['Desktop Entry']['Name'], 'DriveFish for MEGA')
-        self.assertEqual(desktop['Desktop Entry']['Icon'], 'harbour-drivefish-for-mega')
+        self.assertEqual(desktop['Desktop Entry']['Name'], 'DriveFish M')
+        self.assertEqual(desktop['Desktop Entry']['Comment'], 'An unofficial Sailfish OS client for MEGA cloud storage')
+        self.assertEqual(desktop['Desktop Entry']['Icon'], 'harbour-drivefishm')
         self.assertEqual(desktop['Desktop Entry']['X-Share-Methods'], 'upload;importlink;')
         self.assertEqual(desktop['X-Share Method upload']['SupportsMultipleFiles'], 'yes')
         self.assertEqual(desktop['X-Sailjail']['OrganizationName'], 'org.drivefish')
         self.assertEqual(desktop['X-Sailjail']['ApplicationName'], 'DriveFishForMega')
         command = desktop['Desktop Entry']['Exec'].split()
-        self.assertEqual(command, ['harbour-drivefish-for-mega', '%u'])
+        self.assertEqual(command, ['harbour-drivefishm', '%u'])
         self.assertEqual(desktop['Desktop Entry']['MimeType'].split(';')[:-1], [
             'x-url-handler/mega.nz', 'x-url-handler/www.mega.nz',
             'x-url-handler/mega.co.nz', 'x-url-handler/mega.app', 'x-scheme-handler/mega'])
@@ -48,7 +49,7 @@ class SourceTests(unittest.TestCase):
         main = (ROOT / 'src/main.cpp').read_text()
         self.assertIn(f'const auto service=QStringLiteral("{bus_name}");', main)
         self.assertIn('bus.registerService(service)', main)
-        self.assertIn('app->setApplicationDisplayName(QStringLiteral("DriveFish for MEGA"));', main)
+        self.assertIn('app->setApplicationDisplayName(QStringLiteral("DriveFish M"));', main)
         self.assertIn('app.setApplicationName(QStringLiteral("DriveFishForMega"));', main)
         self.assertIn('app.setOrganizationName(QStringLiteral("org.drivefish"));', main)
         self.assertIn('bus.registerObject(QStringLiteral("/share/importlink"), &linkReceiver', main)
@@ -61,24 +62,25 @@ class SourceTests(unittest.TestCase):
 
     def test_fresh_app_keeps_independent_storage_and_services(self):
         desktop = configparser.ConfigParser(interpolation=None)
-        desktop.read(ROOT / 'rpm/harbour-drivefish-for-mega-sync.desktop')
+        desktop.read(ROOT / 'rpm/harbour-drivefishm-sync.desktop')
         self.assertEqual(desktop['X-Sailjail']['OrganizationName'], 'org.drivefish')
         self.assertEqual(desktop['X-Sailjail']['ApplicationName'], 'DriveFishForMega')
-        self.assertEqual(desktop['Desktop Entry']['Exec'], '/usr/bin/harbour-drivefish-for-mega --sync-watch')
+        self.assertEqual(desktop['Desktop Entry']['Exec'], '/usr/bin/harbour-drivefishm --sync-watch')
         main = (ROOT / 'src/main.cpp').read_text()
         self.assertIn('app.setOrganizationName(QStringLiteral("org.drivefish"));', main)
         self.assertIn('app.setApplicationName(QStringLiteral("DriveFishForMega"));', main)
         activation = (ROOT / 'src/linkactivation.h').read_text()
         self.assertIn('"org.drivefish.DriveFishForMega.Links"', activation)
         self.assertIn('"org.drivefish.DriveFishForMega.Links"', main)
-        spec_text = (ROOT / 'rpm/harbour-drivefish-for-mega.spec').read_text()
+        spec_text = (ROOT / 'rpm/harbour-drivefishm.spec').read_text()
         self.assertNotRegex(spec_text, r'(?m)^(Provides|Obsoletes|Conflicts):.*harbour-megafish')
+        self.assertIn('Obsoletes: harbour-drivefish-for-mega < %{version}', spec_text)
         self.assertIn('QStringLiteral("DFM")', (ROOT / 'src/rememberedsession.cpp').read_text())
         self.assertIn('".drivefish-for-mega-vault-"', (ROOT / 'src/vaultstorage.inc').read_text())
-        self.assertIn('"DriveFishForMega/Drive-"', (ROOT / 'src/foldersync.inc').read_text())
+        self.assertIn('QFileInfo::exists(previous) ? previous', (ROOT / 'src/foldersync.inc').read_text())
 
     def test_shared_upload_review(self):
-        window = (ROOT / 'qml/harbour-drivefish-for-mega.qml').read_text()
+        window = (ROOT / 'qml/harbour-drivefishm.qml').read_text()
         review = (ROOT / 'qml/pages/SharedUploadPage.qml').read_text()
         controller = (ROOT / 'src/sharing.inc').read_text()
         replies = (ROOT / 'src/livebrowser.inc').read_text()
@@ -103,12 +105,12 @@ class SourceTests(unittest.TestCase):
 
     def test_icons(self):
         for n in (86, 108, 128, 256):
-            data = (ROOT / f'icons/{n}x{n}/harbour-drivefish-for-mega.png').read_bytes()
+            data = (ROOT / f'icons/{n}x{n}/harbour-drivefishm.png').read_bytes()
             self.assertEqual(data[:8], b'\x89PNG\r\n\x1a\n')
             self.assertEqual(struct.unpack('>II', data[16:24]), (n, n))
 
     def test_production_package_contains_only_runtime_workers(self):
-        spec = (ROOT / 'rpm/harbour-drivefish-for-mega.spec').read_text()
+        spec = (ROOT / 'rpm/harbour-drivefishm.spec').read_text()
         installed = spec.split('%install', 1)[1].split('%files', 1)[0]
         for worker in ('drivefish-live-worker', 'drivefish-media-worker'):
             self.assertIn(worker, installed)
@@ -119,7 +121,7 @@ class SourceTests(unittest.TestCase):
     def test_docker_pipeline(self):
         build = (ROOT / 'tools/ci-build.sh').read_text()
         self.assertIn('git archive', build)
-        self.assertIn('buildrpm -p -s harbour-drivefish-for-mega.spec', build)
+        self.assertIn('buildrpm -p -s harbour-drivefishm.spec', build)
         self.assertIn('--rm --pull=never --platform linux/arm64', build)
         self.assertIn('docker image inspect --format', build)
         self.assertNotIn('--privileged', build)
@@ -141,7 +143,7 @@ class PublishGuardTests(unittest.TestCase):
         tools.mkdir()
         for name in ('ci-publish.sh', 'publish-private.sh', 'common.sh', 'release_assets.py', 'build_inputs.py'):
             shutil.copy(ROOT / 'tools' / name, tools / name)
-        self.version = '0.39.5'
+        self.version = (ROOT / 'VERSION').read_text().strip()
         (self.root / 'VERSION').write_text(self.version + '\n')
         docs = self.root / 'docs'
         docs.mkdir()
@@ -156,9 +158,9 @@ class PublishGuardTests(unittest.TestCase):
 
         output = self.root / 'dist/ci-release'
         output.mkdir(parents=True)
-        rpm = output / f'harbour-drivefish-for-mega-{self.version}-1.aarch64.rpm'
+        rpm = output / f'harbour-drivefishm-{self.version}-1.aarch64.rpm'
         rpm.write_bytes(b'fixture rpm')
-        self.codecs = output / f'drivefish-for-mega-{self.version}-corresponding-source.tar.gz'
+        self.codecs = output / f'drivefishm-{self.version}-corresponding-source.tar.gz'
         self.codecs.write_bytes(b'fixture codec source')
         (output / 'sdk-provenance.json').write_text('{}')
         subprocess.run(['python3', 'tools/release_assets.py', 'record', str(output), self.version,

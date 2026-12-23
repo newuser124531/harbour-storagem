@@ -12,7 +12,7 @@ Page {
             Label {
                 x: Theme.horizontalPageMargin
                 width: parent.width - 2*x
-                text: qsTr("Close and reopen DriveFish to apply a new language.")
+                text: qsTr("Close and reopen DriveFish M to apply a new language.")
                 color: app.muted
                 wrapMode: Text.Wrap
             }

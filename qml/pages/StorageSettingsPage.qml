@@ -21,7 +21,7 @@ Page {
             HubRow {
                 kind: "sync"
                 title: qsTr("Default sync folder")
-                detail: uiPrefs.syncFolder || qsTr("Documents/DriveFishForMega")
+                detail: uiPrefs.syncFolder || qsTr("Documents/DriveFish M")
                 onClicked: pageStack.push(Qt.resolvedUrl("DeviceFolderPage.qml"), {
                     pickedFolder: function(path) { return liveAccount.setDefaultStorageFolder(true, path) }
                 })
@@ -29,7 +29,7 @@ Page {
             Label {
                 x: app.workspaceMargin
                 width: parent.width - 2*x
-                text: qsTr("DriveFish creates a subfolder here for each new sync pair unless you choose a folder when setting it up.")
+                text: qsTr("DriveFish M creates a subfolder here for each new sync pair unless you choose a folder when setting it up.")
                 color: app.muted
                 font.pixelSize: app.fileMetaSize
                 wrapMode: Text.Wrap

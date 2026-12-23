@@ -7,7 +7,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: drivefish-for-mega-native-rpm
+  group: drivefishm-native-rpm
   cancel-in-progress: false
 
 jobs:

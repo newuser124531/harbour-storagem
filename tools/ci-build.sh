@@ -148,42 +148,43 @@ docker exec "$container" tar -C /output -cf - . |
     tar --no-same-owner -xf - -C "$work/output"
 docker rm -f "$container" >/dev/null
 container=
-stage="$work/harbour-drivefish-for-mega-$version"
+stage="$work/harbour-drivefishm-$version"
 mkdir "$stage"
 git archive HEAD | tar -xf - -C "$stage"
 python3 tools/ci-stage.py "$stage/sdk-artifacts" "$work/output" "$sdk" "$archive" "$image" "$image_id"
-cp rpm/harbour-drivefish-for-mega.spec "$work/rpm/"
+cp rpm/harbour-drivefishm.spec "$work/rpm/"
 bash tools/package-rpm-inputs.sh "$stage" "$work/rpm"
 docker run --rm --pull=never --platform linux/arm64 --entrypoint /bin/bash \
     -v "$work/rpm:/source/rpm:ro" -v "$root/RPMS:/source/RPMS" \
-    "$image_id" -c 'umask 022; exec buildrpm -p -s harbour-drivefish-for-mega.spec'
+    "$image_id" -c 'umask 022; exec buildrpm -p -s harbour-drivefishm.spec'
 rpms=()
-while IFS= read -r rpm_path; do rpms+=("$rpm_path"); done < <(find RPMS -type f -name "harbour-drivefish-for-mega-$version-*.aarch64.rpm")
+while IFS= read -r rpm_path; do rpms+=("$rpm_path"); done < <(find RPMS -type f -name "harbour-drivefishm-$version-*.aarch64.rpm")
 test "${#rpms[@]}" = 1
 rpm="$root/${rpms[0]}"
 metadata="$(docker run --rm --pull=never --network none --platform linux/arm64 --entrypoint /usr/bin/rpm -v "$rpm:/candidate.rpm:ro" "$image_id" -qp --qf '%{NAME} %{VERSION} %{ARCH}' /candidate.rpm)"
-test "$metadata" = "harbour-drivefish-for-mega $version aarch64"
+test "$metadata" = "harbour-drivefishm $version aarch64"
 obsoletes="$(docker run --rm --pull=never --network none --platform linux/arm64 --entrypoint /usr/bin/rpm \
     -v "$rpm:/candidate.rpm:ro" "$image_id" -qp --obsoletes /candidate.rpm)"
+grep -Eq '^harbour-drivefish-for-mega[[:space:]]+<' <<< "$obsoletes"
 provides="$(docker run --rm --pull=never --network none --platform linux/arm64 --entrypoint /usr/bin/rpm \
     -v "$rpm:/candidate.rpm:ro" "$image_id" -qp --provides /candidate.rpm)"
 if grep -Eq '^harbour-megafish([[:space:]]|$)' <<< "$obsoletes"$'\n'"$provides"; then
-    echo 'DriveFish must install independently of the original MegaFish package.' >&2
+    echo 'DriveFish M must install independently of the original MegaFish package.' >&2
     exit 1
 fi
 contents="$(docker run --rm --pull=never --network none --platform linux/arm64 --entrypoint /usr/bin/rpm \
     -v "$rpm:/candidate.rpm:ro" "$image_id" -qpl /candidate.rpm)"
-grep -Fxq "/usr/bin/harbour-drivefish-for-mega" <<< "$contents"
-grep -Fxq "/usr/share/applications/harbour-drivefish-for-mega.desktop" <<< "$contents"
-grep -Fxq "/usr/share/applications/harbour-drivefish-for-mega-sync.desktop" <<< "$contents"
-grep -Fxq "/usr/lib/systemd/user/harbour-drivefish-for-mega-sync.service" <<< "$contents"
-grep -Fxq "/usr/lib/systemd/user/harbour-drivefish-for-mega-sync.timer" <<< "$contents"
-if grep -Eq '/harbour-megafish([./-]|$)' <<< "$contents"; then
-    echo 'The RPM contains files under the original MegaFish identity.' >&2
+grep -Fxq "/usr/bin/harbour-drivefishm" <<< "$contents"
+grep -Fxq "/usr/share/applications/harbour-drivefishm.desktop" <<< "$contents"
+grep -Fxq "/usr/share/applications/harbour-drivefishm-sync.desktop" <<< "$contents"
+grep -Fxq "/usr/lib/systemd/user/harbour-drivefishm-sync.service" <<< "$contents"
+grep -Fxq "/usr/lib/systemd/user/harbour-drivefishm-sync.timer" <<< "$contents"
+if grep -Eq '/(harbour-megafish|harbour-drivefish-for-mega)([./-]|$)' <<< "$contents"; then
+    echo 'The RPM contains files under a previous package identity.' >&2
     exit 1
 fi
 for helper in drivefish-live-worker drivefish-media-worker; do
-    grep -Fxq "/usr/libexec/harbour-drivefish-for-mega/$helper" <<< "$contents"
+    grep -Fxq "/usr/libexec/harbour-drivefishm/$helper" <<< "$contents"
 done
 if grep -Eq '/(AccountPage\.qml|DiagnosticsPage\.qml|drivefish-sdk-check|megafish-[^/]*)$' <<< "$contents"; then
     echo 'The RPM contains retired helpers or pages.' >&2
@@ -191,21 +192,23 @@ if grep -Eq '/(AccountPage\.qml|DiagnosticsPage\.qml|drivefish-sdk-check|megafis
 fi
 for codec in "$work/output/image-codecs/drivefish-preview" "$work/output/image-codecs/"*.so.*; do
     test -f "$codec"
-    grep -Fxq "/usr/libexec/harbour-drivefish-for-mega/image-codecs/${codec##*/}" <<< "$contents"
+    grep -Fxq "/usr/libexec/harbour-drivefishm/image-codecs/${codec##*/}" <<< "$contents"
 done
 for notice in COPYRIGHT THIRD_PARTY_NOTICES.md qml/assets/lucide-LICENSE.txt \
     sdk-notices/image-codecs/LibRaw-COPYRIGHT sdk-notices/image-codecs/LibRaw-LICENSE.LGPL \
     sdk-notices/image-codecs/LibRaw-patches.sha256 sdk-notices/mega-sdk/LICENSE \
     sdk-notices/ci-build-evidence/platform-security.txt; do
-    grep -Fxq "/usr/share/harbour-drivefish-for-mega/$notice" <<< "$contents"
+    grep -Fxq "/usr/share/harbour-drivefishm/$notice" <<< "$contents"
 done
 licences="$(docker run --rm --pull=never --network none --platform linux/arm64 --entrypoint /usr/bin/rpm \
     -v "$rpm:/candidate.rpm:ro" "$image_id" -qp --licensefiles /candidate.rpm)"
-if ! grep -Fxq -e "/usr/share/licenses/harbour-drivefish-for-mega-$version/LICENSE" \
-        -e '/usr/share/licenses/harbour-drivefish-for-mega/LICENSE' <<< "$licences"; then
-    echo 'The RPM is missing the DriveFish GPL licence.' >&2
-    exit 1
-fi
+for licence in LICENSE MEGA-SDK-LICENSE; do
+    if ! grep -Fxq -e "/usr/share/licenses/harbour-drivefishm-$version/$licence" \
+            -e "/usr/share/licenses/harbour-drivefishm/$licence" <<< "$licences"; then
+        echo "The RPM is missing the packaged licence: $licence." >&2
+        exit 1
+    fi
+done
 if grep -Ei '/lib(de265|heif|x265)[.]so([.]|$)' <<< "$contents"; then
     echo 'The RPM contains an unexpected HEVC decoder library.' >&2
     exit 1
@@ -218,7 +221,7 @@ if grep -Ei '^lib(de265|heif|x265)[.]so' <<< "$requires"; then
 fi
 if [ "$drivefish_fuse" = no ]; then
     if grep -Ei '^libfuse([0-9]+)?[.]so([.()]|[[:space:]]|$)' <<< "$requires"; then
-        echo 'Standard DriveFish RPM unexpectedly requires the FUSE runtime.' >&2
+        echo 'Standard DriveFish M RPM unexpectedly requires the FUSE runtime.' >&2
         exit 1
     fi
     echo 'Standard RPM verified without FUSE runtime requirements.'
@@ -231,7 +234,7 @@ release="$root/dist/ci-release"
 cp "$rpm" "$release/"
 cp "$stage/sdk-artifacts/sdk-provenance.json" "$release/"
 cp "$work/output/platform-security.txt" "$root/dist/platform-security.txt"
-release_source="drivefish-for-mega-$version-corresponding-source"
+release_source="drivefishm-$version-corresponding-source"
 bash tools/package-release-source.sh "$sdk" "$archive" "$stage/sdk-artifacts/sdk-provenance.json" "$work/$release_source"
 tar -czf "$release/$release_source.tar.gz" -C "$work" "$release_source"
 python3 tools/release_assets.py record "$release" "$version" "$(git rev-parse HEAD)" \

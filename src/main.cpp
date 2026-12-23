@@ -27,6 +27,7 @@ namespace {
 void setAppIdentity(QCoreApplication& app)
 {
     app.setOrganizationName(QStringLiteral("org.drivefish"));
+    // Keep the established settings, vault and Sailfish Secrets ownership.
     app.setApplicationName(QStringLiteral("DriveFishForMega"));
     app.setApplicationVersion(QStringLiteral(QT_STRINGIFY(DRIVEFISH_VERSION)));
 }
@@ -40,14 +41,14 @@ int main(int argc, char **argv)
         setAppIdentity(app);
         UiPreferences preferences;
         QTranslator translator;
-        mf::installAppLanguage(app,translator,preferences,QStringLiteral("/usr/share/harbour-drivefish-for-mega/translations"));
+        mf::installAppLanguage(app,translator,preferences,QStringLiteral("/usr/share/harbour-drivefishm/translations"));
         LiveAccount account(preferences, LiveAccount::Mode::BackgroundSync);
         QTimer::singleShot(0,&account,[&account,watch]{account.runUnattended(watch);});
         return app.exec();
     }
     std::unique_ptr<QGuiApplication> app(SailfishApp::application(argc, argv));
     setAppIdentity(*app);
-    app->setApplicationDisplayName(QStringLiteral("DriveFish for MEGA"));
+    app->setApplicationDisplayName(QStringLiteral("DriveFish M"));
 
     const auto arguments=app->arguments();
     const bool incoming=arguments.size()==2&&!arguments.last().startsWith(QLatin1Char('-'));
@@ -85,13 +86,13 @@ int main(int argc, char **argv)
     view->rootContext()->setContextProperty(QStringLiteral("liveAccount"), &liveAccount);
     view->rootContext()->setContextProperty(QStringLiteral("linkActivation"), &activation);
     view->rootContext()->setContextProperty(QStringLiteral("uiPrefs"), &uiPrefs);
-    view->setSource(SailfishApp::pathTo(QStringLiteral("qml/harbour-drivefish-for-mega.qml")));
+    view->setSource(SailfishApp::pathTo(QStringLiteral("qml/harbour-drivefishm.qml")));
     if(view->status()!=QQuickView::Ready||!view->rootObject()){
-        for(const auto& error:view->errors())qWarning("DriveFish QML startup: %s",qPrintable(error.toString()));
+        for(const auto& error:view->errors())qWarning("DriveFish M QML startup: %s",qPrintable(error.toString()));
         view->setResizeMode(QQuickView::SizeRootObjectToView);
         view->setSource(SailfishApp::pathTo(QStringLiteral("qml/StartupError.qml")));
         if(view->status()!=QQuickView::Ready||!view->rootObject()){
-            qCritical("DriveFish QML startup fallback unavailable.");
+            qCritical("DriveFish M QML startup fallback unavailable.");
             return 2;
         }
     }

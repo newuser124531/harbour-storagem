@@ -36,7 +36,7 @@ Page {
             }
             HubRow {
                 kind: "document"
-                title: qsTr("Preview in DriveFish")
+                title: qsTr("Preview in DriveFish M")
                 visible: page.canPreview
                 enabled: page.ready && page.itemId !== ""
                 onClicked: {

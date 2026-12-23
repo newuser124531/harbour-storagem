@@ -42,7 +42,7 @@ Page {
             width: folders.width
             spacing: Theme.paddingSmall
             PageHeader {
-                title: qsTr("Upload to DriveFish for MEGA")
+                title: qsTr("Upload to DriveFish M")
             }
             Label {
                 x: Theme.horizontalPageMargin

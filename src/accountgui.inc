@@ -177,7 +177,7 @@ void LiveAccount::unlockOfflineStorage()
 void LiveAccount::storageDiagnostic(const QString& marker)
 {
     if (!backgroundSyncMode()) {
-        qWarning("DriveFish %s",qPrintable(marker));
+        qWarning("DriveFish M %s",qPrintable(marker));
         const auto timestamp = QDateTime::currentDateTimeUtc().toString(Qt::ISODate);
         storageLog_.append(timestamp + QLatin1Char(' ') + marker);
         if (storageLog_.size() > 30) storageLog_.removeFirst();
@@ -187,9 +187,13 @@ void LiveAccount::storageDiagnostic(const QString& marker)
 
 QVariantMap LiveAccount::aboutInfo() const
 {
-    QFile build(QStringLiteral("/usr/share/harbour-drivefish-for-mega/build-version"));
+    QFile build(QStringLiteral("/usr/share/harbour-drivefishm/build-version"));
     const QString package = build.open(QIODevice::ReadOnly) ? QString::fromLatin1(build.read(96)).trimmed() : QString();
+    QFile provenance(QStringLiteral("/usr/share/harbour-drivefishm/sdk-provenance.json"));
+    const auto sdkVersion = provenance.open(QIODevice::ReadOnly) ?
+        QJsonDocument::fromJson(provenance.read(65536)).object().value(QStringLiteral("sdk_version")).toString() : QString();
     return {{QStringLiteral("packageVersion"),package},
+            {QStringLiteral("sdkVersion"),sdkVersion},
             {QStringLiteral("system"),QSysInfo::prettyProductName()},
             {QStringLiteral("architecture"),QSysInfo::buildCpuArchitecture()},
             {QStringLiteral("qt"),QString::fromLatin1(qVersion())}};
@@ -206,9 +210,11 @@ bool LiveAccount::copySupportReport() const
     const auto system = info.value(QStringLiteral("system")).toString();
     const auto architecture = info.value(QStringLiteral("architecture")).toString();
     const auto qt = info.value(QStringLiteral("qt")).toString();
+    const auto sdk = info.value(QStringLiteral("sdkVersion")).toString();
     QStringList report{
-        QStringLiteral("DriveFish for MEGA %1").arg(version),
-        QStringLiteral("Package: %1").arg(package.isEmpty() ? QStringLiteral("harbour-drivefish-for-mega %1").arg(version) : package),
+        QStringLiteral("DriveFish M %1").arg(version),
+        QStringLiteral("Package: %1").arg(package.isEmpty() ? QStringLiteral("harbour-drivefishm %1").arg(version) : package),
+        QStringLiteral("MEGA SDK: %1").arg(sdk.isEmpty() ? QStringLiteral("unknown") : sdk),
         QStringLiteral("System: %1 | Architecture: %2 | Qt: %3").arg(system,architecture,qt),
         QStringLiteral("Captured: %1").arg(QDateTime::currentDateTimeUtc().toString(Qt::ISODate))
     };
@@ -229,7 +235,7 @@ bool LiveAccount::copySupportReport() const
 void LiveAccount::openSavedVault(const QString& slot,const QByteArray& key)
 {
     if ((!foreground()&&!unattendedAuthorized_) || screenOff_ || touchLocked_) {
-        storageStatus_ = tr("Unlock interrupted. Keep DriveFish open and the display unlocked.");
+        storageStatus_ = tr("Unlock interrupted. Keep DriveFish M open and the display unlocked.");
         storageDiagnostic(QStringLiteral("DRIVEFISH_VAULT_OPEN_INTERRUPTED"));
         return;
     }

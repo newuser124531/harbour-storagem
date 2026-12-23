@@ -1,10 +1,10 @@
-# DriveFish for MEGA feature tracker
+# DriveFish M feature tracker
 
-Release version `0.39.5`
+Release version `0.39.6`
 
-Reviewed on **22 December 2026** against the **DriveFish for MEGA 0.39.5** source. Feature numbers follow the original 0.13.0 list. Streaming (#40) is optional. Chat and calls (#89) remain excluded. [Changelog](../CHANGELOG.md) · [Jolla release checks](RELEASE-CHECKLIST.md)
+Reviewed on **23 December 2026** against the **DriveFish M 0.39.6** source. Feature numbers follow the original 0.13.0 list. Streaming (#40) is optional. Chat and calls (#89) remain excluded. [Changelog](../CHANGELOG.md) · [Jolla release checks](RELEASE-CHECKLIST.md)
 
-DriveFish’s platform integration covers native Sailfish link handling and sharing. Confirm both paths with the app closed and running on the Jolla before the public release.
+DriveFish M’s platform integration covers native Sailfish link handling and sharing. Confirm both paths with the app closed and running on the Jolla before the public release.
 
 | Scope | Implemented | Partial | Missing | Total |
 | --- | ---: | ---: | ---: | ---: |
@@ -76,7 +76,7 @@ Source evidence [Transfer queue](../src/transferqueue.inc) · [Upload picker](..
 | 39 | Play video in-app | Partial | The isolated decoder now scales oversized frames and reports a playback failure with an option to open in Sailfish. Verify the original MP4 and other codecs on the Jolla. |
 | 42 | Load thumbnails while scrolling | Implemented | The grid updates thumbnail requests as rows enter view. It uses a rolling cache. Folder navigation remains bounded as in #1. |
 | 43 | Swipe between full-screen photos | Implemented | Swipe or use arrows among adjacent eligible images in the loaded cloud view or offline copy. JPEG previews use scaled decoding for high-resolution camera images. |
-| 45 | Explicit Open with chooser | Implemented | The three-dot menus use one column of full-width action rows. Cloud and offline file actions offer an Open with screen for the DriveFish preview, Sailfish handlers and sharing. Sailfish decides whether to show a list of installed handlers or launch the default. |
+| 45 | Explicit Open with chooser | Implemented | The three-dot menus use one column of full-width action rows. Cloud and offline file actions offer an Open with screen for the DriveFish M preview, Sailfish handlers and sharing. Sailfish decides whether to show a list of installed handlers or launch the default. |
 | 46 | Browse Cloud Drive from Files or other pickers | Partial | Browse Drive from Files can mirror a selected cloud folder, open its local path, copy the path and refresh it. Local mirrors work in compatible pickers with access to that path. The optional mount exposes live read-only access where FUSE and the receiving app permit it. Native registration as a live location in arbitrary stock and third-party pickers remains unavailable through documented Sailfish app APIs. |
 | 47 | Search encrypted offline copies by filename | Implemented | Offline search covers filenames across saved copies and can filter by file type. |
 | 48 | See offline file sizes and remaining space | Implemented | Shows per-copy sizes, vault usage and free space on the phone and mounted cards. Select a writable folder on the phone or a mounted card to move the existing vault locally. |
@@ -94,7 +94,7 @@ Source evidence [Transfer queue](../src/transferqueue.inc) · [Upload picker](..
 | 53 | Create a download-only pair | Implemented | Download-only is available alongside two-way and upload-only. |
 | 54 | Sync promptly on file changes | Implemented | Opted-in unattended sync watches eligible pairs for coalesced local filesystem and MEGA changes while the phone is awake and the foreground app is closed. The schedule covers changes beyond the watcher limits and catches up after wake. Immediate sync during hardware suspend requires OS wake support. Jolla verification is pending. |
 | 55 | Sync with the screen locked or off | Implemented | The opted-in service can run while the phone is awake and Sailfish Secrets supplies the selected account credential without prompting. Verify lock and screen-off behaviour on the Jolla. |
-| 56 | Sync after closing the app or rebooting | Implemented | The user timer now catches up after boot and wake. Once the device is unlocked, the opted-in account can sync if Sailfish Secrets supplies its credential without prompting. Restart without opening DriveFish needs Jolla qualification. |
+| 56 | Sync after closing the app or rebooting | Implemented | The user timer now catches up after boot and wake. Once the device is unlocked, the opted-in account can sync if Sailfish Secrets supplies its credential without prompting. Restart without opening DriveFish M needs Jolla qualification. |
 | 57 | Keep both sync-conflict versions side by side | Implemented | Keep both saves the local revision under a separate name and downloads the cloud revision under the original name. |
 | 58 | Compare conflict versions before resolving | Implemented | Shows local and cloud sizes and modification times where available. Compare supported text, images and Office text side by side in private RAM, up to 8 MiB per file. |
 | 59 | Persistent per-folder log of transfers, skips and failures | Implemented | The encrypted per-folder journal retains up to 12 runs within a 384 KiB catalogue budget per rule. Open an individual run to browse transferred, skipped and failed paths. Totals disclose any paths omitted at the storage limit, including for older records. |
@@ -107,7 +107,7 @@ Source evidence [Transfer queue](../src/transferqueue.inc) · [Upload picker](..
 | 66 | Dedicated camera history with skip reasons | Implemented | Camera history shows per-item reasons including media type, exclusions, recent changes and already-backed-up files. Run totals include entries beyond the retained path budget. |
 | 67 | View and manage other devices in Device Centre | Implemented | Pages through registered backup records in groups of 64, shows state and time, and offers pause or resume for eligible remote records. Other remote-management operations depend on MEGA and supported clients. |
 
-Source evidence [Sync engine and history](../src/foldersync.inc) · [Conflict dialog](../qml/pages/SyncConflictDialog.qml) · [Individual sync run](../qml/pages/SyncRunPage.qml) · [Unattended worker](../src/unattendedsync.inc) · [User timer](../rpm/systemd/harbour-drivefish-for-mega-sync.timer) · [Device Centre](../qml/pages/DeviceCentrePage.qml)
+Source evidence [Sync engine and history](../src/foldersync.inc) · [Conflict dialog](../qml/pages/SyncConflictDialog.qml) · [Individual sync run](../qml/pages/SyncRunPage.qml) · [Unattended worker](../src/unattendedsync.inc) · [User timer](../rpm/systemd/harbour-drivefishm-sync.timer) · [Device Centre](../qml/pages/DeviceCentrePage.qml)
 
 ### Sharing and public links
 
@@ -136,8 +136,8 @@ Source evidence [Link handling](../src/linkactivation.h) · [Cloud and share act
 | 82 | Create a MEGA account in-app | Implemented | Create a MEGA account and paste the confirmation link from the email in-app. Sign in after confirmation. The website remains accessible from the same screen. |
 | 83 | Change the password or recover an account | Implemented | Native password change supports the current password and 2FA. Native recovery validates the emailed link and recovery key before changing the password. Other recovery paths open on MEGA. |
 | 84 | Enable or disable MEGA 2FA in-app | Implemented | Account security shows a setup key and accepts a rotating authenticator code to enable or disable MEGA 2FA. |
-| 85 | Set a separate DriveFish app passcode | Implemented | Settings offers an optional 8–32 digit local app lock. The foreground session and previews close when it locks. |
-| 86 | View and revoke other MEGA sessions | Implemented | Lists active sessions and allows individual sign-out. New sessions use the DriveFish-for-MEGA client name. On a normal close the app attempts to end its idle, unsaved password session. Verify on the Jolla. Older sessions may require individual sign-out. |
+| 85 | Set a separate DriveFish M app passcode | Implemented | Settings offers an optional 8–32 digit local app lock. The foreground session and previews close when it locks. |
+| 86 | View and revoke other MEGA sessions | Implemented | Lists active sessions and allows individual sign-out. New sessions use the DriveFish M client name. On a normal close the app attempts to end its idle, unsaved password session. Verify on the Jolla. Older sessions may require individual sign-out. |
 | 87 | Manage plans, subscriptions and billing | Implemented | Shows SDK prices, the current plan and expiry, and reported subscription status, billing cycle, renewal date and provider. Purchases and subscription changes open through MEGA, Google Play or Apple. |
 | 88 | Use a translated interface | Implemented | Includes all 47 DeejayFish language choices. Each catalogue covers 1,713 Qt messages. Use Preferences in the Settings pulley to select a language or follow Sailfish. Native-speaker review and device checks remain. |
 
@@ -156,7 +156,7 @@ Source evidence [Image preview](../src/sharing.inc) · [Bundled image decoder](.
 
 ## Excluded features and release gate
 
-| # | Target | Scope | 0.39.5 status |
+| # | Target | Scope | 0.39.6 status |
 | ---: | --- | --- | --- |
 | 89 | Chat, voice calls and video calls | Excluded | **Removed in 0.21.0 and still excluded.** The app, worker and packaging omit chat, calling and meeting-link handling. |
 | 90 | Qualify for everyday use on a primary account | Release gate | **Pending.** Confirm native installation and live account isolation, recovery, offline edits, interruption handling, permissions and unattended sync on the Jolla. |
@@ -168,18 +168,18 @@ Source evidence [Release device checks](RELEASE-CHECKLIST.md)
 | Targets | Assessment |
 | --- | --- |
 | #88 | DeejayFish’s language list is recorded in [languages.json](../translations/languages.json). The Qt message audit checks all shipped catalogues for missing keys and changed placeholders. Linguistic review and testing on the phone remain. |
-| #22, #23 | Parallel transfers now have independent checkpoints, and one-shot copies keep an encrypted record of the destination and file outcomes. Upload checkpoint lifetime depends on MEGA. An upload interrupted during staging can retry because DriveFish has yet to authorise a cloud write. The pinned SDK does not expose a server-side idempotency key or a commit-status query for this upload workflow after authorisation. A matching destination can complete the copy without another write. Other outcomes require explicit approval. [Pinned MEGA SDK API](https://raw.githubusercontent.com/meganz/sdk/8576e539c973fb718951ce7e0f36025b3f39833b/include/megaapi.h) |
+| #22, #23 | Parallel transfers now have independent checkpoints, and one-shot copies keep an encrypted record of the destination and file outcomes. Upload checkpoint lifetime depends on MEGA. An upload interrupted during staging can retry because DriveFish M has yet to authorise a cloud write. The pinned SDK does not expose a server-side idempotency key or a commit-status query for this upload workflow after authorisation. A matching destination can complete the copy without another write. Other outcomes require explicit approval. [Pinned MEGA SDK API](https://raw.githubusercontent.com/meganz/sdk/8576e539c973fb718951ce7e0f36025b3f39833b/include/megaapi.h) |
 | #34, #45, #46 | A picker for permitted files and a chooser for compatible handlers are feasible. Sailfish’s documented handoff can already show a chooser, depending on handlers. Sailfish documents file handoff and per-app file permissions. A live drive can be exposed where the FUSE runtime, mount permissions and receiving app allow it. A native live location in arbitrary pickers would require a Sailfish provider API or support from each picker. [Sailfish URL and file handling](https://docs.sailfishos.org/Reference/Core_Areas_and_APIs/Apps_and_MW/URLs_and_Files/) · [Sailfish application permissions](https://docs.sailfishos.org/Develop/Apps/Application_Permissions/) |
 | #54, #56 | The background service keeps an authenticated watcher during bounded awake sessions. The schedule restarts the watcher and catches up on wake. Immediate delivery during suspend depends on supported wake or push infrastructure. The pinned SDK documents Android and iOS push types, with no Sailfish type listed. A powered-off phone cannot sync. The current encrypted-home and credentials design requires first device unlock after reboot. [Sailfish data encryption](https://docs.sailfishos.org/Support/Help_Articles/Encryption_of_User_Data/) · [systemd timer wake behaviour](https://www.freedesktop.org/software/systemd/man/252/systemd.timer.html) · [Pinned MEGA SDK API](https://github.com/meganz/sdk/blob/8576e539c973fb718951ce7e0f36025b3f39833b/include/megaapi.h) |
 | #87 | Native plan information is available through the pinned SDK. Subscription changes depend on MEGA and the payment channel. Subscriptions billed by a store can require management through that store. [Pinned MEGA SDK API](https://github.com/meganz/sdk/blob/8576e539c973fb718951ce7e0f36025b3f39833b/include/megaapi.h) · [MEGA recovery white paper](https://megalink.nz/SecurityWhitepaper.pdf#page=21) · [MEGA Google Play subscription information](https://play.google.com/store/apps/details?id=mega.privacy.android.app) |
 
-All 84 necessary targets now have an implementation path in source. Three remain partial. MP4 stability and codec compatibility need Jolla verification. Retry after an inconclusive cloud write and live integration with arbitrary pickers depend on capabilities outside DriveFish. Immediate sync during hardware suspend still depends on platform support. Platform, account and payment limits constrain the guarantees described above.
+All 84 necessary targets now have an implementation path in source. Three remain partial. MP4 stability and codec compatibility need Jolla verification. Retry after an inconclusive cloud write and live integration with arbitrary pickers depend on capabilities outside DriveFish M. Immediate sync during hardware suspend still depends on platform support. Platform, account and payment limits constrain the guarantees described above.
 
 ## Next version
 
 ### Saved sign-in
 
-**Device follow-up open.** On 0.35.0, DriveFish waited for a Sailfish device prompt that did not appear. **Update saved sign-in** and **Remove saved sign-in** failed or were blocked. MEGA password sign-in worked. ProMailFish on the same phone reported Sailfish Secrets `InteractionViewError` (94). The shared authentication path is under investigation. Use the About report and Sailfish system journal to identify the failing step. [Diagnostic instructions](INSTALLATION.md#report-a-problem)
+**Device follow-up open.** On 0.35.0, DriveFish M waited for a Sailfish device prompt that did not appear. **Update saved sign-in** and **Remove saved sign-in** failed or were blocked. MEGA password sign-in worked. ProMailFish on the same phone reported Sailfish Secrets `InteractionViewError` (94). The shared authentication path is under investigation. Use the About report and Sailfish system journal to identify the failing step. [Diagnostic instructions](INSTALLATION.md#report-a-problem)
 
 The selected account's journal reported `removing`, pending on the same boot. The journal blocks another request while an earlier mutation may still be outstanding. **LIVE REMOTE LOGOUT PASS** acknowledged the remote MEGA logout. The result of deleting the local collection remains unknown.
 
@@ -209,7 +209,7 @@ The selected account's journal reported `removing`, pending on the same boot. Th
 | 19 December 2026 | 0.32.1 | Changed Drive and Offline three-dot actions to a single compact list. |
 | 19 December 2026 | 0.33.0 | Used larger native text, added typography measurements and isolated playback after an MP4 crash report. In-app video remains partial pending Jolla checks. |
 | 19 December 2026 | 0.34.0 | Increased action spacing and tap targets, used TubeFish sizing with Large icons by default, and added orderly cleanup for unsaved password sessions. The saved sign-in follow-up remains open. |
-| 19 December 2026 | 0.35.0 | Rebranded MegaFish as DriveFish for MEGA, kept the previous app identity, and added handling for Browser link shares and legacy MEGA hosts. |
+| 19 December 2026 | 0.35.0 | Rebranded MegaFish as DriveFish M, kept the previous app identity, and added handling for Browser link shares and legacy MEGA hosts. |
 | 19 December 2026 | 0.36.0 | Preserved the offline key on MEGA sign-out and enabled device-authenticated recovery after an interrupted removal crosses a reboot. Shared Sailfish prompt diagnosis remains open. |
 | 19 December 2026 | 0.37.0 | Added About with installed build details and a copyable support report available from the sign-in screen. |
 | 20 December 2026 | 0.38.0 | Prepared the renamed GPL-3.0 candidate and corresponding source staging. |
@@ -227,3 +227,4 @@ The selected account's journal reported `removing`, pending on the same boot. Th
 For each new release, update the release version, source revision, affected feature rows, totals and update history. Record a device pass only for the build and workflow that actually passed. Keep the original feature numbers and keep #90 open until the release qualification checks pass on the Jolla.
 
 Provide a separate, versioned Markdown download alongside each release. It records the status at that release date. Update this tracker as implementation or verification changes. [Release workflow](CI-RELEASES.md)
+| 23 December 2026 | 0.39.6 | Renamed the app and RPM, updated the icon and About, and retained the existing secure-storage identity. |

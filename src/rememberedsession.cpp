@@ -86,7 +86,7 @@ bool RememberedSession::reacquire()
     if(!lock_||!uuid(boot_))return false;
     if(foregroundLock_&&!foregroundLock_->isLocked()&&!foregroundLock_->tryLock(0)){
         waiting_=true;
-        tell(tr("Another DriveFish window is using the saved accounts."));
+        tell(tr("Another DriveFish M window is using the saved accounts."));
         return false;
     }
     releasing_=false;
@@ -444,7 +444,7 @@ void RememberedSession::readSecret(bool interactive, bool offlineOnly){
         }
         emit diagnostic(QStringLiteral("DRIVEFISH_SECRETS_READ_OK"));
         defer(offlineOnly ? DeliverOffline : DeliverSaved);
-        if (!foreground()&&!background_) tell(tr("Return to DriveFish to finish unlocking."));
+        if (!foreground()&&!background_) tell(tr("Return to DriveFish M to finish unlocking."));
     },false,!interactive,offlineOnly);
 }
 
@@ -471,7 +471,7 @@ void RememberedSession::deleteCollection(){
 void RememberedSession::defer(Deferred action){deferred_=action;age_.start();continuation_.start();emit changed();}
 void RememberedSession::advance(){
     if(deferred_==None){continuation_.stop();return;}
-    if(age_.elapsed()>=15000){invalidate();tell(tr("Secure storage continuation expired. Reopen DriveFish to retry or recover."));return;}
+    if(age_.elapsed()>=15000){invalidate();tell(tr("Secure storage continuation expired. Reopen DriveFish M to retry or recover."));return;}
     if((!foreground()&&!(background_&&deferred_==DeliverSaved&&backgroundEnabled()))||request_)return;
     const auto action=deferred_;deferred_=None;continuation_.stop();
     if(action==Write)writeSecret();
@@ -505,6 +505,6 @@ void RememberedSession::invalidate(){
     clearToken();
     deferred_=None;
     continuation_.stop();
-    if (wasUnlocking) tell(tr("Unlock interrupted. Try again with DriveFish open and the screen unlocked."));
+    if (wasUnlocking) tell(tr("Unlock interrupted. Try again with DriveFish M open and the screen unlocked."));
     else emit changed();
 }

@@ -114,7 +114,7 @@ const liveAccount = {receiveSharedItems: items =>
         self.assertIn('sharedPaths_=sources;',sharing)
         self.assertIn('deviceUploadPaths_=sources;',sharing)
         self.assertIn('liveAccount.makeFolder(nameField.text)',qml)
-        self.assertIn('Permissions=Internet;Secrets;Downloads',(ROOT/'harbour-drivefish-for-mega.desktop').read_text())
+        self.assertIn('Permissions=Internet;Secrets;Downloads',(ROOT/'harbour-drivefishm.desktop').read_text())
 
     def test_management_guards(self):
         backend=(ROOT/'sdk/backend/live_backend.h').read_text()

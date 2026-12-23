@@ -13,7 +13,7 @@ FocusScope {
             id: form
             width: parent.width
             spacing: Theme.paddingMedium
-            PageHeader { title: qsTr("Unlock DriveFish") }
+            PageHeader { title: qsTr("Unlock DriveFish M") }
             TextField {
                 id: code
                 width: parent.width

@@ -92,7 +92,7 @@ int main(){
         page=(ROOT/'qml/pages/AboutPage.qml').read_text()
         account=(ROOT/'src/accountgui.inc').read_text()
         secrets=(ROOT/'src/rememberedsession.cpp').read_text()
-        spec=(ROOT/'rpm/harbour-drivefish-for-mega.spec').read_text()
+        spec=(ROOT/'rpm/harbour-drivefishm.spec').read_text()
         copy_row=page.split('kind: "copy"',1)[1].split('HubRow',1)[0]
         report=account.split('bool LiveAccount::copySupportReport()',1)[1].split('void LiveAccount::openSavedVault',1)[0]
         journal=secrets.split('QString RememberedSession::diagnosticState()',1)[1].split('bool RememberedSession::foregroundWaiting',1)[0]

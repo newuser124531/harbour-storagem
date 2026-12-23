@@ -23,8 +23,12 @@ QString mirrorDirectory(const QString& id,bool driveMirror)
 {
     if (!mf::drive::id(id.toStdString())) return {};
     const auto documents = QStandardPaths::writableLocation(QStandardPaths::DocumentsLocation);
-    return documents.isEmpty() ? QString() :
-        QDir(documents).filePath((driveMirror?QStringLiteral("DriveFishForMega/Drive-"):QStringLiteral("DriveFishForMega/"))+id);
+    if (documents.isEmpty()) return {};
+    const auto name = driveMirror ? QStringLiteral("Drive-") + id : id;
+    const QDir root(documents);
+    // Existing implicit pairs still point to their original directory.
+    const auto previous = root.filePath(QStringLiteral("DriveFishForMega/") + name);
+    return QFileInfo::exists(previous) ? previous : root.filePath(QStringLiteral("DriveFish M/") + name);
 }
 
 bool exactDirectory(const QString& path, bool create)
@@ -613,7 +617,7 @@ void LiveAccount::syncPairNextFolder()
     if (!folderSync_) return;
     auto& job = *folderSync_;
     if (!syncAllowed() || (scheduledSyncRunning_ && folderSync_->rule.value("wifiOnly").toBool() && !wifiAvailable())) {
-        endFolderSync(tr("Sync paused. Reopen DriveFish to try again."),false);
+        endFolderSync(tr("Sync paused. Reopen DriveFish M to try again."),false);
         return;
     }
     if (job.pendingFolders.isEmpty()) {
@@ -794,7 +798,7 @@ void LiveAccount::syncPairNextItem()
     while (!job.remaining.isEmpty()) {
         if(job.oneShot&&!transferNetworkReady()){
             endFolderSync(prefs_.wifiTransfers()?tr("The folder copy stopped when Wi-Fi disconnected. Completed files were kept."):
-                tr("Sync paused. Reopen DriveFish to try again."));
+                tr("Sync paused. Reopen DriveFish M to try again."));
             return;
         }
         if (++job.processed > syncEntryLimit) {

@@ -21,7 +21,7 @@ Page {
                 width: parent.width
                 enabled: uiPrefs.automaticSync
                 text: qsTr("Sync while minimized")
-                description: qsTr("Runs while DriveFish is open and the screen is unlocked. Pauses when the screen turns off.")
+                description: qsTr("Runs while DriveFish M is open and the screen is unlocked. Pauses when the screen turns off.")
                 checked: uiPrefs.backgroundSync
                 onCheckedChanged: if (checked !== uiPrefs.backgroundSync) uiPrefs.backgroundSync = checked
             }

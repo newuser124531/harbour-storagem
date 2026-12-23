@@ -28,7 +28,7 @@ def record(directory, version, head, fuse, tracker_source, source_name):
     source_hash = sha256(root / source_name)
     for name, digest in ((rpm.name, rpm_hash), (source_name, source_hash)):
         (root / (name + '.sha256')).write_text(f'{digest}  {name}\n')
-    tracker_path = root / f'drivefish-for-mega-{version}-feature-tracker.md'
+    tracker_path = root / f'drivefishm-{version}-feature-tracker.md'
     tracker_path.write_bytes(tracker)
     data = dict(version=version, commit=head, target=TARGET,
                 rpm=rpm.name, sha256=rpm_hash, corresponding_source=source_name,
@@ -51,9 +51,9 @@ def verify(directory, version, head):
           'Build metadata does not describe the expected native target.')
 
     rpm = data['rpm']
-    source = f'drivefish-for-mega-{version}-corresponding-source.tar.gz'
-    tracker = f'drivefish-for-mega-{version}-feature-tracker.md'
-    check(re.fullmatch(rf'harbour-drivefish-for-mega-{re.escape(version)}-[A-Za-z0-9._-]+\.aarch64\.rpm', rpm),
+    source = f'drivefishm-{version}-corresponding-source.tar.gz'
+    tracker = f'drivefishm-{version}-feature-tracker.md'
+    check(re.fullmatch(rf'harbour-drivefishm-{re.escape(version)}-[A-Za-z0-9._-]+\.aarch64\.rpm', rpm),
           'Unexpected ARM64 package name.')
     check(data['corresponding_source'] == source, 'Unexpected corresponding source archive.')
 

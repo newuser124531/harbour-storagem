@@ -27,7 +27,7 @@ Page {
             Label {
                 x: Theme.horizontalPageMargin
                 width: parent.width - 2*x
-                text: qsTr("Use 8 to 32 digits. DriveFish locks when you leave it or lock your phone.")
+                text: qsTr("Use 8 to 32 digits. DriveFish M locks when you leave it or lock your phone.")
                 wrapMode: Text.Wrap
             }
             TextField {

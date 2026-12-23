@@ -63,7 +63,7 @@ Page {
             PageHeader {
                 title: liveAccount.mfa ? qsTr("Two-step verification") :
                        liveAccount.hasSavedSession && !page.passwordSignIn ? qsTr("Reconnect") : qsTr("Sign in to MEGA")
-                description: qsTr("DriveFish for MEGA")
+                description: qsTr("DriveFish M")
             }
             Label {
                 x: Theme.horizontalPageMargin

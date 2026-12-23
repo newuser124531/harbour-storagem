@@ -14,7 +14,7 @@
 /*.o
 /moc_*.cpp
 /moc_predefs.h
-/harbour-drivefish-for-mega
+/harbour-drivefishm
 *.pro.user*
 *.rpm
 *.log

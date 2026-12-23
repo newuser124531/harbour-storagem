@@ -27,7 +27,7 @@ Page {
 
                 Label {
                     width: parent.width
-                    text: qsTranslate("SettingsPage", "DriveFish for MEGA %1").arg(Qt.application.version)
+                    text: qsTranslate("SettingsPage", "DriveFish M %1").arg(Qt.application.version)
                     font.pixelSize: app.fileTitleSize
                     color: app.ink
                     wrapMode: Text.Wrap
@@ -43,16 +43,41 @@ Page {
                 }
                 Label {
                     width: parent.width
+                    text: "An unofficial Sailfish OS client for MEGA cloud storage."
+                    font.pixelSize: app.fileMetaSize
+                    color: app.muted
+                    wrapMode: Text.Wrap
+                }
+                Label {
+                    width: parent.width
                     text: [page.build.system, page.build.architecture, "Qt " + page.build.qt].join(" · ")
                     font.pixelSize: app.fileMetaSize
                     color: app.muted
                     textFormat: Text.PlainText
                     wrapMode: Text.Wrap
                 }
+                Label {
+                    width: parent.width
+                    text: "Developed independently, without endorsement by MEGA. Use of MEGA is subject to its Terms of Service."
+                    font.pixelSize: app.fileMetaSize
+                    color: app.muted
+                    wrapMode: Text.Wrap
+                }
             }
 
             Item { width: parent.width; height: Theme.paddingLarge }
 
+            HubRow {
+                kind: "link"
+                title: page.build.sdkVersion ? "MEGA SDK " + page.build.sdkVersion : "MEGA SDK"
+                detail: "BSD-2-Clause · Copyright © 2013, Mega Limited"
+                onClicked: Qt.openUrlExternally("https://github.com/meganz/sdk/blob/master/LICENSE")
+            }
+            HubRow {
+                kind: "link"
+                title: "MEGA Terms of Service"
+                onClicked: Qt.openUrlExternally("https://mega.io/terms")
+            }
             HubRow {
                 kind: "copy"
                 title: qsTranslate("SettingsPage", "Copy diagnostic report")

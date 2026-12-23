@@ -6,7 +6,7 @@
 #include <QProcess>
 
 #ifndef DRIVEFISH_MEDIA_WORKER_PATH
-#define DRIVEFISH_MEDIA_WORKER_PATH "/usr/libexec/harbour-drivefish-for-mega/drivefish-media-worker"
+#define DRIVEFISH_MEDIA_WORKER_PATH "/usr/libexec/harbour-drivefishm/drivefish-media-worker"
 #endif
 
 VideoPreview::VideoPreview(QQuickItem* parent) : QQuickPaintedItem(parent)

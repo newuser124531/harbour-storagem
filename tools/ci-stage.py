@@ -13,7 +13,9 @@ from build_inputs import archive_notices, require_aarch64, require_hash, sdk_not
 ROOT = Path(__file__).resolve().parents[1]
 BUILDER = ('ghcr.io/sailfishos-open/docker-sailfishos-builder-aarch64@'
            'sha256:3238a8434d0c678a3865ea38f2e55c78cca1d86e8deb9a07c0603cb314787008')
-SDK_LOCK = (ROOT / 'third_party/mega-sdk.lock').read_text()
+SDK_LOCK = dict(line.split('=', 1) for line in
+                (ROOT / 'third_party/mega-sdk.lock').read_text().splitlines()
+                if line.startswith('MEGA_SDK_'))
 ARCHIVE_PINS = {
     'cryptopp890.zip': '4cc0ccc324625b80b695fcd3dee63a66f1a460d3e51b71640cdbfc4cd1a3779c',
     'libsodium-1.0.22.tar.gz': 'adbdd8f16149e81ac6078a03aca6fc03b592b89ef7b5ed83841c086191be3349',
@@ -37,8 +39,10 @@ def main():
     if image_ref != BUILDER or not re.fullmatch(r'sha256:[0-9a-f]{64}', image_id):
         raise SystemExit('Unexpected builder identity.')
     revision = subprocess.check_output(['git', '-C', str(sdk), 'rev-parse', 'HEAD'], text=True).strip()
-    if not re.fullmatch(r'[0-9a-f]{40}', revision) or f'MEGA_SDK_COMMIT={revision}' not in SDK_LOCK.splitlines():
+    if not re.fullmatch(r'[0-9a-f]{40}', revision) or revision != SDK_LOCK['MEGA_SDK_COMMIT']:
         raise SystemExit('Unexpected MEGA SDK revision.')
+    sdk_licence_hash = sha256(ROOT / 'third_party/MEGA-SDK-LICENSE')
+    require_hash(sdk / 'LICENSE', sdk_licence_hash)
 
     dest.mkdir()
     notices = dest / 'notices'
@@ -79,6 +83,8 @@ def main():
         'schema': 2,
         'kind': 'native-ci-build',
         'sdk_commit': revision,
+        'sdk_version': SDK_LOCK['MEGA_SDK_TAG'].lstrip('v'),
+        'sdk_licence_sha256': sdk_licence_hash,
         'builder_image_ref': image_ref,
         'builder_image_id': image_id,
         'source_commit': subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=ROOT, text=True).strip(),

@@ -446,7 +446,7 @@ QVariantList LiveAccount::selectedBrowserEntries(const QStringList& ids) const
 void LiveAccount::extraManagement(QByteArray command,const QString& action,int timeout){
     if(!active()||busy()||id_.isEmpty())return;
     managementAction_=action;command+='\n';localFiles_.clear();emit clearInput();send(command,ManageReply,timeout);
-    if(expected_==ManageReply)append(tr("Updating selected cloud item(s). Keep DriveFish open."));
+    if(expected_==ManageReply)append(tr("Updating selected cloud item(s). Keep DriveFish M open."));
 }
 void LiveAccount::favourite(const QString& id,bool value){
     if(!displayed(id)||viewMode_==QStringLiteral("RUBBISH"))return;

@@ -264,7 +264,7 @@ void LiveAccount::writeTransferLimits()
 }
 void LiveAccount::arm(){
     if(process_)return;
-    if(!foreground()&&!unattendedAuthorized_){append(tr("Open DriveFish"));return;}
+    if(!foreground()&&!unattendedAuthorized_){append(tr("Open DriveFish M"));return;}
     rlimit core{0,0};
     if(setrlimit(RLIMIT_CORE,&core)){const int code=errno;append(tr("Cannot disable core dumps (errno %1). No login attempted.").arg(code));return;}
     if(prctl(PR_SET_DUMPABLE,0,0,0,0)){const int code=errno;append(tr("Cannot protect process memory (errno %1). No login attempted.").arg(code));return;}
@@ -289,7 +289,7 @@ void LiveAccount::arm(){
     });
     append(tr("Preparing secure connection…"));
     deadline_.start(15000);
-    p->start(QStringLiteral("/usr/libexec/harbour-drivefish-for-mega/drivefish-live-worker"),
+    p->start(QStringLiteral("/usr/libexec/harbour-drivefishm/drivefish-live-worker"),
              {QStringLiteral("--session"), cache_->path()}, QIODevice::ReadWrite);
 }
 void LiveAccount::send(QByteArray& data,Expected expected,int timeout){
@@ -433,7 +433,7 @@ bool LiveAccount::downloadItem(const QVariantMap& row,bool openAfter,const QStri
     }
     command+='\n';
     send(command,DownloadReply,large?3630000:630000);
-    if(downloading()&&!syncing())notify(tr("Downloading selected file. Keep DriveFish open."),tr("Downloading…"));
+    if(downloading()&&!syncing())notify(tr("Downloading selected file. Keep DriveFish M open."),tr("Downloading…"));
     return downloading();
 }
 
@@ -691,7 +691,7 @@ void LiveAccount::uploadFrom(const QString& directory,const QString& filename,co
     QByteArray command="UPLOAD "+folder.toLatin1()+" "+uploadName.toUtf8().toHex()+" "+QByteArray::number(qulonglong(bytes))+"\n";
     transferName_=filename;transferSource_=QDir(directory).filePath(filename);
     localFiles_.clear();emit clearInput();send(command,UploadReply,630000);
-    if(expected_==UploadReply)notify(tr("Uploading selected file to the displayed folder. Keep DriveFish open."),tr("Uploading…"));
+    if(expected_==UploadReply)notify(tr("Uploading selected file to the displayed folder. Keep DriveFish M open."),tr("Uploading…"));
 }
 void LiveAccount::makeFolder(const QString& name){
     if(!canMutate()&&!canWriteShared())return;
@@ -699,7 +699,7 @@ void LiveAccount::makeFolder(const QString& name){
     const auto folder=canWriteShared()?viewTerm_:id_;
     QByteArray command="MKDIR "+folder.toLatin1()+" "+name.toUtf8().toHex()+"\n";
     localFiles_.clear();emit clearInput();send(command,FolderReply,35000);
-    if(expected_==FolderReply)append(tr("Creating folder. Keep DriveFish open."));
+    if(expected_==FolderReply)append(tr("Creating folder. Keep DriveFish M open."));
 }
 void LiveAccount::manage(QByteArray command,const QString& action){
     if(!canMutate()&&!(action!="COPY"&&canRenameShared()))return;
@@ -712,7 +712,7 @@ void LiveAccount::manage(QByteArray command,const QString& action){
     }
     if(!selected||((parsed.action==mf::manage::Action::Move||parsed.action==mf::manage::Action::Copy)&&!target&&parsed.argument!=parent_.toStdString()))return;
     managementAction_=action;command+='\n';localFiles_.clear();emit clearInput();send(command,ManageReply,35000);
-    if(expected_==ManageReply)append(tr("Updating cloud item. Keep DriveFish open."));
+    if(expected_==ManageReply)append(tr("Updating cloud item. Keep DriveFish M open."));
 }
 void LiveAccount::renameNode(const QString& id,const QString& name){
     if(!safeName(name)){append(tr("Enter a valid new name."));return;}

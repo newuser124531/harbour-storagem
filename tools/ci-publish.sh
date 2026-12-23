@@ -9,7 +9,7 @@ case "$mode" in
     --check-public|--publish-public) visibility=false ;;
     *) fail 'Use --draft, --publish, --check-public or --publish-public.' ;;
 esac
-repo=newuser124531/drivefish-for-mega
+repo=newuser124531/drivefishm
 head="$(git rev-parse HEAD)"
 tag="v$VERSION"
 directory=dist/ci-release
@@ -22,11 +22,11 @@ verify_visibility() {
     fail 'Repository is not verified public.'
 }
 
-# Keep earlier builds containing HEVC libraries or unpatched LibRaw private.
+# Keep artefacts from the private beta builds out of the first public release.
 check_legacy_releases() {
     local legacy
     legacy="$(gh api --paginate "repos/$repo/releases?per_page=100" --jq '
-        .[] | select(.draft == false and (.tag_name | test("^v0[.](38[.][0-9]+|39[.][0-4])$"))) |
+        .[] | select(.draft == false and (.tag_name | test("^v0[.](38[.][0-9]+|39[.][0-5])$"))) |
         select(any(.assets[]; .name | endswith(".rpm") or endswith("-corresponding-source.tar.gz"))) |
         .tag_name
     ')"
@@ -68,7 +68,7 @@ if [ -z "$release" ]; then
     test -n "$(tr -d '[:space:]' < "$notes")" || fail "Add changelog notes for $tag."
     verify_visibility
     gh release create "$tag" --repo "$repo" --target "$head" --draft --prerelease \
-        --title "DriveFish for MEGA $VERSION" --notes-file "$notes" "$directory"/*
+        --title "DriveFish M $VERSION" --notes-file "$notes" "$directory"/*
 else
     missing="$(python3 tools/release_assets.py missing "$verified" "$release")"
     if [ -n "$missing" ]; then

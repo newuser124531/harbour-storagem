@@ -15,7 +15,7 @@ Dialog {
                 x: Theme.horizontalPageMargin; width: parent.width - 2*x; wrapMode: Text.Wrap
                 text: operation === "remember"
                     ? (liveAccount.hasSavedSession ? qsTr("Save this MEGA session with the existing offline encryption key.") :
-                        qsTr("Sailfish protects your saved sign-in and offline encryption key. DriveFish will try to resume automatically when your phone is unlocked."))
+                        qsTr("Sailfish protects your saved sign-in and offline encryption key. DriveFish M will try to resume automatically when your phone is unlocked."))
                     : operation === "logout" ? qsTr("End the current MEGA session.")
                     : qsTr("Remove the saved credential and offline key from this phone. The remote MEGA session stays active.")
                 color: app.muted
