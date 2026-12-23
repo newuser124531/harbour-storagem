@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.39.14
+
+- Preview PDFs, formatted Office files, and photos inside DriveFish M using the installed Sailfish Documents and Gallery components. Keep built-in previews available when the components are missing.
+- Send **Open with…** directly to Sailfish’s file opener in Drive and Offline.
+
 ## 0.39.13
 
 - Open supported documents, photos, and videos with Sailfish’s file handlers from Drive and Offline.

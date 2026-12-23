@@ -4,16 +4,16 @@
     <context>
         <name>AboutPage</name>
         <message>
-            <source>Diagnostic report copied</source>
-            <translation>Diagnostikrapporten har kopierats</translation>
-        </message>
-        <message>
             <source>An unofficial Sailfish OS client for MEGA cloud storage.</source>
             <translation>En inofficiell Sailfish OS-klient för MEGAs molnlagring.</translation>
         </message>
         <message>
             <source>MEGA Terms of Service</source>
             <translation>MEGAs användarvillkor</translation>
+        </message>
+        <message>
+            <source>Diagnostic report copied</source>
+            <translation>Diagnostikrapporten har kopierats</translation>
         </message>
     </context>
     <context>
@@ -1973,6 +1973,10 @@
             <translation>Det gick inte att flytta offlinevalvet.</translation>
         </message>
         <message>
+            <source>Profile cleanup interrupted.</source>
+            <translation>Rensningen av profilen avbröts.</translation>
+        </message>
+        <message>
             <source>Could not apply transfer speed settings.</source>
             <translation>- Kan inte tillämpa inställningar för överföringshastighet.</translation>
         </message>
@@ -2037,6 +2041,10 @@
             <translation>- Kan inte spara den skyddade transferlinjen.</translation>
         </message>
         <message>
+            <source>Could not prepare this download. Check the file, destination, and available space.</source>
+            <translation>Kan inte förbereda den här nedladdningen.</translation>
+        </message>
+        <message>
             <source>A file with that name already exists in the destination folder.</source>
             <translation>En fil med det namnet finns redan i destinationsmappen.</translation>
         </message>
@@ -2087,6 +2095,10 @@
         <message>
             <source>Preparing large upload…</source>
             <translation>Förbereder stora uppladdningar...</translation>
+        </message>
+        <message>
+            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
+            <translation>Kan inte skapa filen. Kontrollera namn, storlek, behörigheter och tillgänglig RAM.</translation>
         </message>
         <message>
             <source>Could not clear private upload staging.</source>
@@ -2301,6 +2313,10 @@
             <translation>Avvisad</translation>
         </message>
         <message>
+            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
+            <translation>Nedladdning vägrad: fil ändrats, gräns nådd eller otillräcklig lagring.</translation>
+        </message>
+        <message>
             <source>The file was saved. The private download progress folder could not be removed.</source>
             <translation>Filen sparas, men den privata nedladdningsförloppsmappen kunde inte tas bort.</translation>
         </message>
@@ -2402,6 +2418,10 @@
         <message>
             <source>Moved to Rubbish Bin.</source>
             <translation>- Flytta till soptången.</translation>
+        </message>
+        <message>
+            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
+            <translation>Förändring av molnet vägras: Namnskollision, ändrad objekt eller inte tillgänglig destination.</translation>
         </message>
         <message>
             <source>Signed out of MEGA.</source>
@@ -2618,6 +2638,14 @@
             <translation>- Enkrypterad offline-lagring låst.</translation>
         </message>
         <message>
+            <source>Device security code was not verified.</source>
+            <translation>Enhetens säkerhetskod verifierades inte.</translation>
+        </message>
+        <message>
+            <source>Remove saved sign-in</source>
+            <translation>Ta bort sparat inloggning</translation>
+        </message>
+        <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
             <translation>Den sparas MEGA-sessionen är ogiltig. Välj Logga in med lösenord.</translation>
         </message>
@@ -2694,6 +2722,14 @@
             <translation>Kan inte binda offline lagring till detta konto.</translation>
         </message>
         <message>
+            <source>Could not save this sign-in.</source>
+            <translation>Det gick inte att spara den här inloggningen.</translation>
+        </message>
+        <message>
+            <source>Finish the shared upload before saving this sign-in.</source>
+            <translation>Slutför uppladdningen av de delade filerna innan du sparar inloggningen.</translation>
+        </message>
+        <message>
             <source>Encrypted offline files belong to a different MEGA account.</source>
             <translation>Kryptade offline-filer tillhör ett annat Mega-konto.</translation>
         </message>
@@ -2736,6 +2772,10 @@
         <message>
             <source>The local file is missing or no installed viewer could open it.</source>
             <translation>Den lokala filen saknas eller ingen installerad tittare kunde öppna den.</translation>
+        </message>
+        <message>
+            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
+            <translation>Kolla kontodetailerna, MEGA- e-postlänken eller återhämtningsnyckeln och försök igen.</translation>
         </message>
         <message>
             <source>Contacting MEGA…</source>
@@ -3094,8 +3134,12 @@
             <translation>- Kan inte autentisera kopien.</translation>
         </message>
         <message>
-            <source>Use Export and open to view this file in another app.</source>
-            <translation>Använd Export och öppna för att visa den här filen i en annan app.</translation>
+            <source>Could not prepare a private preview.</source>
+            <translation>Jag kunde inte göra en privat förhandsvisning.</translation>
+        </message>
+        <message>
+            <source>Preview unavailable</source>
+            <translation>Förhandsvisning inte tillgänglig</translation>
         </message>
         <message>
             <source>Could not clear private preview staging.</source>
@@ -3104,10 +3148,6 @@
         <message>
             <source>Connect to Wi-Fi to download this preview.</source>
             <translation>Anslut dig till Wi-Fi för att ladda ner denna förhandsvisning.</translation>
-        </message>
-        <message>
-            <source>Could not prepare a private preview.</source>
-            <translation>Jag kunde inte göra en privat förhandsvisning.</translation>
         </message>
         <message>
             <source>Preview cancelled.</source>
@@ -3120,10 +3160,6 @@
         <message>
             <source>Could not remove the private preview staging file.</source>
             <translation>Jag kunde inte ta bort den privata förhandsfilmen.</translation>
-        </message>
-        <message>
-            <source>Preview unavailable. Use Open in Sailfish from the file's actions.</source>
-            <translation>Använd Öppna i Sailfish från filens handlingar.</translation>
         </message>
         <message>
             <source>Cloud Drive</source>
@@ -3462,6 +3498,10 @@
             <translation>Kontoaktivitet är inte tillgänglig.</translation>
         </message>
         <message>
+            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
+            <translation>Den offentliga länken eller mappen kunde inte öppnas. Kontrollera nyckeln, lösenordet och länkens utgång.</translation>
+        </message>
+        <message>
             <source>Albums are unavailable.</source>
             <translation>Album är inte tillgängliga.</translation>
         </message>
@@ -3476,6 +3516,10 @@
         <message>
             <source>File details are unavailable.</source>
             <translation>- Jag kan inte få några uppgifter.</translation>
+        </message>
+        <message>
+            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
+            <translation>MEGA vägrade att göra det.</translation>
         </message>
         <message>
             <source>Invalid MEGA plans reply.</source>
@@ -3870,6 +3914,10 @@
             <translation>Resultatet av filförfrågan kunde inte bekräftas. Kontrollera filförfrågningar på MEGA innan du försöker igen.</translation>
         </message>
         <message>
+            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
+            <translation>MEGA har avslag på begäran. Kontrollera om mappen redan har en begäran, delning eller offentlig länk.</translation>
+        </message>
+        <message>
             <source>This File Request is unavailable. Check its current status on MEGA.</source>
             <translation>Denna filförfrågan är inte tillgänglig. Kontrollera dess nuvarande status på MEGA.</translation>
         </message>
@@ -3924,58 +3972,6 @@
         <message>
             <source>DriveFish M is locked.</source>
             <translation>DriveFish M är låst.</translation>
-        </message>
-        <message>
-            <source>Profile cleanup interrupted.</source>
-            <translation>Rensningen av profilen avbröts.</translation>
-        </message>
-        <message>
-            <source>Could not prepare this download. Check the file, destination, and available space.</source>
-            <translation>Kan inte förbereda den här nedladdningen.</translation>
-        </message>
-        <message>
-            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
-            <translation>Kan inte skapa filen. Kontrollera namn, storlek, behörigheter och tillgänglig RAM.</translation>
-        </message>
-        <message>
-            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
-            <translation>Nedladdning vägrad: fil ändrats, gräns nådd eller otillräcklig lagring.</translation>
-        </message>
-        <message>
-            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
-            <translation>Förändring av molnet vägras: Namnskollision, ändrad objekt eller inte tillgänglig destination.</translation>
-        </message>
-        <message>
-            <source>Device security code was not verified.</source>
-            <translation>Enhetens säkerhetskod verifierades inte.</translation>
-        </message>
-        <message>
-            <source>Remove saved sign-in</source>
-            <translation>Ta bort sparat inloggning</translation>
-        </message>
-        <message>
-            <source>Could not save this sign-in.</source>
-            <translation>Det gick inte att spara den här inloggningen.</translation>
-        </message>
-        <message>
-            <source>Finish the shared upload before saving this sign-in.</source>
-            <translation>Slutför uppladdningen av de delade filerna innan du sparar inloggningen.</translation>
-        </message>
-        <message>
-            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
-            <translation>Kolla kontodetailerna, MEGA- e-postlänken eller återhämtningsnyckeln och försök igen.</translation>
-        </message>
-        <message>
-            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
-            <translation>Den offentliga länken eller mappen kunde inte öppnas. Kontrollera nyckeln, lösenordet och länkens utgång.</translation>
-        </message>
-        <message>
-            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
-            <translation>MEGA vägrade att göra det.</translation>
-        </message>
-        <message>
-            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
-            <translation>MEGA har avslag på begäran. Kontrollera om mappen redan har en begäran, delning eller offentlig länk.</translation>
         </message>
     </context>
     <context>
@@ -4143,8 +4139,8 @@
             <translation>Den här filen kunde inte öppnas i DriveFish M.</translation>
         </message>
         <message>
-            <source>Open in Sailfish</source>
-            <translation>Öppna i segelfisk</translation>
+            <source>Open with…</source>
+            <translation>Öppna med…</translation>
         </message>
     </context>
     <context>
@@ -4206,6 +4202,10 @@
         <message>
             <source>Open with…</source>
             <translation>Öppna med…</translation>
+        </message>
+        <message>
+            <source>Save a copy</source>
+            <translation>Spara en kopia</translation>
         </message>
         <message>
             <source>Export and share</source>
@@ -4414,29 +4414,6 @@
         </message>
     </context>
     <context>
-        <name>OpenWithPage</name>
-        <message>
-            <source>Open with…</source>
-            <translation>Öppna med…</translation>
-        </message>
-        <message>
-            <source>Preview in DriveFish M</source>
-            <translation>Förhandsvisning i DriveFish M</translation>
-        </message>
-        <message>
-            <source>Open in Sailfish</source>
-            <translation>Öppna i segelfisk</translation>
-        </message>
-        <message>
-            <source>Saves a copy in Downloads</source>
-            <translation>Sparar en kopia i nedladdningar</translation>
-        </message>
-        <message>
-            <source>Send a copy</source>
-            <translation>Skicka en kopia.</translation>
-        </message>
-    </context>
-    <context>
         <name>PasteDialog</name>
         <message>
             <source>Copy here</source>
@@ -4604,12 +4581,12 @@
             <translation>Fortsätt</translation>
         </message>
         <message>
-            <source>Delete encrypted offline copies</source>
-            <translation>Ta bort krypterade offlinekopior</translation>
-        </message>
-        <message>
             <source>Remove %1 from this phone?</source>
             <translation>Ta bort %1 från den här telefonen?</translation>
+        </message>
+        <message>
+            <source>Delete encrypted offline copies</source>
+            <translation>Ta bort krypterade offlinekopior</translation>
         </message>
         <message>
             <source>Removing the offline key makes any remaining copies unreadable.</source>
@@ -4836,6 +4813,14 @@
             <translation>Försäkringsanmodningen avvisades.</translation>
         </message>
         <message>
+            <source>This saved profile belongs to a different app identity.</source>
+            <translation>Den sparade profilen tillhör en annan appidentitet.</translation>
+        </message>
+        <message>
+            <source>Sailfish Secrets denied profile removal.</source>
+            <translation>Sailfish Secrets nekade borttagning av profilen.</translation>
+        </message>
+        <message>
             <source>Secure storage outcome uncertain (service code %1). Restart the phone before recovery. Revoke uncertain remote sessions in the official client.</source>
             <translation>Säkerlagningsresultat osäkert (tjänstkod %1). Återstarta telefonen innan återhämtningen. Avbryta osäkra fjärrbesök i den officiella klienten.</translation>
         </message>
@@ -4908,6 +4893,10 @@
             <translation>Återvänd till DriveFish M för att slutföra låset.</translation>
         </message>
         <message>
+            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
+            <translation>Inloggningen har tagits bort. Kör rensningen igen för att ta bort offlinekopiorna.</translation>
+        </message>
+        <message>
             <source>Saved sign-in removed from this device.</source>
             <translation>Spara inloggning bort från den här enheten.</translation>
         </message>
@@ -4918,18 +4907,6 @@
         <message>
             <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
             <translation>Försök igen med DriveFish M öppen och skärmen låst.</translation>
-        </message>
-        <message>
-            <source>This saved profile belongs to a different app identity.</source>
-            <translation>Den sparade profilen tillhör en annan appidentitet.</translation>
-        </message>
-        <message>
-            <source>Sailfish Secrets denied profile removal.</source>
-            <translation>Sailfish Secrets nekade borttagning av profilen.</translation>
-        </message>
-        <message>
-            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
-            <translation>Inloggningen har tagits bort. Kör rensningen igen för att ta bort offlinekopiorna.</translation>
         </message>
     </context>
     <context>

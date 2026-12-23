@@ -62,6 +62,7 @@ DISTFILES += qml/pages/SelectionActionsPage.qml qml/pages/FolderAccessPage.qml
 DISTFILES += qml/pages/FolderMemberDialog.qml qml/pages/TransferDetailsPage.qml
 DISTFILES += qml/pages/NativePreviewPage.qml qml/pages/SearchOptionsDialog.qml
 DISTFILES += src/mediaworker.cpp qml/viewers/PdfViewport.qml qml/viewers/OfficeTextViewport.qml qml/viewers/MediaViewport.qml
+DISTFILES += qml/viewers/GalleryViewport.qml
 DISTFILES += qml/pages/QueuedTransferPage.qml
 DISTFILES += qml/pages/DeviceFolderPage.qml
 DISTFILES += qml/pages/EditNodeDetailsDialog.qml

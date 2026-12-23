@@ -4,16 +4,16 @@
     <context>
         <name>AboutPage</name>
         <message>
-            <source>Diagnostic report copied</source>
-            <translation>已复制诊断报告</translation>
-        </message>
-        <message>
             <source>An unofficial Sailfish OS client for MEGA cloud storage.</source>
             <translation>面向 MEGA 云存储的非官方 Sailfish OS 客户端。</translation>
         </message>
         <message>
             <source>MEGA Terms of Service</source>
             <translation>MEGA 服务条款</translation>
+        </message>
+        <message>
+            <source>Diagnostic report copied</source>
+            <translation>已复制诊断报告</translation>
         </message>
     </context>
     <context>
@@ -1973,6 +1973,10 @@
             <translation>无法移动离线保险库。</translation>
         </message>
         <message>
+            <source>Profile cleanup interrupted.</source>
+            <translation>配置文件清理已中断。</translation>
+        </message>
+        <message>
             <source>Could not apply transfer speed settings.</source>
             <translation>无法应用转移速度设置.</translation>
         </message>
@@ -2037,6 +2041,10 @@
             <translation>无法保存受保护的转移队列.</translation>
         </message>
         <message>
+            <source>Could not prepare this download. Check the file, destination, and available space.</source>
+            <translation>无法准备下载,查看文件,目的地和可用空间.</translation>
+        </message>
+        <message>
             <source>A file with that name already exists in the destination folder.</source>
             <translation>已存在该名称的文件在目的地文件 ⁇ 中.</translation>
         </message>
@@ -2087,6 +2095,10 @@
         <message>
             <source>Preparing large upload…</source>
             <translation>准备一个大上传...</translation>
+        </message>
+        <message>
+            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
+            <translation>无法将选定的文件进行编辑.</translation>
         </message>
         <message>
             <source>Could not clear private upload staging.</source>
@@ -2301,6 +2313,10 @@
             <translation>拒绝</translation>
         </message>
         <message>
+            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
+            <translation>下载被拒绝:文件发生变化,达到限制或存储不足.</translation>
+        </message>
+        <message>
             <source>The file was saved. The private download progress folder could not be removed.</source>
             <translation>文件被保存了.私下下载进展文件 ⁇ 无法删除.</translation>
         </message>
@@ -2401,6 +2417,10 @@
         <message>
             <source>Moved to Rubbish Bin.</source>
             <translation>搬到垃圾桶里.</translation>
+        </message>
+        <message>
+            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
+            <translation>拒绝云变更:名称碰撞,改变物品或不可用目的地.</translation>
         </message>
         <message>
             <source>Signed out of MEGA.</source>
@@ -2615,6 +2635,14 @@
             <translation>开启了加密的离线存储器.</translation>
         </message>
         <message>
+            <source>Device security code was not verified.</source>
+            <translation>设备安全码未通过验证。</translation>
+        </message>
+        <message>
+            <source>Remove saved sign-in</source>
+            <translation>删除保存的登录</translation>
+        </message>
+        <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
             <translation>保存的MEGA会话是无效的.</translation>
         </message>
@@ -2691,6 +2719,14 @@
             <translation>无法将离线存储链接到这个帐户.</translation>
         </message>
         <message>
+            <source>Could not save this sign-in.</source>
+            <translation>无法保存此次登录。</translation>
+        </message>
+        <message>
+            <source>Finish the shared upload before saving this sign-in.</source>
+            <translation>请完成共享文件的上传，再保存此次登录。</translation>
+        </message>
+        <message>
             <source>Encrypted offline files belong to a different MEGA account.</source>
             <translation>密码的离线文件属于不同的MEGA帐户.</translation>
         </message>
@@ -2733,6 +2769,10 @@
         <message>
             <source>The local file is missing or no installed viewer could open it.</source>
             <translation>没有安装的浏览器可以打开本地文件.</translation>
+        </message>
+        <message>
+            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
+            <translation>查看帐户详情,MEGA电子邮件链接或恢复键,然后再试一次.</translation>
         </message>
         <message>
             <source>Contacting MEGA…</source>
@@ -3091,8 +3131,12 @@
             <translation>无法验证离线复印件.</translation>
         </message>
         <message>
-            <source>Use Export and open to view this file in another app.</source>
-            <translation>使用Export,打开在另一个应用程序中查看此文件.</translation>
+            <source>Could not prepare a private preview.</source>
+            <translation>我无法做出私人预览.</translation>
+        </message>
+        <message>
+            <source>Preview unavailable</source>
+            <translation>预览不可</translation>
         </message>
         <message>
             <source>Could not clear private preview staging.</source>
@@ -3101,10 +3145,6 @@
         <message>
             <source>Connect to Wi-Fi to download this preview.</source>
             <translation>连接到Wi-Fi,下载此预览.</translation>
-        </message>
-        <message>
-            <source>Could not prepare a private preview.</source>
-            <translation>我无法做出私人预览.</translation>
         </message>
         <message>
             <source>Preview cancelled.</source>
@@ -3117,10 +3157,6 @@
         <message>
             <source>Could not remove the private preview staging file.</source>
             <translation>无法删除私人预览阶段文件.</translation>
-        </message>
-        <message>
-            <source>Preview unavailable. Use Open in Sailfish from the file's actions.</source>
-            <translation>预览不可用. 在文件中的操作中使用"开放在帆鱼".</translation>
         </message>
         <message>
             <source>Cloud Drive</source>
@@ -3459,6 +3495,10 @@
             <translation>账户活动不可使用.</translation>
         </message>
         <message>
+            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
+            <translation>查看密钥,密码和链接过期.</translation>
+        </message>
+        <message>
             <source>Albums are unavailable.</source>
             <translation>专辑不出现在.</translation>
         </message>
@@ -3473,6 +3513,10 @@
         <message>
             <source>File details are unavailable.</source>
             <translation>文件详细信息不出现在.</translation>
+        </message>
+        <message>
+            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
+            <translation>梅加拒绝了操作,查看物品,许可和目的地.</translation>
         </message>
         <message>
             <source>Invalid MEGA plans reply.</source>
@@ -3863,6 +3907,10 @@
             <translation>无法确认文件请求结果. 在重新尝试之前,请检查MEGA上的文件请求.</translation>
         </message>
         <message>
+            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
+            <translation>⁇ 果拒绝了请求. 检查文件 ⁇ 是否已经有请求,分享或公开链接.</translation>
+        </message>
+        <message>
             <source>This File Request is unavailable. Check its current status on MEGA.</source>
             <translation>查看MEGA上目前的状态.</translation>
         </message>
@@ -3917,58 +3965,6 @@
         <message>
             <source>DriveFish M is locked.</source>
             <translation>超级鱼锁定了.</translation>
-        </message>
-        <message>
-            <source>Profile cleanup interrupted.</source>
-            <translation>配置文件清理已中断。</translation>
-        </message>
-        <message>
-            <source>Could not prepare this download. Check the file, destination, and available space.</source>
-            <translation>无法准备下载,查看文件,目的地和可用空间.</translation>
-        </message>
-        <message>
-            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
-            <translation>无法将选定的文件进行编辑.</translation>
-        </message>
-        <message>
-            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
-            <translation>下载被拒绝:文件发生变化,达到限制或存储不足.</translation>
-        </message>
-        <message>
-            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
-            <translation>拒绝云变更:名称碰撞,改变物品或不可用目的地.</translation>
-        </message>
-        <message>
-            <source>Device security code was not verified.</source>
-            <translation>设备安全码未通过验证。</translation>
-        </message>
-        <message>
-            <source>Remove saved sign-in</source>
-            <translation>删除保存的登录</translation>
-        </message>
-        <message>
-            <source>Could not save this sign-in.</source>
-            <translation>无法保存此次登录。</translation>
-        </message>
-        <message>
-            <source>Finish the shared upload before saving this sign-in.</source>
-            <translation>请完成共享文件的上传，再保存此次登录。</translation>
-        </message>
-        <message>
-            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
-            <translation>查看帐户详情,MEGA电子邮件链接或恢复键,然后再试一次.</translation>
-        </message>
-        <message>
-            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
-            <translation>查看密钥,密码和链接过期.</translation>
-        </message>
-        <message>
-            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
-            <translation>梅加拒绝了操作,查看物品,许可和目的地.</translation>
-        </message>
-        <message>
-            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
-            <translation>⁇ 果拒绝了请求. 检查文件 ⁇ 是否已经有请求,分享或公开链接.</translation>
         </message>
     </context>
     <context>
@@ -4136,8 +4132,8 @@
             <translation>没有任何方法可以在DriveFish中打开这个文件.</translation>
         </message>
         <message>
-            <source>Open in Sailfish</source>
-            <translation>在帆鱼中开放</translation>
+            <source>Open with…</source>
+            <translation>打开方式…</translation>
         </message>
     </context>
     <context>
@@ -4199,6 +4195,10 @@
         <message>
             <source>Open with…</source>
             <translation>打开方式…</translation>
+        </message>
+        <message>
+            <source>Save a copy</source>
+            <translation>保存一个副本</translation>
         </message>
         <message>
             <source>Export and share</source>
@@ -4407,29 +4407,6 @@
         </message>
     </context>
     <context>
-        <name>OpenWithPage</name>
-        <message>
-            <source>Open with…</source>
-            <translation>打开方式…</translation>
-        </message>
-        <message>
-            <source>Preview in DriveFish M</source>
-            <translation>在DriveFish中预览</translation>
-        </message>
-        <message>
-            <source>Open in Sailfish</source>
-            <translation>在帆鱼中开放</translation>
-        </message>
-        <message>
-            <source>Saves a copy in Downloads</source>
-            <translation>在下载中保存</translation>
-        </message>
-        <message>
-            <source>Send a copy</source>
-            <translation>发送一个副本</translation>
-        </message>
-    </context>
-    <context>
         <name>PasteDialog</name>
         <message>
             <source>Copy here</source>
@@ -4597,12 +4574,12 @@
             <translation>继续</translation>
         </message>
         <message>
-            <source>Delete encrypted offline copies</source>
-            <translation>删除加密的离线副本</translation>
-        </message>
-        <message>
             <source>Remove %1 from this phone?</source>
             <translation>要从此手机移除 %1 吗？</translation>
+        </message>
+        <message>
+            <source>Delete encrypted offline copies</source>
+            <translation>删除加密的离线副本</translation>
         </message>
         <message>
             <source>Removing the offline key makes any remaining copies unreadable.</source>
@@ -4829,6 +4806,14 @@
             <translation>拒绝了安全存储请求.</translation>
         </message>
         <message>
+            <source>This saved profile belongs to a different app identity.</source>
+            <translation>此配置文件属于另一个应用身份。</translation>
+        </message>
+        <message>
+            <source>Sailfish Secrets denied profile removal.</source>
+            <translation>Sailfish Secrets 拒绝移除配置文件。</translation>
+        </message>
+        <message>
             <source>Secure storage outcome uncertain (service code %1). Restart the phone before recovery. Revoke uncertain remote sessions in the official client.</source>
             <translation>安全存储结果不确定 (服务代码%1). 在恢复之前重新启动手机.</translation>
         </message>
@@ -4901,6 +4886,10 @@
             <translation>返回DriveFish,完成解锁.</translation>
         </message>
         <message>
+            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
+            <translation>已移除登录信息。请再次清理以移除离线副本。</translation>
+        </message>
+        <message>
             <source>Saved sign-in removed from this device.</source>
             <translation>存储登录从这个设备中删除.</translation>
         </message>
@@ -4911,18 +4900,6 @@
         <message>
             <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
             <translation>解锁中断,再试一次,打开DriveFish,屏幕被解锁.</translation>
-        </message>
-        <message>
-            <source>This saved profile belongs to a different app identity.</source>
-            <translation>此配置文件属于另一个应用身份。</translation>
-        </message>
-        <message>
-            <source>Sailfish Secrets denied profile removal.</source>
-            <translation>Sailfish Secrets 拒绝移除配置文件。</translation>
-        </message>
-        <message>
-            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
-            <translation>已移除登录信息。请再次清理以移除离线副本。</translation>
         </message>
     </context>
     <context>

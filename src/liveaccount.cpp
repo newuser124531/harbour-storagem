@@ -22,6 +22,8 @@
 #include "../sdk/worker/account_wire.h"
 #include "../sdk/worker/account_access.h"
 #include <QLocale>
+#include <QLibraryInfo>
+#include <QMimeDatabase>
 #include <QDBusConnection>
 #include <QDBusMessage>
 #include <QDBusPendingCallWatcher>
@@ -73,7 +75,7 @@ QString syncRoot(const QJsonObject& rule);
 QByteArray fileHash(const QString& path,QString* stamp=nullptr);
 bool readableRemovableFile(const QString& path);
 QString readableDeviceFile(const QString& path);
-bool canPreviewLocalFile(const QString& name, quint64 bytes, bool preferSailfish=true);
+bool canPreviewLocalFile(const QString& name, quint64 bytes);
 void wipe(QByteArray& data){data.detach();volatile char* p=data.data();for(int i=0;i<data.size();++i)p[i]=0;data.clear();}
 bool valid(const QByteArray& data,int limit){return !data.isEmpty()&&data.size()<=limit&&!data.contains('\0');}
 QString displayName(const std::string& raw){
@@ -854,6 +856,7 @@ void LiveAccount::stop(const QString& reason,bool revoked,bool retained){
     sharedTextRam_.reset();
     shareAfterDownload_ = false;
     previewAfterDownload_ = false;
+    openWithAfterDownload_ = false;
     clearPreviews();
     deadline_.stop();clearProgress();wipe(pendingLogin_);openAfterDownload_=false;auto* p=process_;process_=nullptr;const bool uncertain=submitted_&&!revoked&&!retained;phase_=Idle;expected_=None;started_=submitted_=false;
     wipe(output_);entries_.clear();localFiles_.clear();accountInfo_.clear();transferHistory_.clear();transferName_.clear();accountInitial_=false;title_.clear();id_.clear();parent_.clear();requested_.clear();downloadName_.clear();managementAction_.clear();pickLabel_.clear();pickIds_.clear();pickFolder_.clear();nextPickLabel_.clear();nextPickIds_.clear();nextPickFolder_.clear();viewMode_.clear();viewTerm_.clear();requestedView_.clear();requestedTerm_.clear();sort_=QStringLiteral("NAME");downloadBytes_=0;offset_=total_=requestedOffset_=0;

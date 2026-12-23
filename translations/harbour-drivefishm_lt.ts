@@ -4,16 +4,16 @@
     <context>
         <name>AboutPage</name>
         <message>
-            <source>Diagnostic report copied</source>
-            <translation>Diagnostikos ataskaita nukopijuota</translation>
-        </message>
-        <message>
             <source>An unofficial Sailfish OS client for MEGA cloud storage.</source>
             <translation>Neoficialus MEGA debesies saugyklos klientas, skirtas „Sailfish OS“.</translation>
         </message>
         <message>
             <source>MEGA Terms of Service</source>
             <translation>MEGA paslaugų teikimo sąlygos</translation>
+        </message>
+        <message>
+            <source>Diagnostic report copied</source>
+            <translation>Diagnostikos ataskaita nukopijuota</translation>
         </message>
     </context>
     <context>
@@ -1973,6 +1973,10 @@
             <translation>Nepavyko perkelti autonominės saugyklos.</translation>
         </message>
         <message>
+            <source>Profile cleanup interrupted.</source>
+            <translation>Profilio tvarkymas nutrauktas.</translation>
+        </message>
+        <message>
             <source>Could not apply transfer speed settings.</source>
             <translation>Negalima taikyti perdavimo greičio nustatymo.</translation>
         </message>
@@ -2037,6 +2041,10 @@
             <translation>Negaliu išsaugoti saugomos perdavimo eilės.</translation>
         </message>
         <message>
+            <source>Could not prepare this download. Check the file, destination, and available space.</source>
+            <translation>Negaliu paruošti atsisiųsti, patikrinkite failą, paskirties vietą ir prieinamą erdvę.</translation>
+        </message>
+        <message>
             <source>A file with that name already exists in the destination folder.</source>
             <translation>Užrašas su tuo vardu jau yra paskirties lauke.</translation>
         </message>
@@ -2087,6 +2095,10 @@
         <message>
             <source>Preparing large upload…</source>
             <translation>Parengiu didelį atsisiųsti...</translation>
+        </message>
+        <message>
+            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
+            <translation>Negaliu nustatyti pasirinkto failo. Pažiūrėkite jo pavadinimą, dydį, leidimus ir turimą atminties saugyklą.</translation>
         </message>
         <message>
             <source>Could not clear private upload staging.</source>
@@ -2301,6 +2313,10 @@
             <translation>Atmetimas</translation>
         </message>
         <message>
+            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
+            <translation>atsisiųsti atsisakoma: pakeistas failas, pasiektas ribas arba saugojimas nepakankamas.</translation>
+        </message>
+        <message>
             <source>The file was saved. The private download progress folder could not be removed.</source>
             <translation>Failas buvo išsaugotas.</translation>
         </message>
@@ -2403,6 +2419,10 @@
         <message>
             <source>Moved to Rubbish Bin.</source>
             <translation>Pristatė į šiukšlių sandėlius.</translation>
+        </message>
+        <message>
+            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
+            <translation>Mėnulio pakeitimas atsisakytas: pavadinimo susidūrimas, pakeistas objektas arba nenustatyta paskirties vieta.</translation>
         </message>
         <message>
             <source>Signed out of MEGA.</source>
@@ -2621,6 +2641,14 @@
             <translation>Įšifruota neaktyvi saugykla atliekuota.</translation>
         </message>
         <message>
+            <source>Device security code was not verified.</source>
+            <translation>Įrenginio saugos kodas nepatvirtintas.</translation>
+        </message>
+        <message>
+            <source>Remove saved sign-in</source>
+            <translation>Ištrinkite išsaugotą prisijungimą</translation>
+        </message>
+        <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
             <translation>Paslaptas MEGA sesija yra negaliojanti.</translation>
         </message>
@@ -2697,6 +2725,14 @@
             <translation>Negalima prijungti prie šio paskyros nešvirkštinio saugojimo.</translation>
         </message>
         <message>
+            <source>Could not save this sign-in.</source>
+            <translation>Nepavyko išsaugoti šio prisijungimo.</translation>
+        </message>
+        <message>
+            <source>Finish the shared upload before saving this sign-in.</source>
+            <translation>Prieš išsaugodami prisijungimą, užbaikite bendrinamų failų įkėlimą.</translation>
+        </message>
+        <message>
             <source>Encrypted offline files belong to a different MEGA account.</source>
             <translation>Įšifruoti ne interneto failų priklauso kitokiam MEGA paskyrui.</translation>
         </message>
@@ -2739,6 +2775,10 @@
         <message>
             <source>The local file is missing or no installed viewer could open it.</source>
             <translation>Nėra vietos failo arba įrengtas žiūrovas negalėjo jį atidaryti.</translation>
+        </message>
+        <message>
+            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
+            <translation>Patikrinkite paskyros duomenis, MEGA el. pašto nuorodą arba atsigavimo raktą ir pabandykite dar kartą.</translation>
         </message>
         <message>
             <source>Contacting MEGA…</source>
@@ -3097,8 +3137,12 @@
             <translation>Negaliu autentizuoti išjungti kopijos.</translation>
         </message>
         <message>
-            <source>Use Export and open to view this file in another app.</source>
-            <translation>Pasinaudokite "Export" ir atidaryti šį failą kitoje programoje.</translation>
+            <source>Could not prepare a private preview.</source>
+            <translation>Negaliu parengti privačios peržiūros.</translation>
+        </message>
+        <message>
+            <source>Preview unavailable</source>
+            <translation>Išankstinis vaizdas nedalyvavimas</translation>
         </message>
         <message>
             <source>Could not clear private preview staging.</source>
@@ -3107,10 +3151,6 @@
         <message>
             <source>Connect to Wi-Fi to download this preview.</source>
             <translation>Prijungti prie Wi-Fi, kad atsisiųstumėte šią išankstinę vaizdą.</translation>
-        </message>
-        <message>
-            <source>Could not prepare a private preview.</source>
-            <translation>Negaliu parengti privačios peržiūros.</translation>
         </message>
         <message>
             <source>Preview cancelled.</source>
@@ -3123,10 +3163,6 @@
         <message>
             <source>Could not remove the private preview staging file.</source>
             <translation>Negalima pašalinti privačio peržiūros stadijos failo.</translation>
-        </message>
-        <message>
-            <source>Preview unavailable. Use Open in Sailfish from the file's actions.</source>
-            <translation>Išankstinis vaizdas nedalyvavimas.</translation>
         </message>
         <message>
             <source>Cloud Drive</source>
@@ -3465,6 +3501,10 @@
             <translation>Sąskaitų veikla nėra prieinama.</translation>
         </message>
         <message>
+            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
+            <translation>Negalima atidaryti viešosios nuorodos ar laido.</translation>
+        </message>
+        <message>
             <source>Albums are unavailable.</source>
             <translation>Albus nėra.</translation>
         </message>
@@ -3479,6 +3519,10 @@
         <message>
             <source>File details are unavailable.</source>
             <translation>Duomenų duomenys nėra prieinami.</translation>
+        </message>
+        <message>
+            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
+            <translation>MEGA atsisakė operacijos.</translation>
         </message>
         <message>
             <source>Invalid MEGA plans reply.</source>
@@ -3877,6 +3921,10 @@
             <translation>Negalima patvirtinti failų prašymo rezultato.</translation>
         </message>
         <message>
+            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
+            <translation>MEGA atsisakė prašymo. Patikrinkite, ar galinėje jau yra prašymas, dalintis ar viešasis nuorodas.</translation>
+        </message>
+        <message>
             <source>This File Request is unavailable. Check its current status on MEGA.</source>
             <translation>Šią failų prašymą negalite rasti.</translation>
         </message>
@@ -3931,58 +3979,6 @@
         <message>
             <source>DriveFish M is locked.</source>
             <translation>"DriveFish M" užrakintas.</translation>
-        </message>
-        <message>
-            <source>Profile cleanup interrupted.</source>
-            <translation>Profilio tvarkymas nutrauktas.</translation>
-        </message>
-        <message>
-            <source>Could not prepare this download. Check the file, destination, and available space.</source>
-            <translation>Negaliu paruošti atsisiųsti, patikrinkite failą, paskirties vietą ir prieinamą erdvę.</translation>
-        </message>
-        <message>
-            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
-            <translation>Negaliu nustatyti pasirinkto failo. Pažiūrėkite jo pavadinimą, dydį, leidimus ir turimą atminties saugyklą.</translation>
-        </message>
-        <message>
-            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
-            <translation>atsisiųsti atsisakoma: pakeistas failas, pasiektas ribas arba saugojimas nepakankamas.</translation>
-        </message>
-        <message>
-            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
-            <translation>Mėnulio pakeitimas atsisakytas: pavadinimo susidūrimas, pakeistas objektas arba nenustatyta paskirties vieta.</translation>
-        </message>
-        <message>
-            <source>Device security code was not verified.</source>
-            <translation>Įrenginio saugos kodas nepatvirtintas.</translation>
-        </message>
-        <message>
-            <source>Remove saved sign-in</source>
-            <translation>Ištrinkite išsaugotą prisijungimą</translation>
-        </message>
-        <message>
-            <source>Could not save this sign-in.</source>
-            <translation>Nepavyko išsaugoti šio prisijungimo.</translation>
-        </message>
-        <message>
-            <source>Finish the shared upload before saving this sign-in.</source>
-            <translation>Prieš išsaugodami prisijungimą, užbaikite bendrinamų failų įkėlimą.</translation>
-        </message>
-        <message>
-            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
-            <translation>Patikrinkite paskyros duomenis, MEGA el. pašto nuorodą arba atsigavimo raktą ir pabandykite dar kartą.</translation>
-        </message>
-        <message>
-            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
-            <translation>Negalima atidaryti viešosios nuorodos ar laido.</translation>
-        </message>
-        <message>
-            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
-            <translation>MEGA atsisakė operacijos.</translation>
-        </message>
-        <message>
-            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
-            <translation>MEGA atsisakė prašymo. Patikrinkite, ar galinėje jau yra prašymas, dalintis ar viešasis nuorodas.</translation>
         </message>
     </context>
     <context>
@@ -4150,8 +4146,8 @@
             <translation>Šią failą negalėjo atidaryti "DriveFish M".</translation>
         </message>
         <message>
-            <source>Open in Sailfish</source>
-            <translation>Atvira plaukinių žuvų</translation>
+            <source>Open with…</source>
+            <translation>Atverti naudojant…</translation>
         </message>
     </context>
     <context>
@@ -4213,6 +4209,10 @@
         <message>
             <source>Open with…</source>
             <translation>Atverti naudojant…</translation>
+        </message>
+        <message>
+            <source>Save a copy</source>
+            <translation>Paslaikyti kopiją</translation>
         </message>
         <message>
             <source>Export and share</source>
@@ -4421,29 +4421,6 @@
         </message>
     </context>
     <context>
-        <name>OpenWithPage</name>
-        <message>
-            <source>Open with…</source>
-            <translation>Atverti naudojant…</translation>
-        </message>
-        <message>
-            <source>Preview in DriveFish M</source>
-            <translation>Išankstinis vaizdas "DriveFish M"</translation>
-        </message>
-        <message>
-            <source>Open in Sailfish</source>
-            <translation>Atvira plaukinių žuvų</translation>
-        </message>
-        <message>
-            <source>Saves a copy in Downloads</source>
-            <translation>Išsisavinimas atsisiųsti</translation>
-        </message>
-        <message>
-            <source>Send a copy</source>
-            <translation>Siųskite kopiją</translation>
-        </message>
-    </context>
-    <context>
         <name>PasteDialog</name>
         <message>
             <source>Copy here</source>
@@ -4611,12 +4588,12 @@
             <translation>Tęsite</translation>
         </message>
         <message>
-            <source>Delete encrypted offline copies</source>
-            <translation>Ištrinti šifruotas kopijas neprisijungus</translation>
-        </message>
-        <message>
             <source>Remove %1 from this phone?</source>
             <translation>Pašalinti %1 iš šio telefono?</translation>
+        </message>
+        <message>
+            <source>Delete encrypted offline copies</source>
+            <translation>Ištrinti šifruotas kopijas neprisijungus</translation>
         </message>
         <message>
             <source>Removing the offline key makes any remaining copies unreadable.</source>
@@ -4843,6 +4820,14 @@
             <translation>Saugumo saugojimo prašymas atmestas.</translation>
         </message>
         <message>
+            <source>This saved profile belongs to a different app identity.</source>
+            <translation>Šis išsaugotas profilis priklauso kitai programos tapatybei.</translation>
+        </message>
+        <message>
+            <source>Sailfish Secrets denied profile removal.</source>
+            <translation>Sailfish Secrets neleido pašalinti profilio.</translation>
+        </message>
+        <message>
             <source>Secure storage outcome uncertain (service code %1). Restart the phone before recovery. Revoke uncertain remote sessions in the official client.</source>
             <translation>Saugotas saugojimo rezultatas negerai (servisinis kodas %1).</translation>
         </message>
@@ -4915,6 +4900,10 @@
             <translation>Grįžk į "DriveFish M", kad baigtumėte atšilimą.</translation>
         </message>
         <message>
+            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
+            <translation>Prisijungimas pašalintas. Pakartokite tvarkymą, kad pašalintumėte kopijas neprisijungus.</translation>
+        </message>
+        <message>
             <source>Saved sign-in removed from this device.</source>
             <translation>Iš šio įrenginio pašalintas įrašytas prisijungimas.</translation>
         </message>
@@ -4925,18 +4914,6 @@
         <message>
             <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
             <translation>Išblokuotas, bandyk dar kartą su "DriveFish M" atidarymu ir ekranas atdarytas.</translation>
-        </message>
-        <message>
-            <source>This saved profile belongs to a different app identity.</source>
-            <translation>Šis išsaugotas profilis priklauso kitai programos tapatybei.</translation>
-        </message>
-        <message>
-            <source>Sailfish Secrets denied profile removal.</source>
-            <translation>Sailfish Secrets neleido pašalinti profilio.</translation>
-        </message>
-        <message>
-            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
-            <translation>Prisijungimas pašalintas. Pakartokite tvarkymą, kad pašalintumėte kopijas neprisijungus.</translation>
         </message>
     </context>
     <context>

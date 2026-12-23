@@ -87,7 +87,6 @@ QVariantList LiveAccount::offlineCopies() const
             const auto name = copy.value("name").toString();
             const auto bytes = copy.value("bytes").toULongLong();
             copy.insert(QStringLiteral("previewable"), canPreviewLocalFile(name, bytes));
-            copy.insert(QStringLiteral("internalPreviewable"), canPreviewLocalFile(name, bytes, false));
         }
         entry = copy;
     }
@@ -103,7 +102,6 @@ QVariantList LiveAccount::offlineFiles(const QString& id) const
         const auto name = file.value("name").toString();
         const auto bytes = file.value("bytes").toULongLong();
         file.insert(QStringLiteral("previewable"), canPreviewLocalFile(name, bytes));
-        file.insert(QStringLiteral("internalPreviewable"), canPreviewLocalFile(name, bytes, false));
         entry = file;
     }
     return files;
@@ -211,7 +209,7 @@ void LiveAccount::exportOffline(const QString& id,const QString& file){
 void LiveAccount::shareOffline(const QString& id,const QString& file){
     exportOfflineFile(id,file,true);
 }
-void LiveAccount::exportOfflineFile(const QString& id,const QString& file,bool share){
+void LiveAccount::exportOfflineFile(const QString& id,const QString& file,bool share,bool openAfter){
     if(!offlineReady()||syncing())return;
     const auto directory=QStandardPaths::writableLocation(QStandardPaths::DownloadLocation);
     if(!approvedDeviceDirectory(directory)){append(tr("Downloads is unavailable."));return;}
@@ -239,7 +237,7 @@ void LiveAccount::exportOfflineFile(const QString& id,const QString& file,bool s
         if(share)emit shareLocalFile(QDir(directory).filePath(name));
         else {
             emit offlineExported(file, name);
-            if(!openDownload(name))append(tr("Exported to Downloads. Open the file from File Browser."));
+            if(openAfter&&!openDownload(name))append(tr("Exported to Downloads. Open the file from File Browser."));
         }
     }else if(saved==mf::download::Save::Exists)append(tr("A file with that name already exists in Downloads."));
     else append(tr("Could not export to Downloads."));

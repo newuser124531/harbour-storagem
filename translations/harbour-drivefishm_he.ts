@@ -4,16 +4,16 @@
     <context>
         <name>AboutPage</name>
         <message>
-            <source>Diagnostic report copied</source>
-            <translation>דוח האבחון הועתק</translation>
-        </message>
-        <message>
             <source>An unofficial Sailfish OS client for MEGA cloud storage.</source>
             <translation>לקוח לא רשמי ל־Sailfish OS עבור אחסון הענן של MEGA.</translation>
         </message>
         <message>
             <source>MEGA Terms of Service</source>
             <translation>תנאי השירות של MEGA</translation>
+        </message>
+        <message>
+            <source>Diagnostic report copied</source>
+            <translation>דוח האבחון הועתק</translation>
         </message>
     </context>
     <context>
@@ -1973,6 +1973,10 @@
             <translation>לא ניתן להעביר את הכספת הלא מקוונת.</translation>
         </message>
         <message>
+            <source>Profile cleanup interrupted.</source>
+            <translation>ניקוי הפרופיל הופסק.</translation>
+        </message>
+        <message>
             <source>Could not apply transfer speed settings.</source>
             <translation>לא יכולנו ליישם הגדרות מהירות העברה.</translation>
         </message>
@@ -2037,6 +2041,10 @@
             <translation>לא הצלחתי לשמור את קו ההעברות המוגנת.</translation>
         </message>
         <message>
+            <source>Could not prepare this download. Check the file, destination, and available space.</source>
+            <translation>לא הצלחתי להכין את הורדה זו.</translation>
+        </message>
+        <message>
             <source>A file with that name already exists in the destination folder.</source>
             <translation>קבוצה עם השם הזה כבר קיימת בתיקיית היעד.</translation>
         </message>
@@ -2087,6 +2095,10 @@
         <message>
             <source>Preparing large upload…</source>
             <translation>אני מכין את ההפרש הגדול...</translation>
+        </message>
+        <message>
+            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
+            <translation>לא יכולתי להציג את הקובץ הנבחר. בדוק את שמו, גודל, הרשויות והראם הזמין.</translation>
         </message>
         <message>
             <source>Could not clear private upload staging.</source>
@@ -2301,6 +2313,10 @@
             <translation>סירוב</translation>
         </message>
         <message>
+            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
+            <translation>הורדה נדחתה: קבוצה שונה, גבול הגיע או לא מספיק אחסון.</translation>
+        </message>
+        <message>
             <source>The file was saved. The private download progress folder could not be removed.</source>
             <translation>הקובץ נשמר. תיק התקדמות הורדה פרטי לא יכול להסיר.</translation>
         </message>
@@ -2402,6 +2418,10 @@
         <message>
             <source>Moved to Rubbish Bin.</source>
             <translation>עברו לבריכת האשפה.</translation>
+        </message>
+        <message>
+            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
+            <translation>שינוי ענן נדחה: קישור שם, פריט שונה או יעד לא זמין.</translation>
         </message>
         <message>
             <source>Signed out of MEGA.</source>
@@ -2618,6 +2638,14 @@
             <translation>אחסון מקוון מוצפן פותח.</translation>
         </message>
         <message>
+            <source>Device security code was not verified.</source>
+            <translation>קוד האבטחה של המכשיר לא אומת.</translation>
+        </message>
+        <message>
+            <source>Remove saved sign-in</source>
+            <translation>להסיר את ההשגשה הנחסנת</translation>
+        </message>
+        <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
             <translation>הפגישה MEGA הנחסנת אינה תקפה. בחרו להיכנס באמצעות סיסמה.</translation>
         </message>
@@ -2694,6 +2722,14 @@
             <translation>לא יכולתי לקשר אחסון מקוון לחשבון הזה.</translation>
         </message>
         <message>
+            <source>Could not save this sign-in.</source>
+            <translation>לא ניתן לשמור את פרטי ההתחברות האלה.</translation>
+        </message>
+        <message>
+            <source>Finish the shared upload before saving this sign-in.</source>
+            <translation>יש לסיים להעלות את הקבצים ששותפו לפני שמירת ההתחברות.</translation>
+        </message>
+        <message>
             <source>Encrypted offline files belong to a different MEGA account.</source>
             <translation>קבצים מקוונים מוצפאים שייכים לחשבון MEGA אחר.</translation>
         </message>
@@ -2736,6 +2772,10 @@
         <message>
             <source>The local file is missing or no installed viewer could open it.</source>
             <translation>הקובץ המקומי חסר או לא הצופה המוסממת יכול לפתוח אותו.</translation>
+        </message>
+        <message>
+            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
+            <translation>בדוק את פרטי החשבון, קישור דוא"ל MEGA או מפתח התאוששות ותנסה שוב.</translation>
         </message>
         <message>
             <source>Contacting MEGA…</source>
@@ -3094,8 +3134,12 @@
             <translation>לא הצלחתי לאהנות את העותק מקוון.</translation>
         </message>
         <message>
-            <source>Use Export and open to view this file in another app.</source>
-            <translation>השתמש ב- Export ופתח כדי להציג את הקובץ הזה באפליקציה אחרת.</translation>
+            <source>Could not prepare a private preview.</source>
+            <translation>לא יכולתי להכין חזון פרטי.</translation>
+        </message>
+        <message>
+            <source>Preview unavailable</source>
+            <translation>תצוגה מראש לא זמינה</translation>
         </message>
         <message>
             <source>Could not clear private preview staging.</source>
@@ -3104,10 +3148,6 @@
         <message>
             <source>Connect to Wi-Fi to download this preview.</source>
             <translation>תתקשר לWi-Fi כדי להוריד את הצגה הקדמית הזאת.</translation>
-        </message>
-        <message>
-            <source>Could not prepare a private preview.</source>
-            <translation>לא יכולתי להכין חזון פרטי.</translation>
         </message>
         <message>
             <source>Preview cancelled.</source>
@@ -3120,10 +3160,6 @@
         <message>
             <source>Could not remove the private preview staging file.</source>
             <translation>לא יכול להסיר את קבוצת ההצגה הפרטית.</translation>
-        </message>
-        <message>
-            <source>Preview unavailable. Use Open in Sailfish from the file's actions.</source>
-            <translation>תצוגה מקדימה לא זמינה. השתמשו בפתיחה בסילפיש מהפעולות של הקובץ.</translation>
         </message>
         <message>
             <source>Cloud Drive</source>
@@ -3462,6 +3498,10 @@
             <translation>פעילות חשבון אינה זמינה.</translation>
         </message>
         <message>
+            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
+            <translation>הקשר הציבורי או תיק לא יכול להיפתח. בדוק את המפתח, הסיסמה והסגירת הקישור.</translation>
+        </message>
+        <message>
             <source>Albums are unavailable.</source>
             <translation>אלבומים אינם זמינים.</translation>
         </message>
@@ -3476,6 +3516,10 @@
         <message>
             <source>File details are unavailable.</source>
             <translation>פרטי הקובץ אינם זמינים.</translation>
+        </message>
+        <message>
+            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
+            <translation>מגה סירבה את המבצע, בדוק את האפליקציה, הרשויות והיעד.</translation>
         </message>
         <message>
             <source>Invalid MEGA plans reply.</source>
@@ -3870,6 +3914,10 @@
             <translation>תוצאות בקשת קבצים לא ניתן לאשר. בדוק בקשות קבצים על MEGA לפני ניסיון נוסף.</translation>
         </message>
         <message>
+            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
+            <translation>MEGA סירבה את ההצעה. בדוק אם בתיק כבר יש בקשה, שיתוף או קישור ציבורי.</translation>
+        </message>
+        <message>
             <source>This File Request is unavailable. Check its current status on MEGA.</source>
             <translation>בקשה קבצים זו אינה זמינה. בדוק את המצב הנוכחי שלה ב- MEGA.</translation>
         </message>
@@ -3924,58 +3972,6 @@
         <message>
             <source>DriveFish M is locked.</source>
             <translation>מגאפיש נעול.</translation>
-        </message>
-        <message>
-            <source>Profile cleanup interrupted.</source>
-            <translation>ניקוי הפרופיל הופסק.</translation>
-        </message>
-        <message>
-            <source>Could not prepare this download. Check the file, destination, and available space.</source>
-            <translation>לא הצלחתי להכין את הורדה זו.</translation>
-        </message>
-        <message>
-            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
-            <translation>לא יכולתי להציג את הקובץ הנבחר. בדוק את שמו, גודל, הרשויות והראם הזמין.</translation>
-        </message>
-        <message>
-            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
-            <translation>הורדה נדחתה: קבוצה שונה, גבול הגיע או לא מספיק אחסון.</translation>
-        </message>
-        <message>
-            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
-            <translation>שינוי ענן נדחה: קישור שם, פריט שונה או יעד לא זמין.</translation>
-        </message>
-        <message>
-            <source>Device security code was not verified.</source>
-            <translation>קוד האבטחה של המכשיר לא אומת.</translation>
-        </message>
-        <message>
-            <source>Remove saved sign-in</source>
-            <translation>להסיר את ההשגשה הנחסנת</translation>
-        </message>
-        <message>
-            <source>Could not save this sign-in.</source>
-            <translation>לא ניתן לשמור את פרטי ההתחברות האלה.</translation>
-        </message>
-        <message>
-            <source>Finish the shared upload before saving this sign-in.</source>
-            <translation>יש לסיים להעלות את הקבצים ששותפו לפני שמירת ההתחברות.</translation>
-        </message>
-        <message>
-            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
-            <translation>בדוק את פרטי החשבון, קישור דוא"ל MEGA או מפתח התאוששות ותנסה שוב.</translation>
-        </message>
-        <message>
-            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
-            <translation>הקשר הציבורי או תיק לא יכול להיפתח. בדוק את המפתח, הסיסמה והסגירת הקישור.</translation>
-        </message>
-        <message>
-            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
-            <translation>מגה סירבה את המבצע, בדוק את האפליקציה, הרשויות והיעד.</translation>
-        </message>
-        <message>
-            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
-            <translation>MEGA סירבה את ההצעה. בדוק אם בתיק כבר יש בקשה, שיתוף או קישור ציבורי.</translation>
         </message>
     </context>
     <context>
@@ -4143,8 +4139,8 @@
             <translation>הקובץ הזה לא יכול היה להיפתח ב"מגפיש".</translation>
         </message>
         <message>
-            <source>Open in Sailfish</source>
-            <translation>פותחים בסילפיש</translation>
+            <source>Open with…</source>
+            <translation>פתיחה באמצעות…</translation>
         </message>
     </context>
     <context>
@@ -4206,6 +4202,10 @@
         <message>
             <source>Open with…</source>
             <translation>פתיחה באמצעות…</translation>
+        </message>
+        <message>
+            <source>Save a copy</source>
+            <translation>שמור עותק</translation>
         </message>
         <message>
             <source>Export and share</source>
@@ -4414,29 +4414,6 @@
         </message>
     </context>
     <context>
-        <name>OpenWithPage</name>
-        <message>
-            <source>Open with…</source>
-            <translation>פתיחה באמצעות…</translation>
-        </message>
-        <message>
-            <source>Preview in DriveFish M</source>
-            <translation>תצוגה ראשונה ב-DriveFish M</translation>
-        </message>
-        <message>
-            <source>Open in Sailfish</source>
-            <translation>פותחים בסילפיש</translation>
-        </message>
-        <message>
-            <source>Saves a copy in Downloads</source>
-            <translation>מציל עותק במורד</translation>
-        </message>
-        <message>
-            <source>Send a copy</source>
-            <translation>שלח עותק</translation>
-        </message>
-    </context>
-    <context>
         <name>PasteDialog</name>
         <message>
             <source>Copy here</source>
@@ -4604,12 +4581,12 @@
             <translation>המשך</translation>
         </message>
         <message>
-            <source>Delete encrypted offline copies</source>
-            <translation>מחיקת עותקים מוצפנים לשימוש לא מקוון</translation>
-        </message>
-        <message>
             <source>Remove %1 from this phone?</source>
             <translation>להסיר את %1 מהטלפון הזה?</translation>
+        </message>
+        <message>
+            <source>Delete encrypted offline copies</source>
+            <translation>מחיקת עותקים מוצפנים לשימוש לא מקוון</translation>
         </message>
         <message>
             <source>Removing the offline key makes any remaining copies unreadable.</source>
@@ -4836,6 +4813,14 @@
             <translation>בקשה לאחסון מאובטח נדחה.</translation>
         </message>
         <message>
+            <source>This saved profile belongs to a different app identity.</source>
+            <translation>הפרופיל השמור שייך לזהות יישום אחרת.</translation>
+        </message>
+        <message>
+            <source>Sailfish Secrets denied profile removal.</source>
+            <translation>Sailfish Secrets דחה את הבקשה להסרת הפרופיל.</translation>
+        </message>
+        <message>
             <source>Secure storage outcome uncertain (service code %1). Restart the phone before recovery. Revoke uncertain remote sessions in the official client.</source>
             <translation>תוצאה מאחסון בטוחה לא ידועה (קוד שירות %1). תחזרי את הטלפון לפני השיקום. ביטל פגישות מרחוק לא ידועות במבקש הרשמי.</translation>
         </message>
@@ -4908,6 +4893,10 @@
             <translation>תחזור למגפיש כדי לסיים את פתיחת המנעולים.</translation>
         </message>
         <message>
+            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
+            <translation>ההתחברות הוסרה. יש להפעיל שוב את הניקוי כדי להסיר את העותקים הלא מקוונים.</translation>
+        </message>
+        <message>
             <source>Saved sign-in removed from this device.</source>
             <translation>חישוב כניסה שנמחק מהמצב הזה.</translation>
         </message>
@@ -4918,18 +4907,6 @@
         <message>
             <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
             <translation>פתיחת המנעול נפרעה, תנסה שוב עם מגאפיש פתוח והמסך פותח.</translation>
-        </message>
-        <message>
-            <source>This saved profile belongs to a different app identity.</source>
-            <translation>הפרופיל השמור שייך לזהות יישום אחרת.</translation>
-        </message>
-        <message>
-            <source>Sailfish Secrets denied profile removal.</source>
-            <translation>Sailfish Secrets דחה את הבקשה להסרת הפרופיל.</translation>
-        </message>
-        <message>
-            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
-            <translation>ההתחברות הוסרה. יש להפעיל שוב את הניקוי כדי להסיר את העותקים הלא מקוונים.</translation>
         </message>
     </context>
     <context>

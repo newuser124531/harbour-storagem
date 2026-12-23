@@ -587,7 +587,7 @@ bool loadPreview(const QString& source, const QString& destination, int maximumS
 
 bool previewImage(const QString& suffix)
 {
-    if (suffix=="jpg" || suffix=="jpeg" || suffix=="png" || suffix=="webp") return true;
+    if (suffix=="jpg" || suffix=="jpeg" || suffix=="png" || suffix=="webp" || suffix=="bmp") return true;
     if(canPreviewRaw(suffix))return true;
     if (suffix=="heic" || suffix=="heif" || suffix=="hif") {
         const auto formats = QImageReader::supportedImageFormats();
@@ -608,10 +608,22 @@ bool previewText(const QString& suffix)
     return text.contains(suffix);
 }
 
+QString sailfishDocumentPage(const QString& suffix)
+{
+    static const QStringList word = {"doc","docx","odt","rtf"};
+    static const QStringList sheets = {"xls","xlsx","ods","csv"};
+    static const QStringList slides = {"ppt","pptx","odp"};
+    if (suffix == "pdf") return QStringLiteral("PDFDocumentPage.qml");
+    if (word.contains(suffix)) return QStringLiteral("TextDocumentPage.qml");
+    if (sheets.contains(suffix)) return QStringLiteral("SpreadsheetPage.qml");
+    if (slides.contains(suffix)) return QStringLiteral("PresentationPage.qml");
+    return {};
+}
+
 QString nativePreviewKind(const QString& suffix)
 {
     if (suffix=="pdf") return QStringLiteral("pdf");
-    if (mf::supportsOfficePreview(suffix)) return QStringLiteral("office");
+    if (!sailfishDocumentPage(suffix).isEmpty()) return QStringLiteral("office");
     if (suffix=="mp4" || suffix=="m4v" || suffix=="webm" || suffix=="mkv" || suffix=="mov" ||
         suffix=="hevc" || suffix=="h265")
         return QStringLiteral("video");
@@ -637,14 +649,13 @@ QString systemPreviewDirectory(const QString& suffix)
         return QStandardPaths::writableLocation(QStandardPaths::PicturesLocation);
     if (videos.contains(suffix))
         return QStandardPaths::writableLocation(QStandardPaths::MoviesLocation);
-    return {};
+    return QStandardPaths::writableLocation(QStandardPaths::DownloadLocation);
 }
 
-bool canPreviewLocalFile(const QString& name, quint64 bytes, bool preferSailfish)
+bool canPreviewLocalFile(const QString& name, quint64 bytes)
 {
     if (!bytes || bytes > mf::download::maxBytes) return false;
     const auto suffix = QFileInfo(name).suffix().toLower();
-    if (preferSailfish && !systemPreviewDirectory(suffix).isEmpty()) return true;
     const auto kind = nativePreviewKind(suffix);
     if (kind == "office") return bytes <= mf::maxOfficePreviewBytes;
     return previewImage(suffix) || !kind.isEmpty() ||
@@ -876,7 +887,8 @@ void LiveAccount::clearStaleSystemPreviews() const
 {
     // Hidden directories keep temporary viewer files out of the media index.
     const QStandardPaths::StandardLocation places[] = {
-        QStandardPaths::DocumentsLocation, QStandardPaths::PicturesLocation, QStandardPaths::MoviesLocation
+        QStandardPaths::DocumentsLocation, QStandardPaths::PicturesLocation, QStandardPaths::MoviesLocation,
+        QStandardPaths::DownloadLocation
     };
     static const QRegularExpression stageName(QStringLiteral("^\\.drivefish-preview-[A-Za-z0-9]{6}$"));
     for (const auto place : places) {
@@ -908,7 +920,9 @@ void LiveAccount::clearStaleSystemPreviews() const
 bool LiveAccount::openSystemPreview(const QString& source, const QString& name, quint64 bytes)
 {
     if (!foreground() || screenOff_ || touchLocked_ || !safeName(name)) return false;
-    const auto directory = systemPreviewDirectory(QFileInfo(name).suffix().toLower());
+    auto directory = systemPreviewDirectory(QFileInfo(name).suffix().toLower());
+    if (!approvedDeviceDirectory(directory))
+        directory = QStandardPaths::writableLocation(QStandardPaths::DownloadLocation);
     if (!approvedDeviceDirectory(directory)) return false;
     std::unique_ptr<QTemporaryDir> stage(new QTemporaryDir(
         QDir(directory).filePath(viewerStagePrefix + QStringLiteral("XXXXXX"))));
@@ -943,6 +957,26 @@ void LiveAccount::releasePreview(int ticket)
     if (ticket && ticket == previewTicket_) clearFilePreview();
 }
 
+void LiveAccount::releasePreviewWhenDestroyed(QObject* viewer, int ticket)
+{
+    if (viewer && ticket && ticket == previewTicket_)
+        connect(viewer, &QObject::destroyed, this, [this, ticket] { releasePreview(ticket); });
+}
+
+QVariantMap LiveAccount::sailfishDocumentViewer(const QUrl& source) const
+{
+    if (!previewRam_ || !source.isLocalFile() || source != nativePreviewSource_ ||
+        screenOff_ || touchLocked_ || !foreground()) return {};
+    const QString file = source.toLocalFile();
+    const auto page = sailfishDocumentPage(QFileInfo(file).suffix().toLower());
+    if (page.isEmpty()) return {};
+    const QDir imports(QLibraryInfo::location(QLibraryInfo::Qml2ImportsPath));
+    const auto path = imports.filePath(QStringLiteral("Sailfish/Office/") + page);
+    if (!QFileInfo(path).isReadable()) return {};
+    return {{QStringLiteral("page"), QUrl::fromLocalFile(path)},
+        {QStringLiteral("mimeType"), QMimeDatabase().mimeTypeForFile(file, QMimeDatabase::MatchExtension).name()}};
+}
+
 int LiveAccount::nextPreviewTicket()
 {
     if (previewCounter_ == std::numeric_limits<int>::max()) previewCounter_ = 0;
@@ -953,24 +987,45 @@ QVariantMap LiveAccount::readOfficePreview(const QUrl& source) const
 {
     if (!previewRam_ || !source.isLocalFile() || source != nativePreviewSource_ ||
         screenOff_ || touchLocked_ || !foreground()) return {};
-    const auto preview = mf::readOfficePreview(source.toLocalFile());
+    const auto path = source.toLocalFile();
+    const QFileInfo file(path);
+    if (file.suffix() == "csv") {
+        QUrl image;
+        QString text;
+        if (readFilePreview(path, file.fileName(), quint64(file.size()), QDir(previewRam_->path()), image, text))
+            return {{QStringLiteral("text"), text}};
+        return {};
+    }
+    const auto preview = mf::readOfficePreview(path);
     if (preview.text.isEmpty()) return {};
     return {{QStringLiteral("text"), preview.text}, {QStringLiteral("table"), preview.table},
         {QStringLiteral("truncated"), preview.truncated}};
 }
 
-bool LiveAccount::previewOffline(const QString& id, const QString& file, bool preferSailfish)
+bool LiveAccount::previewOffline(const QString& id, const QString& file)
+{
+    return openOfflinePreview(id, file, false);
+}
+
+void LiveAccount::openWithOffline(const QString& id, const QString& file)
+{
+    openOfflinePreview(id, file, true);
+}
+
+bool LiveAccount::openOfflinePreview(const QString& id, const QString& file, bool openWith)
 {
     if (!offlineReady() || syncing() || !foreground() || screenOff_ || touchLocked_) return false;
     const auto copy=offline_.copy(id);
-    quint64 expectedBytes = 0;
-    for(const auto& item:copy.files){
-        if (QString::fromLatin1(item.object) != file) continue;
-        if (!canPreviewLocalFile(item.path.last(), item.bytes, preferSailfish)) break;
-        expectedBytes = item.bytes;
-        break;
+    const auto entry = std::find_if(copy.files.begin(), copy.files.end(), [&](const OfflineVault::File& item) {
+        return QString::fromLatin1(item.object) == file;
+    });
+    if (entry == copy.files.end()) return false;
+    const auto expectedBytes = entry->bytes;
+    if (openWith && expectedBytes > mf::download::maxBytes) {
+        exportOfflineFile(id, file, false, true);
+        return true;
     }
-    if (!expectedBytes) return false;
+    if (!openWith && !canPreviewLocalFile(entry->path.last(), expectedBytes)) return false;
     auto ram = privateRamDirectory();
     if (!ram) {
         append(tr("Private RAM storage is unavailable."));
@@ -989,14 +1044,18 @@ bool LiveAccount::previewOffline(const QString& id, const QString& file, bool pr
         return false;
     }
 
-    if (preferSailfish && openSystemPreview(source, name, bytes)) return true;
+    if (openWith) {
+        const bool opened = openSystemPreview(source, name, bytes);
+        if (!opened) append(tr("Could not prepare a private preview."));
+        return opened;
+    }
     QString text;
     QUrl url;
     const auto suffix=QFileInfo(name).suffix().toLower();
     const auto kind=nativePreviewKind(suffix);
     const auto document=kind.isEmpty()?QUrl():stageNativePreview(source,suffix,bytes,directory);
     if (document.isEmpty() && !readFilePreview(source, name, bytes, directory, url, text)) {
-        append(tr("Use Export and open to view this file in another app."));
+        append(tr("Preview unavailable"));
         return false;
     }
     if (document.isEmpty() && !QFile::remove(source)) {
@@ -1012,12 +1071,12 @@ bool LiveAccount::previewOffline(const QString& id, const QString& file, bool pr
     return true;
 }
 
-bool LiveAccount::canPreview(const QVariantMap& entry, bool preferSailfish) const
+bool LiveAccount::canPreview(const QVariantMap& entry) const
 {
     if (!entry.value(QStringLiteral("canDownload")).toBool()) return false;
     const auto bytes = entry.value(QStringLiteral("bytes")).toULongLong();
     if (bytes > mf::download::maxBytes) return canStream(entry);
-    return canPreviewLocalFile(entry.value(QStringLiteral("name")).toString(), bytes, preferSailfish);
+    return canPreviewLocalFile(entry.value(QStringLiteral("name")).toString(), bytes);
 }
 
 bool LiveAccount::canAddToAlbum(const QVariantMap& entry) const
@@ -1034,9 +1093,14 @@ bool LiveAccount::canPreviewImage(const QVariantMap& entry) const
         (entry.value("canDownload").toBool() || entry.value("previewable").toBool());
 }
 
-void LiveAccount::previewCloud(const QString& id, bool preferSailfish)
+void LiveAccount::previewCloud(const QString& id)
 {
-    previewCloudFor(id, 0, preferSailfish);
+    previewCloudFor(id, 0, false);
+}
+
+void LiveAccount::openWithCloud(const QString& id)
+{
+    previewCloudFor(id, 0, true);
 }
 
 void LiveAccount::previewNextPhoto(const QString& id, int ticket)
@@ -1044,26 +1108,29 @@ void LiveAccount::previewNextPhoto(const QString& id, int ticket)
     if (ticket && ticket == previewTicket_) previewCloudFor(id, ticket, false);
 }
 
-void LiveAccount::previewCloudFor(const QString& id, int owner, bool preferSailfish)
+void LiveAccount::previewCloudFor(const QString& id, int owner, bool openWith)
 {
     if (!active() || busy() || viewMode_ == QStringLiteral("RUBBISH")) return;
     if(prefs_.wifiTransfers()&&!wifiAvailable()){append(tr("Connect to Wi-Fi to download this preview."));return;}
     for (const auto& value : browserEntries_) {
         const auto entry = value.toMap();
-        if (entry.value(QStringLiteral("id")).toString() != id || !canPreview(entry, preferSailfish)) continue;
+        if (entry.value(QStringLiteral("id")).toString() != id ||
+            (openWith ? !entry.value("canDownload").toBool() : !canPreview(entry))) continue;
         const auto bytes=entry.value(QStringLiteral("bytes")).toULongLong();
         const auto free=cache_ ? QStorageInfo(cache_->path()).bytesAvailable() : 0;
         if (bytes > mf::download::maxBytes || free < qint64(bytes + 8*1024*1024)) {
-            if (canStream(entry)) streamCloud(id);
+            if (openWith && bytes > mf::download::maxBytes) openFile(id);
+            else if (!openWith && canStream(entry)) streamCloud(id);
             else append(tr("Not enough private preview space."));
             return;
         }
         previewNode_=id;
         previewOwner_=owner;
-        preferSailfishPreview_ = preferSailfish;
+        openWithAfterDownload_ = openWith;
         previewAfterDownload_ = true;
         if (!downloadItem(entry, false)) {
             previewAfterDownload_ = false;
+            openWithAfterDownload_ = false;
             previewNode_.clear();
             append(tr("Could not prepare a private preview."));
         }
@@ -1076,9 +1143,9 @@ void LiveAccount::finishCloudPreview(bool complete, bool cancelled)
     previewAfterDownload_ = false;
     const auto id=previewNode_;
     const int owner = previewOwner_;
-    const bool preferSailfish = preferSailfishPreview_;
+    const bool openWith = openWithAfterDownload_;
     previewOwner_ = 0;
-    preferSailfishPreview_ = true;
+    openWithAfterDownload_ = false;
     previewNode_.clear();
     const QString name = downloadName_;
     const quint64 bytes = downloadBytes_;
@@ -1095,8 +1162,10 @@ void LiveAccount::finishCloudPreview(bool complete, bool cancelled)
         else emit changed();
         return;
     }
-    if (preferSailfish && openSystemPreview(source, name, bytes)) {
+    if (openWith) {
+        const bool opened = openSystemPreview(source, name, bytes);
         if (!QFile::remove(source)) stop(tr("Could not remove the private preview staging file."));
+        else if (!opened) append(tr("Could not prepare a private preview."));
         else { status_.clear(); emit changed(); }
         return;
     }
@@ -1112,7 +1181,7 @@ void LiveAccount::finishCloudPreview(bool complete, bool cancelled)
         return;
     }
     if (!ready) {
-        append(tr("Preview unavailable. Use Open in Sailfish from the file's actions."));
+        append(tr("Preview unavailable"));
         return;
     }
     clearFilePreview();

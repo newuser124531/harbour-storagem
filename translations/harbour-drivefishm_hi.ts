@@ -4,16 +4,16 @@
     <context>
         <name>AboutPage</name>
         <message>
-            <source>Diagnostic report copied</source>
-            <translation>निदान रिपोर्ट कॉपी की गई</translation>
-        </message>
-        <message>
             <source>An unofficial Sailfish OS client for MEGA cloud storage.</source>
             <translation>MEGA क्लाउड स्टोरेज के लिए एक अनौपचारिक Sailfish OS क्लाइंट।</translation>
         </message>
         <message>
             <source>MEGA Terms of Service</source>
             <translation>MEGA की सेवा की शर्तें</translation>
+        </message>
+        <message>
+            <source>Diagnostic report copied</source>
+            <translation>निदान रिपोर्ट कॉपी की गई</translation>
         </message>
     </context>
     <context>
@@ -1973,6 +1973,10 @@
             <translation>ऑफ़लाइन वॉल्ट को स्थानांतरित नहीं किया जा सका।</translation>
         </message>
         <message>
+            <source>Profile cleanup interrupted.</source>
+            <translation>प्रोफ़ाइल की सफ़ाई बीच में रुक गई।</translation>
+        </message>
+        <message>
             <source>Could not apply transfer speed settings.</source>
             <translation>स्थानांतरण गति सेटिंग्स लागू नहीं किया जा सका।</translation>
         </message>
@@ -2037,6 +2041,10 @@
             <translation>संरक्षित स्थानांतरण कतार को सहेज नहीं सका।</translation>
         </message>
         <message>
+            <source>Could not prepare this download. Check the file, destination, and available space.</source>
+            <translation>डाउनलोड तैयार नहीं किया जा सका. फ़ाइल, गंतव्य और उपलब्ध स्थान की जाँच करें।</translation>
+        </message>
+        <message>
             <source>A file with that name already exists in the destination folder.</source>
             <translation>उस नाम की फ़ाइल पहले से ही गंतव्य फ़ोल्डर में मौजूद है।</translation>
         </message>
@@ -2087,6 +2095,10 @@
         <message>
             <source>Preparing large upload…</source>
             <translation>बड़े अपलोड की तैयारी...</translation>
+        </message>
+        <message>
+            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
+            <translation>चयनित फ़ाइल को सेट नहीं कर सका. इसके नाम, आकार, अनुमति और उपलब्ध रैम की जांच करें।</translation>
         </message>
         <message>
             <source>Could not clear private upload staging.</source>
@@ -2301,6 +2313,10 @@
             <translation>अस्वीकार</translation>
         </message>
         <message>
+            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
+            <translation>डाउनलोड से इनकार किया गयाः फ़ाइल बदल गई, सीमा पूरी हो गई या पर्याप्त भंडारण नहीं है।</translation>
+        </message>
+        <message>
             <source>The file was saved. The private download progress folder could not be removed.</source>
             <translation>फ़ाइल सहेजी गई थी. निजी डाउनलोड प्रगति फ़ोल्डर को हटाया नहीं जा सका।</translation>
         </message>
@@ -2402,6 +2418,10 @@
         <message>
             <source>Moved to Rubbish Bin.</source>
             <translation>कूड़ेदान में स्थानांतरित.</translation>
+        </message>
+        <message>
+            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
+            <translation>क्लाउड परिवर्तन अस्वीकारः नाम टकराव, बदल गया आइटम या अनुपलब्ध गंतव्य।</translation>
         </message>
         <message>
             <source>Signed out of MEGA.</source>
@@ -2618,6 +2638,14 @@
             <translation>एन्क्रिप्टेड ऑफ़लाइन भंडारण अनलॉक किया गया।</translation>
         </message>
         <message>
+            <source>Device security code was not verified.</source>
+            <translation>डिवाइस का सुरक्षा कोड सत्यापित नहीं हुआ।</translation>
+        </message>
+        <message>
+            <source>Remove saved sign-in</source>
+            <translation>सहेजे गए साइन-इन को हटाएँ</translation>
+        </message>
+        <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
             <translation>सहेजे गए मेगा सत्र अमान्य है. पासवर्ड के साथ साइन इन करें चुनें।</translation>
         </message>
@@ -2694,6 +2722,14 @@
             <translation>इस खाते से ऑफ़लाइन भंडारण को बान्ध नहीं सका।</translation>
         </message>
         <message>
+            <source>Could not save this sign-in.</source>
+            <translation>यह साइन-इन सहेजा नहीं जा सका।</translation>
+        </message>
+        <message>
+            <source>Finish the shared upload before saving this sign-in.</source>
+            <translation>साइन-इन सहेजने से पहले साझा फ़ाइलों का अपलोड पूरा करें।</translation>
+        </message>
+        <message>
             <source>Encrypted offline files belong to a different MEGA account.</source>
             <translation>एन्क्रिप्टेड ऑफलाइन फाइलें एक अलग मेगा खाते से संबंधित हैं।</translation>
         </message>
@@ -2736,6 +2772,10 @@
         <message>
             <source>The local file is missing or no installed viewer could open it.</source>
             <translation>स्थानीय फ़ाइल गायब है या कोई स्थापित दर्शक इसे खोलने में सक्षम नहीं था।</translation>
+        </message>
+        <message>
+            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
+            <translation>खाता विवरण, मेगा ईमेल लिंक या पुनर्प्राप्ति कुंजी की जाँच करें और फिर से प्रयास करें।</translation>
         </message>
         <message>
             <source>Contacting MEGA…</source>
@@ -3094,8 +3134,12 @@
             <translation>ऑफ़लाइन प्रतिलिपि को प्रमाणित नहीं किया जा सका।</translation>
         </message>
         <message>
-            <source>Use Export and open to view this file in another app.</source>
-            <translation>निर्यात का उपयोग करें और इसे खोलें ताकि यह फ़ाइल किसी अन्य ऐप में देखी जा सके।</translation>
+            <source>Could not prepare a private preview.</source>
+            <translation>निजी पूर्वावलोकन तैयार नहीं कर सका।</translation>
+        </message>
+        <message>
+            <source>Preview unavailable</source>
+            <translation>पूर्वावलोकन अनुपलब्ध</translation>
         </message>
         <message>
             <source>Could not clear private preview staging.</source>
@@ -3104,10 +3148,6 @@
         <message>
             <source>Connect to Wi-Fi to download this preview.</source>
             <translation>इस पूर्वावलोकन को डाउनलोड करने के लिए वाई-फाई से कनेक्ट करें।</translation>
-        </message>
-        <message>
-            <source>Could not prepare a private preview.</source>
-            <translation>निजी पूर्वावलोकन तैयार नहीं कर सका।</translation>
         </message>
         <message>
             <source>Preview cancelled.</source>
@@ -3120,10 +3160,6 @@
         <message>
             <source>Could not remove the private preview staging file.</source>
             <translation>निजी पूर्वावलोकन चरण फ़ाइल को नहीं हटा सका।</translation>
-        </message>
-        <message>
-            <source>Preview unavailable. Use Open in Sailfish from the file's actions.</source>
-            <translation>पूर्वावलोकन अनुपलब्ध है। फ़ाइल के कार्यों से साइलफ़िश में खोलें का उपयोग करें.</translation>
         </message>
         <message>
             <source>Cloud Drive</source>
@@ -3462,6 +3498,10 @@
             <translation>खाता गतिविधि अनुपलब्ध है।</translation>
         </message>
         <message>
+            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
+            <translation>सार्वजनिक लिंक या फ़ोल्डर नहीं खोला जा सका। कुंजी, पासवर्ड और लिंक की समाप्ति की जाँच करें।</translation>
+        </message>
+        <message>
             <source>Albums are unavailable.</source>
             <translation>एल्बम उपलब्ध नहीं हैं।</translation>
         </message>
@@ -3476,6 +3516,10 @@
         <message>
             <source>File details are unavailable.</source>
             <translation>फ़ाइल विवरण उपलब्ध नहीं हैं।</translation>
+        </message>
+        <message>
+            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
+            <translation>मेगा ने ऑपरेशन से इनकार कर दिया है। आइटम, अनुमति और गंतव्य की जांच करें.</translation>
         </message>
         <message>
             <source>Invalid MEGA plans reply.</source>
@@ -3870,6 +3914,10 @@
             <translation>फ़ाइल अनुरोध परिणाम की पुष्टि नहीं की जा सकी। पुनः प्रयास करने से पहले मेगा पर फ़ाइल अनुरोधों की जांच करें.</translation>
         </message>
         <message>
+            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
+            <translation>मेगा ने अनुरोध को अस्वीकार कर दिया है. जांचें कि क्या फ़ोल्डर में पहले से ही एक अनुरोध, साझा या सार्वजनिक लिंक है।</translation>
+        </message>
+        <message>
             <source>This File Request is unavailable. Check its current status on MEGA.</source>
             <translation>यह फ़ाइल अनुरोध अनुपलब्ध है. मेगा पर इसकी वर्तमान स्थिति की जांच करें।</translation>
         </message>
@@ -3924,58 +3972,6 @@
         <message>
             <source>DriveFish M is locked.</source>
             <translation>मेगाफिश बंद है।</translation>
-        </message>
-        <message>
-            <source>Profile cleanup interrupted.</source>
-            <translation>प्रोफ़ाइल की सफ़ाई बीच में रुक गई।</translation>
-        </message>
-        <message>
-            <source>Could not prepare this download. Check the file, destination, and available space.</source>
-            <translation>डाउनलोड तैयार नहीं किया जा सका. फ़ाइल, गंतव्य और उपलब्ध स्थान की जाँच करें।</translation>
-        </message>
-        <message>
-            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
-            <translation>चयनित फ़ाइल को सेट नहीं कर सका. इसके नाम, आकार, अनुमति और उपलब्ध रैम की जांच करें।</translation>
-        </message>
-        <message>
-            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
-            <translation>डाउनलोड से इनकार किया गयाः फ़ाइल बदल गई, सीमा पूरी हो गई या पर्याप्त भंडारण नहीं है।</translation>
-        </message>
-        <message>
-            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
-            <translation>क्लाउड परिवर्तन अस्वीकारः नाम टकराव, बदल गया आइटम या अनुपलब्ध गंतव्य।</translation>
-        </message>
-        <message>
-            <source>Device security code was not verified.</source>
-            <translation>डिवाइस का सुरक्षा कोड सत्यापित नहीं हुआ।</translation>
-        </message>
-        <message>
-            <source>Remove saved sign-in</source>
-            <translation>सहेजे गए साइन-इन को हटाएँ</translation>
-        </message>
-        <message>
-            <source>Could not save this sign-in.</source>
-            <translation>यह साइन-इन सहेजा नहीं जा सका।</translation>
-        </message>
-        <message>
-            <source>Finish the shared upload before saving this sign-in.</source>
-            <translation>साइन-इन सहेजने से पहले साझा फ़ाइलों का अपलोड पूरा करें।</translation>
-        </message>
-        <message>
-            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
-            <translation>खाता विवरण, मेगा ईमेल लिंक या पुनर्प्राप्ति कुंजी की जाँच करें और फिर से प्रयास करें।</translation>
-        </message>
-        <message>
-            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
-            <translation>सार्वजनिक लिंक या फ़ोल्डर नहीं खोला जा सका। कुंजी, पासवर्ड और लिंक की समाप्ति की जाँच करें।</translation>
-        </message>
-        <message>
-            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
-            <translation>मेगा ने ऑपरेशन से इनकार कर दिया है। आइटम, अनुमति और गंतव्य की जांच करें.</translation>
-        </message>
-        <message>
-            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
-            <translation>मेगा ने अनुरोध को अस्वीकार कर दिया है. जांचें कि क्या फ़ोल्डर में पहले से ही एक अनुरोध, साझा या सार्वजनिक लिंक है।</translation>
         </message>
     </context>
     <context>
@@ -4143,8 +4139,8 @@
             <translation>यह फ़ाइल मेगाफिश में नहीं खोला जा सका।</translation>
         </message>
         <message>
-            <source>Open in Sailfish</source>
-            <translation>साइलफ़िश में खुला</translation>
+            <source>Open with…</source>
+            <translation>इससे खोलें…</translation>
         </message>
     </context>
     <context>
@@ -4206,6 +4202,10 @@
         <message>
             <source>Open with…</source>
             <translation>इससे खोलें…</translation>
+        </message>
+        <message>
+            <source>Save a copy</source>
+            <translation>एक प्रति सहेजें</translation>
         </message>
         <message>
             <source>Export and share</source>
@@ -4414,29 +4414,6 @@
         </message>
     </context>
     <context>
-        <name>OpenWithPage</name>
-        <message>
-            <source>Open with…</source>
-            <translation>इससे खोलें…</translation>
-        </message>
-        <message>
-            <source>Preview in DriveFish M</source>
-            <translation>मेगाफिश में पूर्वावलोकन</translation>
-        </message>
-        <message>
-            <source>Open in Sailfish</source>
-            <translation>साइलफ़िश में खुला</translation>
-        </message>
-        <message>
-            <source>Saves a copy in Downloads</source>
-            <translation>डाउनलोड में एक प्रति सहेजता है</translation>
-        </message>
-        <message>
-            <source>Send a copy</source>
-            <translation>एक प्रति भेजें</translation>
-        </message>
-    </context>
-    <context>
         <name>PasteDialog</name>
         <message>
             <source>Copy here</source>
@@ -4604,12 +4581,12 @@
             <translation>आगे बढ़ें</translation>
         </message>
         <message>
-            <source>Delete encrypted offline copies</source>
-            <translation>एन्क्रिप्ट की गई ऑफ़लाइन प्रतियाँ मिटाएँ</translation>
-        </message>
-        <message>
             <source>Remove %1 from this phone?</source>
             <translation>इस फ़ोन से %1 हटाएँ?</translation>
+        </message>
+        <message>
+            <source>Delete encrypted offline copies</source>
+            <translation>एन्क्रिप्ट की गई ऑफ़लाइन प्रतियाँ मिटाएँ</translation>
         </message>
         <message>
             <source>Removing the offline key makes any remaining copies unreadable.</source>
@@ -4836,6 +4813,14 @@
             <translation>सुरक्षित भंडारण अनुरोध अस्वीकार कर दिया गया।</translation>
         </message>
         <message>
+            <source>This saved profile belongs to a different app identity.</source>
+            <translation>सहेजी गई प्रोफ़ाइल किसी दूसरे ऐप की पहचान से जुड़ी है।</translation>
+        </message>
+        <message>
+            <source>Sailfish Secrets denied profile removal.</source>
+            <translation>Sailfish Secrets ने प्रोफ़ाइल हटाने की अनुमति नहीं दी।</translation>
+        </message>
+        <message>
             <source>Secure storage outcome uncertain (service code %1). Restart the phone before recovery. Revoke uncertain remote sessions in the official client.</source>
             <translation>सुरक्षित भंडारण परिणाम अनिश्चित (सेवा कोड %1) रिकवरी से पहले फोन को पुनरारंभ करें. आधिकारिक क्लाइंट में अनिश्चित दूरस्थ सत्र रद्द करें।</translation>
         </message>
@@ -4908,6 +4893,10 @@
             <translation>मेगाफिश में लौटें अनलॉक खत्म करने के लिए।</translation>
         </message>
         <message>
+            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
+            <translation>साइन-इन हटा दिया गया। ऑफ़लाइन प्रतियाँ मिटाने के लिए फिर से सफ़ाई चलाएँ।</translation>
+        </message>
+        <message>
             <source>Saved sign-in removed from this device.</source>
             <translation>इस डिवाइस से सहेजे गए लॉगिन हटा दिए गए हैं।</translation>
         </message>
@@ -4918,18 +4907,6 @@
         <message>
             <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
             <translation>अनलॉक में बाधा आई है. मेगाफिश खोलने और स्क्रीन अनलॉक के साथ फिर से प्रयास करें।</translation>
-        </message>
-        <message>
-            <source>This saved profile belongs to a different app identity.</source>
-            <translation>सहेजी गई प्रोफ़ाइल किसी दूसरे ऐप की पहचान से जुड़ी है।</translation>
-        </message>
-        <message>
-            <source>Sailfish Secrets denied profile removal.</source>
-            <translation>Sailfish Secrets ने प्रोफ़ाइल हटाने की अनुमति नहीं दी।</translation>
-        </message>
-        <message>
-            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
-            <translation>साइन-इन हटा दिया गया। ऑफ़लाइन प्रतियाँ मिटाने के लिए फिर से सफ़ाई चलाएँ।</translation>
         </message>
     </context>
     <context>

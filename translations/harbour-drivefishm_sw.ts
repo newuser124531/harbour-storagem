@@ -4,16 +4,16 @@
     <context>
         <name>AboutPage</name>
         <message>
-            <source>Diagnostic report copied</source>
-            <translation>Ripoti ya uchunguzi imenakiliwa</translation>
-        </message>
-        <message>
             <source>An unofficial Sailfish OS client for MEGA cloud storage.</source>
             <translation>Programu isiyo rasmi ya Sailfish OS kwa hifadhi ya wingu ya MEGA.</translation>
         </message>
         <message>
             <source>MEGA Terms of Service</source>
             <translation>Masharti ya Huduma ya MEGA</translation>
+        </message>
+        <message>
+            <source>Diagnostic report copied</source>
+            <translation>Ripoti ya uchunguzi imenakiliwa</translation>
         </message>
     </context>
     <context>
@@ -1973,6 +1973,10 @@
             <translation>Imeshindwa kuhamisha hifadhi salama ya nje ya mtandao.</translation>
         </message>
         <message>
+            <source>Profile cleanup interrupted.</source>
+            <translation>Usafishaji wa wasifu ulikatizwa.</translation>
+        </message>
+        <message>
             <source>Could not apply transfer speed settings.</source>
             <translation>Haikuweza kutumia mipangilio ya kasi ya uhamisho.</translation>
         </message>
@@ -2037,6 +2041,10 @@
             <translation>Haikuweza kuhifadhi mstari wa uhamisho uliohifadhiwa.</translation>
         </message>
         <message>
+            <source>Could not prepare this download. Check the file, destination, and available space.</source>
+            <translation>Haikuweza kuandaa kupakua hii. Angalia faili, marudio na nafasi inapatikana.</translation>
+        </message>
+        <message>
             <source>A file with that name already exists in the destination folder.</source>
             <translation>Faili yenye jina hilo tayari ipo katika folda ya marudio.</translation>
         </message>
@@ -2087,6 +2095,10 @@
         <message>
             <source>Preparing large upload…</source>
             <translation>Kuandaa upakiaji mkubwa...</translation>
+        </message>
+        <message>
+            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
+            <translation>Haikuweza kuanzisha faili iliyochaguliwa. Angalia jina lake, ukubwa, ruhusa na RAM inapatikana.</translation>
         </message>
         <message>
             <source>Could not clear private upload staging.</source>
@@ -2301,6 +2313,10 @@
             <translation>Kukataa</translation>
         </message>
         <message>
+            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
+            <translation>Upakuaji ukataliwa: faili imebadilishwa, kikomo kimefikika au kuhifadhi ni kidogo.</translation>
+        </message>
+        <message>
             <source>The file was saved. The private download progress folder could not be removed.</source>
             <translation>Faili ilihifadhiwa. folda ya maendeleo ya kupakua binafsi haikuweza kuondolewa.</translation>
         </message>
@@ -2402,6 +2418,10 @@
         <message>
             <source>Moved to Rubbish Bin.</source>
             <translation>Alihamia kwenye Trash Bin.</translation>
+        </message>
+        <message>
+            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
+            <translation>Mabadiliko ya wingu kukataa: jina mgongano, kipengele iliyopita au marudio haipatikani.</translation>
         </message>
         <message>
             <source>Signed out of MEGA.</source>
@@ -2618,6 +2638,14 @@
             <translation>Hifadhi ya nje ya mtandao imefunguliwa.</translation>
         </message>
         <message>
+            <source>Device security code was not verified.</source>
+            <translation>Msimbo wa usalama wa kifaa haukuthibitishwa.</translation>
+        </message>
+        <message>
+            <source>Remove saved sign-in</source>
+            <translation>Ondoa kuingia kuhifadhiwa</translation>
+        </message>
+        <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
             <translation>Mkutano wa MEGA uliohifadhiwa ni batili. Chagua Ingia na nenosiri.</translation>
         </message>
@@ -2694,6 +2722,14 @@
             <translation>Haikuweza kuunganisha uhifadhi nje ya mtandao na akaunti hii.</translation>
         </message>
         <message>
+            <source>Could not save this sign-in.</source>
+            <translation>Haikuwezekana kuhifadhi data hii ya kuingia.</translation>
+        </message>
+        <message>
+            <source>Finish the shared upload before saving this sign-in.</source>
+            <translation>Maliza kupakia faili zilizoshirikiwa kabla ya kuhifadhi data ya kuingia.</translation>
+        </message>
+        <message>
             <source>Encrypted offline files belong to a different MEGA account.</source>
             <translation>Faili zilizofichwa nje ya mtandao zinatokana na akaunti tofauti ya MEGA.</translation>
         </message>
@@ -2736,6 +2772,10 @@
         <message>
             <source>The local file is missing or no installed viewer could open it.</source>
             <translation>Faili ya ndani ni kukosa au hakuna mtazamaji imewekwa inaweza kufungua.</translation>
+        </message>
+        <message>
+            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
+            <translation>Angalia maelezo ya akaunti, MEGA email link au kufufua muhimu na kujaribu tena.</translation>
         </message>
         <message>
             <source>Contacting MEGA…</source>
@@ -3094,8 +3134,12 @@
             <translation>Haikuweza kuthibitisha nakala ya nje ya mtandao.</translation>
         </message>
         <message>
-            <source>Use Export and open to view this file in another app.</source>
-            <translation>Tumia Export na ufungue ili uone faili hii katika programu nyingine.</translation>
+            <source>Could not prepare a private preview.</source>
+            <translation>Sikuweza kutayarisha onyesho la kibinafsi.</translation>
+        </message>
+        <message>
+            <source>Preview unavailable</source>
+            <translation>Kuangalia mbele haipatikani</translation>
         </message>
         <message>
             <source>Could not clear private preview staging.</source>
@@ -3104,10 +3148,6 @@
         <message>
             <source>Connect to Wi-Fi to download this preview.</source>
             <translation>Kuunganisha kwa Wi-Fi kupakua onyesho hili.</translation>
-        </message>
-        <message>
-            <source>Could not prepare a private preview.</source>
-            <translation>Sikuweza kutayarisha onyesho la kibinafsi.</translation>
         </message>
         <message>
             <source>Preview cancelled.</source>
@@ -3120,10 +3160,6 @@
         <message>
             <source>Could not remove the private preview staging file.</source>
             <translation>Haikuweza kuondoa faili ya kibinafsi ya kuonyesha mapema.</translation>
-        </message>
-        <message>
-            <source>Preview unavailable. Use Open in Sailfish from the file's actions.</source>
-            <translation>Kuangalia mbele haipatikani. Tumia Open katika Sailfish kutoka kwa vitendo ya faili.</translation>
         </message>
         <message>
             <source>Cloud Drive</source>
@@ -3462,6 +3498,10 @@
             <translation>Shughuli za akaunti hazipatikani.</translation>
         </message>
         <message>
+            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
+            <translation>Kiungo umma au folda haikuweza kufunguliwa. Angalia ufunguo, password na kiungo kuisha.</translation>
+        </message>
+        <message>
             <source>Albums are unavailable.</source>
             <translation>Albamu hazipatikani.</translation>
         </message>
@@ -3476,6 +3516,10 @@
         <message>
             <source>File details are unavailable.</source>
             <translation>Maelezo ya faili hayapatikani.</translation>
+        </message>
+        <message>
+            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
+            <translation>MEGA alikataa operesheni. Angalia bidhaa, ruhusa na marudio.</translation>
         </message>
         <message>
             <source>Invalid MEGA plans reply.</source>
@@ -3870,6 +3914,10 @@
             <translation>Matokeo ya Maombi ya Faili hayakuweza kuthibitishwa. Angalia maombi ya Faili kwenye MEGA kabla ya kujaribu tena.</translation>
         </message>
         <message>
+            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
+            <translation>MEGA alikataa ombi. Angalia kama folda tayari ina ombi, kushiriki au kiungo umma.</translation>
+        </message>
+        <message>
             <source>This File Request is unavailable. Check its current status on MEGA.</source>
             <translation>Maombi haya ya faili hayapatikani. Angalia hali yake ya sasa kwenye MEGA.</translation>
         </message>
@@ -3924,58 +3972,6 @@
         <message>
             <source>DriveFish M is locked.</source>
             <translation>DriveFish M ni kufungwa.</translation>
-        </message>
-        <message>
-            <source>Profile cleanup interrupted.</source>
-            <translation>Usafishaji wa wasifu ulikatizwa.</translation>
-        </message>
-        <message>
-            <source>Could not prepare this download. Check the file, destination, and available space.</source>
-            <translation>Haikuweza kuandaa kupakua hii. Angalia faili, marudio na nafasi inapatikana.</translation>
-        </message>
-        <message>
-            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
-            <translation>Haikuweza kuanzisha faili iliyochaguliwa. Angalia jina lake, ukubwa, ruhusa na RAM inapatikana.</translation>
-        </message>
-        <message>
-            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
-            <translation>Upakuaji ukataliwa: faili imebadilishwa, kikomo kimefikika au kuhifadhi ni kidogo.</translation>
-        </message>
-        <message>
-            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
-            <translation>Mabadiliko ya wingu kukataa: jina mgongano, kipengele iliyopita au marudio haipatikani.</translation>
-        </message>
-        <message>
-            <source>Device security code was not verified.</source>
-            <translation>Msimbo wa usalama wa kifaa haukuthibitishwa.</translation>
-        </message>
-        <message>
-            <source>Remove saved sign-in</source>
-            <translation>Ondoa kuingia kuhifadhiwa</translation>
-        </message>
-        <message>
-            <source>Could not save this sign-in.</source>
-            <translation>Haikuwezekana kuhifadhi data hii ya kuingia.</translation>
-        </message>
-        <message>
-            <source>Finish the shared upload before saving this sign-in.</source>
-            <translation>Maliza kupakia faili zilizoshirikiwa kabla ya kuhifadhi data ya kuingia.</translation>
-        </message>
-        <message>
-            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
-            <translation>Angalia maelezo ya akaunti, MEGA email link au kufufua muhimu na kujaribu tena.</translation>
-        </message>
-        <message>
-            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
-            <translation>Kiungo umma au folda haikuweza kufunguliwa. Angalia ufunguo, password na kiungo kuisha.</translation>
-        </message>
-        <message>
-            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
-            <translation>MEGA alikataa operesheni. Angalia bidhaa, ruhusa na marudio.</translation>
-        </message>
-        <message>
-            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
-            <translation>MEGA alikataa ombi. Angalia kama folda tayari ina ombi, kushiriki au kiungo umma.</translation>
         </message>
     </context>
     <context>
@@ -4143,8 +4139,8 @@
             <translation>Faili hii haikuweza kufunguliwa katika DriveFish M.</translation>
         </message>
         <message>
-            <source>Open in Sailfish</source>
-            <translation>Kufungua katika Sailfish</translation>
+            <source>Open with…</source>
+            <translation>Fungua na...</translation>
         </message>
     </context>
     <context>
@@ -4206,6 +4202,10 @@
         <message>
             <source>Open with…</source>
             <translation>Fungua na...</translation>
+        </message>
+        <message>
+            <source>Save a copy</source>
+            <translation>Hifadhi nakala</translation>
         </message>
         <message>
             <source>Export and share</source>
@@ -4414,29 +4414,6 @@
         </message>
     </context>
     <context>
-        <name>OpenWithPage</name>
-        <message>
-            <source>Open with…</source>
-            <translation>Fungua na...</translation>
-        </message>
-        <message>
-            <source>Preview in DriveFish M</source>
-            <translation>Maoni ya awali katika DriveFish M</translation>
-        </message>
-        <message>
-            <source>Open in Sailfish</source>
-            <translation>Kufungua katika Sailfish</translation>
-        </message>
-        <message>
-            <source>Saves a copy in Downloads</source>
-            <translation>Hufanya nakala katika Kupakua</translation>
-        </message>
-        <message>
-            <source>Send a copy</source>
-            <translation>Tuma nakala</translation>
-        </message>
-    </context>
-    <context>
         <name>PasteDialog</name>
         <message>
             <source>Copy here</source>
@@ -4604,12 +4581,12 @@
             <translation>Endelea</translation>
         </message>
         <message>
-            <source>Delete encrypted offline copies</source>
-            <translation>Futa nakala zilizosimbwa za nje ya mtandao</translation>
-        </message>
-        <message>
             <source>Remove %1 from this phone?</source>
             <translation>Ondoa %1 kwenye simu hii?</translation>
+        </message>
+        <message>
+            <source>Delete encrypted offline copies</source>
+            <translation>Futa nakala zilizosimbwa za nje ya mtandao</translation>
         </message>
         <message>
             <source>Removing the offline key makes any remaining copies unreadable.</source>
@@ -4836,6 +4813,14 @@
             <translation>Ombi la kuhifadhi salama limekataliwa.</translation>
         </message>
         <message>
+            <source>This saved profile belongs to a different app identity.</source>
+            <translation>Wasifu huu uliohifadhiwa ni wa utambulisho mwingine wa programu.</translation>
+        </message>
+        <message>
+            <source>Sailfish Secrets denied profile removal.</source>
+            <translation>Sailfish Secrets ilikataa kuondoa wasifu.</translation>
+        </message>
+        <message>
             <source>Secure storage outcome uncertain (service code %1). Restart the phone before recovery. Revoke uncertain remote sessions in the official client.</source>
             <translation>Kuokoa salama matokeo ya kuhifadhi haijulikani (service code %1). restart simu kabla ya ahueni. kufuta vipindi vya mbali haijulikani katika mteja rasmi.</translation>
         </message>
@@ -4908,6 +4893,10 @@
             <translation>Kurudi kwenye DriveFish M kumaliza kufungua.</translation>
         </message>
         <message>
+            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
+            <translation>Data ya kuingia imeondolewa. Rudia usafishaji ili kuondoa nakala za nje ya mtandao.</translation>
+        </message>
+        <message>
             <source>Saved sign-in removed from this device.</source>
             <translation>Kuingia kuhifadhiwa kuondolewa kutoka kifaa hiki.</translation>
         </message>
@@ -4918,18 +4907,6 @@
         <message>
             <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
             <translation>Kufungua kuvunjika. Jaribu tena na DriveFish M wazi na screen kufunguliwa.</translation>
-        </message>
-        <message>
-            <source>This saved profile belongs to a different app identity.</source>
-            <translation>Wasifu huu uliohifadhiwa ni wa utambulisho mwingine wa programu.</translation>
-        </message>
-        <message>
-            <source>Sailfish Secrets denied profile removal.</source>
-            <translation>Sailfish Secrets ilikataa kuondoa wasifu.</translation>
-        </message>
-        <message>
-            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
-            <translation>Data ya kuingia imeondolewa. Rudia usafishaji ili kuondoa nakala za nje ya mtandao.</translation>
         </message>
     </context>
     <context>

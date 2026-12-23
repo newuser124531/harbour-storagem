@@ -4,16 +4,16 @@
     <context>
         <name>AboutPage</name>
         <message>
-            <source>Diagnostic report copied</source>
-            <translation>Diagnoserapporten er kopiert</translation>
-        </message>
-        <message>
             <source>An unofficial Sailfish OS client for MEGA cloud storage.</source>
             <translation>En uoffisiell Sailfish OS-klient for skylagring i MEGA.</translation>
         </message>
         <message>
             <source>MEGA Terms of Service</source>
             <translation>MEGAs tjenestevilkår</translation>
+        </message>
+        <message>
+            <source>Diagnostic report copied</source>
+            <translation>Diagnoserapporten er kopiert</translation>
         </message>
     </context>
     <context>
@@ -1973,6 +1973,10 @@
             <translation>Kunne ikke flytte frakoblet hvelv.</translation>
         </message>
         <message>
+            <source>Profile cleanup interrupted.</source>
+            <translation>Profiloppryddingen ble avbrutt.</translation>
+        </message>
+        <message>
             <source>Could not apply transfer speed settings.</source>
             <translation>Kan ikke bruke overføringshastighetsinnstillinger.</translation>
         </message>
@@ -2037,6 +2041,10 @@
             <translation>Kan ikke lagre den beskyttede overføringslinjen.</translation>
         </message>
         <message>
+            <source>Could not prepare this download. Check the file, destination, and available space.</source>
+            <translation>Kan ikke forberede denne nedlastingen.</translation>
+        </message>
+        <message>
             <source>A file with that name already exists in the destination folder.</source>
             <translation>En fil med det navnet eksisterer allerede i destinasjonsmappen.</translation>
         </message>
@@ -2087,6 +2095,10 @@
         <message>
             <source>Preparing large upload…</source>
             <translation>Forbered store opplasting...</translation>
+        </message>
+        <message>
+            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
+            <translation>Kan ikke sette opp filen. sjekk navnet, størrelsen, tillatelser og tilgjengelig RAM.</translation>
         </message>
         <message>
             <source>Could not clear private upload staging.</source>
@@ -2301,6 +2313,10 @@
             <translation>Nektet</translation>
         </message>
         <message>
+            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
+            <translation>Nedlasting avslått: fil endret, begrensning nådd eller utilstrekkelig lagring.</translation>
+        </message>
+        <message>
             <source>The file was saved. The private download progress folder could not be removed.</source>
             <translation>Filen ble lagret. Den private nedlasting av utvikling mappe kunne ikke fjernes.</translation>
         </message>
@@ -2402,6 +2418,10 @@
         <message>
             <source>Moved to Rubbish Bin.</source>
             <translation>Flyttet til søppelkassen.</translation>
+        </message>
+        <message>
+            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
+            <translation>Skyen endring nektet: navn kollisjon, endret objekt eller ikke tilgjengelig destinasjon.</translation>
         </message>
         <message>
             <source>Signed out of MEGA.</source>
@@ -2618,6 +2638,14 @@
             <translation>Kryptet offline lagring låst.</translation>
         </message>
         <message>
+            <source>Device security code was not verified.</source>
+            <translation>Sikkerhetskoden på enheten ble ikke bekreftet.</translation>
+        </message>
+        <message>
+            <source>Remove saved sign-in</source>
+            <translation>Fjern lagret logging</translation>
+        </message>
+        <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
             <translation>Den lagrede MEGA- sesjonen er ugyldig. Velg Logge inn med passord.</translation>
         </message>
@@ -2694,6 +2722,14 @@
             <translation>Kan ikke binde offline lagring til denne kontoen.</translation>
         </message>
         <message>
+            <source>Could not save this sign-in.</source>
+            <translation>Kunne ikke lagre denne innloggingen.</translation>
+        </message>
+        <message>
+            <source>Finish the shared upload before saving this sign-in.</source>
+            <translation>Fullfør opplastingen av delte filer før du lagrer innloggingen.</translation>
+        </message>
+        <message>
             <source>Encrypted offline files belong to a different MEGA account.</source>
             <translation>Kryptet offline filer tilhører en annen MEGA konto.</translation>
         </message>
@@ -2736,6 +2772,10 @@
         <message>
             <source>The local file is missing or no installed viewer could open it.</source>
             <translation>Den lokale filen er savnet eller ingen installert viser kunne åpne den.</translation>
+        </message>
+        <message>
+            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
+            <translation>Sjekk kontoinformasjon, MEGA- e-postlink eller gjenopprettingsnøkkel og prøv igjen.</translation>
         </message>
         <message>
             <source>Contacting MEGA…</source>
@@ -3094,8 +3134,12 @@
             <translation>Jeg kunne ikke bekrefte kopien offline.</translation>
         </message>
         <message>
-            <source>Use Export and open to view this file in another app.</source>
-            <translation>Bruk Export og åpne for å se denne filen i en annen app.</translation>
+            <source>Could not prepare a private preview.</source>
+            <translation>Jeg kunne ikke lage en privat forelesning.</translation>
+        </message>
+        <message>
+            <source>Preview unavailable</source>
+            <translation>Forutsikt ikke tilgjengelig</translation>
         </message>
         <message>
             <source>Could not clear private preview staging.</source>
@@ -3104,10 +3148,6 @@
         <message>
             <source>Connect to Wi-Fi to download this preview.</source>
             <translation>Koble til Wi-Fi for å laste ned denne forhåndsvisning.</translation>
-        </message>
-        <message>
-            <source>Could not prepare a private preview.</source>
-            <translation>Jeg kunne ikke lage en privat forelesning.</translation>
         </message>
         <message>
             <source>Preview cancelled.</source>
@@ -3120,10 +3160,6 @@
         <message>
             <source>Could not remove the private preview staging file.</source>
             <translation>Jeg kunne ikke fjerne den private forhåndsvisning-staging-filen.</translation>
-        </message>
-        <message>
-            <source>Preview unavailable. Use Open in Sailfish from the file's actions.</source>
-            <translation>Bruk Åpne i Sailfish fra filens handlinger.</translation>
         </message>
         <message>
             <source>Cloud Drive</source>
@@ -3462,6 +3498,10 @@
             <translation>Kontoaktivitet er ikke tilgjengelig.</translation>
         </message>
         <message>
+            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
+            <translation>Det offentlige lenket eller mappen kunne ikke åpnes.</translation>
+        </message>
+        <message>
             <source>Albums are unavailable.</source>
             <translation>Album er ikke tilgjengelig.</translation>
         </message>
@@ -3476,6 +3516,10 @@
         <message>
             <source>File details are unavailable.</source>
             <translation>- Akten er ikke tilgjengelig.</translation>
+        </message>
+        <message>
+            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
+            <translation>MEGA nektet operasjonen.</translation>
         </message>
         <message>
             <source>Invalid MEGA plans reply.</source>
@@ -3870,6 +3914,10 @@
             <translation>Resultatet av filforespørselen kunne ikke bekreftes. Kontroller filforespørsler på MEGA før du prøver igjen.</translation>
         </message>
         <message>
+            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
+            <translation>MEGA avviste forespørselen. Sjekk om mappen allerede har en forespørsel, deling eller offentlig link.</translation>
+        </message>
+        <message>
             <source>This File Request is unavailable. Check its current status on MEGA.</source>
             <translation>Denne filforespørselen er ikke tilgjengelig. Kontroller statusen på MEGA.</translation>
         </message>
@@ -3924,58 +3972,6 @@
         <message>
             <source>DriveFish M is locked.</source>
             <translation>DriveFish M er låst.</translation>
-        </message>
-        <message>
-            <source>Profile cleanup interrupted.</source>
-            <translation>Profiloppryddingen ble avbrutt.</translation>
-        </message>
-        <message>
-            <source>Could not prepare this download. Check the file, destination, and available space.</source>
-            <translation>Kan ikke forberede denne nedlastingen.</translation>
-        </message>
-        <message>
-            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
-            <translation>Kan ikke sette opp filen. sjekk navnet, størrelsen, tillatelser og tilgjengelig RAM.</translation>
-        </message>
-        <message>
-            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
-            <translation>Nedlasting avslått: fil endret, begrensning nådd eller utilstrekkelig lagring.</translation>
-        </message>
-        <message>
-            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
-            <translation>Skyen endring nektet: navn kollisjon, endret objekt eller ikke tilgjengelig destinasjon.</translation>
-        </message>
-        <message>
-            <source>Device security code was not verified.</source>
-            <translation>Sikkerhetskoden på enheten ble ikke bekreftet.</translation>
-        </message>
-        <message>
-            <source>Remove saved sign-in</source>
-            <translation>Fjern lagret logging</translation>
-        </message>
-        <message>
-            <source>Could not save this sign-in.</source>
-            <translation>Kunne ikke lagre denne innloggingen.</translation>
-        </message>
-        <message>
-            <source>Finish the shared upload before saving this sign-in.</source>
-            <translation>Fullfør opplastingen av delte filer før du lagrer innloggingen.</translation>
-        </message>
-        <message>
-            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
-            <translation>Sjekk kontoinformasjon, MEGA- e-postlink eller gjenopprettingsnøkkel og prøv igjen.</translation>
-        </message>
-        <message>
-            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
-            <translation>Det offentlige lenket eller mappen kunne ikke åpnes.</translation>
-        </message>
-        <message>
-            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
-            <translation>MEGA nektet operasjonen.</translation>
-        </message>
-        <message>
-            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
-            <translation>MEGA avviste forespørselen. Sjekk om mappen allerede har en forespørsel, deling eller offentlig link.</translation>
         </message>
     </context>
     <context>
@@ -4143,8 +4139,8 @@
             <translation>Denne filen kunne ikke åpnes i DriveFish M.</translation>
         </message>
         <message>
-            <source>Open in Sailfish</source>
-            <translation>Åpnet i segelfiske</translation>
+            <source>Open with…</source>
+            <translation>Åpne med...</translation>
         </message>
     </context>
     <context>
@@ -4206,6 +4202,10 @@
         <message>
             <source>Open with…</source>
             <translation>Åpne med...</translation>
+        </message>
+        <message>
+            <source>Save a copy</source>
+            <translation>Lagre en kopi</translation>
         </message>
         <message>
             <source>Export and share</source>
@@ -4414,29 +4414,6 @@
         </message>
     </context>
     <context>
-        <name>OpenWithPage</name>
-        <message>
-            <source>Open with…</source>
-            <translation>Åpne med...</translation>
-        </message>
-        <message>
-            <source>Preview in DriveFish M</source>
-            <translation>Forsøk i DriveFish M</translation>
-        </message>
-        <message>
-            <source>Open in Sailfish</source>
-            <translation>Åpnet i segelfiske</translation>
-        </message>
-        <message>
-            <source>Saves a copy in Downloads</source>
-            <translation>Lagrer en kopi i nedlastinger</translation>
-        </message>
-        <message>
-            <source>Send a copy</source>
-            <translation>Send en kopi</translation>
-        </message>
-    </context>
-    <context>
         <name>PasteDialog</name>
         <message>
             <source>Copy here</source>
@@ -4604,12 +4581,12 @@
             <translation>Fortsett</translation>
         </message>
         <message>
-            <source>Delete encrypted offline copies</source>
-            <translation>Slett krypterte frakoblede kopier</translation>
-        </message>
-        <message>
             <source>Remove %1 from this phone?</source>
             <translation>Fjerne %1 fra denne telefonen?</translation>
+        </message>
+        <message>
+            <source>Delete encrypted offline copies</source>
+            <translation>Slett krypterte frakoblede kopier</translation>
         </message>
         <message>
             <source>Removing the offline key makes any remaining copies unreadable.</source>
@@ -4836,6 +4813,14 @@
             <translation>Forsikret lagringsanmodning avslått.</translation>
         </message>
         <message>
+            <source>This saved profile belongs to a different app identity.</source>
+            <translation>Denne lagrede profilen tilhører en annen appidentitet.</translation>
+        </message>
+        <message>
+            <source>Sailfish Secrets denied profile removal.</source>
+            <translation>Sailfish Secrets avviste fjerning av profilen.</translation>
+        </message>
+        <message>
             <source>Secure storage outcome uncertain (service code %1). Restart the phone before recovery. Revoke uncertain remote sessions in the official client.</source>
             <translation>Sikker lagring utfall usikker (tjeneste kode %1). Start telefonen på nytt før gjenoppretting. Avbryt usikre fjernsessjoner i den offisielle klienten.</translation>
         </message>
@@ -4908,6 +4893,10 @@
             <translation>Tilbake til DriveFish M for å avslutte låset opp.</translation>
         </message>
         <message>
+            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
+            <translation>Innlogging fjernet. Kjør oppryddingen på nytt for å fjerne frakoblede kopier.</translation>
+        </message>
+        <message>
             <source>Saved sign-in removed from this device.</source>
             <translation>Lagret logging fjernet fra denne enheten.</translation>
         </message>
@@ -4918,18 +4907,6 @@
         <message>
             <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
             <translation>Å låse opp avbrutt, prøv igjen med DriveFish M åpen og skjermen låst.</translation>
-        </message>
-        <message>
-            <source>This saved profile belongs to a different app identity.</source>
-            <translation>Denne lagrede profilen tilhører en annen appidentitet.</translation>
-        </message>
-        <message>
-            <source>Sailfish Secrets denied profile removal.</source>
-            <translation>Sailfish Secrets avviste fjerning av profilen.</translation>
-        </message>
-        <message>
-            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
-            <translation>Innlogging fjernet. Kjør oppryddingen på nytt for å fjerne frakoblede kopier.</translation>
         </message>
     </context>
     <context>

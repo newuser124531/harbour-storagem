@@ -4,16 +4,16 @@
     <context>
         <name>AboutPage</name>
         <message>
-            <source>Diagnostic report copied</source>
-            <translation>تم نسخ تقرير التشخيص</translation>
-        </message>
-        <message>
             <source>An unofficial Sailfish OS client for MEGA cloud storage.</source>
             <translation>عميل غير رسمي لنظام Sailfish OS للتخزين السحابي في MEGA.</translation>
         </message>
         <message>
             <source>MEGA Terms of Service</source>
             <translation>شروط خدمة MEGA</translation>
+        </message>
+        <message>
+            <source>Diagnostic report copied</source>
+            <translation>تم نسخ تقرير التشخيص</translation>
         </message>
     </context>
     <context>
@@ -1973,6 +1973,10 @@
             <translation>تعذر نقل خزنة الملفات بلا اتصال.</translation>
         </message>
         <message>
+            <source>Profile cleanup interrupted.</source>
+            <translation>توقفت عملية تنظيف الملف الشخصي.</translation>
+        </message>
+        <message>
             <source>Could not apply transfer speed settings.</source>
             <translation>لم يتم تطبيق إعدادات سرعة النقل</translation>
         </message>
@@ -2037,6 +2041,10 @@
             <translation>لم يتمكن من حفظ صف النقل المحمّن</translation>
         </message>
         <message>
+            <source>Could not prepare this download. Check the file, destination, and available space.</source>
+            <translation>لم أستطع إعداد هذا التنزيل تحقق من الملف وجهة و المساحة المتاحة</translation>
+        </message>
+        <message>
             <source>A file with that name already exists in the destination folder.</source>
             <translation>ملف بهذا الاسم موجود بالفعل في مجلد الوجهة.</translation>
         </message>
@@ -2087,6 +2095,10 @@
         <message>
             <source>Preparing large upload…</source>
             <translation>إعداد تحميل كبير...</translation>
+        </message>
+        <message>
+            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
+            <translation>لم يتمكن من وضع الملف المحدد. تحقق من اسمه، حجمها، الإذنات والرامل المتاحة.</translation>
         </message>
         <message>
             <source>Could not clear private upload staging.</source>
@@ -2301,6 +2313,10 @@
             <translation>رفضت</translation>
         </message>
         <message>
+            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
+            <translation>تم رفض تنزيل: الملف قد تغير، أو الحد الذي وصل إليه أو عدم كفاية التخزين.</translation>
+        </message>
+        <message>
             <source>The file was saved. The private download progress folder could not be removed.</source>
             <translation>تم حفظ الملف، لم يتم إزالة مجلد التقدم الخاص للتنزيل.</translation>
         </message>
@@ -2406,6 +2422,10 @@
         <message>
             <source>Moved to Rubbish Bin.</source>
             <translation>إنتقل إلى قمامة القمامة</translation>
+        </message>
+        <message>
+            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
+            <translation>تم رفض تغيير السحابة: اصطدام الاسم، وتغيير المادة أو عدم الوصول إلى الوجهة.</translation>
         </message>
         <message>
             <source>Signed out of MEGA.</source>
@@ -2630,6 +2650,14 @@
             <translation>مخزن غير متصلة المشفر مفتوح</translation>
         </message>
         <message>
+            <source>Device security code was not verified.</source>
+            <translation>لم يتم التحقق من رمز أمان الجهاز.</translation>
+        </message>
+        <message>
+            <source>Remove saved sign-in</source>
+            <translation>إزالة تسجيل الدخول المُحفوظ</translation>
+        </message>
+        <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
             <translation>جلسة MEGA المحفوظة غير صالحة. اختر تسجيل الدخول باستخدام كلمة المرور.</translation>
         </message>
@@ -2706,6 +2734,14 @@
             <translation>لم يتمكن من ربط التخزين غير المباشر بهذا الحساب</translation>
         </message>
         <message>
+            <source>Could not save this sign-in.</source>
+            <translation>تعذّر حفظ تسجيل الدخول هذا.</translation>
+        </message>
+        <message>
+            <source>Finish the shared upload before saving this sign-in.</source>
+            <translation>أكمل رفع الملفات المشتركة قبل حفظ تسجيل الدخول.</translation>
+        </message>
+        <message>
             <source>Encrypted offline files belong to a different MEGA account.</source>
             <translation>الملفات المشفرة خارج الاتصال تنتمي إلى حساب ميكا مختلف.</translation>
         </message>
@@ -2748,6 +2784,10 @@
         <message>
             <source>The local file is missing or no installed viewer could open it.</source>
             <translation>الملف المحلي مفقود أو لا يمكن لأي متفرج مثبت فتحه.</translation>
+        </message>
+        <message>
+            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
+            <translation>تحقق من تفاصيل الحساب، رابط البريد الإلكتروني MEGA أو مفتاح الاسترداد ومحاولة أخرى.</translation>
         </message>
         <message>
             <source>Contacting MEGA…</source>
@@ -3106,8 +3146,12 @@
             <translation>لم يتمكن من تحديد مصادقة النسخة خارج الاتصال</translation>
         </message>
         <message>
-            <source>Use Export and open to view this file in another app.</source>
-            <translation>استخدم الصادرة وفتح لعرض هذا الملف في تطبيق آخر.</translation>
+            <source>Could not prepare a private preview.</source>
+            <translation>لم أستطع إعداد عرض خاص</translation>
+        </message>
+        <message>
+            <source>Preview unavailable</source>
+            <translation>لا توجد عرض مسبق</translation>
         </message>
         <message>
             <source>Could not clear private preview staging.</source>
@@ -3116,10 +3160,6 @@
         <message>
             <source>Connect to Wi-Fi to download this preview.</source>
             <translation>اتصل بالواي فاي لتنزيل هذه المشاهدة</translation>
-        </message>
-        <message>
-            <source>Could not prepare a private preview.</source>
-            <translation>لم أستطع إعداد عرض خاص</translation>
         </message>
         <message>
             <source>Preview cancelled.</source>
@@ -3132,10 +3172,6 @@
         <message>
             <source>Could not remove the private preview staging file.</source>
             <translation>لم يتمكن من إزالة ملف المشاهدة المباشرة الخاص</translation>
-        </message>
-        <message>
-            <source>Preview unavailable. Use Open in Sailfish from the file's actions.</source>
-            <translation>لا يوجد عرض مسبق، استخدم "فتح في "سيلفش من تصرفات الملف</translation>
         </message>
         <message>
             <source>Cloud Drive</source>
@@ -3474,6 +3510,10 @@
             <translation>نشاط الحساب غير متاح</translation>
         </message>
         <message>
+            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
+            <translation>لا يمكن فتح الرابط العام أو المجلد تحقق من مفتاح المرور والكلمة المرورية وتاريخ انتهاء صلاحية الرابط</translation>
+        </message>
+        <message>
             <source>Albums are unavailable.</source>
             <translation>الألبومات غير متوفرة</translation>
         </message>
@@ -3488,6 +3528,10 @@
         <message>
             <source>File details are unavailable.</source>
             <translation>تفاصيل الملف غير متوفرة</translation>
+        </message>
+        <message>
+            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
+            <translation>رفضت (ميغا) العملية، تحقق من المادة والإذن والمقصود</translation>
         </message>
         <message>
             <source>Invalid MEGA plans reply.</source>
@@ -3898,6 +3942,10 @@
             <translation>لم يتم تأكيد نتيجة طلب الملفات. تحقق من طلبات الملفات على MEGA قبل المحاولة مرة أخرى.</translation>
         </message>
         <message>
+            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
+            <translation>رفض MEGA الطلب. تحقق من ما إذا كان المجلد لديه بالفعل طلب أو مشاركة أو رابط عام.</translation>
+        </message>
+        <message>
             <source>This File Request is unavailable. Check its current status on MEGA.</source>
             <translation>هذا طلب الملف غير متوفر تحقق من حالته الحالية على MEGA.</translation>
         </message>
@@ -3952,58 +4000,6 @@
         <message>
             <source>DriveFish M is locked.</source>
             <translation>(ميغافيش) مغلق</translation>
-        </message>
-        <message>
-            <source>Profile cleanup interrupted.</source>
-            <translation>توقفت عملية تنظيف الملف الشخصي.</translation>
-        </message>
-        <message>
-            <source>Could not prepare this download. Check the file, destination, and available space.</source>
-            <translation>لم أستطع إعداد هذا التنزيل تحقق من الملف وجهة و المساحة المتاحة</translation>
-        </message>
-        <message>
-            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
-            <translation>لم يتمكن من وضع الملف المحدد. تحقق من اسمه، حجمها، الإذنات والرامل المتاحة.</translation>
-        </message>
-        <message>
-            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
-            <translation>تم رفض تنزيل: الملف قد تغير، أو الحد الذي وصل إليه أو عدم كفاية التخزين.</translation>
-        </message>
-        <message>
-            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
-            <translation>تم رفض تغيير السحابة: اصطدام الاسم، وتغيير المادة أو عدم الوصول إلى الوجهة.</translation>
-        </message>
-        <message>
-            <source>Device security code was not verified.</source>
-            <translation>لم يتم التحقق من رمز أمان الجهاز.</translation>
-        </message>
-        <message>
-            <source>Remove saved sign-in</source>
-            <translation>إزالة تسجيل الدخول المُحفوظ</translation>
-        </message>
-        <message>
-            <source>Could not save this sign-in.</source>
-            <translation>تعذّر حفظ تسجيل الدخول هذا.</translation>
-        </message>
-        <message>
-            <source>Finish the shared upload before saving this sign-in.</source>
-            <translation>أكمل رفع الملفات المشتركة قبل حفظ تسجيل الدخول.</translation>
-        </message>
-        <message>
-            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
-            <translation>تحقق من تفاصيل الحساب، رابط البريد الإلكتروني MEGA أو مفتاح الاسترداد ومحاولة أخرى.</translation>
-        </message>
-        <message>
-            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
-            <translation>لا يمكن فتح الرابط العام أو المجلد تحقق من مفتاح المرور والكلمة المرورية وتاريخ انتهاء صلاحية الرابط</translation>
-        </message>
-        <message>
-            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
-            <translation>رفضت (ميغا) العملية، تحقق من المادة والإذن والمقصود</translation>
-        </message>
-        <message>
-            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
-            <translation>رفض MEGA الطلب. تحقق من ما إذا كان المجلد لديه بالفعل طلب أو مشاركة أو رابط عام.</translation>
         </message>
     </context>
     <context>
@@ -4171,8 +4167,8 @@
             <translation>لم يتم فتح هذا الملف في "ميغافيش".</translation>
         </message>
         <message>
-            <source>Open in Sailfish</source>
-            <translation>مفتوحة في السلاح</translation>
+            <source>Open with…</source>
+            <translation>فتح باستخدام…</translation>
         </message>
     </context>
     <context>
@@ -4234,6 +4230,10 @@
         <message>
             <source>Open with…</source>
             <translation>فتح باستخدام…</translation>
+        </message>
+        <message>
+            <source>Save a copy</source>
+            <translation>احتفظ بنسخة</translation>
         </message>
         <message>
             <source>Export and share</source>
@@ -4442,29 +4442,6 @@
         </message>
     </context>
     <context>
-        <name>OpenWithPage</name>
-        <message>
-            <source>Open with…</source>
-            <translation>فتح باستخدام…</translation>
-        </message>
-        <message>
-            <source>Preview in DriveFish M</source>
-            <translation>عرض مسبق في "ميغافيش"</translation>
-        </message>
-        <message>
-            <source>Open in Sailfish</source>
-            <translation>مفتوحة في السلاح</translation>
-        </message>
-        <message>
-            <source>Saves a copy in Downloads</source>
-            <translation>يحفظ نسخة في التنزيل</translation>
-        </message>
-        <message>
-            <source>Send a copy</source>
-            <translation>أرسل نسخة</translation>
-        </message>
-    </context>
-    <context>
         <name>PasteDialog</name>
         <message>
             <source>Copy here</source>
@@ -4632,12 +4609,12 @@
             <translation>استمر</translation>
         </message>
         <message>
-            <source>Delete encrypted offline copies</source>
-            <translation>حذف النسخ المشفّرة المتاحة بلا اتصال</translation>
-        </message>
-        <message>
             <source>Remove %1 from this phone?</source>
             <translation>إزالة %1 من هذا الهاتف؟</translation>
+        </message>
+        <message>
+            <source>Delete encrypted offline copies</source>
+            <translation>حذف النسخ المشفّرة المتاحة بلا اتصال</translation>
         </message>
         <message>
             <source>Removing the offline key makes any remaining copies unreadable.</source>
@@ -4864,6 +4841,14 @@
             <translation>طلب التخزين الآمن رفض</translation>
         </message>
         <message>
+            <source>This saved profile belongs to a different app identity.</source>
+            <translation>ينتمي هذا الملف الشخصي المحفوظ إلى هوية تطبيق أخرى.</translation>
+        </message>
+        <message>
+            <source>Sailfish Secrets denied profile removal.</source>
+            <translation>رفض Sailfish Secrets إزالة الملف الشخصي.</translation>
+        </message>
+        <message>
             <source>Secure storage outcome uncertain (service code %1). Restart the phone before recovery. Revoke uncertain remote sessions in the official client.</source>
             <translation>نتيجة التخزين الآمنة غير مؤكدة (رمز الخدمة %1). إعادة تشغيل الهاتف قبل الاسترداد. إلغاء جلسات بعيدة غير مؤكدة في العميل الرسمي.</translation>
         </message>
@@ -4936,6 +4921,10 @@
             <translation>عودوا إلى "ميغافيش" لإنهاء فتح القفل</translation>
         </message>
         <message>
+            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
+            <translation>أُزيل تسجيل الدخول. أعد التنظيف لحذف النسخ المتاحة بلا اتصال.</translation>
+        </message>
+        <message>
             <source>Saved sign-in removed from this device.</source>
             <translation>تم إزالة تسجيل الدخول المحفوظ من هذا الجهاز.</translation>
         </message>
@@ -4946,18 +4935,6 @@
         <message>
             <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
             <translation>إفتح المفتاح مقاطعة، حاول مرة أخرى مع فتح "ميغا فيش" وفتح الشاشة</translation>
-        </message>
-        <message>
-            <source>This saved profile belongs to a different app identity.</source>
-            <translation>ينتمي هذا الملف الشخصي المحفوظ إلى هوية تطبيق أخرى.</translation>
-        </message>
-        <message>
-            <source>Sailfish Secrets denied profile removal.</source>
-            <translation>رفض Sailfish Secrets إزالة الملف الشخصي.</translation>
-        </message>
-        <message>
-            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
-            <translation>أُزيل تسجيل الدخول. أعد التنظيف لحذف النسخ المتاحة بلا اتصال.</translation>
         </message>
     </context>
     <context>

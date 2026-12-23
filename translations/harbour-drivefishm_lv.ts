@@ -4,16 +4,16 @@
     <context>
         <name>AboutPage</name>
         <message>
-            <source>Diagnostic report copied</source>
-            <translation>Diagnostikas pārskats nokopēts</translation>
-        </message>
-        <message>
             <source>An unofficial Sailfish OS client for MEGA cloud storage.</source>
             <translation>Neoficiāls Sailfish OS klients MEGA mākoņkrātuvei.</translation>
         </message>
         <message>
             <source>MEGA Terms of Service</source>
             <translation>MEGA pakalpojumu sniegšanas noteikumi</translation>
+        </message>
+        <message>
+            <source>Diagnostic report copied</source>
+            <translation>Diagnostikas pārskats nokopēts</translation>
         </message>
     </context>
     <context>
@@ -1973,6 +1973,10 @@
             <translation>Neizdevās pārvietot bezsaistes glabātuvi.</translation>
         </message>
         <message>
+            <source>Profile cleanup interrupted.</source>
+            <translation>Profila tīrīšana tika pārtraukta.</translation>
+        </message>
+        <message>
             <source>Could not apply transfer speed settings.</source>
             <translation>Nevarēja piemērot pārvešanas ātruma iestatījumus.</translation>
         </message>
@@ -2037,6 +2041,10 @@
             <translation>Neatkarēju aizsargātu pārvešanas līniju.</translation>
         </message>
         <message>
+            <source>Could not prepare this download. Check the file, destination, and available space.</source>
+            <translation>Nevaru sagatavot šo lejupielādēšanu.</translation>
+        </message>
+        <message>
             <source>A file with that name already exists in the destination folder.</source>
             <translation>Tas ir pirmais, kas ir bijis publicēts.</translation>
         </message>
@@ -2087,6 +2095,10 @@
         <message>
             <source>Preparing large upload…</source>
             <translation>Priekšlikums par lielu uzlaidi...</translation>
+        </message>
+        <message>
+            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
+            <translation>Nevaru izlēgt failu.</translation>
         </message>
         <message>
             <source>Could not clear private upload staging.</source>
@@ -2301,6 +2313,10 @@
             <translation>Atmest</translation>
         </message>
         <message>
+            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
+            <translation>Izņemšana noraidīta: ir mainīts fails, ir sasniegts ierobežojums vai nav pietiekami daudz uzglabāšanas.</translation>
+        </message>
+        <message>
             <source>The file was saved. The private download progress folder could not be removed.</source>
             <translation>Fails bija saglabāts. privāta lejupielādēšanas progress galda nevarēja tikt izdzēsta.</translation>
         </message>
@@ -2403,6 +2419,10 @@
         <message>
             <source>Moved to Rubbish Bin.</source>
             <translation>Izvietots uz tratu.</translation>
+        </message>
+        <message>
+            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
+            <translation>Obsesu mainīšana noraidīta: nosaukuma saskaties, mainīts priekšmets vai neatbalsta galamērķis.</translation>
         </message>
         <message>
             <source>Signed out of MEGA.</source>
@@ -2621,6 +2641,14 @@
             <translation>Šifrēts neattiecas uzglabāšanas loka.</translation>
         </message>
         <message>
+            <source>Device security code was not verified.</source>
+            <translation>Ierīces drošības kods netika apstiprināts.</translation>
+        </message>
+        <message>
+            <source>Remove saved sign-in</source>
+            <translation>Izņem saglabāto reģistrāciju</translation>
+        </message>
+        <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
             <translation>Savēta MEGA sesija nav spēkā.</translation>
         </message>
@@ -2697,6 +2725,14 @@
             <translation>Nevaru salikt to ar šo kontu.</translation>
         </message>
         <message>
+            <source>Could not save this sign-in.</source>
+            <translation>Neizdevās saglabāt šo pierakstīšanos.</translation>
+        </message>
+        <message>
+            <source>Finish the shared upload before saving this sign-in.</source>
+            <translation>Pabeidziet kopīgoto failu augšupielādi pirms pierakstīšanās saglabāšanas.</translation>
+        </message>
+        <message>
             <source>Encrypted offline files belong to a different MEGA account.</source>
             <translation>Šifruētie ārpuslentes datumi pieder uz citu MEGA kontu.</translation>
         </message>
@@ -2739,6 +2775,10 @@
         <message>
             <source>The local file is missing or no installed viewer could open it.</source>
             <translation>Uz vietas ir trūkstā faila vai neviens instalēts skatītājs nevarēja to atvērt.</translation>
+        </message>
+        <message>
+            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
+            <translation>Izmeklējiet konta datus, MEGA e-pastu linkus vai atgūšanas slepu un mēģiniet atkal.</translation>
         </message>
         <message>
             <source>Contacting MEGA…</source>
@@ -3097,8 +3137,12 @@
             <translation>Nevaru autentificēt kopējumu ārpus interneta.</translation>
         </message>
         <message>
-            <source>Use Export and open to view this file in another app.</source>
-            <translation>Izmantojiet Export un atvērtu, lai pārskats šo failā citā aplikācijā.</translation>
+            <source>Could not prepare a private preview.</source>
+            <translation>Nevaru sagatavot privāto priekšroku.</translation>
+        </message>
+        <message>
+            <source>Preview unavailable</source>
+            <translation>Previzūra nepastāvēta</translation>
         </message>
         <message>
             <source>Could not clear private preview staging.</source>
@@ -3107,10 +3151,6 @@
         <message>
             <source>Connect to Wi-Fi to download this preview.</source>
             <translation>Savienojiet uz Wi-Fi, lai lejupielādētu šo priekšroku.</translation>
-        </message>
-        <message>
-            <source>Could not prepare a private preview.</source>
-            <translation>Nevaru sagatavot privāto priekšroku.</translation>
         </message>
         <message>
             <source>Preview cancelled.</source>
@@ -3123,10 +3163,6 @@
         <message>
             <source>Could not remove the private preview staging file.</source>
             <translation>Nevaru atņemt privātu priekšizskats failu.</translation>
-        </message>
-        <message>
-            <source>Preview unavailable. Use Open in Sailfish from the file's actions.</source>
-            <translation>Izmantojiet "Aukts" "Sailfish" no failu darbības.</translation>
         </message>
         <message>
             <source>Cloud Drive</source>
@@ -3465,6 +3501,10 @@
             <translation>Konta darbība nav pieejama.</translation>
         </message>
         <message>
+            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
+            <translation>Jaunās saiknes vai mapes nevar atvērt.</translation>
+        </message>
+        <message>
             <source>Albums are unavailable.</source>
             <translation>Albumi nav pieejami.</translation>
         </message>
@@ -3479,6 +3519,10 @@
         <message>
             <source>File details are unavailable.</source>
             <translation>Datora detaļas nav pieejamas.</translation>
+        </message>
+        <message>
+            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
+            <translation>MEGA noraidīja operāciju.</translation>
         </message>
         <message>
             <source>Invalid MEGA plans reply.</source>
@@ -3877,6 +3921,10 @@
             <translation>Arīsu pieprasījumu rezultāts nav apstiprināts.</translation>
         </message>
         <message>
+            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
+            <translation>MEGA atzina pieprasījumu.</translation>
+        </message>
+        <message>
             <source>This File Request is unavailable. Check its current status on MEGA.</source>
             <translation>Šī failu pieprasījums nav pieejams.</translation>
         </message>
@@ -3931,58 +3979,6 @@
         <message>
             <source>DriveFish M is locked.</source>
             <translation>"DriveFish M" ir aizturēts.</translation>
-        </message>
-        <message>
-            <source>Profile cleanup interrupted.</source>
-            <translation>Profila tīrīšana tika pārtraukta.</translation>
-        </message>
-        <message>
-            <source>Could not prepare this download. Check the file, destination, and available space.</source>
-            <translation>Nevaru sagatavot šo lejupielādēšanu.</translation>
-        </message>
-        <message>
-            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
-            <translation>Nevaru izlēgt failu.</translation>
-        </message>
-        <message>
-            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
-            <translation>Izņemšana noraidīta: ir mainīts fails, ir sasniegts ierobežojums vai nav pietiekami daudz uzglabāšanas.</translation>
-        </message>
-        <message>
-            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
-            <translation>Obsesu mainīšana noraidīta: nosaukuma saskaties, mainīts priekšmets vai neatbalsta galamērķis.</translation>
-        </message>
-        <message>
-            <source>Device security code was not verified.</source>
-            <translation>Ierīces drošības kods netika apstiprināts.</translation>
-        </message>
-        <message>
-            <source>Remove saved sign-in</source>
-            <translation>Izņem saglabāto reģistrāciju</translation>
-        </message>
-        <message>
-            <source>Could not save this sign-in.</source>
-            <translation>Neizdevās saglabāt šo pierakstīšanos.</translation>
-        </message>
-        <message>
-            <source>Finish the shared upload before saving this sign-in.</source>
-            <translation>Pabeidziet kopīgoto failu augšupielādi pirms pierakstīšanās saglabāšanas.</translation>
-        </message>
-        <message>
-            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
-            <translation>Izmeklējiet konta datus, MEGA e-pastu linkus vai atgūšanas slepu un mēģiniet atkal.</translation>
-        </message>
-        <message>
-            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
-            <translation>Jaunās saiknes vai mapes nevar atvērt.</translation>
-        </message>
-        <message>
-            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
-            <translation>MEGA noraidīja operāciju.</translation>
-        </message>
-        <message>
-            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
-            <translation>MEGA atzina pieprasījumu.</translation>
         </message>
     </context>
     <context>
@@ -4150,8 +4146,8 @@
             <translation>Šī faila nevarēja atvērt "DriveFish M"</translation>
         </message>
         <message>
-            <source>Open in Sailfish</source>
-            <translation>Atvērtas pa žūru</translation>
+            <source>Open with…</source>
+            <translation>Atvērt ar…</translation>
         </message>
     </context>
     <context>
@@ -4213,6 +4209,10 @@
         <message>
             <source>Open with…</source>
             <translation>Atvērt ar…</translation>
+        </message>
+        <message>
+            <source>Save a copy</source>
+            <translation>Salīdzinieks</translation>
         </message>
         <message>
             <source>Export and share</source>
@@ -4421,29 +4421,6 @@
         </message>
     </context>
     <context>
-        <name>OpenWithPage</name>
-        <message>
-            <source>Open with…</source>
-            <translation>Atvērt ar…</translation>
-        </message>
-        <message>
-            <source>Preview in DriveFish M</source>
-            <translation>Prejūras video "DriveFish M"</translation>
-        </message>
-        <message>
-            <source>Open in Sailfish</source>
-            <translation>Atvērtas pa žūru</translation>
-        </message>
-        <message>
-            <source>Saves a copy in Downloads</source>
-            <translation>Salda kopiju lejupielādē</translation>
-        </message>
-        <message>
-            <source>Send a copy</source>
-            <translation>Sūti kopiju</translation>
-        </message>
-    </context>
-    <context>
         <name>PasteDialog</name>
         <message>
             <source>Copy here</source>
@@ -4611,12 +4588,12 @@
             <translation>Turpiniet</translation>
         </message>
         <message>
-            <source>Delete encrypted offline copies</source>
-            <translation>Dzēst šifrētās bezsaistes kopijas</translation>
-        </message>
-        <message>
             <source>Remove %1 from this phone?</source>
             <translation>Noņemt %1 no šī tālruņa?</translation>
+        </message>
+        <message>
+            <source>Delete encrypted offline copies</source>
+            <translation>Dzēst šifrētās bezsaistes kopijas</translation>
         </message>
         <message>
             <source>Removing the offline key makes any remaining copies unreadable.</source>
@@ -4843,6 +4820,14 @@
             <translation>Atbalstai glabāšanas pieprasījumam noraidīts.</translation>
         </message>
         <message>
+            <source>This saved profile belongs to a different app identity.</source>
+            <translation>Šis saglabātais profils pieder citam lietotnes identifikatoram.</translation>
+        </message>
+        <message>
+            <source>Sailfish Secrets denied profile removal.</source>
+            <translation>Sailfish Secrets liedza profila noņemšanu.</translation>
+        </message>
+        <message>
             <source>Secure storage outcome uncertain (service code %1). Restart the phone before recovery. Revoke uncertain remote sessions in the official client.</source>
             <translation>Saistībā ar datu uzglabāšanas rezultātu nav skaidrs (servis kods %1).</translation>
         </message>
@@ -4915,6 +4900,10 @@
             <translation>Atgriezieties uz "DriveFish M" lai pabeigtu atslokšanu.</translation>
         </message>
         <message>
+            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
+            <translation>Pierakstīšanās noņemta. Atkārtojiet tīrīšanu, lai dzēstu bezsaistes kopijas.</translation>
+        </message>
+        <message>
             <source>Saved sign-in removed from this device.</source>
             <translation>Izņemts no ierīces reģistrācijas numurs.</translation>
         </message>
@@ -4925,18 +4914,6 @@
         <message>
             <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
             <translation>Izdzīvojiet ar "DriveFish M" atvērtu un ekrānu atslokotu.</translation>
-        </message>
-        <message>
-            <source>This saved profile belongs to a different app identity.</source>
-            <translation>Šis saglabātais profils pieder citam lietotnes identifikatoram.</translation>
-        </message>
-        <message>
-            <source>Sailfish Secrets denied profile removal.</source>
-            <translation>Sailfish Secrets liedza profila noņemšanu.</translation>
-        </message>
-        <message>
-            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
-            <translation>Pierakstīšanās noņemta. Atkārtojiet tīrīšanu, lai dzēstu bezsaistes kopijas.</translation>
         </message>
     </context>
     <context>

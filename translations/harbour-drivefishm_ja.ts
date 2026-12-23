@@ -4,16 +4,16 @@
     <context>
         <name>AboutPage</name>
         <message>
-            <source>Diagnostic report copied</source>
-            <translation>診断レポートをコピーしました</translation>
-        </message>
-        <message>
             <source>An unofficial Sailfish OS client for MEGA cloud storage.</source>
             <translation>MEGA のクラウドストレージに対応した非公式の Sailfish OS クライアントです。</translation>
         </message>
         <message>
             <source>MEGA Terms of Service</source>
             <translation>MEGA 利用規約</translation>
+        </message>
+        <message>
+            <source>Diagnostic report copied</source>
+            <translation>診断レポートをコピーしました</translation>
         </message>
     </context>
     <context>
@@ -1973,6 +1973,10 @@
             <translation>オフライン保管庫を移動できませんでした。</translation>
         </message>
         <message>
+            <source>Profile cleanup interrupted.</source>
+            <translation>プロファイルの整理が中断されました。</translation>
+        </message>
+        <message>
             <source>Could not apply transfer speed settings.</source>
             <translation>転送速度設定は適用できなかった</translation>
         </message>
@@ -2037,6 +2041,10 @@
             <translation>保護された転送列を保存できなかった</translation>
         </message>
         <message>
+            <source>Could not prepare this download. Check the file, destination, and available space.</source>
+            <translation>ダウンロードを準備できませんでした ファイル,目的地,利用可能なスペースを確認してください</translation>
+        </message>
+        <message>
             <source>A file with that name already exists in the destination folder.</source>
             <translation>その名前を持つファイルは,すでに目的地フォルダに存在しています.</translation>
         </message>
@@ -2087,6 +2095,10 @@
         <message>
             <source>Preparing large upload…</source>
             <translation>大量のアップロードを準備する</translation>
+        </message>
+        <message>
+            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
+            <translation>選択したファイルを設定できませんでした.その名前,サイズ,権限と利用可能なRAMを確認してください.</translation>
         </message>
         <message>
             <source>Could not clear private upload staging.</source>
@@ -2301,6 +2313,10 @@
             <translation>拒否された</translation>
         </message>
         <message>
+            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
+            <translation>ダウンロード拒否:ファイル変更,制限に達または保存不足.</translation>
+        </message>
+        <message>
             <source>The file was saved. The private download progress folder could not be removed.</source>
             <translation>ファイルは保存されました. ダウンロードの進行フォルダは削除できません.</translation>
         </message>
@@ -2401,6 +2417,10 @@
         <message>
             <source>Moved to Rubbish Bin.</source>
             <translation>ゴミ箱に引っ越した</translation>
+        </message>
+        <message>
+            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
+            <translation>クラウド変更拒否:名前衝突,変更物件または利用不可の目的地</translation>
         </message>
         <message>
             <source>Signed out of MEGA.</source>
@@ -2615,6 +2635,14 @@
             <translation>暗号化されたオフラインストレージを解除</translation>
         </message>
         <message>
+            <source>Device security code was not verified.</source>
+            <translation>端末のセキュリティコードを確認できませんでした。</translation>
+        </message>
+        <message>
+            <source>Remove saved sign-in</source>
+            <translation>保存されたサインインを削除する</translation>
+        </message>
+        <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
             <translation>保存されたMEGAセッションは無効です.パスワードでログインを選択してください.</translation>
         </message>
@@ -2691,6 +2719,14 @@
             <translation>このアカウントにオフラインストレージを結びつけることができませんでした</translation>
         </message>
         <message>
+            <source>Could not save this sign-in.</source>
+            <translation>このサインインを保存できませんでした。</translation>
+        </message>
+        <message>
+            <source>Finish the shared upload before saving this sign-in.</source>
+            <translation>サインインを保存する前に、共有ファイルのアップロードを完了してください。</translation>
+        </message>
+        <message>
             <source>Encrypted offline files belong to a different MEGA account.</source>
             <translation>暗号化されたオフラインファイルは別のMEGAアカウントに属しています.</translation>
         </message>
@@ -2733,6 +2769,10 @@
         <message>
             <source>The local file is missing or no installed viewer could open it.</source>
             <translation>ローカルファイルが欠落し,インストールされたビューアが開けられなかった.</translation>
+        </message>
+        <message>
+            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
+            <translation>口座の詳細,MEGAメールリンクまたは復元キーを確認して再試してください.</translation>
         </message>
         <message>
             <source>Contacting MEGA…</source>
@@ -3091,8 +3131,12 @@
             <translation>オフラインコピーを認証できませんでした</translation>
         </message>
         <message>
-            <source>Use Export and open to view this file in another app.</source>
-            <translation>エクポートを使用して,別のアプリでこのファイルを表示します.</translation>
+            <source>Could not prepare a private preview.</source>
+            <translation>私的なプレビューを 準備できなかった</translation>
+        </message>
+        <message>
+            <source>Preview unavailable</source>
+            <translation>プレビューは利用できません</translation>
         </message>
         <message>
             <source>Could not clear private preview staging.</source>
@@ -3101,10 +3145,6 @@
         <message>
             <source>Connect to Wi-Fi to download this preview.</source>
             <translation>Wi-Fiに接続して このプレビューをダウンロードします</translation>
-        </message>
-        <message>
-            <source>Could not prepare a private preview.</source>
-            <translation>私的なプレビューを 準備できなかった</translation>
         </message>
         <message>
             <source>Preview cancelled.</source>
@@ -3117,10 +3157,6 @@
         <message>
             <source>Could not remove the private preview staging file.</source>
             <translation>プライベートプレビューのステージファイルを削除できなかった.</translation>
-        </message>
-        <message>
-            <source>Preview unavailable. Use Open in Sailfish from the file's actions.</source>
-            <translation>ファイルのアクションから"Sailfish"で開く</translation>
         </message>
         <message>
             <source>Cloud Drive</source>
@@ -3459,6 +3495,10 @@
             <translation>口座の活動は利用できません</translation>
         </message>
         <message>
+            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
+            <translation>公的なリンクやフォルダを開けられなかった.鍵,パスワード,リンクの有効期限を確認する.</translation>
+        </message>
+        <message>
             <source>Albums are unavailable.</source>
             <translation>アルバムが利用できない</translation>
         </message>
@@ -3473,6 +3513,10 @@
         <message>
             <source>File details are unavailable.</source>
             <translation>ファイル詳細は入手できません</translation>
+        </message>
+        <message>
+            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
+            <translation>メガは操作を拒否した 商品,許可と目的地を確認する</translation>
         </message>
         <message>
             <source>Invalid MEGA plans reply.</source>
@@ -3863,6 +3907,10 @@
             <translation>ファイル要求の結果は確認できませんでした. 再試する前にMEGAでファイル要求を確認してください.</translation>
         </message>
         <message>
+            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
+            <translation>MEGA は要求を拒否しました.フォルダには既に要求,共有または公開リンクがあるかどうかを確認してください.</translation>
+        </message>
+        <message>
             <source>This File Request is unavailable. Check its current status on MEGA.</source>
             <translation>このファイル要求は不可用です.MEGAで現在の状態を確認してください.</translation>
         </message>
@@ -3917,58 +3965,6 @@
         <message>
             <source>DriveFish M is locked.</source>
             <translation>メガフィッシュはロックされています</translation>
-        </message>
-        <message>
-            <source>Profile cleanup interrupted.</source>
-            <translation>プロファイルの整理が中断されました。</translation>
-        </message>
-        <message>
-            <source>Could not prepare this download. Check the file, destination, and available space.</source>
-            <translation>ダウンロードを準備できませんでした ファイル,目的地,利用可能なスペースを確認してください</translation>
-        </message>
-        <message>
-            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
-            <translation>選択したファイルを設定できませんでした.その名前,サイズ,権限と利用可能なRAMを確認してください.</translation>
-        </message>
-        <message>
-            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
-            <translation>ダウンロード拒否:ファイル変更,制限に達または保存不足.</translation>
-        </message>
-        <message>
-            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
-            <translation>クラウド変更拒否:名前衝突,変更物件または利用不可の目的地</translation>
-        </message>
-        <message>
-            <source>Device security code was not verified.</source>
-            <translation>端末のセキュリティコードを確認できませんでした。</translation>
-        </message>
-        <message>
-            <source>Remove saved sign-in</source>
-            <translation>保存されたサインインを削除する</translation>
-        </message>
-        <message>
-            <source>Could not save this sign-in.</source>
-            <translation>このサインインを保存できませんでした。</translation>
-        </message>
-        <message>
-            <source>Finish the shared upload before saving this sign-in.</source>
-            <translation>サインインを保存する前に、共有ファイルのアップロードを完了してください。</translation>
-        </message>
-        <message>
-            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
-            <translation>口座の詳細,MEGAメールリンクまたは復元キーを確認して再試してください.</translation>
-        </message>
-        <message>
-            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
-            <translation>公的なリンクやフォルダを開けられなかった.鍵,パスワード,リンクの有効期限を確認する.</translation>
-        </message>
-        <message>
-            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
-            <translation>メガは操作を拒否した 商品,許可と目的地を確認する</translation>
-        </message>
-        <message>
-            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
-            <translation>MEGA は要求を拒否しました.フォルダには既に要求,共有または公開リンクがあるかどうかを確認してください.</translation>
         </message>
     </context>
     <context>
@@ -4136,8 +4132,8 @@
             <translation>このファイルはDriveFishで開けられなかった.</translation>
         </message>
         <message>
-            <source>Open in Sailfish</source>
-            <translation>帆魚で開いている</translation>
+            <source>Open with…</source>
+            <translation>別のアプリで開く…</translation>
         </message>
     </context>
     <context>
@@ -4199,6 +4195,10 @@
         <message>
             <source>Open with…</source>
             <translation>別のアプリで開く…</translation>
+        </message>
+        <message>
+            <source>Save a copy</source>
+            <translation>保存する</translation>
         </message>
         <message>
             <source>Export and share</source>
@@ -4407,29 +4407,6 @@
         </message>
     </context>
     <context>
-        <name>OpenWithPage</name>
-        <message>
-            <source>Open with…</source>
-            <translation>別のアプリで開く…</translation>
-        </message>
-        <message>
-            <source>Preview in DriveFish M</source>
-            <translation>メガフィッシュのプレビュー</translation>
-        </message>
-        <message>
-            <source>Open in Sailfish</source>
-            <translation>帆魚で開いている</translation>
-        </message>
-        <message>
-            <source>Saves a copy in Downloads</source>
-            <translation>ダウンロードでコピー保存する</translation>
-        </message>
-        <message>
-            <source>Send a copy</source>
-            <translation>コピーを送って</translation>
-        </message>
-    </context>
-    <context>
         <name>PasteDialog</name>
         <message>
             <source>Copy here</source>
@@ -4597,12 +4574,12 @@
             <translation>継続する</translation>
         </message>
         <message>
-            <source>Delete encrypted offline copies</source>
-            <translation>暗号化したオフラインコピーを削除</translation>
-        </message>
-        <message>
             <source>Remove %1 from this phone?</source>
             <translation>この端末から %1 を削除しますか？</translation>
+        </message>
+        <message>
+            <source>Delete encrypted offline copies</source>
+            <translation>暗号化したオフラインコピーを削除</translation>
         </message>
         <message>
             <source>Removing the offline key makes any remaining copies unreadable.</source>
@@ -4829,6 +4806,14 @@
             <translation>安全な保管の要請が拒否されました</translation>
         </message>
         <message>
+            <source>This saved profile belongs to a different app identity.</source>
+            <translation>この保存済みプロファイルは別のアプリ ID に属しています。</translation>
+        </message>
+        <message>
+            <source>Sailfish Secrets denied profile removal.</source>
+            <translation>Sailfish Secrets がプロファイルの削除を拒否しました。</translation>
+        </message>
+        <message>
             <source>Secure storage outcome uncertain (service code %1). Restart the phone before recovery. Revoke uncertain remote sessions in the official client.</source>
             <translation>セキュリティストレージ結果は不確実 (サービスコード%1). リリカバリー前に電話を再起動.公式クライアントで不確定のリモートセッションをキャンセル.</translation>
         </message>
@@ -4901,6 +4886,10 @@
             <translation>メガフィッシュに戻って 解鎖を完了する</translation>
         </message>
         <message>
+            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
+            <translation>サインインを削除しました。オフラインコピーも削除するには、もう一度整理を実行してください。</translation>
+        </message>
+        <message>
             <source>Saved sign-in removed from this device.</source>
             <translation>このデバイスから保存されたログインが削除されました</translation>
         </message>
@@ -4911,18 +4900,6 @@
         <message>
             <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
             <translation>解鎖中断された メガフィッシュを開いて画面を解鎖してもう一度試してみてください</translation>
-        </message>
-        <message>
-            <source>This saved profile belongs to a different app identity.</source>
-            <translation>この保存済みプロファイルは別のアプリ ID に属しています。</translation>
-        </message>
-        <message>
-            <source>Sailfish Secrets denied profile removal.</source>
-            <translation>Sailfish Secrets がプロファイルの削除を拒否しました。</translation>
-        </message>
-        <message>
-            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
-            <translation>サインインを削除しました。オフラインコピーも削除するには、もう一度整理を実行してください。</translation>
         </message>
     </context>
     <context>

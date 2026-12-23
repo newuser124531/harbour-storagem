@@ -70,13 +70,18 @@ Page {
                 }
                 HubRow {
                     compactAction: true; arrow: false
-                    kind: "download"; title: qsTr("Open with…")
+                    kind: "document"; title: qsTr("Open with…")
                     visible: !page.entry.directory
                     enabled: page.ready
-                    onClicked: pageStack.push(Qt.resolvedUrl("OpenWithPage.qml"), {
-                        fileName: page.entry.name, itemId: page.entry.id, copyId: page.entry.copy,
-                        canPreview: !!page.entry.internalPreviewable
-                    })
+                    onClicked: liveAccount.openWithOffline(page.entry.copy, page.entry.id)
+                }
+                HubRow {
+                    compactAction: true; arrow: false
+                    kind: "download"
+                    title: qsTr("Save a copy")
+                    visible: !page.entry.directory
+                    enabled: page.ready
+                    onClicked: liveAccount.exportOffline(page.entry.copy, page.entry.id)
                 }
                 HubRow {
                     compactAction: true; arrow: false

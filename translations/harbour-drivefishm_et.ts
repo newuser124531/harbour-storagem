@@ -4,16 +4,16 @@
     <context>
         <name>AboutPage</name>
         <message>
-            <source>Diagnostic report copied</source>
-            <translation>Diagnostikaaruanne kopeeritud</translation>
-        </message>
-        <message>
             <source>An unofficial Sailfish OS client for MEGA cloud storage.</source>
             <translation>Mitteametlik Sailfish OS-i klient MEGA pilvesalvestuseks.</translation>
         </message>
         <message>
             <source>MEGA Terms of Service</source>
             <translation>MEGA teenusetingimused</translation>
+        </message>
+        <message>
+            <source>Diagnostic report copied</source>
+            <translation>Diagnostikaaruanne kopeeritud</translation>
         </message>
     </context>
     <context>
@@ -1973,6 +1973,10 @@
             <translation>Võrguühenduseta hoidlat ei õnnestunud teisaldada.</translation>
         </message>
         <message>
+            <source>Profile cleanup interrupted.</source>
+            <translation>Profiili puhastamine katkes.</translation>
+        </message>
+        <message>
             <source>Could not apply transfer speed settings.</source>
             <translation>- Ei saanud ülekande kiirusesseadmeid rakendada.</translation>
         </message>
@@ -2037,6 +2041,10 @@
             <translation>Ei saanud kaitsta ülekande reed.</translation>
         </message>
         <message>
+            <source>Could not prepare this download. Check the file, destination, and available space.</source>
+            <translation>Ma ei suutnud seda alla laadida.</translation>
+        </message>
+        <message>
             <source>A file with that name already exists in the destination folder.</source>
             <translation>Selle nimega faili on sihtkohti kajas juba olemas.</translation>
         </message>
@@ -2087,6 +2095,10 @@
         <message>
             <source>Preparing large upload…</source>
             <translation>Valmistan suure üleslaadimise...</translation>
+        </message>
+        <message>
+            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
+            <translation>Valitud faili ei ole võimalik paigaldada.</translation>
         </message>
         <message>
             <source>Could not clear private upload staging.</source>
@@ -2301,6 +2313,10 @@
             <translation>Keeldus</translation>
         </message>
         <message>
+            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
+            <translation>Lase alla lükatakse: faili on muutunud, piir on saavutatud või salvestamine ei ole piisav.</translation>
+        </message>
+        <message>
             <source>The file was saved. The private download progress folder could not be removed.</source>
             <translation>Faili salvestati.</translation>
         </message>
@@ -2402,6 +2418,10 @@
         <message>
             <source>Moved to Rubbish Bin.</source>
             <translation>Kohan prügipaika.</translation>
+        </message>
+        <message>
+            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
+            <translation>Pilve muutmine keeldus: nimi kokkupõrge, muudetud objekt või kättesaamatu sihtkoht.</translation>
         </message>
         <message>
             <source>Signed out of MEGA.</source>
@@ -2618,6 +2638,14 @@
             <translation>Kripteeritud offline ladustamine lahti.</translation>
         </message>
         <message>
+            <source>Device security code was not verified.</source>
+            <translation>Seadme turvakoodi ei kinnitatud.</translation>
+        </message>
+        <message>
+            <source>Remove saved sign-in</source>
+            <translation>Saavutatud sisselogimine eemaldatakse</translation>
+        </message>
+        <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
             <translation>Salvestatud MEGA istung on kehtetu. Valige sisse logida parooliga.</translation>
         </message>
@@ -2694,6 +2722,14 @@
             <translation>Ma ei suutnud selle kontoga siduda offline-laagist.</translation>
         </message>
         <message>
+            <source>Could not save this sign-in.</source>
+            <translation>Seda sisselogimist ei saanud salvestada.</translation>
+        </message>
+        <message>
+            <source>Finish the shared upload before saving this sign-in.</source>
+            <translation>Enne sisselogimise salvestamist lõpeta jagatud failide üleslaadimine.</translation>
+        </message>
+        <message>
             <source>Encrypted offline files belong to a different MEGA account.</source>
             <translation>Kripteeritud offline-failid kuuluvad erinevale MEGA kontole.</translation>
         </message>
@@ -2736,6 +2772,10 @@
         <message>
             <source>The local file is missing or no installed viewer could open it.</source>
             <translation>Kohalik fail on kadunud või installatud vaataja ei suutnud seda avada.</translation>
+        </message>
+        <message>
+            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
+            <translation>Kontrollige konto üksikasju, MEGA e-posti linkit või taastamislüki ja proovi uuesti.</translation>
         </message>
         <message>
             <source>Contacting MEGA…</source>
@@ -3094,8 +3134,12 @@
             <translation>Ma ei saanud offline-koopia autentimist.</translation>
         </message>
         <message>
-            <source>Use Export and open to view this file in another app.</source>
-            <translation>Kasuta Ekspordi ja avada, et vaadata seda faili teises rakenduses.</translation>
+            <source>Could not prepare a private preview.</source>
+            <translation>Ma ei suutnud ette valmistada isiklikku eelvaate.</translation>
+        </message>
+        <message>
+            <source>Preview unavailable</source>
+            <translation>Eeldus ei ole saadaval</translation>
         </message>
         <message>
             <source>Could not clear private preview staging.</source>
@@ -3104,10 +3148,6 @@
         <message>
             <source>Connect to Wi-Fi to download this preview.</source>
             <translation>Liigu Wi-Figa, et alla laadida selle esivaate.</translation>
-        </message>
-        <message>
-            <source>Could not prepare a private preview.</source>
-            <translation>Ma ei suutnud ette valmistada isiklikku eelvaate.</translation>
         </message>
         <message>
             <source>Preview cancelled.</source>
@@ -3120,10 +3160,6 @@
         <message>
             <source>Could not remove the private preview staging file.</source>
             <translation>Ei saanud eemaldada privaatne eelvaate staging faili.</translation>
-        </message>
-        <message>
-            <source>Preview unavailable. Use Open in Sailfish from the file's actions.</source>
-            <translation>Näite ei ole saadaval. Kasuta File'i toimingute põhjal "Ava Sailfish"</translation>
         </message>
         <message>
             <source>Cloud Drive</source>
@@ -3462,6 +3498,10 @@
             <translation>Kontot ei ole võimalik kasutada.</translation>
         </message>
         <message>
+            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
+            <translation>Avalik link või kaard ei suutnud avada.</translation>
+        </message>
+        <message>
             <source>Albums are unavailable.</source>
             <translation>Albumid pole saadaval.</translation>
         </message>
@@ -3476,6 +3516,10 @@
         <message>
             <source>File details are unavailable.</source>
             <translation>Faili üksikasjad ei ole kättesaadavad.</translation>
+        </message>
+        <message>
+            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
+            <translation>MEGA keeldus operatsioonist.</translation>
         </message>
         <message>
             <source>Invalid MEGA plans reply.</source>
@@ -3870,6 +3914,10 @@
             <translation>File Request'i tulemust ei kinnitatud. Kontrollige MEGA-s faili taotlused enne uuesti proovimist.</translation>
         </message>
         <message>
+            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
+            <translation>MEGA keeldus taotlusest. Kontrollige, kas kaardil on juba taotlus, jagamine või avalik side.</translation>
+        </message>
+        <message>
             <source>This File Request is unavailable. Check its current status on MEGA.</source>
             <translation>See faili taotlus pole saadaval. Kontrollige selle praegust seisundit MEGA-s.</translation>
         </message>
@@ -3924,58 +3972,6 @@
         <message>
             <source>DriveFish M is locked.</source>
             <translation>DriveFish M on lukus.</translation>
-        </message>
-        <message>
-            <source>Profile cleanup interrupted.</source>
-            <translation>Profiili puhastamine katkes.</translation>
-        </message>
-        <message>
-            <source>Could not prepare this download. Check the file, destination, and available space.</source>
-            <translation>Ma ei suutnud seda alla laadida.</translation>
-        </message>
-        <message>
-            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
-            <translation>Valitud faili ei ole võimalik paigaldada.</translation>
-        </message>
-        <message>
-            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
-            <translation>Lase alla lükatakse: faili on muutunud, piir on saavutatud või salvestamine ei ole piisav.</translation>
-        </message>
-        <message>
-            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
-            <translation>Pilve muutmine keeldus: nimi kokkupõrge, muudetud objekt või kättesaamatu sihtkoht.</translation>
-        </message>
-        <message>
-            <source>Device security code was not verified.</source>
-            <translation>Seadme turvakoodi ei kinnitatud.</translation>
-        </message>
-        <message>
-            <source>Remove saved sign-in</source>
-            <translation>Saavutatud sisselogimine eemaldatakse</translation>
-        </message>
-        <message>
-            <source>Could not save this sign-in.</source>
-            <translation>Seda sisselogimist ei saanud salvestada.</translation>
-        </message>
-        <message>
-            <source>Finish the shared upload before saving this sign-in.</source>
-            <translation>Enne sisselogimise salvestamist lõpeta jagatud failide üleslaadimine.</translation>
-        </message>
-        <message>
-            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
-            <translation>Kontrollige konto üksikasju, MEGA e-posti linkit või taastamislüki ja proovi uuesti.</translation>
-        </message>
-        <message>
-            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
-            <translation>Avalik link või kaard ei suutnud avada.</translation>
-        </message>
-        <message>
-            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
-            <translation>MEGA keeldus operatsioonist.</translation>
-        </message>
-        <message>
-            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
-            <translation>MEGA keeldus taotlusest. Kontrollige, kas kaardil on juba taotlus, jagamine või avalik side.</translation>
         </message>
     </context>
     <context>
@@ -4143,8 +4139,8 @@
             <translation>Seda faili ei saanud DriveFishis avada.</translation>
         </message>
         <message>
-            <source>Open in Sailfish</source>
-            <translation>Päris lahti</translation>
+            <source>Open with…</source>
+            <translation>Ava rakendusega…</translation>
         </message>
     </context>
     <context>
@@ -4206,6 +4202,10 @@
         <message>
             <source>Open with…</source>
             <translation>Ava rakendusega…</translation>
+        </message>
+        <message>
+            <source>Save a copy</source>
+            <translation>Hoia koopia</translation>
         </message>
         <message>
             <source>Export and share</source>
@@ -4414,29 +4414,6 @@
         </message>
     </context>
     <context>
-        <name>OpenWithPage</name>
-        <message>
-            <source>Open with…</source>
-            <translation>Ava rakendusega…</translation>
-        </message>
-        <message>
-            <source>Preview in DriveFish M</source>
-            <translation>Eesitus DriveFishis</translation>
-        </message>
-        <message>
-            <source>Open in Sailfish</source>
-            <translation>Päris lahti</translation>
-        </message>
-        <message>
-            <source>Saves a copy in Downloads</source>
-            <translation>Salvestatakse koopia alla laadimisse</translation>
-        </message>
-        <message>
-            <source>Send a copy</source>
-            <translation>Saada koopia.</translation>
-        </message>
-    </context>
-    <context>
         <name>PasteDialog</name>
         <message>
             <source>Copy here</source>
@@ -4604,12 +4581,12 @@
             <translation>Jätkake edasi</translation>
         </message>
         <message>
-            <source>Delete encrypted offline copies</source>
-            <translation>Kustuta krüptitud võrguühenduseta koopiad</translation>
-        </message>
-        <message>
             <source>Remove %1 from this phone?</source>
             <translation>Kas eemaldada %1 sellest telefonist?</translation>
+        </message>
+        <message>
+            <source>Delete encrypted offline copies</source>
+            <translation>Kustuta krüptitud võrguühenduseta koopiad</translation>
         </message>
         <message>
             <source>Removing the offline key makes any remaining copies unreadable.</source>
@@ -4836,6 +4813,14 @@
             <translation>Turvalise ladustamise taotlus keeldus.</translation>
         </message>
         <message>
+            <source>This saved profile belongs to a different app identity.</source>
+            <translation>See salvestatud profiil kuulub teisele rakenduse identiteedile.</translation>
+        </message>
+        <message>
+            <source>Sailfish Secrets denied profile removal.</source>
+            <translation>Sailfish Secrets keelas profiili eemaldamise.</translation>
+        </message>
+        <message>
             <source>Secure storage outcome uncertain (service code %1). Restart the phone before recovery. Revoke uncertain remote sessions in the official client.</source>
             <translation>Turvaline salvestus tulemused ebaselged (teenuse kood %1).</translation>
         </message>
@@ -4908,6 +4893,10 @@
             <translation>Mine tagasi DriveFishisse, et lõpetada lukkumine.</translation>
         </message>
         <message>
+            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
+            <translation>Sisselogimine eemaldati. Käivita puhastamine uuesti, et kustutada võrguühenduseta koopiad.</translation>
+        </message>
+        <message>
             <source>Saved sign-in removed from this device.</source>
             <translation>Saavutatud sisselogimine eemaldati sellest seadmest.</translation>
         </message>
@@ -4918,18 +4907,6 @@
         <message>
             <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
             <translation>Püüa uuesti, kui DriveFish M on avatud ja ekraan lahti.</translation>
-        </message>
-        <message>
-            <source>This saved profile belongs to a different app identity.</source>
-            <translation>See salvestatud profiil kuulub teisele rakenduse identiteedile.</translation>
-        </message>
-        <message>
-            <source>Sailfish Secrets denied profile removal.</source>
-            <translation>Sailfish Secrets keelas profiili eemaldamise.</translation>
-        </message>
-        <message>
-            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
-            <translation>Sisselogimine eemaldati. Käivita puhastamine uuesti, et kustutada võrguühenduseta koopiad.</translation>
         </message>
     </context>
     <context>

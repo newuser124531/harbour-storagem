@@ -4,16 +4,16 @@
     <context>
         <name>AboutPage</name>
         <message>
-            <source>Diagnostic report copied</source>
-            <translation>진단 보고서를 복사했습니다</translation>
-        </message>
-        <message>
             <source>An unofficial Sailfish OS client for MEGA cloud storage.</source>
             <translation>MEGA 클라우드 저장소용 비공식 Sailfish OS 클라이언트입니다.</translation>
         </message>
         <message>
             <source>MEGA Terms of Service</source>
             <translation>MEGA 서비스 약관</translation>
+        </message>
+        <message>
+            <source>Diagnostic report copied</source>
+            <translation>진단 보고서를 복사했습니다</translation>
         </message>
     </context>
     <context>
@@ -1973,6 +1973,10 @@
             <translation>오프라인 보관함을 이동할 수 없습니다.</translation>
         </message>
         <message>
+            <source>Profile cleanup interrupted.</source>
+            <translation>프로필 정리가 중단되었습니다.</translation>
+        </message>
+        <message>
             <source>Could not apply transfer speed settings.</source>
             <translation>전송 속도 설정을 적용할 수 없었습니다.</translation>
         </message>
@@ -2037,6 +2041,10 @@
             <translation>보호된 전송 줄을 저장할 수 없었습니다.</translation>
         </message>
         <message>
+            <source>Could not prepare this download. Check the file, destination, and available space.</source>
+            <translation>이 다운로드 준비할 수 없었어요 파일, 목적지 및 사용 가능한 공간을 확인하세요</translation>
+        </message>
+        <message>
             <source>A file with that name already exists in the destination folder.</source>
             <translation>그 이름의 파일은 이미 목적지 폴더에 있습니다.</translation>
         </message>
@@ -2087,6 +2095,10 @@
         <message>
             <source>Preparing large upload…</source>
             <translation>큰 업로드 준비...</translation>
+        </message>
+        <message>
+            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
+            <translation>선택된 파일의 주소를 확인할 수 없습니다. 이름, 크기와 권한 및 사용 가능한 램을 확인합니다.</translation>
         </message>
         <message>
             <source>Could not clear private upload staging.</source>
@@ -2301,6 +2313,10 @@
             <translation>거절</translation>
         </message>
         <message>
+            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
+            <translation>다운로드 거부: 파일 변경, 제한이 달성되거나 저장량이 부족합니다.</translation>
+        </message>
+        <message>
             <source>The file was saved. The private download progress folder could not be removed.</source>
             <translation>파일은 저장되었습니다. 개인 다운로드 진행 폴더는 삭제할 수 없었습니다.</translation>
         </message>
@@ -2401,6 +2417,10 @@
         <message>
             <source>Moved to Rubbish Bin.</source>
             <translation>쓰레기통으로 옮겨</translation>
+        </message>
+        <message>
+            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
+            <translation>클라우드 변경 거부: 이름 충돌, 변경된 항목 또는 사용할 수 없는 목적지</translation>
         </message>
         <message>
             <source>Signed out of MEGA.</source>
@@ -2615,6 +2635,14 @@
             <translation>암호화된 오프라인 저장소 잠금 해제</translation>
         </message>
         <message>
+            <source>Device security code was not verified.</source>
+            <translation>기기 보안 코드를 확인하지 못했습니다.</translation>
+        </message>
+        <message>
+            <source>Remove saved sign-in</source>
+            <translation>저장된 로그인 삭제</translation>
+        </message>
+        <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
             <translation>저장된 MEGA 세션은 무효입니다. 비밀번호로 로그인하세요</translation>
         </message>
@@ -2691,6 +2719,14 @@
             <translation>이 계정에 오프라인 저장소를 연결할 수 없었습니다.</translation>
         </message>
         <message>
+            <source>Could not save this sign-in.</source>
+            <translation>이 로그인 정보를 저장할 수 없습니다.</translation>
+        </message>
+        <message>
+            <source>Finish the shared upload before saving this sign-in.</source>
+            <translation>이 로그인 정보를 저장하기 전에 공유 파일 업로드를 완료하세요.</translation>
+        </message>
+        <message>
             <source>Encrypted offline files belong to a different MEGA account.</source>
             <translation>암호화된 오프라인 파일들은 다른 메가 계정에 속한다.</translation>
         </message>
@@ -2733,6 +2769,10 @@
         <message>
             <source>The local file is missing or no installed viewer could open it.</source>
             <translation>로컬 파일은 없어지거나 설치된 시청자가 열 수 없습니다.</translation>
+        </message>
+        <message>
+            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
+            <translation>계정 세부사항, MEGA 이메일 링크 또는 복구 키를 확인하고 다시 시도하십시오.</translation>
         </message>
         <message>
             <source>Contacting MEGA…</source>
@@ -3091,8 +3131,12 @@
             <translation>오프라인 복사본을 인증할 수 없었습니다.</translation>
         </message>
         <message>
-            <source>Use Export and open to view this file in another app.</source>
-            <translation>다른 앱에서 이 파일을 보기 위해 Export을 사용하여 열 수 있습니다.</translation>
+            <source>Could not prepare a private preview.</source>
+            <translation>개인 미리보기를 준비할 수 없었어요</translation>
+        </message>
+        <message>
+            <source>Preview unavailable</source>
+            <translation>미리보기 가동되지 않습니다</translation>
         </message>
         <message>
             <source>Could not clear private preview staging.</source>
@@ -3101,10 +3145,6 @@
         <message>
             <source>Connect to Wi-Fi to download this preview.</source>
             <translation>이 미리보기 다운로드 하기 위해 와이파이를 연결하세요.</translation>
-        </message>
-        <message>
-            <source>Could not prepare a private preview.</source>
-            <translation>개인 미리보기를 준비할 수 없었어요</translation>
         </message>
         <message>
             <source>Preview cancelled.</source>
@@ -3117,10 +3157,6 @@
         <message>
             <source>Could not remove the private preview staging file.</source>
             <translation>개인 미리보기 스테이징 파일을 제거할 수 없었습니다.</translation>
-        </message>
-        <message>
-            <source>Preview unavailable. Use Open in Sailfish from the file's actions.</source>
-            <translation>미리보기 가동이 불가능합니다. 파일의 동작에서 Sailfish에 열기를 사용하세요.</translation>
         </message>
         <message>
             <source>Cloud Drive</source>
@@ -3459,6 +3495,10 @@
             <translation>계정 활동은 불가능합니다.</translation>
         </message>
         <message>
+            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
+            <translation>공개 링크나 폴더는 열 수 없습니다. 키, 비밀번호 및 링크 만료 여부를 확인하세요.</translation>
+        </message>
+        <message>
             <source>Albums are unavailable.</source>
             <translation>음반은 사용할 수 없습니다.</translation>
         </message>
@@ -3473,6 +3513,10 @@
         <message>
             <source>File details are unavailable.</source>
             <translation>파일 세부 사항은 없습니다.</translation>
+        </message>
+        <message>
+            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
+            <translation>메가 작전을 거부했지 항목, 허가 및 목적지를 확인해</translation>
         </message>
         <message>
             <source>Invalid MEGA plans reply.</source>
@@ -3863,6 +3907,10 @@
             <translation>파일 요청 결과 확인되지 않았습니다. 다시 시도하기 전에 MEGA에서 파일 요청을 확인하십시오.</translation>
         </message>
         <message>
+            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
+            <translation>메가 는 요청 을 거부 하였다. 폴더 에 이미 요청, 공유 또는 공개 링크 가 있는지 확인 하십시오.</translation>
+        </message>
+        <message>
             <source>This File Request is unavailable. Check its current status on MEGA.</source>
             <translation>이 파일 요청은 사용할 수 없습니다. MEGA에서 현재 상태를 확인하세요.</translation>
         </message>
@@ -3917,58 +3965,6 @@
         <message>
             <source>DriveFish M is locked.</source>
             <translation>메가피쉬는 잠겨있어요</translation>
-        </message>
-        <message>
-            <source>Profile cleanup interrupted.</source>
-            <translation>프로필 정리가 중단되었습니다.</translation>
-        </message>
-        <message>
-            <source>Could not prepare this download. Check the file, destination, and available space.</source>
-            <translation>이 다운로드 준비할 수 없었어요 파일, 목적지 및 사용 가능한 공간을 확인하세요</translation>
-        </message>
-        <message>
-            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
-            <translation>선택된 파일의 주소를 확인할 수 없습니다. 이름, 크기와 권한 및 사용 가능한 램을 확인합니다.</translation>
-        </message>
-        <message>
-            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
-            <translation>다운로드 거부: 파일 변경, 제한이 달성되거나 저장량이 부족합니다.</translation>
-        </message>
-        <message>
-            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
-            <translation>클라우드 변경 거부: 이름 충돌, 변경된 항목 또는 사용할 수 없는 목적지</translation>
-        </message>
-        <message>
-            <source>Device security code was not verified.</source>
-            <translation>기기 보안 코드를 확인하지 못했습니다.</translation>
-        </message>
-        <message>
-            <source>Remove saved sign-in</source>
-            <translation>저장된 로그인 삭제</translation>
-        </message>
-        <message>
-            <source>Could not save this sign-in.</source>
-            <translation>이 로그인 정보를 저장할 수 없습니다.</translation>
-        </message>
-        <message>
-            <source>Finish the shared upload before saving this sign-in.</source>
-            <translation>이 로그인 정보를 저장하기 전에 공유 파일 업로드를 완료하세요.</translation>
-        </message>
-        <message>
-            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
-            <translation>계정 세부사항, MEGA 이메일 링크 또는 복구 키를 확인하고 다시 시도하십시오.</translation>
-        </message>
-        <message>
-            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
-            <translation>공개 링크나 폴더는 열 수 없습니다. 키, 비밀번호 및 링크 만료 여부를 확인하세요.</translation>
-        </message>
-        <message>
-            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
-            <translation>메가 작전을 거부했지 항목, 허가 및 목적지를 확인해</translation>
-        </message>
-        <message>
-            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
-            <translation>메가 는 요청 을 거부 하였다. 폴더 에 이미 요청, 공유 또는 공개 링크 가 있는지 확인 하십시오.</translation>
         </message>
     </context>
     <context>
@@ -4136,8 +4132,8 @@
             <translation>이 파일은 메가피쉬에서 열 수 없었습니다.</translation>
         </message>
         <message>
-            <source>Open in Sailfish</source>
-            <translation>⁇ 어에서 열리는</translation>
+            <source>Open with…</source>
+            <translation>연결 프로그램…</translation>
         </message>
     </context>
     <context>
@@ -4199,6 +4195,10 @@
         <message>
             <source>Open with…</source>
             <translation>연결 프로그램…</translation>
+        </message>
+        <message>
+            <source>Save a copy</source>
+            <translation>복사본을 저장</translation>
         </message>
         <message>
             <source>Export and share</source>
@@ -4407,29 +4407,6 @@
         </message>
     </context>
     <context>
-        <name>OpenWithPage</name>
-        <message>
-            <source>Open with…</source>
-            <translation>연결 프로그램…</translation>
-        </message>
-        <message>
-            <source>Preview in DriveFish M</source>
-            <translation>메가피쉬에서 미리보기</translation>
-        </message>
-        <message>
-            <source>Open in Sailfish</source>
-            <translation>⁇ 어에서 열리는</translation>
-        </message>
-        <message>
-            <source>Saves a copy in Downloads</source>
-            <translation>다운로드에서 복사본을 저장합니다</translation>
-        </message>
-        <message>
-            <source>Send a copy</source>
-            <translation>복사본을 보내</translation>
-        </message>
-    </context>
-    <context>
         <name>PasteDialog</name>
         <message>
             <source>Copy here</source>
@@ -4597,12 +4574,12 @@
             <translation>계속</translation>
         </message>
         <message>
-            <source>Delete encrypted offline copies</source>
-            <translation>암호화된 오프라인 사본 삭제</translation>
-        </message>
-        <message>
             <source>Remove %1 from this phone?</source>
             <translation>이 휴대전화에서 %1을(를) 제거할까요?</translation>
+        </message>
+        <message>
+            <source>Delete encrypted offline copies</source>
+            <translation>암호화된 오프라인 사본 삭제</translation>
         </message>
         <message>
             <source>Removing the offline key makes any remaining copies unreadable.</source>
@@ -4829,6 +4806,14 @@
             <translation>보안 저장 요청은 거절당했습니다.</translation>
         </message>
         <message>
+            <source>This saved profile belongs to a different app identity.</source>
+            <translation>이 프로필은 다른 앱 식별자에 속해 있습니다.</translation>
+        </message>
+        <message>
+            <source>Sailfish Secrets denied profile removal.</source>
+            <translation>Sailfish Secrets에서 프로필 제거를 거부했습니다.</translation>
+        </message>
+        <message>
             <source>Secure storage outcome uncertain (service code %1). Restart the phone before recovery. Revoke uncertain remote sessions in the official client.</source>
             <translation>보안 저장 결과 불확실 (서비스 코드 %1). 복구 전에 전화를 다시 시작하십시오. 공식 클라이언트에서 불확실한 원격 세션을 취소합니다.</translation>
         </message>
@@ -4901,6 +4886,10 @@
             <translation>메가피쉬로 돌아가 잠금을 풀을 수 있게 해</translation>
         </message>
         <message>
+            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
+            <translation>로그인 정보를 제거했습니다. 오프라인 사본을 제거하려면 정리를 다시 실행하세요.</translation>
+        </message>
+        <message>
             <source>Saved sign-in removed from this device.</source>
             <translation>이 장치에서 저장된 로그인 삭제</translation>
         </message>
@@ -4911,18 +4900,6 @@
         <message>
             <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
             <translation>잠금 해제 중단된 상태입니다. 메가피쉬를 열어 화면을 열고 다시 시도해보세요.</translation>
-        </message>
-        <message>
-            <source>This saved profile belongs to a different app identity.</source>
-            <translation>이 프로필은 다른 앱 식별자에 속해 있습니다.</translation>
-        </message>
-        <message>
-            <source>Sailfish Secrets denied profile removal.</source>
-            <translation>Sailfish Secrets에서 프로필 제거를 거부했습니다.</translation>
-        </message>
-        <message>
-            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
-            <translation>로그인 정보를 제거했습니다. 오프라인 사본을 제거하려면 정리를 다시 실행하세요.</translation>
         </message>
     </context>
     <context>

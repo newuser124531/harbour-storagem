@@ -74,9 +74,7 @@ Page {
                     visible: !rubbish && !entry.directory && entry.canDownload
                     kind: "document"
                     title: qsTr("Open with…")
-                    onClicked: pageStack.push(Qt.resolvedUrl("OpenWithPage.qml"), {
-                        fileName: entry.name, itemId: itemId, canPreview: liveAccount.canPreview(entry, false)
-                    })
+                    onClicked: page.closeThen(function() { liveAccount.openWithCloud(itemId) })
                 }
                 HubRow { compactAction: true; arrow: false;
                     visible: !rubbish && !entry.directory && entry.canDownload

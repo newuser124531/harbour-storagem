@@ -4,16 +4,16 @@
     <context>
         <name>AboutPage</name>
         <message>
-            <source>Diagnostic report copied</source>
-            <translation>Diagnoserapport gekopieerd</translation>
-        </message>
-        <message>
             <source>An unofficial Sailfish OS client for MEGA cloud storage.</source>
             <translation>Een onofficiële Sailfish OS-client voor MEGA-cloudopslag.</translation>
         </message>
         <message>
             <source>MEGA Terms of Service</source>
             <translation>Servicevoorwaarden van MEGA</translation>
+        </message>
+        <message>
+            <source>Diagnostic report copied</source>
+            <translation>Diagnoserapport gekopieerd</translation>
         </message>
     </context>
     <context>
@@ -1973,6 +1973,10 @@
             <translation>Kan de offlinekluis niet verplaatsen.</translation>
         </message>
         <message>
+            <source>Profile cleanup interrupted.</source>
+            <translation>Het opschonen van het profiel is onderbroken.</translation>
+        </message>
+        <message>
             <source>Could not apply transfer speed settings.</source>
             <translation>De snelheidsinstellingen van de overdracht konden niet worden toegepast.</translation>
         </message>
@@ -2037,6 +2041,10 @@
             <translation>Ik kon de beschermde transfer wachtrij niet opslaan.</translation>
         </message>
         <message>
+            <source>Could not prepare this download. Check the file, destination, and available space.</source>
+            <translation>Ik kon deze download niet voorbereiden.</translation>
+        </message>
+        <message>
             <source>A file with that name already exists in the destination folder.</source>
             <translation>Een bestand met die naam bestaat al in de bestemmingsscherm.</translation>
         </message>
@@ -2087,6 +2095,10 @@
         <message>
             <source>Preparing large upload…</source>
             <translation>Ik maak grote uploads...</translation>
+        </message>
+        <message>
+            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
+            <translation>Ik kon het geselecteerde bestand niet in kaart brengen.</translation>
         </message>
         <message>
             <source>Could not clear private upload staging.</source>
@@ -2301,6 +2313,10 @@
             <translation>Weigerd</translation>
         </message>
         <message>
+            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
+            <translation>Download geweigerd: bestand is gewijzigd, de limiet is bereikt of er is onvoldoende opslag.</translation>
+        </message>
+        <message>
             <source>The file was saved. The private download progress folder could not be removed.</source>
             <translation>Het bestand is opgeslagen. De privé-aflaad- folder kon niet worden verwijderd.</translation>
         </message>
@@ -2402,6 +2418,10 @@
         <message>
             <source>Moved to Rubbish Bin.</source>
             <translation>Verhuisd naar de vuilnisbak.</translation>
+        </message>
+        <message>
+            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
+            <translation>Cloud-wijziging geweigerd: naamcollisie, gewijzigd item of niet beschikbaar bestemming.</translation>
         </message>
         <message>
             <source>Signed out of MEGA.</source>
@@ -2618,6 +2638,14 @@
             <translation>Gecodeerde offline opslag ontgrendeld.</translation>
         </message>
         <message>
+            <source>Device security code was not verified.</source>
+            <translation>De beveiligingscode van het apparaat is niet geverifieerd.</translation>
+        </message>
+        <message>
+            <source>Remove saved sign-in</source>
+            <translation>Verwijder opgeslagen inlog</translation>
+        </message>
+        <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
             <translation>De opgeslagen MEGA-sessie is ongeldig. Selecteer Login met wachtwoord.</translation>
         </message>
@@ -2694,6 +2722,14 @@
             <translation>Kan offline opslag niet aan dit account koppelen.</translation>
         </message>
         <message>
+            <source>Could not save this sign-in.</source>
+            <translation>Deze aanmelding kon niet worden opgeslagen.</translation>
+        </message>
+        <message>
+            <source>Finish the shared upload before saving this sign-in.</source>
+            <translation>Voltooi het uploaden van de gedeelde bestanden voordat je deze aanmelding opslaat.</translation>
+        </message>
+        <message>
             <source>Encrypted offline files belong to a different MEGA account.</source>
             <translation>Gecodeerde offline bestanden behoren tot een ander MEGA-account.</translation>
         </message>
@@ -2736,6 +2772,10 @@
         <message>
             <source>The local file is missing or no installed viewer could open it.</source>
             <translation>Het lokale bestand is ontbrekend of geen geïnstalleerde kijker kon het openen.</translation>
+        </message>
+        <message>
+            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
+            <translation>Controleer de accountgegevens, MEGA-e-maillink of herstelsleutel en probeer het opnieuw.</translation>
         </message>
         <message>
             <source>Contacting MEGA…</source>
@@ -3094,8 +3134,12 @@
             <translation>Kan de offline kopie niet authenticeren.</translation>
         </message>
         <message>
-            <source>Use Export and open to view this file in another app.</source>
-            <translation>Gebruik Export en open om dit bestand in een andere app te bekijken.</translation>
+            <source>Could not prepare a private preview.</source>
+            <translation>Ik kon geen privévoorskou voorbereiden.</translation>
+        </message>
+        <message>
+            <source>Preview unavailable</source>
+            <translation>Voorbeeld niet beschikbaar</translation>
         </message>
         <message>
             <source>Could not clear private preview staging.</source>
@@ -3104,10 +3148,6 @@
         <message>
             <source>Connect to Wi-Fi to download this preview.</source>
             <translation>Verbind je aan Wi-Fi om deze voorskou te downloaden.</translation>
-        </message>
-        <message>
-            <source>Could not prepare a private preview.</source>
-            <translation>Ik kon geen privévoorskou voorbereiden.</translation>
         </message>
         <message>
             <source>Preview cancelled.</source>
@@ -3120,10 +3160,6 @@
         <message>
             <source>Could not remove the private preview staging file.</source>
             <translation>Ik kon het privé-voorbeeld niet verwijderen.</translation>
-        </message>
-        <message>
-            <source>Preview unavailable. Use Open in Sailfish from the file's actions.</source>
-            <translation>Gebruik Open in Sailfish uit de actie van het bestand.</translation>
         </message>
         <message>
             <source>Cloud Drive</source>
@@ -3462,6 +3498,10 @@
             <translation>Account activiteit is niet beschikbaar.</translation>
         </message>
         <message>
+            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
+            <translation>De openbare link of map kon niet worden geopend. Controleer de sleutel, het wachtwoord en de vervaldatum van de link.</translation>
+        </message>
+        <message>
             <source>Albums are unavailable.</source>
             <translation>Albums zijn niet beschikbaar.</translation>
         </message>
@@ -3476,6 +3516,10 @@
         <message>
             <source>File details are unavailable.</source>
             <translation>De gegevens zijn niet beschikbaar.</translation>
+        </message>
+        <message>
+            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
+            <translation>MEGA weigerde de operatie.</translation>
         </message>
         <message>
             <source>Invalid MEGA plans reply.</source>
@@ -3870,6 +3914,10 @@
             <translation>Het resultaat van het bestandsaanvraag niet bevestigd. Controleer de bestandsanvraag op MEGA voordat u opnieuw probeert.</translation>
         </message>
         <message>
+            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
+            <translation>MEGA heeft het verzoek geweigerd. Controleer of de map al een verzoek, deel of publieke link bevat.</translation>
+        </message>
+        <message>
             <source>This File Request is unavailable. Check its current status on MEGA.</source>
             <translation>Dit bestandsaanvraag is niet beschikbaar. Controleer de huidige status op MEGA.</translation>
         </message>
@@ -3924,58 +3972,6 @@
         <message>
             <source>DriveFish M is locked.</source>
             <translation>DriveFish M is gesloten.</translation>
-        </message>
-        <message>
-            <source>Profile cleanup interrupted.</source>
-            <translation>Het opschonen van het profiel is onderbroken.</translation>
-        </message>
-        <message>
-            <source>Could not prepare this download. Check the file, destination, and available space.</source>
-            <translation>Ik kon deze download niet voorbereiden.</translation>
-        </message>
-        <message>
-            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
-            <translation>Ik kon het geselecteerde bestand niet in kaart brengen.</translation>
-        </message>
-        <message>
-            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
-            <translation>Download geweigerd: bestand is gewijzigd, de limiet is bereikt of er is onvoldoende opslag.</translation>
-        </message>
-        <message>
-            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
-            <translation>Cloud-wijziging geweigerd: naamcollisie, gewijzigd item of niet beschikbaar bestemming.</translation>
-        </message>
-        <message>
-            <source>Device security code was not verified.</source>
-            <translation>De beveiligingscode van het apparaat is niet geverifieerd.</translation>
-        </message>
-        <message>
-            <source>Remove saved sign-in</source>
-            <translation>Verwijder opgeslagen inlog</translation>
-        </message>
-        <message>
-            <source>Could not save this sign-in.</source>
-            <translation>Deze aanmelding kon niet worden opgeslagen.</translation>
-        </message>
-        <message>
-            <source>Finish the shared upload before saving this sign-in.</source>
-            <translation>Voltooi het uploaden van de gedeelde bestanden voordat je deze aanmelding opslaat.</translation>
-        </message>
-        <message>
-            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
-            <translation>Controleer de accountgegevens, MEGA-e-maillink of herstelsleutel en probeer het opnieuw.</translation>
-        </message>
-        <message>
-            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
-            <translation>De openbare link of map kon niet worden geopend. Controleer de sleutel, het wachtwoord en de vervaldatum van de link.</translation>
-        </message>
-        <message>
-            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
-            <translation>MEGA weigerde de operatie.</translation>
-        </message>
-        <message>
-            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
-            <translation>MEGA heeft het verzoek geweigerd. Controleer of de map al een verzoek, deel of publieke link bevat.</translation>
         </message>
     </context>
     <context>
@@ -4143,8 +4139,8 @@
             <translation>Dit bestand kon niet geopend worden in DriveFish M.</translation>
         </message>
         <message>
-            <source>Open in Sailfish</source>
-            <translation>Open in de zeilvissen</translation>
+            <source>Open with…</source>
+            <translation>Openen met…</translation>
         </message>
     </context>
     <context>
@@ -4206,6 +4202,10 @@
         <message>
             <source>Open with…</source>
             <translation>Openen met…</translation>
+        </message>
+        <message>
+            <source>Save a copy</source>
+            <translation>Een kopie bewaren</translation>
         </message>
         <message>
             <source>Export and share</source>
@@ -4414,29 +4414,6 @@
         </message>
     </context>
     <context>
-        <name>OpenWithPage</name>
-        <message>
-            <source>Open with…</source>
-            <translation>Openen met…</translation>
-        </message>
-        <message>
-            <source>Preview in DriveFish M</source>
-            <translation>Voorbeeld in DriveFish M</translation>
-        </message>
-        <message>
-            <source>Open in Sailfish</source>
-            <translation>Open in de zeilvissen</translation>
-        </message>
-        <message>
-            <source>Saves a copy in Downloads</source>
-            <translation>Een kopie opslaan in Downloads</translation>
-        </message>
-        <message>
-            <source>Send a copy</source>
-            <translation>Stuur een kopie .</translation>
-        </message>
-    </context>
-    <context>
         <name>PasteDialog</name>
         <message>
             <source>Copy here</source>
@@ -4604,12 +4581,12 @@
             <translation>Ga door</translation>
         </message>
         <message>
-            <source>Delete encrypted offline copies</source>
-            <translation>Versleutelde offlinekopieën verwijderen</translation>
-        </message>
-        <message>
             <source>Remove %1 from this phone?</source>
             <translation>%1 van deze telefoon verwijderen?</translation>
+        </message>
+        <message>
+            <source>Delete encrypted offline copies</source>
+            <translation>Versleutelde offlinekopieën verwijderen</translation>
         </message>
         <message>
             <source>Removing the offline key makes any remaining copies unreadable.</source>
@@ -4836,6 +4813,14 @@
             <translation>Veilig opslag verzoek geweigerd.</translation>
         </message>
         <message>
+            <source>This saved profile belongs to a different app identity.</source>
+            <translation>Dit opgeslagen profiel hoort bij een andere app-identiteit.</translation>
+        </message>
+        <message>
+            <source>Sailfish Secrets denied profile removal.</source>
+            <translation>Sailfish Secrets stond het verwijderen van het profiel niet toe.</translation>
+        </message>
+        <message>
             <source>Secure storage outcome uncertain (service code %1). Restart the phone before recovery. Revoke uncertain remote sessions in the official client.</source>
             <translation>Beveiligde opslagresultaat onzeker (servicecode %1). Herstarten van de telefoon voordat het wordt hersteld.</translation>
         </message>
@@ -4908,6 +4893,10 @@
             <translation>Terug naar DriveFish M om het openen af te sluiten.</translation>
         </message>
         <message>
+            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
+            <translation>Aanmelding verwijderd. Voer de opschoning opnieuw uit om de offlinekopieën te verwijderen.</translation>
+        </message>
+        <message>
             <source>Saved sign-in removed from this device.</source>
             <translation>De gespaarde inlog is verwijderd van dit apparaat.</translation>
         </message>
@@ -4918,18 +4907,6 @@
         <message>
             <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
             <translation>Probeer het opnieuw met DriveFish M open en het scherm los.</translation>
-        </message>
-        <message>
-            <source>This saved profile belongs to a different app identity.</source>
-            <translation>Dit opgeslagen profiel hoort bij een andere app-identiteit.</translation>
-        </message>
-        <message>
-            <source>Sailfish Secrets denied profile removal.</source>
-            <translation>Sailfish Secrets stond het verwijderen van het profiel niet toe.</translation>
-        </message>
-        <message>
-            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
-            <translation>Aanmelding verwijderd. Voer de opschoning opnieuw uit om de offlinekopieën te verwijderen.</translation>
         </message>
     </context>
     <context>

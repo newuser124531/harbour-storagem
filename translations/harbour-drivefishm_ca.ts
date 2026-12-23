@@ -4,16 +4,16 @@
     <context>
         <name>AboutPage</name>
         <message>
-            <source>Diagnostic report copied</source>
-            <translation>S’ha copiat l’informe de diagnòstic</translation>
-        </message>
-        <message>
             <source>An unofficial Sailfish OS client for MEGA cloud storage.</source>
             <translation>Un client no oficial de l'emmagatzematge al núvol de MEGA per a Sailfish OS.</translation>
         </message>
         <message>
             <source>MEGA Terms of Service</source>
             <translation>Condicions del servei de MEGA</translation>
+        </message>
+        <message>
+            <source>Diagnostic report copied</source>
+            <translation>S’ha copiat l’informe de diagnòstic</translation>
         </message>
     </context>
     <context>
@@ -1973,6 +1973,10 @@
             <translation>No s'ha pogut moure el dipòsit fora de línia.</translation>
         </message>
         <message>
+            <source>Profile cleanup interrupted.</source>
+            <translation>S'ha interromput la neteja del perfil.</translation>
+        </message>
+        <message>
             <source>Could not apply transfer speed settings.</source>
             <translation>No es poden aplicar les configuracions de velocitat de transferència.</translation>
         </message>
@@ -2037,6 +2041,10 @@
             <translation>No vaig poder salvar la fila de transferències protegida.</translation>
         </message>
         <message>
+            <source>Could not prepare this download. Check the file, destination, and available space.</source>
+            <translation>No vaig poder preparar aquesta descarga.</translation>
+        </message>
+        <message>
             <source>A file with that name already exists in the destination folder.</source>
             <translation>Un fitxer amb aquest nom ja existeix en la carpeta de destinació.</translation>
         </message>
@@ -2087,6 +2095,10 @@
         <message>
             <source>Preparing large upload…</source>
             <translation>Preparant un gran subministrament...</translation>
+        </message>
+        <message>
+            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
+            <translation>No es va poder posar en escena el fitxer seleccionat.</translation>
         </message>
         <message>
             <source>Could not clear private upload staging.</source>
@@ -2301,6 +2313,10 @@
             <translation>Refusada</translation>
         </message>
         <message>
+            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
+            <translation>Recusat el descarregar: fichier canviat, límit assolit o emmagatzematge insuficient.</translation>
+        </message>
+        <message>
             <source>The file was saved. The private download progress folder could not be removed.</source>
             <translation>El fitxer s'ha guardat. La carpeta privada de progress descarregats no es va poder eliminar.</translation>
         </message>
@@ -2402,6 +2418,10 @@
         <message>
             <source>Moved to Rubbish Bin.</source>
             <translation>Es va traslladar a la caixeta de residus.</translation>
+        </message>
+        <message>
+            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
+            <translation>Canvi de nube rebutjat: col·lisió del nom, article canviat o destinació no disponible.</translation>
         </message>
         <message>
             <source>Signed out of MEGA.</source>
@@ -2618,6 +2638,14 @@
             <translation>Emmagatzematge desblocat en línia codificat.</translation>
         </message>
         <message>
+            <source>Device security code was not verified.</source>
+            <translation>No s'ha verificat el codi de seguretat del dispositiu.</translation>
+        </message>
+        <message>
+            <source>Remove saved sign-in</source>
+            <translation>Eliminar la segnatura salvat</translation>
+        </message>
+        <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
             <translation>La sessió MEGA guardada és invalida. Seleccioneu Enregistrar-se amb contrasenya.</translation>
         </message>
@@ -2694,6 +2722,14 @@
             <translation>No es va poder vincular l'emmagatzematge offline a aquest compte.</translation>
         </message>
         <message>
+            <source>Could not save this sign-in.</source>
+            <translation>No s'ha pogut desar aquest inici de sessió.</translation>
+        </message>
+        <message>
+            <source>Finish the shared upload before saving this sign-in.</source>
+            <translation>Acabeu de pujar els fitxers compartits abans de desar aquest inici de sessió.</translation>
+        </message>
+        <message>
             <source>Encrypted offline files belong to a different MEGA account.</source>
             <translation>Els arxius desconnectats encriptats pertanyen a un compte MEGA diferent.</translation>
         </message>
@@ -2736,6 +2772,10 @@
         <message>
             <source>The local file is missing or no installed viewer could open it.</source>
             <translation>El fitxer local falta o cap visualador instal·lat pot obrir-lo.</translation>
+        </message>
+        <message>
+            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
+            <translation>Vegeu els detalls de compte, el enllaç de correu electrònic MEGA o la clau de recuperació i intenteu de nou.</translation>
         </message>
         <message>
             <source>Contacting MEGA…</source>
@@ -3094,8 +3134,12 @@
             <translation>No es va poder autenticar la còpia offline.</translation>
         </message>
         <message>
-            <source>Use Export and open to view this file in another app.</source>
-            <translation>Utilitzeu Export i obri per veure aquest fitxer en una altra aplicació.</translation>
+            <source>Could not prepare a private preview.</source>
+            <translation>No podia preparar una vista previa privada.</translation>
+        </message>
+        <message>
+            <source>Preview unavailable</source>
+            <translation>Preview no està disponible</translation>
         </message>
         <message>
             <source>Could not clear private preview staging.</source>
@@ -3104,10 +3148,6 @@
         <message>
             <source>Connect to Wi-Fi to download this preview.</source>
             <translation>Coneix-te a Wi-Fi per descarregar aquesta vista previa.</translation>
-        </message>
-        <message>
-            <source>Could not prepare a private preview.</source>
-            <translation>No podia preparar una vista previa privada.</translation>
         </message>
         <message>
             <source>Preview cancelled.</source>
@@ -3120,10 +3160,6 @@
         <message>
             <source>Could not remove the private preview staging file.</source>
             <translation>No vaig poder eliminar el fitxer de fase d'avís privat.</translation>
-        </message>
-        <message>
-            <source>Preview unavailable. Use Open in Sailfish from the file's actions.</source>
-            <translation>Preview no està disponible. Utilitzeu Open en Sailfish des de les accions del fitxer.</translation>
         </message>
         <message>
             <source>Cloud Drive</source>
@@ -3462,6 +3498,10 @@
             <translation>L'activitat de la compte no està disponible.</translation>
         </message>
         <message>
+            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
+            <translation>El enllaç públic o carpeta no es va poder obrir.</translation>
+        </message>
+        <message>
             <source>Albums are unavailable.</source>
             <translation>Els àlbums no estan disponibles.</translation>
         </message>
@@ -3476,6 +3516,10 @@
         <message>
             <source>File details are unavailable.</source>
             <translation>No hi ha dades de l'arxiu.</translation>
+        </message>
+        <message>
+            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
+            <translation>MEGA ha rebutjat l'operació.</translation>
         </message>
         <message>
             <source>Invalid MEGA plans reply.</source>
@@ -3870,6 +3914,10 @@
             <translation>Resultat de la petició de fitxers no es va confirmar.</translation>
         </message>
         <message>
+            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
+            <translation>MEGA ha rebutjat la petició. Vegeu si el carregat ja té una petició, compartir o enllaç públic.</translation>
+        </message>
+        <message>
             <source>This File Request is unavailable. Check its current status on MEGA.</source>
             <translation>Aquesta petició de fitxer no està disponible. Verifica el seu estat actual en MEGA.</translation>
         </message>
@@ -3924,58 +3972,6 @@
         <message>
             <source>DriveFish M is locked.</source>
             <translation>DriveFish M està tancat.</translation>
-        </message>
-        <message>
-            <source>Profile cleanup interrupted.</source>
-            <translation>S'ha interromput la neteja del perfil.</translation>
-        </message>
-        <message>
-            <source>Could not prepare this download. Check the file, destination, and available space.</source>
-            <translation>No vaig poder preparar aquesta descarga.</translation>
-        </message>
-        <message>
-            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
-            <translation>No es va poder posar en escena el fitxer seleccionat.</translation>
-        </message>
-        <message>
-            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
-            <translation>Recusat el descarregar: fichier canviat, límit assolit o emmagatzematge insuficient.</translation>
-        </message>
-        <message>
-            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
-            <translation>Canvi de nube rebutjat: col·lisió del nom, article canviat o destinació no disponible.</translation>
-        </message>
-        <message>
-            <source>Device security code was not verified.</source>
-            <translation>No s'ha verificat el codi de seguretat del dispositiu.</translation>
-        </message>
-        <message>
-            <source>Remove saved sign-in</source>
-            <translation>Eliminar la segnatura salvat</translation>
-        </message>
-        <message>
-            <source>Could not save this sign-in.</source>
-            <translation>No s'ha pogut desar aquest inici de sessió.</translation>
-        </message>
-        <message>
-            <source>Finish the shared upload before saving this sign-in.</source>
-            <translation>Acabeu de pujar els fitxers compartits abans de desar aquest inici de sessió.</translation>
-        </message>
-        <message>
-            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
-            <translation>Vegeu els detalls de compte, el enllaç de correu electrònic MEGA o la clau de recuperació i intenteu de nou.</translation>
-        </message>
-        <message>
-            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
-            <translation>El enllaç públic o carpeta no es va poder obrir.</translation>
-        </message>
-        <message>
-            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
-            <translation>MEGA ha rebutjat l'operació.</translation>
-        </message>
-        <message>
-            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
-            <translation>MEGA ha rebutjat la petició. Vegeu si el carregat ja té una petició, compartir o enllaç públic.</translation>
         </message>
     </context>
     <context>
@@ -4143,8 +4139,8 @@
             <translation>Aquest fitxer no es va poder obrir en DriveFish M.</translation>
         </message>
         <message>
-            <source>Open in Sailfish</source>
-            <translation>Apert en la mar</translation>
+            <source>Open with…</source>
+            <translation>Obre amb…</translation>
         </message>
     </context>
     <context>
@@ -4206,6 +4202,10 @@
         <message>
             <source>Open with…</source>
             <translation>Obre amb…</translation>
+        </message>
+        <message>
+            <source>Save a copy</source>
+            <translation>Guarda una còpia</translation>
         </message>
         <message>
             <source>Export and share</source>
@@ -4414,29 +4414,6 @@
         </message>
     </context>
     <context>
-        <name>OpenWithPage</name>
-        <message>
-            <source>Open with…</source>
-            <translation>Obre amb…</translation>
-        </message>
-        <message>
-            <source>Preview in DriveFish M</source>
-            <translation>Preview en DriveFish M</translation>
-        </message>
-        <message>
-            <source>Open in Sailfish</source>
-            <translation>Apert en la mar</translation>
-        </message>
-        <message>
-            <source>Saves a copy in Downloads</source>
-            <translation>Salvar una còpia en Descargues</translation>
-        </message>
-        <message>
-            <source>Send a copy</source>
-            <translation>Envia una còpia</translation>
-        </message>
-    </context>
-    <context>
         <name>PasteDialog</name>
         <message>
             <source>Copy here</source>
@@ -4604,12 +4581,12 @@
             <translation>Continuar</translation>
         </message>
         <message>
-            <source>Delete encrypted offline copies</source>
-            <translation>Suprimeix les còpies xifrades fora de línia</translation>
-        </message>
-        <message>
             <source>Remove %1 from this phone?</source>
             <translation>Voleu eliminar %1 d'aquest telèfon?</translation>
+        </message>
+        <message>
+            <source>Delete encrypted offline copies</source>
+            <translation>Suprimeix les còpies xifrades fora de línia</translation>
         </message>
         <message>
             <source>Removing the offline key makes any remaining copies unreadable.</source>
@@ -4836,6 +4813,14 @@
             <translation>Recusada la petició de conservació segura.</translation>
         </message>
         <message>
+            <source>This saved profile belongs to a different app identity.</source>
+            <translation>El perfil desat pertany a una altra identitat d'aplicació.</translation>
+        </message>
+        <message>
+            <source>Sailfish Secrets denied profile removal.</source>
+            <translation>Sailfish Secrets ha denegat l'eliminació del perfil.</translation>
+        </message>
+        <message>
             <source>Secure storage outcome uncertain (service code %1). Restart the phone before recovery. Revoke uncertain remote sessions in the official client.</source>
             <translation>Resulta de almacenament segur incert (códi de servei %1). Reiniciar el telèfon abans de la recuperació.</translation>
         </message>
@@ -4908,6 +4893,10 @@
             <translation>Torna a DriveFish M per acabar d'obrir.</translation>
         </message>
         <message>
+            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
+            <translation>S'ha suprimit l'inici de sessió. Torneu a executar la neteja per suprimir les còpies fora de línia.</translation>
+        </message>
+        <message>
             <source>Saved sign-in removed from this device.</source>
             <translation>La connexió guardada es va retirar d'aquest dispositiu.</translation>
         </message>
@@ -4918,18 +4907,6 @@
         <message>
             <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
             <translation>Desbloquejar interrompu. Torna a intentar amb DriveFish M obert i l'ecràn desbloquejat.</translation>
-        </message>
-        <message>
-            <source>This saved profile belongs to a different app identity.</source>
-            <translation>El perfil desat pertany a una altra identitat d'aplicació.</translation>
-        </message>
-        <message>
-            <source>Sailfish Secrets denied profile removal.</source>
-            <translation>Sailfish Secrets ha denegat l'eliminació del perfil.</translation>
-        </message>
-        <message>
-            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
-            <translation>S'ha suprimit l'inici de sessió. Torneu a executar la neteja per suprimir les còpies fora de línia.</translation>
         </message>
     </context>
     <context>

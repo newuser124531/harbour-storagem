@@ -4,16 +4,16 @@
     <context>
         <name>AboutPage</name>
         <message>
-            <source>Diagnostic report copied</source>
-            <translation>Дијагностички извештај је копиран</translation>
-        </message>
-        <message>
             <source>An unofficial Sailfish OS client for MEGA cloud storage.</source>
             <translation>Незванични клијент за складиште у облаку MEGA на систему Sailfish OS.</translation>
         </message>
         <message>
             <source>MEGA Terms of Service</source>
             <translation>Услови коришћења услуге MEGA</translation>
+        </message>
+        <message>
+            <source>Diagnostic report copied</source>
+            <translation>Дијагностички извештај је копиран</translation>
         </message>
     </context>
     <context>
@@ -1973,6 +1973,10 @@
             <translation>Офлајн сеф није могуће преместити.</translation>
         </message>
         <message>
+            <source>Profile cleanup interrupted.</source>
+            <translation>Чишћење профила је прекинуто.</translation>
+        </message>
+        <message>
             <source>Could not apply transfer speed settings.</source>
             <translation>Не могу да примењују подешавања брзине преноса.</translation>
         </message>
@@ -2037,6 +2041,10 @@
             <translation>Не могу да спасем заштићену честу преноса.</translation>
         </message>
         <message>
+            <source>Could not prepare this download. Check the file, destination, and available space.</source>
+            <translation>Не могу да припремим овај преузимање. Проверите датотеку, дестинацију и доступно место.</translation>
+        </message>
+        <message>
             <source>A file with that name already exists in the destination folder.</source>
             <translation>Файл са тим именом већ постоји у фасцини на месту.</translation>
         </message>
@@ -2087,6 +2095,10 @@
         <message>
             <source>Preparing large upload…</source>
             <translation>Припремајући велики преузимање...</translation>
+        </message>
+        <message>
+            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
+            <translation>Не могу да постављам изабрану фајл. Проверите његово име, величину, дозволе и доступну оперативну меморију.</translation>
         </message>
         <message>
             <source>Could not clear private upload staging.</source>
@@ -2301,6 +2313,10 @@
             <translation>Одбијање</translation>
         </message>
         <message>
+            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
+            <translation>Одбијање преузимања: изменена датотека, достигнута граница или недостатак складиштења.</translation>
+        </message>
+        <message>
             <source>The file was saved. The private download progress folder could not be removed.</source>
             <translation>Файл је спасан.</translation>
         </message>
@@ -2403,6 +2419,10 @@
         <message>
             <source>Moved to Rubbish Bin.</source>
             <translation>Премештен је у ѓубре.</translation>
+        </message>
+        <message>
+            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
+            <translation>Измена облака је одбијена: сукоба имена, промена предмета или недоступна дестинација.</translation>
         </message>
         <message>
             <source>Signed out of MEGA.</source>
@@ -2621,6 +2641,14 @@
             <translation>Шифроване офлајн складиштење је откључено.</translation>
         </message>
         <message>
+            <source>Device security code was not verified.</source>
+            <translation>Безбедносни код уређаја није потврђен.</translation>
+        </message>
+        <message>
+            <source>Remove saved sign-in</source>
+            <translation>Улучити сачувани пријављени</translation>
+        </message>
+        <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
             <translation>Зачувана сесија MEGA је неважна.</translation>
         </message>
@@ -2697,6 +2725,14 @@
             <translation>Не могу да повежем складиштење офлајн на овај рачун.</translation>
         </message>
         <message>
+            <source>Could not save this sign-in.</source>
+            <translation>Ову пријаву није било могуће сачувати.</translation>
+        </message>
+        <message>
+            <source>Finish the shared upload before saving this sign-in.</source>
+            <translation>Завршите отпремање дељених датотека пре чувања пријаве.</translation>
+        </message>
+        <message>
             <source>Encrypted offline files belong to a different MEGA account.</source>
             <translation>Шифроване офлајн датотеке припадају другом MEGA рачуну.</translation>
         </message>
@@ -2739,6 +2775,10 @@
         <message>
             <source>The local file is missing or no installed viewer could open it.</source>
             <translation>Локални датотека недостаје или ниједан инсталиран гледаоц није могао отворити.</translation>
+        </message>
+        <message>
+            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
+            <translation>Проверите детаље рачуна, MEGA е-пошта линк или кључ за опоравак и покушајте поново.</translation>
         </message>
         <message>
             <source>Contacting MEGA…</source>
@@ -3097,8 +3137,12 @@
             <translation>Не могу да аутентикујем копију офлајн.</translation>
         </message>
         <message>
-            <source>Use Export and open to view this file in another app.</source>
-            <translation>Користите Извоз и отворите да бисте видели ову фајл у другој апликацији.</translation>
+            <source>Could not prepare a private preview.</source>
+            <translation>Не могу да припремим приватну прегледу.</translation>
+        </message>
+        <message>
+            <source>Preview unavailable</source>
+            <translation>Преглед не доступан</translation>
         </message>
         <message>
             <source>Could not clear private preview staging.</source>
@@ -3107,10 +3151,6 @@
         <message>
             <source>Connect to Wi-Fi to download this preview.</source>
             <translation>Припремите се на Ви-Фи да бисте преузели ову прегледу.</translation>
-        </message>
-        <message>
-            <source>Could not prepare a private preview.</source>
-            <translation>Не могу да припремим приватну прегледу.</translation>
         </message>
         <message>
             <source>Preview cancelled.</source>
@@ -3123,10 +3163,6 @@
         <message>
             <source>Could not remove the private preview staging file.</source>
             <translation>Не могу да уклоним приватну прегледу стажирање датотеке.</translation>
-        </message>
-        <message>
-            <source>Preview unavailable. Use Open in Sailfish from the file's actions.</source>
-            <translation>Недоступна прегледа.</translation>
         </message>
         <message>
             <source>Cloud Drive</source>
@@ -3465,6 +3501,10 @@
             <translation>Активност рачуна није доступна.</translation>
         </message>
         <message>
+            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
+            <translation>Јавна линка или папка нису могли да се отворе. Проверите кључ, лозинку и истек линка.</translation>
+        </message>
+        <message>
             <source>Albums are unavailable.</source>
             <translation>Албуми нису доступни.</translation>
         </message>
@@ -3479,6 +3519,10 @@
         <message>
             <source>File details are unavailable.</source>
             <translation>Детали о датотеци нису доступни.</translation>
+        </message>
+        <message>
+            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
+            <translation>Мега је одбила операцију.</translation>
         </message>
         <message>
             <source>Invalid MEGA plans reply.</source>
@@ -3877,6 +3921,10 @@
             <translation>Резултат захтева о датотеци није могао бити потврђен. Проверите захтеве о датотеци на МЕГА пре него што поново покушате.</translation>
         </message>
         <message>
+            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
+            <translation>Мега је одбила захтев. Проверите да ли у папци већ постоји захтев, дељење или јавна веза.</translation>
+        </message>
+        <message>
             <source>This File Request is unavailable. Check its current status on MEGA.</source>
             <translation>Овај захтев за датотеку није доступан. Проверите његов тренутни статус на МЕГА-у.</translation>
         </message>
@@ -3931,58 +3979,6 @@
         <message>
             <source>DriveFish M is locked.</source>
             <translation>Мегафиш је закључан.</translation>
-        </message>
-        <message>
-            <source>Profile cleanup interrupted.</source>
-            <translation>Чишћење профила је прекинуто.</translation>
-        </message>
-        <message>
-            <source>Could not prepare this download. Check the file, destination, and available space.</source>
-            <translation>Не могу да припремим овај преузимање. Проверите датотеку, дестинацију и доступно место.</translation>
-        </message>
-        <message>
-            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
-            <translation>Не могу да постављам изабрану фајл. Проверите његово име, величину, дозволе и доступну оперативну меморију.</translation>
-        </message>
-        <message>
-            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
-            <translation>Одбијање преузимања: изменена датотека, достигнута граница или недостатак складиштења.</translation>
-        </message>
-        <message>
-            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
-            <translation>Измена облака је одбијена: сукоба имена, промена предмета или недоступна дестинација.</translation>
-        </message>
-        <message>
-            <source>Device security code was not verified.</source>
-            <translation>Безбедносни код уређаја није потврђен.</translation>
-        </message>
-        <message>
-            <source>Remove saved sign-in</source>
-            <translation>Улучити сачувани пријављени</translation>
-        </message>
-        <message>
-            <source>Could not save this sign-in.</source>
-            <translation>Ову пријаву није било могуће сачувати.</translation>
-        </message>
-        <message>
-            <source>Finish the shared upload before saving this sign-in.</source>
-            <translation>Завршите отпремање дељених датотека пре чувања пријаве.</translation>
-        </message>
-        <message>
-            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
-            <translation>Проверите детаље рачуна, MEGA е-пошта линк или кључ за опоравак и покушајте поново.</translation>
-        </message>
-        <message>
-            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
-            <translation>Јавна линка или папка нису могли да се отворе. Проверите кључ, лозинку и истек линка.</translation>
-        </message>
-        <message>
-            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
-            <translation>Мега је одбила операцију.</translation>
-        </message>
-        <message>
-            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
-            <translation>Мега је одбила захтев. Проверите да ли у папци већ постоји захтев, дељење или јавна веза.</translation>
         </message>
     </context>
     <context>
@@ -4150,8 +4146,8 @@
             <translation>Овај фајл није могао бити отворен у МегаФиши.</translation>
         </message>
         <message>
-            <source>Open in Sailfish</source>
-            <translation>Отворен у плавању</translation>
+            <source>Open with…</source>
+            <translation>Отвори помоћу…</translation>
         </message>
     </context>
     <context>
@@ -4213,6 +4209,10 @@
         <message>
             <source>Open with…</source>
             <translation>Отвори помоћу…</translation>
+        </message>
+        <message>
+            <source>Save a copy</source>
+            <translation>Сачувајте копију</translation>
         </message>
         <message>
             <source>Export and share</source>
@@ -4421,29 +4421,6 @@
         </message>
     </context>
     <context>
-        <name>OpenWithPage</name>
-        <message>
-            <source>Open with…</source>
-            <translation>Отвори помоћу…</translation>
-        </message>
-        <message>
-            <source>Preview in DriveFish M</source>
-            <translation>Преглед у Мегафиши</translation>
-        </message>
-        <message>
-            <source>Open in Sailfish</source>
-            <translation>Отворен у плавању</translation>
-        </message>
-        <message>
-            <source>Saves a copy in Downloads</source>
-            <translation>Счува копију у Скачивањима</translation>
-        </message>
-        <message>
-            <source>Send a copy</source>
-            <translation>Пошаљи копију.</translation>
-        </message>
-    </context>
-    <context>
         <name>PasteDialog</name>
         <message>
             <source>Copy here</source>
@@ -4611,12 +4588,12 @@
             <translation>Продолжите</translation>
         </message>
         <message>
-            <source>Delete encrypted offline copies</source>
-            <translation>Избриши шифроване копије ван мреже</translation>
-        </message>
-        <message>
             <source>Remove %1 from this phone?</source>
             <translation>Уклонити %1 са овог телефона?</translation>
+        </message>
+        <message>
+            <source>Delete encrypted offline copies</source>
+            <translation>Избриши шифроване копије ван мреже</translation>
         </message>
         <message>
             <source>Removing the offline key makes any remaining copies unreadable.</source>
@@ -4843,6 +4820,14 @@
             <translation>Захтева за сигурно складиштење одбијена.</translation>
         </message>
         <message>
+            <source>This saved profile belongs to a different app identity.</source>
+            <translation>Овај сачувани профил припада другом идентитету апликације.</translation>
+        </message>
+        <message>
+            <source>Sailfish Secrets denied profile removal.</source>
+            <translation>Sailfish Secrets није дозволио уклањање профила.</translation>
+        </message>
+        <message>
             <source>Secure storage outcome uncertain (service code %1). Restart the phone before recovery. Revoke uncertain remote sessions in the official client.</source>
             <translation>Запетни исход складиштења несигурни (код услуге %1). Презачајте телефон пре опоравака.</translation>
         </message>
@@ -4915,6 +4900,10 @@
             <translation>Врати се у МегаФиш да заврши отклучење.</translation>
         </message>
         <message>
+            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
+            <translation>Пријава је уклоњена. Поновите чишћење да бисте уклонили копије ван мреже.</translation>
+        </message>
+        <message>
             <source>Saved sign-in removed from this device.</source>
             <translation>Счувана пријава је уклоњена са овог уређаја.</translation>
         </message>
@@ -4925,18 +4914,6 @@
         <message>
             <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
             <translation>Пробајте поново са отвореном Мегафишем и отвореним екраном.</translation>
-        </message>
-        <message>
-            <source>This saved profile belongs to a different app identity.</source>
-            <translation>Овај сачувани профил припада другом идентитету апликације.</translation>
-        </message>
-        <message>
-            <source>Sailfish Secrets denied profile removal.</source>
-            <translation>Sailfish Secrets није дозволио уклањање профила.</translation>
-        </message>
-        <message>
-            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
-            <translation>Пријава је уклоњена. Поновите чишћење да бисте уклонили копије ван мреже.</translation>
         </message>
     </context>
     <context>

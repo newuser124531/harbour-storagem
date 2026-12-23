@@ -4,16 +4,16 @@
     <context>
         <name>AboutPage</name>
         <message>
-            <source>Diagnostic report copied</source>
-            <translation>Diagnostic report copied</translation>
-        </message>
-        <message>
             <source>An unofficial Sailfish OS client for MEGA cloud storage.</source>
             <translation>An unofficial Sailfish OS client for MEGA cloud storage.</translation>
         </message>
         <message>
             <source>MEGA Terms of Service</source>
             <translation>MEGA Terms of Service</translation>
+        </message>
+        <message>
+            <source>Diagnostic report copied</source>
+            <translation>Diagnostic report copied</translation>
         </message>
     </context>
     <context>
@@ -1973,6 +1973,10 @@
             <translation>Could not move the offline vault.</translation>
         </message>
         <message>
+            <source>Profile cleanup interrupted.</source>
+            <translation>Profile cleanup interrupted.</translation>
+        </message>
+        <message>
             <source>Could not apply transfer speed settings.</source>
             <translation>Could not apply transfer speed settings.</translation>
         </message>
@@ -2037,6 +2041,10 @@
             <translation>Could not save the protected transfer queue.</translation>
         </message>
         <message>
+            <source>Could not prepare this download. Check the file, destination, and available space.</source>
+            <translation>Could not prepare this download. Check the file, destination, and available space.</translation>
+        </message>
+        <message>
             <source>A file with that name already exists in the destination folder.</source>
             <translation>A file with that name already exists in the destination folder.</translation>
         </message>
@@ -2087,6 +2095,10 @@
         <message>
             <source>Preparing large upload…</source>
             <translation>Preparing large upload…</translation>
+        </message>
+        <message>
+            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
+            <translation>Could not stage the selected file. Check its name, size, permissions, and available RAM.</translation>
         </message>
         <message>
             <source>Could not clear private upload staging.</source>
@@ -2301,6 +2313,10 @@
             <translation>Refused</translation>
         </message>
         <message>
+            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
+            <translation>Download refused: file changed, limit reached, or insufficient storage.</translation>
+        </message>
+        <message>
             <source>The file was saved. The private download progress folder could not be removed.</source>
             <translation>The file was saved. The private download progress folder could not be removed.</translation>
         </message>
@@ -2402,6 +2418,10 @@
         <message>
             <source>Moved to Rubbish Bin.</source>
             <translation>Moved to Rubbish Bin.</translation>
+        </message>
+        <message>
+            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
+            <translation>Cloud change refused: name collision, changed item, or unavailable destination.</translation>
         </message>
         <message>
             <source>Signed out of MEGA.</source>
@@ -2618,6 +2638,14 @@
             <translation>Encrypted offline storage unlocked.</translation>
         </message>
         <message>
+            <source>Device security code was not verified.</source>
+            <translation>Device security code was not verified.</translation>
+        </message>
+        <message>
+            <source>Remove saved sign-in</source>
+            <translation>Remove saved sign-in</translation>
+        </message>
+        <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
             <translation>The saved MEGA session is invalid. Choose Sign in with password.</translation>
         </message>
@@ -2694,6 +2722,14 @@
             <translation>Could not bind offline storage to this account.</translation>
         </message>
         <message>
+            <source>Could not save this sign-in.</source>
+            <translation>Could not save this sign-in.</translation>
+        </message>
+        <message>
+            <source>Finish the shared upload before saving this sign-in.</source>
+            <translation>Finish the shared upload before saving this sign-in.</translation>
+        </message>
+        <message>
             <source>Encrypted offline files belong to a different MEGA account.</source>
             <translation>Encrypted offline files belong to a different MEGA account.</translation>
         </message>
@@ -2736,6 +2772,10 @@
         <message>
             <source>The local file is missing or no installed viewer could open it.</source>
             <translation>The local file is missing or no installed viewer could open it.</translation>
+        </message>
+        <message>
+            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
+            <translation>Check the account details, MEGA email link, or recovery key and try again.</translation>
         </message>
         <message>
             <source>Contacting MEGA…</source>
@@ -3094,8 +3134,12 @@
             <translation>Could not authenticate the offline copy.</translation>
         </message>
         <message>
-            <source>Use Export and open to view this file in another app.</source>
-            <translation>Use Export and open to view this file in another app.</translation>
+            <source>Could not prepare a private preview.</source>
+            <translation>Could not prepare a private preview.</translation>
+        </message>
+        <message>
+            <source>Preview unavailable</source>
+            <translation>Preview unavailable</translation>
         </message>
         <message>
             <source>Could not clear private preview staging.</source>
@@ -3104,10 +3148,6 @@
         <message>
             <source>Connect to Wi-Fi to download this preview.</source>
             <translation>Connect to Wi-Fi to download this preview.</translation>
-        </message>
-        <message>
-            <source>Could not prepare a private preview.</source>
-            <translation>Could not prepare a private preview.</translation>
         </message>
         <message>
             <source>Preview cancelled.</source>
@@ -3120,10 +3160,6 @@
         <message>
             <source>Could not remove the private preview staging file.</source>
             <translation>Could not remove the private preview staging file.</translation>
-        </message>
-        <message>
-            <source>Preview unavailable. Use Open in Sailfish from the file's actions.</source>
-            <translation>Preview unavailable. Use Open in Sailfish from the file's actions.</translation>
         </message>
         <message>
             <source>Cloud Drive</source>
@@ -3462,6 +3498,10 @@
             <translation>Account activity is unavailable.</translation>
         </message>
         <message>
+            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
+            <translation>The public link or folder could not be opened. Check the key, password, and link expiry.</translation>
+        </message>
+        <message>
             <source>Albums are unavailable.</source>
             <translation>Albums are unavailable.</translation>
         </message>
@@ -3476,6 +3516,10 @@
         <message>
             <source>File details are unavailable.</source>
             <translation>File details are unavailable.</translation>
+        </message>
+        <message>
+            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
+            <translation>MEGA refused the operation. Check the item, permissions, and destination.</translation>
         </message>
         <message>
             <source>Invalid MEGA plans reply.</source>
@@ -3870,6 +3914,10 @@
             <translation>File Request outcome could not be confirmed. Check File requests on MEGA before retrying.</translation>
         </message>
         <message>
+            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
+            <translation>MEGA declined the request. Check whether the folder already has a request, share, or public link.</translation>
+        </message>
+        <message>
             <source>This File Request is unavailable. Check its current status on MEGA.</source>
             <translation>This File Request is unavailable. Check its current status on MEGA.</translation>
         </message>
@@ -3924,58 +3972,6 @@
         <message>
             <source>DriveFish M is locked.</source>
             <translation>DriveFish M is locked.</translation>
-        </message>
-        <message>
-            <source>Profile cleanup interrupted.</source>
-            <translation>Profile cleanup interrupted.</translation>
-        </message>
-        <message>
-            <source>Could not prepare this download. Check the file, destination, and available space.</source>
-            <translation>Could not prepare this download. Check the file, destination, and available space.</translation>
-        </message>
-        <message>
-            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
-            <translation>Could not stage the selected file. Check its name, size, permissions, and available RAM.</translation>
-        </message>
-        <message>
-            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
-            <translation>Download refused: file changed, limit reached, or insufficient storage.</translation>
-        </message>
-        <message>
-            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
-            <translation>Cloud change refused: name collision, changed item, or unavailable destination.</translation>
-        </message>
-        <message>
-            <source>Device security code was not verified.</source>
-            <translation>Device security code was not verified.</translation>
-        </message>
-        <message>
-            <source>Remove saved sign-in</source>
-            <translation>Remove saved sign-in</translation>
-        </message>
-        <message>
-            <source>Could not save this sign-in.</source>
-            <translation>Could not save this sign-in.</translation>
-        </message>
-        <message>
-            <source>Finish the shared upload before saving this sign-in.</source>
-            <translation>Finish the shared upload before saving this sign-in.</translation>
-        </message>
-        <message>
-            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
-            <translation>Check the account details, MEGA email link, or recovery key and try again.</translation>
-        </message>
-        <message>
-            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
-            <translation>The public link or folder could not be opened. Check the key, password, and link expiry.</translation>
-        </message>
-        <message>
-            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
-            <translation>MEGA refused the operation. Check the item, permissions, and destination.</translation>
-        </message>
-        <message>
-            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
-            <translation>MEGA declined the request. Check whether the folder already has a request, share, or public link.</translation>
         </message>
     </context>
     <context>
@@ -4143,8 +4139,8 @@
             <translation>This file could not be opened in DriveFish M.</translation>
         </message>
         <message>
-            <source>Open in Sailfish</source>
-            <translation>Open in Sailfish</translation>
+            <source>Open with…</source>
+            <translation>Open with…</translation>
         </message>
     </context>
     <context>
@@ -4206,6 +4202,10 @@
         <message>
             <source>Open with…</source>
             <translation>Open with…</translation>
+        </message>
+        <message>
+            <source>Save a copy</source>
+            <translation>Save a copy</translation>
         </message>
         <message>
             <source>Export and share</source>
@@ -4414,29 +4414,6 @@
         </message>
     </context>
     <context>
-        <name>OpenWithPage</name>
-        <message>
-            <source>Open with…</source>
-            <translation>Open with…</translation>
-        </message>
-        <message>
-            <source>Preview in DriveFish M</source>
-            <translation>Preview in DriveFish M</translation>
-        </message>
-        <message>
-            <source>Open in Sailfish</source>
-            <translation>Open in Sailfish</translation>
-        </message>
-        <message>
-            <source>Saves a copy in Downloads</source>
-            <translation>Saves a copy in Downloads</translation>
-        </message>
-        <message>
-            <source>Send a copy</source>
-            <translation>Send a copy</translation>
-        </message>
-    </context>
-    <context>
         <name>PasteDialog</name>
         <message>
             <source>Copy here</source>
@@ -4604,12 +4581,12 @@
             <translation>Continue</translation>
         </message>
         <message>
-            <source>Delete encrypted offline copies</source>
-            <translation>Delete encrypted offline copies</translation>
-        </message>
-        <message>
             <source>Remove %1 from this phone?</source>
             <translation>Remove %1 from this phone?</translation>
+        </message>
+        <message>
+            <source>Delete encrypted offline copies</source>
+            <translation>Delete encrypted offline copies</translation>
         </message>
         <message>
             <source>Removing the offline key makes any remaining copies unreadable.</source>
@@ -4836,6 +4813,14 @@
             <translation>Secure storage request refused.</translation>
         </message>
         <message>
+            <source>This saved profile belongs to a different app identity.</source>
+            <translation>This saved profile belongs to a different app identity.</translation>
+        </message>
+        <message>
+            <source>Sailfish Secrets denied profile removal.</source>
+            <translation>Sailfish Secrets denied profile removal.</translation>
+        </message>
+        <message>
             <source>Secure storage outcome uncertain (service code %1). Restart the phone before recovery. Revoke uncertain remote sessions in the official client.</source>
             <translation>Secure storage outcome uncertain (service code %1). Restart the phone before recovery. Revoke uncertain remote sessions in the official client.</translation>
         </message>
@@ -4908,6 +4893,10 @@
             <translation>Return to DriveFish M to finish unlocking.</translation>
         </message>
         <message>
+            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
+            <translation>Sign-in removed. Run cleanup again to remove offline copies.</translation>
+        </message>
+        <message>
             <source>Saved sign-in removed from this device.</source>
             <translation>Saved sign-in removed from this device.</translation>
         </message>
@@ -4918,18 +4907,6 @@
         <message>
             <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
             <translation>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</translation>
-        </message>
-        <message>
-            <source>This saved profile belongs to a different app identity.</source>
-            <translation>This saved profile belongs to a different app identity.</translation>
-        </message>
-        <message>
-            <source>Sailfish Secrets denied profile removal.</source>
-            <translation>Sailfish Secrets denied profile removal.</translation>
-        </message>
-        <message>
-            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
-            <translation>Sign-in removed. Run cleanup again to remove offline copies.</translation>
         </message>
     </context>
     <context>

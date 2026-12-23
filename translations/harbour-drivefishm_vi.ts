@@ -4,16 +4,16 @@
     <context>
         <name>AboutPage</name>
         <message>
-            <source>Diagnostic report copied</source>
-            <translation>Đã sao chép báo cáo chẩn đoán</translation>
-        </message>
-        <message>
             <source>An unofficial Sailfish OS client for MEGA cloud storage.</source>
             <translation>Ứng dụng Sailfish OS không chính thức cho dịch vụ lưu trữ đám mây MEGA.</translation>
         </message>
         <message>
             <source>MEGA Terms of Service</source>
             <translation>Điều khoản dịch vụ của MEGA</translation>
+        </message>
+        <message>
+            <source>Diagnostic report copied</source>
+            <translation>Đã sao chép báo cáo chẩn đoán</translation>
         </message>
     </context>
     <context>
@@ -1973,6 +1973,10 @@
             <translation>Không thể di chuyển kho ngoại tuyến.</translation>
         </message>
         <message>
+            <source>Profile cleanup interrupted.</source>
+            <translation>Quá trình dọn dẹp hồ sơ bị gián đoạn.</translation>
+        </message>
+        <message>
             <source>Could not apply transfer speed settings.</source>
             <translation>- Chưa có thể áp dụng cài đặt tốc độ chuyển.</translation>
         </message>
@@ -2037,6 +2041,10 @@
             <translation>Chưa thể lưu được hàng chuyển giao được bảo vệ.</translation>
         </message>
         <message>
+            <source>Could not prepare this download. Check the file, destination, and available space.</source>
+            <translation>Chọn tập tin, điểm đến và không gian sẵn có.</translation>
+        </message>
+        <message>
             <source>A file with that name already exists in the destination folder.</source>
             <translation>Có một tệp có tên đó đã tồn tại trong thư mục đích.</translation>
         </message>
@@ -2087,6 +2095,10 @@
         <message>
             <source>Preparing large upload…</source>
             <translation>Chuẩn bị tải lên lớn...</translation>
+        </message>
+        <message>
+            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
+            <translation>Chưa thể xếp hạng tập tin được chọn. Kiểm tra tên, kích thước, quyền và bộ nhớ nhớ có sẵn của nó.</translation>
         </message>
         <message>
             <source>Could not clear private upload staging.</source>
@@ -2301,6 +2313,10 @@
             <translation>Nhận không</translation>
         </message>
         <message>
+            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
+            <translation>Quá trình tải xuống bị từ chối: tập tin đã thay đổi, giới hạn đạt được hoặc lưu trữ không đủ.</translation>
+        </message>
+        <message>
             <source>The file was saved. The private download progress folder could not be removed.</source>
             <translation>Dữ liệu đã được lưu lại.</translation>
         </message>
@@ -2401,6 +2417,10 @@
         <message>
             <source>Moved to Rubbish Bin.</source>
             <translation>- Trở về thùng rác.</translation>
+        </message>
+        <message>
+            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
+            <translation>Sự thay đổi đám mây bị từ chối: vụ va chạm tên, thay đổi mục hoặc không có điểm đến.</translation>
         </message>
         <message>
             <source>Signed out of MEGA.</source>
@@ -2615,6 +2635,14 @@
             <translation>Cài lưu trữ không dây được mã hóa mở khóa.</translation>
         </message>
         <message>
+            <source>Device security code was not verified.</source>
+            <translation>Mã bảo mật của thiết bị chưa được xác minh.</translation>
+        </message>
+        <message>
+            <source>Remove saved sign-in</source>
+            <translation>Xóa đăng nhập được lưu</translation>
+        </message>
+        <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
             <translation>Trình MEGA được lưu là không hiệu lực. Chọn Đăng nhập bằng mật khẩu.</translation>
         </message>
@@ -2691,6 +2719,14 @@
             <translation>Chưa thể liên kết lưu trữ ngoại tuyến với tài khoản này.</translation>
         </message>
         <message>
+            <source>Could not save this sign-in.</source>
+            <translation>Không thể lưu thông tin đăng nhập này.</translation>
+        </message>
+        <message>
+            <source>Finish the shared upload before saving this sign-in.</source>
+            <translation>Hãy tải xong các tệp được chia sẻ trước khi lưu thông tin đăng nhập này.</translation>
+        </message>
+        <message>
             <source>Encrypted offline files belong to a different MEGA account.</source>
             <translation>Dữ liệu được mã hóa ngoài khơi thuộc về một tài khoản MEGA khác.</translation>
         </message>
@@ -2733,6 +2769,10 @@
         <message>
             <source>The local file is missing or no installed viewer could open it.</source>
             <translation>Dữ liệu địa phương bị mất hoặc không có người xem được cài đặt có thể mở nó.</translation>
+        </message>
+        <message>
+            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
+            <translation>Kiểm tra chi tiết tài khoản, liên kết email MEGA hoặc khóa phục hồi và thử lại.</translation>
         </message>
         <message>
             <source>Contacting MEGA…</source>
@@ -3091,8 +3131,12 @@
             <translation>- Chưa xác minh bản sao không hợp pháp.</translation>
         </message>
         <message>
-            <source>Use Export and open to view this file in another app.</source>
-            <translation>Sử dụng Export và mở để xem tập tin này trong ứng dụng khác.</translation>
+            <source>Could not prepare a private preview.</source>
+            <translation>Chưa có thể chuẩn bị cho một bản xem trước riêng tư.</translation>
+        </message>
+        <message>
+            <source>Preview unavailable</source>
+            <translation>Preview không có sẵn</translation>
         </message>
         <message>
             <source>Could not clear private preview staging.</source>
@@ -3101,10 +3145,6 @@
         <message>
             <source>Connect to Wi-Fi to download this preview.</source>
             <translation>Cung cấp Wi-Fi để tải xuống bản xem trước này.</translation>
-        </message>
-        <message>
-            <source>Could not prepare a private preview.</source>
-            <translation>Chưa có thể chuẩn bị cho một bản xem trước riêng tư.</translation>
         </message>
         <message>
             <source>Preview cancelled.</source>
@@ -3117,10 +3157,6 @@
         <message>
             <source>Could not remove the private preview staging file.</source>
             <translation>- Chưa thể xóa tập tin dự kiến riêng.</translation>
-        </message>
-        <message>
-            <source>Preview unavailable. Use Open in Sailfish from the file's actions.</source>
-            <translation>Preview không có sẵn. Sử dụng mở trong Sail fish từ các hành động của tệp.</translation>
         </message>
         <message>
             <source>Cloud Drive</source>
@@ -3459,6 +3495,10 @@
             <translation>Hành động tài khoản không có sẵn.</translation>
         </message>
         <message>
+            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
+            <translation>Hướng dẫn công khai hoặc thư mục không thể mở. Kiểm tra khóa, mật khẩu và kết nối hết hạn.</translation>
+        </message>
+        <message>
             <source>Albums are unavailable.</source>
             <translation>- Đĩa album không có.</translation>
         </message>
@@ -3473,6 +3513,10 @@
         <message>
             <source>File details are unavailable.</source>
             <translation>Chi tiết hồ sơ không có sẵn.</translation>
+        </message>
+        <message>
+            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
+            <translation>MEGA từ chối hoạt động, kiểm tra mục, quyền và đích.</translation>
         </message>
         <message>
             <source>Invalid MEGA plans reply.</source>
@@ -3863,6 +3907,10 @@
             <translation>Phản ứng yêu cầu tệp không thể xác nhận. Kiểm tra các yêu cầu tệp trên MEGA trước khi thử lại.</translation>
         </message>
         <message>
+            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
+            <translation>MEGA đã từ chối yêu cầu. Kiểm tra xem thư mục có yêu cầu, chia sẻ hoặc liên kết công cộng không.</translation>
+        </message>
+        <message>
             <source>This File Request is unavailable. Check its current status on MEGA.</source>
             <translation>Đơn xin tệp này không có sẵn. Kiểm tra trạng thái hiện tại của nó trên MEGA.</translation>
         </message>
@@ -3917,58 +3965,6 @@
         <message>
             <source>DriveFish M is locked.</source>
             <translation>- DriveFish M bị khóa rồi.</translation>
-        </message>
-        <message>
-            <source>Profile cleanup interrupted.</source>
-            <translation>Quá trình dọn dẹp hồ sơ bị gián đoạn.</translation>
-        </message>
-        <message>
-            <source>Could not prepare this download. Check the file, destination, and available space.</source>
-            <translation>Chọn tập tin, điểm đến và không gian sẵn có.</translation>
-        </message>
-        <message>
-            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
-            <translation>Chưa thể xếp hạng tập tin được chọn. Kiểm tra tên, kích thước, quyền và bộ nhớ nhớ có sẵn của nó.</translation>
-        </message>
-        <message>
-            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
-            <translation>Quá trình tải xuống bị từ chối: tập tin đã thay đổi, giới hạn đạt được hoặc lưu trữ không đủ.</translation>
-        </message>
-        <message>
-            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
-            <translation>Sự thay đổi đám mây bị từ chối: vụ va chạm tên, thay đổi mục hoặc không có điểm đến.</translation>
-        </message>
-        <message>
-            <source>Device security code was not verified.</source>
-            <translation>Mã bảo mật của thiết bị chưa được xác minh.</translation>
-        </message>
-        <message>
-            <source>Remove saved sign-in</source>
-            <translation>Xóa đăng nhập được lưu</translation>
-        </message>
-        <message>
-            <source>Could not save this sign-in.</source>
-            <translation>Không thể lưu thông tin đăng nhập này.</translation>
-        </message>
-        <message>
-            <source>Finish the shared upload before saving this sign-in.</source>
-            <translation>Hãy tải xong các tệp được chia sẻ trước khi lưu thông tin đăng nhập này.</translation>
-        </message>
-        <message>
-            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
-            <translation>Kiểm tra chi tiết tài khoản, liên kết email MEGA hoặc khóa phục hồi và thử lại.</translation>
-        </message>
-        <message>
-            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
-            <translation>Hướng dẫn công khai hoặc thư mục không thể mở. Kiểm tra khóa, mật khẩu và kết nối hết hạn.</translation>
-        </message>
-        <message>
-            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
-            <translation>MEGA từ chối hoạt động, kiểm tra mục, quyền và đích.</translation>
-        </message>
-        <message>
-            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
-            <translation>MEGA đã từ chối yêu cầu. Kiểm tra xem thư mục có yêu cầu, chia sẻ hoặc liên kết công cộng không.</translation>
         </message>
     </context>
     <context>
@@ -4136,8 +4132,8 @@
             <translation>Dữ liệu này không thể mở được trong "DriveFish M".</translation>
         </message>
         <message>
-            <source>Open in Sailfish</source>
-            <translation>Mở trong Sail fish</translation>
+            <source>Open with…</source>
+            <translation>Mở bằng…</translation>
         </message>
     </context>
     <context>
@@ -4199,6 +4195,10 @@
         <message>
             <source>Open with…</source>
             <translation>Mở bằng…</translation>
+        </message>
+        <message>
+            <source>Save a copy</source>
+            <translation>Chữ lại một bản sao</translation>
         </message>
         <message>
             <source>Export and share</source>
@@ -4407,29 +4407,6 @@
         </message>
     </context>
     <context>
-        <name>OpenWithPage</name>
-        <message>
-            <source>Open with…</source>
-            <translation>Mở bằng…</translation>
-        </message>
-        <message>
-            <source>Preview in DriveFish M</source>
-            <translation>Preview trong "DriveFish M"</translation>
-        </message>
-        <message>
-            <source>Open in Sailfish</source>
-            <translation>Mở trong Sail fish</translation>
-        </message>
-        <message>
-            <source>Saves a copy in Downloads</source>
-            <translation>Cung cấp bản sao trong download</translation>
-        </message>
-        <message>
-            <source>Send a copy</source>
-            <translation>Gửi một bản sao</translation>
-        </message>
-    </context>
-    <context>
         <name>PasteDialog</name>
         <message>
             <source>Copy here</source>
@@ -4597,12 +4574,12 @@
             <translation>Tiếp tục</translation>
         </message>
         <message>
-            <source>Delete encrypted offline copies</source>
-            <translation>Xóa các bản sao ngoại tuyến đã mã hóa</translation>
-        </message>
-        <message>
             <source>Remove %1 from this phone?</source>
             <translation>Xóa %1 khỏi điện thoại này?</translation>
+        </message>
+        <message>
+            <source>Delete encrypted offline copies</source>
+            <translation>Xóa các bản sao ngoại tuyến đã mã hóa</translation>
         </message>
         <message>
             <source>Removing the offline key makes any remaining copies unreadable.</source>
@@ -4829,6 +4806,14 @@
             <translation>- Đơn xin lưu trữ an toàn bị từ chối.</translation>
         </message>
         <message>
+            <source>This saved profile belongs to a different app identity.</source>
+            <translation>Hồ sơ đã lưu thuộc về một định danh ứng dụng khác.</translation>
+        </message>
+        <message>
+            <source>Sailfish Secrets denied profile removal.</source>
+            <translation>Sailfish Secrets đã từ chối yêu cầu xóa hồ sơ.</translation>
+        </message>
+        <message>
             <source>Secure storage outcome uncertain (service code %1). Restart the phone before recovery. Revoke uncertain remote sessions in the official client.</source>
             <translation>Không thể xác nhận kết quả lưu trữ an toàn (mã dịch vụ %1). Khởi động lại điện thoại trước khi khôi phục. Thu hồi các phiên từ xa chưa xác định trong ứng dụng chính thức.</translation>
         </message>
@@ -4901,6 +4886,10 @@
             <translation>Trở lại với "DriveFish M" để hoàn thành việc mở khóa.</translation>
         </message>
         <message>
+            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
+            <translation>Đã xóa thông tin đăng nhập. Hãy dọn dẹp lại để xóa các bản sao ngoại tuyến.</translation>
+        </message>
+        <message>
             <source>Saved sign-in removed from this device.</source>
             <translation>Lưu trữ đăng nhập được loại bỏ khỏi thiết bị này.</translation>
         </message>
@@ -4911,18 +4900,6 @@
         <message>
             <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
             <translation>Thử lại khi mở cửa của "DriveFish M" và màn hình được mở khóa.</translation>
-        </message>
-        <message>
-            <source>This saved profile belongs to a different app identity.</source>
-            <translation>Hồ sơ đã lưu thuộc về một định danh ứng dụng khác.</translation>
-        </message>
-        <message>
-            <source>Sailfish Secrets denied profile removal.</source>
-            <translation>Sailfish Secrets đã từ chối yêu cầu xóa hồ sơ.</translation>
-        </message>
-        <message>
-            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
-            <translation>Đã xóa thông tin đăng nhập. Hãy dọn dẹp lại để xóa các bản sao ngoại tuyến.</translation>
         </message>
     </context>
     <context>

@@ -4,16 +4,16 @@
     <context>
         <name>AboutPage</name>
         <message>
-            <source>Diagnostic report copied</source>
-            <translation>A diagnosztikai jelentés másolva</translation>
-        </message>
-        <message>
             <source>An unofficial Sailfish OS client for MEGA cloud storage.</source>
             <translation>Nem hivatalos Sailfish OS-kliens a MEGA felhőtárhelyhez.</translation>
         </message>
         <message>
             <source>MEGA Terms of Service</source>
             <translation>A MEGA szolgáltatási feltételei</translation>
+        </message>
+        <message>
+            <source>Diagnostic report copied</source>
+            <translation>A diagnosztikai jelentés másolva</translation>
         </message>
     </context>
     <context>
@@ -1973,6 +1973,10 @@
             <translation>Az offline tárolót nem sikerült áthelyezni.</translation>
         </message>
         <message>
+            <source>Profile cleanup interrupted.</source>
+            <translation>A profil törlése megszakadt.</translation>
+        </message>
+        <message>
             <source>Could not apply transfer speed settings.</source>
             <translation>Nem alkalmazhattuk a transzfer sebesség beállításait.</translation>
         </message>
@@ -2037,6 +2041,10 @@
             <translation>Nem menthettem meg a védett átviteli sorot.</translation>
         </message>
         <message>
+            <source>Could not prepare this download. Check the file, destination, and available space.</source>
+            <translation>Nem sikerült elkészíteni a letöltést.</translation>
+        </message>
+        <message>
             <source>A file with that name already exists in the destination folder.</source>
             <translation>A céllapban már létezik egy olyan fájl, amelyben ez a név szerepel.</translation>
         </message>
@@ -2087,6 +2095,10 @@
         <message>
             <source>Preparing large upload…</source>
             <translation>- Készítek nagy feloldást...</translation>
+        </message>
+        <message>
+            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
+            <translation>Nem sikerült a kiválasztott fájlt felállítani.</translation>
         </message>
         <message>
             <source>Could not clear private upload staging.</source>
@@ -2301,6 +2313,10 @@
             <translation>Nem adták meg</translation>
         </message>
         <message>
+            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
+            <translation>Letöltés elutasítva: fájl megváltozott, a határérték elérve vagy a tárolás elégtelen.</translation>
+        </message>
+        <message>
             <source>The file was saved. The private download progress folder could not be removed.</source>
             <translation>A fájlt mentették meg, a privát letöltés előrelépési tárolót nem lehetett eltávolítani.</translation>
         </message>
@@ -2401,6 +2417,10 @@
         <message>
             <source>Moved to Rubbish Bin.</source>
             <translation>A szemétterembe költöztek.</translation>
+        </message>
+        <message>
+            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
+            <translation>A felhőváltozás megtagadva: név ütközés, módosított termék vagy nem elérhető cél.</translation>
         </message>
         <message>
             <source>Signed out of MEGA.</source>
@@ -2615,6 +2635,14 @@
             <translation>A titkosított offline tárolás kinyitott.</translation>
         </message>
         <message>
+            <source>Device security code was not verified.</source>
+            <translation>A készülék biztonsági kódjának ellenőrzése sikertelen.</translation>
+        </message>
+        <message>
+            <source>Remove saved sign-in</source>
+            <translation>A mentett bejelentkezés eltávolítása</translation>
+        </message>
+        <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
             <translation>A mentett MEGA- ülés nem érvényes. Válassza be a jelszóval.</translation>
         </message>
@@ -2691,6 +2719,14 @@
             <translation>Nem lehetne offline tárolást kötni a fiókhoz.</translation>
         </message>
         <message>
+            <source>Could not save this sign-in.</source>
+            <translation>Ezt a bejelentkezést nem sikerült menteni.</translation>
+        </message>
+        <message>
+            <source>Finish the shared upload before saving this sign-in.</source>
+            <translation>A bejelentkezés mentése előtt fejezze be a megosztott fájlok feltöltését.</translation>
+        </message>
+        <message>
             <source>Encrypted offline files belong to a different MEGA account.</source>
             <translation>A titkosított offline fájlok egy másik MEGA-fiókhoz tartoznak.</translation>
         </message>
@@ -2733,6 +2769,10 @@
         <message>
             <source>The local file is missing or no installed viewer could open it.</source>
             <translation>A helyi fájl hiányzik, vagy nincs beépített néző, aki megnyitná.</translation>
+        </message>
+        <message>
+            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
+            <translation>Nézzétek meg a fiók adatait, a MEGA e-mailettársat vagy a helyreállítási kulcsot, és próbáljátok újra.</translation>
         </message>
         <message>
             <source>Contacting MEGA…</source>
@@ -3091,8 +3131,12 @@
             <translation>Nem sikerült hitelesíteni a offline másolatot.</translation>
         </message>
         <message>
-            <source>Use Export and open to view this file in another app.</source>
-            <translation>Az Export és az open alkalmazás segítségével lásd ezt a fájlt egy másik alkalmazásban.</translation>
+            <source>Could not prepare a private preview.</source>
+            <translation>Nem tudtam előzetes előnézést készíteni.</translation>
+        </message>
+        <message>
+            <source>Preview unavailable</source>
+            <translation>A előzetes megjelenítés nem elérhető</translation>
         </message>
         <message>
             <source>Could not clear private preview staging.</source>
@@ -3101,10 +3145,6 @@
         <message>
             <source>Connect to Wi-Fi to download this preview.</source>
             <translation>Kapcsold össze a Wi-Fi-t, hogy letöltsd ezt az előnézetet.</translation>
-        </message>
-        <message>
-            <source>Could not prepare a private preview.</source>
-            <translation>Nem tudtam előzetes előnézést készíteni.</translation>
         </message>
         <message>
             <source>Preview cancelled.</source>
@@ -3117,10 +3157,6 @@
         <message>
             <source>Could not remove the private preview staging file.</source>
             <translation>Nem tudom eltávolítani a privát előnézetet.</translation>
-        </message>
-        <message>
-            <source>Preview unavailable. Use Open in Sailfish from the file's actions.</source>
-            <translation>A fájl műveletei alapján használd a SailFish-ben nyitott.</translation>
         </message>
         <message>
             <source>Cloud Drive</source>
@@ -3459,6 +3495,10 @@
             <translation>A számla nem áll rendelkezésre.</translation>
         </message>
         <message>
+            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
+            <translation>A nyilvános link vagy a mappa nem nyílt meg.</translation>
+        </message>
+        <message>
             <source>Albums are unavailable.</source>
             <translation>Az albumok nem állnak rendelkezésre.</translation>
         </message>
@@ -3473,6 +3513,10 @@
         <message>
             <source>File details are unavailable.</source>
             <translation>A fájl részletei nem állnak rendelkezésre.</translation>
+        </message>
+        <message>
+            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
+            <translation>A MEGA elutasította a műveletet, ellenőrizze az elemet, a jogosultságokat és a célpontot.</translation>
         </message>
         <message>
             <source>Invalid MEGA plans reply.</source>
@@ -3863,6 +3907,10 @@
             <translation>A fájlkérés eredményét nem lehetett megerősíteni.</translation>
         </message>
         <message>
+            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
+            <translation>A MEGA elutasította a kérést. Nézzük meg, hogy a tárolóban már van-e kérés, megosztás vagy nyilvános link.</translation>
+        </message>
+        <message>
             <source>This File Request is unavailable. Check its current status on MEGA.</source>
             <translation>Ez a fájlkérés nem elérhető.</translation>
         </message>
@@ -3917,58 +3965,6 @@
         <message>
             <source>DriveFish M is locked.</source>
             <translation>A DriveFish M bezárva van.</translation>
-        </message>
-        <message>
-            <source>Profile cleanup interrupted.</source>
-            <translation>A profil törlése megszakadt.</translation>
-        </message>
-        <message>
-            <source>Could not prepare this download. Check the file, destination, and available space.</source>
-            <translation>Nem sikerült elkészíteni a letöltést.</translation>
-        </message>
-        <message>
-            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
-            <translation>Nem sikerült a kiválasztott fájlt felállítani.</translation>
-        </message>
-        <message>
-            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
-            <translation>Letöltés elutasítva: fájl megváltozott, a határérték elérve vagy a tárolás elégtelen.</translation>
-        </message>
-        <message>
-            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
-            <translation>A felhőváltozás megtagadva: név ütközés, módosított termék vagy nem elérhető cél.</translation>
-        </message>
-        <message>
-            <source>Device security code was not verified.</source>
-            <translation>A készülék biztonsági kódjának ellenőrzése sikertelen.</translation>
-        </message>
-        <message>
-            <source>Remove saved sign-in</source>
-            <translation>A mentett bejelentkezés eltávolítása</translation>
-        </message>
-        <message>
-            <source>Could not save this sign-in.</source>
-            <translation>Ezt a bejelentkezést nem sikerült menteni.</translation>
-        </message>
-        <message>
-            <source>Finish the shared upload before saving this sign-in.</source>
-            <translation>A bejelentkezés mentése előtt fejezze be a megosztott fájlok feltöltését.</translation>
-        </message>
-        <message>
-            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
-            <translation>Nézzétek meg a fiók adatait, a MEGA e-mailettársat vagy a helyreállítási kulcsot, és próbáljátok újra.</translation>
-        </message>
-        <message>
-            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
-            <translation>A nyilvános link vagy a mappa nem nyílt meg.</translation>
-        </message>
-        <message>
-            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
-            <translation>A MEGA elutasította a műveletet, ellenőrizze az elemet, a jogosultságokat és a célpontot.</translation>
-        </message>
-        <message>
-            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
-            <translation>A MEGA elutasította a kérést. Nézzük meg, hogy a tárolóban már van-e kérés, megosztás vagy nyilvános link.</translation>
         </message>
     </context>
     <context>
@@ -4136,8 +4132,8 @@
             <translation>Ez a fájl nem nyílhatott meg a DriveFish M-ben.</translation>
         </message>
         <message>
-            <source>Open in Sailfish</source>
-            <translation>Nyitva a repedés</translation>
+            <source>Open with…</source>
+            <translation>Megnyitás ezzel…</translation>
         </message>
     </context>
     <context>
@@ -4199,6 +4195,10 @@
         <message>
             <source>Open with…</source>
             <translation>Megnyitás ezzel…</translation>
+        </message>
+        <message>
+            <source>Save a copy</source>
+            <translation>Takarítsd meg egy példányt</translation>
         </message>
         <message>
             <source>Export and share</source>
@@ -4407,29 +4407,6 @@
         </message>
     </context>
     <context>
-        <name>OpenWithPage</name>
-        <message>
-            <source>Open with…</source>
-            <translation>Megnyitás ezzel…</translation>
-        </message>
-        <message>
-            <source>Preview in DriveFish M</source>
-            <translation>A megtisztított DriveFish M</translation>
-        </message>
-        <message>
-            <source>Open in Sailfish</source>
-            <translation>Nyitva a repedés</translation>
-        </message>
-        <message>
-            <source>Saves a copy in Downloads</source>
-            <translation>Készítőkben ment egy másolatot</translation>
-        </message>
-        <message>
-            <source>Send a copy</source>
-            <translation>Küldj egy másolatot.</translation>
-        </message>
-    </context>
-    <context>
         <name>PasteDialog</name>
         <message>
             <source>Copy here</source>
@@ -4597,12 +4574,12 @@
             <translation>- Állj tovább!</translation>
         </message>
         <message>
-            <source>Delete encrypted offline copies</source>
-            <translation>Titkosított offline másolatok törlése</translation>
-        </message>
-        <message>
             <source>Remove %1 from this phone?</source>
             <translation>Eltávolítja a következőt erről a telefonról: %1?</translation>
+        </message>
+        <message>
+            <source>Delete encrypted offline copies</source>
+            <translation>Titkosított offline másolatok törlése</translation>
         </message>
         <message>
             <source>Removing the offline key makes any remaining copies unreadable.</source>
@@ -4829,6 +4806,14 @@
             <translation>A biztonságos tárolás kérése elutasított.</translation>
         </message>
         <message>
+            <source>This saved profile belongs to a different app identity.</source>
+            <translation>Ez a mentett profil egy másik alkalmazásazonosítóhoz tartozik.</translation>
+        </message>
+        <message>
+            <source>Sailfish Secrets denied profile removal.</source>
+            <translation>A Sailfish Secrets megtagadta a profil törlését.</translation>
+        </message>
+        <message>
             <source>Secure storage outcome uncertain (service code %1). Restart the phone before recovery. Revoke uncertain remote sessions in the official client.</source>
             <translation>Biztonságos tárolás nem biztos (szolgáltatási kód %1).</translation>
         </message>
@@ -4901,6 +4886,10 @@
             <translation>Menj vissza a DriveFish M-hez, hogy befejezd a bezárást.</translation>
         </message>
         <message>
+            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
+            <translation>A bejelentkezést eltávolítottuk. Az offline másolatok törléséhez futtassa újra a tisztítást.</translation>
+        </message>
+        <message>
             <source>Saved sign-in removed from this device.</source>
             <translation>A mentett bejelentkezés eltávolítása a készülékről.</translation>
         </message>
@@ -4911,18 +4900,6 @@
         <message>
             <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
             <translation>Kiszűnt a zár, próbáld meg újra, ha megnyílt a DriveFish M és kinyitott a képernyő.</translation>
-        </message>
-        <message>
-            <source>This saved profile belongs to a different app identity.</source>
-            <translation>Ez a mentett profil egy másik alkalmazásazonosítóhoz tartozik.</translation>
-        </message>
-        <message>
-            <source>Sailfish Secrets denied profile removal.</source>
-            <translation>A Sailfish Secrets megtagadta a profil törlését.</translation>
-        </message>
-        <message>
-            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
-            <translation>A bejelentkezést eltávolítottuk. Az offline másolatok törléséhez futtassa újra a tisztítást.</translation>
         </message>
     </context>
     <context>

@@ -36,7 +36,7 @@ Page {
             return
         requestedPhoto = photos[next].id
         if (offline) {
-            if (!liveAccount.previewOffline(copyId, requestedPhoto, false)) requestedPhoto = ""
+            if (!liveAccount.previewOffline(copyId, requestedPhoto)) requestedPhoto = ""
         } else liveAccount.previewNextPhoto(requestedPhoto, previewTicket)
     }
     readonly property bool photo: imageUrl.toString() !== ""
@@ -90,10 +90,29 @@ Page {
                 font.pixelSize: app.fileTitleSize
             }
         }
+        Item {
+            id: photoArea
+            anchors {
+                left: parent.left; right: parent.right; top: photoHeader.bottom
+                bottom: photoTools.visible ? photoTools.top : parent.bottom
+                margins: Theme.paddingMedium
+            }
+        }
+        Loader {
+            id: gallery
+            anchors.fill: photoArea
+            active: page.photo && !page.animated
+            source: Qt.resolvedUrl("../viewers/GalleryViewport.qml")
+            visible: status === Loader.Ready && !!item && !item.error
+            onLoaded: {
+                item.source = Qt.binding(function() { return page.imageUrl })
+                item.active = Qt.binding(function() { return page.status === PageStatus.Active })
+            }
+        }
         PinchArea {
-            anchors { left: parent.left; right: parent.right; top: photoHeader.bottom
-                      bottom: photoTools.visible ? photoTools.top : parent.bottom
-                      margins: Theme.paddingMedium }
+            anchors.fill: photoArea
+            visible: !gallery.visible
+            enabled: visible
             property real startZoom
             property point startAnchor
             onPinchStarted: {

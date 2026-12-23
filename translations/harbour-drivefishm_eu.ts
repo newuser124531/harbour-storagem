@@ -4,16 +4,16 @@
     <context>
         <name>AboutPage</name>
         <message>
-            <source>Diagnostic report copied</source>
-            <translation>Diagnostiko-txostena kopiatu da</translation>
-        </message>
-        <message>
             <source>An unofficial Sailfish OS client for MEGA cloud storage.</source>
             <translation>MEGA hodeiko biltegirako Sailfish OS bezero ez-ofiziala.</translation>
         </message>
         <message>
             <source>MEGA Terms of Service</source>
             <translation>MEGAren zerbitzu-baldintzak</translation>
+        </message>
+        <message>
+            <source>Diagnostic report copied</source>
+            <translation>Diagnostiko-txostena kopiatu da</translation>
         </message>
     </context>
     <context>
@@ -1973,6 +1973,10 @@
             <translation>Ezin izan da lineaz kanpoko gordailua lekuz aldatu.</translation>
         </message>
         <message>
+            <source>Profile cleanup interrupted.</source>
+            <translation>Profilaren garbiketa eten egin da.</translation>
+        </message>
+        <message>
             <source>Could not apply transfer speed settings.</source>
             <translation>Ezin izan ditut transferentzia abiadura-erradioa aplikatu.</translation>
         </message>
@@ -2037,6 +2041,10 @@
             <translation>Ezin izan dut salbatu transferentzia-zerrendaren segurtasuna.</translation>
         </message>
         <message>
+            <source>Could not prepare this download. Check the file, destination, and available space.</source>
+            <translation>Ezin izan dut deskarga prestatu.</translation>
+        </message>
+        <message>
             <source>A file with that name already exists in the destination folder.</source>
             <translation>Izen hori duen fitxategi bat dagoeneko helmuga karpetan.</translation>
         </message>
@@ -2087,6 +2095,10 @@
         <message>
             <source>Preparing large upload…</source>
             <translation>Karga handiak prestatzen...</translation>
+        </message>
+        <message>
+            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
+            <translation>Ezin izan dut hautatu. Begiratu bere izena, tamaina, baimenak eta RAM eskura.</translation>
         </message>
         <message>
             <source>Could not clear private upload staging.</source>
@@ -2301,6 +2313,10 @@
             <translation>Uko egin diote.</translation>
         </message>
         <message>
+            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
+            <translation>Deskarga ezeztatua: fitxategia aldatu da, muga heldu da edo gordelekua ez da nahikoa.</translation>
+        </message>
+        <message>
             <source>The file was saved. The private download progress folder could not be removed.</source>
             <translation>Artxiboa gorde da, eta ezinezkoa da deskarga egiteko karpeta kentzea.</translation>
         </message>
@@ -2402,6 +2418,10 @@
         <message>
             <source>Moved to Rubbish Bin.</source>
             <translation>Zabortegira joan da.</translation>
+        </message>
+        <message>
+            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
+            <translation>Hodei-aldaketa baztertua: izen-kolisioa, aldatu den elementu bat edo helmuga ezgai.</translation>
         </message>
         <message>
             <source>Signed out of MEGA.</source>
@@ -2618,6 +2638,14 @@
             <translation>Gordeleku desblokeatua.</translation>
         </message>
         <message>
+            <source>Device security code was not verified.</source>
+            <translation>Gailuaren segurtasun-kodea ez da egiaztatu.</translation>
+        </message>
+        <message>
+            <source>Remove saved sign-in</source>
+            <translation>Ezabatu sarrera gordea</translation>
+        </message>
+        <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
             <translation>Gorde zen MEGA saioa ez dabil.</translation>
         </message>
@@ -2694,6 +2722,14 @@
             <translation>Ezin izan dut kontua deskonektatu.</translation>
         </message>
         <message>
+            <source>Could not save this sign-in.</source>
+            <translation>Ezin izan da saio-hasiera hau gorde.</translation>
+        </message>
+        <message>
+            <source>Finish the shared upload before saving this sign-in.</source>
+            <translation>Amaitu partekatutako fitxategiak igotzea saio-hasiera gorde aurretik.</translation>
+        </message>
+        <message>
             <source>Encrypted offline files belong to a different MEGA account.</source>
             <translation>Deskonektatutako fitxategiak beste kontu batekoak dira.</translation>
         </message>
@@ -2736,6 +2772,10 @@
         <message>
             <source>The local file is missing or no installed viewer could open it.</source>
             <translation>Bertako fitxategia falta da edo ez dago instalatutako ikusle bat ireki ahal izateko.</translation>
+        </message>
+        <message>
+            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
+            <translation>Begiratu kontuaren datuak, MEGA posta elektronikoaren esteka edo berreskuratzeko gakoa eta saiatu berriro.</translation>
         </message>
         <message>
             <source>Contacting MEGA…</source>
@@ -3094,8 +3134,12 @@
             <translation>Ezin izan dut egiaztatu offline kopiaren balioa.</translation>
         </message>
         <message>
-            <source>Use Export and open to view this file in another app.</source>
-            <translation>Exportatu eta ireki aplikazio batean fitxategi hau ikusteko.</translation>
+            <source>Could not prepare a private preview.</source>
+            <translation>Ezin izan dut aurreikuspen pribatua egin.</translation>
+        </message>
+        <message>
+            <source>Preview unavailable</source>
+            <translation>Aurrezpena ez dago eskura</translation>
         </message>
         <message>
             <source>Could not clear private preview staging.</source>
@@ -3104,10 +3148,6 @@
         <message>
             <source>Connect to Wi-Fi to download this preview.</source>
             <translation>Wi-Fi-rekin konektatu aurreikuspen hau deskargatzeko.</translation>
-        </message>
-        <message>
-            <source>Could not prepare a private preview.</source>
-            <translation>Ezin izan dut aurreikuspen pribatua egin.</translation>
         </message>
         <message>
             <source>Preview cancelled.</source>
@@ -3120,10 +3160,6 @@
         <message>
             <source>Could not remove the private preview staging file.</source>
             <translation>Ezin izan dut aurreikuspen pribatuaren artxiboa kendu.</translation>
-        </message>
-        <message>
-            <source>Preview unavailable. Use Open in Sailfish from the file's actions.</source>
-            <translation>Aurrezpena ez dago eskura.</translation>
         </message>
         <message>
             <source>Cloud Drive</source>
@@ -3462,6 +3498,10 @@
             <translation>Kontuak ez du funtzionatzen.</translation>
         </message>
         <message>
+            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
+            <translation>Ezin da ireki esteka edo karpeta publikoa.</translation>
+        </message>
+        <message>
             <source>Albums are unavailable.</source>
             <translation>Diskoak ez daude eskura.</translation>
         </message>
@@ -3476,6 +3516,10 @@
         <message>
             <source>File details are unavailable.</source>
             <translation>Artxiboaren xehetasunak ez daude eskura.</translation>
+        </message>
+        <message>
+            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
+            <translation>MEGak ez du operazioa onartu.</translation>
         </message>
         <message>
             <source>Invalid MEGA plans reply.</source>
@@ -3870,6 +3914,10 @@
             <translation>Ezin da baieztatu fitxategi-eskaera emaitza.</translation>
         </message>
         <message>
+            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
+            <translation>MEGA-k ez du eskaera onartu. Begiratu ea karpetak eskari, partekatu edo esteka publikoa duen.</translation>
+        </message>
+        <message>
             <source>This File Request is unavailable. Check its current status on MEGA.</source>
             <translation>Ez dago fitxategi-eskaera.</translation>
         </message>
@@ -3924,58 +3972,6 @@
         <message>
             <source>DriveFish M is locked.</source>
             <translation>DriveFish M itxita dago.</translation>
-        </message>
-        <message>
-            <source>Profile cleanup interrupted.</source>
-            <translation>Profilaren garbiketa eten egin da.</translation>
-        </message>
-        <message>
-            <source>Could not prepare this download. Check the file, destination, and available space.</source>
-            <translation>Ezin izan dut deskarga prestatu.</translation>
-        </message>
-        <message>
-            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
-            <translation>Ezin izan dut hautatu. Begiratu bere izena, tamaina, baimenak eta RAM eskura.</translation>
-        </message>
-        <message>
-            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
-            <translation>Deskarga ezeztatua: fitxategia aldatu da, muga heldu da edo gordelekua ez da nahikoa.</translation>
-        </message>
-        <message>
-            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
-            <translation>Hodei-aldaketa baztertua: izen-kolisioa, aldatu den elementu bat edo helmuga ezgai.</translation>
-        </message>
-        <message>
-            <source>Device security code was not verified.</source>
-            <translation>Gailuaren segurtasun-kodea ez da egiaztatu.</translation>
-        </message>
-        <message>
-            <source>Remove saved sign-in</source>
-            <translation>Ezabatu sarrera gordea</translation>
-        </message>
-        <message>
-            <source>Could not save this sign-in.</source>
-            <translation>Ezin izan da saio-hasiera hau gorde.</translation>
-        </message>
-        <message>
-            <source>Finish the shared upload before saving this sign-in.</source>
-            <translation>Amaitu partekatutako fitxategiak igotzea saio-hasiera gorde aurretik.</translation>
-        </message>
-        <message>
-            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
-            <translation>Begiratu kontuaren datuak, MEGA posta elektronikoaren esteka edo berreskuratzeko gakoa eta saiatu berriro.</translation>
-        </message>
-        <message>
-            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
-            <translation>Ezin da ireki esteka edo karpeta publikoa.</translation>
-        </message>
-        <message>
-            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
-            <translation>MEGak ez du operazioa onartu.</translation>
-        </message>
-        <message>
-            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
-            <translation>MEGA-k ez du eskaera onartu. Begiratu ea karpetak eskari, partekatu edo esteka publikoa duen.</translation>
         </message>
     </context>
     <context>
@@ -4143,8 +4139,8 @@
             <translation>Ezin da espediente hau DriveFish M-en ireki.</translation>
         </message>
         <message>
-            <source>Open in Sailfish</source>
-            <translation>Ireki itsasontzietan</translation>
+            <source>Open with…</source>
+            <translation>Honekin ireki…</translation>
         </message>
     </context>
     <context>
@@ -4206,6 +4202,10 @@
         <message>
             <source>Open with…</source>
             <translation>Honekin ireki…</translation>
+        </message>
+        <message>
+            <source>Save a copy</source>
+            <translation>Gorde kopia bat.</translation>
         </message>
         <message>
             <source>Export and share</source>
@@ -4414,29 +4414,6 @@
         </message>
     </context>
     <context>
-        <name>OpenWithPage</name>
-        <message>
-            <source>Open with…</source>
-            <translation>Honekin ireki…</translation>
-        </message>
-        <message>
-            <source>Preview in DriveFish M</source>
-            <translation>DriveFish M-en aurrezpena</translation>
-        </message>
-        <message>
-            <source>Open in Sailfish</source>
-            <translation>Ireki itsasontzietan</translation>
-        </message>
-        <message>
-            <source>Saves a copy in Downloads</source>
-            <translation>Kopia bat deskargatuetan gordetzen da</translation>
-        </message>
-        <message>
-            <source>Send a copy</source>
-            <translation>Bidali kopia bat.</translation>
-        </message>
-    </context>
-    <context>
         <name>PasteDialog</name>
         <message>
             <source>Copy here</source>
@@ -4604,12 +4581,12 @@
             <translation>Jarraitu.</translation>
         </message>
         <message>
-            <source>Delete encrypted offline copies</source>
-            <translation>Ezabatu lineaz kanpoko kopia zifratuak</translation>
-        </message>
-        <message>
             <source>Remove %1 from this phone?</source>
             <translation>%1 telefono honetatik kendu?</translation>
+        </message>
+        <message>
+            <source>Delete encrypted offline copies</source>
+            <translation>Ezabatu lineaz kanpoko kopia zifratuak</translation>
         </message>
         <message>
             <source>Removing the offline key makes any remaining copies unreadable.</source>
@@ -4836,6 +4813,14 @@
             <translation>Gordeleku seguruaren eskaera baztertua.</translation>
         </message>
         <message>
+            <source>This saved profile belongs to a different app identity.</source>
+            <translation>Gordetako profila beste aplikazio-identitate bati dagokio.</translation>
+        </message>
+        <message>
+            <source>Sailfish Secrets denied profile removal.</source>
+            <translation>Sailfish Secrets zerbitzuak ez du profila kentzea baimendu.</translation>
+        </message>
+        <message>
             <source>Secure storage outcome uncertain (service code %1). Restart the phone before recovery. Revoke uncertain remote sessions in the official client.</source>
             <translation>Biltegiratze-emaitza segurua ezegonkorra (zerbitzu kodea %1).</translation>
         </message>
@@ -4908,6 +4893,10 @@
             <translation>Itzuli DriveFishera irekitzeko.</translation>
         </message>
         <message>
+            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
+            <translation>Saio-hasiera kendu da. Errepikatu garbiketa lineaz kanpoko kopiak kentzeko.</translation>
+        </message>
+        <message>
             <source>Saved sign-in removed from this device.</source>
             <translation>Login gordea kendu dute gailu honetatik.</translation>
         </message>
@@ -4918,18 +4907,6 @@
         <message>
             <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
             <translation>Probatu berriro DriveFish M irekita eta pantaila irekita.</translation>
-        </message>
-        <message>
-            <source>This saved profile belongs to a different app identity.</source>
-            <translation>Gordetako profila beste aplikazio-identitate bati dagokio.</translation>
-        </message>
-        <message>
-            <source>Sailfish Secrets denied profile removal.</source>
-            <translation>Sailfish Secrets zerbitzuak ez du profila kentzea baimendu.</translation>
-        </message>
-        <message>
-            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
-            <translation>Saio-hasiera kendu da. Errepikatu garbiketa lineaz kanpoko kopiak kentzeko.</translation>
         </message>
     </context>
     <context>

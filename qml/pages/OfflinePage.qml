@@ -36,7 +36,6 @@ Page {
         return {
             id: copy.folder ? copy.id : copy.objectId, copy: copy.id,
             name: copy.name, directory: copy.folder, previewable: copy.previewable,
-            internalPreviewable: copy.internalPreviewable,
             path: [], root: true, detail: copy.localEdit ? qsTr("Local edit") :
                 copy.folder ? qsTr("%1 files · %2").arg(copy.count).arg(liveAccount.transferSize(copy.bytes)) :
                 liveAccount.transferSize(copy.bytes)
@@ -80,8 +79,7 @@ Page {
                         rows.push({id: item.id, copy: copy.id, name: item.path[item.path.length - 1],
                                    detail: item.path.length > 1 ? item.path.slice(0, -1).join("/") :
                                            liveAccount.transferSize(item.bytes),
-                                   previewable: item.previewable, internalPreviewable: item.internalPreviewable,
-                                   directory: false})
+                                   previewable: item.previewable, directory: false})
                 }
             }
             return rows
@@ -101,8 +99,7 @@ Page {
                 }
             } else if (child) rows.push({id: file.id, copy: copyId, name: child,
                                          detail: liveAccount.transferSize(file.bytes),
-                                         previewable: file.previewable, internalPreviewable: file.internalPreviewable,
-                                         directory: false})
+                                         previewable: file.previewable, directory: false})
         }
         return Layout.groupedEntries(rows)
     }

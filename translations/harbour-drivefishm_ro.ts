@@ -4,16 +4,16 @@
     <context>
         <name>AboutPage</name>
         <message>
-            <source>Diagnostic report copied</source>
-            <translation>Raportul de diagnosticare a fost copiat</translation>
-        </message>
-        <message>
             <source>An unofficial Sailfish OS client for MEGA cloud storage.</source>
             <translation>Un client Sailfish OS neoficial pentru stocarea în cloud MEGA.</translation>
         </message>
         <message>
             <source>MEGA Terms of Service</source>
             <translation>Termenii și condițiile MEGA</translation>
+        </message>
+        <message>
+            <source>Diagnostic report copied</source>
+            <translation>Raportul de diagnosticare a fost copiat</translation>
         </message>
     </context>
     <context>
@@ -1973,6 +1973,10 @@
             <translation>Seiful offline nu a putut fi mutat.</translation>
         </message>
         <message>
+            <source>Profile cleanup interrupted.</source>
+            <translation>Curățarea profilului a fost întreruptă.</translation>
+        </message>
+        <message>
             <source>Could not apply transfer speed settings.</source>
             <translation>Nu am putut aplica setările de viteză de transfer.</translation>
         </message>
@@ -2037,6 +2041,10 @@
             <translation>Nu am putut salva coada de transfer protejată.</translation>
         </message>
         <message>
+            <source>Could not prepare this download. Check the file, destination, and available space.</source>
+            <translation>Nu am putut pregăti acest download.</translation>
+        </message>
+        <message>
             <source>A file with that name already exists in the destination folder.</source>
             <translation>Un fişier cu acest nume există deja în dosarul de destinaţie.</translation>
         </message>
@@ -2087,6 +2095,10 @@
         <message>
             <source>Preparing large upload…</source>
             <translation>Pregatind un mare încărcare...</translation>
+        </message>
+        <message>
+            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
+            <translation>Nu a putut să înregistreze fişierul selectat.</translation>
         </message>
         <message>
             <source>Could not clear private upload staging.</source>
@@ -2301,6 +2313,10 @@
             <translation>Refuz</translation>
         </message>
         <message>
+            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
+            <translation>Descărcare refuzată: fișier modificat, limită atinsă sau stocare insuficientă.</translation>
+        </message>
+        <message>
             <source>The file was saved. The private download progress folder could not be removed.</source>
             <translation>Fișierul a fost salvat. dosarul de progres al descărcării private nu a putut fi eliminat.</translation>
         </message>
@@ -2403,6 +2419,10 @@
         <message>
             <source>Moved to Rubbish Bin.</source>
             <translation>S-a mutat la gunoi.</translation>
+        </message>
+        <message>
+            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
+            <translation>Schimbarea cloud-ului a fost refuzată: coliziune de nume, schimbare a articolului sau destinație indisponibilă.</translation>
         </message>
         <message>
             <source>Signed out of MEGA.</source>
@@ -2621,6 +2641,14 @@
             <translation>Depozita offline criptată desblocată.</translation>
         </message>
         <message>
+            <source>Device security code was not verified.</source>
+            <translation>Codul de securitate al dispozitivului nu a fost verificat.</translation>
+        </message>
+        <message>
+            <source>Remove saved sign-in</source>
+            <translation>Îndepărtaţi log- in salvat</translation>
+        </message>
+        <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
             <translation>Sesiunea MEGA salvată este invalidă. Alegeți Înregistrați-vă cu parola.</translation>
         </message>
@@ -2697,6 +2725,14 @@
             <translation>Nu am putut lega stocarea offline de acest cont.</translation>
         </message>
         <message>
+            <source>Could not save this sign-in.</source>
+            <translation>Această autentificare nu a putut fi salvată.</translation>
+        </message>
+        <message>
+            <source>Finish the shared upload before saving this sign-in.</source>
+            <translation>Terminați încărcarea fișierelor partajate înainte de a salva această autentificare.</translation>
+        </message>
+        <message>
             <source>Encrypted offline files belong to a different MEGA account.</source>
             <translation>Fișierele criptate offline aparțin unui alt cont MEGA.</translation>
         </message>
@@ -2739,6 +2775,10 @@
         <message>
             <source>The local file is missing or no installed viewer could open it.</source>
             <translation>Fișierul local lipsește sau niciun vizualizator instalat nu a putut să-l deschidă.</translation>
+        </message>
+        <message>
+            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
+            <translation>Așteptați detaliile contului, linkul de e-mail MEGA sau cheia de recuperare și încercați din nou.</translation>
         </message>
         <message>
             <source>Contacting MEGA…</source>
@@ -3097,8 +3137,12 @@
             <translation>Nu am putut autentifica copia offline.</translation>
         </message>
         <message>
-            <source>Use Export and open to view this file in another app.</source>
-            <translation>Fă exportul și deschide pentru a vizualiza acest fișier într-o altă aplicație.</translation>
+            <source>Could not prepare a private preview.</source>
+            <translation>Nu am putut pregăti o previzualizare privată.</translation>
+        </message>
+        <message>
+            <source>Preview unavailable</source>
+            <translation>Previzualizare neaccesibilă</translation>
         </message>
         <message>
             <source>Could not clear private preview staging.</source>
@@ -3107,10 +3151,6 @@
         <message>
             <source>Connect to Wi-Fi to download this preview.</source>
             <translation>Fă legătura cu Wi-Fi pentru a descărca această prealare.</translation>
-        </message>
-        <message>
-            <source>Could not prepare a private preview.</source>
-            <translation>Nu am putut pregăti o previzualizare privată.</translation>
         </message>
         <message>
             <source>Preview cancelled.</source>
@@ -3123,10 +3163,6 @@
         <message>
             <source>Could not remove the private preview staging file.</source>
             <translation>Nu am putut elimina fişierul de înregistrare privată.</translation>
-        </message>
-        <message>
-            <source>Preview unavailable. Use Open in Sailfish from the file's actions.</source>
-            <translation>Fă-ţi clic pe "Acesta în SailFish" din fişiere.</translation>
         </message>
         <message>
             <source>Cloud Drive</source>
@@ -3465,6 +3501,10 @@
             <translation>Acţiunea contului nu este disponibilă.</translation>
         </message>
         <message>
+            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
+            <translation>Nu a putut fi deschisă adresa publică.</translation>
+        </message>
+        <message>
             <source>Albums are unavailable.</source>
             <translation>Nu sunt disponibile albume.</translation>
         </message>
@@ -3479,6 +3519,10 @@
         <message>
             <source>File details are unavailable.</source>
             <translation>Detaliile dosarului nu sunt disponibile.</translation>
+        </message>
+        <message>
+            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
+            <translation>MEGA a refuzat operaţiunea.</translation>
         </message>
         <message>
             <source>Invalid MEGA plans reply.</source>
@@ -3877,6 +3921,10 @@
             <translation>Recetarea cererii de fişiere nu a putut fi confirmată.</translation>
         </message>
         <message>
+            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
+            <translation>MEGA a refuzat cererea. verificați dacă dosarul are deja o cerere, împărțire sau link public.</translation>
+        </message>
+        <message>
             <source>This File Request is unavailable. Check its current status on MEGA.</source>
             <translation>Nu este disponibilă această cerere de fişier.</translation>
         </message>
@@ -3931,58 +3979,6 @@
         <message>
             <source>DriveFish M is locked.</source>
             <translation>- DriveFish M e încuiată.</translation>
-        </message>
-        <message>
-            <source>Profile cleanup interrupted.</source>
-            <translation>Curățarea profilului a fost întreruptă.</translation>
-        </message>
-        <message>
-            <source>Could not prepare this download. Check the file, destination, and available space.</source>
-            <translation>Nu am putut pregăti acest download.</translation>
-        </message>
-        <message>
-            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
-            <translation>Nu a putut să înregistreze fişierul selectat.</translation>
-        </message>
-        <message>
-            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
-            <translation>Descărcare refuzată: fișier modificat, limită atinsă sau stocare insuficientă.</translation>
-        </message>
-        <message>
-            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
-            <translation>Schimbarea cloud-ului a fost refuzată: coliziune de nume, schimbare a articolului sau destinație indisponibilă.</translation>
-        </message>
-        <message>
-            <source>Device security code was not verified.</source>
-            <translation>Codul de securitate al dispozitivului nu a fost verificat.</translation>
-        </message>
-        <message>
-            <source>Remove saved sign-in</source>
-            <translation>Îndepărtaţi log- in salvat</translation>
-        </message>
-        <message>
-            <source>Could not save this sign-in.</source>
-            <translation>Această autentificare nu a putut fi salvată.</translation>
-        </message>
-        <message>
-            <source>Finish the shared upload before saving this sign-in.</source>
-            <translation>Terminați încărcarea fișierelor partajate înainte de a salva această autentificare.</translation>
-        </message>
-        <message>
-            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
-            <translation>Așteptați detaliile contului, linkul de e-mail MEGA sau cheia de recuperare și încercați din nou.</translation>
-        </message>
-        <message>
-            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
-            <translation>Nu a putut fi deschisă adresa publică.</translation>
-        </message>
-        <message>
-            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
-            <translation>MEGA a refuzat operaţiunea.</translation>
-        </message>
-        <message>
-            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
-            <translation>MEGA a refuzat cererea. verificați dacă dosarul are deja o cerere, împărțire sau link public.</translation>
         </message>
     </context>
     <context>
@@ -4150,8 +4146,8 @@
             <translation>Fișierul nu a putut fi deschis în DriveFish M.</translation>
         </message>
         <message>
-            <source>Open in Sailfish</source>
-            <translation>Deschis în Pălărie</translation>
+            <source>Open with…</source>
+            <translation>Deschide cu…</translation>
         </message>
     </context>
     <context>
@@ -4213,6 +4209,10 @@
         <message>
             <source>Open with…</source>
             <translation>Deschide cu…</translation>
+        </message>
+        <message>
+            <source>Save a copy</source>
+            <translation>Salvaţi o copie</translation>
         </message>
         <message>
             <source>Export and share</source>
@@ -4421,29 +4421,6 @@
         </message>
     </context>
     <context>
-        <name>OpenWithPage</name>
-        <message>
-            <source>Open with…</source>
-            <translation>Deschide cu…</translation>
-        </message>
-        <message>
-            <source>Preview in DriveFish M</source>
-            <translation>Previzualizare în DriveFish M</translation>
-        </message>
-        <message>
-            <source>Open in Sailfish</source>
-            <translation>Deschis în Pălărie</translation>
-        </message>
-        <message>
-            <source>Saves a copy in Downloads</source>
-            <translation>Salvează o copie în Descărcări</translation>
-        </message>
-        <message>
-            <source>Send a copy</source>
-            <translation>Trimite o copie .</translation>
-        </message>
-    </context>
-    <context>
         <name>PasteDialog</name>
         <message>
             <source>Copy here</source>
@@ -4611,12 +4588,12 @@
             <translation>În continuare</translation>
         </message>
         <message>
-            <source>Delete encrypted offline copies</source>
-            <translation>Șterge copiile offline criptate</translation>
-        </message>
-        <message>
             <source>Remove %1 from this phone?</source>
             <translation>Eliminați %1 de pe acest telefon?</translation>
+        </message>
+        <message>
+            <source>Delete encrypted offline copies</source>
+            <translation>Șterge copiile offline criptate</translation>
         </message>
         <message>
             <source>Removing the offline key makes any remaining copies unreadable.</source>
@@ -4843,6 +4820,14 @@
             <translation>Recrutarea cererii de depozitare securizată.</translation>
         </message>
         <message>
+            <source>This saved profile belongs to a different app identity.</source>
+            <translation>Profilul salvat aparține altei identități de aplicație.</translation>
+        </message>
+        <message>
+            <source>Sailfish Secrets denied profile removal.</source>
+            <translation>Sailfish Secrets a refuzat eliminarea profilului.</translation>
+        </message>
+        <message>
             <source>Secure storage outcome uncertain (service code %1). Restart the phone before recovery. Revoke uncertain remote sessions in the official client.</source>
             <translation>Rezultatul stocării securizate nu a putut fi confirmat (cod de serviciu %1). Repornește telefonul înainte de recuperare. Revocă sesiunile la distanță incerte din aplicația oficială.</translation>
         </message>
@@ -4915,6 +4900,10 @@
             <translation>Întoarce-te la DriveFish M pentru a termina descărcarea.</translation>
         </message>
         <message>
+            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
+            <translation>Autentificarea a fost eliminată. Reluați curățarea pentru a elimina copiile offline.</translation>
+        </message>
+        <message>
             <source>Saved sign-in removed from this device.</source>
             <translation>Înregistrarea înregistrată este eliminată din acest dispozitiv.</translation>
         </message>
@@ -4925,18 +4914,6 @@
         <message>
             <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
             <translation>Încearcă din nou cu DriveFish M deschis şi ecranul desblocat.</translation>
-        </message>
-        <message>
-            <source>This saved profile belongs to a different app identity.</source>
-            <translation>Profilul salvat aparține altei identități de aplicație.</translation>
-        </message>
-        <message>
-            <source>Sailfish Secrets denied profile removal.</source>
-            <translation>Sailfish Secrets a refuzat eliminarea profilului.</translation>
-        </message>
-        <message>
-            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
-            <translation>Autentificarea a fost eliminată. Reluați curățarea pentru a elimina copiile offline.</translation>
         </message>
     </context>
     <context>

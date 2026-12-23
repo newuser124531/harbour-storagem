@@ -83,13 +83,13 @@ Page {
             wrapMode: Text.Wrap
         }
         ActionControl {
-            text: qsTr("Open in Sailfish")
+            text: qsTr("Open with…")
             kind: "document"
             visible: page.failed && page.itemId !== ""
             enabled: page.copyId ? liveAccount.offlineReady : liveAccount.active && !liveAccount.busy
             onClicked: {
-                if (page.copyId) liveAccount.exportOffline(page.copyId, page.itemId)
-                else liveAccount.openFile(page.itemId)
+                if (page.copyId) liveAccount.openWithOffline(page.copyId, page.itemId)
+                else liveAccount.openWithCloud(page.itemId)
             }
         }
         Label {

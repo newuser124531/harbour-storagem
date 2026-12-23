@@ -4,16 +4,16 @@
     <context>
         <name>AboutPage</name>
         <message>
-            <source>Diagnostic report copied</source>
-            <translation>Laporan diagnostik disalin</translation>
-        </message>
-        <message>
             <source>An unofficial Sailfish OS client for MEGA cloud storage.</source>
             <translation>Klien Sailfish OS tidak resmi untuk penyimpanan awan MEGA.</translation>
         </message>
         <message>
             <source>MEGA Terms of Service</source>
             <translation>Ketentuan Layanan MEGA</translation>
+        </message>
+        <message>
+            <source>Diagnostic report copied</source>
+            <translation>Laporan diagnostik disalin</translation>
         </message>
     </context>
     <context>
@@ -1973,6 +1973,10 @@
             <translation>Brankas luring tidak dapat dipindahkan.</translation>
         </message>
         <message>
+            <source>Profile cleanup interrupted.</source>
+            <translation>Pembersihan profil terhenti.</translation>
+        </message>
+        <message>
             <source>Could not apply transfer speed settings.</source>
             <translation>Tak bisa menerapkan pengaturan kecepatan transfer.</translation>
         </message>
@@ -2037,6 +2041,10 @@
             <translation>Tak bisa menyimpan antrian transfer yang dilindungi.</translation>
         </message>
         <message>
+            <source>Could not prepare this download. Check the file, destination, and available space.</source>
+            <translation>Tak bisa mempersiapkan download ini. periksa file, tujuan dan ruang yang tersedia.</translation>
+        </message>
+        <message>
             <source>A file with that name already exists in the destination folder.</source>
             <translation>Berkas dengan nama itu sudah ada di folder tujuan.</translation>
         </message>
@@ -2087,6 +2095,10 @@
         <message>
             <source>Preparing large upload…</source>
             <translation>Menyiapkan upload besar...</translation>
+        </message>
+        <message>
+            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
+            <translation>Tak bisa mempublikasikan file yang dipilih. Periksa namanya, ukuran, izin dan ram yang tersedia.</translation>
         </message>
         <message>
             <source>Could not clear private upload staging.</source>
@@ -2301,6 +2313,10 @@
             <translation>Dilarang</translation>
         </message>
         <message>
+            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
+            <translation>Unduh ditolak: file yang diubah, batas mencapai atau penyimpanan tidak cukup.</translation>
+        </message>
+        <message>
             <source>The file was saved. The private download progress folder could not be removed.</source>
             <translation>Berkasnya disimpan. folder download pribadi tidak bisa dihapus.</translation>
         </message>
@@ -2401,6 +2417,10 @@
         <message>
             <source>Moved to Rubbish Bin.</source>
             <translation>Pindah ke tempat sampah.</translation>
+        </message>
+        <message>
+            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
+            <translation>Pembaharuan awan ditolak: tabrakan nama, item yang diubah atau tujuan tidak tersedia.</translation>
         </message>
         <message>
             <source>Signed out of MEGA.</source>
@@ -2615,6 +2635,14 @@
             <translation>penyimpanan offline terenkripsi.</translation>
         </message>
         <message>
+            <source>Device security code was not verified.</source>
+            <translation>Kode keamanan perangkat tidak terverifikasi.</translation>
+        </message>
+        <message>
+            <source>Remove saved sign-in</source>
+            <translation>Pindahkan log masuk yang disimpan</translation>
+        </message>
+        <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
             <translation>Sesi MEGA yang disimpan tidak valid. pilih Tulis masuk dengan kata sandi.</translation>
         </message>
@@ -2691,6 +2719,14 @@
             <translation>Tak bisa mengikat penyimpanan offline ke akun ini.</translation>
         </message>
         <message>
+            <source>Could not save this sign-in.</source>
+            <translation>Info masuk ini tidak dapat disimpan.</translation>
+        </message>
+        <message>
+            <source>Finish the shared upload before saving this sign-in.</source>
+            <translation>Selesaikan pengunggahan berkas yang dibagikan sebelum menyimpan info masuk ini.</translation>
+        </message>
+        <message>
             <source>Encrypted offline files belong to a different MEGA account.</source>
             <translation>Berkas offline yang dienkripsi milik akun MEGA yang berbeda.</translation>
         </message>
@@ -2733,6 +2769,10 @@
         <message>
             <source>The local file is missing or no installed viewer could open it.</source>
             <translation>Berkas lokal hilang atau tidak ada pemirsa yang terpasang bisa membukanya.</translation>
+        </message>
+        <message>
+            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
+            <translation>Periksa detail akun, link email MEGA atau kunci pemulihan dan coba lagi.</translation>
         </message>
         <message>
             <source>Contacting MEGA…</source>
@@ -3091,8 +3131,12 @@
             <translation>Tak bisa mengoventifikasi salinan offline.</translation>
         </message>
         <message>
-            <source>Use Export and open to view this file in another app.</source>
-            <translation>gunakan Export dan buka untuk melihat file ini di aplikasi lain.</translation>
+            <source>Could not prepare a private preview.</source>
+            <translation>Aku tak bisa mempersiapkan pratinjau pribadi.</translation>
+        </message>
+        <message>
+            <source>Preview unavailable</source>
+            <translation>Pratinjau tidak tersedia</translation>
         </message>
         <message>
             <source>Could not clear private preview staging.</source>
@@ -3101,10 +3145,6 @@
         <message>
             <source>Connect to Wi-Fi to download this preview.</source>
             <translation>Sambung ke Wi-Fi untuk mengunduh pratinjau ini.</translation>
-        </message>
-        <message>
-            <source>Could not prepare a private preview.</source>
-            <translation>Aku tak bisa mempersiapkan pratinjau pribadi.</translation>
         </message>
         <message>
             <source>Preview cancelled.</source>
@@ -3117,10 +3157,6 @@
         <message>
             <source>Could not remove the private preview staging file.</source>
             <translation>Tak bisa menghapus file pemutaran profil pribadi.</translation>
-        </message>
-        <message>
-            <source>Preview unavailable. Use Open in Sailfish from the file's actions.</source>
-            <translation>Panduan ini tidak tersedia. gunakan "Buka" di SailFish dari file.</translation>
         </message>
         <message>
             <source>Cloud Drive</source>
@@ -3459,6 +3495,10 @@
             <translation>Aktifitas akun tidak tersedia.</translation>
         </message>
         <message>
+            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
+            <translation>Tautan publik atau folder tidak bisa dibuka. Periksa kunci, kata sandi dan link kadaluarsa.</translation>
+        </message>
+        <message>
             <source>Albums are unavailable.</source>
             <translation>Aku tidak bisa mendapatkan album.</translation>
         </message>
@@ -3473,6 +3513,10 @@
         <message>
             <source>File details are unavailable.</source>
             <translation>Detil file tidak tersedia.</translation>
+        </message>
+        <message>
+            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
+            <translation>MEGA menolak operasi. periksa barang, izin dan tujuan.</translation>
         </message>
         <message>
             <source>Invalid MEGA plans reply.</source>
@@ -3863,6 +3907,10 @@
             <translation>Resulta Pencegahan Berkas tidak dapat dikonfirmasi. Periksa permintaan berkas di MEGA sebelum mencoba lagi.</translation>
         </message>
         <message>
+            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
+            <translation>MEGA menolak permintaan. Periksa apakah folder sudah memiliki permintaan, berbagi atau tautan publik.</translation>
+        </message>
+        <message>
             <source>This File Request is unavailable. Check its current status on MEGA.</source>
             <translation>Perminta berkas ini tidak tersedia. Periksa statusnya saat ini di MEGA.</translation>
         </message>
@@ -3917,58 +3965,6 @@
         <message>
             <source>DriveFish M is locked.</source>
             <translation>"DriveFish M" sudah terkunci.</translation>
-        </message>
-        <message>
-            <source>Profile cleanup interrupted.</source>
-            <translation>Pembersihan profil terhenti.</translation>
-        </message>
-        <message>
-            <source>Could not prepare this download. Check the file, destination, and available space.</source>
-            <translation>Tak bisa mempersiapkan download ini. periksa file, tujuan dan ruang yang tersedia.</translation>
-        </message>
-        <message>
-            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
-            <translation>Tak bisa mempublikasikan file yang dipilih. Periksa namanya, ukuran, izin dan ram yang tersedia.</translation>
-        </message>
-        <message>
-            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
-            <translation>Unduh ditolak: file yang diubah, batas mencapai atau penyimpanan tidak cukup.</translation>
-        </message>
-        <message>
-            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
-            <translation>Pembaharuan awan ditolak: tabrakan nama, item yang diubah atau tujuan tidak tersedia.</translation>
-        </message>
-        <message>
-            <source>Device security code was not verified.</source>
-            <translation>Kode keamanan perangkat tidak terverifikasi.</translation>
-        </message>
-        <message>
-            <source>Remove saved sign-in</source>
-            <translation>Pindahkan log masuk yang disimpan</translation>
-        </message>
-        <message>
-            <source>Could not save this sign-in.</source>
-            <translation>Info masuk ini tidak dapat disimpan.</translation>
-        </message>
-        <message>
-            <source>Finish the shared upload before saving this sign-in.</source>
-            <translation>Selesaikan pengunggahan berkas yang dibagikan sebelum menyimpan info masuk ini.</translation>
-        </message>
-        <message>
-            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
-            <translation>Periksa detail akun, link email MEGA atau kunci pemulihan dan coba lagi.</translation>
-        </message>
-        <message>
-            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
-            <translation>Tautan publik atau folder tidak bisa dibuka. Periksa kunci, kata sandi dan link kadaluarsa.</translation>
-        </message>
-        <message>
-            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
-            <translation>MEGA menolak operasi. periksa barang, izin dan tujuan.</translation>
-        </message>
-        <message>
-            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
-            <translation>MEGA menolak permintaan. Periksa apakah folder sudah memiliki permintaan, berbagi atau tautan publik.</translation>
         </message>
     </context>
     <context>
@@ -4136,8 +4132,8 @@
             <translation>Berkas ini tidak bisa dibuka di DriveFish M.</translation>
         </message>
         <message>
-            <source>Open in Sailfish</source>
-            <translation>Terbuka di Sail fish</translation>
+            <source>Open with…</source>
+            <translation>Buka dengan…</translation>
         </message>
     </context>
     <context>
@@ -4199,6 +4195,10 @@
         <message>
             <source>Open with…</source>
             <translation>Buka dengan…</translation>
+        </message>
+        <message>
+            <source>Save a copy</source>
+            <translation>Simpan salinan</translation>
         </message>
         <message>
             <source>Export and share</source>
@@ -4407,29 +4407,6 @@
         </message>
     </context>
     <context>
-        <name>OpenWithPage</name>
-        <message>
-            <source>Open with…</source>
-            <translation>Buka dengan…</translation>
-        </message>
-        <message>
-            <source>Preview in DriveFish M</source>
-            <translation>Pratinjau di DriveFish M</translation>
-        </message>
-        <message>
-            <source>Open in Sailfish</source>
-            <translation>Terbuka di Sail fish</translation>
-        </message>
-        <message>
-            <source>Saves a copy in Downloads</source>
-            <translation>Menyimpan salinan dalam Unduh</translation>
-        </message>
-        <message>
-            <source>Send a copy</source>
-            <translation>Kirimkan salinan</translation>
-        </message>
-    </context>
-    <context>
         <name>PasteDialog</name>
         <message>
             <source>Copy here</source>
@@ -4597,12 +4574,12 @@
             <translation>Berlanjut</translation>
         </message>
         <message>
-            <source>Delete encrypted offline copies</source>
-            <translation>Hapus salinan luring terenkripsi</translation>
-        </message>
-        <message>
             <source>Remove %1 from this phone?</source>
             <translation>Hapus %1 dari ponsel ini?</translation>
+        </message>
+        <message>
+            <source>Delete encrypted offline copies</source>
+            <translation>Hapus salinan luring terenkripsi</translation>
         </message>
         <message>
             <source>Removing the offline key makes any remaining copies unreadable.</source>
@@ -4829,6 +4806,14 @@
             <translation>Perintah penyimpanan aman ditolak.</translation>
         </message>
         <message>
+            <source>This saved profile belongs to a different app identity.</source>
+            <translation>Profil tersimpan ini milik identitas aplikasi lain.</translation>
+        </message>
+        <message>
+            <source>Sailfish Secrets denied profile removal.</source>
+            <translation>Sailfish Secrets menolak penghapusan profil.</translation>
+        </message>
+        <message>
             <source>Secure storage outcome uncertain (service code %1). Restart the phone before recovery. Revoke uncertain remote sessions in the official client.</source>
             <translation>Hasil penyimpanan aman tidak dapat dipastikan (kode layanan %1). Mulai ulang ponsel sebelum pemulihan. Cabut sesi jarak jauh yang belum dipastikan di klien resmi.</translation>
         </message>
@@ -4901,6 +4886,10 @@
             <translation>kembali ke DriveFish M untuk menyelesaikan membuka kunci.</translation>
         </message>
         <message>
+            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
+            <translation>Info masuk dihapus. Jalankan pembersihan lagi untuk menghapus salinan luring.</translation>
+        </message>
+        <message>
             <source>Saved sign-in removed from this device.</source>
             <translation>Pendaptaran yang disimpan dihapus dari perangkat ini.</translation>
         </message>
@@ -4911,18 +4900,6 @@
         <message>
             <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
             <translation>Unlock terganggu, coba lagi dengan DriveFish M terbuka dan layar dibuka.</translation>
-        </message>
-        <message>
-            <source>This saved profile belongs to a different app identity.</source>
-            <translation>Profil tersimpan ini milik identitas aplikasi lain.</translation>
-        </message>
-        <message>
-            <source>Sailfish Secrets denied profile removal.</source>
-            <translation>Sailfish Secrets menolak penghapusan profil.</translation>
-        </message>
-        <message>
-            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
-            <translation>Info masuk dihapus. Jalankan pembersihan lagi untuk menghapus salinan luring.</translation>
         </message>
     </context>
     <context>

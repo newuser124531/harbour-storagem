@@ -4,16 +4,16 @@
     <context>
         <name>AboutPage</name>
         <message>
-            <source>Diagnostic report copied</source>
-            <translation>گزارش عیب‌یابی کپی شد</translation>
-        </message>
-        <message>
             <source>An unofficial Sailfish OS client for MEGA cloud storage.</source>
             <translation>یک کارخواه غیررسمی Sailfish OS برای فضای ابری MEGA.</translation>
         </message>
         <message>
             <source>MEGA Terms of Service</source>
             <translation>شرایط استفاده از خدمات MEGA</translation>
+        </message>
+        <message>
+            <source>Diagnostic report copied</source>
+            <translation>گزارش عیب‌یابی کپی شد</translation>
         </message>
     </context>
     <context>
@@ -1973,6 +1973,10 @@
             <translation>انتقال مخزن آفلاین ممکن نشد.</translation>
         </message>
         <message>
+            <source>Profile cleanup interrupted.</source>
+            <translation>پاک‌سازی نمایه متوقف شد.</translation>
+        </message>
+        <message>
             <source>Could not apply transfer speed settings.</source>
             <translation>نتونستم تنظیمات سرعت انتقال رو اجرا کنم</translation>
         </message>
@@ -2037,6 +2041,10 @@
             <translation>نتونستم صف حفاظت شده انتقال رو حفظ کنم</translation>
         </message>
         <message>
+            <source>Could not prepare this download. Check the file, destination, and available space.</source>
+            <translation>نتونستم اين دانلود رو آماده کنم.فايل، مقصد و فضاي موجود رو چک کن</translation>
+        </message>
+        <message>
             <source>A file with that name already exists in the destination folder.</source>
             <translation>یک فایل با این نام در حال حاضر در پوشه مقصد وجود دارد.</translation>
         </message>
@@ -2087,6 +2095,10 @@
         <message>
             <source>Preparing large upload…</source>
             <translation>آماده کردن بارگذاری بزرگ...</translation>
+        </message>
+        <message>
+            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
+            <translation>نتونستم فایل انتخاب شده رو به صورت مرحله ای برسونم. اسمش، اندازه اش، مجوزها و رام موجودش رو چک کن</translation>
         </message>
         <message>
             <source>Could not clear private upload staging.</source>
@@ -2301,6 +2313,10 @@
             <translation>رد شد</translation>
         </message>
         <message>
+            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
+            <translation>دانلود رد شده: فایل تغییر کرده، حد محدود به دست آمده یا ذخیره سازی کافی نیست.</translation>
+        </message>
+        <message>
             <source>The file was saved. The private download progress folder could not be removed.</source>
             <translation>فایل ذخیره شده بود. پوشه ی پیشرفت دانلود خصوصی نمی توان حذف کرد.</translation>
         </message>
@@ -2401,6 +2417,10 @@
         <message>
             <source>Moved to Rubbish Bin.</source>
             <translation>به سمت کوسه ي زباله منتقل شد</translation>
+        </message>
+        <message>
+            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
+            <translation>تغییر ابر رد شد: برخورد نام، تغییر آیتم یا مقصد غیر قابل دسترس.</translation>
         </message>
         <message>
             <source>Signed out of MEGA.</source>
@@ -2615,6 +2635,14 @@
             <translation>ذخیره سازی غیر فعال رمزگذاری شده باز شده</translation>
         </message>
         <message>
+            <source>Device security code was not verified.</source>
+            <translation>کد امنیتی دستگاه تأیید نشد.</translation>
+        </message>
+        <message>
+            <source>Remove saved sign-in</source>
+            <translation>حذف ثبت نام ذخیره شده</translation>
+        </message>
+        <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
             <translation>جلسه MEGA ذخیره شده باطل است. با رمز عبور وارد شوید را انتخاب کنید.</translation>
         </message>
@@ -2691,6 +2719,14 @@
             <translation>نتونستم ذخیره سازی غیر فعال رو به این حساب وصل کنم</translation>
         </message>
         <message>
+            <source>Could not save this sign-in.</source>
+            <translation>این ورود ذخیره نشد.</translation>
+        </message>
+        <message>
+            <source>Finish the shared upload before saving this sign-in.</source>
+            <translation>پیش از ذخیرهٔ ورود، بارگذاری فایل‌های هم‌رسانی‌شده را تمام کنید.</translation>
+        </message>
+        <message>
             <source>Encrypted offline files belong to a different MEGA account.</source>
             <translation>فایل های رمزگذاری شده غیر فعال متعلق به یک حساب MEGA متفاوت هستند.</translation>
         </message>
@@ -2733,6 +2769,10 @@
         <message>
             <source>The local file is missing or no installed viewer could open it.</source>
             <translation>فایل محلی گم شده یا هیچ بیننده نصب نشده ای قادر به باز کردنش نیست.</translation>
+        </message>
+        <message>
+            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
+            <translation>اطلاعات حساب، لینک ایمیل MEGA یا کلید بازیابی را چک کنید و دوباره امتحان کنید.</translation>
         </message>
         <message>
             <source>Contacting MEGA…</source>
@@ -3091,8 +3131,12 @@
             <translation>نتونستم کپي آفلاين رو تاييد کنم</translation>
         </message>
         <message>
-            <source>Use Export and open to view this file in another app.</source>
-            <translation>با استفاده از Export و باز کردن این فایل را در برنامه دیگری مشاهده کنید.</translation>
+            <source>Could not prepare a private preview.</source>
+            <translation>نميتونستم يه پيش نمایش شخصي آماده کنم</translation>
+        </message>
+        <message>
+            <source>Preview unavailable</source>
+            <translation>پیش نمایش در دسترس نیست</translation>
         </message>
         <message>
             <source>Could not clear private preview staging.</source>
@@ -3101,10 +3145,6 @@
         <message>
             <source>Connect to Wi-Fi to download this preview.</source>
             <translation>با واي فاي ارتباط برقرار کن تا اين پيشين نمايش رو دانلود کني.</translation>
-        </message>
-        <message>
-            <source>Could not prepare a private preview.</source>
-            <translation>نميتونستم يه پيش نمایش شخصي آماده کنم</translation>
         </message>
         <message>
             <source>Preview cancelled.</source>
@@ -3117,10 +3157,6 @@
         <message>
             <source>Could not remove the private preview staging file.</source>
             <translation>نتونستم پرونده مرحله بندی پیش نمایش خصوصی رو حذف کنم</translation>
-        </message>
-        <message>
-            <source>Preview unavailable. Use Open in Sailfish from the file's actions.</source>
-            <translation>پیش نمایش در دسترس نیست از کاراي پرونده استفاده کن</translation>
         </message>
         <message>
             <source>Cloud Drive</source>
@@ -3459,6 +3495,10 @@
             <translation>فعالیت حساب در دسترس نیست</translation>
         </message>
         <message>
+            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
+            <translation>لینک یا پوشه عمومی باز نشد. کلید، رمز عبور و انقضاء لینک را بررسی کنید.</translation>
+        </message>
+        <message>
             <source>Albums are unavailable.</source>
             <translation>آلبوم ها در دسترس نیستند.</translation>
         </message>
@@ -3473,6 +3513,10 @@
         <message>
             <source>File details are unavailable.</source>
             <translation>جزئیات پرونده در دسترس نیست</translation>
+        </message>
+        <message>
+            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
+            <translation>ميگا از اين عمليات رد کرد، امتياز ها و مقصد رو چک کن</translation>
         </message>
         <message>
             <source>Invalid MEGA plans reply.</source>
@@ -3863,6 +3907,10 @@
             <translation>نتیجه درخواست فایل تایید نشد. قبل از دوباره تلاش، درخواست های فایل را در MEGA بررسی کنید.</translation>
         </message>
         <message>
+            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
+            <translation>میگا درخواست را رد کرد. بررسی کنید که آیا پوشه قبلاً یک درخواست، اشتراک یا لینک عمومی دارد.</translation>
+        </message>
+        <message>
             <source>This File Request is unavailable. Check its current status on MEGA.</source>
             <translation>این درخواست فایل در دسترس نیست. وضعیت فعلی آن را در MEGA بررسی کنید.</translation>
         </message>
@@ -3917,58 +3965,6 @@
         <message>
             <source>DriveFish M is locked.</source>
             <translation>مگافيش قفل شده</translation>
-        </message>
-        <message>
-            <source>Profile cleanup interrupted.</source>
-            <translation>پاک‌سازی نمایه متوقف شد.</translation>
-        </message>
-        <message>
-            <source>Could not prepare this download. Check the file, destination, and available space.</source>
-            <translation>نتونستم اين دانلود رو آماده کنم.فايل، مقصد و فضاي موجود رو چک کن</translation>
-        </message>
-        <message>
-            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
-            <translation>نتونستم فایل انتخاب شده رو به صورت مرحله ای برسونم. اسمش، اندازه اش، مجوزها و رام موجودش رو چک کن</translation>
-        </message>
-        <message>
-            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
-            <translation>دانلود رد شده: فایل تغییر کرده، حد محدود به دست آمده یا ذخیره سازی کافی نیست.</translation>
-        </message>
-        <message>
-            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
-            <translation>تغییر ابر رد شد: برخورد نام، تغییر آیتم یا مقصد غیر قابل دسترس.</translation>
-        </message>
-        <message>
-            <source>Device security code was not verified.</source>
-            <translation>کد امنیتی دستگاه تأیید نشد.</translation>
-        </message>
-        <message>
-            <source>Remove saved sign-in</source>
-            <translation>حذف ثبت نام ذخیره شده</translation>
-        </message>
-        <message>
-            <source>Could not save this sign-in.</source>
-            <translation>این ورود ذخیره نشد.</translation>
-        </message>
-        <message>
-            <source>Finish the shared upload before saving this sign-in.</source>
-            <translation>پیش از ذخیرهٔ ورود، بارگذاری فایل‌های هم‌رسانی‌شده را تمام کنید.</translation>
-        </message>
-        <message>
-            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
-            <translation>اطلاعات حساب، لینک ایمیل MEGA یا کلید بازیابی را چک کنید و دوباره امتحان کنید.</translation>
-        </message>
-        <message>
-            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
-            <translation>لینک یا پوشه عمومی باز نشد. کلید، رمز عبور و انقضاء لینک را بررسی کنید.</translation>
-        </message>
-        <message>
-            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
-            <translation>ميگا از اين عمليات رد کرد، امتياز ها و مقصد رو چک کن</translation>
-        </message>
-        <message>
-            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
-            <translation>میگا درخواست را رد کرد. بررسی کنید که آیا پوشه قبلاً یک درخواست، اشتراک یا لینک عمومی دارد.</translation>
         </message>
     </context>
     <context>
@@ -4136,8 +4132,8 @@
             <translation>اين پرونده رو نمي تونيم در ميگا فيش باز کنيم</translation>
         </message>
         <message>
-            <source>Open in Sailfish</source>
-            <translation>باز در ماهی های سیلاب</translation>
+            <source>Open with…</source>
+            <translation>باز کردن با…</translation>
         </message>
     </context>
     <context>
@@ -4199,6 +4195,10 @@
         <message>
             <source>Open with…</source>
             <translation>باز کردن با…</translation>
+        </message>
+        <message>
+            <source>Save a copy</source>
+            <translation>کپی نگه دار</translation>
         </message>
         <message>
             <source>Export and share</source>
@@ -4407,29 +4407,6 @@
         </message>
     </context>
     <context>
-        <name>OpenWithPage</name>
-        <message>
-            <source>Open with…</source>
-            <translation>باز کردن با…</translation>
-        </message>
-        <message>
-            <source>Preview in DriveFish M</source>
-            <translation>پیش نمایش در میگافیش</translation>
-        </message>
-        <message>
-            <source>Open in Sailfish</source>
-            <translation>باز در ماهی های سیلاب</translation>
-        </message>
-        <message>
-            <source>Saves a copy in Downloads</source>
-            <translation>یک کپی را در دانلود ذخیره می کند</translation>
-        </message>
-        <message>
-            <source>Send a copy</source>
-            <translation>یه کپی بفرست</translation>
-        </message>
-    </context>
-    <context>
         <name>PasteDialog</name>
         <message>
             <source>Copy here</source>
@@ -4597,12 +4574,12 @@
             <translation>ادامه بده</translation>
         </message>
         <message>
-            <source>Delete encrypted offline copies</source>
-            <translation>حذف نسخه‌های آفلاین رمزگذاری‌شده</translation>
-        </message>
-        <message>
             <source>Remove %1 from this phone?</source>
             <translation>%1 از این تلفن حذف شود؟</translation>
+        </message>
+        <message>
+            <source>Delete encrypted offline copies</source>
+            <translation>حذف نسخه‌های آفلاین رمزگذاری‌شده</translation>
         </message>
         <message>
             <source>Removing the offline key makes any remaining copies unreadable.</source>
@@ -4829,6 +4806,14 @@
             <translation>درخواست ذخیره سازی امن رد شد</translation>
         </message>
         <message>
+            <source>This saved profile belongs to a different app identity.</source>
+            <translation>این نمایهٔ ذخیره‌شده به شناسهٔ برنامهٔ دیگری تعلق دارد.</translation>
+        </message>
+        <message>
+            <source>Sailfish Secrets denied profile removal.</source>
+            <translation>Sailfish Secrets اجازهٔ حذف نمایه را نداد.</translation>
+        </message>
+        <message>
             <source>Secure storage outcome uncertain (service code %1). Restart the phone before recovery. Revoke uncertain remote sessions in the official client.</source>
             <translation>نتیجه ذخیره سازی امن نامطمئن (کد سرویس %1) ، تلفن را قبل از بازیابی دوباره راه اندازی کنید. جلسات دور دراز نامطمئن در مشتری رسمی را لغو کنید.</translation>
         </message>
@@ -4901,6 +4886,10 @@
             <translation>برگرد به ميگا فيش تا باز کردن رو تموم کني</translation>
         </message>
         <message>
+            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
+            <translation>ورود حذف شد. برای حذف نسخه‌های آفلاین، پاک‌سازی را دوباره اجرا کنید.</translation>
+        </message>
+        <message>
             <source>Saved sign-in removed from this device.</source>
             <translation>ثبت نام ذخیره شده از این دستگاه حذف شد.</translation>
         </message>
@@ -4911,18 +4900,6 @@
         <message>
             <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
             <translation>باز کردن قطع شده دوباره امتحان کن با باز کردن مگافيش و باز کردن صفحه</translation>
-        </message>
-        <message>
-            <source>This saved profile belongs to a different app identity.</source>
-            <translation>این نمایهٔ ذخیره‌شده به شناسهٔ برنامهٔ دیگری تعلق دارد.</translation>
-        </message>
-        <message>
-            <source>Sailfish Secrets denied profile removal.</source>
-            <translation>Sailfish Secrets اجازهٔ حذف نمایه را نداد.</translation>
-        </message>
-        <message>
-            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
-            <translation>ورود حذف شد. برای حذف نسخه‌های آفلاین، پاک‌سازی را دوباره اجرا کنید.</translation>
         </message>
     </context>
     <context>

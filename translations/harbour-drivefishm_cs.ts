@@ -4,16 +4,16 @@
     <context>
         <name>AboutPage</name>
         <message>
-            <source>Diagnostic report copied</source>
-            <translation>Diagnostická zpráva byla zkopírována</translation>
-        </message>
-        <message>
             <source>An unofficial Sailfish OS client for MEGA cloud storage.</source>
             <translation>Neoficiální klient cloudového úložiště MEGA pro Sailfish OS.</translation>
         </message>
         <message>
             <source>MEGA Terms of Service</source>
             <translation>Podmínky služby MEGA</translation>
+        </message>
+        <message>
+            <source>Diagnostic report copied</source>
+            <translation>Diagnostická zpráva byla zkopírována</translation>
         </message>
     </context>
     <context>
@@ -1973,6 +1973,10 @@
             <translation>Úložiště offline se nepodařilo přesunout.</translation>
         </message>
         <message>
+            <source>Profile cleanup interrupted.</source>
+            <translation>Čištění profilu bylo přerušeno.</translation>
+        </message>
+        <message>
             <source>Could not apply transfer speed settings.</source>
             <translation>Nebyla možné použít nastavení rychlosti přenosu.</translation>
         </message>
@@ -2037,6 +2041,10 @@
             <translation>Neudělal jsem záchranu v čele.</translation>
         </message>
         <message>
+            <source>Could not prepare this download. Check the file, destination, and available space.</source>
+            <translation>Nešlo to připravit, zkontrolujte soubor, místo a místa.</translation>
+        </message>
+        <message>
             <source>A file with that name already exists in the destination folder.</source>
             <translation>V adresárce už existuje soubor s tímto jménem.</translation>
         </message>
@@ -2087,6 +2095,10 @@
         <message>
             <source>Preparing large upload…</source>
             <translation>Připravuji velké nahrávky...</translation>
+        </message>
+        <message>
+            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
+            <translation>Nešlo se nastavit vybraný soubor. Zkontrolujte jeho jméno, velikost, oprávnění a dostupnou paměť.</translation>
         </message>
         <message>
             <source>Could not clear private upload staging.</source>
@@ -2301,6 +2313,10 @@
             <translation>Odmítnutí</translation>
         </message>
         <message>
+            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
+            <translation>Snížení odmítnuto: změněný soubor, dosažený limit nebo nedostatečné úložiště.</translation>
+        </message>
+        <message>
             <source>The file was saved. The private download progress folder could not be removed.</source>
             <translation>Složení bylo uloženo.</translation>
         </message>
@@ -2403,6 +2419,10 @@
         <message>
             <source>Moved to Rubbish Bin.</source>
             <translation>Přestěhoval se do smetí.</translation>
+        </message>
+        <message>
+            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
+            <translation>Změna cloudu odmítnuta: název, změněná položka nebo nedostupná destinace.</translation>
         </message>
         <message>
             <source>Signed out of MEGA.</source>
@@ -2621,6 +2641,14 @@
             <translation>Zkódované offline úložiště odemčeno.</translation>
         </message>
         <message>
+            <source>Device security code was not verified.</source>
+            <translation>Bezpečnostní kód zařízení nebyl ověřen.</translation>
+        </message>
+        <message>
+            <source>Remove saved sign-in</source>
+            <translation>Odstraňte uloženou registraci</translation>
+        </message>
+        <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
             <translation>Záchraná seance MEGA je neplatná. Vyberte Vstupte heslem.</translation>
         </message>
@@ -2697,6 +2725,14 @@
             <translation>Nešlo se spojit offline skladování s tímto účtem.</translation>
         </message>
         <message>
+            <source>Could not save this sign-in.</source>
+            <translation>Toto přihlášení se nepodařilo uložit.</translation>
+        </message>
+        <message>
+            <source>Finish the shared upload before saving this sign-in.</source>
+            <translation>Před uložením přihlášení dokončete nahrávání sdílených souborů.</translation>
+        </message>
+        <message>
             <source>Encrypted offline files belong to a different MEGA account.</source>
             <translation>Zšifrované offline soubory patří k jinému účtu MEGA.</translation>
         </message>
@@ -2739,6 +2775,10 @@
         <message>
             <source>The local file is missing or no installed viewer could open it.</source>
             <translation>Místní soubor chybí nebo ho žádný instalovaný divák nemohl otevřít.</translation>
+        </message>
+        <message>
+            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
+            <translation>Zkontrolujte podrobnosti účtu, odkaz na e-mail MEGA nebo klíč k obnovení a zkuste znovu.</translation>
         </message>
         <message>
             <source>Contacting MEGA…</source>
@@ -3097,8 +3137,12 @@
             <translation>Neudělal jsem ověření offline kopie.</translation>
         </message>
         <message>
-            <source>Use Export and open to view this file in another app.</source>
-            <translation>Využijte Export a otevřete tento soubor pro zobrazení v jiné aplikaci.</translation>
+            <source>Could not prepare a private preview.</source>
+            <translation>Nemohl jsem připravit soukromou předehrku.</translation>
+        </message>
+        <message>
+            <source>Preview unavailable</source>
+            <translation>Přehled nedostupný</translation>
         </message>
         <message>
             <source>Could not clear private preview staging.</source>
@@ -3107,10 +3151,6 @@
         <message>
             <source>Connect to Wi-Fi to download this preview.</source>
             <translation>Připravte si Wi-Fi a stahujte si tuto předehled.</translation>
-        </message>
-        <message>
-            <source>Could not prepare a private preview.</source>
-            <translation>Nemohl jsem připravit soukromou předehrku.</translation>
         </message>
         <message>
             <source>Preview cancelled.</source>
@@ -3123,10 +3163,6 @@
         <message>
             <source>Could not remove the private preview staging file.</source>
             <translation>Neudělal jsem si možnost odstranit soukromý předehled.</translation>
-        </message>
-        <message>
-            <source>Preview unavailable. Use Open in Sailfish from the file's actions.</source>
-            <translation>Z akcí souboru použijte otevřeno v Sailfishi.</translation>
         </message>
         <message>
             <source>Cloud Drive</source>
@@ -3465,6 +3501,10 @@
             <translation>Účetní aktivita není k dispozici.</translation>
         </message>
         <message>
+            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
+            <translation>Veřejný odkaz nebo složku se nemohl otevřít. Zkontrolujte klíč, heslo a vyprší doba odkazu.</translation>
+        </message>
+        <message>
             <source>Albums are unavailable.</source>
             <translation>Albumu není k dispozici.</translation>
         </message>
@@ -3479,6 +3519,10 @@
         <message>
             <source>File details are unavailable.</source>
             <translation>Podrobnosti souboru nejsou k dispozici.</translation>
+        </message>
+        <message>
+            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
+            <translation>MEGA operaci odmítla, zkontrolujte položku, povolení a cíl.</translation>
         </message>
         <message>
             <source>Invalid MEGA plans reply.</source>
@@ -3877,6 +3921,10 @@
             <translation>Výsledek žádosti o soubor nebyl potvrzen.</translation>
         </message>
         <message>
+            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
+            <translation>MEGA odmítla žádost. Zkontrolujte, zda má složka již žádost, sdílení nebo veřejný odkaz.</translation>
+        </message>
+        <message>
             <source>This File Request is unavailable. Check its current status on MEGA.</source>
             <translation>Ta žádost o soubor není k dispozici. Zkontrolujte její aktuální stav na MEGA.</translation>
         </message>
@@ -3931,58 +3979,6 @@
         <message>
             <source>DriveFish M is locked.</source>
             <translation>-DriveFish M je zamčený.</translation>
-        </message>
-        <message>
-            <source>Profile cleanup interrupted.</source>
-            <translation>Čištění profilu bylo přerušeno.</translation>
-        </message>
-        <message>
-            <source>Could not prepare this download. Check the file, destination, and available space.</source>
-            <translation>Nešlo to připravit, zkontrolujte soubor, místo a místa.</translation>
-        </message>
-        <message>
-            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
-            <translation>Nešlo se nastavit vybraný soubor. Zkontrolujte jeho jméno, velikost, oprávnění a dostupnou paměť.</translation>
-        </message>
-        <message>
-            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
-            <translation>Snížení odmítnuto: změněný soubor, dosažený limit nebo nedostatečné úložiště.</translation>
-        </message>
-        <message>
-            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
-            <translation>Změna cloudu odmítnuta: název, změněná položka nebo nedostupná destinace.</translation>
-        </message>
-        <message>
-            <source>Device security code was not verified.</source>
-            <translation>Bezpečnostní kód zařízení nebyl ověřen.</translation>
-        </message>
-        <message>
-            <source>Remove saved sign-in</source>
-            <translation>Odstraňte uloženou registraci</translation>
-        </message>
-        <message>
-            <source>Could not save this sign-in.</source>
-            <translation>Toto přihlášení se nepodařilo uložit.</translation>
-        </message>
-        <message>
-            <source>Finish the shared upload before saving this sign-in.</source>
-            <translation>Před uložením přihlášení dokončete nahrávání sdílených souborů.</translation>
-        </message>
-        <message>
-            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
-            <translation>Zkontrolujte podrobnosti účtu, odkaz na e-mail MEGA nebo klíč k obnovení a zkuste znovu.</translation>
-        </message>
-        <message>
-            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
-            <translation>Veřejný odkaz nebo složku se nemohl otevřít. Zkontrolujte klíč, heslo a vyprší doba odkazu.</translation>
-        </message>
-        <message>
-            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
-            <translation>MEGA operaci odmítla, zkontrolujte položku, povolení a cíl.</translation>
-        </message>
-        <message>
-            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
-            <translation>MEGA odmítla žádost. Zkontrolujte, zda má složka již žádost, sdílení nebo veřejný odkaz.</translation>
         </message>
     </context>
     <context>
@@ -4150,8 +4146,8 @@
             <translation>Ten soubor nemohl být otevřen v DriveFishi.</translation>
         </message>
         <message>
-            <source>Open in Sailfish</source>
-            <translation>Otevřeno v plachtě</translation>
+            <source>Open with…</source>
+            <translation>Otevřít v aplikaci…</translation>
         </message>
     </context>
     <context>
@@ -4213,6 +4209,10 @@
         <message>
             <source>Open with…</source>
             <translation>Otevřít v aplikaci…</translation>
+        </message>
+        <message>
+            <source>Save a copy</source>
+            <translation>Uložte kopii</translation>
         </message>
         <message>
             <source>Export and share</source>
@@ -4421,29 +4421,6 @@
         </message>
     </context>
     <context>
-        <name>OpenWithPage</name>
-        <message>
-            <source>Open with…</source>
-            <translation>Otevřít v aplikaci…</translation>
-        </message>
-        <message>
-            <source>Preview in DriveFish M</source>
-            <translation>Přehled v programu "DriveFish M"</translation>
-        </message>
-        <message>
-            <source>Open in Sailfish</source>
-            <translation>Otevřeno v plachtě</translation>
-        </message>
-        <message>
-            <source>Saves a copy in Downloads</source>
-            <translation>Uložení kopie v stažení</translation>
-        </message>
-        <message>
-            <source>Send a copy</source>
-            <translation>Pošlete kopii.</translation>
-        </message>
-    </context>
-    <context>
         <name>PasteDialog</name>
         <message>
             <source>Copy here</source>
@@ -4611,12 +4588,12 @@
             <translation>Dále</translation>
         </message>
         <message>
-            <source>Delete encrypted offline copies</source>
-            <translation>Smazat šifrované offline kopie</translation>
-        </message>
-        <message>
             <source>Remove %1 from this phone?</source>
             <translation>Odebrat %1 z tohoto telefonu?</translation>
+        </message>
+        <message>
+            <source>Delete encrypted offline copies</source>
+            <translation>Smazat šifrované offline kopie</translation>
         </message>
         <message>
             <source>Removing the offline key makes any remaining copies unreadable.</source>
@@ -4843,6 +4820,14 @@
             <translation>Návrh na bezpečný skladování byl zamítnut.</translation>
         </message>
         <message>
+            <source>This saved profile belongs to a different app identity.</source>
+            <translation>Uložený profil patří jiné identitě aplikace.</translation>
+        </message>
+        <message>
+            <source>Sailfish Secrets denied profile removal.</source>
+            <translation>Služba Sailfish Secrets zamítla odebrání profilu.</translation>
+        </message>
+        <message>
             <source>Secure storage outcome uncertain (service code %1). Restart the phone before recovery. Revoke uncertain remote sessions in the official client.</source>
             <translation>Nejasný výsledek ukládání (kód služby %1).</translation>
         </message>
@@ -4915,6 +4900,10 @@
             <translation>Vrátit se do DriveFish M, aby dokončil odemkání.</translation>
         </message>
         <message>
+            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
+            <translation>Přihlášení bylo odebráno. Znovu spusťte čištění a odstraňte offline kopie.</translation>
+        </message>
+        <message>
             <source>Saved sign-in removed from this device.</source>
             <translation>Uložení je odstraněno z tohoto zařízení.</translation>
         </message>
@@ -4925,18 +4914,6 @@
         <message>
             <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
             <translation>Odemkněte, zkus znovu s otevřeným megafichem a odemknutou obrazovkou.</translation>
-        </message>
-        <message>
-            <source>This saved profile belongs to a different app identity.</source>
-            <translation>Uložený profil patří jiné identitě aplikace.</translation>
-        </message>
-        <message>
-            <source>Sailfish Secrets denied profile removal.</source>
-            <translation>Služba Sailfish Secrets zamítla odebrání profilu.</translation>
-        </message>
-        <message>
-            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
-            <translation>Přihlášení bylo odebráno. Znovu spusťte čištění a odstraňte offline kopie.</translation>
         </message>
     </context>
     <context>

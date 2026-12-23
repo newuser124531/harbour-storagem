@@ -59,13 +59,74 @@ class WorkspaceTests(unittest.TestCase):
         self.assertIn('publishDownload(source, stage->path(), fileName, bytes, false)', stage)
         self.assertLess(stage.index('systemPreviewTimer_.start'), stage.index('QDesktopServices::openUrl(file)'))
         self.assertLess(stage.index('QDesktopServices::openUrl(file)'), stage.rindex('clearSystemPreview();'))
-        for signature in ('bool LiveAccount::previewOffline', 'void LiveAccount::finishCloudPreview'):
+        for signature in ('bool LiveAccount::openOfflinePreview', 'void LiveAccount::finishCloudPreview'):
             preview = source.split(signature, 1)[1]
-            self.assertLess(preview.index('preferSailfish && openSystemPreview'), preview.index('stageNativePreview'))
+            self.assertLess(preview.index('if (openWith)'), preview.index('openSystemPreview(source, name, bytes)'))
+            self.assertLess(preview.index('openSystemPreview(source, name, bytes)'), preview.index('stageNativePreview'))
+        self.assertIn('previewCloudFor(id, 0, false)', source)
+        self.assertIn('previewCloudFor(id, 0, true)', source)
+        self.assertIn('openOfflinePreview(id, file, false)', source)
+        self.assertIn('openOfflinePreview(id, file, true)', source)
+        self.assertIn('liveAccount.openWithCloud(itemId)', (ROOT / 'qml/pages/ItemActionsPage.qml').read_text())
+        self.assertIn('liveAccount.openWithOffline(page.entry.copy, page.entry.id)',
+                      (ROOT / 'qml/pages/OfflineFilePage.qml').read_text())
         lifecycle = (ROOT / 'src/lifecycle.inc').read_text()
         self.assertIn('if (handedOffPreview_) clearSystemPreview();', lifecycle)
         for handler in ('screenState', 'touchLockState'):
             self.assertIn('clearSystemPreview();', lifecycle.split('void LiveAccount::' + handler, 1)[1].split('\n}', 1)[0])
+
+    @unittest.skipUnless(shutil.which('node'), 'JavaScript runtime required')
+    def test_embedded_document_page_and_fallback(self):
+        shell = (ROOT / 'qml/harbour-drivefishm.qml').read_text()
+        methods = shell[shell.index('    function showNativePreview('):shell.index('    LayoutMirroring.enabled:')]
+        script = r'''
+const assert = require('node:assert/strict');
+const home = {}, installed = {}, preview = {source: 'file:///ram/preview.odt'};
+const Component = {Ready: 1, Error: 2};
+const PageStackAction = {Immediate: 0};
+let embeddedDocument, embeddedDocumentReturnPage, available = true, loadable = true, destroyed;
+const Qt = {
+    createComponent: url => ({status: loadable ? Component.Ready : Component.Error}),
+    resolvedUrl: path => path
+};
+const liveAccount = {
+    sailfishDocumentViewer: () => available ? {page: installed, mimeType: 'application/vnd.oasis.opendocument.text'} : {},
+    releasePreviewWhenDestroyed: (page, ticket) => { destroyed = [page, ticket] }
+};
+const pageStack = {
+    currentPage: home,
+    stack: [home],
+    pushed: [],
+    completeAnimation() {},
+    push(component, properties) {
+        this.pushed.push([component, properties]);
+        this.currentPage = component.status === Component.Ready ? preview : {};
+        this.stack.push(this.currentPage);
+        return this.currentPage;
+    },
+    find(predicate) { return this.stack.find(predicate); },
+    pop(target, action) { this.currentPage = target; this.stack = [target]; }
+};
+''' + methods + r'''
+showNativePreview(preview.source, 'office', '<routes>.odt', 'copy', 'node', 19);
+assert.equal(embeddedDocument, preview);
+assert.equal(embeddedDocumentReturnPage, home);
+assert.deepEqual(destroyed, [preview, 19]);
+assert.equal(pageStack.pushed[0][1].title, '‹routes›.odt');
+pageStack.stack.push({});
+closeEmbeddedDocument();
+assert.equal(pageStack.currentPage, home);
+assert.equal(preview.source, '');
+assert.equal(preview.visible, false);
+loadable = false;
+showNativePreview('file:///ram/preview.pdf', 'pdf', 'walk.pdf', '', 'pdf', 20);
+assert.equal(pageStack.pushed[1][0], 'pages/NativePreviewPage.qml');
+assert.equal(pageStack.pushed[1][1].previewTicket, 20);
+available = false;
+showNativePreview('file:///ram/preview.mp4', 'video', 'walk.mp4', '', 'video', 21);
+assert.equal(pageStack.pushed[2][0], 'pages/NativePreviewPage.qml');
+'''
+        subprocess.run(['node', '-e', script], check=True, timeout=10)
 
     @unittest.skipUnless(shutil.which('node'), 'JavaScript runtime required')
     def test_spreadsheet_fallback_escapes_cells_and_separates_sheets(self):

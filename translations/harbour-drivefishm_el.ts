@@ -4,16 +4,16 @@
     <context>
         <name>AboutPage</name>
         <message>
-            <source>Diagnostic report copied</source>
-            <translation>Η αναφορά διαγνωστικών αντιγράφηκε</translation>
-        </message>
-        <message>
             <source>An unofficial Sailfish OS client for MEGA cloud storage.</source>
             <translation>Ανεπίσημος πελάτης Sailfish OS για την αποθήκευση στο νέφος MEGA.</translation>
         </message>
         <message>
             <source>MEGA Terms of Service</source>
             <translation>Όροι παροχής υπηρεσιών της MEGA</translation>
+        </message>
+        <message>
+            <source>Diagnostic report copied</source>
+            <translation>Η αναφορά διαγνωστικών αντιγράφηκε</translation>
         </message>
     </context>
     <context>
@@ -1973,6 +1973,10 @@
             <translation>Δεν ήταν δυνατή η μετακίνηση της θυρίδας εκτός σύνδεσης.</translation>
         </message>
         <message>
+            <source>Profile cleanup interrupted.</source>
+            <translation>Ο καθαρισμός του προφίλ διακόπηκε.</translation>
+        </message>
+        <message>
             <source>Could not apply transfer speed settings.</source>
             <translation>Δεν μπορούσε να εφαρμόσει ρυθμίσεις ταχύτητας μεταφοράς.</translation>
         </message>
@@ -2037,6 +2041,10 @@
             <translation>Δεν μπόρεσα να σώσω την προστατευμένη ουρά μεταφοράς.</translation>
         </message>
         <message>
+            <source>Could not prepare this download. Check the file, destination, and available space.</source>
+            <translation>Δεν μπορούσα να προετοιμάσω το λήψη.</translation>
+        </message>
+        <message>
             <source>A file with that name already exists in the destination folder.</source>
             <translation>Ένα αρχείο με αυτό το όνομα υπάρχει ήδη στον φάκελο προορισμού.</translation>
         </message>
@@ -2087,6 +2095,10 @@
         <message>
             <source>Preparing large upload…</source>
             <translation>Προετοιμάζοντας μεγάλη φόρτωση...</translation>
+        </message>
+        <message>
+            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
+            <translation>Δεν μπόρεσα να τοποθετήσω το επιλεγμένο αρχείο.</translation>
         </message>
         <message>
             <source>Could not clear private upload staging.</source>
@@ -2301,6 +2313,10 @@
             <translation>Αρνούνται</translation>
         </message>
         <message>
+            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
+            <translation>Απορρίπτονται οι μεταφορές: έχει αλλάξει το αρχείο, έχει επιτευχθεί ο περιορισμός ή δεν υπάρχει επαρκής αποθήκευση.</translation>
+        </message>
+        <message>
             <source>The file was saved. The private download progress folder could not be removed.</source>
             <translation>Το αρχείο έχει αποθηκευτεί.</translation>
         </message>
@@ -2402,6 +2418,10 @@
         <message>
             <source>Moved to Rubbish Bin.</source>
             <translation>Μεταφέρθηκε στο σκουπιδοκιβώτιο.</translation>
+        </message>
+        <message>
+            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
+            <translation>Αρνηθεί η αλλαγή του σύννεφου: σύγκρουση ονόματος, τροποποιημένο στοιχείο ή μη διαθέσιμο προορισμό.</translation>
         </message>
         <message>
             <source>Signed out of MEGA.</source>
@@ -2618,6 +2638,14 @@
             <translation>Ανοίγει κρυπτογραφημένη αποθήκευση εκτός σύνδεσης.</translation>
         </message>
         <message>
+            <source>Device security code was not verified.</source>
+            <translation>Ο κωδικός ασφαλείας της συσκευής δεν επαληθεύτηκε.</translation>
+        </message>
+        <message>
+            <source>Remove saved sign-in</source>
+            <translation>Αποσύρουμε την αποθηκευμένη σύνδεση</translation>
+        </message>
+        <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
             <translation>Η αποθηκευμένη συνεδρίαση MEGA είναι άκυρη. Επιλέξτε Εισαγωγή με κωδικό πρόσβασης.</translation>
         </message>
@@ -2694,6 +2722,14 @@
             <translation>Δεν μπόρεσα να συνδέσω την αποθήκευση εκτός σύνδεσης με αυτό το λογαριασμό.</translation>
         </message>
         <message>
+            <source>Could not save this sign-in.</source>
+            <translation>Δεν ήταν δυνατή η αποθήκευση αυτής της σύνδεσης.</translation>
+        </message>
+        <message>
+            <source>Finish the shared upload before saving this sign-in.</source>
+            <translation>Ολοκληρώστε τη μεταφόρτωση των κοινόχρηστων αρχείων πριν αποθηκεύσετε τη σύνδεση.</translation>
+        </message>
+        <message>
             <source>Encrypted offline files belong to a different MEGA account.</source>
             <translation>Τα κρυπτογραφημένα εκτός σύνδεσης αρχεία ανήκουν σε διαφορετικό λογαριασμό MEGA.</translation>
         </message>
@@ -2736,6 +2772,10 @@
         <message>
             <source>The local file is missing or no installed viewer could open it.</source>
             <translation>Το τοπικό αρχείο λείπει ή κανένας εγκατεστημένος θεατής δεν μπορούσε να το ανοίξει.</translation>
+        </message>
+        <message>
+            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
+            <translation>Ελέγξτε τις λεπτομέρειες του λογαριασμού, το σύνδεσμο ηλεκτρονικού ταχυδρομείου MEGA ή το κλειδί ανάκτησης και δοκιμάστε ξανά.</translation>
         </message>
         <message>
             <source>Contacting MEGA…</source>
@@ -3094,8 +3134,12 @@
             <translation>Δεν μπόρεσα να επαληθεύσω το αντίγραφο εκτός σύνδεσης.</translation>
         </message>
         <message>
-            <source>Use Export and open to view this file in another app.</source>
-            <translation>Χρησιμοποιήστε την επιλογή Εξαγωγή και άνοιξε για να δείτε αυτό το αρχείο σε άλλη εφαρμογή.</translation>
+            <source>Could not prepare a private preview.</source>
+            <translation>Δεν μπορούσα να προετοιμάσω μια ιδιωτική προεπισκόπηση.</translation>
+        </message>
+        <message>
+            <source>Preview unavailable</source>
+            <translation>Προεπισκόπηση δεν είναι διαθέσιμη</translation>
         </message>
         <message>
             <source>Could not clear private preview staging.</source>
@@ -3104,10 +3148,6 @@
         <message>
             <source>Connect to Wi-Fi to download this preview.</source>
             <translation>Συνδέσου με το Wi-Fi για να κατεβάσεις αυτή την προεπισκόπηση.</translation>
-        </message>
-        <message>
-            <source>Could not prepare a private preview.</source>
-            <translation>Δεν μπορούσα να προετοιμάσω μια ιδιωτική προεπισκόπηση.</translation>
         </message>
         <message>
             <source>Preview cancelled.</source>
@@ -3120,10 +3160,6 @@
         <message>
             <source>Could not remove the private preview staging file.</source>
             <translation>Δεν μπόρεσα να αφαιρέσω το αρχείο προεπισκόπησης.</translation>
-        </message>
-        <message>
-            <source>Preview unavailable. Use Open in Sailfish from the file's actions.</source>
-            <translation>Χρησιμοποιήστε το "Ανοίξτε σε Sailfish" από τις ενέργειες του αρχείου.</translation>
         </message>
         <message>
             <source>Cloud Drive</source>
@@ -3462,6 +3498,10 @@
             <translation>Η δραστηριότητα του λογαριασμού δεν είναι διαθέσιμη.</translation>
         </message>
         <message>
+            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
+            <translation>Δεν μπόρεσαν να ανοίξουν το δημόσιο σύνδεσμο ή φάκελο.</translation>
+        </message>
+        <message>
             <source>Albums are unavailable.</source>
             <translation>Τα άλμπουμ δεν είναι διαθέσιμα.</translation>
         </message>
@@ -3476,6 +3516,10 @@
         <message>
             <source>File details are unavailable.</source>
             <translation>Δεν υπάρχουν λεπτομέρειες.</translation>
+        </message>
+        <message>
+            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
+            <translation>Η MEGA αρνήθηκε την επιχείρηση.</translation>
         </message>
         <message>
             <source>Invalid MEGA plans reply.</source>
@@ -3870,6 +3914,10 @@
             <translation>Δεν επιβεβαιώθηκε το αποτέλεσμα της αίτησης αρχείου.</translation>
         </message>
         <message>
+            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
+            <translation>Η MEGA αρνήθηκε το αίτημα. Ελέγξτε αν ο φάκελος έχει ήδη αίτηση, κοινό ή δημόσιο σύνδεσμο.</translation>
+        </message>
+        <message>
             <source>This File Request is unavailable. Check its current status on MEGA.</source>
             <translation>Το αίτημα αρχείου δεν είναι διαθέσιμο.</translation>
         </message>
@@ -3924,58 +3972,6 @@
         <message>
             <source>DriveFish M is locked.</source>
             <translation>Το Μεγαφαλίκι είναι κλειδωμένο.</translation>
-        </message>
-        <message>
-            <source>Profile cleanup interrupted.</source>
-            <translation>Ο καθαρισμός του προφίλ διακόπηκε.</translation>
-        </message>
-        <message>
-            <source>Could not prepare this download. Check the file, destination, and available space.</source>
-            <translation>Δεν μπορούσα να προετοιμάσω το λήψη.</translation>
-        </message>
-        <message>
-            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
-            <translation>Δεν μπόρεσα να τοποθετήσω το επιλεγμένο αρχείο.</translation>
-        </message>
-        <message>
-            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
-            <translation>Απορρίπτονται οι μεταφορές: έχει αλλάξει το αρχείο, έχει επιτευχθεί ο περιορισμός ή δεν υπάρχει επαρκής αποθήκευση.</translation>
-        </message>
-        <message>
-            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
-            <translation>Αρνηθεί η αλλαγή του σύννεφου: σύγκρουση ονόματος, τροποποιημένο στοιχείο ή μη διαθέσιμο προορισμό.</translation>
-        </message>
-        <message>
-            <source>Device security code was not verified.</source>
-            <translation>Ο κωδικός ασφαλείας της συσκευής δεν επαληθεύτηκε.</translation>
-        </message>
-        <message>
-            <source>Remove saved sign-in</source>
-            <translation>Αποσύρουμε την αποθηκευμένη σύνδεση</translation>
-        </message>
-        <message>
-            <source>Could not save this sign-in.</source>
-            <translation>Δεν ήταν δυνατή η αποθήκευση αυτής της σύνδεσης.</translation>
-        </message>
-        <message>
-            <source>Finish the shared upload before saving this sign-in.</source>
-            <translation>Ολοκληρώστε τη μεταφόρτωση των κοινόχρηστων αρχείων πριν αποθηκεύσετε τη σύνδεση.</translation>
-        </message>
-        <message>
-            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
-            <translation>Ελέγξτε τις λεπτομέρειες του λογαριασμού, το σύνδεσμο ηλεκτρονικού ταχυδρομείου MEGA ή το κλειδί ανάκτησης και δοκιμάστε ξανά.</translation>
-        </message>
-        <message>
-            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
-            <translation>Δεν μπόρεσαν να ανοίξουν το δημόσιο σύνδεσμο ή φάκελο.</translation>
-        </message>
-        <message>
-            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
-            <translation>Η MEGA αρνήθηκε την επιχείρηση.</translation>
-        </message>
-        <message>
-            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
-            <translation>Η MEGA αρνήθηκε το αίτημα. Ελέγξτε αν ο φάκελος έχει ήδη αίτηση, κοινό ή δημόσιο σύνδεσμο.</translation>
         </message>
     </context>
     <context>
@@ -4143,8 +4139,8 @@
             <translation>Δεν μπόρεσαν να ανοίξουν αυτό το αρχείο στο ΜεγαΦίσς.</translation>
         </message>
         <message>
-            <source>Open in Sailfish</source>
-            <translation>Ανοίγουμε σε πλέγμα</translation>
+            <source>Open with…</source>
+            <translation>Ανοίξτε με...</translation>
         </message>
     </context>
     <context>
@@ -4206,6 +4202,10 @@
         <message>
             <source>Open with…</source>
             <translation>Ανοίξτε με...</translation>
+        </message>
+        <message>
+            <source>Save a copy</source>
+            <translation>Κράτα αντίγραφο</translation>
         </message>
         <message>
             <source>Export and share</source>
@@ -4414,29 +4414,6 @@
         </message>
     </context>
     <context>
-        <name>OpenWithPage</name>
-        <message>
-            <source>Open with…</source>
-            <translation>Ανοίξτε με...</translation>
-        </message>
-        <message>
-            <source>Preview in DriveFish M</source>
-            <translation>Επισκόπηση στο Μεγαφαλίκι</translation>
-        </message>
-        <message>
-            <source>Open in Sailfish</source>
-            <translation>Ανοίγουμε σε πλέγμα</translation>
-        </message>
-        <message>
-            <source>Saves a copy in Downloads</source>
-            <translation>Αποθηκεύει αντίγραφο σε λήψεις</translation>
-        </message>
-        <message>
-            <source>Send a copy</source>
-            <translation>Στείλε αντίγραφο.</translation>
-        </message>
-    </context>
-    <context>
         <name>PasteDialog</name>
         <message>
             <source>Copy here</source>
@@ -4604,12 +4581,12 @@
             <translation>Συνεχίστε</translation>
         </message>
         <message>
-            <source>Delete encrypted offline copies</source>
-            <translation>Διαγραφή κρυπτογραφημένων αντιγράφων εκτός σύνδεσης</translation>
-        </message>
-        <message>
             <source>Remove %1 from this phone?</source>
             <translation>Να αφαιρεθεί το %1 από αυτό το τηλέφωνο;</translation>
+        </message>
+        <message>
+            <source>Delete encrypted offline copies</source>
+            <translation>Διαγραφή κρυπτογραφημένων αντιγράφων εκτός σύνδεσης</translation>
         </message>
         <message>
             <source>Removing the offline key makes any remaining copies unreadable.</source>
@@ -4836,6 +4813,14 @@
             <translation>Αρνηθεί η αίτηση ασφαλείας αποθήκευσης.</translation>
         </message>
         <message>
+            <source>This saved profile belongs to a different app identity.</source>
+            <translation>Το αποθηκευμένο προφίλ ανήκει σε διαφορετική ταυτότητα εφαρμογής.</translation>
+        </message>
+        <message>
+            <source>Sailfish Secrets denied profile removal.</source>
+            <translation>Το Sailfish Secrets δεν επέτρεψε την αφαίρεση του προφίλ.</translation>
+        </message>
+        <message>
             <source>Secure storage outcome uncertain (service code %1). Restart the phone before recovery. Revoke uncertain remote sessions in the official client.</source>
             <translation>Ασφαλής αποθήκευση αβεβαιότητα (κώδικας υπηρεσίας %1). Ξαναπτύξε το τηλέφωνο πριν την ανάκτηση.</translation>
         </message>
@@ -4908,6 +4893,10 @@
             <translation>Επιστρέψτε στο ΜεγαΦίς για να τελειώσετε το ξεκλειδώσιμο.</translation>
         </message>
         <message>
+            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
+            <translation>Η σύνδεση αφαιρέθηκε. Επαναλάβετε τον καθαρισμό για να αφαιρέσετε τα αντίγραφα εκτός σύνδεσης.</translation>
+        </message>
+        <message>
             <source>Saved sign-in removed from this device.</source>
             <translation>Αποθηκευμένη σύνδεση αφαιρείται από αυτή τη συσκευή.</translation>
         </message>
@@ -4918,18 +4907,6 @@
         <message>
             <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
             <translation>Ξαναπροσπαθήστε με το "Μεγάλο Ψαράκι" ανοιχτό και την οθόνη ανοιχτή.</translation>
-        </message>
-        <message>
-            <source>This saved profile belongs to a different app identity.</source>
-            <translation>Το αποθηκευμένο προφίλ ανήκει σε διαφορετική ταυτότητα εφαρμογής.</translation>
-        </message>
-        <message>
-            <source>Sailfish Secrets denied profile removal.</source>
-            <translation>Το Sailfish Secrets δεν επέτρεψε την αφαίρεση του προφίλ.</translation>
-        </message>
-        <message>
-            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
-            <translation>Η σύνδεση αφαιρέθηκε. Επαναλάβετε τον καθαρισμό για να αφαιρέσετε τα αντίγραφα εκτός σύνδεσης.</translation>
         </message>
     </context>
     <context>

@@ -4,16 +4,16 @@
     <context>
         <name>AboutPage</name>
         <message>
-            <source>Diagnostic report copied</source>
-            <translation>Rapporto di diagnostica copiato</translation>
-        </message>
-        <message>
             <source>An unofficial Sailfish OS client for MEGA cloud storage.</source>
             <translation>Un client Sailfish OS non ufficiale per l’archiviazione cloud di MEGA.</translation>
         </message>
         <message>
             <source>MEGA Terms of Service</source>
             <translation>Termini di servizio di MEGA</translation>
+        </message>
+        <message>
+            <source>Diagnostic report copied</source>
+            <translation>Rapporto di diagnostica copiato</translation>
         </message>
     </context>
     <context>
@@ -1973,6 +1973,10 @@
             <translation>Impossibile spostare la cassaforte offline.</translation>
         </message>
         <message>
+            <source>Profile cleanup interrupted.</source>
+            <translation>La pulizia del profilo si è interrotta.</translation>
+        </message>
+        <message>
             <source>Could not apply transfer speed settings.</source>
             <translation>Non è stato possibile applicare le impostazioni di velocità di trasferimento.</translation>
         </message>
@@ -2037,6 +2041,10 @@
             <translation>Non è riuscito a salvare la coda protetta.</translation>
         </message>
         <message>
+            <source>Could not prepare this download. Check the file, destination, and available space.</source>
+            <translation>Non ho potuto preparare il download.</translation>
+        </message>
+        <message>
             <source>A file with that name already exists in the destination folder.</source>
             <translation>Un file con questo nome esiste già nella cartella di destinazione.</translation>
         </message>
@@ -2087,6 +2095,10 @@
         <message>
             <source>Preparing large upload…</source>
             <translation>Preparando un grande caricamento...</translation>
+        </message>
+        <message>
+            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
+            <translation>Non riuscivo a mettere in scena il file selezionato. Controlla il nome, la dimensione, le autorizzazioni e la RAM disponibile.</translation>
         </message>
         <message>
             <source>Could not clear private upload staging.</source>
@@ -2301,6 +2313,10 @@
             <translation>Rifiuto</translation>
         </message>
         <message>
+            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
+            <translation>Il download rifiutato: file modificato, limite raggiunto o storage insufficiente.</translation>
+        </message>
+        <message>
             <source>The file was saved. The private download progress folder could not be removed.</source>
             <translation>Il file è stato salvato. La cartella privata di progresso del download non è stata rimossa.</translation>
         </message>
@@ -2402,6 +2418,10 @@
         <message>
             <source>Moved to Rubbish Bin.</source>
             <translation>Si è trasferita al spazzolino.</translation>
+        </message>
+        <message>
+            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
+            <translation>Cambiamento di cloud rifiutato: collisione del nome, oggetto modificato o destinazione non disponibile.</translation>
         </message>
         <message>
             <source>Signed out of MEGA.</source>
@@ -2618,6 +2638,14 @@
             <translation>Lo storage offline criptato sbloccato.</translation>
         </message>
         <message>
+            <source>Device security code was not verified.</source>
+            <translation>Il codice di sicurezza del dispositivo non è stato verificato.</translation>
+        </message>
+        <message>
+            <source>Remove saved sign-in</source>
+            <translation>Rimuovere il login salvato</translation>
+        </message>
+        <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
             <translation>La sessione MEGA salvata è invalida. Scegliere Login con password.</translation>
         </message>
@@ -2694,6 +2722,14 @@
             <translation>Non è stato possibile collegare lo storage offline a questo account.</translation>
         </message>
         <message>
+            <source>Could not save this sign-in.</source>
+            <translation>Impossibile salvare questo accesso.</translation>
+        </message>
+        <message>
+            <source>Finish the shared upload before saving this sign-in.</source>
+            <translation>Completa il caricamento dei file condivisi prima di salvare questo accesso.</translation>
+        </message>
+        <message>
             <source>Encrypted offline files belong to a different MEGA account.</source>
             <translation>I file offline criptati appartengono a un account MEGA diverso.</translation>
         </message>
@@ -2736,6 +2772,10 @@
         <message>
             <source>The local file is missing or no installed viewer could open it.</source>
             <translation>Il file locale è mancante o nessun visore installato potrebbe aprirlo.</translation>
+        </message>
+        <message>
+            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
+            <translation>Controlla i dettagli dell'account, il link di posta elettronica MEGA o la chiave di recupero e prova di nuovo.</translation>
         </message>
         <message>
             <source>Contacting MEGA…</source>
@@ -3094,8 +3134,12 @@
             <translation>Non riuscivo ad autenticare la copia offline.</translation>
         </message>
         <message>
-            <source>Use Export and open to view this file in another app.</source>
-            <translation>Utilizzare Export e aprire per visualizzare questo file in un'altra app.</translation>
+            <source>Could not prepare a private preview.</source>
+            <translation>Non ho potuto preparare una preview privata.</translation>
+        </message>
+        <message>
+            <source>Preview unavailable</source>
+            <translation>Preview non disponibile</translation>
         </message>
         <message>
             <source>Could not clear private preview staging.</source>
@@ -3104,10 +3148,6 @@
         <message>
             <source>Connect to Wi-Fi to download this preview.</source>
             <translation>Connettersi al Wi-Fi per scaricare questa anteprima.</translation>
-        </message>
-        <message>
-            <source>Could not prepare a private preview.</source>
-            <translation>Non ho potuto preparare una preview privata.</translation>
         </message>
         <message>
             <source>Preview cancelled.</source>
@@ -3120,10 +3160,6 @@
         <message>
             <source>Could not remove the private preview staging file.</source>
             <translation>Non è riuscito a rimuovere il file di preview privato.</translation>
-        </message>
-        <message>
-            <source>Preview unavailable. Use Open in Sailfish from the file's actions.</source>
-            <translation>Preview non disponibile. Usa Open in Sailfish dalle azioni del file.</translation>
         </message>
         <message>
             <source>Cloud Drive</source>
@@ -3462,6 +3498,10 @@
             <translation>L'attività del conto non è disponibile.</translation>
         </message>
         <message>
+            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
+            <translation>Il link pubblico o la cartella non è stato possibile aprire. Controllare chiave, password e scadenza del link.</translation>
+        </message>
+        <message>
             <source>Albums are unavailable.</source>
             <translation>Gli album non sono disponibili.</translation>
         </message>
@@ -3476,6 +3516,10 @@
         <message>
             <source>File details are unavailable.</source>
             <translation>I dettagli del file non sono disponibili.</translation>
+        </message>
+        <message>
+            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
+            <translation>MEGA ha rifiutato l'operazione, controlla l'articolo, le autorizzazioni e la destinazione.</translation>
         </message>
         <message>
             <source>Invalid MEGA plans reply.</source>
@@ -3870,6 +3914,10 @@
             <translation>Non è stato possibile confermare il risultato della richiesta di file. Controllare le richieste di file su MEGA prima di riprovare.</translation>
         </message>
         <message>
+            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
+            <translation>MEGA ha rifiutato la richiesta. Controlla se la cartella ha già una richiesta, condivisione o collegamento pubblico.</translation>
+        </message>
+        <message>
             <source>This File Request is unavailable. Check its current status on MEGA.</source>
             <translation>Questa richiesta di file non è disponibile. Controlla il suo stato attuale su MEGA.</translation>
         </message>
@@ -3924,58 +3972,6 @@
         <message>
             <source>DriveFish M is locked.</source>
             <translation>DriveFish M è chiuso.</translation>
-        </message>
-        <message>
-            <source>Profile cleanup interrupted.</source>
-            <translation>La pulizia del profilo si è interrotta.</translation>
-        </message>
-        <message>
-            <source>Could not prepare this download. Check the file, destination, and available space.</source>
-            <translation>Non ho potuto preparare il download.</translation>
-        </message>
-        <message>
-            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
-            <translation>Non riuscivo a mettere in scena il file selezionato. Controlla il nome, la dimensione, le autorizzazioni e la RAM disponibile.</translation>
-        </message>
-        <message>
-            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
-            <translation>Il download rifiutato: file modificato, limite raggiunto o storage insufficiente.</translation>
-        </message>
-        <message>
-            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
-            <translation>Cambiamento di cloud rifiutato: collisione del nome, oggetto modificato o destinazione non disponibile.</translation>
-        </message>
-        <message>
-            <source>Device security code was not verified.</source>
-            <translation>Il codice di sicurezza del dispositivo non è stato verificato.</translation>
-        </message>
-        <message>
-            <source>Remove saved sign-in</source>
-            <translation>Rimuovere il login salvato</translation>
-        </message>
-        <message>
-            <source>Could not save this sign-in.</source>
-            <translation>Impossibile salvare questo accesso.</translation>
-        </message>
-        <message>
-            <source>Finish the shared upload before saving this sign-in.</source>
-            <translation>Completa il caricamento dei file condivisi prima di salvare questo accesso.</translation>
-        </message>
-        <message>
-            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
-            <translation>Controlla i dettagli dell'account, il link di posta elettronica MEGA o la chiave di recupero e prova di nuovo.</translation>
-        </message>
-        <message>
-            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
-            <translation>Il link pubblico o la cartella non è stato possibile aprire. Controllare chiave, password e scadenza del link.</translation>
-        </message>
-        <message>
-            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
-            <translation>MEGA ha rifiutato l'operazione, controlla l'articolo, le autorizzazioni e la destinazione.</translation>
-        </message>
-        <message>
-            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
-            <translation>MEGA ha rifiutato la richiesta. Controlla se la cartella ha già una richiesta, condivisione o collegamento pubblico.</translation>
         </message>
     </context>
     <context>
@@ -4143,8 +4139,8 @@
             <translation>Questo file non è stato aperto in DriveFish M.</translation>
         </message>
         <message>
-            <source>Open in Sailfish</source>
-            <translation>Aperto in mare</translation>
+            <source>Open with…</source>
+            <translation>Apri con…</translation>
         </message>
     </context>
     <context>
@@ -4206,6 +4202,10 @@
         <message>
             <source>Open with…</source>
             <translation>Apri con…</translation>
+        </message>
+        <message>
+            <source>Save a copy</source>
+            <translation>Salva una copia</translation>
         </message>
         <message>
             <source>Export and share</source>
@@ -4414,29 +4414,6 @@
         </message>
     </context>
     <context>
-        <name>OpenWithPage</name>
-        <message>
-            <source>Open with…</source>
-            <translation>Apri con…</translation>
-        </message>
-        <message>
-            <source>Preview in DriveFish M</source>
-            <translation>Preview in DriveFish M</translation>
-        </message>
-        <message>
-            <source>Open in Sailfish</source>
-            <translation>Aperto in mare</translation>
-        </message>
-        <message>
-            <source>Saves a copy in Downloads</source>
-            <translation>Salva una copia in Download</translation>
-        </message>
-        <message>
-            <source>Send a copy</source>
-            <translation>Invia una copia</translation>
-        </message>
-    </context>
-    <context>
         <name>PasteDialog</name>
         <message>
             <source>Copy here</source>
@@ -4604,12 +4581,12 @@
             <translation>Continuare</translation>
         </message>
         <message>
-            <source>Delete encrypted offline copies</source>
-            <translation>Elimina le copie offline cifrate</translation>
-        </message>
-        <message>
             <source>Remove %1 from this phone?</source>
             <translation>Rimuovere %1 da questo telefono?</translation>
+        </message>
+        <message>
+            <source>Delete encrypted offline copies</source>
+            <translation>Elimina le copie offline cifrate</translation>
         </message>
         <message>
             <source>Removing the offline key makes any remaining copies unreadable.</source>
@@ -4836,6 +4813,14 @@
             <translation>Richiesta di deposito sicuro rifiutata.</translation>
         </message>
         <message>
+            <source>This saved profile belongs to a different app identity.</source>
+            <translation>Il profilo salvato appartiene a un’altra identità dell’app.</translation>
+        </message>
+        <message>
+            <source>Sailfish Secrets denied profile removal.</source>
+            <translation>Sailfish Secrets ha negato la rimozione del profilo.</translation>
+        </message>
+        <message>
             <source>Secure storage outcome uncertain (service code %1). Restart the phone before recovery. Revoke uncertain remote sessions in the official client.</source>
             <translation>Rispetto di storage sicuro incerto (codice di servizio %1). riavviare il telefono prima del recupero. annulla le sessioni remote incerte nel client ufficiale.</translation>
         </message>
@@ -4908,6 +4893,10 @@
             <translation>Tornate a DriveFish M per finire di sbloccare.</translation>
         </message>
         <message>
+            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
+            <translation>Accesso rimosso. Ripeti la pulizia per rimuovere le copie offline.</translation>
+        </message>
+        <message>
             <source>Saved sign-in removed from this device.</source>
             <translation>Il login salvato è stato rimosso da questo dispositivo.</translation>
         </message>
@@ -4918,18 +4907,6 @@
         <message>
             <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
             <translation>Sbloccare interrotto. Riprova con DriveFish M aperto e lo schermo sbloccato.</translation>
-        </message>
-        <message>
-            <source>This saved profile belongs to a different app identity.</source>
-            <translation>Il profilo salvato appartiene a un’altra identità dell’app.</translation>
-        </message>
-        <message>
-            <source>Sailfish Secrets denied profile removal.</source>
-            <translation>Sailfish Secrets ha negato la rimozione del profilo.</translation>
-        </message>
-        <message>
-            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
-            <translation>Accesso rimosso. Ripeti la pulizia per rimuovere le copie offline.</translation>
         </message>
     </context>
     <context>

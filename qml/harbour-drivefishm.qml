@@ -5,6 +5,57 @@ import "layout.js" as Layout
 
 ApplicationWindow {
     id: app
+    property Item embeddedDocument
+    property Item embeddedDocumentReturnPage
+
+    // The installed PDF page sends its Delete action to the Documents window.
+    QtObject {
+        id: window
+        readonly property QtObject _mainPage: QtObject {
+            function deleteSource(source) {
+                if (app.embeddedDocument && app.embeddedDocument.source.toString() === source.toString())
+                    app.closeEmbeddedDocument()
+            }
+        }
+    }
+
+    function showNativePreview(source, kind, name, copyId, itemId, ticket) {
+        var viewer = liveAccount.sailfishDocumentViewer(source)
+        if (viewer.page) {
+            var component = Qt.createComponent(viewer.page)
+            if (component.status === Component.Ready) {
+                pageStack.completeAnimation()
+                var returnPage = pageStack.currentPage
+                // Documents needs the real page status for its reader, gestures, and attached pages.
+                var document = pageStack.push(component, {
+                    source: source, title: name.replace(/</g, "‹").replace(/>/g, "›"), mimeType: viewer.mimeType
+                })
+                if (document) {
+                    embeddedDocumentReturnPage = returnPage
+                    embeddedDocument = document
+                    liveAccount.releasePreviewWhenDestroyed(document, ticket)
+                    return
+                }
+            }
+        }
+        pageStack.push(Qt.resolvedUrl("pages/NativePreviewPage.qml"), {
+            documentUrl: source, kind: kind, fileName: name, copyId: copyId, itemId: itemId, previewTicket: ticket
+        })
+    }
+
+    function closeEmbeddedDocument() {
+        var document = embeddedDocument
+        var returnPage = embeddedDocumentReturnPage
+        embeddedDocument = null
+        embeddedDocumentReturnPage = null
+        if (!document) return
+        document.visible = false
+        document.source = ""
+        if (returnPage && pageStack.find(function(page) { return page === document })) {
+            pageStack.completeAnimation()
+            pageStack.pop(returnPage, PageStackAction.Immediate)
+        }
+    }
     LayoutMirroring.enabled: Qt.application.layoutDirection === Qt.RightToLeft
     LayoutMirroring.childrenInherit: true
     readonly property bool nativeSharingReady: nativeSharing.status === Loader.Ready
@@ -159,8 +210,8 @@ ApplicationWindow {
                                {imageUrl: image, fileText: text, fileName: name, copyId: copyId, itemId: itemId, previewTicket: ticket})
             }
         }
-        onNativePreviewReady: pageStack.push(Qt.resolvedUrl("pages/NativePreviewPage.qml"),
-                                            {documentUrl: source, kind: kind, fileName: name, copyId: copyId, itemId: itemId, previewTicket: ticket})
+        onNativePreviewReady: app.showNativePreview(source, kind, name, copyId, itemId, previewTicket)
+        onPreviewCleared: app.closeEmbeddedDocument()
     }
     Connections {
         target: liveAccount

@@ -4,16 +4,16 @@
     <context>
         <name>AboutPage</name>
         <message>
-            <source>Diagnostic report copied</source>
-            <translation>คัดลอกรายงานการวินิจฉัยแล้ว</translation>
-        </message>
-        <message>
             <source>An unofficial Sailfish OS client for MEGA cloud storage.</source>
             <translation>ไคลเอนต์ Sailfish OS แบบไม่เป็นทางการสำหรับพื้นที่เก็บข้อมูลบนคลาวด์ของ MEGA</translation>
         </message>
         <message>
             <source>MEGA Terms of Service</source>
             <translation>ข้อกำหนดการให้บริการของ MEGA</translation>
+        </message>
+        <message>
+            <source>Diagnostic report copied</source>
+            <translation>คัดลอกรายงานการวินิจฉัยแล้ว</translation>
         </message>
     </context>
     <context>
@@ -1973,6 +1973,10 @@
             <translation>ย้ายตู้นิรภัยออฟไลน์ไม่สำเร็จ</translation>
         </message>
         <message>
+            <source>Profile cleanup interrupted.</source>
+            <translation>การล้างโปรไฟล์ถูกขัดจังหวะ</translation>
+        </message>
+        <message>
             <source>Could not apply transfer speed settings.</source>
             <translation>ไม่สามารถนําค่าความเร็วในการโอนไปใช้ได้</translation>
         </message>
@@ -2037,6 +2041,10 @@
             <translation>ไม่สามารถบันทึกการจัดส่งที่คุ้มกัน</translation>
         </message>
         <message>
+            <source>Could not prepare this download. Check the file, destination, and available space.</source>
+            <translation>ไม่สามารถเตรียมการดาวน์โหลดนี้ เช็คไฟล์ ที่ไปและพื้นที่ว่าง</translation>
+        </message>
+        <message>
             <source>A file with that name already exists in the destination folder.</source>
             <translation>ไฟล์ที่มีชื่อนั้นมีอยู่ในโฟลเดอร์ที่หมายปลายแล้ว</translation>
         </message>
@@ -2087,6 +2095,10 @@
         <message>
             <source>Preparing large upload…</source>
             <translation>เตรียมการโหลดใหญ่</translation>
+        </message>
+        <message>
+            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
+            <translation>ไม่สามารถจัดตั้งไฟล์ที่เลือกได้ เช็คชื่อ ขนาดอนุญาต และมีระยะเวลาในการใช้งาน</translation>
         </message>
         <message>
             <source>Could not clear private upload staging.</source>
@@ -2301,6 +2313,10 @@
             <translation>ยกเลิก</translation>
         </message>
         <message>
+            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
+            <translation>การดาวน์โหลดถูกปฏิเสธ: รายการเปลี่ยน, จํานวนที่ผ่านมาหรือความเก็บของไม่เพียงพอ</translation>
+        </message>
+        <message>
             <source>The file was saved. The private download progress folder could not be removed.</source>
             <translation>ไฟล์ถูกบันทึก โฟลเดอร์การโหลดส่วนตัวไม่สามารถลบได้</translation>
         </message>
@@ -2401,6 +2417,10 @@
         <message>
             <source>Moved to Rubbish Bin.</source>
             <translation>ขยับไปยังถังขยะ</translation>
+        </message>
+        <message>
+            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
+            <translation>การเปลี่ยนแปลงเมฆปฏิเสธ: การชนชื่อ, รายการที่เปลี่ยนหรือจุดหมายที่ไม่ได้มี</translation>
         </message>
         <message>
             <source>Signed out of MEGA.</source>
@@ -2615,6 +2635,14 @@
             <translation>พิมพ์ที่ปิดการเก็บข้อมูลถูกเปิด</translation>
         </message>
         <message>
+            <source>Device security code was not verified.</source>
+            <translation>ไม่ได้ยืนยันรหัสความปลอดภัยของอุปกรณ์</translation>
+        </message>
+        <message>
+            <source>Remove saved sign-in</source>
+            <translation>ยกเลิกการลงทะเบียนที่บันทึกไว้</translation>
+        </message>
+        <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
             <translation>การประชุม MEGA ที่ถูกบันทึกไม่ใช่อื่น เลือกเข้าใช้คําว่า</translation>
         </message>
@@ -2691,6 +2719,14 @@
             <translation>ไม่สามารถเชื่อมต่อการเก็บของนอกระบบกับบัญชีนี้ได้</translation>
         </message>
         <message>
+            <source>Could not save this sign-in.</source>
+            <translation>ไม่สามารถบันทึกการลงชื่อเข้าใช้นี้ได้</translation>
+        </message>
+        <message>
+            <source>Finish the shared upload before saving this sign-in.</source>
+            <translation>อัปโหลดไฟล์ที่แชร์ให้เสร็จก่อนบันทึกการลงชื่อเข้าใช้นี้</translation>
+        </message>
+        <message>
             <source>Encrypted offline files belong to a different MEGA account.</source>
             <translation>ไฟล์ออนไลน์ที่ถูกรหัสเป็นของบัญชี MEGA ที่แตกต่างกัน</translation>
         </message>
@@ -2733,6 +2769,10 @@
         <message>
             <source>The local file is missing or no installed viewer could open it.</source>
             <translation>ไฟล์ในพื้นที่หายไป หรือไม่มีผู้ดูที่ติดตั้งสามารถเปิดมันได้</translation>
+        </message>
+        <message>
+            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
+            <translation>ตรวจสอบรายละเอียดบัญชี ส งอิเมล MEGA หรือกุญแจการฟื้นคืนชีพ และลองอีกครั้ง</translation>
         </message>
         <message>
             <source>Contacting MEGA…</source>
@@ -3091,8 +3131,12 @@
             <translation>ไม่สามารถตรวจสอบความเป็นจริงของสําเนานอกระบบได้</translation>
         </message>
         <message>
-            <source>Use Export and open to view this file in another app.</source>
-            <translation>ใช้ Export และเปิดเพื่อดูไฟล์นี้ในแอพอื่น</translation>
+            <source>Could not prepare a private preview.</source>
+            <translation>ไม่สามารถเตรียมการดูหน้าส่วนตัวได้</translation>
+        </message>
+        <message>
+            <source>Preview unavailable</source>
+            <translation>ดูหน้าไม่ได้</translation>
         </message>
         <message>
             <source>Could not clear private preview staging.</source>
@@ -3101,10 +3145,6 @@
         <message>
             <source>Connect to Wi-Fi to download this preview.</source>
             <translation>เชื่อมต่อ Wi-Fi เพื่อดาวน์โหลดภาพล่วงหน้านี้</translation>
-        </message>
-        <message>
-            <source>Could not prepare a private preview.</source>
-            <translation>ไม่สามารถเตรียมการดูหน้าส่วนตัวได้</translation>
         </message>
         <message>
             <source>Preview cancelled.</source>
@@ -3117,10 +3157,6 @@
         <message>
             <source>Could not remove the private preview staging file.</source>
             <translation>ไม่สามารถลบเอกสารการนําหน้าส่วนตัว</translation>
-        </message>
-        <message>
-            <source>Preview unavailable. Use Open in Sailfish from the file's actions.</source>
-            <translation>ดูหน้าไม่ได้ ใช้เปิดใน Sailfish จากการกระทําของไฟล์</translation>
         </message>
         <message>
             <source>Cloud Drive</source>
@@ -3459,6 +3495,10 @@
             <translation>การทํางานของบัญชีไม่ได้</translation>
         </message>
         <message>
+            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
+            <translation>ส วนลิงค์สาธารณะหรือโฟลเดอร์ไม่สามารถเปิดได้ ตรวจสอบกุญแจ ปรสวิร์ดและอายุการใช้งานของลิ้ง</translation>
+        </message>
+        <message>
             <source>Albums are unavailable.</source>
             <translation>อัลบั้มไม่ได้</translation>
         </message>
@@ -3473,6 +3513,10 @@
         <message>
             <source>File details are unavailable.</source>
             <translation>รายละเอียดไฟล์ไม่ได้</translation>
+        </message>
+        <message>
+            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
+            <translation>เมกาปฏิเสธการดําเนินงาน ตรวจสอบสินค้า การอนุญาต และจุดหมาย</translation>
         </message>
         <message>
             <source>Invalid MEGA plans reply.</source>
@@ -3863,6 +3907,10 @@
             <translation>ผลการขอไฟล์ไม่ได้ยืนยัน ตรวจสอบคําขอไฟล์บน MEGA ก่อนทดลองอีกครั้ง</translation>
         </message>
         <message>
+            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
+            <translation>MEGA ได้ปฏิเสธคําขอ. ตรวจสอบว่าโฟลเดอร์มีคําขอ, แบ่งปัน หรือลิงค์สาธารณะหรือไม่</translation>
+        </message>
+        <message>
             <source>This File Request is unavailable. Check its current status on MEGA.</source>
             <translation>คําขอไฟล์นี้ไม่ได้ครับ ตรวจสอบสถานการณ์ของมันใน MEGA</translation>
         </message>
@@ -3917,58 +3965,6 @@
         <message>
             <source>DriveFish M is locked.</source>
             <translation>เมกาฟิชถูกล็อค</translation>
-        </message>
-        <message>
-            <source>Profile cleanup interrupted.</source>
-            <translation>การล้างโปรไฟล์ถูกขัดจังหวะ</translation>
-        </message>
-        <message>
-            <source>Could not prepare this download. Check the file, destination, and available space.</source>
-            <translation>ไม่สามารถเตรียมการดาวน์โหลดนี้ เช็คไฟล์ ที่ไปและพื้นที่ว่าง</translation>
-        </message>
-        <message>
-            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
-            <translation>ไม่สามารถจัดตั้งไฟล์ที่เลือกได้ เช็คชื่อ ขนาดอนุญาต และมีระยะเวลาในการใช้งาน</translation>
-        </message>
-        <message>
-            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
-            <translation>การดาวน์โหลดถูกปฏิเสธ: รายการเปลี่ยน, จํานวนที่ผ่านมาหรือความเก็บของไม่เพียงพอ</translation>
-        </message>
-        <message>
-            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
-            <translation>การเปลี่ยนแปลงเมฆปฏิเสธ: การชนชื่อ, รายการที่เปลี่ยนหรือจุดหมายที่ไม่ได้มี</translation>
-        </message>
-        <message>
-            <source>Device security code was not verified.</source>
-            <translation>ไม่ได้ยืนยันรหัสความปลอดภัยของอุปกรณ์</translation>
-        </message>
-        <message>
-            <source>Remove saved sign-in</source>
-            <translation>ยกเลิกการลงทะเบียนที่บันทึกไว้</translation>
-        </message>
-        <message>
-            <source>Could not save this sign-in.</source>
-            <translation>ไม่สามารถบันทึกการลงชื่อเข้าใช้นี้ได้</translation>
-        </message>
-        <message>
-            <source>Finish the shared upload before saving this sign-in.</source>
-            <translation>อัปโหลดไฟล์ที่แชร์ให้เสร็จก่อนบันทึกการลงชื่อเข้าใช้นี้</translation>
-        </message>
-        <message>
-            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
-            <translation>ตรวจสอบรายละเอียดบัญชี ส งอิเมล MEGA หรือกุญแจการฟื้นคืนชีพ และลองอีกครั้ง</translation>
-        </message>
-        <message>
-            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
-            <translation>ส วนลิงค์สาธารณะหรือโฟลเดอร์ไม่สามารถเปิดได้ ตรวจสอบกุญแจ ปรสวิร์ดและอายุการใช้งานของลิ้ง</translation>
-        </message>
-        <message>
-            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
-            <translation>เมกาปฏิเสธการดําเนินงาน ตรวจสอบสินค้า การอนุญาต และจุดหมาย</translation>
-        </message>
-        <message>
-            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
-            <translation>MEGA ได้ปฏิเสธคําขอ. ตรวจสอบว่าโฟลเดอร์มีคําขอ, แบ่งปัน หรือลิงค์สาธารณะหรือไม่</translation>
         </message>
     </context>
     <context>
@@ -4136,8 +4132,8 @@
             <translation>ไฟล์นี้ไม่สามารถเปิดได้ในเมกะฟิช</translation>
         </message>
         <message>
-            <source>Open in Sailfish</source>
-            <translation>เปิดใน Sailfish</translation>
+            <source>Open with…</source>
+            <translation>เปิดด้วย…</translation>
         </message>
     </context>
     <context>
@@ -4199,6 +4195,10 @@
         <message>
             <source>Open with…</source>
             <translation>เปิดด้วย…</translation>
+        </message>
+        <message>
+            <source>Save a copy</source>
+            <translation>เก็บสําเนา</translation>
         </message>
         <message>
             <source>Export and share</source>
@@ -4407,29 +4407,6 @@
         </message>
     </context>
     <context>
-        <name>OpenWithPage</name>
-        <message>
-            <source>Open with…</source>
-            <translation>เปิดด้วย…</translation>
-        </message>
-        <message>
-            <source>Preview in DriveFish M</source>
-            <translation>ดูหน้าในเมกาฟิช</translation>
-        </message>
-        <message>
-            <source>Open in Sailfish</source>
-            <translation>เปิดใน Sailfish</translation>
-        </message>
-        <message>
-            <source>Saves a copy in Downloads</source>
-            <translation>เก็บสําเนาในการดาวน์โหลด</translation>
-        </message>
-        <message>
-            <source>Send a copy</source>
-            <translation>ส่งคopi</translation>
-        </message>
-    </context>
-    <context>
         <name>PasteDialog</name>
         <message>
             <source>Copy here</source>
@@ -4597,12 +4574,12 @@
             <translation>ต่อไป</translation>
         </message>
         <message>
-            <source>Delete encrypted offline copies</source>
-            <translation>ลบสำเนาออฟไลน์ที่เข้ารหัส</translation>
-        </message>
-        <message>
             <source>Remove %1 from this phone?</source>
             <translation>ลบ %1 ออกจากโทรศัพท์เครื่องนี้หรือไม่</translation>
+        </message>
+        <message>
+            <source>Delete encrypted offline copies</source>
+            <translation>ลบสำเนาออฟไลน์ที่เข้ารหัส</translation>
         </message>
         <message>
             <source>Removing the offline key makes any remaining copies unreadable.</source>
@@ -4829,6 +4806,14 @@
             <translation>การขอเก็บรักษาความปลอดภัยถูกปฏิเสธ</translation>
         </message>
         <message>
+            <source>This saved profile belongs to a different app identity.</source>
+            <translation>โปรไฟล์ที่บันทึกไว้นี้เป็นของแอปที่ใช้ตัวระบุอื่น</translation>
+        </message>
+        <message>
+            <source>Sailfish Secrets denied profile removal.</source>
+            <translation>Sailfish Secrets ไม่อนุญาตให้ลบโปรไฟล์</translation>
+        </message>
+        <message>
             <source>Secure storage outcome uncertain (service code %1). Restart the phone before recovery. Revoke uncertain remote sessions in the official client.</source>
             <translation>การรักษาความปลอดภัย ผลการเก็บข้อมูลไม่แน่นอน (รหัสบริการ %1) เปิดฟรีโทรศัพท์ก่อนการฟื้นคืนชีพ ยกเลิกการประชุมไกลที่ไม่แน่นอนในลูกค้าทางการ</translation>
         </message>
@@ -4901,6 +4886,10 @@
             <translation>กลับไปที่เมกะฟิช เพื่อเสร็จการเปิดล็อค</translation>
         </message>
         <message>
+            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
+            <translation>ลบข้อมูลการลงชื่อเข้าใช้แล้ว เรียกใช้การล้างอีกครั้งเพื่อลบสำเนาออฟไลน์</translation>
+        </message>
+        <message>
             <source>Saved sign-in removed from this device.</source>
             <translation>การส่งข้อมูลที่บันทึกไว้ถูกลบจากอุปกรณ์นี้</translation>
         </message>
@@ -4911,18 +4900,6 @@
         <message>
             <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
             <translation>เปิดปิดตัด ลองอีกครั้งด้วยการเปิดเมกะฟิช และเปิดจอ</translation>
-        </message>
-        <message>
-            <source>This saved profile belongs to a different app identity.</source>
-            <translation>โปรไฟล์ที่บันทึกไว้นี้เป็นของแอปที่ใช้ตัวระบุอื่น</translation>
-        </message>
-        <message>
-            <source>Sailfish Secrets denied profile removal.</source>
-            <translation>Sailfish Secrets ไม่อนุญาตให้ลบโปรไฟล์</translation>
-        </message>
-        <message>
-            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
-            <translation>ลบข้อมูลการลงชื่อเข้าใช้แล้ว เรียกใช้การล้างอีกครั้งเพื่อลบสำเนาออฟไลน์</translation>
         </message>
     </context>
     <context>

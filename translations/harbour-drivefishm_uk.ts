@@ -4,16 +4,16 @@
     <context>
         <name>AboutPage</name>
         <message>
-            <source>Diagnostic report copied</source>
-            <translation>Діагностичний звіт скопійовано</translation>
-        </message>
-        <message>
             <source>An unofficial Sailfish OS client for MEGA cloud storage.</source>
             <translation>Неофіційний клієнт хмарного сховища MEGA для Sailfish OS.</translation>
         </message>
         <message>
             <source>MEGA Terms of Service</source>
             <translation>Умови використання MEGA</translation>
+        </message>
+        <message>
+            <source>Diagnostic report copied</source>
+            <translation>Діагностичний звіт скопійовано</translation>
         </message>
     </context>
     <context>
@@ -1973,6 +1973,10 @@
             <translation>Не вдалося перемістити автономне сховище.</translation>
         </message>
         <message>
+            <source>Profile cleanup interrupted.</source>
+            <translation>Очищення профілю перервано.</translation>
+        </message>
+        <message>
             <source>Could not apply transfer speed settings.</source>
             <translation>Не можна було застосувати налаштування швидкості передачі.</translation>
         </message>
@@ -2037,6 +2041,10 @@
             <translation>Не вдалося зберегти захищену перевезення очереди.</translation>
         </message>
         <message>
+            <source>Could not prepare this download. Check the file, destination, and available space.</source>
+            <translation>Не вдалося підготувати завантаження.</translation>
+        </message>
+        <message>
             <source>A file with that name already exists in the destination folder.</source>
             <translation>Файл з цією назвою вже існує в папці місця призначення.</translation>
         </message>
@@ -2087,6 +2095,10 @@
         <message>
             <source>Preparing large upload…</source>
             <translation>Готуємо великий завантаження...</translation>
+        </message>
+        <message>
+            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
+            <translation>Не вдалося встановити обраний файл. Проверяйте його ім'я, розмір, дозволи і доступну оперативну пам'ять.</translation>
         </message>
         <message>
             <source>Could not clear private upload staging.</source>
@@ -2301,6 +2313,10 @@
             <translation>Не прийнято</translation>
         </message>
         <message>
+            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
+            <translation>Завантаження відмовилося: файл змінився, досягнутий обмеження або недостатній зберігання.</translation>
+        </message>
+        <message>
             <source>The file was saved. The private download progress folder could not be removed.</source>
             <translation>Файл зберегли. Фолдер прогрес завантаження не міг бути видалений.</translation>
         </message>
@@ -2403,6 +2419,10 @@
         <message>
             <source>Moved to Rubbish Bin.</source>
             <translation>Проїхав до сміття.</translation>
+        </message>
+        <message>
+            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
+            <translation>Зміна хмару відмовилася: зіткнення імені, зміна об'єкта або недоступний пункт призначення.</translation>
         </message>
         <message>
             <source>Signed out of MEGA.</source>
@@ -2621,6 +2641,14 @@
             <translation>Зашифрований офлайновий зберігання розблоковано.</translation>
         </message>
         <message>
+            <source>Device security code was not verified.</source>
+            <translation>Код безпеки пристрою не підтверджено.</translation>
+        </message>
+        <message>
+            <source>Remove saved sign-in</source>
+            <translation>Знести збережений підпис</translation>
+        </message>
+        <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
             <translation>Зберігована сесія MEGA недійсна. Виберіть Зайти в систему за допомогою пароля.</translation>
         </message>
@@ -2697,6 +2725,14 @@
             <translation>Не вдалося пов'язати зберігання в автономному режимі з цим обліком.</translation>
         </message>
         <message>
+            <source>Could not save this sign-in.</source>
+            <translation>Не вдалося зберегти дані входу.</translation>
+        </message>
+        <message>
+            <source>Finish the shared upload before saving this sign-in.</source>
+            <translation>Завершіть вивантаження спільних файлів, перш ніж зберігати дані входу.</translation>
+        </message>
+        <message>
             <source>Encrypted offline files belong to a different MEGA account.</source>
             <translation>Зашифровані офлайнові файли належать до іншого рахунку MEGA.</translation>
         </message>
@@ -2739,6 +2775,10 @@
         <message>
             <source>The local file is missing or no installed viewer could open it.</source>
             <translation>Місцевий файл відсутній або встановлений проглядач не міг його відкрити.</translation>
+        </message>
+        <message>
+            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
+            <translation>Проверяйте деталі рахунку, посилання на електронну пошту MEGA або ключ відновлення і спробуйте знову.</translation>
         </message>
         <message>
             <source>Contacting MEGA…</source>
@@ -3097,8 +3137,12 @@
             <translation>Не вдалося оцаніти автономну копію.</translation>
         </message>
         <message>
-            <source>Use Export and open to view this file in another app.</source>
-            <translation>Використовуйте експорт і відкрити для перегляду цього файлу в іншому додатку.</translation>
+            <source>Could not prepare a private preview.</source>
+            <translation>Не міг підготувати приватну перегляду.</translation>
+        </message>
+        <message>
+            <source>Preview unavailable</source>
+            <translation>Передбачення недоступне</translation>
         </message>
         <message>
             <source>Could not clear private preview staging.</source>
@@ -3107,10 +3151,6 @@
         <message>
             <source>Connect to Wi-Fi to download this preview.</source>
             <translation>З'єднайтеся до Wi-Fi, щоб завантажити цей перегляд.</translation>
-        </message>
-        <message>
-            <source>Could not prepare a private preview.</source>
-            <translation>Не міг підготувати приватну перегляду.</translation>
         </message>
         <message>
             <source>Preview cancelled.</source>
@@ -3123,10 +3163,6 @@
         <message>
             <source>Could not remove the private preview staging file.</source>
             <translation>Не вдалося видалити приватний файл попереднього перегляду.</translation>
-        </message>
-        <message>
-            <source>Preview unavailable. Use Open in Sailfish from the file's actions.</source>
-            <translation>Вибачення недоступне.</translation>
         </message>
         <message>
             <source>Cloud Drive</source>
@@ -3465,6 +3501,10 @@
             <translation>Активність рахунку недоступна.</translation>
         </message>
         <message>
+            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
+            <translation>Публічний посилання або папка не могли бути відкриті. Проверяйте ключ, пароль і термін дії посилання.</translation>
+        </message>
+        <message>
             <source>Albums are unavailable.</source>
             <translation>Альбоми недоступні.</translation>
         </message>
@@ -3479,6 +3519,10 @@
         <message>
             <source>File details are unavailable.</source>
             <translation>Деталі файлу недоступні.</translation>
+        </message>
+        <message>
+            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
+            <translation>MEGA відмовилася від операції.</translation>
         </message>
         <message>
             <source>Invalid MEGA plans reply.</source>
@@ -3877,6 +3921,10 @@
             <translation>Вихід запиту файлів не був підтверджений. Перед повторним спробом перевірити запити файлів на MEGA.</translation>
         </message>
         <message>
+            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
+            <translation>MEGA відмовилася від запиту. Проверяйте, чи є у папці вже запит, поділу або публічний посилання.</translation>
+        </message>
+        <message>
             <source>This File Request is unavailable. Check its current status on MEGA.</source>
             <translation>Ця запит файлу недоступний. Проверяйте його поточний стан на MEGA.</translation>
         </message>
@@ -3931,58 +3979,6 @@
         <message>
             <source>DriveFish M is locked.</source>
             <translation>Мегафіш зачинена.</translation>
-        </message>
-        <message>
-            <source>Profile cleanup interrupted.</source>
-            <translation>Очищення профілю перервано.</translation>
-        </message>
-        <message>
-            <source>Could not prepare this download. Check the file, destination, and available space.</source>
-            <translation>Не вдалося підготувати завантаження.</translation>
-        </message>
-        <message>
-            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
-            <translation>Не вдалося встановити обраний файл. Проверяйте його ім'я, розмір, дозволи і доступну оперативну пам'ять.</translation>
-        </message>
-        <message>
-            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
-            <translation>Завантаження відмовилося: файл змінився, досягнутий обмеження або недостатній зберігання.</translation>
-        </message>
-        <message>
-            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
-            <translation>Зміна хмару відмовилася: зіткнення імені, зміна об'єкта або недоступний пункт призначення.</translation>
-        </message>
-        <message>
-            <source>Device security code was not verified.</source>
-            <translation>Код безпеки пристрою не підтверджено.</translation>
-        </message>
-        <message>
-            <source>Remove saved sign-in</source>
-            <translation>Знести збережений підпис</translation>
-        </message>
-        <message>
-            <source>Could not save this sign-in.</source>
-            <translation>Не вдалося зберегти дані входу.</translation>
-        </message>
-        <message>
-            <source>Finish the shared upload before saving this sign-in.</source>
-            <translation>Завершіть вивантаження спільних файлів, перш ніж зберігати дані входу.</translation>
-        </message>
-        <message>
-            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
-            <translation>Проверяйте деталі рахунку, посилання на електронну пошту MEGA або ключ відновлення і спробуйте знову.</translation>
-        </message>
-        <message>
-            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
-            <translation>Публічний посилання або папка не могли бути відкриті. Проверяйте ключ, пароль і термін дії посилання.</translation>
-        </message>
-        <message>
-            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
-            <translation>MEGA відмовилася від операції.</translation>
-        </message>
-        <message>
-            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
-            <translation>MEGA відмовилася від запиту. Проверяйте, чи є у папці вже запит, поділу або публічний посилання.</translation>
         </message>
     </context>
     <context>
@@ -4150,8 +4146,8 @@
             <translation>Це файл не можна було відкрити в Мегафіші.</translation>
         </message>
         <message>
-            <source>Open in Sailfish</source>
-            <translation>Очищений у плавниках</translation>
+            <source>Open with…</source>
+            <translation>Відкрити за допомогою…</translation>
         </message>
     </context>
     <context>
@@ -4213,6 +4209,10 @@
         <message>
             <source>Open with…</source>
             <translation>Відкрити за допомогою…</translation>
+        </message>
+        <message>
+            <source>Save a copy</source>
+            <translation>Зберігайте копію</translation>
         </message>
         <message>
             <source>Export and share</source>
@@ -4421,29 +4421,6 @@
         </message>
     </context>
     <context>
-        <name>OpenWithPage</name>
-        <message>
-            <source>Open with…</source>
-            <translation>Відкрити за допомогою…</translation>
-        </message>
-        <message>
-            <source>Preview in DriveFish M</source>
-            <translation>Передбачення в Мегафіш</translation>
-        </message>
-        <message>
-            <source>Open in Sailfish</source>
-            <translation>Очищений у плавниках</translation>
-        </message>
-        <message>
-            <source>Saves a copy in Downloads</source>
-            <translation>Зберегає копію в завантаженнях</translation>
-        </message>
-        <message>
-            <source>Send a copy</source>
-            <translation>Пошлі копію</translation>
-        </message>
-    </context>
-    <context>
         <name>PasteDialog</name>
         <message>
             <source>Copy here</source>
@@ -4611,12 +4588,12 @@
             <translation>Продовжуйте</translation>
         </message>
         <message>
-            <source>Delete encrypted offline copies</source>
-            <translation>Видалити зашифровані офлайн-копії</translation>
-        </message>
-        <message>
             <source>Remove %1 from this phone?</source>
             <translation>Видалити %1 із цього телефона?</translation>
+        </message>
+        <message>
+            <source>Delete encrypted offline copies</source>
+            <translation>Видалити зашифровані офлайн-копії</translation>
         </message>
         <message>
             <source>Removing the offline key makes any remaining copies unreadable.</source>
@@ -4843,6 +4820,14 @@
             <translation>Запрос на безпечне зберігання відмовлений.</translation>
         </message>
         <message>
+            <source>This saved profile belongs to a different app identity.</source>
+            <translation>Збережений профіль належить іншому ідентифікатору застосунку.</translation>
+        </message>
+        <message>
+            <source>Sailfish Secrets denied profile removal.</source>
+            <translation>Sailfish Secrets відхилив запит на видалення профілю.</translation>
+        </message>
+        <message>
             <source>Secure storage outcome uncertain (service code %1). Restart the phone before recovery. Revoke uncertain remote sessions in the official client.</source>
             <translation>Запевняється результат зберігання непевно (код служби %1).</translation>
         </message>
@@ -4915,6 +4900,10 @@
             <translation>Поверніться до Мегафіша, щоб завершити розблокування.</translation>
         </message>
         <message>
+            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
+            <translation>Дані входу видалено. Повторіть очищення, щоб видалити офлайн-копії.</translation>
+        </message>
+        <message>
             <source>Saved sign-in removed from this device.</source>
             <translation>Зберіг запис, знятий з цього пристрою.</translation>
         </message>
@@ -4925,18 +4914,6 @@
         <message>
             <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
             <translation>Занятий розблокирування.</translation>
-        </message>
-        <message>
-            <source>This saved profile belongs to a different app identity.</source>
-            <translation>Збережений профіль належить іншому ідентифікатору застосунку.</translation>
-        </message>
-        <message>
-            <source>Sailfish Secrets denied profile removal.</source>
-            <translation>Sailfish Secrets відхилив запит на видалення профілю.</translation>
-        </message>
-        <message>
-            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
-            <translation>Дані входу видалено. Повторіть очищення, щоб видалити офлайн-копії.</translation>
         </message>
     </context>
     <context>
