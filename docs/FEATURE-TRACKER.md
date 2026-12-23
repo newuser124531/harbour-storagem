@@ -223,8 +223,8 @@ The selected account's journal reported `removing`, pending on the same boot. Th
 | 22 December 2026 | 0.39.3 | Reused the foreground instance for native launches, retained validated upload paths and tightened release verification. |
 | 22 December 2026 | 0.39.4 | Updated to MEGA SDK 10.23.0, kept RAW preview, switched HEIC to device-provided support and added package notice and public-release checks. |
 | 22 December 2026 | 0.39.5 | Patched LibRaw, recognised HEIC aliases and H.265 files, and added Sailfish signing and package evidence. |
+| 23 December 2026 | 0.39.6 | Renamed the app and RPM, updated the icon and About, tightened build and prerelease staging, and reduced download queue lookups. |
 
 For each new release, update the release version, source revision, affected feature rows, totals and update history. Record a device pass only for the build and workflow that actually passed. Keep the original feature numbers and keep #90 open until the release qualification checks pass on the Jolla.
 
 Provide a separate, versioned Markdown download alongside each release. It records the status at that release date. Update this tracker as implementation or verification changes. [Release workflow](CI-RELEASES.md)
-| 23 December 2026 | 0.39.6 | Renamed the app and RPM, updated the icon and About, and retained the existing secure-storage identity. |

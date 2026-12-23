@@ -340,10 +340,16 @@ bool LiveAccount::acceptPage(){
     else if(mf::views::virtualPage(page))return false;
     else if(requested_=="ROOT"){if(page.parent!="-")return false;}
     else if(requested_!="LOCATE"&&page.id!=requested_.toStdString())return false;
-    QVariantList rows;for(const auto& e:page.entries){QVariantMap row;row.insert(QStringLiteral("id"),QString::fromStdString(e.id));row.insert(QStringLiteral("name"),displayName(e.name));row.insert(QStringLiteral("directory"),e.directory);row.insert(QStringLiteral("bytes"),QVariant::fromValue(qulonglong(e.size)));row.insert(QStringLiteral("canDownload"),!e.directory&&e.size<=mf::download::maxSavedBytes&&mf::download::filename(QFile::encodeName(row.value(QStringLiteral("name")).toString()).toStdString()));
-        row.insert(QStringLiteral("canStage"),row.value(QStringLiteral("canDownload")).toBool()&&e.size<=mf::download::maxBytes);
-        row.insert(QStringLiteral("canSaveOffline"), e.directory ||
-                    (row.value("canDownload").toBool() && e.size <= OfflineVault::maxFileBytes));
+    QVariantList rows;
+    rows.reserve(int(page.entries.size()));
+    for (const auto& e : page.entries) {
+        const auto name = displayName(e.name);
+        const bool canDownload = !e.directory && e.size <= mf::download::maxSavedBytes &&
+            mf::download::filename(QFile::encodeName(name).toStdString());
+        QVariantMap row{{"id", QString::fromStdString(e.id)}, {"name", name}, {"directory", e.directory},
+            {"bytes", QVariant::fromValue(qulonglong(e.size))}, {"canDownload", canDownload},
+            {"canStage", canDownload && e.size <= mf::download::maxBytes},
+            {"canSaveOffline", e.directory || (canDownload && e.size <= OfflineVault::maxFileBytes)}};
         QString detail=e.directory?tr("Folder"):(e.size>=1024*1024?tr("%1 MiB").arg(double(e.size)/(1024*1024),0,'f',1):e.size>=1024?tr("%1 KiB").arg(double(e.size)/1024,0,'f',1):tr("%1 bytes").arg(qulonglong(e.size)));
         if(e.metadata){
             row.insert(QStringLiteral("favourite"),e.favourite);
@@ -358,7 +364,9 @@ bool LiveAccount::acceptPage(){
             const auto access=e.shareAccess=="FULL"?tr("Full access"):e.shareAccess=="WRITE"?tr("Read and write"):tr("Read only");
             detail=e.shareOwner.empty()?access:displayName(e.shareOwner)+QStringLiteral(" · ")+access;
         }
-        row.insert(QStringLiteral("detail"),detail);rows.append(row);}
+        row.insert(QStringLiteral("detail"),detail);
+        rows.append(row);
+    }
     const auto folder=QString::fromStdString(page.id);
     if (!mf::views::virtualPage(page) && page.parent=="-") rootFolderId_=folder;
     const auto at=int(page.offset);
@@ -436,11 +444,17 @@ QVariantList LiveAccount::selectedBrowserEntries(const QStringList& ids) const
 {
     if(!active()||id_.isEmpty()||ids.isEmpty()||ids.size()>selectionLimit())return {};
     QSet<QString> wanted;
+    wanted.reserve(ids.size());
     for(const auto& id:ids)wanted.insert(id);
     QVariantList rows;
-    for(const auto* source:{&browserEntries_,&browserSelection_})
-        for(const auto& row:*source)
-            if(wanted.remove(row.toMap().value("id").toString()))rows.append(row);
+    rows.reserve(wanted.size());
+    for (const auto* source : {&browserEntries_, &browserSelection_}) {
+        for (const auto& row : *source) {
+            if (!wanted.remove(row.toMap().value("id").toString())) continue;
+            rows.append(row);
+            if (wanted.isEmpty()) return rows;
+        }
+    }
     return rows;
 }
 void LiveAccount::extraManagement(QByteArray command,const QString& action,int timeout){

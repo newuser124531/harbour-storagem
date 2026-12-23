@@ -108,23 +108,25 @@ void LiveAccount::queueDownloads(const QStringList& ids)
         return;
     }
     auto jobs = offline_.transferQueue();
+    const auto originalSize = jobs.size();
+    QSet<QString> queued;
+    queued.reserve(OfflineVault::queueLimit);
+    for (const auto& job : jobs)
+        queued.insert(job.toObject().value("id").toString());
     for (const auto& value : selectedBrowserEntries(ids)) {
         const auto row = value.toMap();
         const auto id = row.value("id").toString();
         const auto name = row.value("name").toString();
-        if (!ids.contains(id) || !row.value("canDownload").toBool() || !safeName(name)) continue;
-        bool exists = false;
-        for (const auto& job : jobs)
-            if (job.toObject().value("id").toString() == id) exists = true;
-        if (exists) continue;
+        if (queued.contains(id) || !row.value("canDownload").toBool() || !safeName(name)) continue;
         if (jobs.size() >= OfflineVault::queueLimit) {
             append(tr("The protected queue holds up to %1 items. Reduce the selection or run the queue.").arg(OfflineVault::queueLimit));
             return;
         }
         jobs.append(QJsonObject{{"kind", "download"}, {"folder", id_}, {"folderName", title_}, {"id", id},
             {"name", name}, {"bytes", row.value("bytes").toString()}, {"destination",destination}});
+        queued.insert(id);
     }
-    const int added = jobs.size() - offline_.transferQueue().size();
+    const int added = jobs.size() - originalSize;
     if (!added) {
         append(tr("No eligible new files selected. Select files of up to 8 GiB."));
         return;

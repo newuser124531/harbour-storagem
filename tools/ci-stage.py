@@ -16,11 +16,9 @@ BUILDER = ('ghcr.io/sailfishos-open/docker-sailfishos-builder-aarch64@'
 SDK_LOCK = dict(line.split('=', 1) for line in
                 (ROOT / 'third_party/mega-sdk.lock').read_text().splitlines()
                 if line.startswith('MEGA_SDK_'))
-ARCHIVE_PINS = {
-    'cryptopp890.zip': '4cc0ccc324625b80b695fcd3dee63a66f1a460d3e51b71640cdbfc4cd1a3779c',
-    'libsodium-1.0.22.tar.gz': 'adbdd8f16149e81ac6078a03aca6fc03b592b89ef7b5ed83841c086191be3349',
-    'libuv-v1.53.0.tar.gz': 'cb0d6dd2128d5a95bd242c6cc982a24fe608fa93da57b6b4ec763b0018c53e64',
-}
+ARCHIVE_PINS = dict(line.split()[:2] for line in
+                    (ROOT / 'third_party/sdk-archives.lock').read_text().splitlines()
+                    if line and not line.startswith('#'))
 
 
 def stage_binary(source, directory):

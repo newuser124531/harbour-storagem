@@ -104,7 +104,7 @@ class SourceTests(unittest.TestCase):
         self.assertIn('stop(tr("Signed out of MEGA."),true)', browser)
 
     def test_icons(self):
-        for n in (86, 108, 128, 256):
+        for n in (86, 108, 128, 172, 256):
             data = (ROOT / f'icons/{n}x{n}/harbour-drivefishm.png').read_bytes()
             self.assertEqual(data[:8], b'\x89PNG\r\n\x1a\n')
             self.assertEqual(struct.unpack('>II', data[16:24]), (n, n))
@@ -196,8 +196,11 @@ if args[0] == 'api':
 elif args[:2] == ['release', 'view']:
     if not release:
         sys.exit(1)
-    print(str(release['draft'] or (
-        'isDraft,isPrerelease' in args and release.get('prerelease', False))).lower())
+    if args[-1] == '(.isDraft == false and .isPrerelease == true)':
+        print(str(not release['draft'] and release.get('prerelease', False)).lower())
+    else:
+        print(str(release['draft'] or (
+            'isDraft,isPrerelease' in args and release.get('prerelease', False))).lower())
 elif args[:2] in (['release', 'create'], ['release', 'upload']):
     with log.open('a') as output:
         print(' '.join(args), file=output)
@@ -216,7 +219,7 @@ elif args[:2] == ['release', 'edit']:
     with log.open('a') as output:
         print(' '.join(args), file=output)
     release['draft'] = False
-    release['prerelease'] = os.environ.get('MOCK_STICKY_PRERELEASE') == 'true'
+    release['prerelease'] = '--prerelease=true' in args or os.environ.get('MOCK_STICKY_PRERELEASE') == 'true'
     path.write_text(json.dumps(release))
 else:
     sys.exit(71)
@@ -286,6 +289,26 @@ else:
         result = self.stage('--publish')
         self.assertNotEqual(result.returncode, 0)
         self.assertIn('did not confirm a regular published release', result.stderr)
+
+    def test_prerelease_is_verified_and_repeatable(self):
+        result = self.stage('--prerelease')
+        self.assertEqual(result.returncode, 0, result.stderr)
+        release = json.loads(self.release.read_text())
+        self.assertFalse(release['draft'])
+        self.assertTrue(release['prerelease'])
+        self.assertEqual(len(release['assets']), 7)
+        log = self.log.read_text()
+        self.assertIn('--draft=false --prerelease=true --latest=false', log)
+        result = self.stage('--prerelease')
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertEqual(self.log.read_text(), log)
+
+    def test_prerelease_leaves_regular_release_alone(self):
+        self.release.write_text(json.dumps(dict(draft=False, prerelease=False, assets=[])))
+        result = self.stage('--prerelease')
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn('already has a regular release', result.stderr)
+        self.assertFalse(self.log.exists())
 
     def test_public_check_flags_old_assets_without_writes(self):
         self.env['MOCK_LEGACY'] = 'v0.39.4'

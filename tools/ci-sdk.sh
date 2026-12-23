@@ -5,11 +5,7 @@ trap 'printf "SDK build failed at line %s: %s\n" "$LINENO" "$BASH_COMMAND" >&2' 
 umask 022
 export LC_ALL=C
 cd /input/archives
-sha256sum -c <<'SUMS'
-4cc0ccc324625b80b695fcd3dee63a66f1a460d3e51b71640cdbfc4cd1a3779c  cryptopp890.zip
-adbdd8f16149e81ac6078a03aca6fc03b592b89ef7b5ed83841c086191be3349  libsodium-1.0.22.tar.gz
-cb0d6dd2128d5a95bd242c6cc982a24fe608fa93da57b6b4ec763b0018c53e64  libuv-v1.53.0.tar.gz
-SUMS
+awk 'NF && $1 !~ /^#/ {print $2 "  " $1}' /input/app/third_party/sdk-archives.lock | sha256sum -c -
 work=/drivefish-sdk-work
 prefix="$work/prefix"
 mkdir -p "$prefix/lib/pkgconfig" "$prefix/include/cryptopp" "$work/cryptopp" "$work/sdk"
@@ -51,7 +47,6 @@ mkdir -p /output/vault-crypto/include
 cp -a "$prefix/include/sodium.h" "$prefix/include/sodium" /output/vault-crypto/include/
 cp -a /input/sdk/. "$work/sdk/"
 source_dir=/input/app/sdk
-flags='-O2 -fPIC -march=armv8-a -fstack-protector-strong -D_FORTIFY_SOURCE=2'
 with_fuse=OFF
 fuse_args=()
 if [ "${DRIVEFISH_ENABLE_FUSE:-no}" = yes ]; then
@@ -76,7 +71,7 @@ printf 'MEGA SDK FUSE backend: %s\n' "$with_fuse"
 cmake -S "$source_dir" -B "$work/build" -DDRIVEFISH_SDK_SOURCE="$work/sdk" \
     -DCMAKE_BUILD_TYPE=Release -DCMAKE_PREFIX_PATH="$prefix" -DFETCHCONTENT_FULLY_DISCONNECTED=ON -DWITH_FUSE="$with_fuse" \
     "${fuse_args[@]}" \
-    -DCMAKE_C_FLAGS="$flags" -DCMAKE_CXX_FLAGS="$flags" \
+    -DCMAKE_C_FLAGS="$CFLAGS" -DCMAKE_CXX_FLAGS="$CXXFLAGS" \
     -DCMAKE_C_FLAGS_RELEASE='-O2 -DNDEBUG' -DCMAKE_CXX_FLAGS_RELEASE='-O2 -DNDEBUG'
 for opt in USE_FREEIMAGE USE_FFMPEG USE_PDFIUM USE_READLINE USE_LIBUV ENABLE_MEDIA_FILE_METADATA ENABLE_SYNC MEGA_USE_WSUPLOAD; do
     grep -Fx "$opt:BOOL=OFF" "$work/build/CMakeCache.txt"

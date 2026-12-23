@@ -2,12 +2,13 @@
 # Verify the build and GitHub assets before staging or publishing a release.
 set -euo pipefail
 source "$(dirname "$0")/common.sh"
-[ "$#" -eq 1 ] || fail 'Use --draft, --publish, --check-public or --publish-public.'
+usage='Use --draft, --prerelease, --publish, --check-public or --publish-public.'
+[ "$#" -eq 1 ] || fail "$usage"
 mode="$1"
 case "$mode" in
-    --draft|--publish) visibility=true ;;
+    --draft|--prerelease|--publish) visibility=true ;;
     --check-public|--publish-public) visibility=false ;;
-    *) fail 'Use --draft, --publish, --check-public or --publish-public.' ;;
+    *) fail "$usage" ;;
 esac
 repo=newuser124531/drivefishm
 head="$(git rev-parse HEAD)"
@@ -41,6 +42,11 @@ release_info() {
     "
 }
 
+verify_tag() {
+    test "$(gh api "repos/$repo/git/ref/tags/$tag" --jq .object.sha)" = "$head" ||
+        fail "Push the lightweight tag $tag for the verified build commit first."
+}
+
 if [ "$mode" = --check-public ]; then
     check_legacy_releases
     printf '%s\n' 'No legacy release binaries or corresponding-source archives found.'
@@ -51,10 +57,7 @@ verify_visibility
 if [ "$mode" = --publish-public ]; then check_legacy_releases; fi
 test "$(gh api "repos/$repo/git/ref/heads/main" --jq .object.sha)" = "$head" ||
     fail 'Push the verified build commit to main first.'
-if [ "$mode" != --draft ]; then
-    test "$(gh api "repos/$repo/git/ref/tags/$tag" --jq .object.sha)" = "$head" ||
-        fail "Push the lightweight tag $tag for the verified build commit first."
-fi
+if [ "$mode" != --draft ]; then verify_tag; fi
 verified="$(python3 tools/release_assets.py verify "$directory" "$VERSION" "$head")"
 release="$(release_info)"
 if [ -z "$release" ]; then
@@ -70,6 +73,10 @@ if [ -z "$release" ]; then
     gh release create "$tag" --repo "$repo" --target "$head" --draft --prerelease \
         --title "DriveFish M $VERSION" --notes-file "$notes" "$directory"/*
 else
+    if [ "$mode" = --prerelease ]; then
+        test "$(gh release view "$tag" --repo "$repo" --json isDraft,isPrerelease --jq '.isDraft or .isPrerelease')" = true ||
+            fail 'This tag already has a regular release.'
+    fi
     missing="$(python3 tools/release_assets.py missing "$verified" "$release")"
     if [ -n "$missing" ]; then
         test "$(gh release view "$tag" --repo "$repo" --json isDraft --jq .isDraft)" = true ||
@@ -86,8 +93,17 @@ fi
 release="$(release_info)"
 missing="$(python3 tools/release_assets.py missing "$verified" "$release")"
 test -z "$missing" || fail 'The release is missing verified assets.'
-if [ "$mode" != --draft ]; then
+if [ "$mode" = --prerelease ]; then
     verify_visibility
+    verify_tag
+    if [ "$(gh release view "$tag" --repo "$repo" --json isDraft --jq .isDraft)" = true ]; then
+        gh release edit "$tag" --repo "$repo" --verify-tag --draft=false --prerelease=true --latest=false
+    fi
+    test "$(gh release view "$tag" --repo "$repo" --json isDraft,isPrerelease --jq '(.isDraft == false and .isPrerelease == true)')" = true ||
+        fail 'GitHub did not confirm a published prerelease.'
+elif [ "$mode" != --draft ]; then
+    verify_visibility
+    verify_tag
     if [ "$mode" = --publish-public ]; then check_legacy_releases; fi
     status="$(gh release view "$tag" --repo "$repo" --json isDraft,isPrerelease --jq '.isDraft or .isPrerelease')"
     if [ "$status" = true ]; then

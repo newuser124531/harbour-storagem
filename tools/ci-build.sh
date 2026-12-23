@@ -21,6 +21,7 @@ case "$drivefish_fuse_api" in
     *) echo 'Set DRIVEFISH_FUSE_API to auto, 2 or 3.' >&2; exit 2 ;;
 esac
 test -z "$(git status --porcelain)"
+head="$(git rev-parse HEAD)"
 source third_party/mega-sdk.lock
 image_repo=ghcr.io/sailfishos-open/docker-sailfishos-builder-aarch64
 image_digest=sha256:3238a8434d0c678a3865ea38f2e55c78cca1d86e8deb9a07c0603cb314787008
@@ -35,19 +36,30 @@ grep -Fxq "Release version \`$version\`" docs/FEATURE-TRACKER.md || {
     echo 'Update the feature tracker for this version before building.' >&2
     exit 1
 }
-work="$(mktemp -d "$root/dist-ci.XXXXXXXX")"
+release="$root/dist/ci-release"
+lock="$root/dist/.native-build.lock"
+mkdir -p "$root/dist"
+mkdir "$lock" || { echo 'A native build already holds the checkout lock.' >&2; exit 1; }
+work=
 container=
 cleanup() {
     rc=$?
     trap - EXIT
     if [ -n "$container" ]; then docker rm -f "$container" >/dev/null || true; fi
-    rm -rf -- "$work"
+    if [ -n "$work" ]; then rm -rf -- "$work"; fi
+    rmdir "$lock"
     exit "$rc"
 }
 trap cleanup EXIT
 trap 'exit 130' INT
 trap 'exit 143' TERM
-mkdir -p .deps/source-archives "$work/app" "$work/output" "$work/rpm" "$root/dist/ci-release" "$root/RPMS"
+# A failed build must leave any previous verified release available for retry.
+if [ -e "$release" ] || [ -L "$release" ]; then
+    echo 'Reuse the existing dist/ci-release or move it before rebuilding.' >&2
+    exit 1
+fi
+work="$(mktemp -d "$root/dist/.native.XXXXXXXX")"
+mkdir -p .deps/source-archives "$work/app" "$work/output" "$work/rpm" "$work/RPMS" "$work/release"
 sdk="$work/mega-sdk"
 git clone --depth 1 --branch "$MEGA_SDK_TAG" "$MEGA_SDK_URL" "$sdk"
 test "$(git -C "$sdk" rev-parse HEAD)" = "$MEGA_SDK_COMMIT"
@@ -78,32 +90,28 @@ print(f"Verified {sys.argv[2]}")
 PYCODE
 }
 fetch() {
-    local file="$1" hash="$2"
+    local file="$1" hash="$2" url
     shift 2
-    if [ -f "$archive/$file" ] && verify_archive "$hash" "$archive/$file"; then return 0; fi
+    local cached="$archive/$file" download="$work/download-$file"
+    if [ -f "$cached" ] && [ ! -L "$cached" ] && verify_archive "$hash" "$cached"; then return 0; fi
     for url in "$@"; do
-        if curl -q --fail --silent --show-error --location --proto '=https' --proto-redir '=https' --connect-timeout 15 --max-time 180 --retry 2 --output "$archive/$file" "$url" &&
-           verify_archive "$hash" "$archive/$file"; then return 0; fi
-        rm -f "$archive/$file"
+        if curl -q --fail --silent --show-error --location --proto '=https' --proto-redir '=https' \
+            --connect-timeout 15 --max-time 180 --retry 2 --output "$download" "$url" &&
+           verify_archive "$hash" "$download"; then
+            rm -f -- "$cached"
+            mv -- "$download" "$cached"
+            return 0
+        fi
     done
     return 1
 }
-fetch cryptopp890.zip 4cc0ccc324625b80b695fcd3dee63a66f1a460d3e51b71640cdbfc4cd1a3779c \
-    https://distfiles-cdn-origin.gentoo.org/distfiles/97/cryptopp890.zip \
-    https://distfiles.macports.org/libcryptopp/cryptopp890.zip \
-    https://cryptopp.com/cryptopp890.zip
-fetch libsodium-1.0.22.tar.gz adbdd8f16149e81ac6078a03aca6fc03b592b89ef7b5ed83841c086191be3349 \
-    https://github.com/jedisct1/libsodium/releases/download/1.0.22-RELEASE/libsodium-1.0.22.tar.gz \
-    https://download.libsodium.org/libsodium/releases/libsodium-1.0.22.tar.gz
-# libuv is not linked in this configuration; retain the reviewed source archive
-# for continuity with the established third-party notice inventory.
-fetch libuv-v1.53.0.tar.gz cb0d6dd2128d5a95bd242c6cc982a24fe608fa93da57b6b4ec763b0018c53e64 \
-    https://dist.libuv.org/dist/v1.53.0/libuv-v1.53.0.tar.gz
-while read -r name digest url; do
-    case "$name" in ''|\#*) continue ;; esac
-    fetch "$name" "$digest" "$url"
-done < third_party/image-codecs.lock
-git archive HEAD | tar -xf - -C "$work/app"
+for inputs in third_party/sdk-archives.lock third_party/image-codecs.lock; do
+    while read -r -a fields; do
+        case "${fields[0]-}" in ''|\#*) continue ;; esac
+        fetch "${fields[@]}"
+    done < "$inputs"
+done
+git archive "$head" | tar -xf - -C "$work/app"
 git -C "$sdk" apply "$transport"
 test "$(git -C "$sdk" status --porcelain --untracked-files=all)" = "$(printf ' M src/posix/net.cpp\n?? src/posix/drivefish_tls_policy.h')"
 if ! "$local_build"; then
@@ -149,94 +157,35 @@ docker exec "$container" tar -C /output -cf - . |
 docker rm -f "$container" >/dev/null
 container=
 stage="$work/harbour-drivefishm-$version"
-mkdir "$stage"
-git archive HEAD | tar -xf - -C "$stage"
+cp -R "$work/app" "$stage"
+test "$(git rev-parse HEAD)" = "$head"
 python3 tools/ci-stage.py "$stage/sdk-artifacts" "$work/output" "$sdk" "$archive" "$image" "$image_id"
-cp rpm/harbour-drivefishm.spec "$work/rpm/"
+cp "$stage/rpm/harbour-drivefishm.spec" "$work/rpm/"
 bash tools/package-rpm-inputs.sh "$stage" "$work/rpm"
 docker run --rm --pull=never --platform linux/arm64 --entrypoint /bin/bash \
-    -v "$work/rpm:/source/rpm:ro" -v "$root/RPMS:/source/RPMS" \
+    -v "$work/rpm:/source/rpm:ro" -v "$work/RPMS:/source/RPMS" \
     "$image_id" -c 'umask 022; exec buildrpm -p -s harbour-drivefishm.spec'
 rpms=()
-while IFS= read -r rpm_path; do rpms+=("$rpm_path"); done < <(find RPMS -type f -name "harbour-drivefishm-$version-*.aarch64.rpm")
+while IFS= read -r rpm_path; do rpms+=("$rpm_path"); done < <(find "$work/RPMS" -type f -name "harbour-drivefishm-$version-*.aarch64.rpm")
 test "${#rpms[@]}" = 1
-rpm="$root/${rpms[0]}"
-metadata="$(docker run --rm --pull=never --network none --platform linux/arm64 --entrypoint /usr/bin/rpm -v "$rpm:/candidate.rpm:ro" "$image_id" -qp --qf '%{NAME} %{VERSION} %{ARCH}' /candidate.rpm)"
-test "$metadata" = "harbour-drivefishm $version aarch64"
-obsoletes="$(docker run --rm --pull=never --network none --platform linux/arm64 --entrypoint /usr/bin/rpm \
-    -v "$rpm:/candidate.rpm:ro" "$image_id" -qp --obsoletes /candidate.rpm)"
-grep -Eq '^harbour-drivefish-for-mega[[:space:]]+<' <<< "$obsoletes"
-provides="$(docker run --rm --pull=never --network none --platform linux/arm64 --entrypoint /usr/bin/rpm \
-    -v "$rpm:/candidate.rpm:ro" "$image_id" -qp --provides /candidate.rpm)"
-if grep -Eq '^harbour-megafish([[:space:]]|$)' <<< "$obsoletes"$'\n'"$provides"; then
-    echo 'DriveFish M must install independently of the original MegaFish package.' >&2
-    exit 1
-fi
-contents="$(docker run --rm --pull=never --network none --platform linux/arm64 --entrypoint /usr/bin/rpm \
-    -v "$rpm:/candidate.rpm:ro" "$image_id" -qpl /candidate.rpm)"
-grep -Fxq "/usr/bin/harbour-drivefishm" <<< "$contents"
-grep -Fxq "/usr/share/applications/harbour-drivefishm.desktop" <<< "$contents"
-grep -Fxq "/usr/share/applications/harbour-drivefishm-sync.desktop" <<< "$contents"
-grep -Fxq "/usr/lib/systemd/user/harbour-drivefishm-sync.service" <<< "$contents"
-grep -Fxq "/usr/lib/systemd/user/harbour-drivefishm-sync.timer" <<< "$contents"
-if grep -Eq '/(harbour-megafish|harbour-drivefish-for-mega)([./-]|$)' <<< "$contents"; then
-    echo 'The RPM contains files under a previous package identity.' >&2
-    exit 1
-fi
-for helper in drivefish-live-worker drivefish-media-worker; do
-    grep -Fxq "/usr/libexec/harbour-drivefishm/$helper" <<< "$contents"
-done
-if grep -Eq '/(AccountPage\.qml|DiagnosticsPage\.qml|drivefish-sdk-check|megafish-[^/]*)$' <<< "$contents"; then
-    echo 'The RPM contains retired helpers or pages.' >&2
-    exit 1
-fi
-for codec in "$work/output/image-codecs/drivefish-preview" "$work/output/image-codecs/"*.so.*; do
-    test -f "$codec"
-    grep -Fxq "/usr/libexec/harbour-drivefishm/image-codecs/${codec##*/}" <<< "$contents"
-done
-for notice in COPYRIGHT THIRD_PARTY_NOTICES.md qml/assets/lucide-LICENSE.txt \
-    sdk-notices/image-codecs/LibRaw-COPYRIGHT sdk-notices/image-codecs/LibRaw-LICENSE.LGPL \
-    sdk-notices/image-codecs/LibRaw-patches.sha256 sdk-notices/mega-sdk/LICENSE \
-    sdk-notices/ci-build-evidence/platform-security.txt; do
-    grep -Fxq "/usr/share/harbour-drivefishm/$notice" <<< "$contents"
-done
-licences="$(docker run --rm --pull=never --network none --platform linux/arm64 --entrypoint /usr/bin/rpm \
-    -v "$rpm:/candidate.rpm:ro" "$image_id" -qp --licensefiles /candidate.rpm)"
-for licence in LICENSE MEGA-SDK-LICENSE; do
-    if ! grep -Fxq -e "/usr/share/licenses/harbour-drivefishm-$version/$licence" \
-            -e "/usr/share/licenses/harbour-drivefishm/$licence" <<< "$licences"; then
-        echo "The RPM is missing the packaged licence: $licence." >&2
-        exit 1
-    fi
-done
-if grep -Ei '/lib(de265|heif|x265)[.]so([.]|$)' <<< "$contents"; then
-    echo 'The RPM contains an unexpected HEVC decoder library.' >&2
-    exit 1
-fi
-requires="$(docker run --rm --pull=never --network none --platform linux/arm64 --entrypoint /usr/bin/rpm \
-    -v "$rpm:/candidate.rpm:ro" "$image_id" -qp --requires /candidate.rpm)"
-if grep -Ei '^lib(de265|heif|x265)[.]so' <<< "$requires"; then
-    echo 'The RPM unexpectedly requires an HEVC decoder library.' >&2
-    exit 1
-fi
-if [ "$drivefish_fuse" = no ]; then
-    if grep -Ei '^libfuse([0-9]+)?[.]so([.()]|[[:space:]]|$)' <<< "$requires"; then
-        echo 'Standard DriveFish M RPM unexpectedly requires the FUSE runtime.' >&2
-        exit 1
-    fi
-    echo 'Standard RPM verified without FUSE runtime requirements.'
-elif [ "$drivefish_fuse_api" = 2 ]; then
-    grep -E '^libfuse[.]so[.]2([.(]|[[:space:]]|$)' <<< "$requires"
-elif [ "$drivefish_fuse_api" = 3 ]; then
-    grep -E '^libfuse3[.]so[.]' <<< "$requires"
-fi
-release="$root/dist/ci-release"
-cp "$rpm" "$release/"
-cp "$stage/sdk-artifacts/sdk-provenance.json" "$release/"
-cp "$work/output/platform-security.txt" "$root/dist/platform-security.txt"
+rpm="${rpms[0]}"
+raw_libraries=("$work/output/image-codecs/"*.so.*)
+test "${#raw_libraries[@]}" = 1
+test -f "${raw_libraries[0]}"
+docker run --rm --pull=never --network none --platform linux/arm64 --entrypoint /bin/bash \
+    -v "$rpm:/candidate.rpm:ro" -v "$work/app/tools/check-native-rpm.sh:/check-native-rpm.sh:ro" \
+    "$image_id" /check-native-rpm.sh /candidate.rpm "$version" "$drivefish_fuse" "$drivefish_fuse_api" "${raw_libraries[0]##*/}"
+
+# Assemble the complete release before moving it into the publication directory.
+pending="$work/release"
+cp "$rpm" "$stage/sdk-artifacts/sdk-provenance.json" "$pending/"
 release_source="drivefishm-$version-corresponding-source"
+test "$(git rev-parse HEAD)" = "$head"
 bash tools/package-release-source.sh "$sdk" "$archive" "$stage/sdk-artifacts/sdk-provenance.json" "$work/$release_source"
-tar -czf "$release/$release_source.tar.gz" -C "$work" "$release_source"
-python3 tools/release_assets.py record "$release" "$version" "$(git rev-parse HEAD)" \
+tar -czf "$pending/$release_source.tar.gz" -C "$work" "$release_source"
+python3 tools/release_assets.py record "$pending" "$version" "$head" \
     "$drivefish_fuse" "$stage/docs/FEATURE-TRACKER.md" "$release_source.tar.gz"
+python3 tools/release_assets.py verify "$pending" "$version" "$head" >/dev/null
+cp "$work/output/platform-security.txt" "$root/dist/platform-security.txt"
+mv -- "$pending" "$release"
 echo 'Native RPM and release evidence verified.'

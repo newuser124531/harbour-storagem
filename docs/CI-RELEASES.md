@@ -6,9 +6,9 @@ Build on the Mac using the pinned ARM64 image. The manually dispatched GitHub Ac
 
 1. Update the changelog and feature tracker for the version. Check the newest stable MEGA SDK release and review any update against the pinned build. If it changes, refresh the matching copyright and licence, review compatibility and rerun the native checks. Keep the seven staged release files with the checkout that built them. [SDK releases](https://github.com/meganz/sdk/releases)
 2. Push the built commit to private `main`. For a published release, push the lightweight `v<version>` tag at that same commit.
-3. From the build checkout, run `bash tools/ci-publish.sh --draft` to stage for review or `bash tools/ci-publish.sh --publish` to publish a regular release for Harpoon.
+3. Run `bash tools/publish-private.sh --prerelease` from the build checkout. In Harpoon, enable prereleases for this source. Use `--draft` to prepare a release for review or `--publish` to promote a verified prerelease.
 
-The publisher checks the build’s version, commit, ARM64 target and file digests. It takes release notes from the changelog and verifies each GitHub asset before promoting the draft to a regular release. If an upload is interrupted, rerun the publisher from the original checkout to upload missing assets. A conflicting asset stops publication.
+The publisher checks private visibility, the source commit, the ARM64 package and all seven asset digests. It takes release notes from the changelog and verifies the uploaded assets before publishing. If an upload is interrupted, rerun the publisher from the original checkout with the same build files. A conflicting asset stops publication.
 
 If GitHub reports a different asset, locate the original build or inspect the draft before publishing. Keep the matching corresponding source available alongside every RPM. [Installation with Harpoon](INSTALLATION.md) · [Dependency and licence information](DEPENDENCIES.md)
 

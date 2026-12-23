@@ -5,6 +5,8 @@
 - Rename the app to DriveFish M and the RPM to `harbour-drivefishm`. Use the red M on a white launcher badge.
 - Retain the existing secure storage identity and recognise existing sync directories when upgrading.
 - Show the built MEGA SDK version, copyright, licence and service terms in About. Check the SDK licence in source and RPM packaging.
+- Isolate build staging, verify the RPM in one offline pass and support resumable private prerelease publication.
+- Avoid repeated cloud selection and download queue scans when adding files to Transfers.
 
 ## 0.39.5
 

@@ -1,0 +1,5 @@
+# File, SHA-256 and HTTPS download mirrors.
+cryptopp890.zip 4cc0ccc324625b80b695fcd3dee63a66f1a460d3e51b71640cdbfc4cd1a3779c https://distfiles-cdn-origin.gentoo.org/distfiles/97/cryptopp890.zip https://distfiles.macports.org/libcryptopp/cryptopp890.zip https://cryptopp.com/cryptopp890.zip
+libsodium-1.0.22.tar.gz adbdd8f16149e81ac6078a03aca6fc03b592b89ef7b5ed83841c086191be3349 https://github.com/jedisct1/libsodium/releases/download/1.0.22-RELEASE/libsodium-1.0.22.tar.gz https://download.libsodium.org/libsodium/releases/libsodium-1.0.22.tar.gz
+# Retained for source and notice provenance. The standard build disables libuv.
+libuv-v1.53.0.tar.gz cb0d6dd2128d5a95bd242c6cc982a24fe608fa93da57b6b4ec763b0018c53e64 https://dist.libuv.org/dist/v1.53.0/libuv-v1.53.0.tar.gz
