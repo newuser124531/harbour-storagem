@@ -1,4 +1,6 @@
 import pathlib
+import shutil
+import subprocess
 import unittest
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 
@@ -48,3 +50,35 @@ class WorkspaceTests(unittest.TestCase):
         self.assertRegex(activate,r'if \(liveAccount.canPreview\(entry\)\)\s*\{\s*liveAccount.previewCloud\(entry.id\)')
         self.assertIn('showActions(entry)',activate)
         self.assertNotIn('liveAccount.openFile',activate)
+
+    def test_sailfish_preview_stages_original_before_opening(self):
+        source = (ROOT / 'src/sharing.inc').read_text()
+        stage = source.split('bool LiveAccount::openSystemPreview', 1)[1].split('void LiveAccount::clearFilePreview', 1)[0]
+        self.assertIn('QTemporaryDir', stage)
+        self.assertIn('safeName(name)', stage)
+        self.assertIn('publishDownload(source, stage->path(), fileName, bytes, false)', stage)
+        self.assertLess(stage.index('systemPreviewTimer_.start'), stage.index('QDesktopServices::openUrl(file)'))
+        self.assertLess(stage.index('QDesktopServices::openUrl(file)'), stage.rindex('clearSystemPreview();'))
+        for signature in ('bool LiveAccount::previewOffline', 'void LiveAccount::finishCloudPreview'):
+            preview = source.split(signature, 1)[1]
+            self.assertLess(preview.index('preferSailfish && openSystemPreview'), preview.index('stageNativePreview'))
+        lifecycle = (ROOT / 'src/lifecycle.inc').read_text()
+        self.assertIn('if (handedOffPreview_) clearSystemPreview();', lifecycle)
+        for handler in ('screenState', 'touchLockState'):
+            self.assertIn('clearSystemPreview();', lifecycle.split('void LiveAccount::' + handler, 1)[1].split('\n}', 1)[0])
+
+    @unittest.skipUnless(shutil.which('node'), 'JavaScript runtime required')
+    def test_spreadsheet_fallback_escapes_cells_and_separates_sheets(self):
+        viewport = (ROOT / 'qml/viewers/OfficeTextViewport.qml').read_text()
+        markup = viewport.split('    function cellsMarkup', 1)[1].split('\n    function resizeText', 1)[0]
+        highlight = (ROOT / 'qml/SourcePreview.js').read_text().split('\n', 1)[1]
+        script = highlight + '\nconst SourcePreview = {escapeText};\nfunction cellsMarkup' + markup + r'''
+const assert = require('node:assert/strict');
+const result = cellsMarkup('Walks <2026>\n1\tRoute\t\t<img src=remote>\n\nTotals\n2\t3 & 4');
+assert.equal((result.match(/<table/g) || []).length, 2);
+assert.match(result, /<h3>Walks &lt;2026&gt;<\/h3>/);
+assert.match(result, /<th>1<\/th><td>Route<\/td><td><\/td><td>&lt;img src=remote&gt;<\/td>/);
+assert.match(result, /<th>2<\/th><td>3 &amp; 4<\/td>/);
+assert.doesNotMatch(result, /<img/);
+'''
+        subprocess.run(['node', '-e', script], check=True, timeout=10)

@@ -36,6 +36,7 @@ Page {
         return {
             id: copy.folder ? copy.id : copy.objectId, copy: copy.id,
             name: copy.name, directory: copy.folder, previewable: copy.previewable,
+            internalPreviewable: copy.internalPreviewable,
             path: [], root: true, detail: copy.localEdit ? qsTr("Local edit") :
                 copy.folder ? qsTr("%1 files · %2").arg(copy.count).arg(liveAccount.transferSize(copy.bytes)) :
                 liveAccount.transferSize(copy.bytes)
@@ -79,7 +80,8 @@ Page {
                         rows.push({id: item.id, copy: copy.id, name: item.path[item.path.length - 1],
                                    detail: item.path.length > 1 ? item.path.slice(0, -1).join("/") :
                                            liveAccount.transferSize(item.bytes),
-                                   previewable: item.previewable, directory: false})
+                                   previewable: item.previewable, internalPreviewable: item.internalPreviewable,
+                                   directory: false})
                 }
             }
             return rows
@@ -99,7 +101,8 @@ Page {
                 }
             } else if (child) rows.push({id: file.id, copy: copyId, name: child,
                                          detail: liveAccount.transferSize(file.bytes),
-                                         previewable: file.previewable, directory: false})
+                                         previewable: file.previewable, internalPreviewable: file.internalPreviewable,
+                                         directory: false})
         }
         return Layout.groupedEntries(rows)
     }
@@ -124,7 +127,7 @@ Page {
             page.query = ""
             page.folderPath = []
             page.searchOpen = false
-            fileTypePicker.currentIndex = 0
+            if (fileTypePicker) fileTypePicker.currentIndex = 0
             page.fileType = "all"
         }
     }
@@ -199,44 +202,26 @@ Page {
                        page.copyRoot ? page.copyName : page.folderPath[page.folderPath.length - 1]
                 description: page.folderPath.length > 0 ? page.copyName : ""
             }
-            Row {
-                id: offlineControls
-                x: app.workspaceMargin
+            Column {
+                x: app.workspaceMargin - app.units(5)
                 width: parent.width - 2 * x
-                spacing: app.units(6)
                 visible: page.offlineHome
-                readonly property real buttonWidth: (width - 2 * spacing) / 3
-                readonly property real buttonHeight: Math.max(transfersAction.preferredHeight,
-                    syncAction.preferredHeight, storageAction.preferredHeight)
-
-                ActionControl {
-                    id: transfersAction
-                    width: offlineControls.buttonWidth
-                    height: offlineControls.buttonHeight
-                    horizontalPadding: app.units(5)
+                HubRow {
+                    compactAction: true
                     kind: "transfers"
-                    text: qsTr("Transfers")
-                    primary: liveAccount.transferring || liveAccount.queueWaitingForNetwork ||
-                             liveAccount.downloadWaitingForNetwork
+                    title: qsTr("Transfers")
                     onClicked: pageStack.push(Qt.resolvedUrl("TransfersPage.qml"))
                 }
-                ActionControl {
-                    id: syncAction
-                    width: offlineControls.buttonWidth
-                    height: offlineControls.buttonHeight
-                    horizontalPadding: app.units(5)
+                HubRow {
+                    compactAction: true
                     kind: "sync"
-                    text: qsTr("Sync and backup")
-                    primary: liveAccount.syncing
+                    title: qsTr("Sync and backup")
                     onClicked: pageStack.push(Qt.resolvedUrl("SyncsPage.qml"))
                 }
-                ActionControl {
-                    id: storageAction
-                    width: offlineControls.buttonWidth
-                    height: offlineControls.buttonHeight
-                    horizontalPadding: app.units(5)
+                HubRow {
+                    compactAction: true
                     kind: "storage"
-                    text: qsTr("Offline storage")
+                    title: qsTr("Offline storage")
                     enabled: liveAccount.offlineReady && !liveAccount.busy
                     onClicked: pageStack.push(Qt.resolvedUrl("OfflineLimitDialog.qml"))
                 }

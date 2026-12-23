@@ -24,8 +24,13 @@ void LiveAccount::setupLifecycle(){
     });
     if(!backgroundSyncMode()){
         connect(static_cast<QGuiApplication*>(QCoreApplication::instance()),&QGuiApplication::applicationStateChanged,this,[this](Qt::ApplicationState state){
-            if(state==Qt::ApplicationActive){resumeForeground();return;}
+            if (state == Qt::ApplicationActive) {
+                if (handedOffPreview_) clearSystemPreview();
+                resumeForeground();
+                return;
+            }
             if(state==Qt::ApplicationHidden||state==Qt::ApplicationSuspended){
+                handedOffPreview_ = bool(systemPreview_);
                 lockApp();
                 if(appLocked_)return;
             }
@@ -108,6 +113,7 @@ void LiveAccount::screenState(const QString& value){
     if(value=="on"||value=="dim"){const bool wasOff=screenOff_;screenOff_=false;if(wasOff&&!touchLocked_)restoreSilently();return;}
     if(mf::lifecycle::screenOff(value.toStdString())){
         screenOff_=true;
+        clearSystemPreview();
         if(appPasscodeEnabled())lockApp();else expireBackground(tr("Screen switched off."));
     }
 }
@@ -121,6 +127,7 @@ void LiveAccount::touchLockState(const QString& value){
     if(value=="unlocked"||value=="silent-unlocked"){const bool wasLocked=touchLocked_;touchLocked_=false;if(wasLocked&&!screenOff_)restoreSilently();return;}
     if(mf::lifecycle::touchLocked(value.toStdString())){
         touchLocked_=true;
+        clearSystemPreview();
         if(appPasscodeEnabled())lockApp();else expireBackground(tr("Screen locked."));
     }
 }

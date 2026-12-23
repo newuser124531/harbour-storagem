@@ -112,8 +112,10 @@ assert.deepEqual(batchIds, []);
         self.assertIn('page.showCopies ? page.snapshotRows : page.displayedFiles', page)
         for action, target in [('Transfers', 'TransfersPage'), ('Sync and backup', 'SyncsPage'),
                                ('Offline storage', 'OfflineLimitDialog')]:
-            self.assertIn('text: qsTr("' + action + '")', header)
+            self.assertIn('title: qsTr("' + action + '")', header)
             self.assertIn('Qt.resolvedUrl("' + target + '.qml")', header)
+        self.assertEqual(header.count('compactAction: true'), 3)
+        self.assertNotIn('ActionControl', header)
         self.assertIn('page.searchOpen || page.filtering', header)
         self.assertIn('fileTypePicker.currentIndex = 0', page)
         self.assertNotIn('In Drive, use an item', page)

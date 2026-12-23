@@ -13,9 +13,10 @@ Screenshots are pending.
 ## Using the app
 
 - **Drive** opens cloud files. Use the shortcuts for favourites, recent files, shared items, and the Rubbish Bin. Pull down for the current folder’s actions, use the three dots on a file, or press and hold to select several items.
-- **Offline** lists saved folders and files directly below **Transfers**, **Sync and backup**, and **Offline storage**. Open it from the Drive shortcut. Pull down to search or filter by file type. Find saved downloads in **Transfers → History**.
-- **Photos** is a shortcut in Drive. DriveFish M previews common images and supported camera RAW. HEIC, HEIF, and HIF files use the device’s image readers. Use **Open in Sailfish** from the file’s actions to hand it to a compatible system app.
-- **Documents and media** open in DriveFish M where a compatible viewer is available. HEVC playback depends on the device’s GStreamer codecs. Use the zoom buttons or pinch in text, Office, and PDF previews. PDFs have continuous and single-page modes.
+- **Offline** lists saved folders and files directly below the **Transfers**, **Sync and backup**, and **Offline storage** rows. Pull down to search or filter by file type. Find saved downloads in **Transfers → History**.
+- Tap a **PDF, Office document, spreadsheet, text file, photo, or compatible video** in Drive or Offline to open the original in Sailfish. Choose Documents or Gallery if the system shows a chooser. Video playback depends on device codecs.
+- **Open with… → Preview in DriveFish M** opens a built-in viewer where supported. Pinch to zoom. Source files keep their indentation and scroll sideways for long lines. The built-in Office viewer shows extracted text or spreadsheet cell values. **Open in Sailfish** in the action menu exports a copy to Downloads.
+- **Photos** in Drive collects cloud images. DriveFish M can preview supported camera RAW, and HEIC, HEIF, and HIF files use the device’s image readers.
 - **Upload** lets you select files and folders together. Tap a folder to browse it, or use its selection icon to upload the entire tree. The Transfers queue accepts individual files and holds up to 256 jobs.
 - **Settings → Storage** sets the default download destination and the parent folder for new sync pairs. Choose an exact local folder when setting up a pair. The picker shows shared folders permitted by Sailjail and mounted cards. Use a card filesystem that supports Unix file ownership and permissions, such as ext4, for sync and resumable downloads.
 - **Offline storage** can move the encrypted vault into a folder on the phone or memory card, while keeping 20 GB free. The move copies the local ciphertext without contacting MEGA.

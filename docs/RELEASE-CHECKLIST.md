@@ -1,6 +1,6 @@
 # Release checklist
 
-Use this checklist for the **0.39.12** ARM64 release. Record the exact RPM filename and SHA-256, Sailfish OS version, and device results in the feature tracker.
+Use this checklist for the **0.39.13** ARM64 release. Record the exact RPM filename and SHA-256, Sailfish OS version, and device results in the feature tracker.
 
 | Check | Acceptance |
 | --- | --- |
@@ -11,6 +11,7 @@ Use this checklist for the **0.39.12** ARM64 release. Record the exact RPM filen
 | Core workflows | Exercise upload, download, conflict handling, interrupted sync, media viewing, and native shares on the target device. Record compatibility limits in the feature tracker. |
 | Folder picking and storage | Upload a mixed selection of at least nine files and folders. Separately interrupt a batch of at least nine files and check restoration with progress retention enabled. Download to the configured default. Configure a two-way pair on a mounted ext4 card. Relocate a vault with files, restart, and verify the same files open. Test card removal and reinsertion. |
 | Unattended sync | Check online and offline edits to both endpoints while the app is closed, conflict review, catch-up after wake, and catch-up after the first unlock following a reboot. Observe the queue before and after reconnect. |
-| Preview and typography | Read a PDF in each mode, zoom a long text file and a spreadsheet, and open a supported RAW sample. Check HEIC preview and HEVC playback on hardware with compatible codecs. Check the system-app hand-off where a preview is unavailable. Try the original MP4 and check that playback or the fallback keeps DriveFish M running. Inspect the Drive search and selection controls with Large text and icons. In Offline, verify that the shortcuts, search filters, and saved files fit with Large text and a right-to-left language. |
+| Sailfish previews | Tap the Coastal Field Notes PDF, ODT, ODS, TXT, and JPG from both Drive and Offline. Check that Documents or Gallery opens the original, including the spreadsheet layout and word-processing formatting. Repeat with DOCX, XLSX, and the original MP4. Test with the chosen viewer already open, and with an alternate handler installed. Confirm there is no preview export in Downloads and check cleanup when returning to DriveFish M, locking the phone, or waiting five minutes. |
+| Built-in previews and typography | Open Python, LaTeX, and HTML source, and pinch and pan on a long line. Use **Preview in DriveFish M** for a PDF, ODS, and JPG, and check pinch zoom, grid alignment, and picture navigation. Check a supported RAW sample, HEIC, and HEVC on hardware with compatible codecs. Verify the three Offline rows, filters, and saved files at Large text and in a right-to-left language. |
 | Distribution contents | Verify the RPM notices and matching GPL corresponding source archive. Run the public release inventory check before changing visibility. |
 | Publication | Verify that the tag points to the tested commit and that the ARM64 RPM has its six companion artefacts. Check the release in Harpoon. [Publication workflow](CI-RELEASES.md) |

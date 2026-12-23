@@ -102,4 +102,4 @@ DISTFILES += src/apppasscode.inc qml/pages/AppPasscodePage.qml qml/pages/AppUnlo
 DISTFILES += qml/pages/AboutPage.qml
 TRANSLATIONS += $$files(translations/harbour-drivefishm_*.ts)
 
-DISTFILES += qml/pages/StorageSettingsPage.qml qml/components/DeviceLocations.qml qml/components/PreviewZoom.qml
+DISTFILES += qml/pages/StorageSettingsPage.qml qml/components/DeviceLocations.qml

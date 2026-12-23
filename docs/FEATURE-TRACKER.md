@@ -1,8 +1,8 @@
 # DriveFish M feature tracker
 
-Release version `0.39.12`
+Release version `0.39.13`
 
-Reviewed on **23 December 2026** against the **DriveFish M 0.39.12** source. Feature numbers follow the original 0.13.0 list. Streaming (#40) is optional. Chat and calls (#89) remain excluded. [Changelog](../CHANGELOG.md) · [Jolla release checks](RELEASE-CHECKLIST.md)
+Reviewed on **23 December 2026** against the **DriveFish M 0.39.13** source. Feature numbers follow the original 0.13.0 list. Streaming (#40) is optional. Chat and calls (#89) remain excluded. [Changelog](../CHANGELOG.md) · [Jolla release checks](RELEASE-CHECKLIST.md)
 
 DriveFish M’s platform integration covers native Sailfish link handling and sharing. Confirm both paths with the app closed and running on the Jolla before the public release.
 
@@ -13,7 +13,7 @@ DriveFish M’s platform integration covers native Sailfish link handling and sh
 
 **Implemented** means this version contains a user-facing workflow. **Partial** means a substantive part of the target remains open. **Missing** means the requested workflow is absent. Excluded #89 and release gate #90 are outside the totals.
 
-**Verification.** Earlier versions passed two-way sync on the Jolla and host checks for isolated MP4 decoding, native share payloads, and 20-item upload batches. The 0.39.4 ARM64 RPM and release checks passed on the Mac. For 0.39.5, the patched LibRaw built on the host, reproduced the existing DNG preview, and extracted a preview from a Fujifilm X-T20 RAF. The ARM64 build and Jolla checks remain pending. [Release checklist](RELEASE-CHECKLIST.md)
+**Verification.** Earlier versions passed two-way sync on the Jolla and host checks for isolated MP4 decoding, native share payloads, and 20-item upload batches. The 0.39.4 ARM64 RPM and release checks passed on the Mac. For 0.39.5, the patched LibRaw built on the host, reproduced the existing DNG preview, and extracted a preview from a Fujifilm X-T20 RAF. The 0.39.13 ARM64 build and on-device preview checks remain pending. [Release checklist](RELEASE-CHECKLIST.md)
 
 ## Necessary features
 
@@ -71,20 +71,20 @@ Source evidence [Transfer queue](../src/transferqueue.inc) · [Upload picker](..
 
 | # | Target | Status | Coverage and remaining work |
 | ---: | --- | --- | --- |
-| 37 | View PDF in-app | Implemented | Embedded preview uses the Sailfish Documents PDF component when available. Choose continuous or single-page reading and zoom with buttons or a pinch. |
+| 37 | View PDF in-app | Implemented | Tapping a PDF uses the Sailfish file handler. The embedded fallback uses the Sailfish Documents PDF component when available, with pinch zoom and continuous or single-page reading. |
 | 38 | Play audio in-app | Implemented | The isolated media player plays supported local or streamed audio through GStreamer. |
-| 39 | Play video in-app | Partial | The isolated decoder now scales oversized frames and reports a playback failure with an option to open in Sailfish. Verify the original MP4 and other codecs on the Jolla. |
+| 39 | Play video in-app | Partial | The default opens compatible videos in Sailfish. The built-in isolated decoder remains available. Verify the original MP4 and other codecs on the Jolla. |
 | 42 | Load thumbnails while scrolling | Implemented | The grid updates thumbnail requests as rows enter view. It uses a rolling cache. Folder navigation remains bounded as in #1. |
-| 43 | Swipe between full-screen photos | Implemented | Swipe or use arrows among adjacent eligible images in the loaded cloud view or offline copy. JPEG previews use scaled decoding for high-resolution camera images. |
+| 43 | Swipe between full-screen photos | Implemented | Tapping supported images uses the Sailfish file handler. In the built-in photo preview, swipe or use arrows among adjacent eligible images in the loaded cloud view or offline copy. |
 | 45 | Explicit Open with chooser | Implemented | The three-dot menus use one column of full-width action rows. Cloud and offline file actions offer an Open with screen for the DriveFish M preview, Sailfish handlers, and sharing. Sailfish decides whether to show a list of installed handlers or launch the default. |
 | 46 | Browse Cloud Drive from Files or other pickers | Partial | Browse Drive from Files can mirror a selected cloud folder, open its local path, copy the path, and refresh it. Local mirrors work in compatible pickers with access to that path. The optional mount exposes live read-only access where FUSE and the receiving app permit it. Native registration as a live location in arbitrary stock and third-party pickers remains unavailable through documented Sailfish app APIs. |
 | 47 | Search encrypted offline copies by filename | Implemented | Offline search covers filenames across saved copies and can filter by file type. |
 | 48 | See offline file sizes and remaining space | Implemented | Shows per-copy sizes, vault usage, and free space on the phone and mounted cards. Select a writable folder on the phone or a mounted card to move the existing vault locally. |
 | 49 | Increase offline vault capacity | Implemented | The slider uses the selected drive’s capacity and preserves a 20 GB reserve. Moves copy and verify encrypted files and the catalogue before switching locations. Separate offline-copy and individual-file limits still apply. |
-| 50 | Browse the original offline folder tree | Implemented | Saved folders open as a nested hierarchy. A supported file opens directly with the same private preview as Drive. |
+| 50 | Browse the original offline folder tree | Implemented | Saved folders and files appear below full-width management rows. Folders open as a nested hierarchy and files follow the same viewer routing as Drive. |
 | 51 | Save offline edits to the original cloud file | Implemented | Edit an exported copy, then choose it in Downloads to upload a new cloud version. Requires an owned file, versioning enabled, and the saved revision still current. Refresh the offline copy after write-back. |
 
-**Document viewing.** TXT, Markdown, Python, LaTeX, and other supported UTF-8 or BOM-marked UTF-16 files have in-app previews up to 256 KiB. Common source formats have wrapping and syntax colouring, with a syntax check for JSON and JSON Lines. Closing a viewer clears its decrypted staging, and leaving a photo ignores an in-flight request for the next image. The built-in reader displays text and stored cell values for DOCX, ODT, XLSX, ODS, PPTX and ODP up to 64 MiB. The system file handler covers legacy DOC, XLS and PPT and can offer formatted viewing or editing. Calligra integration was removed in 0.20.1. [Office reader](../src/officereader.cpp) · [Preview code](../src/sharing.inc) · [Offline write-back](../src/offlinesync.inc) · [FUSE packaging](BUILDING.md) · [Open with](../qml/pages/OpenWithPage.qml) · [Drive actions](../qml/pages/ItemActionsPage.qml) · [Offline actions](../qml/pages/OfflineFilePage.qml)
+**Document viewing.** Drive and Offline send supported originals to Sailfish’s file handlers for formatted viewing. Markdown, Python, LaTeX, and other supported UTF-8 or BOM-marked UTF-16 files have built-in previews up to 256 KiB. Source previews have syntax colouring, horizontal scrolling, and a syntax check for JSON and JSON Lines. The Office fallback shows document text and spreadsheet cells up to 64 MiB. [Preview code](../src/sharing.inc) · [Open with](../qml/pages/OpenWithPage.qml) · [Preview privacy](../PRIVACY.md)
 
 ### Sync and camera backup
 
@@ -156,7 +156,7 @@ Source evidence [Image preview](../src/sharing.inc) · [Bundled image decoder](.
 
 ## Excluded features and release gate
 
-| # | Target | Scope | 0.39.12 status |
+| # | Target | Scope | 0.39.13 status |
 | ---: | --- | --- | --- |
 | 89 | Chat, voice calls, and video calls | Excluded | **Removed in 0.21.0 and still excluded.** The app, worker, and packaging omit chat, calling, and meeting-link handling. |
 | 90 | Qualify for everyday use on a primary account | Release gate | **Pending.** Confirm native installation and live account isolation, recovery, offline edits, interruption handling, permissions, and unattended sync on the Jolla. |
@@ -235,6 +235,7 @@ The selected account's journal reported `removing`, pending on the same boot. Th
 | 22 December 2026 | 0.39.5 | Patched LibRaw, recognised HEIC aliases and H.265 files, and added Sailfish signing and package evidence. |
 | 23 December 2026 | 0.39.6 | Renamed the app and RPM, updated the icon and About, tightened build and prerelease staging, and reduced download queue lookups. |
 | 23 December 2026 | 0.39.12 | Shortened interface copy, moved offline management into compact shortcuts above the files, and refreshed all 47 languages. |
+| 23 December 2026 | 0.39.13 | Switched to Sailfish file handlers for standard documents and media, rebuilt the Offline shortcuts, and removed zoom buttons from fallback previews. |
 | 23 December 2026 | 0.39.11 | Recovered from explicit Secrets permission denials without repeated reboot requests and fixed the reconnect pulley indicator. |
 | 23 December 2026 | 0.39.10 | Fixed device-code callback dispatch and recorded authentication outcomes in diagnostics. |
 | 23 December 2026 | 0.39.9 | Added device-code-protected profile cleanup with opt-in offline vault deletion. Sailfish device verification remains pending. |

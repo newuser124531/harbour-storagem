@@ -6,4 +6,6 @@ Passwords and two-factor codes pass through memory during sign-in. If you choose
 
 Exports and local mirrors are ordinary files governed by Sailfish permissions. A public link can grant access to the recipient. The app uses the selected settings when transfers, backups, or unattended sync are enabled.
 
+When you open a preview in Documents, Gallery, or another Sailfish handler, DriveFish M creates a temporary decrypted file in a hidden, owner-only folder under the corresponding shared device folder. The receiving app can read it and may keep its own copy. DriveFish M clears its temporary copy on return, when the display locks or switches off, when the app closes normally, or after five minutes. A later launch can clear stale copies left by an interrupted shutdown. Choose **Preview in DriveFish M** to use an available built-in viewer with private staging.
+
 **Copy diagnostic report** puts build and device information, the secure-storage journal phase, and operation results on the clipboard. It excludes credentials, account identifiers, file names, and raw system logs. Review diagnostic information before sharing it.

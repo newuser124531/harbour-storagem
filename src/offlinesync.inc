@@ -83,9 +83,12 @@ QVariantList LiveAccount::offlineCopies() const
     auto rows = offline_.copies();
     for (auto& entry : rows) {
         auto copy = entry.toMap();
-        if (!copy.value("folder").toBool())
-            copy.insert(QStringLiteral("previewable"), canPreviewLocalFile(copy.value("name").toString(),
-                copy.value("bytes").toULongLong()));
+        if (!copy.value("folder").toBool()) {
+            const auto name = copy.value("name").toString();
+            const auto bytes = copy.value("bytes").toULongLong();
+            copy.insert(QStringLiteral("previewable"), canPreviewLocalFile(name, bytes));
+            copy.insert(QStringLiteral("internalPreviewable"), canPreviewLocalFile(name, bytes, false));
+        }
         entry = copy;
     }
     return rows;
@@ -97,8 +100,10 @@ QVariantList LiveAccount::offlineFiles(const QString& id) const
     auto files = offline_.files(id);
     for (auto& entry : files) {
         auto file = entry.toMap();
-        file.insert(QStringLiteral("previewable"),
-            canPreviewLocalFile(file.value("name").toString(), file.value("bytes").toULongLong()));
+        const auto name = file.value("name").toString();
+        const auto bytes = file.value("bytes").toULongLong();
+        file.insert(QStringLiteral("previewable"), canPreviewLocalFile(name, bytes));
+        file.insert(QStringLiteral("internalPreviewable"), canPreviewLocalFile(name, bytes, false));
         entry = file;
     }
     return files;

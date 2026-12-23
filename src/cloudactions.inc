@@ -65,7 +65,9 @@ void LiveAccount::viewFileVersion(const QString& id,const QString& version,bool 
             large?prepareLargeDownload(directory,bytes):prepareProgress(bytes);
         if(!prepared)return;
         previewAfterDownload_=preview;
-        previewNode_.clear();
+        preferSailfishPreview_=true;
+        previewOwner_=0;
+        previewNode_=preview?version:QString();
         downloadName_=preview?original:name;
         downloadFolder_.clear();
         downloadBytes_=bytes;

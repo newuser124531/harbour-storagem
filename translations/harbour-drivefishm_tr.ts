@@ -4398,14 +4398,6 @@
             <translation>Sonrası</translation>
         </message>
         <message>
-            <source>Zoom in</source>
-            <translation>Zoom in</translation>
-        </message>
-        <message>
-            <source>Fit image</source>
-            <translation>Uygun görüntü</translation>
-        </message>
-        <message>
             <source>Text preview</source>
             <translation>Önceden gösterim</translation>
         </message>
@@ -4592,25 +4584,6 @@
         <message>
             <source>Storage</source>
             <translation>Depolama</translation>
-        </message>
-    </context>
-    <context>
-        <name>PreviewZoom</name>
-        <message>
-            <source>Zoom out</source>
-            <translation>Zoom out</translation>
-        </message>
-        <message>
-            <source>%1%</source>
-            <translation>%1%</translation>
-        </message>
-        <message>
-            <source>Reset zoom</source>
-            <translation>Reset zoom</translation>
-        </message>
-        <message>
-            <source>Zoom in</source>
-            <translation>Zoom in</translation>
         </message>
     </context>
     <context>

@@ -403,11 +403,11 @@ public:
     Q_INVOKABLE QVariantMap pickedDeviceFile(const QString& path);
     Q_INVOKABLE void sendSharedFiles(const QString& folderId);
     Q_INVOKABLE void discardSharedFiles();
-    Q_INVOKABLE bool previewOffline(const QString& id,const QString& file);
-    Q_INVOKABLE bool canPreview(const QVariantMap& entry) const;
+    Q_INVOKABLE bool previewOffline(const QString& id,const QString& file,bool preferSailfish=true);
+    Q_INVOKABLE bool canPreview(const QVariantMap& entry, bool preferSailfish=true) const;
     Q_INVOKABLE bool canAddToAlbum(const QVariantMap& entry) const;
     Q_INVOKABLE bool canPreviewImage(const QVariantMap& entry) const;
-    Q_INVOKABLE void previewCloud(const QString& id);
+    Q_INVOKABLE void previewCloud(const QString& id,bool preferSailfish=true);
     Q_INVOKABLE bool canStream(const QVariantMap& entry) const;
     Q_INVOKABLE void streamCloud(const QString& id);
     Q_INVOKABLE void releasePreview(int ticket);
@@ -616,7 +616,10 @@ private:
     void fetchNextThumbnail();
     void clearPreviews();
     void clearFilePreview();
-    void previewCloudFor(const QString& id, int owner);
+    void previewCloudFor(const QString& id, int owner, bool preferSailfish);
+    bool openSystemPreview(const QString& source, const QString& name, quint64 bytes);
+    void clearSystemPreview();
+    void clearStaleSystemPreviews() const;
     int nextPreviewTicket();
     bool downloadItem(const QVariantMap& item,bool openAfter,const QString& folder=QString(),
                       const QString& name=QString(),bool resume=false);
@@ -804,7 +807,10 @@ private:
     QUrl nativePreviewSource_;
     QString previewNode_;
     int previewTicket_ = 0, previewCounter_ = 0, previewOwner_ = 0;
-    bool previewAfterDownload_ = false;
+    bool previewAfterDownload_ = false, preferSailfishPreview_ = true;
+    std::unique_ptr<QTemporaryDir> systemPreview_;
+    QTimer systemPreviewTimer_;
+    bool handedOffPreview_ = false;
     QTimer thumbnailTimer_;
     quint64 transferTotal_=0,transferBytes_=0;
     int transferPercent_=-1;

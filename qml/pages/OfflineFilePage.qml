@@ -75,7 +75,7 @@ Page {
                     enabled: page.ready
                     onClicked: pageStack.push(Qt.resolvedUrl("OpenWithPage.qml"), {
                         fileName: page.entry.name, itemId: page.entry.id, copyId: page.entry.copy,
-                        canPreview: !!page.entry.previewable
+                        canPreview: !!page.entry.internalPreviewable
                     })
                 }
                 HubRow {

@@ -4405,14 +4405,6 @@
             <translation>- Je suis là.</translation>
         </message>
         <message>
-            <source>Zoom in</source>
-            <translation>Zoom dans</translation>
-        </message>
-        <message>
-            <source>Fit image</source>
-            <translation>Image adaptée</translation>
-        </message>
-        <message>
             <source>Text preview</source>
             <translation>Prévisualisation du texte</translation>
         </message>
@@ -4599,25 +4591,6 @@
         <message>
             <source>Storage</source>
             <translation>Réservation</translation>
-        </message>
-    </context>
-    <context>
-        <name>PreviewZoom</name>
-        <message>
-            <source>Zoom out</source>
-            <translation>Zoom out</translation>
-        </message>
-        <message>
-            <source>%1%</source>
-            <translation>%1%</translation>
-        </message>
-        <message>
-            <source>Reset zoom</source>
-            <translation>Reset zoom</translation>
-        </message>
-        <message>
-            <source>Zoom in</source>
-            <translation>Zoom dans</translation>
         </message>
     </context>
     <context>

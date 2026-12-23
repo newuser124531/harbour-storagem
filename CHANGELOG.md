@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.39.13
+
+- Open supported documents, photos, and videos with Sailfish’s file handlers from Drive and Offline.
+- Replace the Offline tiles with full-width action rows above saved files and folders.
+- Remove preview zoom buttons, keep indentation and long lines in source previews, and lay out spreadsheet fallback values in a grid.
+
 ## 0.39.12
 
 - List offline folders and files directly below compact **Transfers**, **Sync and backup**, and **Offline storage** actions.

@@ -14,6 +14,7 @@
 #include "uipreferences.h"
 #include <QCryptographicHash>
 #include <QRegExp>
+#include <QRegularExpression>
 #include <QSaveFile>
 #include <cerrno>
 #include "workerreply.h"
@@ -72,7 +73,7 @@ QString syncRoot(const QJsonObject& rule);
 QByteArray fileHash(const QString& path,QString* stamp=nullptr);
 bool readableRemovableFile(const QString& path);
 QString readableDeviceFile(const QString& path);
-bool canPreviewLocalFile(const QString& name, quint64 bytes);
+bool canPreviewLocalFile(const QString& name, quint64 bytes, bool preferSailfish=true);
 void wipe(QByteArray& data){data.detach();volatile char* p=data.data();for(int i=0;i<data.size();++i)p[i]=0;data.clear();}
 bool valid(const QByteArray& data,int limit){return !data.isEmpty()&&data.size()<=limit&&!data.contains('\0');}
 QString displayName(const std::string& raw){
@@ -209,6 +210,9 @@ LiveAccount::LiveAccount(UiPreferences& prefs, Mode mode, QObject* parent)
         cancelProfileCleanup();
         append(tr("Profile cleanup interrupted."));
     });
+    systemPreviewTimer_.setSingleShot(true);
+    connect(&systemPreviewTimer_, &QTimer::timeout, this, &LiveAccount::clearSystemPreview);
+    if (!backgroundSyncMode()) clearStaleSystemPreviews();
     setupLifecycle();
 }
 LiveAccount::~LiveAccount(){

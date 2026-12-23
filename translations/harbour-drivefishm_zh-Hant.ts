@@ -4398,14 +4398,6 @@
             <translation>接下來</translation>
         </message>
         <message>
-            <source>Zoom in</source>
-            <translation>放大進來</translation>
-        </message>
-        <message>
-            <source>Fit image</source>
-            <translation>適合的圖像</translation>
-        </message>
-        <message>
             <source>Text preview</source>
             <translation>檢視文本</translation>
         </message>
@@ -4592,25 +4584,6 @@
         <message>
             <source>Storage</source>
             <translation>存儲時間</translation>
-        </message>
-    </context>
-    <context>
-        <name>PreviewZoom</name>
-        <message>
-            <source>Zoom out</source>
-            <translation>Zoom out</translation>
-        </message>
-        <message>
-            <source>%1%</source>
-            <translation>%1%</translation>
-        </message>
-        <message>
-            <source>Reset zoom</source>
-            <translation>Reset zoom</translation>
-        </message>
-        <message>
-            <source>Zoom in</source>
-            <translation>放大進來</translation>
         </message>
     </context>
     <context>

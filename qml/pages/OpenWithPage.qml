@@ -40,8 +40,8 @@ Page {
                 visible: page.canPreview
                 enabled: page.ready && page.itemId !== ""
                 onClicked: {
-                    if (page.offline) liveAccount.previewOffline(page.copyId, page.itemId)
-                    else liveAccount.previewCloud(page.itemId)
+                    if (page.offline) liveAccount.previewOffline(page.copyId, page.itemId, false)
+                    else liveAccount.previewCloud(page.itemId, false)
                 }
             }
             HubRow {

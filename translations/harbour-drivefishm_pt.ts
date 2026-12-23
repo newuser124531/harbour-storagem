@@ -4405,14 +4405,6 @@
             <translation>Seguinte</translation>
         </message>
         <message>
-            <source>Zoom in</source>
-            <translation>Zoom em</translation>
-        </message>
-        <message>
-            <source>Fit image</source>
-            <translation>Imagem adequada</translation>
-        </message>
-        <message>
             <source>Text preview</source>
             <translation>Previsão do texto</translation>
         </message>
@@ -4599,25 +4591,6 @@
         <message>
             <source>Storage</source>
             <translation>Armazenamento</translation>
-        </message>
-    </context>
-    <context>
-        <name>PreviewZoom</name>
-        <message>
-            <source>Zoom out</source>
-            <translation>Reduzir</translation>
-        </message>
-        <message>
-            <source>%1%</source>
-            <translation>%1%</translation>
-        </message>
-        <message>
-            <source>Reset zoom</source>
-            <translation>Repor ampliação</translation>
-        </message>
-        <message>
-            <source>Zoom in</source>
-            <translation>Zoom em</translation>
         </message>
     </context>
     <context>

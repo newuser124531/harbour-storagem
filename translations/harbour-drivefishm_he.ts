@@ -4405,14 +4405,6 @@
             <translation>הבא</translation>
         </message>
         <message>
-            <source>Zoom in</source>
-            <translation>הזום</translation>
-        </message>
-        <message>
-            <source>Fit image</source>
-            <translation>תמונה מתאימה</translation>
-        </message>
-        <message>
             <source>Text preview</source>
             <translation>תצוגה מקדימה של הטקסט</translation>
         </message>
@@ -4599,25 +4591,6 @@
         <message>
             <source>Storage</source>
             <translation>אחסון</translation>
-        </message>
-    </context>
-    <context>
-        <name>PreviewZoom</name>
-        <message>
-            <source>Zoom out</source>
-            <translation>Zoom out</translation>
-        </message>
-        <message>
-            <source>%1%</source>
-            <translation>%1%</translation>
-        </message>
-        <message>
-            <source>Reset zoom</source>
-            <translation>Reset zoom</translation>
-        </message>
-        <message>
-            <source>Zoom in</source>
-            <translation>הזום</translation>
         </message>
     </context>
     <context>

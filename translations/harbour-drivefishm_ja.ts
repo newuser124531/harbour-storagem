@@ -4398,14 +4398,6 @@
             <translation>次は</translation>
         </message>
         <message>
-            <source>Zoom in</source>
-            <translation>拡大する</translation>
-        </message>
-        <message>
-            <source>Fit image</source>
-            <translation>適正な画像</translation>
-        </message>
-        <message>
             <source>Text preview</source>
             <translation>テキストのプレビュー</translation>
         </message>
@@ -4592,25 +4584,6 @@
         <message>
             <source>Storage</source>
             <translation>貯蔵</translation>
-        </message>
-    </context>
-    <context>
-        <name>PreviewZoom</name>
-        <message>
-            <source>Zoom out</source>
-            <translation>Zoom out</translation>
-        </message>
-        <message>
-            <source>%1%</source>
-            <translation>%1%</translation>
-        </message>
-        <message>
-            <source>Reset zoom</source>
-            <translation>Reset zoom</translation>
-        </message>
-        <message>
-            <source>Zoom in</source>
-            <translation>拡大する</translation>
         </message>
     </context>
     <context>

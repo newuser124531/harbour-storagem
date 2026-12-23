@@ -36,7 +36,7 @@ Page {
             return
         requestedPhoto = photos[next].id
         if (offline) {
-            if (!liveAccount.previewOffline(copyId, requestedPhoto)) requestedPhoto = ""
+            if (!liveAccount.previewOffline(copyId, requestedPhoto, false)) requestedPhoto = ""
         } else liveAccount.previewNextPhoto(requestedPhoto, previewTicket)
     }
     readonly property bool photo: imageUrl.toString() !== ""
@@ -44,10 +44,12 @@ Page {
     readonly property bool invalidJson: !photo && fileText !== "" && SourcePreview.invalidJson(fileName, fileText)
     property real zoom: 1
 
-    function toggleZoom() {
-        zoom = zoom === 1 ? 2 : 1
-        viewer.contentX = Math.max(0, (viewer.contentWidth - viewer.width) / 2)
-        viewer.contentY = Math.max(0, (viewer.contentHeight - viewer.height) / 2)
+    function scalePhoto(value, anchorX, anchorY, centerX, centerY) {
+        zoom = Math.max(1, Math.min(4, value))
+        viewer.contentX = Math.max(0, Math.min(viewer.contentWidth - viewer.width,
+                                             anchorX * zoom - centerX))
+        viewer.contentY = Math.max(0, Math.min(viewer.contentHeight - viewer.height,
+                                             anchorY * zoom - centerY))
     }
 
     function closePreview() {
@@ -88,79 +90,87 @@ Page {
                 font.pixelSize: app.fileTitleSize
             }
         }
-        Flickable {
-            id: viewer
-            anchors { left: parent.left; right: parent.right; top: photoHeader.bottom; bottom: photoTools.top; margins: Theme.paddingMedium }
-            contentWidth: width * page.zoom
-            contentHeight: height * page.zoom
-            interactive: page.zoom > 1
-            boundsBehavior: Flickable.StopAtBounds
-            clip: true
-            Item {
-                width: viewer.contentWidth
-                height: viewer.contentHeight
-                Image {
-                    anchors.fill: parent
-                    visible: !page.animated
-                    source: visible ? page.imageUrl : ""
-                    fillMode: Image.PreserveAspectFit
-                    asynchronous: true
-                    cache: false
-                }
-                AnimatedImage {
-                    anchors.fill: parent
-                    visible: page.animated
-                    source: visible ? page.imageUrl : ""
-                    playing: visible && page.status === PageStatus.Active
-                    fillMode: Image.PreserveAspectFit
-                    cache: false
-                }
-                MouseArea {
-                    anchors.fill: parent
-                    property real pressedX
-                    property real pressedY
-                    onPressed: { pressedX = mouse.x; pressedY = mouse.y }
-                    onReleased: {
-                        var dx = mouse.x - pressedX
-                        var dy = mouse.y - pressedY
-                        if (page.zoom === 1 && Math.abs(dx) > Theme.itemSizeSmall && Math.abs(dx) > Math.abs(dy))
-                            page.stepPhoto(dx < 0 ? 1 : -1)
+        PinchArea {
+            anchors { left: parent.left; right: parent.right; top: photoHeader.bottom
+                      bottom: photoTools.visible ? photoTools.top : parent.bottom
+                      margins: Theme.paddingMedium }
+            property real startZoom
+            property point startAnchor
+            onPinchStarted: {
+                startZoom = page.zoom
+                startAnchor = Qt.point((viewer.contentX + pinch.center.x) / startZoom,
+                                       (viewer.contentY + pinch.center.y) / startZoom)
+            }
+            onPinchUpdated: page.scalePhoto(startZoom * pinch.scale, startAnchor.x, startAnchor.y,
+                                            pinch.center.x, pinch.center.y)
+            Flickable {
+                id: viewer
+                anchors.fill: parent
+                contentWidth: width * page.zoom
+                contentHeight: height * page.zoom
+                interactive: page.zoom > 1
+                boundsBehavior: Flickable.StopAtBounds
+                clip: true
+                Item {
+                    width: viewer.contentWidth
+                    height: viewer.contentHeight
+                    Image {
+                        anchors.fill: parent
+                        visible: !page.animated
+                        source: visible ? page.imageUrl : ""
+                        fillMode: Image.PreserveAspectFit
+                        asynchronous: true
+                        cache: false
                     }
-                    onDoubleClicked: page.toggleZoom()
+                    AnimatedImage {
+                        anchors.fill: parent
+                        visible: page.animated
+                        source: visible ? page.imageUrl : ""
+                        playing: visible && page.status === PageStatus.Active
+                        fillMode: Image.PreserveAspectFit
+                        cache: false
+                    }
+                    MouseArea {
+                        anchors.fill: parent
+                        property point pressed
+                        onPressed: pressed = Qt.point(mouse.x, mouse.y)
+                        onReleased: {
+                            var dx = mouse.x - pressed.x
+                            var dy = mouse.y - pressed.y
+                            if (page.zoom === 1 && Math.abs(dx) > Theme.itemSizeSmall && Math.abs(dx) > Math.abs(dy))
+                                page.stepPhoto(dx < 0 ? 1 : -1)
+                        }
+                        onDoubleClicked: page.scalePhoto(page.zoom === 1 ? 2 : 1,
+                            mouse.x / page.zoom, mouse.y / page.zoom,
+                            mouse.x - viewer.contentX, mouse.y - viewer.contentY)
+                    }
                 }
             }
         }
         Row {
             id: photoTools
-            anchors { left: parent.left; right: parent.right; bottom: parent.bottom; margins: Theme.horizontalPageMargin }
-            spacing: Theme.paddingSmall
-            readonly property real buttonWidth: page.photos.length > 1 ? (width - 2 * spacing) / 3 : width
-            ActionControl {
-                width: photoTools.buttonWidth
-                text: qsTr("Previous")
+            anchors { horizontalCenter: parent.horizontalCenter; bottom: parent.bottom }
+            spacing: Theme.paddingLarge
+            visible: page.photos.length > 1
+            HeaderAction {
                 kind: "back"
-                visible: page.photos.length > 1
+                description: qsTr("Previous")
                 enabled: !liveAccount.busy && page.photoIndex > 0
+                opacity: enabled ? 1 : 0.4
                 onClicked: page.stepPhoto(-1)
             }
-            ActionControl {
-                width: photoTools.buttonWidth
-                text: qsTr("Next")
+            HeaderAction {
                 kind: "next"
-                visible: page.photos.length > 1
+                description: qsTr("Next")
                 enabled: !liveAccount.busy && page.photoIndex >= 0 && page.photoIndex + 1 < page.photos.length
+                opacity: enabled ? 1 : 0.4
                 onClicked: page.stepPhoto(1)
-            }
-            ActionControl {
-                width: photoTools.buttonWidth
-                text: page.zoom === 1 ? qsTr("Zoom in") : qsTr("Fit image")
-                kind: page.zoom === 1 ? "plus" : "image"
-                onClicked: page.toggleZoom()
             }
         }
     }
     Item {
         anchors { fill: parent; topMargin: app.topSafeInset; bottomMargin: app.bottomSafeInset }
+        id: textPane
         visible: !page.photo
         property real textZoom: 1
 
@@ -171,25 +181,23 @@ Page {
             textView.contentY = position * Math.max(0, textView.contentHeight - textView.height)
         }
 
-        PreviewZoom {
-            id: zoomTools
-            anchors { left: parent.left; right: parent.right; bottom: parent.bottom; margins: Theme.horizontalPageMargin }
-            zoom: parent.textZoom
-            onRequested: parent.resizeText(value)
-        }
         PinchArea {
-            anchors { left: parent.left; right: parent.right; top: parent.top; bottom: zoomTools.top }
+            anchors.fill: parent
             property real startZoom
-            onPinchStarted: startZoom = parent.textZoom
-            onPinchUpdated: parent.resizeText(startZoom * pinch.scale)
+            onPinchStarted: startZoom = textPane.textZoom
+            onPinchUpdated: textPane.resizeText(startZoom * pinch.scale)
+            onPinchFinished: textView.returnToBounds()
             SilicaFlickable {
                 id: textView
                 anchors.fill: parent
                 clip: true
                 contentHeight: content.height + Theme.paddingLarge
+                contentWidth: Math.max(width, editor.contentWidth + 2 * Theme.horizontalPageMargin)
+                flickableDirection: page.sourceLanguage === "" ? Flickable.VerticalFlick :
+                                                                    Flickable.HorizontalAndVerticalFlick
                 Column {
                     id: content
-                    width: parent.width
+                    width: textView.width
                     spacing: Theme.paddingMedium
                     PageHeader { title: qsTr("Text preview") }
                     Label {
@@ -211,6 +219,7 @@ Page {
                         wrapMode: Text.Wrap
                     }
                     TextEdit {
+                        id: editor
                         x: Theme.horizontalPageMargin
                         width: parent.width - 2*x
                         height: Math.ceil(contentHeight)
@@ -225,8 +234,9 @@ Page {
                         textFormat: page.sourceLanguage === "" ? TextEdit.PlainText : TextEdit.RichText
                         color: app.ink
                         font.family: page.sourceLanguage === "" ? Theme.fontFamily : "monospace"
-                        font.pixelSize: Math.round(app.fileTitleSize * zoomTools.zoom)
-                        wrapMode: TextEdit.Wrap
+                        font.pixelSize: Math.round((page.sourceLanguage === "" ? app.fileTitleSize :
+                                                   app.fileMetaSize) * textPane.textZoom)
+                        wrapMode: page.sourceLanguage === "" ? TextEdit.Wrap : TextEdit.NoWrap
                     }
                 }
                 VerticalScrollDecorator {}

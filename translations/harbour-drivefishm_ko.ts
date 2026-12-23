@@ -4398,14 +4398,6 @@
             <translation>다음</translation>
         </message>
         <message>
-            <source>Zoom in</source>
-            <translation>확대</translation>
-        </message>
-        <message>
-            <source>Fit image</source>
-            <translation>적합 한 이미지</translation>
-        </message>
-        <message>
             <source>Text preview</source>
             <translation>텍스트 미리보기</translation>
         </message>
@@ -4592,25 +4584,6 @@
         <message>
             <source>Storage</source>
             <translation>저장</translation>
-        </message>
-    </context>
-    <context>
-        <name>PreviewZoom</name>
-        <message>
-            <source>Zoom out</source>
-            <translation>Zoom out</translation>
-        </message>
-        <message>
-            <source>%1%</source>
-            <translation>%1%</translation>
-        </message>
-        <message>
-            <source>Reset zoom</source>
-            <translation>Reset zoom</translation>
-        </message>
-        <message>
-            <source>Zoom in</source>
-            <translation>확대</translation>
         </message>
     </context>
     <context>

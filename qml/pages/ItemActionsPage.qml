@@ -75,7 +75,7 @@ Page {
                     kind: "document"
                     title: qsTr("Open with…")
                     onClicked: pageStack.push(Qt.resolvedUrl("OpenWithPage.qml"), {
-                        fileName: entry.name, itemId: itemId, canPreview: liveAccount.canPreview(entry)
+                        fileName: entry.name, itemId: itemId, canPreview: liveAccount.canPreview(entry, false)
                     })
                 }
                 HubRow { compactAction: true; arrow: false;

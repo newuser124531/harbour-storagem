@@ -19,6 +19,15 @@ Item {
     function pageTop(index) {
         return sheet.pageRectangle(index).y
     }
+    function pageAt(y) {
+        var first = 0, last = pdf.pageCount - 1
+        while (first < last) {
+            var middle = Math.ceil((first + last) / 2)
+            if (pageTop(middle) <= y) first = middle
+            else last = middle - 1
+        }
+        return first
+    }
     function placePage(index) {
         if (!pdf.loaded || pdf.pageCount <= 0) return
         navigating = true
@@ -27,14 +36,6 @@ Item {
         scroll.contentY = bounds(pageTop(pageIndex), 0, Math.max(0, scroll.contentHeight - scroll.height))
         navigating = false
     }
-    function resizePage(value) {
-        if (!pdf.loaded || pdf.locked || pdf.pageCount <= 0) return
-        var index = pageIndex
-        zoom = bounds(value, 1, 3)
-        placePage(index)
-        scroll.contentX = bounds(scroll.contentX, 0, Math.max(0, scroll.contentWidth - scroll.width))
-    }
-
     Pdf.Document {
         id: pdf
         source: surface.documentUrl.toString()
@@ -45,8 +46,31 @@ Item {
         anchors { top: parent.top; bottom: tools.top; left: parent.left; right: parent.right }
         enabled: pdf.loaded && !pdf.locked
         property real startZoom
-        onPinchStarted: startZoom = surface.zoom
-        onPinchUpdated: surface.resizePage(startZoom * pinch.scale)
+        property int anchorPage
+        property real anchorX
+        property real anchorY
+        onPinchStarted: {
+            scroll.cancelFlick()
+            startZoom = surface.zoom
+            var y = scroll.contentY + pinch.center.y
+            anchorPage = surface.singlePage ? surface.pageIndex : surface.pageAt(y)
+            var rect = sheet.pageRectangle(anchorPage)
+            anchorX = (scroll.contentX + pinch.center.x) / Math.max(1, sheet.width)
+            anchorY = surface.bounds((y - rect.y) / Math.max(1, rect.height), 0, 1)
+        }
+        onPinchUpdated: {
+            surface.navigating = true
+            surface.zoom = surface.bounds(startZoom * pinch.scale, 1, 3)
+            var rect = sheet.pageRectangle(anchorPage)
+            var minimum = surface.singlePage ? rect.y : 0
+            var maximum = surface.singlePage ? rect.y + Math.max(0, rect.height - scroll.height) :
+                Math.max(0, scroll.contentHeight - scroll.height)
+            scroll.contentY = surface.bounds(rect.y + anchorY * rect.height - pinch.center.y, minimum, maximum)
+            scroll.contentX = surface.bounds(anchorX * sheet.width - pinch.center.x, 0,
+                                             Math.max(0, scroll.contentWidth - scroll.width))
+            surface.navigating = false
+        }
+        onPinchFinished: if (!surface.singlePage) surface.pageIndex = surface.pageAt(scroll.contentY + 1)
         Flickable {
             id: scroll
             anchors.fill: parent
@@ -55,17 +79,8 @@ Item {
             contentHeight: sheet.height + (pdf.loaded && pdf.pageCount > 0 ?
                 Math.max(0, height - sheet.pageRectangle(pdf.pageCount - 1).height) : 0)
             boundsBehavior: Flickable.StopAtBounds
-            onMovementEnded: {
-                if (!surface.singlePage && pdf.pageCount > 0) {
-                    var first = 0, last = pdf.pageCount - 1
-                    while (first < last) {
-                        var middle = Math.ceil((first + last) / 2)
-                        if (surface.pageTop(middle) <= contentY + 1) first = middle
-                        else last = middle - 1
-                    }
-                    surface.pageIndex = first
-                }
-            }
+            onMovementEnded: if (!surface.singlePage && pdf.pageCount > 0)
+                surface.pageIndex = surface.pageAt(contentY + 1)
             onContentYChanged: if (surface.singlePage && !surface.navigating && pdf.pageCount > 0) {
                 var rect = sheet.pageRectangle(surface.pageIndex)
                 var end = rect.y + Math.max(0, rect.height - height)
@@ -123,57 +138,35 @@ Item {
             }
         }
     }
-    Column {
+    Row {
         id: tools
-        anchors { left: parent.left; right: parent.right; bottom: parent.bottom; margins: Theme.paddingSmall }
+        anchors { horizontalCenter: parent.horizontalCenter; bottom: parent.bottom; bottomMargin: Theme.paddingSmall }
         height: visible ? implicitHeight : 0
-        spacing: Theme.paddingSmall
-        visible: pdf.loaded && !pdf.locked && pdf.pageCount > 0
-        Row {
-            id: pager
-            width: parent.width
-            spacing: Theme.paddingSmall
-            height: Math.max(previous.height, next.height, pageCount.implicitHeight)
-            readonly property real arrowWidth: Math.max(Theme.itemSizeMedium, width / 4)
-            ActionControl {
-                id: previous
-                width: pager.arrowWidth
-                minimumHeight: Theme.itemSizeMedium
-                kind: "back"; text: qsTr("Previous")
-                enabled: surface.pageIndex > 0
-                onClicked: surface.placePage(surface.pageIndex - 1)
-            }
-            Label {
-                id: pageCount
-                anchors.verticalCenter: parent.verticalCenter
-                width: Math.max(0, parent.width - 2 * pager.arrowWidth - 2 * pager.spacing)
-                text: qsTr("%1 of %2").arg(surface.pageIndex + 1).arg(pdf.pageCount)
-                horizontalAlignment: Text.AlignHCenter
-                wrapMode: Text.Wrap
-            }
-            ActionControl {
-                id: next
-                width: pager.arrowWidth
-                minimumHeight: Theme.itemSizeMedium
-                kind: "next"; text: qsTr("Next")
-                enabled: surface.pageIndex + 1 < pdf.pageCount
-                onClicked: surface.placePage(surface.pageIndex + 1)
-            }
+        visible: pdf.loaded && !pdf.locked && pdf.pageCount > 1
+        HeaderAction {
+            kind: "back"; description: qsTr("Previous")
+            enabled: surface.pageIndex > 0
+            onClicked: surface.placePage(surface.pageIndex - 1)
         }
-        SegmentedControl {
-            width: parent.width
-            choices: [{key: "scroll", title: qsTr("Continuous")}, {key: "page", title: qsTr("Single page")}]
-            currentKey: surface.singlePage ? "page" : "scroll"
-            onSelected: {
-                surface.singlePage = key === "page"
+        Label {
+            anchors.verticalCenter: parent.verticalCenter
+            width: Math.min(implicitWidth, Math.max(0, surface.width - 3 * app.controlSize - 2 * Theme.paddingSmall))
+            text: qsTr("%1 of %2").arg(surface.pageIndex + 1).arg(pdf.pageCount)
+            elide: Text.ElideRight
+            font.pixelSize: app.fileMetaSize
+        }
+        HeaderAction {
+            kind: "next"; description: qsTr("Next")
+            enabled: surface.pageIndex + 1 < pdf.pageCount
+            onClicked: surface.placePage(surface.pageIndex + 1)
+        }
+        HeaderAction {
+            kind: surface.singlePage ? "list" : "document"
+            description: surface.singlePage ? qsTr("Continuous") : qsTr("Single page")
+            onClicked: {
+                surface.singlePage = !surface.singlePage
                 surface.placePage(surface.pageIndex)
             }
-        }
-        PreviewZoom {
-            width: parent.width
-            minimum: 1
-            zoom: surface.zoom
-            onRequested: surface.resizePage(value)
         }
     }
 }
