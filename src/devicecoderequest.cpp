@@ -26,6 +26,7 @@ DeviceCodeRequest::DeviceCodeRequest(QObject* parent) : QObject(parent)
     timeout_.setSingleShot(true);
     connect(&timeout_, &QTimer::timeout, this, [this] {
         cancel();
+        emit diagnostic(QStringLiteral("DRIVEFISH_DEVICE_CODE_TIMEOUT"));
         emit finished(false);
     });
 }
@@ -43,6 +44,7 @@ void DeviceCodeRequest::start(const QString& prompt)
     path_ = QStringLiteral("/org/nemomobile/devicelock/client/drivefishm/") + nonce.mid(1, 32);
     if (!bus.registerObject(path_, this, QDBusConnection::ExportScriptableSlots)) {
         path_.clear();
+        emit diagnostic(QStringLiteral("DRIVEFISH_DEVICE_CODE_CALLBACK_REGISTRATION_FAILED"));
         emit finished(false);
         return;
     }
@@ -51,7 +53,13 @@ void DeviceCodeRequest::start(const QString& prompt)
         { QVariant::fromValue(QDBusObjectPath(path_)), prompt, QVariantMap(), securityCode }), 5000), this);
     connect(pending, &QDBusPendingCallWatcher::finished, this, [this](QDBusPendingCallWatcher* reply) {
         reply->deleteLater();
-        if (reply->isError() && !path_.isEmpty()) complete(false);
+        if (path_.isEmpty()) return;
+        if (reply->isError()) {
+            emit diagnostic(QStringLiteral("DRIVEFISH_DEVICE_CODE_DBUS_ERROR %1").arg(reply->error().name()));
+            complete(false);
+        } else {
+            emit diagnostic(QStringLiteral("DRIVEFISH_DEVICE_CODE_AWAITING_CALLBACK"));
+        }
     });
 }
 
@@ -84,10 +92,19 @@ void DeviceCodeRequest::complete(bool verified)
 
 void DeviceCodeRequest::PermissionGranted(uint method)
 {
-    if (fromAuthenticator()) complete(method == securityCode);
+    if (!fromAuthenticator()) {
+        emit diagnostic(QStringLiteral("DRIVEFISH_DEVICE_CODE_CALLBACK_SENDER_REJECTED"));
+        return;
+    }
+    const bool verified = method == securityCode;
+    emit diagnostic(verified ? QStringLiteral("DRIVEFISH_DEVICE_CODE_VERIFIED")
+                             : QStringLiteral("DRIVEFISH_DEVICE_CODE_METHOD_REJECTED"));
+    complete(verified);
 }
 
 void DeviceCodeRequest::Aborted()
 {
-    if (fromAuthenticator()) complete(false);
+    if (!fromAuthenticator()) return;
+    emit diagnostic(QStringLiteral("DRIVEFISH_DEVICE_CODE_ABORTED"));
+    complete(false);
 }

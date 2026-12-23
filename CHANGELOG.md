@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.39.10
+
+- Accept Sailfish device-code responses through callback slots that Qt D-Bus can dispatch. Include failure details in About diagnostics.
+
 ## 0.39.9
 
 - Clean up the selected saved profile from the sign-in screen after Sailfish verifies the device security code. Choose whether to delete encrypted offline copies.

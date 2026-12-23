@@ -16,8 +16,10 @@ public:
 
 signals:
     void finished(bool verified);
+    void diagnostic(const QString& event);
 
-private slots:
+// Qt D-Bus dispatches only public slots. The handlers still validate the sender.
+public slots:
     Q_SCRIPTABLE Q_NOREPLY void PermissionGranted(uint method);
     Q_SCRIPTABLE Q_NOREPLY void Aborted();
 

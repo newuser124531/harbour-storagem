@@ -112,7 +112,15 @@ int main(){
         self.assertIn('checked: false', dialog)
         self.assertIn('cleanUpSavedProfile(profile, deleteCopies.checked)', dialog)
         self.assertIn('message().service() == owner.value()', request)
-        self.assertIn('if (fromAuthenticator()) complete(method == securityCode)', request)
+        declaration = (ROOT/'src/devicecoderequest.h').read_text()
+        callbacks = declaration.split('public slots:', 1)[1].split('private:', 1)[0]
+        self.assertIn('Q_SCRIPTABLE Q_NOREPLY void PermissionGranted(uint method);', callbacks)
+        self.assertIn('Q_SCRIPTABLE Q_NOREPLY void Aborted();', callbacks)
+        self.assertLess(request.index('if (!fromAuthenticator()) {'), request.index('complete(verified)'))
+        self.assertIn('const bool verified = method == securityCode;', request)
+        self.assertIn('DRIVEFISH_DEVICE_CODE_DBUS_ERROR', request)
+        self.assertIn('DRIVEFISH_DEVICE_CODE_TIMEOUT', request)
+        self.assertIn('&DeviceCodeRequest::diagnostic, this, &LiveAccount::storageDiagnostic', account)
         self.assertNotIn('Confirmation', request)
         cleanup = account.split('void LiveAccount::finishProfileCleanup()', 1)[1]
         cleanup = cleanup.split('void LiveAccount::resumeRemembered', 1)[0]

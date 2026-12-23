@@ -262,6 +262,7 @@ void LiveAccount::cleanUpSavedProfile(const QString& profile, bool deleteCopies)
     cleanupProfile_ = profile;
     cleanupCopies_ = deleteCopies;
     profileCleanup_ = new DeviceCodeRequest(this);
+    connect(profileCleanup_, &DeviceCodeRequest::diagnostic, this, &LiveAccount::storageDiagnostic);
     connect(profileCleanup_, &DeviceCodeRequest::finished, this, [this](bool verified) {
         if (!verified) {
             cancelProfileCleanup();
