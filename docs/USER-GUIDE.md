@@ -1,5 +1,17 @@
 # User guide
 
+## Getting started
+
+1. Open DriveFish M and sign in to your MEGA account. Complete two-factor authentication if your account requires it.
+2. Tap **Drive** and open a folder. Tap a file to preview it, or open its action menu to download it, move it or make it available offline.
+3. Open **Offline** to view saved files and transfers. You can also configure folder sync and camera backup there.
+
+## Screenshots
+
+Screenshots are pending.
+
+## Using the app
+
 - **Drive** opens cloud files. Use the shortcuts for favourites, recent files, shared items and the Rubbish Bin. Pull down for the current folder’s actions, use the three dots on a file, or press and hold to select several items.
 - **Offline** shows local copies. Unlock offline storage through Sailfish when requested. Open it from the Drive shortcut. Transfers, sync and backups are available there. Filter offline copies by file type, or look up saved downloads in Transfers → History.
 - **Photos** is a shortcut in Drive. DriveFish M previews common images and supported camera RAW. HEIC, HEIF and HIF files use the device’s image readers. Use **Open in Sailfish** from the file’s actions to hand it to a compatible system app.

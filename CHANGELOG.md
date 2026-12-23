@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.39.7
+
+- Standardise the README, installation and upgrade instructions, and maintainer disclosure.
+- Add maintenance, language coverage and compatibility guides. Reserve space for screenshots in the user guide.
+
 ## 0.39.6
 
 - Rename the app to DriveFish M and the RPM to `harbour-drivefishm`. Use the red M on a white launcher badge.

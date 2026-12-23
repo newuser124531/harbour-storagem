@@ -4,7 +4,7 @@ Name: harbour-drivefishm
 %global __provides_exclude_from ^/usr/libexec/harbour-drivefishm/image-codecs/.*$
 # LibRaw ships beside the preview executable.
 %global __requires_exclude ^libraw_r[.]so[.][0-9]+([(]|$)
-Version: 0.39.6
+Version: 0.39.7
 Release: 1
 Summary: An unofficial Sailfish OS client for MEGA cloud storage
 Group: Qt/Qt
@@ -122,6 +122,9 @@ install -m 0644 COPYRIGHT %{buildroot}%{_datadir}/%{app_identity}/COPYRIGHT
 %{_datadir}/icons/hicolor/*/apps/%{app_identity}.png
 
 %changelog
+* Wed Dec 23 2026 DriveFish M maintainers - 0.39.7-1
+- Standardise the project documentation and give the prerelease a new RPM version for upgrades.
+
 * Wed Dec 23 2026 DriveFish M maintainers - 0.39.6-1
 - Rename the application and RPM. Use the red M on a white badge.
 - Display the MEGA SDK version, licence and service terms in About.

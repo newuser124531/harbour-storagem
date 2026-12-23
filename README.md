@@ -1,20 +1,48 @@
-<p align="center"><img src="icons/256x256/harbour-drivefishm.png" width="112" alt="DriveFish M icon"></p>
-
 # DriveFish M
 
-An unofficial Sailfish OS client for MEGA cloud storage. It runs on ARM64 and uses Sailfish Silica for navigation, file actions and settings.
+<img src="icons/256x256/harbour-drivefishm.png" width="96" alt="DriveFish M icon">
+
+An unofficial Sailfish OS client for MEGA cloud storage. Browse your drive, manage transfers and keep encrypted copies of files on your phone or memory card. [Screenshots](docs/USER-GUIDE.md#screenshots)
 
 ## Features
 
-- Browse and search your drive, recent files, favourites, photos, shared folders and the Rubbish Bin.
-- Upload, download and organise files. Open MEGA links or share files to the app from Sailfish.
-- View supported documents, photos and media inside the app.
-- Keep encrypted offline copies on the phone or a microSD card. Set up two-way folder sync or camera backup.
-- Sign in with MEGA two-factor authentication, switch between saved accounts and manage links and File Requests.
+- Browse and search your drive, favourites, recent files, photos and shared folders. Restore items from the Rubbish Bin.
+- Upload, download and organise files. Open MEGA links and receive files through Sailfish sharing.
+- Preview supported images, documents and media.
+- Keep encrypted offline copies and set up two-way folder sync or camera backup.
+- Switch between saved MEGA accounts, use two-factor authentication and manage public links and File Requests.
 
-## Install
+## Installation
 
-`harbour-drivefishm` targets Sailfish OS 5.2 on ARM64. Install with Harpoon or download the RPM and verify its checksum before installing manually. [Installation and updates](docs/INSTALLATION.md) · [GitHub Releases](https://github.com/newuser124531/drivefishm/releases)
+**Harpoon.** Install the matching Sailfish RPM from [Harpoon Releases](https://github.com/JuhaniLehtimaeki/Harpoon/releases). In Harpoon, choose **Add app**, paste `https://github.com/newuser124531/drivefishm`, then choose **Install**. Enable prereleases for the entry to receive test builds. [Private repository access](docs/INSTALLATION.md#harpoon)
+
+**GitHub.** Download the `harbour-drivefishm-…aarch64.rpm` and its matching `.sha256` file from [DriveFish M Releases](https://github.com/newuser124531/drivefishm/releases). Verify the checksum, then open the RPM in Sailfish to install it. [Manual installation and upgrades](docs/INSTALLATION.md#from-github)
+
+## Getting Started
+
+Sign in to MEGA, open **Drive** to browse your files, then use **Offline** to manage local copies and sync. [User guide and screenshots](docs/USER-GUIDE.md)
+
+## Development and maintenance
+
+I want to be transparent about my work on this app.
+
+- I developed my contributions with AI assistance.
+- My profession is outside software development.
+- I will maintain and update DriveFish M.
+
+That disclosure applies to my contributions.
+
+DriveFish M is provided as is, without warranty, to the extent permitted by applicable law. The licence sets out the warranty and liability terms. [GNU GPL, sections 15–17](LICENSE)
+
+MEGA can change its services, so compatibility takes ongoing maintenance. Please report reproducible problems through [GitHub Issues](https://github.com/newuser124531/drivefishm/issues). [Maintenance and reporting](docs/MAINTENANCE.md)
+
+## Credits and licence
+
+DriveFish M is an independent, unofficial and unendorsed project. It builds on the MEGA C++ SDK, Sailfish Silica, Qt, libsodium and LibRaw. The launcher adapts Jolla’s Sailfish icon template, and interface icons use Lucide. [Third-party notices](THIRD_PARTY_NOTICES.md)
+
+MEGA provides the cloud service. Use is subject to MEGA’s Terms of Service, applicable licences and law. Trademarks and media rights belong to their respective owners. [MEGA Terms of Service](https://mega.io/terms) · [MEGA SDK licence](third_party/MEGA-SDK-LICENSE)
+
+DriveFish M’s original code is licensed under GPL-3.0-only. Bundled components retain their own copyright notices and licence terms. [Application licence](LICENSE) · [Copyright](COPYRIGHT) · [Corresponding source](docs/DEPENDENCIES.md#gpl-corresponding-source)
 
 ## Documentation
 
@@ -22,14 +50,9 @@ An unofficial Sailfish OS client for MEGA cloud storage. It runs on ARM64 and us
 | --- | --- |
 | [Installation and updates](docs/INSTALLATION.md) | [Build and release](docs/BUILDING.md) |
 | [User guide](docs/USER-GUIDE.md) | [Architecture](docs/ARCHITECTURE.md) |
-| [Privacy](PRIVACY.md) | [Dependencies and source distribution](docs/DEPENDENCIES.md) |
-| [Feature tracker](docs/FEATURE-TRACKER.md) | [Publishing a release](docs/CI-RELEASES.md) |
-| [Security](SECURITY.md) | [Contributing](CONTRIBUTING.md) |
+| [Screenshots](docs/USER-GUIDE.md#screenshots) | [Maintenance](docs/MAINTENANCE.md) |
+| [Language coverage](docs/LANGUAGES.md) | [Dependencies](docs/DEPENDENCIES.md) |
+| [Compatibility](docs/COMPATIBILITY.md) | [Contributing](CONTRIBUTING.md) |
+| [Privacy](PRIVACY.md) | [Security](SECURITY.md) |
 
 [Changelog](CHANGELOG.md) · [Third-party notices](THIRD_PARTY_NOTICES.md)
-
-## Credits and licence
-
-DriveFish M is independently developed and has no affiliation with MEGA or Jolla. Use of MEGA is subject to its Terms of Service. The app is licensed under GPL-3.0-only. The bundled MEGA SDK retains its copyright and BSD-2-Clause licence. [MEGA terms](https://mega.io/terms) · [SDK licence](third_party/MEGA-SDK-LICENSE) · [Application licence](LICENSE) · [Copyright](COPYRIGHT) · [Third-party notices](THIRD_PARTY_NOTICES.md)
-
-AI tools assisted with development and documentation.

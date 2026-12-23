@@ -1,19 +1,23 @@
 # Installation and updates
 
-DriveFish M targets Sailfish OS 5.2 on ARM64, initially the Jolla Phone (2026). [Release checklist](RELEASE-CHECKLIST.md)
-
-For manual installation, download the `harbour-drivefishm-…aarch64.rpm` and its SHA-256 file. Verify the checksum before installing. Close DriveFish M, then run `devel-su rpm -Uvh <path-to-rpm>` on a phone with Developer Mode. [GitHub Releases](https://github.com/newuser124531/drivefishm/releases)
-
-On first launch, sign in to MEGA. You can set up offline folders and sync rules from **Offline**. When upgrading the private beta, install the new RPM over the previous package with `rpm -Uvh`. The package replaces the previous RPM and retains the existing storage identity. After upgrading, check saved sign-in, offline files and sync. Avoid removing app data before upgrading.
-
-DriveFish M registers as a handler for MEGA links. The native Sailfish share sheet offers **Open MEGA link in DriveFish M** and **Upload to DriveFish M** for supported shares. Review shared files and choose a destination before uploading.
+DriveFish M targets Sailfish OS 5.2 on ARM64. The package name is `harbour-drivefishm`. [Compatibility](COMPATIBILITY.md)
 
 ## Harpoon
 
-Add `newuser124531/drivefishm` as a release source. Existing beta installations may need to edit the source URL because the repository name and RPM name changed. To access private releases, add a fine-grained GitHub token under **Settings → Access tokens**. Give the token **Contents → Read-only** permission for this repository. Refresh the app entry to find a published update. [DriveFish M repository](https://github.com/newuser124531/drivefishm) · [Harpoon documentation](https://github.com/JuhaniLehtimaeki/Harpoon)
+1. Download Harpoon from its [GitHub Releases](https://github.com/JuhaniLehtimaeki/Harpoon/releases). On an ARM64 phone running Sailfish OS 5.2, choose the `sfos5.1.aarch64.rpm` build. Open the download to install it. Sailfish may ask you to allow installation under **Settings → Untrusted software**. [Harpoon installation guide](https://github.com/JuhaniLehtimaeki/Harpoon#installing)
+2. Open Harpoon and pull down to choose **Add app**. Enter `https://github.com/newuser124531/drivefishm`.
+3. Open the entry and choose **Install** or **Update**. Enable prereleases in the entry’s settings to see test builds.
 
-## Report a problem
+For private releases, add a fine-grained GitHub token under Harpoon’s **Settings → Access tokens**. Restrict it to this repository with **Contents → Read-only** access. If you tracked the previous beta repository, update its address to `newuser124531/drivefishm`. [Fine-grained tokens](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens#creating-a-fine-grained-personal-access-token)
 
-If DriveFish M fails to start, close and reopen it from the launcher. If it still fails, reinstall the current RPM over the existing installation.
+## From GitHub
 
-Open **Settings → About → Copy diagnostic report**. If saved sign-in is blocked, pull down **Settings** from the sign-in screen to reach About. Copy the report immediately after the failure and before restarting. Share the build version and the shortest steps that reproduce the issue. [Reporting guidance](../SECURITY.md)
+1. Download the `harbour-drivefishm-…aarch64.rpm` and the companion file ending in `.rpm.sha256`. [DriveFish M Releases](https://github.com/newuser124531/drivefishm/releases)
+2. Verify the RPM checksum using the companion file. On a Mac, open Terminal in the download folder and run `shasum -a 256 -c 'downloaded-file.rpm.sha256'`, substituting the actual checksum filename.
+3. Open the verified RPM from Sailfish downloads to install it. With Developer Mode, you can also run `devel-su rpm -Uvh <path-to-rpm>` on the phone.
+
+Close DriveFish M before upgrading. When moving from the previous beta package, install the new RPM over the existing one so it can retain the settings and offline storage identity. Check saved sign-in, offline files and sync after upgrading. [Release checklist](RELEASE-CHECKLIST.md)
+
+## After installation
+
+Open DriveFish M and sign in to MEGA. Use **Settings → About** to check the installed version. If you hit a problem, use **Copy diagnostic report** before restarting. [User guide](USER-GUIDE.md) · [Reporting problems](MAINTENANCE.md#reporting-problems)

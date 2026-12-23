@@ -1,8 +1,8 @@
 # DriveFish M feature tracker
 
-Release version `0.39.6`
+Release version `0.39.7`
 
-Reviewed on **23 December 2026** against the **DriveFish M 0.39.6** source. Feature numbers follow the original 0.13.0 list. Streaming (#40) is optional. Chat and calls (#89) remain excluded. [Changelog](../CHANGELOG.md) · [Jolla release checks](RELEASE-CHECKLIST.md)
+Reviewed on **23 December 2026** against the **DriveFish M 0.39.7** source. Feature numbers follow the original 0.13.0 list. Streaming (#40) is optional. Chat and calls (#89) remain excluded. [Changelog](../CHANGELOG.md) · [Jolla release checks](RELEASE-CHECKLIST.md)
 
 DriveFish M’s platform integration covers native Sailfish link handling and sharing. Confirm both paths with the app closed and running on the Jolla before the public release.
 
@@ -156,7 +156,7 @@ Source evidence [Image preview](../src/sharing.inc) · [Bundled image decoder](.
 
 ## Excluded features and release gate
 
-| # | Target | Scope | 0.39.6 status |
+| # | Target | Scope | 0.39.7 status |
 | ---: | --- | --- | --- |
 | 89 | Chat, voice calls and video calls | Excluded | **Removed in 0.21.0 and still excluded.** The app, worker and packaging omit chat, calling and meeting-link handling. |
 | 90 | Qualify for everyday use on a primary account | Release gate | **Pending.** Confirm native installation and live account isolation, recovery, offline edits, interruption handling, permissions and unattended sync on the Jolla. |
@@ -179,7 +179,7 @@ All 84 necessary targets now have an implementation path in source. Three remain
 
 ### Saved sign-in
 
-**Device follow-up open.** On 0.35.0, DriveFish M waited for a Sailfish device prompt that did not appear. **Update saved sign-in** and **Remove saved sign-in** failed or were blocked. MEGA password sign-in worked. ProMailFish on the same phone reported Sailfish Secrets `InteractionViewError` (94). The shared authentication path is under investigation. Use the About report and Sailfish system journal to identify the failing step. [Diagnostic instructions](INSTALLATION.md#report-a-problem)
+**Device follow-up open.** On 0.35.0, DriveFish M waited for a Sailfish device prompt that did not appear. **Update saved sign-in** and **Remove saved sign-in** failed or were blocked. MEGA password sign-in worked. ProMailFish on the same phone reported Sailfish Secrets `InteractionViewError` (94). The shared authentication path is under investigation. Use the About report and Sailfish system journal to identify the failing step. [Diagnostic instructions](MAINTENANCE.md#reporting-problems)
 
 The selected account's journal reported `removing`, pending on the same boot. The journal blocks another request while an earlier mutation may still be outstanding. **LIVE REMOTE LOGOUT PASS** acknowledged the remote MEGA logout. The result of deleting the local collection remains unknown.
 
@@ -224,6 +224,7 @@ The selected account's journal reported `removing`, pending on the same boot. Th
 | 22 December 2026 | 0.39.4 | Updated to MEGA SDK 10.23.0, kept RAW preview, switched HEIC to device-provided support and added package notice and public-release checks. |
 | 22 December 2026 | 0.39.5 | Patched LibRaw, recognised HEIC aliases and H.265 files, and added Sailfish signing and package evidence. |
 | 23 December 2026 | 0.39.6 | Renamed the app and RPM, updated the icon and About, tightened build and prerelease staging, and reduced download queue lookups. |
+| 23 December 2026 | 0.39.7 | Standardised the README and linked installation, screenshots, maintenance, language coverage and compatibility documentation. |
 
 For each new release, update the release version, source revision, affected feature rows, totals and update history. Record a device pass only for the build and workflow that actually passed. Keep the original feature numbers and keep #90 open until the release qualification checks pass on the Jolla.
 
