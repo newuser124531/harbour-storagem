@@ -301,13 +301,16 @@ void LiveAccount::finishProfileCleanup()
         append(tr("Profile cleanup was interrupted. Nothing was removed."));
         return;
     }
-    offline_.lock();
-    if (deleteCopies && !OfflineVault::purgeProfileCopies(profile)) {
-        append(tr("Could not remove all offline copies. Check that the original storage is available and retry."));
+    status_.clear();
+    if (deleteCopies && !OfflineVault::purgeProfileCopies(profile, true)) {
+        append(tr("The offline storage location is unavailable. Reconnect it and try again."));
         return;
     }
+    offline_.lock();
     storageStatus_.clear();
-    remembered_.erase(true);
+    std::function<bool()> removeCopies;
+    if (deleteCopies) removeCopies = [profile] { return OfflineVault::purgeProfileCopies(profile); };
+    remembered_.erase(true, removeCopies);
 }
 
 void LiveAccount::resumeRemembered(const QByteArray& token)

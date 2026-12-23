@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.39.11
+
+- Keep the reconnect pulley below the display cutout and show a thin idle indicator.
+- Report Secrets permission denials, offer a fresh sign-in and preserve offline copies until Secrets confirms credential removal.
+
 ## 0.39.10
 
 - Accept Sailfish device-code responses through callback slots that Qt D-Bus can dispatch. Include failure details in About diagnostics.

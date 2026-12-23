@@ -323,7 +323,19 @@ void RememberedSession::run(Request* r,bool mutating,Done done,bool deleting,boo
         reading_=false;
         const auto result=r->result();
         const bool ok=result.code()==Result::Succeeded||(deleting&&result.errorCode()==Result::InvalidCollectionError);
-        if(timedOut_||(mutating&&!ok)){
+        if (!timedOut_ && deleting && result.errorCode() == Result::PermissionsError) {
+            // An explicit denial has a known outcome. Keep the profile and let
+            // the user choose a fresh sign-in without waiting for another boot.
+            const bool ownerMismatch = result.errorMessage().contains(
+                QLatin1String("owned by a different application"), Qt::CaseInsensitive);
+            emit diagnostic(ownerMismatch ? QStringLiteral("DRIVEFISH_SECRETS_DELETE_OWNER_MISMATCH")
+                                          : QStringLiteral("DRIVEFISH_SECRETS_DELETE_PERMISSION_DENIED"));
+            if (persist(phase_, false)) {
+                tell(ownerMismatch
+                    ? tr("Sailfish Secrets says this saved profile belongs to a different app identity. You can start a fresh sign-in.")
+                    : tr("Sailfish Secrets denied permission to remove this profile. You can start a fresh sign-in."));
+            }
+        } else if(timedOut_||(mutating&&!ok)){
             emit diagnostic(QStringLiteral("DRIVEFISH_SECRETS_MUTATION_FAILED %1 %2")
                                 .arg(phase_).arg(int(result.errorCode())));
             available_=false;clearToken();tell(tr("Secure storage outcome uncertain (service code %1). Restart the phone before recovery. Revoke uncertain remote sessions in the official client.").arg(int(result.errorCode())));
@@ -455,20 +467,29 @@ void RememberedSession::markRevoked()
     if (persist(QStringLiteral("revoked"),false)) tell(tr("The saved account needs recovery."));
 }
 
-void RememberedSession::erase(bool retryRemoval){
+void RememberedSession::erase(bool retryRemoval,std::function<bool()> removeCopies){
     // After device-code approval, retrying an earlier deletion for this same
     // slot is safe. InvalidCollectionError counts as deletion already done.
     if(!canErase(retryRemoval)||!foreground())return;
     if(!persist(QStringLiteral("removing"),false))return;
-    deleteCollection();
+    deleteCollection(removeCopies);
 }
-void RememberedSession::deleteCollection(){
-    auto* r=new DeleteCollectionRequest(this);r->setStoragePluginName(plugin);r->setCollectionName(collection());r->setUserInteractionMode(SecretManager::SystemInteraction);
-    run(r,true,[this](bool,bool){
+void RememberedSession::deleteCollection(const std::function<bool()>& removeCopies){
+    auto* r = new DeleteCollectionRequest(this);
+    r->setStoragePluginName(plugin);
+    r->setCollectionName(collection());
+    r->setUserInteractionMode(SecretManager::SystemInteraction);
+    run(r, true, [this, removeCopies](bool, bool current) {
+        if (removeCopies && (!current || !foreground() || !removeCopies())) {
+            // Keep the journal entry so the user can finish removing offline
+            // copies after reconnecting storage or unlocking the phone.
+            tell(tr("The saved credential was removed. Run cleanup again to finish removing the offline copies."));
+            return;
+        }
         accounts_.remove(id_);
         id_.clear();
-        if(persist(QString(),false))tell(tr("Saved sign-in removed from this device."));
-    },true);
+        if (persist(QString(), false)) tell(tr("Saved sign-in removed from this device."));
+    }, true);
 }
 void RememberedSession::defer(Deferred action){deferred_=action;age_.start();continuation_.start();emit changed();}
 void RememberedSession::advance(){

@@ -123,6 +123,7 @@ class LiveAccount : public QObject {
     Q_PROPERTY(bool canUnlockOfflineStorage READ canUnlockOfflineStorage NOTIFY changed)
     Q_PROPERTY(bool canForgetSaved READ canForgetSaved NOTIFY changed)
     Q_PROPERTY(bool canCleanUpSavedProfile READ canCleanUpSavedProfile NOTIFY changed)
+    Q_PROPERTY(bool canStartFreshSignIn READ canStartFreshSignIn NOTIFY changed)
     Q_PROPERTY(bool secureStorageAvailable READ secureStorageAvailable NOTIFY changed)
     Q_PROPERTY(QString queuedUploadFolder READ queuedUploadFolder NOTIFY changed)
     Q_PROPERTY(QString queuedUploadFolderId READ queuedUploadFolderId NOTIFY changed)
@@ -233,6 +234,9 @@ public:
     bool canCleanUpSavedProfile() const {
         return !profileCleanup_ && foreground() && !screenOff_ && !touchLocked_ && idle() &&
             !busy() && remembered_.canErase(true);
+    }
+    bool canStartFreshSignIn() const {
+        return idle() && !storageBusy() && remembered_.removalPending() && remembered_.canSelect(QString());
     }
     bool canRemember()const {
         return active() && !busy() && (remembered_.canSave() ||

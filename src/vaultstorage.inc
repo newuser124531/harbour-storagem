@@ -223,7 +223,7 @@ bool copyVault(const VaultPath& source, const VaultPath& destination, quint64 de
 
 using namespace vault_storage;
 
-bool OfflineVault::purgeProfileCopies(const QString& slot)
+bool OfflineVault::purgeProfileCopies(const QString& slot, bool checkOnly)
 {
     static const QRegularExpression profileId(QStringLiteral("^[a-f0-9]{8}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{12}$"));
     const auto base = vaultBase();
@@ -239,6 +239,7 @@ bool OfflineVault::purgeProfileCopies(const QString& slot)
     };
     const bool hasLeftover = leftover.token != noLocation;
     if (!reachable(active) || (hasLeftover && !reachable(leftover))) return false;
+    if (checkOnly) return true;
     if (!tidyVault(base, slot, active, false) || (hasLeftover && !tidyVault(base, slot, leftover, false))) return false;
 
     const auto descriptor = QFile::encodeName(locationFile(base, slot));

@@ -50,7 +50,8 @@ public:
     bool ownsCollection(const QString& slot) const { return hasRecord() && id_ == slot; }
     void restore(bool interactive, bool offlineOnly=false);
     void markRevoked();
-    void erase(bool retryRemoval=false);
+    bool removalPending() const { return phase_ == QStringLiteral("removing"); }
+    void erase(bool retryRemoval=false, std::function<bool()> removeCopies={});
     void invalidate();
     void foregroundChanged();
 signals:
@@ -76,7 +77,7 @@ private:
     void abandonRead();
     void writeSecret();
     void readSecret(bool interactive, bool offlineOnly);
-    void deleteCollection();
+    void deleteCollection(const std::function<bool()>& removeCopies);
     void defer(Deferred action);
     void advance();
     void clearToken();

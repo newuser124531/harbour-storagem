@@ -125,11 +125,34 @@ int main(){
         cleanup = account.split('void LiveAccount::finishProfileCleanup()', 1)[1]
         cleanup = cleanup.split('void LiveAccount::resumeRemembered', 1)[0]
         self.assertLess(cleanup.index('!cleanupVerified_'), cleanup.index('purgeProfileCopies(profile)'))
-        self.assertLess(cleanup.index('profile != remembered_.profile()'), cleanup.index('remembered_.erase(true)'))
-        self.assertIn('deleteCopies && !OfflineVault::purgeProfileCopies(profile)', cleanup)
+        self.assertLess(cleanup.index('profile != remembered_.profile()'), cleanup.index('remembered_.erase(true, removeCopies)'))
+        self.assertIn('deleteCopies && !OfflineVault::purgeProfileCopies(profile, true)', cleanup)
+        self.assertIn('if (deleteCopies) removeCopies = [profile]', cleanup)
+        self.assertIn('if (checkOnly) return true;', vault)
         self.assertIn('!tidyVault(base, slot, active, false)', vault)
         self.assertEqual(permissions.count('dbus-system.call'), 2)
         self.assertNotIn('dbus-system.talk', permissions)
+
+    def test_denied_collection_removal_preserves_profile_and_vault(self):
+        secrets = (ROOT/'src/rememberedsession.cpp').read_text()
+        branch = secrets.split('if (!timedOut_ && deleting && result.errorCode() == Result::PermissionsError)', 1)[1]
+        branch = branch.split('else if(timedOut_', 1)[0]
+        self.assertIn('persist(phase_, false)', branch)
+        self.assertNotIn('accounts_.remove', branch)
+        self.assertNotIn('done(true', branch)
+        deletion = secrets.split('void RememberedSession::deleteCollection', 1)[1]
+        deletion = deletion.split('void RememberedSession::defer', 1)[0]
+        self.assertLess(deletion.index('run(r, true,'), deletion.index('!removeCopies()'))
+        self.assertLess(deletion.index('!removeCopies()'), deletion.index('accounts_.remove(id_)'))
+
+    def test_sign_in_pulley_stays_inside_the_safe_area(self):
+        page = (ROOT/'qml/pages/LiveAccountPage.qml').read_text()
+        self.assertIn('topMargin: app.topSafeInset', page)
+        self.assertIn('clip: true', page)
+        self.assertIn('highlightColor: active ? app.accent : "transparent"', page)
+        self.assertIn('WorkspaceHeading {\n                pulley: true', page)
+        self.assertIn('visible: liveAccount.canStartFreshSignIn', page)
+        self.assertIn('onClicked: liveAccount.selectAccount("")', page)
 
     def test_about_support_report_can_be_copied_without_signing_in(self):
         login=(ROOT/'qml/pages/LiveAccountPage.qml').read_text()

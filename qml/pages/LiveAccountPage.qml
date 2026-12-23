@@ -39,9 +39,12 @@ Page {
         id: signIn
         anchors { fill: parent; topMargin: app.topSafeInset; bottomMargin: app.bottomSafeInset }
         visible: !liveAccount.sessionActive
+        clip: true
         contentHeight: form.height + Theme.paddingLarge
         VerticalScrollDecorator {}
         PullDownMenu {
+            highlightColor: active ? app.accent : "transparent"
+            backgroundColor: app.dockColor
             MenuItem {
                 visible: page.showPasswordForm && !liveAccount.busy
                 text: qsTr("Create MEGA account")
@@ -62,7 +65,8 @@ Page {
             width: Math.min(signIn.width, 6 * Theme.itemSizeLarge)
             anchors.horizontalCenter: parent.horizontalCenter
             spacing: Theme.paddingMedium
-            PageHeader {
+            WorkspaceHeading {
+                pulley: true
                 title: liveAccount.mfa ? qsTr("Two-step verification") :
                        liveAccount.hasSavedSession && !page.passwordSignIn ? qsTr("Reconnect") : qsTr("Sign in to MEGA")
                 description: qsTr("DriveFish M")
@@ -164,6 +168,12 @@ Page {
                         }
                     }
                 }
+            }
+            HubRow {
+                kind: "user"
+                visible: liveAccount.canStartFreshSignIn
+                title: qsTr("Start a fresh sign-in")
+                onClicked: liveAccount.selectAccount("")
             }
             HubRow {
                 kind: "download"
