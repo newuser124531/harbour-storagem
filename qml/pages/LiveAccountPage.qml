@@ -6,6 +6,14 @@ Page {
     id: page
     readonly property string workspaceFolderName: qsTr("Cloud drive")
     property bool passwordSignIn: false
+
+    function submitPassword() {
+        if (status !== PageStatus.Active || !showPasswordForm || !email.text || !password.text)
+            return
+        var remember = rememberOption.enabled && rememberOption.checked
+        rememberOption.checked = false
+        liveAccount.login(email.text, password.text, passwordSignIn, remember)
+    }
     readonly property bool showPasswordForm: (!liveAccount.hasSavedSession || passwordSignIn) &&
                                               !liveAccount.storageBusy && (liveAccount.idle || liveAccount.ready)
     objectName: "liveAccountPage"
@@ -43,12 +51,6 @@ Page {
                 visible: (page.showPasswordForm || liveAccount.idle) && !liveAccount.busy
                 text: qsTr("Recover MEGA account")
                 onClicked: pageStack.push(Qt.resolvedUrl("AccountAccessPage.qml"), {recovery: true})
-            }
-            MenuItem {
-                visible: liveAccount.idle && liveAccount.hasSavedSession
-                enabled: liveAccount.canForgetSaved
-                text: qsTr("Remove saved sign-in")
-                onClicked: pageStack.push(Qt.resolvedUrl("SessionDialog.qml"), {operation: "forget"})
             }
             MenuItem {
                 text: qsTranslate("SettingsPage", "Settings")
@@ -99,6 +101,7 @@ Page {
                     if (!page.passwordSignIn) {
                         email.text = ""
                         password.text = ""
+                        rememberOption.checked = false
                     }
                 }
             }
@@ -115,13 +118,25 @@ Page {
                 label: qsTr("Password"); placeholderText: label; echoMode: TextInput.Password
                 inputMethodHints: Qt.ImhHiddenText | Qt.ImhSensitiveData | Qt.ImhNoPredictiveText | Qt.ImhNoAutoUppercase
                 EnterKey.enabled: email.text.length>0 && text.length>0
-                EnterKey.onClicked: liveAccount.login(email.text,password.text,page.passwordSignIn)
+                EnterKey.onClicked: page.submitPassword()
+            }
+            TextSwitch {
+                id: rememberOption
+                width: parent.width
+                visible: page.showPasswordForm
+                enabled: liveAccount.canRememberOnSignIn
+                text: qsTr("Remember sign-in")
+                description: liveAccount.sharedFileCount > 0
+                    ? qsTr("Finish the shared upload before saving your sign-in.")
+                    : liveAccount.hasSavedSession && !enabled
+                    ? qsTr("Unlock offline storage first to update your saved sign-in.")
+                    : qsTr("Use Sailfish secure storage for future sign-ins.")
             }
             Button {
                 anchors.horizontalCenter: parent.horizontalCenter
                 width: parent.width-2*Theme.horizontalPageMargin
                 visible: page.showPasswordForm; enabled: page.status === PageStatus.Active && email.text.length>0 && password.text.length>0
-                text: qsTr("Sign in"); onClicked: liveAccount.login(email.text,password.text,page.passwordSignIn)
+                text: qsTr("Sign in"); onClicked: page.submitPassword()
             }
             TextField {
                 id: mfaCode; width: parent.width; visible: liveAccount.mfa
@@ -134,6 +149,13 @@ Page {
             BusyIndicator { anchors.horizontalCenter: parent.horizontalCenter; running: liveAccount.busy || liveAccount.storageBusy; visible: running; size: BusyIndicatorSize.Medium }
             Label { x: Theme.horizontalPageMargin; width: parent.width-2*x; visible: text!=="" && text!==liveAccount.storageMessage; text: liveAccount.status; textFormat: Text.PlainText; color: app.muted; font.pixelSize: Theme.fontSizeSmall; wrapMode: Text.WordWrap }
             Button { anchors.horizontalCenter: parent.horizontalCenter; visible: !liveAccount.idle && !liveAccount.unlockingSavedSignIn; text: qsTr("Cancel sign-in"); onClicked: liveAccount.cancel() }
+            HubRow {
+                kind: "trash"
+                visible: liveAccount.idle && liveAccount.hasSavedSession
+                enabled: liveAccount.canForgetSaved
+                title: qsTr("Remove saved sign-in")
+                onClicked: pageStack.push(Qt.resolvedUrl("SessionDialog.qml"), {operation: "forget"})
+            }
             HubRow {
                 kind: "download"
                 visible: liveAccount.hasSavedSession || liveAccount.offlineReady

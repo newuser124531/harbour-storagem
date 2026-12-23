@@ -265,6 +265,7 @@ void LiveAccount::resumeRemembered(const QByteArray& token)
         return;
     }
 
+    rememberAfterLogin_ = false;
     restoringSaved_ = true;
     storageStatus_ = tr("Connecting to MEGA with the saved sign-in…");
     QByteArray hex=token.toHex();
@@ -343,11 +344,22 @@ bool LiveAccount::handleAccountReply(bool exited){
             offline_.lock();
             storageStatus_=tr("Could not bind offline storage to this account.");
         }
+        const bool initial=accountInitial_;accountInitial_=false;expected_=None;deadline_.stop();wipe(output_);
+        if (initial && rememberAfterLogin_) {
+            rememberAfterLogin_ = false;
+            // Check the authenticated identity before touching an existing offline key.
+            if (!accountIdentity_.isEmpty() && canRememberOnSignIn() && canRemember()) {
+                remember();
+                return true;
+            }
+            storageStatus_ = sharedPaths_.isEmpty()
+                ? tr("Signed in. The saved sign-in could not be updated.")
+                : tr("Signed in. Finish the shared upload before saving this sign-in in Settings.");
+        }
         if (!backgroundSyncMode()&&!accountIdentity_.isEmpty()) restoreUploadBatch();
         if (!backgroundSyncMode()&&prefs_.automaticSync()&&!accountIdentity_.isEmpty())remoteSyncTimer_.start();
         if (offline_.ready() && !accountIdentity_.isEmpty() && !offline_.accepts(accountIdentity_))
             storageStatus_ = tr("Encrypted offline files belong to a different MEGA account.");
-        const bool initial=accountInitial_;accountInitial_=false;expected_=None;deadline_.stop();wipe(output_);
         if(backgroundSyncMode()){
             unattendedReady_=!accountIdentity_.isEmpty()&&offline_.account()==accountIdentity_;
             if(unattendedReady_)advanceUnattended();

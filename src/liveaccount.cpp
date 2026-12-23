@@ -298,7 +298,7 @@ void LiveAccount::send(QByteArray& data,Expected expected,int timeout){
     if(transferring())progressTimer_.start();
     const bool ok=process_->write(data)==data.size();wipe(data);if(!ok){stop(tr("Pipe write failed."));return;}emit changed();
 }
-void LiveAccount::login(const QString& email,const QString& password,bool usePassword){
+void LiveAccount::login(const QString& email,const QString& password,bool usePassword,bool rememberSignIn){
     if(remembered_.busy()||(remembered_.hasRecord()&&!usePassword)){
         append(tr("Use Unlock saved sign-in or choose Sign in with password."));
         return;
@@ -309,8 +309,10 @@ void LiveAccount::login(const QString& email,const QString& password,bool usePas
     if(!valid(a,1024)||!valid(b,4096)){wipe(a);wipe(b);emit clearInput();append(tr("Invalid or oversized login input."));return;}
     QByteArray ah=a.toHex(),bh=b.toHex();wipe(a);wipe(b);
     QByteArray frame;frame.reserve(8+ah.size()+bh.size());frame.append("LOGIN ").append(ah).append(' ').append(bh).append('\n');wipe(ah);wipe(bh);
+    rememberAfterLogin_ = rememberSignIn && canRememberOnSignIn();
     if(idle()){
-        pendingLogin_.swap(frame);wipe(frame);emit clearInput();arm();if(!process_)wipe(pendingLogin_);
+        pendingLogin_.swap(frame);wipe(frame);emit clearInput();arm();
+        if(!process_){wipe(pendingLogin_);rememberAfterLogin_=false;}
     }else{submitted_=true;emit clearInput();send(frame,LoginReply,85000);}
 }
 void LiveAccount::confirmMfa(const QString& code){
@@ -767,6 +769,7 @@ void LiveAccount::cancel()
     if(process_)stop(tr("Session ended."));
 }
 void LiveAccount::stop(const QString& reason,bool revoked,bool retained){
+    rememberAfterLogin_ = false;
     if(!revoked)keepUploadProgress();
     uploadProgressId_.clear();
     const bool mutationUncertain=mutating();

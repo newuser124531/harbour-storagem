@@ -2,7 +2,7 @@
 
 ## Getting started
 
-1. Open DriveFish M and sign in to your MEGA account. Complete two-factor authentication if your account requires it.
+1. Open DriveFish M and sign in to your MEGA account. Tick **Remember sign-in** if you want to save this session. Complete two-factor authentication if required, then respond to any Sailfish secure storage prompt.
 2. Tap **Drive** and open a folder. Tap a file to preview it, or open its action menu to download it, move it or make it available offline.
 3. Open **Offline** to view saved files and transfers. You can also configure folder sync and camera backup there.
 
@@ -20,6 +20,6 @@ Screenshots are pending.
 - **Settings → Storage** sets the default download destination and the parent folder for new sync pairs. Choose an exact local folder when setting up a pair. The picker shows shared folders permitted by Sailjail and mounted cards. Use a card filesystem that supports Unix file ownership and permissions, such as ext4, for sync and resumable downloads.
 - **Offline storage** can move the encrypted vault into a folder on the phone or memory card, while keeping 20 GB free. The move copies the local ciphertext without contacting MEGA.
 - **Sync** can change both the phone and the cloud. Review the linked folders, direction and conflict settings before enabling it. Keep an independent backup of important files.
-- **Remember sign-in** stores the session and offline key through Sailfish Secrets. Signing out of MEGA keeps the offline key. **Remove saved sign-in** removes that profile’s saved credential and offline key.
+- **Remember sign-in** stores the session and offline key through Sailfish Secrets. Signing out of MEGA keeps the offline key. **Remove saved sign-in** is available on the reconnect screen and in Settings. It removes that profile’s saved credential and offline key, which can leave existing encrypted offline copies inaccessible.
 - **Public links** let others access the linked files. Sharing or exporting local copies can make them available to other apps via Sailfish permissions.
 - **Settings → About** shows the installed build and can copy a report for troubleshooting. The [feature tracker](FEATURE-TRACKER.md) records compatibility and known limits.

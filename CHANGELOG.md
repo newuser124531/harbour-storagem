@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.39.8
+
+- Choose Remember sign-in on the password form, and remove a saved sign-in from the reconnect screen after confirmation.
+
 ## 0.39.7
 
 - Standardise the README, installation and upgrade instructions, and maintainer disclosure.

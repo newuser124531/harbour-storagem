@@ -86,6 +86,23 @@ int main(){
         self.assertIn('remembered_.markRevoked()',logout)
         self.assertNotIn('remembered_.erase',logout)
 
+    def test_password_sign_in_can_opt_in_to_safe_session_storage(self):
+        page = (ROOT/'qml/pages/LiveAccountPage.qml').read_text()
+        login = (ROOT/'src/liveaccount.cpp').read_text()
+        account = (ROOT/'src/accountgui.inc').read_text()
+        header = (ROOT/'src/liveaccount.h').read_text()
+
+        self.assertEqual(page.count('page.submitPassword()'), 2)
+        self.assertIn('rememberOption.enabled && rememberOption.checked', page)
+        self.assertIn('rememberAfterLogin_ = rememberSignIn && canRememberOnSignIn()', login)
+        self.assertIn('rememberAfterLogin_ = false;', login.split('void LiveAccount::stop(', 1)[1])
+        self.assertIn('!accountIdentity_.isEmpty() && canRememberOnSignIn() && canRemember()', account)
+        self.assertIn('remembered_.refresh(token,offline_.key_)', account)
+        self.assertIn('!sessionActive() || offline_.accepts(accountIdentity_)', header)
+        self.assertIn('sharedPaths_.isEmpty() && !storageBusy()', header)
+        self.assertIn('enabled: liveAccount.canForgetSaved', page)
+        self.assertIn('{operation: "forget"}', page)
+
     def test_about_support_report_can_be_copied_without_signing_in(self):
         login=(ROOT/'qml/pages/LiveAccountPage.qml').read_text()
         settings=(ROOT/'qml/pages/SettingsPage.qml').read_text()

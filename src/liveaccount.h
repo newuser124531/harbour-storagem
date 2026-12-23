@@ -129,6 +129,7 @@ class LiveAccount : public QObject {
     Q_PROPERTY(QString sharedUploadMessage READ sharedUploadMessage NOTIFY changed)
     Q_PROPERTY(bool sharedUploading READ sharedUploading NOTIFY changed)
     Q_PROPERTY(bool canRemember READ canRemember NOTIFY changed)
+    Q_PROPERTY(bool canRememberOnSignIn READ canRememberOnSignIn NOTIFY changed)
     Q_PROPERTY(bool usingSavedSignIn READ usingSavedSignIn NOTIFY changed)
     Q_PROPERTY(bool restoringSavedSignIn READ restoringSavedSignIn NOTIFY changed)
     Q_PROPERTY(bool storageBusy READ storageBusy NOTIFY changed)
@@ -229,6 +230,10 @@ public:
         return active() && !busy() && (remembered_.canSave() ||
             (!usingSavedSession_ && remembered_.canRefresh() && offlineReady() &&
              remembered_.ownsCollection(offline_.slot_)));
+    }
+    bool canRememberOnSignIn() const {
+        return sharedPaths_.isEmpty() && !storageBusy() && (remembered_.canSave() ||
+            (remembered_.canRefresh() && offlineReady() && remembered_.ownsCollection(offline_.slot_)));
     }
     bool usingSavedSignIn() const { return usingSavedSession_; }
     bool secureStorageAvailable()const{return remembered_.available();}
@@ -359,7 +364,7 @@ public:
     Q_INVOKABLE void forgetSaved();
     Q_INVOKABLE void refreshAccount();
     Q_INVOKABLE void arm();
-    Q_INVOKABLE void login(const QString& email,const QString& password,bool usePassword);
+    Q_INVOKABLE void login(const QString& email,const QString& password,bool usePassword,bool rememberSignIn);
     Q_INVOKABLE void confirmMfa(const QString& code);
     Q_INVOKABLE void accountAccess(const QString& action,const QString& first,const QString& second,
                                     const QString& third,const QString& fourth);
@@ -753,6 +758,7 @@ private:
     bool screenOff_=false,touchLocked_=false,chargerOn_=false;
     unsigned displayRevision_=0,lockRevision_=0,chargerRevision_=0;
     QByteArray pendingLogin_;
+    bool rememberAfterLogin_ = false;
     QString accessAction_;
     QVariantList megaPlans_;
     bool openAfterDownload_=false;

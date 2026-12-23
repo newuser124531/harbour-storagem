@@ -1,12 +1,12 @@
 # Release checklist
 
-Use this checklist for the **0.39.7** ARM64 release. Record the exact RPM filename and SHA-256, Sailfish OS version and device results in the feature tracker.
+Use this checklist for the **0.39.8** ARM64 release. Record the exact RPM filename and SHA-256, Sailfish OS version and device results in the feature tracker.
 
 | Check | Acceptance |
 | --- | --- |
 | Package and native build | Build with the pinned ARM64 image. Inspect the package name, checksum, architecture, independent package metadata and installed files. |
 | Fresh installation and upgrade | Check a fresh install and an in-place upgrade from the previous private-beta RPM. On the upgraded profile, open a saved sign-in and an offline file, and check queued transfers and sync settings. |
-| Secure storage | With test accounts, check sign-in, two-factor authentication, account switching and lock and wake. Compare the files visible in each profile. Sign out and confirm offline access. If the device prompt goes missing, save the About diagnostic report before restarting. |
+| Secure storage | With test accounts, check sign-in, two-factor authentication, account switching and lock and wake. Check the sign-in checkbox with MFA and with an existing offline key. Test sign-in with the checkbox unticked, and confirm or cancel removal directly from the reconnect screen. Compare the files visible in each profile. Sign out and confirm offline access. If the device prompt goes missing, save the About diagnostic report before restarting. |
 | Native sharing and links | Open a public MEGA link through the Sailfish link chooser. Share a link from Sailfish Browser and multiple files from Gallery or File Browser. Repeat with DriveFish M running and confirm it returns to the existing window with the correct review. Open DriveFish M from the launcher again and confirm it returns to that window. |
 | Core workflows | Exercise upload, download, conflict handling, interrupted sync, media viewing and native shares on the target device. Record compatibility limits in the feature tracker. |
 | Folder picking and storage | Upload a mixed selection of at least nine files and folders. Separately interrupt a batch of at least nine files and check restoration with progress retention enabled. Download to the configured default. Configure a two-way pair on a mounted ext4 card. Relocate a vault with files, restart and verify the same files open. Test card removal and reinsertion. |

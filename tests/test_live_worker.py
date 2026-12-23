@@ -28,7 +28,9 @@ class LiveTests(unittest.TestCase):
         app=(ROOT/'qml/harbour-drivefishm.qml').read_text()
         self.assertIn('initialPage: Component { LiveAccountPage {} }',app)
         self.assertIn('page.status === PageStatus.Active',page)
-        self.assertIn('onClicked: liveAccount.login(email.text,password.text,page.passwordSignIn)',page)
+        submit=page.split('function submitPassword()',1)[1].split('readonly property bool showPasswordForm',1)[0]
+        self.assertLess(submit.index('status !== PageStatus.Active'),submit.index('liveAccount.login('))
+        self.assertIn('onClicked: page.submitPassword()',page)
         self.assertNotIn('PageStatus.Deactivating',page)
         self.assertIn('applicationStateChanged',controller)
         self.assertIn('backgroundTimer_.start',controller)

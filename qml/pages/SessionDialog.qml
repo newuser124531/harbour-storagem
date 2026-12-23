@@ -17,7 +17,7 @@ Dialog {
                     ? (liveAccount.hasSavedSession ? qsTr("Save this MEGA session with the existing offline encryption key.") :
                         qsTr("Sailfish protects your saved sign-in and offline encryption key. DriveFish M will try to resume automatically when your phone is unlocked."))
                     : operation === "logout" ? qsTr("End the current MEGA session.")
-                    : qsTr("Remove the saved credential and offline key from this phone. The remote MEGA session stays active.")
+                    : qsTr("Remove the saved credential and offline key from this phone. Existing encrypted offline copies may become inaccessible. The remote MEGA session stays active.")
                 color: app.muted
             }
         }
