@@ -12,7 +12,7 @@ X-Share-Methods=upload;importlink;
 OrganizationName=org.drivefish
 ApplicationName=DriveFishForMega
 ExecDBus=/usr/bin/harbour-drivefishm --share
-Permissions=Internet;Secrets;Downloads;Documents;Pictures;Videos;Music;RemovableMedia;Sharing;PublicDir;Audio
+Permissions=Internet;Secrets;Downloads;Documents;Pictures;Videos;Music;RemovableMedia;Sharing;PublicDir;Audio;DriveFishSecurityCode
 
 [X-Share Method upload]
 Description=Upload to DriveFish M

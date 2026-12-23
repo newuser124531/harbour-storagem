@@ -26,7 +26,10 @@ public:
     bool canRestore() const { return available_ && !busy() && phase_==QStringLiteral("saved") && hasRecord() && !pendingOnCurrentBoot(); }
     bool canUnlockVault() const;
     bool canRefresh() const { return canUnlockVault(); }
-    bool canErase() const { return !background_ && available_ && !busy() && hasRecord() && !pendingOnCurrentBoot(); }
+    bool canErase(bool retryRemoval=false) const {
+        return !background_ && available_ && ownsJournal() && !busy() && hasRecord() &&
+            (!pendingOnCurrentBoot() || (retryRemoval && phase_ == QStringLiteral("removing")));
+    }
     bool available() const { return available_; }
     QString message() const { return message_; }
     QString diagnosticState() const;
@@ -47,7 +50,7 @@ public:
     bool ownsCollection(const QString& slot) const { return hasRecord() && id_ == slot; }
     void restore(bool interactive, bool offlineOnly=false);
     void markRevoked();
-    void erase();
+    void erase(bool retryRemoval=false);
     void invalidate();
     void foregroundChanged();
 signals:

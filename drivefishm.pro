@@ -5,7 +5,9 @@ CONFIG += c++11 link_pkgconfig
 DRIVEFISH_VERSION = $$cat($$PWD/VERSION)
 isEmpty(DRIVEFISH_VERSION): error("Missing application version")
 DEFINES += DRIVEFISH_VERSION=$$DRIVEFISH_VERSION
-DISTFILES += VERSION
+DISTFILES += VERSION qml/pages/ProfileCleanupDialog.qml rpm/DriveFishSecurityCode.permission
+SOURCES += src/devicecoderequest.cpp
+HEADERS += src/devicecoderequest.h
 PKGCONFIG += sailfishapp sailfishsecrets zlib
 INCLUDEPATH += /usr/include/Sailfish
 VAULT_CRYPTO = $$PWD/sdk-artifacts/vault-crypto

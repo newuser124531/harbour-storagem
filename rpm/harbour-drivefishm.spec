@@ -4,7 +4,7 @@ Name: harbour-drivefishm
 %global __provides_exclude_from ^/usr/libexec/harbour-drivefishm/image-codecs/.*$
 # LibRaw ships beside the preview executable.
 %global __requires_exclude ^libraw_r[.]so[.][0-9]+([(]|$)
-Version: 0.39.8
+Version: 0.39.9
 Release: 1
 Summary: An unofficial Sailfish OS client for MEGA cloud storage
 Group: Qt/Qt
@@ -86,6 +86,7 @@ rm -f drivefish-drive-test drivefish-live-test
 
 %install
 %qmake5_install
+install -D -m 0644 rpm/DriveFishSecurityCode.permission %{buildroot}%{_sysconfdir}/sailjail/permissions/DriveFishSecurityCode.permission
 printf '%%s\n' '%{name} %{version}-%{release}' > %{buildroot}%{_datadir}/%{app_identity}/build-version
 install -D -m 0755 drivefish-media-worker %{buildroot}/usr/libexec/harbour-drivefishm/drivefish-media-worker
 install -d %{buildroot}%{_datadir}/%{app_identity}/translations
@@ -112,6 +113,7 @@ install -m 0644 COPYRIGHT %{buildroot}%{_datadir}/%{app_identity}/COPYRIGHT
 %defattr(-,root,root,-)
 %license LICENSE third_party/MEGA-SDK-LICENSE
 %{_bindir}/%{app_identity}
+%{_sysconfdir}/sailjail/permissions/DriveFishSecurityCode.permission
 /usr/libexec/harbour-drivefishm
 %{_datadir}/%{app_identity}
 %{_datadir}/applications/%{app_identity}.desktop
@@ -122,6 +124,9 @@ install -m 0644 COPYRIGHT %{buildroot}%{_datadir}/%{app_identity}/COPYRIGHT
 %{_datadir}/icons/hicolor/*/apps/%{app_identity}.png
 
 %changelog
+* Wed Dec 23 2026 DriveFish M maintainers - 0.39.9-1
+- Require the device security code for sign-in profile cleanup with optional offline file deletion.
+
 * Wed Dec 23 2026 DriveFish M maintainers - 0.39.8-1
 - Put remembered sign-in controls on the sign-in page.
 

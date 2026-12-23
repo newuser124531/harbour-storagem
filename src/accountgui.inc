@@ -47,7 +47,7 @@ void LiveAccount::remember(){
 }
 void LiveAccount::selectAccount(const QString& profile)
 {
-    if(!foreground()||screenOff_||touchLocked_||busy()||!remembered_.canSelect(profile))return;
+    if(!foreground()||screenOff_||touchLocked_||busy()||storageBusy()||!remembered_.canSelect(profile))return;
     if(sessionActive()&&usingSavedSession_&&profile==remembered_.profile())return;
     if(!sessionActive()){
         if(!idle())stop(tr("Changing MEGA account."),false,true);
@@ -255,6 +255,60 @@ void LiveAccount::forgetSaved(){
     storageStatus_.clear();
     remembered_.erase();
 }
+void LiveAccount::cleanUpSavedProfile(const QString& profile, bool deleteCopies)
+{
+    if (!canCleanUpSavedProfile() || profile != remembered_.profile()) return;
+
+    cleanupProfile_ = profile;
+    cleanupCopies_ = deleteCopies;
+    profileCleanup_ = new DeviceCodeRequest(this);
+    connect(profileCleanup_, &DeviceCodeRequest::finished, this, [this](bool verified) {
+        if (!verified) {
+            cancelProfileCleanup();
+            append(tr("Device security code was not verified. Nothing was removed."));
+            return;
+        }
+        cleanupVerified_ = true;
+        // The system prompt can briefly take the app out of the foreground.
+        profileCleanupResumeDeadline_.start(10000);
+        finishProfileCleanup();
+    });
+    append(tr("Confirm profile cleanup with your Sailfish security code."));
+    if (profileCleanup_) profileCleanup_->start(tr("Remove the saved DriveFish M profile from this phone."));
+}
+
+void LiveAccount::cancelProfileCleanup()
+{
+    if (profileCleanup_) {
+        profileCleanup_->cancel();
+        profileCleanup_->deleteLater();
+        profileCleanup_ = nullptr;
+    }
+    profileCleanupResumeDeadline_.stop();
+    cleanupProfile_.clear();
+    cleanupCopies_ = cleanupVerified_ = false;
+}
+
+void LiveAccount::finishProfileCleanup()
+{
+    if (!profileCleanup_ || !cleanupVerified_ || !foreground()) return;
+    const auto profile = cleanupProfile_;
+    const bool deleteCopies = cleanupCopies_;
+    cancelProfileCleanup();
+    // Recheck the selection and screen lock after the system prompt returns.
+    if (!canCleanUpSavedProfile() || profile != remembered_.profile()) {
+        append(tr("Profile cleanup was interrupted. Nothing was removed."));
+        return;
+    }
+    offline_.lock();
+    if (deleteCopies && !OfflineVault::purgeProfileCopies(profile)) {
+        append(tr("Could not remove all offline copies. Check that the original storage is available and retry."));
+        return;
+    }
+    storageStatus_.clear();
+    remembered_.erase(true);
+}
+
 void LiveAccount::resumeRemembered(const QByteArray& token)
 {
     if ((!foreground()&&!unattendedAuthorized_) || screenOff_ || touchLocked_) return;

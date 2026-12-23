@@ -1,0 +1,3 @@
+# Request or cancel a system security-code prompt. The application cannot submit a code.
+dbus-system.call org.nemomobile.devicelock=org.nemomobile.devicelock.Authenticator.RequestPermission@/authenticator
+dbus-system.call org.nemomobile.devicelock=org.nemomobile.devicelock.Authenticator.Cancel@/authenticator

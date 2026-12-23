@@ -152,9 +152,18 @@ Page {
             HubRow {
                 kind: "trash"
                 visible: liveAccount.idle && liveAccount.hasSavedSession
-                enabled: liveAccount.canForgetSaved
-                title: qsTr("Remove saved sign-in")
-                onClicked: pageStack.push(Qt.resolvedUrl("SessionDialog.qml"), {operation: "forget"})
+                enabled: liveAccount.canCleanUpSavedProfile
+                title: qsTr("Clean up saved profile")
+                onClicked: {
+                    var accounts = liveAccount.savedAccounts
+                    for (var i = 0; i < accounts.length; ++i) {
+                        if (accounts[i].selected) {
+                            pageStack.push(Qt.resolvedUrl("ProfileCleanupDialog.qml"),
+                                           {profile: accounts[i].id, profileLabel: accounts[i].label})
+                            return
+                        }
+                    }
+                }
             }
             HubRow {
                 kind: "download"

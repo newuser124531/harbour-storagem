@@ -13,6 +13,7 @@
 #include <QNetworkConfigurationManager>
 #include <memory>
 #include "rememberedsession.h"
+#include "devicecoderequest.h"
 #include "offlinevault.h"
 #include <QQueue>
 #include <QHash>
@@ -121,6 +122,7 @@ class LiveAccount : public QObject {
     Q_PROPERTY(QVariantMap aboutInfo READ aboutInfo CONSTANT)
     Q_PROPERTY(bool canUnlockOfflineStorage READ canUnlockOfflineStorage NOTIFY changed)
     Q_PROPERTY(bool canForgetSaved READ canForgetSaved NOTIFY changed)
+    Q_PROPERTY(bool canCleanUpSavedProfile READ canCleanUpSavedProfile NOTIFY changed)
     Q_PROPERTY(bool secureStorageAvailable READ secureStorageAvailable NOTIFY changed)
     Q_PROPERTY(QString queuedUploadFolder READ queuedUploadFolder NOTIFY changed)
     Q_PROPERTY(QString queuedUploadFolderId READ queuedUploadFolderId NOTIFY changed)
@@ -222,10 +224,16 @@ public:
     Q_INVOKABLE void setUnattendedSync(bool enabled);
     bool hasSavedSession()const{return remembered_.hasRecord();}
     bool canRestoreSaved()const {
-        return idle() && !switchingAccount_ && foreground() && !screenOff_ && !touchLocked_ &&
+        return idle() && !profileCleanup_ && !switchingAccount_ && foreground() && !screenOff_ && !touchLocked_ &&
                remembered_.canRestore();
     }
-    bool canForgetSaved()const{return foreground()&&!busy()&&(idle()||active())&&remembered_.canErase();}
+    bool canForgetSaved() const {
+        return !profileCleanup_ && foreground() && !busy() && (idle() || active()) && remembered_.canErase();
+    }
+    bool canCleanUpSavedProfile() const {
+        return !profileCleanup_ && foreground() && !screenOff_ && !touchLocked_ && idle() &&
+            !busy() && remembered_.canErase(true);
+    }
     bool canRemember()const {
         return active() && !busy() && (remembered_.canSave() ||
             (!usingSavedSession_ && remembered_.canRefresh() && offlineReady() &&
@@ -243,7 +251,7 @@ public:
     QStringList sharedFileNames() const;
     QString sharedUploadMessage()const{return sharedUploadMessage_;}
     bool sharedUploading()const{return sharedUpload_;}
-    bool storageBusy()const{return remembered_.busy()||offlineMoveTimer_.isActive();}
+    bool storageBusy()const{return profileCleanup_ || remembered_.busy() || offlineMoveTimer_.isActive();}
     bool unlockingSavedSignIn()const{return remembered_.unlocking()||restoringSaved_;}
     bool restoringSavedSignIn() const { return restoringSaved_; }
     QString storageMessage()const{return remembered_.message().isEmpty() ? storageStatus_ : remembered_.message();}
@@ -362,6 +370,7 @@ public:
     Q_INVOKABLE void unlockOfflineStorage();
     Q_INVOKABLE void cancelSavedUnlock();
     Q_INVOKABLE void forgetSaved();
+    Q_INVOKABLE void cleanUpSavedProfile(const QString& profile, bool deleteCopies);
     Q_INVOKABLE void refreshAccount();
     Q_INVOKABLE void arm();
     Q_INVOKABLE void login(const QString& email,const QString& password,bool usePassword,bool rememberSignIn);
@@ -547,6 +556,8 @@ private:
     void setupLifecycle();
     void expireBackground(const QString& reason);
     void resumeForeground();
+    void cancelProfileCleanup();
+    void finishProfileCleanup();
     void startDownload(const QString& id,bool openAfter,bool shareAfter=false,
                        const QString& folder=QString(),const QString& name=QString(),bool resume=false);
     bool handleSharingReply(bool exited);
@@ -684,6 +695,10 @@ private:
     bool syncPauseRequested_ = false;
     bool displayKnown_ = false, lockKnown_ = false;
     RememberedSession remembered_;
+    DeviceCodeRequest* profileCleanup_ = nullptr;
+    QTimer profileCleanupResumeDeadline_;
+    QString cleanupProfile_;
+    bool cleanupCopies_ = false, cleanupVerified_ = false;
     OfflineVault offline_{OfflineVault::storageReserve};
     std::unique_ptr<OfflineJob> offlineJob_;
     QQueue<OfflineVault::Copy> offlineSelection_;

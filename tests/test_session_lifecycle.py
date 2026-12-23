@@ -100,8 +100,28 @@ int main(){
         self.assertIn('remembered_.refresh(token,offline_.key_)', account)
         self.assertIn('!sessionActive() || offline_.accepts(accountIdentity_)', header)
         self.assertIn('sharedPaths_.isEmpty() && !storageBusy()', header)
-        self.assertIn('enabled: liveAccount.canForgetSaved', page)
-        self.assertIn('{operation: "forget"}', page)
+    def test_profile_cleanup_requires_verified_code_and_keeps_copies_by_default(self):
+        page = (ROOT/'qml/pages/LiveAccountPage.qml').read_text()
+        dialog = (ROOT/'qml/pages/ProfileCleanupDialog.qml').read_text()
+        account = (ROOT/'src/accountgui.inc').read_text()
+        request = (ROOT/'src/devicecoderequest.cpp').read_text()
+        vault = (ROOT/'src/vaultstorage.inc').read_text()
+        permissions = (ROOT/'rpm/DriveFishSecurityCode.permission').read_text()
+
+        self.assertIn('enabled: liveAccount.canCleanUpSavedProfile', page)
+        self.assertIn('checked: false', dialog)
+        self.assertIn('cleanUpSavedProfile(profile, deleteCopies.checked)', dialog)
+        self.assertIn('message().service() == owner.value()', request)
+        self.assertIn('if (fromAuthenticator()) complete(method == securityCode)', request)
+        self.assertNotIn('Confirmation', request)
+        cleanup = account.split('void LiveAccount::finishProfileCleanup()', 1)[1]
+        cleanup = cleanup.split('void LiveAccount::resumeRemembered', 1)[0]
+        self.assertLess(cleanup.index('!cleanupVerified_'), cleanup.index('purgeProfileCopies(profile)'))
+        self.assertLess(cleanup.index('profile != remembered_.profile()'), cleanup.index('remembered_.erase(true)'))
+        self.assertIn('deleteCopies && !OfflineVault::purgeProfileCopies(profile)', cleanup)
+        self.assertIn('!tidyVault(base, slot, active, false)', vault)
+        self.assertEqual(permissions.count('dbus-system.call'), 2)
+        self.assertNotIn('dbus-system.talk', permissions)
 
     def test_about_support_report_can_be_copied_without_signing_in(self):
         login=(ROOT/'qml/pages/LiveAccountPage.qml').read_text()

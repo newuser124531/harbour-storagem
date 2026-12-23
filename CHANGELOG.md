@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.39.9
+
+- Clean up the selected saved profile from the sign-in screen after Sailfish verifies the device security code. Choose whether to delete encrypted offline copies.
+
 ## 0.39.8
 
 - Choose Remember sign-in on the password form, and remove a saved sign-in from the reconnect screen after confirmation.

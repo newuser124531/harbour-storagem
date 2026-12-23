@@ -204,6 +204,11 @@ LiveAccount::LiveAccount(UiPreferences& prefs, Mode mode, QObject* parent)
             append(tr("Could not move the offline vault."));
         }
     });
+    profileCleanupResumeDeadline_.setSingleShot(true);
+    connect(&profileCleanupResumeDeadline_, &QTimer::timeout, this, [this] {
+        cancelProfileCleanup();
+        append(tr("Open DriveFish M and approve profile cleanup again."));
+    });
     setupLifecycle();
 }
 LiveAccount::~LiveAccount(){
@@ -299,7 +304,7 @@ void LiveAccount::send(QByteArray& data,Expected expected,int timeout){
     const bool ok=process_->write(data)==data.size();wipe(data);if(!ok){stop(tr("Pipe write failed."));return;}emit changed();
 }
 void LiveAccount::login(const QString& email,const QString& password,bool usePassword,bool rememberSignIn){
-    if(remembered_.busy()||(remembered_.hasRecord()&&!usePassword)){
+    if(storageBusy()||(remembered_.hasRecord()&&!usePassword)){
         append(tr("Use Unlock saved sign-in or choose Sign in with password."));
         return;
     }

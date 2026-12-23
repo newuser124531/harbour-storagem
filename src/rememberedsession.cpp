@@ -455,8 +455,10 @@ void RememberedSession::markRevoked()
     if (persist(QStringLiteral("revoked"),false)) tell(tr("The saved account needs recovery."));
 }
 
-void RememberedSession::erase(){
-    if(!canErase()||!foreground())return;
+void RememberedSession::erase(bool retryRemoval){
+    // After device-code approval, retrying an earlier deletion for this same
+    // slot is safe. InvalidCollectionError counts as deletion already done.
+    if(!canErase(retryRemoval)||!foreground())return;
     if(!persist(QStringLiteral("removing"),false))return;
     deleteCollection();
 }

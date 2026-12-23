@@ -125,6 +125,7 @@ void LiveAccount::touchLockState(const QString& value){
     }
 }
 void LiveAccount::expireBackground(const QString& reason){
+    cancelProfileCleanup();
     emit protectedContentClosed();
     const bool release=remembered_.backgroundEnabled();
     journalRetry_.stop();
@@ -157,6 +158,7 @@ void LiveAccount::resumeForeground(){
     // A foreground event can arrive immediately before MCE's unlock broadcast.
     // Screen/lock broadcasts still terminate any existing session independently.
     remembered_.foregroundChanged();emit changed();
+    finishProfileCleanup();
     if(process_&&process_->bytesAvailable()>0)receive(process_);
     else if(!process_&&!screenOff_&&!touchLocked_)restoreSilently();
     restoreSyncView();

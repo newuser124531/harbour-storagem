@@ -29,7 +29,7 @@ class SourceTests(unittest.TestCase):
         desktop = configparser.ConfigParser(interpolation=None)
         desktop.read(ROOT / 'harbour-drivefishm.desktop')
         self.assertEqual(desktop['X-Sailjail']['Permissions'].split(';'),
-                         ['Internet', 'Secrets', 'Downloads', 'Documents', 'Pictures', 'Videos', 'Music', 'RemovableMedia', 'Sharing', 'PublicDir', 'Audio'])
+                         ['Internet', 'Secrets', 'Downloads', 'Documents', 'Pictures', 'Videos', 'Music', 'RemovableMedia', 'Sharing', 'PublicDir', 'Audio', 'DriveFishSecurityCode'])
         self.assertEqual(desktop['Desktop Entry']['Name'], 'DriveFish M')
         self.assertEqual(desktop['Desktop Entry']['Comment'], 'An unofficial Sailfish OS client for MEGA cloud storage')
         self.assertEqual(desktop['Desktop Entry']['Icon'], 'harbour-drivefishm')

@@ -133,10 +133,10 @@ bool encryptedVaultName(const QString& name)
         validObject(name.mid(7, name.size() - 18).toLatin1());
 }
 
-bool tidyVault(const QString& base, const QString& slot, const VaultLocation& where)
+bool tidyVault(const QString& base, const QString& slot, const VaultLocation& where, bool allowMissingCard=true)
 {
     const auto location = locateVault(base, slot, where);
-    if (location.path.isEmpty()) return where.card;
+    if (location.path.isEmpty()) return allowMissingCard && where.card;
     const auto path = QFile::encodeName(location.path);
     const VaultFd directory(open(path.constData(), O_RDONLY | O_DIRECTORY | O_NOFOLLOW | O_CLOEXEC));
     if (directory.get() < 0) return errno == ENOENT;
@@ -222,6 +222,29 @@ bool copyVault(const VaultPath& source, const VaultPath& destination, quint64 de
 }
 
 using namespace vault_storage;
+
+bool OfflineVault::purgeProfileCopies(const QString& slot)
+{
+    static const QRegularExpression profileId(QStringLiteral("^[a-f0-9]{8}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{12}$"));
+    const auto base = vaultBase();
+    if (base.isEmpty() || !profileId.match(slot).hasMatch()) return false;
+    VaultLocation active, leftover;
+    if (!readLocation(base, slot, active, leftover) || active == leftover) return false;
+
+    const auto reachable = [&](const VaultLocation& where) {
+        const auto path = locateVault(base, slot, where).path;
+        // A missing card or an ambiguous location cannot authorise deletion.
+        // On internal storage a missing profile directory is already clean.
+        return !path.isEmpty();
+    };
+    const bool hasLeftover = leftover.token != noLocation;
+    if (!reachable(active) || (hasLeftover && !reachable(leftover))) return false;
+    if (!tidyVault(base, slot, active, false) || (hasLeftover && !tidyVault(base, slot, leftover, false))) return false;
+
+    const auto descriptor = QFile::encodeName(locationFile(base, slot));
+    return !unlink(descriptor.constData()) || errno == ENOENT;
+}
+
 
 struct OfflineVault::Move {
     VaultLocation original, destination;
