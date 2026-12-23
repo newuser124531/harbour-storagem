@@ -7,6 +7,14 @@
             <source>Diagnostic report copied</source>
             <translation>Дијагностички извештај је копиран</translation>
         </message>
+        <message>
+            <source>An unofficial Sailfish OS client for MEGA cloud storage.</source>
+            <translation>Незванични клијент за складиште у облаку MEGA на систему Sailfish OS.</translation>
+        </message>
+        <message>
+            <source>MEGA Terms of Service</source>
+            <translation>Услови коришћења услуге MEGA</translation>
+        </message>
     </context>
     <context>
         <name>AccountAccessPage</name>
@@ -406,20 +414,28 @@
             <translation>Увид</translation>
         </message>
         <message>
-            <source>Background</source>
-            <translation>Позадиња</translation>
+            <source>Preview</source>
+            <translation>Преглед</translation>
         </message>
         <message>
-            <source>Plain</source>
-            <translation>Растени</translation>
+            <source>Documents</source>
+            <translation>Документи</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Поставка</translation>
+        </message>
+        <message>
+            <source>Background</source>
+            <translation>Позадиња</translation>
         </message>
         <message>
             <source>Sailfish Ambience</source>
             <translation>Стручњава плапла</translation>
         </message>
         <message>
-            <source>Files</source>
-            <translation>Файлови</translation>
+            <source>Plain</source>
+            <translation>Растени</translation>
         </message>
         <message>
             <source>List density</source>
@@ -436,22 +452,6 @@
         <message>
             <source>Comfortable</source>
             <translation>Удобна</translation>
-        </message>
-        <message>
-            <source>Grid view in Drive</source>
-            <translation>Виђење решетке у Драйву</translation>
-        </message>
-        <message>
-            <source>Preview</source>
-            <translation>Преглед</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>Документи</translation>
-        </message>
-        <message>
-            <source>Folder</source>
-            <translation>Поставка</translation>
         </message>
         <message>
             <source>Text size</source>
@@ -484,6 +484,14 @@
         <message>
             <source>Reset size and spacing</source>
             <translation>Врати подразумеване величине и размаке</translation>
+        </message>
+        <message>
+            <source>Files</source>
+            <translation>Файлови</translation>
+        </message>
+        <message>
+            <source>Grid view in Drive</source>
+            <translation>Виђење решетке у Драйву</translation>
         </message>
     </context>
     <context>
@@ -589,7 +597,22 @@
         </message>
     </context>
     <context>
+        <name>CloudBrowserPage</name>
+        <message>
+            <source>Cloud drive</source>
+            <translation>Стручни диск</translation>
+        </message>
+    </context>
+    <context>
         <name>CloudFileRow</name>
+        <message>
+            <source>Selected</source>
+            <translation>Избрани</translation>
+        </message>
+        <message>
+            <source>Select items</source>
+            <translation>Изаберете ставке</translation>
+        </message>
         <message>
             <source>Folder access</source>
             <translation>Доступ до папки</translation>
@@ -627,14 +650,6 @@
             <translation>%1 · Офлајн</translation>
         </message>
         <message>
-            <source>Selected</source>
-            <translation>Избрани</translation>
-        </message>
-        <message>
-            <source>Select items</source>
-            <translation>Изаберете ставке</translation>
-        </message>
-        <message>
             <source>Actions for %1</source>
             <translation>Акције за %1</translation>
         </message>
@@ -642,8 +657,12 @@
     <context>
         <name>CloudGridTile</name>
         <message>
-            <source>Available offline</source>
-            <translation>Доступна офлајн</translation>
+            <source>Selected</source>
+            <translation>Избрани</translation>
+        </message>
+        <message>
+            <source>Select items</source>
+            <translation>Изаберете ставке</translation>
         </message>
         <message>
             <source>Details</source>
@@ -662,20 +681,44 @@
             <translation>Повећа акција</translation>
         </message>
         <message>
-            <source>Selected</source>
-            <translation>Избрани</translation>
-        </message>
-        <message>
-            <source>Select items</source>
-            <translation>Изаберете ставке</translation>
-        </message>
-        <message>
             <source>Actions for %1</source>
             <translation>Акције за %1</translation>
+        </message>
+        <message>
+            <source>Available offline</source>
+            <translation>Доступна офлајн</translation>
         </message>
     </context>
     <context>
         <name>CloudWorkspace</name>
+        <message>
+            <source>Select up to %1 items</source>
+            <translation>Изаберете до %1 ставку</translation>
+        </message>
+        <message>
+            <source>Select all</source>
+            <translation>Изаберите све</translation>
+        </message>
+        <message>
+            <source>Favourites</source>
+            <translation>Улюбљени</translation>
+        </message>
+        <message>
+            <source>Recent files</source>
+            <translation>Недавни датотеке</translation>
+        </message>
+        <message>
+            <source>Shared</source>
+            <translation>Сподељена</translation>
+        </message>
+        <message>
+            <source>Rubbish Bin</source>
+            <translation>Корпа</translation>
+        </message>
+        <message>
+            <source>Photos</source>
+            <translation>Фотографије</translation>
+        </message>
         <message>
             <source>Search</source>
             <translation>Прошук</translation>
@@ -701,10 +744,6 @@
             <translation>%1 изабран</translation>
         </message>
         <message>
-            <source>Select up to %1 items</source>
-            <translation>Изаберете до %1 ставку</translation>
-        </message>
-        <message>
             <source>Use this folder</source>
             <translation>Користите овај пап</translation>
         </message>
@@ -717,8 +756,12 @@
             <translation>Уведи</translation>
         </message>
         <message>
-            <source>Select all</source>
-            <translation>Изаберите све</translation>
+            <source>Offline</source>
+            <translation>Офлајн</translation>
+        </message>
+        <message>
+            <source>Select items</source>
+            <translation>Изаберете ставке</translation>
         </message>
         <message>
             <source>Search cloud drive</source>
@@ -737,8 +780,8 @@
             <translation>Поставке</translation>
         </message>
         <message>
-            <source>Photos</source>
-            <translation>Фотографије</translation>
+            <source>Filters</source>
+            <translation>Filters</translation>
         </message>
         <message>
             <source>Videos</source>
@@ -755,6 +798,10 @@
         <message>
             <source>Links</source>
             <translation>Везице</translation>
+        </message>
+        <message>
+            <source>File Requests</source>
+            <translation>Заражња о датотеку</translation>
         </message>
         <message>
             <source>Open a different destination folder.</source>
@@ -816,38 +863,6 @@
             <source>Load more</source>
             <translation>Погрузи још</translation>
         </message>
-        <message>
-            <source>Favourites</source>
-            <translation>Улюбљени</translation>
-        </message>
-        <message>
-            <source>Recent files</source>
-            <translation>Недавни датотеке</translation>
-        </message>
-        <message>
-            <source>Shared</source>
-            <translation>Сподељена</translation>
-        </message>
-        <message>
-            <source>Rubbish Bin</source>
-            <translation>Корпа</translation>
-        </message>
-        <message>
-            <source>Select items</source>
-            <translation>Изаберете ставке</translation>
-        </message>
-        <message>
-            <source>File Requests</source>
-            <translation>Заражња о датотеку</translation>
-        </message>
-        <message>
-            <source>Offline</source>
-            <translation>Офлајн</translation>
-        </message>
-        <message>
-            <source>Filters</source>
-            <translation>Filters</translation>
-        </message>
     </context>
     <context>
         <name>ContactSecurityPage</name>
@@ -875,10 +890,6 @@
     <context>
         <name>CoverPage</name>
         <message>
-            <source>Cloud drive</source>
-            <translation>Стручни диск</translation>
-        </message>
-        <message>
             <source>Sync and backup</source>
             <translation>Синхронизација и резервна опрема</translation>
         </message>
@@ -889,6 +900,10 @@
         <message>
             <source>Uploading</source>
             <translation>Улаз</translation>
+        </message>
+        <message>
+            <source>Cloud drive</source>
+            <translation>Стручни диск</translation>
         </message>
     </context>
     <context>
@@ -984,6 +999,10 @@
     <context>
         <name>DeviceFolderPage</name>
         <message>
+            <source>Choose folder</source>
+            <translation>Choose folder</translation>
+        </message>
+        <message>
             <source>Use this folder</source>
             <translation>Користите овај пап</translation>
         </message>
@@ -991,48 +1010,110 @@
             <source>Up one folder</source>
             <translation>У једном папчику</translation>
         </message>
+    </context>
+    <context>
+        <name>DeviceLocations</name>
         <message>
-            <source>Choose folder</source>
-            <translation>Choose folder</translation>
+            <source>Location</source>
+            <translation>Местоположение</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Свлачење</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Документи</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Снимке</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Видео</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Музика</translation>
+        </message>
+        <message>
+            <source>Memory card</source>
+            <translation>Memory card</translation>
+        </message>
+        <message>
+            <source>Internal storage</source>
+            <translation>Internal storage</translation>
+        </message>
+        <message>
+            <source>Public</source>
+            <translation>Public</translation>
+        </message>
+    </context>
+    <context>
+        <name>DriveFilesPage</name>
+        <message>
+            <source>Browse Drive from Files</source>
+            <translation>Прегледај диск из апликације Датотеке</translation>
+        </message>
+        <message>
+            <source>Live MEGA Drive</source>
+            <translation>Директан приступ диску MEGA</translation>
+        </message>
+        <message>
+            <source>Copy folder path</source>
+            <translation>Копирај путању фасцикле</translation>
+        </message>
+        <message>
+            <source>Local folder</source>
+            <translation>Локална фасцикла</translation>
+        </message>
+        <message>
+            <source>Open local folder</source>
+            <translation>Отвори локални папче</translation>
+        </message>
+        <message>
+            <source>Sync now</source>
+            <translation>Синхронизирајте сада</translation>
+        </message>
+        <message>
+            <source>Download-only sync</source>
+            <translation>Синхронизација само за преузимање</translation>
+        </message>
+        <message>
+            <source>Choose cloud folder</source>
+            <translation>Изабери фасциклу у облаку</translation>
         </message>
     </context>
     <context>
         <name>DrivePullDownMenu</name>
         <message>
-            <source>Search shared files</source>
-            <translation>Пространи заједничке датотеке</translation>
+            <source>Select items</source>
+            <translation>Изаберете ставке</translation>
         </message>
         <message>
             <source>New folder</source>
             <translation>Нова папка</translation>
         </message>
         <message>
-            <source>Clear selection</source>
-            <translation>Чисти избор</translation>
-        </message>
-        <message>
-            <source>Select items</source>
-            <translation>Изаберете ставке</translation>
-        </message>
-        <message>
-            <source>Empty Rubbish Bin</source>
-            <translation>Пуста кутија за смеће</translation>
+            <source>Sort and view</source>
+            <translation>Сортирање и преглед</translation>
         </message>
         <message>
             <source>Folder actions</source>
             <translation>Акције папки</translation>
         </message>
         <message>
-            <source>Refresh</source>
-            <translation>Одразање</translation>
-        </message>
-        <message>
-            <source>Sort and view</source>
-            <translation>Сортирање и преглед</translation>
+            <source>Search shared files</source>
+            <translation>Пространи заједничке датотеке</translation>
         </message>
         <message>
             <source>Upload to shared folder</source>
             <translation>Унесите у заједничку фасовку</translation>
+        </message>
+        <message>
+            <source>Empty Rubbish Bin</source>
+            <translation>Пуста кутија за смеће</translation>
         </message>
         <message>
             <source>Albums</source>
@@ -1043,12 +1124,47 @@
             <translation>Контакти и обавештења</translation>
         </message>
         <message>
+            <source>Refresh</source>
+            <translation>Одразање</translation>
+        </message>
+        <message>
+            <source>Clear selection</source>
+            <translation>Чисти избор</translation>
+        </message>
+        <message>
             <source>Actions</source>
             <translation>Акције</translation>
         </message>
         <message>
             <source>Exit selection</source>
             <translation>Избор излаза</translation>
+        </message>
+    </context>
+    <context>
+        <name>DriveShortcuts</name>
+        <message>
+            <source>Favourites</source>
+            <translation>Улюбљени</translation>
+        </message>
+        <message>
+            <source>Recent files</source>
+            <translation>Недавни датотеке</translation>
+        </message>
+        <message>
+            <source>Shared</source>
+            <translation>Сподељена</translation>
+        </message>
+        <message>
+            <source>Rubbish Bin</source>
+            <translation>Корпа</translation>
+        </message>
+        <message>
+            <source>Photos</source>
+            <translation>Фотографије</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>Постављања</translation>
         </message>
     </context>
     <context>
@@ -1088,10 +1204,6 @@
         <message>
             <source>Accept files only</source>
             <translation>Прихватајте само датотеке</translation>
-        </message>
-        <message>
-            <source>Contributors can upload files individually.</source>
-            <translation>Докладници могу да преузете датотеке појединачно.</translation>
         </message>
     </context>
     <context>
@@ -1436,6 +1548,18 @@
             <translation>Акције папки</translation>
         </message>
         <message>
+            <source>New folder</source>
+            <translation>Нова папка</translation>
+        </message>
+        <message>
+            <source>Sort and view</source>
+            <translation>Сортирање и преглед</translation>
+        </message>
+        <message>
+            <source>Refresh folder</source>
+            <translation>Обновили фаолдру</translation>
+        </message>
+        <message>
             <source>Make folder available offline</source>
             <translation>Давање папки доступне офлайн</translation>
         </message>
@@ -1458,18 +1582,6 @@
         <message>
             <source>Import MEGA link</source>
             <translation>Увоз MEGA везе</translation>
-        </message>
-        <message>
-            <source>Refresh folder</source>
-            <translation>Обновили фаолдру</translation>
-        </message>
-        <message>
-            <source>New folder</source>
-            <translation>Нова папка</translation>
-        </message>
-        <message>
-            <source>Sort and view</source>
-            <translation>Сортирање и преглед</translation>
         </message>
     </context>
     <context>
@@ -1853,8 +1965,20 @@
             <translation>Раднички рок је превазишао.</translation>
         </message>
         <message>
+            <source>Moved.</source>
+            <translation>Помештено.</translation>
+        </message>
+        <message>
+            <source>Could not move the offline vault.</source>
+            <translation>Офлајн сеф није могуће преместити.</translation>
+        </message>
+        <message>
             <source>Could not apply transfer speed settings.</source>
             <translation>Не могу да примењују подешавања брзине преноса.</translation>
+        </message>
+        <message>
+            <source>Open DriveFish M</source>
+            <translation>Отвори Мегафиш</translation>
         </message>
         <message>
             <source>Cannot disable core dumps (errno %1). No login attempted.</source>
@@ -1913,10 +2037,6 @@
             <translation>Не могу да спасем заштићену честу преноса.</translation>
         </message>
         <message>
-            <source>Could not prepare this download. Check the file, destination and available space.</source>
-            <translation>Не могу да припремим овај преузимање. Проверите датотеку, дестинацију и доступно место.</translation>
-        </message>
-        <message>
             <source>A file with that name already exists in the destination folder.</source>
             <translation>Файл са тим именом већ постоји у фасцини на месту.</translation>
         </message>
@@ -1967,10 +2087,6 @@
         <message>
             <source>Preparing large upload…</source>
             <translation>Припремајући велики преузимање...</translation>
-        </message>
-        <message>
-            <source>Could not stage the selected file. Check its name, size, permissions and available RAM.</source>
-            <translation>Не могу да постављам изабрану фајл. Проверите његово име, величину, дозволе и доступну оперативну меморију.</translation>
         </message>
         <message>
             <source>Could not clear private upload staging.</source>
@@ -2041,16 +2157,16 @@
             <translation>Проверка преузетог датотеке...</translation>
         </message>
         <message>
+            <source>Pausing…</source>
+            <translation>Пауза...</translation>
+        </message>
+        <message>
             <source>Paused</source>
             <translation>Пауза</translation>
         </message>
         <message>
             <source>Resuming…</source>
             <translation>Поново...</translation>
-        </message>
-        <message>
-            <source>Pausing…</source>
-            <translation>Пауза...</translation>
         </message>
         <message>
             <source>Copying %1 / %2 MiB</source>
@@ -2185,12 +2301,12 @@
             <translation>Одбијање</translation>
         </message>
         <message>
-            <source>Download refused: file changed, limit reached or insufficient storage.</source>
-            <translation>Одбијање преузимања: изменена датотека, достигнута граница или недостатак складиштења.</translation>
-        </message>
-        <message>
             <source>The file was saved. The private download progress folder could not be removed.</source>
             <translation>Файл је спасан.</translation>
+        </message>
+        <message>
+            <source>Could not clear private download staging.</source>
+            <translation>Не могу да пробјем приватну стазирање за преузимање.</translation>
         </message>
         <message>
             <source>Saved in Downloads.</source>
@@ -2277,10 +2393,6 @@
             <translation>Копирано.</translation>
         </message>
         <message>
-            <source>Moved.</source>
-            <translation>Помештено.</translation>
-        </message>
-        <message>
             <source>Favourites updated.</source>
             <translation>Убољни су обновљени.</translation>
         </message>
@@ -2291,10 +2403,6 @@
         <message>
             <source>Moved to Rubbish Bin.</source>
             <translation>Премештен је у ѓубре.</translation>
-        </message>
-        <message>
-            <source>Cloud change refused: name collision, changed item or unavailable destination.</source>
-            <translation>Измена облака је одбијена: сукоба имена, промена предмета или недоступна дестинација.</translation>
         </message>
         <message>
             <source>Signed out of MEGA.</source>
@@ -2465,6 +2573,14 @@
             <translation>Не могу да заштитим меморију пре отклучења спасеног пријављивања.</translation>
         </message>
         <message>
+            <source>Moving encrypted offline storage…</source>
+            <translation>Премештање шифрованог офлајн складишта…</translation>
+        </message>
+        <message>
+            <source>Reconnect the memory card or restore the offline storage folder.</source>
+            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
+        </message>
+        <message>
             <source>Encrypted copies are stored on this device.</source>
             <translation>Шифроване копије се чувају на овом уређају.</translation>
         </message>
@@ -2625,10 +2741,6 @@
             <translation>Локални датотека недостаје или ниједан инсталиран гледаоц није могао отворити.</translation>
         </message>
         <message>
-            <source>Check the account details, MEGA email link or recovery key and try again.</source>
-            <translation>Проверите детаље рачуна, MEGA е-пошта линк или кључ за опоравак и покушајте поново.</translation>
-        </message>
-        <message>
             <source>Contacting MEGA…</source>
             <translation>Контактирање Мега...</translation>
         </message>
@@ -2657,12 +2769,16 @@
             <translation>%1 употребљено · %2 доступно</translation>
         </message>
         <message>
-            <source>Offline storage limit updated.</source>
-            <translation>Обновљен ограничење складиштења офлайн.</translation>
+            <source>Phone</source>
+            <translation>Телефон</translation>
         </message>
         <message>
             <source>Could not change the limit. Make sure it is above the space currently used.</source>
             <translation>Не могу да променим границу.</translation>
+        </message>
+        <message>
+            <source>Offline storage limit updated.</source>
+            <translation>Обновљен ограничење складиштења офлайн.</translation>
         </message>
         <message>
             <source>Offline copy removed.</source>
@@ -2829,10 +2945,6 @@
             <translation>Файл је променљен или није могао да се преузе.</translation>
         </message>
         <message>
-            <source>Could not clear private download staging.</source>
-            <translation>Не могу да пробјем приватну стазирање за преузимање.</translation>
-        </message>
-        <message>
             <source>Could not encrypt the offline file.</source>
             <translation>Не могу шифровати офлајн датотеку.</translation>
         </message>
@@ -2867,6 +2979,22 @@
         <message>
             <source>Finish or discard the pending upload before adding more files.</source>
             <translation>Завршите или одбаците чекајући преузимање пре додавања више датотека.</translation>
+        </message>
+        <message>
+            <source>Choose readable files or folders with distinct names.</source>
+            <translation>Choose readable files or folders with distinct names.</translation>
+        </message>
+        <message>
+            <source>Resume or remove the interrupted folder copy in Transfers.</source>
+            <translation>Настави или уклони прекинуто копирање фасцикле у Преносима.</translation>
+        </message>
+        <message>
+            <source>Upload selection complete.</source>
+            <translation>Upload selection complete.</translation>
+        </message>
+        <message>
+            <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
+            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
         </message>
         <message>
             <source>Sailfish Share opened DriveFish M without delivering a file. Try sharing from Documents or Downloads.</source>
@@ -2961,12 +3089,16 @@
             <translation>Не могу да прочистим приватну прегледу.</translation>
         </message>
         <message>
-            <source>Use Export and open to view this file in another app.</source>
-            <translation>Користите Извоз и отворите да бисте видели ову фајл у другој апликацији.</translation>
+            <source>Not enough private preview space.</source>
+            <translation>Нема довољно приватног простора за преглед.</translation>
         </message>
         <message>
             <source>Could not authenticate the offline copy.</source>
             <translation>Не могу да аутентикујем копију офлајн.</translation>
+        </message>
+        <message>
+            <source>Use Export and open to view this file in another app.</source>
+            <translation>Користите Извоз и отворите да бисте видели ову фајл у другој апликацији.</translation>
         </message>
         <message>
             <source>Could not clear private preview staging.</source>
@@ -2995,6 +3127,10 @@
         <message>
             <source>Preview unavailable. Use Open in Sailfish from the file's actions.</source>
             <translation>Недоступна прегледа.</translation>
+        </message>
+        <message>
+            <source>Cloud Drive</source>
+            <translation>Диск у облаку</translation>
         </message>
         <message>
             <source>That folder already has a sync pair.</source>
@@ -3049,6 +3185,14 @@
             <translation>Припремите се на Ви-Фи да почнете копирање ове фаске.</translation>
         </message>
         <message>
+            <source>Queued upload could not be confirmed. Inspect its cloud destination before retrying.</source>
+            <translation>Не могу да потврдим какав је преузео.</translation>
+        </message>
+        <message>
+            <source>The local sync folder or checkpoint is unavailable.</source>
+            <translation>Локална папка синхронизације или контролни пункт нису доступни.</translation>
+        </message>
+        <message>
             <source>Creating the destination folder…</source>
             <translation>Стварање дестинације папки...</translation>
         </message>
@@ -3087,10 +3231,6 @@
         <message>
             <source>Connect the charger to start this camera backup.</source>
             <translation>Подигни пуњење да почне резервну камеру.</translation>
-        </message>
-        <message>
-            <source>The local sync folder or checkpoint is unavailable.</source>
-            <translation>Локална папка синхронизације или контролни пункт нису доступни.</translation>
         </message>
         <message>
             <source>Checking the camera roll…</source>
@@ -3163,6 +3303,10 @@
         <message>
             <source>Could not clear private sync upload staging.</source>
             <translation>Не могу да очистим приватну синхронизацију за преузимање.</translation>
+        </message>
+        <message>
+            <source>Unexpected queued upload reply.</source>
+            <translation>Неочекивано редове одговор за преузимање.</translation>
         </message>
         <message>
             <source>Unexpected sync reply.</source>
@@ -3321,10 +3465,6 @@
             <translation>Активност рачуна није доступна.</translation>
         </message>
         <message>
-            <source>The public link or folder could not be opened. Check the key, password and link expiry.</source>
-            <translation>Јавна линка или папка нису могли да се отворе. Проверите кључ, лозинку и истек линка.</translation>
-        </message>
-        <message>
             <source>Albums are unavailable.</source>
             <translation>Албуми нису доступни.</translation>
         </message>
@@ -3339,10 +3479,6 @@
         <message>
             <source>File details are unavailable.</source>
             <translation>Детали о датотеци нису доступни.</translation>
-        </message>
-        <message>
-            <source>MEGA refused the operation. Check the item, permissions and destination.</source>
-            <translation>Мега је одбила операцију.</translation>
         </message>
         <message>
             <source>Invalid MEGA plans reply.</source>
@@ -3453,6 +3589,10 @@
             <translation>Користите опис до 3000 UTF-8 байта.</translation>
         </message>
         <message>
+            <source>The default download folder is unavailable.</source>
+            <translation>The default download folder is unavailable.</translation>
+        </message>
+        <message>
             <source>The protected queue holds up to %1 items. Reduce the selection or run the queue.</source>
             <translation>Заштитљени ред садржи до %1 члана.</translation>
         </message>
@@ -3525,6 +3665,10 @@
             <translation>Извор у реду није доступан. Уклоните ову ставку и поново додајте датотеку.</translation>
         </message>
         <message>
+            <source>The queued file changed or could not be prepared. Remove it and add the current copy.</source>
+            <translation>Файл у реду је променљен или није могао бити припремљен.</translation>
+        </message>
+        <message>
             <source>Could not prepare resumable upload. Check the original file and space in Downloads.</source>
             <translation>Не могу да припремим поново преузимање. Проверите оригиналну фајл и простор у Скачењима.</translation>
         </message>
@@ -3537,12 +3681,16 @@
             <translation>Не могу да се преузе у реду. Проверите изворну фајл и доступну меморију.</translation>
         </message>
         <message>
-            <source>The queued file changed or could not be prepared. Remove it and add the current copy.</source>
-            <translation>Файл у реду је променљен или није могао бити припремљен.</translation>
-        </message>
-        <message>
             <source>The queued download is unavailable.</source>
             <translation>У реду је недоступна.</translation>
+        </message>
+        <message>
+            <source>The queued download folder is unavailable.</source>
+            <translation>The queued download folder is unavailable.</translation>
+        </message>
+        <message>
+            <source>Could not prepare the queued download in its destination folder.</source>
+            <translation>Could not prepare the queued download in its destination folder.</translation>
         </message>
         <message>
             <source>Could not prepare the queued download.</source>
@@ -3589,6 +3737,10 @@
             <translation>Неважни резултати преноса у очеви.</translation>
         </message>
         <message>
+            <source>Saved in the destination folder</source>
+            <translation>Saved in the destination folder</translation>
+        </message>
+        <message>
             <source>The transfer stopped or could not be saved.</source>
             <translation>Предај је заустављен или није могао да се спаси.</translation>
         </message>
@@ -3601,20 +3753,16 @@
             <translation>Неке превозке нису биле спасене.</translation>
         </message>
         <message>
-            <source>Unexpected queued upload reply.</source>
-            <translation>Неочекивано редове одговор за преузимање.</translation>
-        </message>
-        <message>
-            <source>Queued upload could not be confirmed. Inspect its cloud destination before retrying.</source>
-            <translation>Не могу да потврдим какав је преузео.</translation>
+            <source>Protected transfer queue unavailable.</source>
+            <translation>Заштитене череве за пренос несу доступне.</translation>
         </message>
         <message>
             <source>Upload refused. Check the cloud destination for a name collision.</source>
             <translation>Одбија се преузимање, проверите место на облаку за сукобу имена.</translation>
         </message>
         <message>
-            <source>Protected transfer queue unavailable.</source>
-            <translation>Заштитене череве за пренос несу доступне.</translation>
+            <source>Could not save the file in the destination folder.</source>
+            <translation>Could not save the file in the destination folder.</translation>
         </message>
         <message>
             <source>Could not clear private transfer staging.</source>
@@ -3729,10 +3877,6 @@
             <translation>Резултат захтева о датотеци није могао бити потврђен. Проверите захтеве о датотеци на МЕГА пре него што поново покушате.</translation>
         </message>
         <message>
-            <source>MEGA declined the request. Check whether the folder already has a request, share or public link.</source>
-            <translation>Мега је одбила захтев. Проверите да ли у папци већ постоји захтев, дељење или јавна веза.</translation>
-        </message>
-        <message>
             <source>This File Request is unavailable. Check its current status on MEGA.</source>
             <translation>Овај захтев за датотеку није доступан. Проверите његов тренутни статус на МЕГА-у.</translation>
         </message>
@@ -3789,72 +3933,72 @@
             <translation>Мегафиш је закључан.</translation>
         </message>
         <message>
-            <source>Cloud Drive</source>
-            <translation>Диск у облаку</translation>
+            <source>Profile cleanup interrupted.</source>
+            <translation>Чишћење профила је прекинуто.</translation>
         </message>
         <message>
-            <source>Resume or remove the interrupted folder copy in Transfers.</source>
-            <translation>Настави или уклони прекинуто копирање фасцикле у Преносима.</translation>
+            <source>Could not prepare this download. Check the file, destination, and available space.</source>
+            <translation>Не могу да припремим овај преузимање. Проверите датотеку, дестинацију и доступно место.</translation>
         </message>
         <message>
-            <source>Not enough private preview space.</source>
-            <translation>Нема довољно приватног простора за преглед.</translation>
+            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
+            <translation>Не могу да постављам изабрану фајл. Проверите његово име, величину, дозволе и доступну оперативну меморију.</translation>
         </message>
         <message>
-            <source>Moving encrypted offline storage…</source>
-            <translation>Премештање шифрованог офлајн складишта…</translation>
+            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
+            <translation>Одбијање преузимања: изменена датотека, достигнута граница или недостатак складиштења.</translation>
         </message>
         <message>
-            <source>Phone</source>
-            <translation>Телефон</translation>
+            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
+            <translation>Измена облака је одбијена: сукоба имена, промена предмета или недоступна дестинација.</translation>
         </message>
         <message>
-            <source>Could not move the offline vault.</source>
-            <translation>Офлајн сеф није могуће преместити.</translation>
+            <source>Device security code was not verified.</source>
+            <translation>Безбедносни код уређаја није потврђен.</translation>
         </message>
         <message>
-            <source>Open DriveFish M</source>
-            <translation>Отвори Мегафиш</translation>
+            <source>Remove saved sign-in</source>
+            <translation>Улучити сачувани пријављени</translation>
         </message>
         <message>
-            <source>Choose readable files or folders with distinct names.</source>
-            <translation>Choose readable files or folders with distinct names.</translation>
+            <source>Could not save this sign-in.</source>
+            <translation>Ову пријаву није било могуће сачувати.</translation>
         </message>
         <message>
-            <source>Upload selection complete.</source>
-            <translation>Upload selection complete.</translation>
+            <source>Finish the shared upload before saving this sign-in.</source>
+            <translation>Завршите отпремање дељених датотека пре чувања пријаве.</translation>
         </message>
         <message>
-            <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
-            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
+            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
+            <translation>Проверите детаље рачуна, MEGA е-пошта линк или кључ за опоравак и покушајте поново.</translation>
         </message>
         <message>
-            <source>The default download folder is unavailable.</source>
-            <translation>The default download folder is unavailable.</translation>
+            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
+            <translation>Јавна линка или папка нису могли да се отворе. Проверите кључ, лозинку и истек линка.</translation>
         </message>
         <message>
-            <source>The queued download folder is unavailable.</source>
-            <translation>The queued download folder is unavailable.</translation>
+            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
+            <translation>Мега је одбила операцију.</translation>
         </message>
         <message>
-            <source>Could not prepare the queued download in its destination folder.</source>
-            <translation>Could not prepare the queued download in its destination folder.</translation>
-        </message>
-        <message>
-            <source>Saved in the destination folder</source>
-            <translation>Saved in the destination folder</translation>
-        </message>
-        <message>
-            <source>Could not save the file in the destination folder.</source>
-            <translation>Could not save the file in the destination folder.</translation>
-        </message>
-        <message>
-            <source>Reconnect the memory card or restore the offline storage folder.</source>
-            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
+            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
+            <translation>Мега је одбила захтев. Проверите да ли у папци већ постоји захтев, дељење или јавна веза.</translation>
         </message>
     </context>
     <context>
         <name>LiveAccountPage</name>
+        <message>
+            <source>Cloud drive</source>
+            <translation>Стручни диск</translation>
+        </message>
+        <message>
+            <source>Create MEGA account</source>
+            <translation>Стварити MEGA рачуна</translation>
+        </message>
+        <message>
+            <source>Recover MEGA account</source>
+            <translation>Опоравак рачуна МЕГА</translation>
+        </message>
         <message>
             <source>Two-step verification</source>
             <translation>Проверка у два корака</translation>
@@ -3892,18 +4036,6 @@
             <translation>Упишите се са лозинком</translation>
         </message>
         <message>
-            <source>Offline files</source>
-            <translation>Детайли офлайн</translation>
-        </message>
-        <message>
-            <source>Remove saved sign-in</source>
-            <translation>Улучити сачувани пријављени</translation>
-        </message>
-        <message>
-            <source>MEGA accounts</source>
-            <translation>Мега рачуни</translation>
-        </message>
-        <message>
             <source>Email address</source>
             <translation>Поштенска адреса</translation>
         </message>
@@ -3912,16 +4044,12 @@
             <translation>Промет</translation>
         </message>
         <message>
+            <source>Remember sign-in</source>
+            <translation>Сети се пријаве</translation>
+        </message>
+        <message>
             <source>Sign in</source>
             <translation>Уписајте се</translation>
-        </message>
-        <message>
-            <source>Create MEGA account</source>
-            <translation>Стварити MEGA рачуна</translation>
-        </message>
-        <message>
-            <source>Recover MEGA account</source>
-            <translation>Опоравак рачуна МЕГА</translation>
         </message>
         <message>
             <source>Authentication code</source>
@@ -3936,6 +4064,22 @@
             <translation>Уписање се отказује</translation>
         </message>
         <message>
+            <source>Clean up saved profile</source>
+            <translation>Очисти сачувани профил</translation>
+        </message>
+        <message>
+            <source>Start a fresh sign-in</source>
+            <translation>Започни нову пријаву</translation>
+        </message>
+        <message>
+            <source>Offline files</source>
+            <translation>Детайли офлайн</translation>
+        </message>
+        <message>
+            <source>MEGA accounts</source>
+            <translation>Мега рачуни</translation>
+        </message>
+        <message>
             <source>The cloud drive could not load.</source>
             <translation>Облачни диск није могао да се зареди.</translation>
         </message>
@@ -3943,16 +4087,16 @@
             <source>Sign out</source>
             <translation>Уписајте се.</translation>
         </message>
-        <message>
-            <source>Cloud drive</source>
-            <translation>Стручни диск</translation>
-        </message>
     </context>
     <context>
         <name>MediaViewport</name>
         <message>
             <source>%1 / %2</source>
             <translation>%1 / %2</translation>
+        </message>
+        <message>
+            <source>Loading media…</source>
+            <translation>Учитавање медија…</translation>
         </message>
         <message>
             <source>Back 15 seconds</source>
@@ -3969,10 +4113,6 @@
         <message>
             <source>Forward 15 seconds</source>
             <translation>Напезу 15 секунди</translation>
-        </message>
-        <message>
-            <source>Loading media…</source>
-            <translation>Учитавање медија…</translation>
         </message>
     </context>
     <context>
@@ -4002,16 +4142,16 @@
             <translation>Овај преглед ПДФ користи прегледач ПДФ "Селфиш Документи".</translation>
         </message>
         <message>
+            <source>This video could not be played here. Try opening it in Sailfish.</source>
+            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
+        </message>
+        <message>
             <source>This file could not be opened in DriveFish M.</source>
             <translation>Овај фајл није могао бити отворен у МегаФиши.</translation>
         </message>
         <message>
             <source>Open in Sailfish</source>
             <translation>Отворен у плавању</translation>
-        </message>
-        <message>
-            <source>This video could not be played here. Try opening it in Sailfish.</source>
-            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
     </context>
     <context>
@@ -4059,6 +4199,14 @@
     <context>
         <name>OfflineFilePage</name>
         <message>
+            <source>Details</source>
+            <translation>Детали</translation>
+        </message>
+        <message>
+            <source>Actions</source>
+            <translation>Акције</translation>
+        </message>
+        <message>
             <source>Preview in DriveFish M</source>
             <translation>Преглед у Мегафиши</translation>
         </message>
@@ -4077,14 +4225,6 @@
         <message>
             <source>Upload edit as a new cloud version</source>
             <translation>Унесите уређење као нову верзију облака</translation>
-        </message>
-        <message>
-            <source>Details</source>
-            <translation>Детали</translation>
-        </message>
-        <message>
-            <source>Actions</source>
-            <translation>Акције</translation>
         </message>
         <message>
             <source>Sync now</source>
@@ -4118,36 +4258,12 @@
             <translation>Спасти</translation>
         </message>
         <message>
-            <source>Maximum saved data</source>
-            <translation>Максимални спашени подаци</translation>
-        </message>
-        <message>
-            <source>Saved offline</source>
-            <translation>Сачувано ван мреже</translation>
-        </message>
-        <message>
-            <source>Available on %1</source>
-            <translation>Доступно на %1</translation>
-        </message>
-        <message>
             <source>Move</source>
             <translation>Премести</translation>
         </message>
         <message>
             <source>Storage</source>
             <translation>Схрањеност</translation>
-        </message>
-        <message>
-            <source>%1 kept free</source>
-            <translation>%1 остаје слободно</translation>
-        </message>
-        <message>
-            <source>Move encrypted files locally.</source>
-            <translation>Преместите шифроване датотеке локално.</translation>
-        </message>
-        <message>
-            <source>Not enough free space.</source>
-            <translation>Нема довољно слободног простора.</translation>
         </message>
         <message>
             <source>Choose a storage folder</source>
@@ -4157,125 +4273,29 @@
             <source>Internal storage</source>
             <translation>Internal storage</translation>
         </message>
+        <message>
+            <source>Maximum saved data</source>
+            <translation>Максимални спашени подаци</translation>
+        </message>
+        <message>
+            <source>%1 kept free</source>
+            <translation>%1 остаје слободно</translation>
+        </message>
+        <message>
+            <source>Not enough free space.</source>
+            <translation>Нема довољно слободног простора.</translation>
+        </message>
+        <message>
+            <source>Saved offline</source>
+            <translation>Сачувано ван мреже</translation>
+        </message>
+        <message>
+            <source>Available on %1</source>
+            <translation>Доступно на %1</translation>
+        </message>
     </context>
     <context>
         <name>OfflinePage</name>
-        <message>
-            <source>Copy diagnostic report</source>
-            <translation>Копирање дијагностичког извештаја</translation>
-        </message>
-        <message>
-            <source>Unlock offline storage</source>
-            <translation>Откључи складиштење офлајн</translation>
-        </message>
-        <message>
-            <source>Remember sign-in</source>
-            <translation>Сети се пријаве</translation>
-        </message>
-        <message>
-            <source>In Drive, use an item's actions to save it for offline access. Tap Sync now here to refresh a copy.</source>
-            <translation>У Драйву, користите акције предмета да га спасите за офлајн приступ. Натишите Синхронизацију сада овде да бисте освежили копију.</translation>
-        </message>
-        <message>
-            <source>Search offline files</source>
-            <translation>Пространи файлове офлайн</translation>
-        </message>
-        <message>
-            <source>Local edit</source>
-            <translation>Локална уређивање</translation>
-        </message>
-        <message>
-            <source>%1 files · %2</source>
-            <translation>%1 датотеке · %2</translation>
-        </message>
-        <message>
-            <source>Sync now</source>
-            <translation>Синхронизирајте сада</translation>
-        </message>
-        <message>
-            <source>Export folder to Downloads</source>
-            <translation>Извоз папки на Скачење</translation>
-        </message>
-        <message>
-            <source>Exporting offline folder</source>
-            <translation>Извоз у офлайн папку</translation>
-        </message>
-        <message>
-            <source>Remove offline copy</source>
-            <translation>Улучити копију офлајн</translation>
-        </message>
-        <message>
-            <source>Removing offline copy</source>
-            <translation>Узимање офлајн копије</translation>
-        </message>
-        <message>
-            <source>No matching offline files.</source>
-            <translation>Нема одговарајућих офлајн датотекова.</translation>
-        </message>
-        <message>
-            <source>Nothing here yet.</source>
-            <translation>Ништа још није овде.</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>Предаци</translation>
-        </message>
-        <message>
-            <source>Queue · %1</source>
-            <translation>Трговања · %1</translation>
-        </message>
-        <message>
-            <source>Sync and backup</source>
-            <translation>Синхронизација и резервна опрема</translation>
-        </message>
-        <message>
-            <source>The download will continue when the connection returns.</source>
-            <translation>Скачање ће се наставити када се врне веза.</translation>
-        </message>
-        <message>
-            <source>The queue will retry when the connection returns.</source>
-            <translation>Трговаца ће поново покушати када се врне веза.</translation>
-        </message>
-        <message>
-            <source>Clear search</source>
-            <translation>Обриши претрагу</translation>
-        </message>
-        <message>
-            <source>Offline</source>
-            <translation>Офлајн</translation>
-        </message>
-        <message>
-            <source>Queue and history</source>
-            <translation>Ред и историја</translation>
-        </message>
-        <message>
-            <source>%1 conflicts to review</source>
-            <translation>%1 сукоби који треба прегледати</translation>
-        </message>
-        <message>
-            <source>Two-way sync</source>
-            <translation>Двупутна синхронизација</translation>
-        </message>
-        <message>
-            <source>Camera backup</source>
-            <translation>Камера за резервну помоћ</translation>
-        </message>
-        <message>
-            <source>Saved on this phone</source>
-            <translation>Сачувано на овом телефону</translation>
-        </message>
-        <message>
-            <source>Storage</source>
-            <translation>Схрањеност</translation>
-        </message>
-        <message>
-            <source>Offline storage</source>
-            <translation>Очување офлайн</translation>
-        </message>
-        <message>
-            <source>Available offline</source>
-            <translation>Доступна офлајн</translation>
-        </message>
         <message>
             <source>All files</source>
             <translation>All files</translation>
@@ -4301,8 +4321,80 @@
             <translation>Архиви</translation>
         </message>
         <message>
+            <source>Local edit</source>
+            <translation>Локална уређивање</translation>
+        </message>
+        <message>
+            <source>%1 files · %2</source>
+            <translation>%1 датотеке · %2</translation>
+        </message>
+        <message>
+            <source>Search offline files</source>
+            <translation>Пространи файлове офлайн</translation>
+        </message>
+        <message>
+            <source>Clear search</source>
+            <translation>Обриши претрагу</translation>
+        </message>
+        <message>
+            <source>Sync now</source>
+            <translation>Синхронизирајте сада</translation>
+        </message>
+        <message>
+            <source>Export folder to Downloads</source>
+            <translation>Извоз папки на Скачење</translation>
+        </message>
+        <message>
+            <source>Exporting offline folder</source>
+            <translation>Извоз у офлайн папку</translation>
+        </message>
+        <message>
+            <source>Remove offline copy</source>
+            <translation>Улучити копију офлајн</translation>
+        </message>
+        <message>
+            <source>Removing offline copy</source>
+            <translation>Узимање офлајн копије</translation>
+        </message>
+        <message>
+            <source>Copy diagnostic report</source>
+            <translation>Копирање дијагностичког извештаја</translation>
+        </message>
+        <message>
+            <source>Offline</source>
+            <translation>Офлајн</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>Предаци</translation>
+        </message>
+        <message>
+            <source>Sync and backup</source>
+            <translation>Синхронизација и резервна опрема</translation>
+        </message>
+        <message>
+            <source>Offline storage</source>
+            <translation>Очување офлайн</translation>
+        </message>
+        <message>
+            <source>Unlock offline storage</source>
+            <translation>Откључи складиштење офлајн</translation>
+        </message>
+        <message>
+            <source>Remember sign-in</source>
+            <translation>Сети се пријаве</translation>
+        </message>
+        <message>
             <source>File type</source>
             <translation>Тип датотеке</translation>
+        </message>
+        <message>
+            <source>No matching offline files.</source>
+            <translation>Нема одговарајућих офлајн датотекова.</translation>
+        </message>
+        <message>
+            <source>Nothing here yet.</source>
+            <translation>Ништа још није овде.</translation>
         </message>
     </context>
     <context>
@@ -4421,12 +4513,12 @@
             <translation>Отkljuчајте ПДФ</translation>
         </message>
         <message>
-            <source>%1 of %2</source>
-            <translation>Укупно %1 од %2</translation>
-        </message>
-        <message>
             <source>Previous</source>
             <translation>Предишње</translation>
+        </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation>Укупно %1 од %2</translation>
         </message>
         <message>
             <source>Next</source>
@@ -4514,6 +4606,48 @@
         <message>
             <source>Storage</source>
             <translation>Схрањеност</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewZoom</name>
+        <message>
+            <source>Zoom out</source>
+            <translation>Zoom out</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Reset zoom</source>
+            <translation>Reset zoom</translation>
+        </message>
+        <message>
+            <source>Zoom in</source>
+            <translation>Убрзајте</translation>
+        </message>
+    </context>
+    <context>
+        <name>ProfileCleanupDialog</name>
+        <message>
+            <source>Clean up saved profile</source>
+            <translation>Очисти сачувани профил</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Продолжите</translation>
+        </message>
+        <message>
+            <source>Delete encrypted offline copies</source>
+            <translation>Избриши шифроване копије ван мреже</translation>
+        </message>
+        <message>
+            <source>Remove %1 from this phone?</source>
+            <translation>Уклонити %1 са овог телефона?</translation>
+        </message>
+        <message>
+            <source>Removing the offline key makes any remaining copies unreadable.</source>
+            <translation>Након уклањања кључа ван мреже преостале копије неће моћи да се читају.</translation>
         </message>
     </context>
     <context>
@@ -4661,12 +4795,20 @@
             <translation>Одбацивање прогреса преузимања</translation>
         </message>
         <message>
+            <source>Check cloud destination</source>
+            <translation>Провери одредиште у облаку</translation>
+        </message>
+        <message>
             <source>Retry now</source>
             <translation>Покушајте поново.</translation>
         </message>
         <message>
             <source>Run this transfer next</source>
             <translation>Проведите овај трансфер следеће</translation>
+        </message>
+        <message>
+            <source>Allow upload retry</source>
+            <translation>Дозволи поновни покушај отпремања</translation>
         </message>
         <message>
             <source>Move to front</source>
@@ -4679,14 +4821,6 @@
         <message>
             <source>Remove from queue</source>
             <translation>Увези из очере</translation>
-        </message>
-        <message>
-            <source>Allow upload retry</source>
-            <translation>Дозволи поновни покушај отпремања</translation>
-        </message>
-        <message>
-            <source>Check cloud destination</source>
-            <translation>Провери одредиште у облаку</translation>
         </message>
     </context>
     <context>
@@ -4712,6 +4846,10 @@
             <translation>Избрани рачун има сигурну операцију складиштења док се не опорави.</translation>
         </message>
         <message>
+            <source>Secure storage did not confirm the change. Restart the phone before recovery.</source>
+            <translation>Запештење није потврдило промену.</translation>
+        </message>
+        <message>
             <source>The saved account needs recovery.</source>
             <translation>Сачувана рачуна треба да се опорави.</translation>
         </message>
@@ -4728,16 +4866,16 @@
             <translation>Запештена складиштења није одговорила.</translation>
         </message>
         <message>
-            <source>Secure storage did not confirm the change. Restart the phone before recovery.</source>
-            <translation>Запештење није потврдило промену.</translation>
-        </message>
-        <message>
             <source>Secure storage request refused.</source>
             <translation>Захтева за сигурно складиштење одбијена.</translation>
         </message>
         <message>
             <source>Secure storage outcome uncertain (service code %1). Restart the phone before recovery. Revoke uncertain remote sessions in the official client.</source>
             <translation>Запетни исход складиштења несигурни (код услуге %1). Презачајте телефон пре опоравака.</translation>
+        </message>
+        <message>
+            <source>This saved sign-in has no offline storage key.</source>
+            <translation>Овај записан пријављивање нема офлајн кључ за складиштење.</translation>
         </message>
         <message>
             <source>Retry the saved sign-in to authenticate.</source>
@@ -4796,10 +4934,6 @@
             <translation>Отkljuчавање прекинуто закључањем екрана.</translation>
         </message>
         <message>
-            <source>This saved sign-in has no offline storage key.</source>
-            <translation>Овај записан пријављивање нема офлајн кључ за складиштење.</translation>
-        </message>
-        <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
             <translation>Зачувана сесија MEGA је неважна.</translation>
         </message>
@@ -4819,9 +4953,25 @@
             <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
             <translation>Пробајте поново са отвореном Мегафишем и отвореним екраном.</translation>
         </message>
+        <message>
+            <source>This saved profile belongs to a different app identity.</source>
+            <translation>Овај сачувани профил припада другом идентитету апликације.</translation>
+        </message>
+        <message>
+            <source>Sailfish Secrets denied profile removal.</source>
+            <translation>Sailfish Secrets није дозволио уклањање профила.</translation>
+        </message>
+        <message>
+            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
+            <translation>Пријава је уклоњена. Поновите чишћење да бисте уклонили копије ван мреже.</translation>
+        </message>
     </context>
     <context>
         <name>RememberedSignInPage</name>
+        <message>
+            <source>Unlock offline storage</source>
+            <translation>Откључи складиштење офлајн</translation>
+        </message>
         <message>
             <source>Remember sign-in</source>
             <translation>Сети се пријаве</translation>
@@ -4835,24 +4985,12 @@
             <translation>Прво се пријави на Мега, а затим врати се овде.</translation>
         </message>
         <message>
-            <source>Wait for the current operation to finish.</source>
-            <translation>Чекајте да се садашња операција заврши.</translation>
-        </message>
-        <message>
-            <source>Save a protected session and enable encrypted offline storage.</source>
-            <translation>Сачувајте заштићану сесију и омогућите шифроване офлајн складиштење.</translation>
-        </message>
-        <message>
             <source>Update saved sign-in</source>
             <translation>Обнављање спасана пријава</translation>
         </message>
         <message>
             <source>Save this sign-in</source>
             <translation>Сачувајте овај пријављивање</translation>
-        </message>
-        <message>
-            <source>Unlock offline storage</source>
-            <translation>Откључи складиштење офлајн</translation>
         </message>
         <message>
             <source>Open Offline files</source>
@@ -4896,10 +5034,6 @@
         <message>
             <source>Keep download progress</source>
             <translation>Продолжите да преузимате напредак</translation>
-        </message>
-        <message>
-            <source>Keep a private partial file in the destination so this download can continue after an interruption.</source>
-            <translation>Држите частну парцијску фајл у дестинацији тако да се овај преузимање може наставити након прекида.</translation>
         </message>
         <message>
             <source>Choose destination</source>
@@ -5158,12 +5292,12 @@
             <translation>Да се направи доступна офлајн</translation>
         </message>
         <message>
-            <source>Remove from favourites</source>
-            <translation>Увезети из омиљених</translation>
-        </message>
-        <message>
             <source>Add to favourites</source>
             <translation>Додајте у омиљене</translation>
+        </message>
+        <message>
+            <source>Remove from favourites</source>
+            <translation>Увезети из омиљених</translation>
         </message>
         <message>
             <source>Move to Rubbish Bin</source>
@@ -5184,6 +5318,25 @@
         <message>
             <source>Items</source>
             <translation>Покупљачи</translation>
+        </message>
+    </context>
+    <context>
+        <name>SelectionControls</name>
+        <message>
+            <source>Exit selection</source>
+            <translation>Избор излаза</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <translation>Сви су</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Clear</translation>
+        </message>
+        <message>
+            <source>Actions</source>
+            <translation>Акције</translation>
         </message>
     </context>
     <context>
@@ -5209,24 +5362,24 @@
             <translation>Потврди</translation>
         </message>
         <message>
-            <source>Save this MEGA session with the existing offline encryption key.</source>
-            <translation>Сачувајте ову сесију MEGA са постојећим кључем за шифрење офлајн.</translation>
-        </message>
-        <message>
-            <source>Sailfish protects your saved sign-in and offline encryption key. DriveFish M will try to resume automatically when your phone is unlocked.</source>
-            <translation>Мегафиш ће покушати да се аутоматски настави када је ваш телефон отклучен.</translation>
-        </message>
-        <message>
-            <source>End the current MEGA session.</source>
-            <translation>Заврши седницу Мега.</translation>
-        </message>
-        <message>
             <source>Remove the saved credential and offline key from this phone. The remote MEGA session stays active.</source>
             <translation>Узимите сачуване акредитације и ключе офлайн из телефона.</translation>
         </message>
     </context>
     <context>
         <name>SettingsPage</name>
+        <message>
+            <source>About</source>
+            <translation>О томе</translation>
+        </message>
+        <message>
+            <source>DriveFish M %1</source>
+            <translation>DriveFish M %1</translation>
+        </message>
+        <message>
+            <source>Copy diagnostic report</source>
+            <translation>Копирање дијагностичког извештаја</translation>
+        </message>
         <message>
             <source>Settings</source>
             <translation>Постављања</translation>
@@ -5240,12 +5393,24 @@
             <translation>Увид</translation>
         </message>
         <message>
-            <source>Ambience, file layout and text size</source>
-            <translation>Округа, распоред датотеке и величина текста</translation>
+            <source>Storage</source>
+            <translation>Схрањеност</translation>
+        </message>
+        <message>
+            <source>Account</source>
+            <translation>Налог</translation>
+        </message>
+        <message>
+            <source>MEGA account</source>
+            <translation>Мега рачун</translation>
         </message>
         <message>
             <source>Language</source>
             <translation>Језик</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>Предаци</translation>
         </message>
         <message>
             <source>Privacy and security</source>
@@ -5282,46 +5447,6 @@
         <message>
             <source>Not saved</source>
             <translation>Не спасана</translation>
-        </message>
-        <message>
-            <source>Device authentication protects remembered credentials. The worker is cleared on screen-off or touch lock; with automatic background sync off, ordinary app switching retains the worker for up to five minutes.</source>
-            <translation>Аутентификација уређаја штити запамћена идентификација. Радник се очисти на скрин-оф или тач-лок; при аутоматској синхронизацији позадини, обично пребацивање апликације задржава радника до пет минута.</translation>
-        </message>
-        <message>
-            <source>About</source>
-            <translation>О томе</translation>
-        </message>
-        <message>
-            <source>DriveFish M %1</source>
-            <translation>DriveFish M %1</translation>
-        </message>
-        <message>
-            <source>Copy diagnostic report</source>
-            <translation>Копирање дијагностичког извештаја</translation>
-        </message>
-        <message>
-            <source>MEGA account</source>
-            <translation>Мега рачун</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>Предаци</translation>
-        </message>
-        <message>
-            <source>Account</source>
-            <translation>Налог</translation>
-        </message>
-        <message>
-            <source>Cloud storage</source>
-            <translation>Складиште у облаку</translation>
-        </message>
-        <message>
-            <source>Storage</source>
-            <translation>Схрањеност</translation>
-        </message>
-        <message>
-            <source>Download and sync folders</source>
-            <translation>Download and sync folders</translation>
         </message>
     </context>
     <context>
@@ -5418,6 +5543,41 @@ Close and reopen the app.</source>
         </message>
     </context>
     <context>
+        <name>StorageSettingsPage</name>
+        <message>
+            <source>Storage</source>
+            <translation>Схрањеност</translation>
+        </message>
+        <message>
+            <source>Default download folder</source>
+            <translation>Default download folder</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Свлачење</translation>
+        </message>
+        <message>
+            <source>Default sync folder</source>
+            <translation>Default sync folder</translation>
+        </message>
+        <message>
+            <source>Documents/DriveFish M</source>
+            <translation>Documents/DriveFish M</translation>
+        </message>
+        <message>
+            <source>Reset default folders</source>
+            <translation>Reset default folders</translation>
+        </message>
+        <message>
+            <source>Offline storage</source>
+            <translation>Очување офлайн</translation>
+        </message>
+        <message>
+            <source>Unlock offline storage</source>
+            <translation>Откључи складиштење офлајн</translation>
+        </message>
+    </context>
+    <context>
         <name>SyncComparisonPage</name>
         <message>
             <source>Compare copies</source>
@@ -5467,6 +5627,10 @@ Close and reopen the app.</source>
             <translation>Синхронизација само за преузимање</translation>
         </message>
         <message>
+            <source>Choose device or memory card folder</source>
+            <translation>Choose device or memory card folder</translation>
+        </message>
+        <message>
             <source>Camera roll</source>
             <translation>Снимка</translation>
         </message>
@@ -5493,10 +5657,6 @@ Close and reopen the app.</source>
         <message>
             <source>Sync changes in both directions. The local folder is readable by other apps. Use Offline files for an encrypted local copy.</source>
             <translation>Синхронизујте промене у оба права. Локална папша је читама за друге апликације. Користете офлайн датотеке за шифроване локалне копије.</translation>
-        </message>
-        <message>
-            <source>Choose device or memory card folder</source>
-            <translation>Choose device or memory card folder</translation>
         </message>
     </context>
     <context>
@@ -5720,30 +5880,37 @@ Close and reopen the app.</source>
         </message>
     </context>
     <context>
-        <name>SyncsPage</name>
-        <message>
-            <source>Camera backup</source>
-            <translation>Камера за резервну помоћ</translation>
-        </message>
+        <name>SyncSettingsPage</name>
         <message>
             <source>Sync and backup</source>
             <translation>Синхронизација и резервна опрема</translation>
         </message>
         <message>
-            <source>Unlock remembered sign-in to manage sync.</source>
-            <translation>Отключите запамћену пријаву за управљање синхронизацијом.</translation>
+            <source>Automatic sync</source>
+            <translation>Автоматска синхронизација</translation>
         </message>
         <message>
-            <source>Choose where to back up photos and videos from your camera roll.</source>
-            <translation>Изаберете где да направите копију фотографија и видео снимка из рола камере.</translation>
+            <source>Sync while minimised</source>
+            <translation>Синхронизација док је минимумизована</translation>
         </message>
         <message>
-            <source>Open a folder in Drive and choose Folder actions to set up sync.</source>
-            <translation>Отворите фаолдер у Драйву и одаберете Фаолдер акције за подешавање синхронизације.</translation>
+            <source>Automatic sync on Wi-Fi only</source>
+            <translation>Автоматска синхронизација само на Ви-Фи</translation>
         </message>
+        <message>
+            <source>Sync while locked or closed</source>
+            <translation>Синхронизација док је закључана или затворена</translation>
+        </message>
+    </context>
+    <context>
+        <name>SyncsPage</name>
         <message>
             <source>Add camera backup</source>
             <translation>Додајте резервну копију камере</translation>
+        </message>
+        <message>
+            <source>Set up sync</source>
+            <translation>Устави синхронизацију</translation>
         </message>
         <message>
             <source>Automatic sync settings</source>
@@ -5754,16 +5921,28 @@ Close and reopen the app.</source>
             <translation>Спрети синхронизацију струје</translation>
         </message>
         <message>
+            <source>Camera backup</source>
+            <translation>Камера за резервну помоћ</translation>
+        </message>
+        <message>
+            <source>Sync and backup</source>
+            <translation>Синхронизација и резервна опрема</translation>
+        </message>
+        <message>
+            <source>Browse Drive from Files</source>
+            <translation>Прегледај диск из апликације Датотеке</translation>
+        </message>
+        <message>
+            <source>Download-only sync</source>
+            <translation>Синхронизација само за преузимање</translation>
+        </message>
+        <message>
             <source>%1 conflicts to review</source>
             <translation>%1 сукоби који треба прегледати</translation>
         </message>
         <message>
             <source>Paused</source>
             <translation>Пауза</translation>
-        </message>
-        <message>
-            <source>Download-only sync</source>
-            <translation>Синхронизација само за преузимање</translation>
         </message>
         <message>
             <source>Upload-only backup</source>
@@ -5829,14 +6008,6 @@ Close and reopen the app.</source>
             <source>Resolve conflict</source>
             <translation>Решавање сукоба</translation>
         </message>
-        <message>
-            <source>Browse Drive from Files</source>
-            <translation>Прегледај диск из апликације Датотеке</translation>
-        </message>
-        <message>
-            <source>Set up sync</source>
-            <translation>Устави синхронизацију</translation>
-        </message>
     </context>
     <context>
         <name>TransferDetailsPage</name>
@@ -5881,10 +6052,76 @@ Close and reopen the app.</source>
         </message>
     </context>
     <context>
+        <name>TransferSettingsPage</name>
+        <message>
+            <source>Transfers</source>
+            <translation>Предаци</translation>
+        </message>
+        <message>
+            <source>Download location</source>
+            <translation>Место преузимања</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Свлачење</translation>
+        </message>
+        <message>
+            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep DriveFish M open during transfers.</source>
+            <translation>Индивидуални преузимања и спасавања су поддржава файлове до 8 ГИБ. Држите МегаФиш отворене током преноса.</translation>
+        </message>
+        <message>
+            <source>Transfer speed limits</source>
+            <translation>Преграничне брзине преноса</translation>
+        </message>
+        <message>
+            <source>Manual transfers on Wi-Fi only</source>
+            <translation>Ручни преводи само на Ви-Фи</translation>
+        </message>
+        <message>
+            <source>Continue queue after a failed transfer</source>
+            <translation>Продолжите очеку након неуспешног преноса</translation>
+        </message>
+        <message>
+            <source>Parallel queue transfers</source>
+            <translation>Предаје у паралелном реду</translation>
+        </message>
+        <message>
+            <source>Keep download progress</source>
+            <translation>Продолжите да преузимате напредак</translation>
+        </message>
+        <message>
+            <source>Keep upload progress</source>
+            <translation>Сачувај напредак отпремања</translation>
+        </message>
+    </context>
+    <context>
+        <name>TransferSummary</name>
+        <message>
+            <source>Downloading</source>
+            <translation>Стварање</translation>
+        </message>
+        <message>
+            <source>Uploading</source>
+            <translation>Улаз</translation>
+        </message>
+    </context>
+    <context>
         <name>TransfersPage</name>
+        <message>
+            <source>Remove interrupted folder copy</source>
+            <translation>Уклони прекинуто копирање фасцикле</translation>
+        </message>
         <message>
             <source>Stop waiting for a connection</source>
             <translation>Престани да чекаш везе.</translation>
+        </message>
+        <message>
+            <source>Pause after active files</source>
+            <translation>Пауза након активних датотекија</translation>
+        </message>
+        <message>
+            <source>Run queue</source>
+            <translation>Изведите очеку</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
@@ -5893,10 +6130,6 @@ Close and reopen the app.</source>
         <message>
             <source>Clearing transfer history</source>
             <translation>Прочишћење историје преноса</translation>
-        </message>
-        <message>
-            <source>Pause after active files</source>
-            <translation>Пауза након активних датотекија</translation>
         </message>
         <message>
             <source>Transfers</source>
@@ -5909,70 +6142,6 @@ Close and reopen the app.</source>
         <message>
             <source>History</source>
             <translation>Историја</translation>
-        </message>
-        <message>
-            <source>Resume file</source>
-            <translation>Файл резюме</translation>
-        </message>
-        <message>
-            <source>Pause file</source>
-            <translation>Пауза датотека</translation>
-        </message>
-        <message>
-            <source>Cancel transfer</source>
-            <translation>Откренути трансфер</translation>
-        </message>
-        <message>
-            <source>The download will continue when the connection returns.</source>
-            <translation>Скачање ће се наставити када се врне веза.</translation>
-        </message>
-        <message>
-            <source>Queue · %1</source>
-            <translation>Трговања · %1</translation>
-        </message>
-        <message>
-            <source>Run queue</source>
-            <translation>Изведите очеку</translation>
-        </message>
-        <message>
-            <source>No files in the queue.</source>
-            <translation>Нема датотекије у очеви.</translation>
-        </message>
-        <message>
-            <source>Unlock offline storage to use the transfer queue.</source>
-            <translation>Откључи офлајн складиштење за употребу редове преноса.</translation>
-        </message>
-        <message>
-            <source>Current transfer</source>
-            <translation>Текући пренос</translation>
-        </message>
-        <message>
-            <source>Queued</source>
-            <translation>У реду</translation>
-        </message>
-        <message>
-            <source>Recent transfers</source>
-            <translation>Недавни преводи</translation>
-        </message>
-        <message>
-            <source>Finished transfers appear here.</source>
-            <translation>Довршени преводи су овде.</translation>
-        </message>
-        <message>
-            <source>Allow upload retry</source>
-            <translation>Дозволи поновни покушај отпремања</translation>
-        </message>
-        <message>
-            <source>Check cloud destination</source>
-            <translation>Провери одредиште у облаку</translation>
-        </message>
-        <message>
-            <source>Remove interrupted folder copy</source>
-            <translation>Уклони прекинуто копирање фасцикле</translation>
-        </message>
-        <message>
-            <source>Resume folder copy</source>
-            <translation>Настави копирање фасцикле</translation>
         </message>
         <message>
             <source>Transfer type</source>
@@ -5995,8 +6164,64 @@ Close and reopen the app.</source>
             <translation>Filter by filename</translation>
         </message>
         <message>
+            <source>Current transfer</source>
+            <translation>Текући пренос</translation>
+        </message>
+        <message>
+            <source>Resume file</source>
+            <translation>Файл резюме</translation>
+        </message>
+        <message>
+            <source>Pause file</source>
+            <translation>Пауза датотека</translation>
+        </message>
+        <message>
+            <source>Cancel transfer</source>
+            <translation>Откренути трансфер</translation>
+        </message>
+        <message>
+            <source>The download will continue when the connection returns.</source>
+            <translation>Скачање ће се наставити када се врне веза.</translation>
+        </message>
+        <message>
+            <source>Resume folder copy</source>
+            <translation>Настави копирање фасцикле</translation>
+        </message>
+        <message>
+            <source>Allow upload retry</source>
+            <translation>Дозволи поновни покушај отпремања</translation>
+        </message>
+        <message>
+            <source>Check cloud destination</source>
+            <translation>Провери одредиште у облаку</translation>
+        </message>
+        <message>
+            <source>Recent transfers</source>
+            <translation>Недавни преводи</translation>
+        </message>
+        <message>
+            <source>Queue · %1</source>
+            <translation>Трговања · %1</translation>
+        </message>
+        <message>
+            <source>Queued</source>
+            <translation>У реду</translation>
+        </message>
+        <message>
             <source>No matching transfers.</source>
             <translation>No matching transfers.</translation>
+        </message>
+        <message>
+            <source>Finished transfers appear here.</source>
+            <translation>Довршени преводи су овде.</translation>
+        </message>
+        <message>
+            <source>No files in the queue.</source>
+            <translation>Нема датотекије у очеви.</translation>
+        </message>
+        <message>
+            <source>Unlock offline storage to use the transfer queue.</source>
+            <translation>Откључи офлајн складиштење за употребу редове преноса.</translation>
         </message>
     </context>
     <context>
@@ -6038,22 +6263,6 @@ Close and reopen the app.</source>
             <translation>У једном папчику</translation>
         </message>
         <message>
-            <source>Files and folders</source>
-            <translation>Файлови и папки</translation>
-        </message>
-        <message>
-            <source>No eligible files here.</source>
-            <translation>Нема пријављивих датотеки.</translation>
-        </message>
-        <message>
-            <source>Clear %1 selected</source>
-            <translation>Избрано је очишћење %1</translation>
-        </message>
-        <message>
-            <source>Selected</source>
-            <translation>Избрани</translation>
-        </message>
-        <message>
             <source>Deselect this folder</source>
             <translation>Deselect this folder</translation>
         </message>
@@ -6062,12 +6271,28 @@ Close and reopen the app.</source>
             <translation>Select this folder</translation>
         </message>
         <message>
+            <source>Files and folders</source>
+            <translation>Файлови и папки</translation>
+        </message>
+        <message>
+            <source>No eligible files here.</source>
+            <translation>Нема пријављивих датотеки.</translation>
+        </message>
+        <message>
             <source>Select a file up to 8 GiB.</source>
             <translation>Select a file up to 8 GiB.</translation>
         </message>
         <message>
             <source>Open a folder to browse it, or tap its selection icon.</source>
             <translation>Open a folder to browse it, or tap its selection icon.</translation>
+        </message>
+        <message>
+            <source>Clear %1 selected</source>
+            <translation>Избрано је очишћење %1</translation>
+        </message>
+        <message>
+            <source>Selected</source>
+            <translation>Избрани</translation>
         </message>
         <message>
             <source>Deselect folder</source>
@@ -6118,304 +6343,10 @@ Close and reopen the app.</source>
         </message>
     </context>
     <context>
-        <name>DriveFilesPage</name>
-        <message>
-            <source>Browse Drive from Files</source>
-            <translation>Прегледај диск из апликације Датотеке</translation>
-        </message>
-        <message>
-            <source>Copy folder path</source>
-            <translation>Копирај путању фасцикле</translation>
-        </message>
-        <message>
-            <source>Download-only sync</source>
-            <translation>Синхронизација само за преузимање</translation>
-        </message>
-        <message>
-            <source>Live MEGA Drive</source>
-            <translation>Директан приступ диску MEGA</translation>
-        </message>
-        <message>
-            <source>Local folder</source>
-            <translation>Локална фасцикла</translation>
-        </message>
-        <message>
-            <source>Open local folder</source>
-            <translation>Отвори локални папче</translation>
-        </message>
-        <message>
-            <source>Sync now</source>
-            <translation>Синхронизирајте сада</translation>
-        </message>
-        <message>
-            <source>Choose cloud folder</source>
-            <translation>Изабери фасциклу у облаку</translation>
-        </message>
-    </context>
-    <context>
-        <name>SyncSettingsPage</name>
-        <message>
-            <source>Sync and backup</source>
-            <translation>Синхронизација и резервна опрема</translation>
-        </message>
-        <message>
-            <source>Automatic sync</source>
-            <translation>Автоматска синхронизација</translation>
-        </message>
-        <message>
-            <source>Watch local sync folders and check for cloud changes on each pair’s schedule. Offline copies refresh every 15 minutes.</source>
-            <translation>Проверите локалне синхронизационе фаље и проверите да ли се промени облак на распореду сваког пара.</translation>
-        </message>
-        <message>
-            <source>Sync while minimized</source>
-            <translation>Синхронизација док је минимумизована</translation>
-        </message>
-        <message>
-            <source>Runs while DriveFish M is open and the screen is unlocked. Pauses when the screen turns off.</source>
-            <translation>Почиње док је МегаФиш отворен и екран је отворен.</translation>
-        </message>
-        <message>
-            <source>Automatic sync on Wi-Fi only</source>
-            <translation>Автоматска синхронизација само на Ви-Фи</translation>
-        </message>
-        <message>
-            <source>Sync while locked or closed</source>
-            <translation>Синхронизација док је закључана или затворена</translation>
-        </message>
-        <message>
-            <source>Allows the background service to use this account’s saved MEGA session and sync folders while the phone is awake. Sailfish must make the saved credential available without a prompt.</source>
-            <translation>Дозвољава сервису позадини да користи ову сесију MEGA-а и синхронизује фаље док телефон је будан.</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSettingsPage</name>
-        <message>
-            <source>Transfers</source>
-            <translation>Предаци</translation>
-        </message>
-        <message>
-            <source>Download location</source>
-            <translation>Место преузимања</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Свлачење</translation>
-        </message>
-        <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep DriveFish M open during transfers.</source>
-            <translation>Индивидуални преузимања и спасавања су поддржава файлове до 8 ГИБ. Држите МегаФиш отворене током преноса.</translation>
-        </message>
-        <message>
-            <source>Transfer speed limits</source>
-            <translation>Преграничне брзине преноса</translation>
-        </message>
-        <message>
-            <source>Manual transfers on Wi-Fi only</source>
-            <translation>Ручни преводи само на Ви-Фи</translation>
-        </message>
-        <message>
-            <source>Applies to uploads, downloads and the transfer queue.</source>
-            <translation>Обезбеђује се у вези са преузимањем, преузимањем и чеком преноса.</translation>
-        </message>
-        <message>
-            <source>Continue queue after a failed transfer</source>
-            <translation>Продолжите очеку након неуспешног преноса</translation>
-        </message>
-        <message>
-            <source>Keep failed files in the queue for review.</source>
-            <translation>Држите неуспешне датотеке у очеви за преглед.</translation>
-        </message>
-        <message>
-            <source>Parallel queue transfers</source>
-            <translation>Предаје у паралелном реду</translation>
-        </message>
-        <message>
-            <source>Start up to three consecutive uploads or downloads together.</source>
-            <translation>Почните са три узастопне преузимања или преузимања заједно.</translation>
-        </message>
-        <message>
-            <source>Keep download progress</source>
-            <translation>Продолжите да преузимате напредак</translation>
-        </message>
-        <message>
-            <source>Keep a private partial file in the destination so this download can continue after an interruption.</source>
-            <translation>Држите частну парцијску фајл у дестинацији тако да се овај преузимање може наставити након прекида.</translation>
-        </message>
-        <message>
-            <source>Keep upload progress</source>
-            <translation>Сачувај напредак отпремања</translation>
-        </message>
-        <message>
-            <source>Resume uploads while MEGA still accepts the upload session.</source>
-            <translation>Настави отпремање док MEGA још прихвата сесију отпремања.</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSummary</name>
-        <message>
-            <source>Downloading</source>
-            <translation>Стварање</translation>
-        </message>
-        <message>
-            <source>Uploading</source>
-            <translation>Улаз</translation>
-        </message>
-    </context>
-    <context>
-        <name>CloudBrowserPage</name>
-        <message>
-            <source>Cloud drive</source>
-            <translation>Стручни диск</translation>
-        </message>
-    </context>
-    <context>
-        <name>DriveShortcuts</name>
-        <message>
-            <source>Favourites</source>
-            <translation>Улюбљени</translation>
-        </message>
-        <message>
-            <source>Recent files</source>
-            <translation>Недавни датотеке</translation>
-        </message>
-        <message>
-            <source>Shared</source>
-            <translation>Сподељена</translation>
-        </message>
-        <message>
-            <source>Rubbish Bin</source>
-            <translation>Корпа</translation>
-        </message>
-        <message>
-            <source>Photos</source>
-            <translation>Фотографије</translation>
-        </message>
-        <message>
-            <source>Settings</source>
-            <translation>Постављања</translation>
-        </message>
-    </context>
-    <context>
-        <name>SelectionControls</name>
-        <message>
-            <source>Exit selection</source>
-            <translation>Избор излаза</translation>
-        </message>
-        <message>
-            <source>Actions</source>
-            <translation>Акције</translation>
-        </message>
-        <message>
-            <source>All</source>
-            <translation>Сви су</translation>
-        </message>
-        <message>
-            <source>Clear</source>
-            <translation>Clear</translation>
-        </message>
-    </context>
-    <context>
         <name>WorkspaceHeading</name>
         <message>
             <source>Back</source>
             <translation>Назад</translation>
-        </message>
-    </context>
-    <context>
-        <name>DeviceLocations</name>
-        <message>
-            <source>Location</source>
-            <translation>Местоположение</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Свлачење</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>Документи</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>Снимке</translation>
-        </message>
-        <message>
-            <source>Videos</source>
-            <translation>Видео</translation>
-        </message>
-        <message>
-            <source>Music</source>
-            <translation>Музика</translation>
-        </message>
-        <message>
-            <source>Memory card</source>
-            <translation>Memory card</translation>
-        </message>
-        <message>
-            <source>Internal storage</source>
-            <translation>Internal storage</translation>
-        </message>
-        <message>
-            <source>Public</source>
-            <translation>Public</translation>
-        </message>
-    </context>
-    <context>
-        <name>PreviewZoom</name>
-        <message>
-            <source>Zoom out</source>
-            <translation>Zoom out</translation>
-        </message>
-        <message>
-            <source>%1%</source>
-            <translation>%1%</translation>
-        </message>
-        <message>
-            <source>Reset zoom</source>
-            <translation>Reset zoom</translation>
-        </message>
-        <message>
-            <source>Zoom in</source>
-            <translation>Убрзајте</translation>
-        </message>
-    </context>
-    <context>
-        <name>StorageSettingsPage</name>
-        <message>
-            <source>Storage</source>
-            <translation>Схрањеност</translation>
-        </message>
-        <message>
-            <source>Default download folder</source>
-            <translation>Default download folder</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Свлачење</translation>
-        </message>
-        <message>
-            <source>Default sync folder</source>
-            <translation>Default sync folder</translation>
-        </message>
-        <message>
-            <source>Documents/DriveFish M</source>
-            <translation>Documents/DriveFish M</translation>
-        </message>
-        <message>
-            <source>DriveFish M creates a subfolder here for each new sync pair unless you choose a folder when setting it up.</source>
-            <translation>DriveFish M creates a subfolder here for each new sync pair unless you choose a folder when setting it up.</translation>
-        </message>
-        <message>
-            <source>Reset default folders</source>
-            <translation>Reset default folders</translation>
-        </message>
-        <message>
-            <source>Offline storage</source>
-            <translation>Очување офлайн</translation>
-        </message>
-        <message>
-            <source>Unlock offline storage</source>
-            <translation>Откључи складиштење офлајн</translation>
         </message>
     </context>
 </TS>

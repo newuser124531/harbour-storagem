@@ -19,13 +19,11 @@ Page {
                 width: parent.width - 2*x
                 wrapMode: Text.Wrap
                 textFormat: Text.PlainText
-                text: (liveAccount.hasSavedSession && !liveAccount.offlineReady ? liveAccount.offlineStorageMessage :
-                       liveAccount.storageMessage) || (liveAccount.hasSavedSession
-                    ? liveAccount.offlineStorageMessage
-                    : !liveAccount.secureStorageAvailable ? qsTr("Secure storage is unavailable.")
-                    : !liveAccount.sessionActive ? qsTr("Sign in to MEGA first, then return here.")
-                    : liveAccount.busy ? qsTr("Wait for the current operation to finish.")
-                    : qsTr("Save a protected session and enable encrypted offline storage."))
+                visible: text !== ""
+                text: liveAccount.storageMessage ||
+                      (!liveAccount.secureStorageAvailable ? qsTr("Secure storage is unavailable.") :
+                       !liveAccount.hasSavedSession && !liveAccount.sessionActive ?
+                           qsTr("Sign in to MEGA first, then return here.") : "")
             }
 
             BusyIndicator {

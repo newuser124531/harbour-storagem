@@ -41,10 +41,9 @@ Page {
                 x: Theme.horizontalPageMargin
                 width: parent.width - 2*x
                 text: liveAccount.syncing ? liveAccount.status :
-                    !liveAccount.offlineReady ? qsTr("Unlock remembered sign-in to manage sync.") :
-                    !page.visiblePairs.length && page.cameraOnly ? qsTr("Choose where to back up photos and videos from your camera roll.") :
-                    !page.visiblePairs.length ? qsTr("Open a folder in Drive and choose Folder actions to set up sync.") :
-                    liveAccount.status
+                      !liveAccount.offlineReady ? liveAccount.offlineStorageMessage : ""
+                visible: text !== ""
+                textFormat: Text.PlainText
                 wrapMode: Text.Wrap
             }
             HubRow {

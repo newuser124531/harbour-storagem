@@ -7,6 +7,14 @@
             <source>Diagnostic report copied</source>
             <translation>Diagnostiko-txostena kopiatu da</translation>
         </message>
+        <message>
+            <source>An unofficial Sailfish OS client for MEGA cloud storage.</source>
+            <translation>MEGA hodeiko biltegirako Sailfish OS bezero ez-ofiziala.</translation>
+        </message>
+        <message>
+            <source>MEGA Terms of Service</source>
+            <translation>MEGAren zerbitzu-baldintzak</translation>
+        </message>
     </context>
     <context>
         <name>AccountAccessPage</name>
@@ -406,20 +414,28 @@
             <translation>Itxura</translation>
         </message>
         <message>
-            <source>Background</source>
-            <translation>Atzekoa</translation>
+            <source>Preview</source>
+            <translation>Aurrezpena</translation>
         </message>
         <message>
-            <source>Plain</source>
-            <translation>- Ez dago arazorik.</translation>
+            <source>Documents</source>
+            <translation>Dokumentuak</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Karpeta</translation>
+        </message>
+        <message>
+            <source>Background</source>
+            <translation>Atzekoa</translation>
         </message>
         <message>
             <source>Sailfish Ambience</source>
             <translation>Arrain-jauziaren ingurune</translation>
         </message>
         <message>
-            <source>Files</source>
-            <translation>Fitxategiak</translation>
+            <source>Plain</source>
+            <translation>- Ez dago arazorik.</translation>
         </message>
         <message>
             <source>List density</source>
@@ -436,22 +452,6 @@
         <message>
             <source>Comfortable</source>
             <translation>Erosoak</translation>
-        </message>
-        <message>
-            <source>Grid view in Drive</source>
-            <translation>Drive-n sarearen ikuspegia</translation>
-        </message>
-        <message>
-            <source>Preview</source>
-            <translation>Aurrezpena</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>Dokumentuak</translation>
-        </message>
-        <message>
-            <source>Folder</source>
-            <translation>Karpeta</translation>
         </message>
         <message>
             <source>Text size</source>
@@ -484,6 +484,14 @@
         <message>
             <source>Reset size and spacing</source>
             <translation>Berrezarri tamaina eta tartea</translation>
+        </message>
+        <message>
+            <source>Files</source>
+            <translation>Fitxategiak</translation>
+        </message>
+        <message>
+            <source>Grid view in Drive</source>
+            <translation>Drive-n sarearen ikuspegia</translation>
         </message>
     </context>
     <context>
@@ -589,7 +597,22 @@
         </message>
     </context>
     <context>
+        <name>CloudBrowserPage</name>
+        <message>
+            <source>Cloud drive</source>
+            <translation>Hodeiaren bidez</translation>
+        </message>
+    </context>
+    <context>
         <name>CloudFileRow</name>
+        <message>
+            <source>Selected</source>
+            <translation>Aukeratu</translation>
+        </message>
+        <message>
+            <source>Select items</source>
+            <translation>Aukeratu elementuak</translation>
+        </message>
         <message>
             <source>Folder access</source>
             <translation>Karpetara sartzea</translation>
@@ -627,14 +650,6 @@
             <translation>%1 · Kanpoan</translation>
         </message>
         <message>
-            <source>Selected</source>
-            <translation>Aukeratu</translation>
-        </message>
-        <message>
-            <source>Select items</source>
-            <translation>Aukeratu elementuak</translation>
-        </message>
-        <message>
             <source>Actions for %1</source>
             <translation>%1ko ekintzak</translation>
         </message>
@@ -642,8 +657,12 @@
     <context>
         <name>CloudGridTile</name>
         <message>
-            <source>Available offline</source>
-            <translation>Ez dago linean</translation>
+            <source>Selected</source>
+            <translation>Aukeratu</translation>
+        </message>
+        <message>
+            <source>Select items</source>
+            <translation>Aukeratu elementuak</translation>
         </message>
         <message>
             <source>Details</source>
@@ -662,20 +681,44 @@
             <translation>Ekintza gehiago</translation>
         </message>
         <message>
-            <source>Selected</source>
-            <translation>Aukeratu</translation>
-        </message>
-        <message>
-            <source>Select items</source>
-            <translation>Aukeratu elementuak</translation>
-        </message>
-        <message>
             <source>Actions for %1</source>
             <translation>%1ko ekintzak</translation>
+        </message>
+        <message>
+            <source>Available offline</source>
+            <translation>Ez dago linean</translation>
         </message>
     </context>
     <context>
         <name>CloudWorkspace</name>
+        <message>
+            <source>Select up to %1 items</source>
+            <translation>Aukeratu gehienez %1 elementu</translation>
+        </message>
+        <message>
+            <source>Select all</source>
+            <translation>Aukeratu guztiak</translation>
+        </message>
+        <message>
+            <source>Favourites</source>
+            <translation>Atseginak</translation>
+        </message>
+        <message>
+            <source>Recent files</source>
+            <translation>Artxiboak</translation>
+        </message>
+        <message>
+            <source>Shared</source>
+            <translation>Partekatuak</translation>
+        </message>
+        <message>
+            <source>Rubbish Bin</source>
+            <translation>Zakarrontzia</translation>
+        </message>
+        <message>
+            <source>Photos</source>
+            <translation>Argazkiak</translation>
+        </message>
         <message>
             <source>Search</source>
             <translation>Bilaketa</translation>
@@ -701,10 +744,6 @@
             <translation>%1 hautatu</translation>
         </message>
         <message>
-            <source>Select up to %1 items</source>
-            <translation>Aukeratu gehienez %1 elementu</translation>
-        </message>
-        <message>
             <source>Use this folder</source>
             <translation>Erabili karpeta hau</translation>
         </message>
@@ -717,8 +756,12 @@
             <translation>Igo</translation>
         </message>
         <message>
-            <source>Select all</source>
-            <translation>Aukeratu guztiak</translation>
+            <source>Offline</source>
+            <translation>Internetetik kanpo</translation>
+        </message>
+        <message>
+            <source>Select items</source>
+            <translation>Aukeratu elementuak</translation>
         </message>
         <message>
             <source>Search cloud drive</source>
@@ -737,8 +780,8 @@
             <translation>Karpetak</translation>
         </message>
         <message>
-            <source>Photos</source>
-            <translation>Argazkiak</translation>
+            <source>Filters</source>
+            <translation>Filters</translation>
         </message>
         <message>
             <source>Videos</source>
@@ -755,6 +798,10 @@
         <message>
             <source>Links</source>
             <translation>Loturak</translation>
+        </message>
+        <message>
+            <source>File Requests</source>
+            <translation>Artxiboen eskaerak</translation>
         </message>
         <message>
             <source>Open a different destination folder.</source>
@@ -816,38 +863,6 @@
             <source>Load more</source>
             <translation>Kargatu gehiago.</translation>
         </message>
-        <message>
-            <source>Favourites</source>
-            <translation>Atseginak</translation>
-        </message>
-        <message>
-            <source>Recent files</source>
-            <translation>Artxiboak</translation>
-        </message>
-        <message>
-            <source>Shared</source>
-            <translation>Partekatuak</translation>
-        </message>
-        <message>
-            <source>Rubbish Bin</source>
-            <translation>Zakarrontzia</translation>
-        </message>
-        <message>
-            <source>Select items</source>
-            <translation>Aukeratu elementuak</translation>
-        </message>
-        <message>
-            <source>File Requests</source>
-            <translation>Artxiboen eskaerak</translation>
-        </message>
-        <message>
-            <source>Offline</source>
-            <translation>Internetetik kanpo</translation>
-        </message>
-        <message>
-            <source>Filters</source>
-            <translation>Filters</translation>
-        </message>
     </context>
     <context>
         <name>ContactSecurityPage</name>
@@ -875,10 +890,6 @@
     <context>
         <name>CoverPage</name>
         <message>
-            <source>Cloud drive</source>
-            <translation>Hodeiaren bidez</translation>
-        </message>
-        <message>
             <source>Sync and backup</source>
             <translation>Sinkronizazioa eta erreserbak</translation>
         </message>
@@ -889,6 +900,10 @@
         <message>
             <source>Uploading</source>
             <translation>Kargatu</translation>
+        </message>
+        <message>
+            <source>Cloud drive</source>
+            <translation>Hodeiaren bidez</translation>
         </message>
     </context>
     <context>
@@ -984,6 +999,10 @@
     <context>
         <name>DeviceFolderPage</name>
         <message>
+            <source>Choose folder</source>
+            <translation>Choose folder</translation>
+        </message>
+        <message>
             <source>Use this folder</source>
             <translation>Erabili karpeta hau</translation>
         </message>
@@ -991,48 +1010,110 @@
             <source>Up one folder</source>
             <translation>Karpeta bat gora</translation>
         </message>
+    </context>
+    <context>
+        <name>DeviceLocations</name>
         <message>
-            <source>Choose folder</source>
-            <translation>Choose folder</translation>
+            <source>Location</source>
+            <translation>Kokapena</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Deskargatu</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Dokumentuak</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Argazkiak</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Bideoa</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Musika</translation>
+        </message>
+        <message>
+            <source>Memory card</source>
+            <translation>Memory card</translation>
+        </message>
+        <message>
+            <source>Internal storage</source>
+            <translation>Internal storage</translation>
+        </message>
+        <message>
+            <source>Public</source>
+            <translation>Public</translation>
+        </message>
+    </context>
+    <context>
+        <name>DriveFilesPage</name>
+        <message>
+            <source>Browse Drive from Files</source>
+            <translation>Arakatu unitatea Fitxategiak aplikaziotik</translation>
+        </message>
+        <message>
+            <source>Live MEGA Drive</source>
+            <translation>Zuzeneko sarbidea MEGA unitatera</translation>
+        </message>
+        <message>
+            <source>Copy folder path</source>
+            <translation>Kopiatu karpetaren bidea</translation>
+        </message>
+        <message>
+            <source>Local folder</source>
+            <translation>Karpeta lokala</translation>
+        </message>
+        <message>
+            <source>Open local folder</source>
+            <translation>Zabaldu tokiko karpeta</translation>
+        </message>
+        <message>
+            <source>Sync now</source>
+            <translation>Sinkronizatu orain.</translation>
+        </message>
+        <message>
+            <source>Download-only sync</source>
+            <translation>Deskarga-kontuak sinkronizatzeko</translation>
+        </message>
+        <message>
+            <source>Choose cloud folder</source>
+            <translation>Aukeratu hodeiko karpeta</translation>
         </message>
     </context>
     <context>
         <name>DrivePullDownMenu</name>
         <message>
-            <source>Search shared files</source>
-            <translation>Bilatu partekatuak diren fitxategiak</translation>
+            <source>Select items</source>
+            <translation>Aukeratu elementuak</translation>
         </message>
         <message>
             <source>New folder</source>
             <translation>Karpetak</translation>
         </message>
         <message>
-            <source>Clear selection</source>
-            <translation>Aukera garbia</translation>
-        </message>
-        <message>
-            <source>Select items</source>
-            <translation>Aukeratu elementuak</translation>
-        </message>
-        <message>
-            <source>Empty Rubbish Bin</source>
-            <translation>Zaborrontzi hutsa</translation>
+            <source>Sort and view</source>
+            <translation>Ordenazioa eta ikuspegia</translation>
         </message>
         <message>
             <source>Folder actions</source>
             <translation>Karpetako ekintzak</translation>
         </message>
         <message>
-            <source>Refresh</source>
-            <translation>Berriz berritzea</translation>
-        </message>
-        <message>
-            <source>Sort and view</source>
-            <translation>Ordenazioa eta ikuspegia</translation>
+            <source>Search shared files</source>
+            <translation>Bilatu partekatuak diren fitxategiak</translation>
         </message>
         <message>
             <source>Upload to shared folder</source>
             <translation>Kargatu karpetara</translation>
+        </message>
+        <message>
+            <source>Empty Rubbish Bin</source>
+            <translation>Zaborrontzi hutsa</translation>
         </message>
         <message>
             <source>Albums</source>
@@ -1043,12 +1124,47 @@
             <translation>Kontaktua eta jakinarazpenak</translation>
         </message>
         <message>
+            <source>Refresh</source>
+            <translation>Berriz berritzea</translation>
+        </message>
+        <message>
+            <source>Clear selection</source>
+            <translation>Aukera garbia</translation>
+        </message>
+        <message>
             <source>Actions</source>
             <translation>Ekintzak</translation>
         </message>
         <message>
             <source>Exit selection</source>
             <translation>Irteera aukeraketa</translation>
+        </message>
+    </context>
+    <context>
+        <name>DriveShortcuts</name>
+        <message>
+            <source>Favourites</source>
+            <translation>Atseginak</translation>
+        </message>
+        <message>
+            <source>Recent files</source>
+            <translation>Artxiboak</translation>
+        </message>
+        <message>
+            <source>Shared</source>
+            <translation>Partekatuak</translation>
+        </message>
+        <message>
+            <source>Rubbish Bin</source>
+            <translation>Zakarrontzia</translation>
+        </message>
+        <message>
+            <source>Photos</source>
+            <translation>Argazkiak</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>Jarriera</translation>
         </message>
     </context>
     <context>
@@ -1088,10 +1204,6 @@
         <message>
             <source>Accept files only</source>
             <translation>Artxiboak bakarrik onartzen dira.</translation>
-        </message>
-        <message>
-            <source>Contributors can upload files individually.</source>
-            <translation>Eraginekoek artxiboak banaka igo ditzakete.</translation>
         </message>
     </context>
     <context>
@@ -1436,6 +1548,18 @@
             <translation>Karpetako ekintzak</translation>
         </message>
         <message>
+            <source>New folder</source>
+            <translation>Karpetak</translation>
+        </message>
+        <message>
+            <source>Sort and view</source>
+            <translation>Ordenazioa eta ikuspegia</translation>
+        </message>
+        <message>
+            <source>Refresh folder</source>
+            <translation>Karpetak berritzea</translation>
+        </message>
+        <message>
             <source>Make folder available offline</source>
             <translation>Karpeta desaktibatu</translation>
         </message>
@@ -1458,18 +1582,6 @@
         <message>
             <source>Import MEGA link</source>
             <translation>MEGA lotura inportatu</translation>
-        </message>
-        <message>
-            <source>Refresh folder</source>
-            <translation>Karpetak berritzea</translation>
-        </message>
-        <message>
-            <source>New folder</source>
-            <translation>Karpetak</translation>
-        </message>
-        <message>
-            <source>Sort and view</source>
-            <translation>Ordenazioa eta ikuspegia</translation>
         </message>
     </context>
     <context>
@@ -1853,8 +1965,20 @@
             <translation>Langileen epea gainditu da.</translation>
         </message>
         <message>
+            <source>Moved.</source>
+            <translation>Mugitu egin naiz.</translation>
+        </message>
+        <message>
+            <source>Could not move the offline vault.</source>
+            <translation>Ezin izan da lineaz kanpoko gordailua lekuz aldatu.</translation>
+        </message>
+        <message>
             <source>Could not apply transfer speed settings.</source>
             <translation>Ezin izan ditut transferentzia abiadura-erradioa aplikatu.</translation>
+        </message>
+        <message>
+            <source>Open DriveFish M</source>
+            <translation>Megaarraina ireki</translation>
         </message>
         <message>
             <source>Cannot disable core dumps (errno %1). No login attempted.</source>
@@ -1913,10 +2037,6 @@
             <translation>Ezin izan dut salbatu transferentzia-zerrendaren segurtasuna.</translation>
         </message>
         <message>
-            <source>Could not prepare this download. Check the file, destination and available space.</source>
-            <translation>Ezin izan dut deskarga prestatu.</translation>
-        </message>
-        <message>
             <source>A file with that name already exists in the destination folder.</source>
             <translation>Izen hori duen fitxategi bat dagoeneko helmuga karpetan.</translation>
         </message>
@@ -1967,10 +2087,6 @@
         <message>
             <source>Preparing large upload…</source>
             <translation>Karga handiak prestatzen...</translation>
-        </message>
-        <message>
-            <source>Could not stage the selected file. Check its name, size, permissions and available RAM.</source>
-            <translation>Ezin izan dut hautatu. Begiratu bere izena, tamaina, baimenak eta RAM eskura.</translation>
         </message>
         <message>
             <source>Could not clear private upload staging.</source>
@@ -2041,16 +2157,16 @@
             <translation>Deskargatu den fitxategia egiaztatzen...</translation>
         </message>
         <message>
+            <source>Pausing…</source>
+            <translation>Atseden hartu...</translation>
+        </message>
+        <message>
             <source>Paused</source>
             <translation>Atseden hartu</translation>
         </message>
         <message>
             <source>Resuming…</source>
             <translation>Berriz hasiko naiz...</translation>
-        </message>
-        <message>
-            <source>Pausing…</source>
-            <translation>Atseden hartu...</translation>
         </message>
         <message>
             <source>Copying %1 / %2 MiB</source>
@@ -2185,12 +2301,12 @@
             <translation>Uko egin diote.</translation>
         </message>
         <message>
-            <source>Download refused: file changed, limit reached or insufficient storage.</source>
-            <translation>Deskarga ezeztatua: fitxategia aldatu da, muga heldu da edo gordelekua ez da nahikoa.</translation>
-        </message>
-        <message>
             <source>The file was saved. The private download progress folder could not be removed.</source>
             <translation>Artxiboa gorde da, eta ezinezkoa da deskarga egiteko karpeta kentzea.</translation>
+        </message>
+        <message>
+            <source>Could not clear private download staging.</source>
+            <translation>Ezin izan dut deskarga pribatua garbitu.</translation>
         </message>
         <message>
             <source>Saved in Downloads.</source>
@@ -2276,10 +2392,6 @@
             <translation>Kopia egin dut.</translation>
         </message>
         <message>
-            <source>Moved.</source>
-            <translation>Mugitu egin naiz.</translation>
-        </message>
-        <message>
             <source>Favourites updated.</source>
             <translation>Favourites eguneratu.</translation>
         </message>
@@ -2290,10 +2402,6 @@
         <message>
             <source>Moved to Rubbish Bin.</source>
             <translation>Zabortegira joan da.</translation>
-        </message>
-        <message>
-            <source>Cloud change refused: name collision, changed item or unavailable destination.</source>
-            <translation>Hodei-aldaketa baztertua: izen-kolisioa, aldatu den elementu bat edo helmuga ezgai.</translation>
         </message>
         <message>
             <source>Signed out of MEGA.</source>
@@ -2462,6 +2570,14 @@
             <translation>Ezin da memoriarik babestu aurrez gorde den sarrera ireki aurretik.</translation>
         </message>
         <message>
+            <source>Moving encrypted offline storage…</source>
+            <translation>Lineaz kanpoko biltegi zifratua mugitzen…</translation>
+        </message>
+        <message>
+            <source>Reconnect the memory card or restore the offline storage folder.</source>
+            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
+        </message>
+        <message>
             <source>Encrypted copies are stored on this device.</source>
             <translation>Kopia enkriptatuak daude gailu honetan gordeta.</translation>
         </message>
@@ -2622,10 +2738,6 @@
             <translation>Bertako fitxategia falta da edo ez dago instalatutako ikusle bat ireki ahal izateko.</translation>
         </message>
         <message>
-            <source>Check the account details, MEGA email link or recovery key and try again.</source>
-            <translation>Begiratu kontuaren datuak, MEGA posta elektronikoaren esteka edo berreskuratzeko gakoa eta saiatu berriro.</translation>
-        </message>
-        <message>
             <source>Contacting MEGA…</source>
             <translation>MEGAri deitzea...</translation>
         </message>
@@ -2654,12 +2766,16 @@
             <translation>%1 erabiltzen · %2 eskura</translation>
         </message>
         <message>
-            <source>Offline storage limit updated.</source>
-            <translation>Geltokiko biltegiratze muga eguneratu da.</translation>
+            <source>Phone</source>
+            <translation>Telefonoa</translation>
         </message>
         <message>
             <source>Could not change the limit. Make sure it is above the space currently used.</source>
             <translation>Ez da mugak aldatzeko gai.</translation>
+        </message>
+        <message>
+            <source>Offline storage limit updated.</source>
+            <translation>Geltokiko biltegiratze muga eguneratu da.</translation>
         </message>
         <message>
             <source>Offline copy removed.</source>
@@ -2826,10 +2942,6 @@
             <translation>Artxibo bat aldatu da edo ezin da deskargatu.</translation>
         </message>
         <message>
-            <source>Could not clear private download staging.</source>
-            <translation>Ezin izan dut deskarga pribatua garbitu.</translation>
-        </message>
-        <message>
             <source>Could not encrypt the offline file.</source>
             <translation>Ezin izan dut deskonektatu.</translation>
         </message>
@@ -2864,6 +2976,22 @@
         <message>
             <source>Finish or discard the pending upload before adding more files.</source>
             <translation>Amaitu edo baztertu itxaron ari den kargatualdia fitxategi gehiago gehitu aurretik.</translation>
+        </message>
+        <message>
+            <source>Choose readable files or folders with distinct names.</source>
+            <translation>Choose readable files or folders with distinct names.</translation>
+        </message>
+        <message>
+            <source>Resume or remove the interrupted folder copy in Transfers.</source>
+            <translation>Berrekin etendako karpeta kopiatzeari edo kendu Transferentziak atalean.</translation>
+        </message>
+        <message>
+            <source>Upload selection complete.</source>
+            <translation>Upload selection complete.</translation>
+        </message>
+        <message>
+            <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
+            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
         </message>
         <message>
             <source>Sailfish Share opened DriveFish M without delivering a file. Try sharing from Documents or Downloads.</source>
@@ -2958,12 +3086,16 @@
             <translation>Ezin izan dut konparaketa pribatua argitu.</translation>
         </message>
         <message>
-            <source>Use Export and open to view this file in another app.</source>
-            <translation>Exportatu eta ireki aplikazio batean fitxategi hau ikusteko.</translation>
+            <source>Not enough private preview space.</source>
+            <translation>Ez dago aurrebistarako nahikoa espazio pribaturik.</translation>
         </message>
         <message>
             <source>Could not authenticate the offline copy.</source>
             <translation>Ezin izan dut egiaztatu offline kopiaren balioa.</translation>
+        </message>
+        <message>
+            <source>Use Export and open to view this file in another app.</source>
+            <translation>Exportatu eta ireki aplikazio batean fitxategi hau ikusteko.</translation>
         </message>
         <message>
             <source>Could not clear private preview staging.</source>
@@ -2992,6 +3124,10 @@
         <message>
             <source>Preview unavailable. Use Open in Sailfish from the file's actions.</source>
             <translation>Aurrezpena ez dago eskura.</translation>
+        </message>
+        <message>
+            <source>Cloud Drive</source>
+            <translation>Hodeiko unitatea</translation>
         </message>
         <message>
             <source>That folder already has a sync pair.</source>
@@ -3046,6 +3182,14 @@
             <translation>Wi-Fi-rekin konektatu eta karpeta kopiatzen hasiko gara.</translation>
         </message>
         <message>
+            <source>Queued upload could not be confirmed. Inspect its cloud destination before retrying.</source>
+            <translation>Ezin da baieztatu ilara igo izana.</translation>
+        </message>
+        <message>
+            <source>The local sync folder or checkpoint is unavailable.</source>
+            <translation>Tokiko sinkronizazio karpeta edo kontrolgunea ez dago eskura.</translation>
+        </message>
+        <message>
             <source>Creating the destination folder…</source>
             <translation>Helmuga-zerrenda sortzen...</translation>
         </message>
@@ -3084,10 +3228,6 @@
         <message>
             <source>Connect the charger to start this camera backup.</source>
             <translation>Jarri kargatzailea eta abiatu kamera.</translation>
-        </message>
-        <message>
-            <source>The local sync folder or checkpoint is unavailable.</source>
-            <translation>Tokiko sinkronizazio karpeta edo kontrolgunea ez dago eskura.</translation>
         </message>
         <message>
             <source>Checking the camera roll…</source>
@@ -3160,6 +3300,10 @@
         <message>
             <source>Could not clear private sync upload staging.</source>
             <translation>Ezin izan dut sinkronizazio pribatua desegin.</translation>
+        </message>
+        <message>
+            <source>Unexpected queued upload reply.</source>
+            <translation>Ezusteko ilara bateko erantzunak.</translation>
         </message>
         <message>
             <source>Unexpected sync reply.</source>
@@ -3318,10 +3462,6 @@
             <translation>Kontuak ez du funtzionatzen.</translation>
         </message>
         <message>
-            <source>The public link or folder could not be opened. Check the key, password and link expiry.</source>
-            <translation>Ezin da ireki esteka edo karpeta publikoa.</translation>
-        </message>
-        <message>
             <source>Albums are unavailable.</source>
             <translation>Diskoak ez daude eskura.</translation>
         </message>
@@ -3336,10 +3476,6 @@
         <message>
             <source>File details are unavailable.</source>
             <translation>Artxiboaren xehetasunak ez daude eskura.</translation>
-        </message>
-        <message>
-            <source>MEGA refused the operation. Check the item, permissions and destination.</source>
-            <translation>MEGak ez du operazioa onartu.</translation>
         </message>
         <message>
             <source>Invalid MEGA plans reply.</source>
@@ -3449,6 +3585,10 @@
             <translation>Erabili deskribapena 3.000 UTF-8 byte arte.</translation>
         </message>
         <message>
+            <source>The default download folder is unavailable.</source>
+            <translation>The default download folder is unavailable.</translation>
+        </message>
+        <message>
             <source>The protected queue holds up to %1 items. Reduce the selection or run the queue.</source>
             <translation>Zaindutako ilaran %1 elementu daude.</translation>
         </message>
@@ -3520,6 +3660,10 @@
             <translation>Ilara-iturria ez dago eskura. Kendu elementu hau eta fitxategia berriro gehitu.</translation>
         </message>
         <message>
+            <source>The queued file changed or could not be prepared. Remove it and add the current copy.</source>
+            <translation>Ilara artxiboa aldatu da edo ezin izan da prestatu.</translation>
+        </message>
+        <message>
             <source>Could not prepare resumable upload. Check the original file and space in Downloads.</source>
             <translation>Ezin izan dut berreskuratu.</translation>
         </message>
@@ -3532,12 +3676,16 @@
             <translation>Ilara igoera ez dago eskura.</translation>
         </message>
         <message>
-            <source>The queued file changed or could not be prepared. Remove it and add the current copy.</source>
-            <translation>Ilara artxiboa aldatu da edo ezin izan da prestatu.</translation>
-        </message>
-        <message>
             <source>The queued download is unavailable.</source>
             <translation>Ilara-deskarga ez dago eskura.</translation>
+        </message>
+        <message>
+            <source>The queued download folder is unavailable.</source>
+            <translation>The queued download folder is unavailable.</translation>
+        </message>
+        <message>
+            <source>Could not prepare the queued download in its destination folder.</source>
+            <translation>Could not prepare the queued download in its destination folder.</translation>
         </message>
         <message>
             <source>Could not prepare the queued download.</source>
@@ -3582,6 +3730,10 @@
             <translation>Ilara-transferentzia emaitzak ez dira baliozkoak.</translation>
         </message>
         <message>
+            <source>Saved in the destination folder</source>
+            <translation>Saved in the destination folder</translation>
+        </message>
+        <message>
             <source>The transfer stopped or could not be saved.</source>
             <translation>Transferentzia gelditu egin da edo ezin izan da salbatu.</translation>
         </message>
@@ -3594,20 +3746,16 @@
             <translation>Transferentzia batzuk ezin dira salbatu, ilaran daude.</translation>
         </message>
         <message>
-            <source>Unexpected queued upload reply.</source>
-            <translation>Ezusteko ilara bateko erantzunak.</translation>
-        </message>
-        <message>
-            <source>Queued upload could not be confirmed. Inspect its cloud destination before retrying.</source>
-            <translation>Ezin da baieztatu ilara igo izana.</translation>
+            <source>Protected transfer queue unavailable.</source>
+            <translation>Ez dago transfertzio-zerrendarik.</translation>
         </message>
         <message>
             <source>Upload refused. Check the cloud destination for a name collision.</source>
             <translation>Ez da kargatu, bilatu izeneko kolizia.</translation>
         </message>
         <message>
-            <source>Protected transfer queue unavailable.</source>
-            <translation>Ez dago transfertzio-zerrendarik.</translation>
+            <source>Could not save the file in the destination folder.</source>
+            <translation>Could not save the file in the destination folder.</translation>
         </message>
         <message>
             <source>Could not clear private transfer staging.</source>
@@ -3722,10 +3870,6 @@
             <translation>Ezin da baieztatu fitxategi-eskaera emaitza.</translation>
         </message>
         <message>
-            <source>MEGA declined the request. Check whether the folder already has a request, share or public link.</source>
-            <translation>MEGA-k ez du eskaera onartu. Begiratu ea karpetak eskari, partekatu edo esteka publikoa duen.</translation>
-        </message>
-        <message>
             <source>This File Request is unavailable. Check its current status on MEGA.</source>
             <translation>Ez dago fitxategi-eskaera.</translation>
         </message>
@@ -3782,72 +3926,72 @@
             <translation>DriveFish M itxita dago.</translation>
         </message>
         <message>
-            <source>Cloud Drive</source>
-            <translation>Hodeiko unitatea</translation>
+            <source>Profile cleanup interrupted.</source>
+            <translation>Profilaren garbiketa eten egin da.</translation>
         </message>
         <message>
-            <source>Resume or remove the interrupted folder copy in Transfers.</source>
-            <translation>Berrekin etendako karpeta kopiatzeari edo kendu Transferentziak atalean.</translation>
+            <source>Could not prepare this download. Check the file, destination, and available space.</source>
+            <translation>Ezin izan dut deskarga prestatu.</translation>
         </message>
         <message>
-            <source>Not enough private preview space.</source>
-            <translation>Ez dago aurrebistarako nahikoa espazio pribaturik.</translation>
+            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
+            <translation>Ezin izan dut hautatu. Begiratu bere izena, tamaina, baimenak eta RAM eskura.</translation>
         </message>
         <message>
-            <source>Moving encrypted offline storage…</source>
-            <translation>Lineaz kanpoko biltegi zifratua mugitzen…</translation>
+            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
+            <translation>Deskarga ezeztatua: fitxategia aldatu da, muga heldu da edo gordelekua ez da nahikoa.</translation>
         </message>
         <message>
-            <source>Phone</source>
-            <translation>Telefonoa</translation>
+            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
+            <translation>Hodei-aldaketa baztertua: izen-kolisioa, aldatu den elementu bat edo helmuga ezgai.</translation>
         </message>
         <message>
-            <source>Could not move the offline vault.</source>
-            <translation>Ezin izan da lineaz kanpoko gordailua lekuz aldatu.</translation>
+            <source>Device security code was not verified.</source>
+            <translation>Gailuaren segurtasun-kodea ez da egiaztatu.</translation>
         </message>
         <message>
-            <source>Open DriveFish M</source>
-            <translation>Megaarraina ireki</translation>
+            <source>Remove saved sign-in</source>
+            <translation>Ezabatu sarrera gordea</translation>
         </message>
         <message>
-            <source>Choose readable files or folders with distinct names.</source>
-            <translation>Choose readable files or folders with distinct names.</translation>
+            <source>Could not save this sign-in.</source>
+            <translation>Ezin izan da saio-hasiera hau gorde.</translation>
         </message>
         <message>
-            <source>Upload selection complete.</source>
-            <translation>Upload selection complete.</translation>
+            <source>Finish the shared upload before saving this sign-in.</source>
+            <translation>Amaitu partekatutako fitxategiak igotzea saio-hasiera gorde aurretik.</translation>
         </message>
         <message>
-            <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
-            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
+            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
+            <translation>Begiratu kontuaren datuak, MEGA posta elektronikoaren esteka edo berreskuratzeko gakoa eta saiatu berriro.</translation>
         </message>
         <message>
-            <source>The default download folder is unavailable.</source>
-            <translation>The default download folder is unavailable.</translation>
+            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
+            <translation>Ezin da ireki esteka edo karpeta publikoa.</translation>
         </message>
         <message>
-            <source>The queued download folder is unavailable.</source>
-            <translation>The queued download folder is unavailable.</translation>
+            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
+            <translation>MEGak ez du operazioa onartu.</translation>
         </message>
         <message>
-            <source>Could not prepare the queued download in its destination folder.</source>
-            <translation>Could not prepare the queued download in its destination folder.</translation>
-        </message>
-        <message>
-            <source>Saved in the destination folder</source>
-            <translation>Saved in the destination folder</translation>
-        </message>
-        <message>
-            <source>Could not save the file in the destination folder.</source>
-            <translation>Could not save the file in the destination folder.</translation>
-        </message>
-        <message>
-            <source>Reconnect the memory card or restore the offline storage folder.</source>
-            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
+            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
+            <translation>MEGA-k ez du eskaera onartu. Begiratu ea karpetak eskari, partekatu edo esteka publikoa duen.</translation>
         </message>
     </context>
     <context>
         <name>LiveAccountPage</name>
+        <message>
+            <source>Cloud drive</source>
+            <translation>Hodeiaren bidez</translation>
+        </message>
+        <message>
+            <source>Create MEGA account</source>
+            <translation>Sortzeko MEGA kontua</translation>
+        </message>
+        <message>
+            <source>Recover MEGA account</source>
+            <translation>Mega kontua berreskuratu</translation>
+        </message>
         <message>
             <source>Two-step verification</source>
             <translation>Bi urratseko egiaztapena</translation>
@@ -3885,18 +4029,6 @@
             <translation>Sarrera pasahitza erabiliz</translation>
         </message>
         <message>
-            <source>Offline files</source>
-            <translation>Fitxategiak offline</translation>
-        </message>
-        <message>
-            <source>Remove saved sign-in</source>
-            <translation>Ezabatu sarrera gordea</translation>
-        </message>
-        <message>
-            <source>MEGA accounts</source>
-            <translation>Kontuak</translation>
-        </message>
-        <message>
             <source>Email address</source>
             <translation>E-mail helbidea</translation>
         </message>
@@ -3905,16 +4037,12 @@
             <translation>Pasahitza</translation>
         </message>
         <message>
+            <source>Remember sign-in</source>
+            <translation>Gogoratu izena ematea.</translation>
+        </message>
+        <message>
             <source>Sign in</source>
             <translation>Sarrera.</translation>
-        </message>
-        <message>
-            <source>Create MEGA account</source>
-            <translation>Sortzeko MEGA kontua</translation>
-        </message>
-        <message>
-            <source>Recover MEGA account</source>
-            <translation>Mega kontua berreskuratu</translation>
         </message>
         <message>
             <source>Authentication code</source>
@@ -3929,6 +4057,22 @@
             <translation>Sarrera bertan behera</translation>
         </message>
         <message>
+            <source>Clean up saved profile</source>
+            <translation>Garbitu gordetako profila</translation>
+        </message>
+        <message>
+            <source>Start a fresh sign-in</source>
+            <translation>Hasi saio berri bat</translation>
+        </message>
+        <message>
+            <source>Offline files</source>
+            <translation>Fitxategiak offline</translation>
+        </message>
+        <message>
+            <source>MEGA accounts</source>
+            <translation>Kontuak</translation>
+        </message>
+        <message>
             <source>The cloud drive could not load.</source>
             <translation>Hodei-draibea ez zen kargatu.</translation>
         </message>
@@ -3936,16 +4080,16 @@
             <source>Sign out</source>
             <translation>- Sinatu.</translation>
         </message>
-        <message>
-            <source>Cloud drive</source>
-            <translation>Hodeiaren bidez</translation>
-        </message>
     </context>
     <context>
         <name>MediaViewport</name>
         <message>
             <source>%1 / %2</source>
             <translation>%1 / %2</translation>
+        </message>
+        <message>
+            <source>Loading media…</source>
+            <translation>Multimedia kargatzen…</translation>
         </message>
         <message>
             <source>Back 15 seconds</source>
@@ -3962,10 +4106,6 @@
         <message>
             <source>Forward 15 seconds</source>
             <translation>15 segundo aurrera.</translation>
-        </message>
-        <message>
-            <source>Loading media…</source>
-            <translation>Multimedia kargatzen…</translation>
         </message>
     </context>
     <context>
@@ -3995,16 +4135,16 @@
             <translation>PDF aurrezpide honetan Sailfish Dokumentuak PDF ikuslearen erabilera dago.</translation>
         </message>
         <message>
+            <source>This video could not be played here. Try opening it in Sailfish.</source>
+            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
+        </message>
+        <message>
             <source>This file could not be opened in DriveFish M.</source>
             <translation>Ezin da espediente hau DriveFish M-en ireki.</translation>
         </message>
         <message>
             <source>Open in Sailfish</source>
             <translation>Ireki itsasontzietan</translation>
-        </message>
-        <message>
-            <source>This video could not be played here. Try opening it in Sailfish.</source>
-            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
     </context>
     <context>
@@ -4052,6 +4192,14 @@
     <context>
         <name>OfflineFilePage</name>
         <message>
+            <source>Details</source>
+            <translation>Xehetasunak</translation>
+        </message>
+        <message>
+            <source>Actions</source>
+            <translation>Ekintzak</translation>
+        </message>
+        <message>
             <source>Preview in DriveFish M</source>
             <translation>DriveFish M-en aurrezpena</translation>
         </message>
@@ -4070,14 +4218,6 @@
         <message>
             <source>Upload edit as a new cloud version</source>
             <translation>Ekarri edizioa hodei bertsio berri gisa</translation>
-        </message>
-        <message>
-            <source>Details</source>
-            <translation>Xehetasunak</translation>
-        </message>
-        <message>
-            <source>Actions</source>
-            <translation>Ekintzak</translation>
         </message>
         <message>
             <source>Sync now</source>
@@ -4111,36 +4251,12 @@
             <translation>Gorde ezazu.</translation>
         </message>
         <message>
-            <source>Maximum saved data</source>
-            <translation>Gorde ditugun datuen gehienezko kopurua</translation>
-        </message>
-        <message>
-            <source>Saved offline</source>
-            <translation>Lineaz kanpo gordeta</translation>
-        </message>
-        <message>
-            <source>Available on %1</source>
-            <translation>%1 gailuan erabilgarri</translation>
-        </message>
-        <message>
             <source>Move</source>
             <translation>Mugitu</translation>
         </message>
         <message>
             <source>Storage</source>
             <translation>Biltegiratzea</translation>
-        </message>
-        <message>
-            <source>%1 kept free</source>
-            <translation>%1 libre utziko dira</translation>
-        </message>
-        <message>
-            <source>Move encrypted files locally.</source>
-            <translation>Mugitu zifratutako fitxategiak lokalean.</translation>
-        </message>
-        <message>
-            <source>Not enough free space.</source>
-            <translation>Ez dago behar adina leku libre.</translation>
         </message>
         <message>
             <source>Choose a storage folder</source>
@@ -4150,125 +4266,29 @@
             <source>Internal storage</source>
             <translation>Internal storage</translation>
         </message>
+        <message>
+            <source>Maximum saved data</source>
+            <translation>Gorde ditugun datuen gehienezko kopurua</translation>
+        </message>
+        <message>
+            <source>%1 kept free</source>
+            <translation>%1 libre utziko dira</translation>
+        </message>
+        <message>
+            <source>Not enough free space.</source>
+            <translation>Ez dago behar adina leku libre.</translation>
+        </message>
+        <message>
+            <source>Saved offline</source>
+            <translation>Lineaz kanpo gordeta</translation>
+        </message>
+        <message>
+            <source>Available on %1</source>
+            <translation>%1 gailuan erabilgarri</translation>
+        </message>
     </context>
     <context>
         <name>OfflinePage</name>
-        <message>
-            <source>Copy diagnostic report</source>
-            <translation>Kopia bat diagnostikoaren txostena</translation>
-        </message>
-        <message>
-            <source>Unlock offline storage</source>
-            <translation>Desblokeatu ez dagoen biltegia</translation>
-        </message>
-        <message>
-            <source>Remember sign-in</source>
-            <translation>Gogoratu izena ematea.</translation>
-        </message>
-        <message>
-            <source>In Drive, use an item's actions to save it for offline access. Tap Sync now here to refresh a copy.</source>
-            <translation>Drive-n, erabili elementu baten ekintzak sarbide offlineerako gordetzeko. Sakatu Sinkronizazioa orain hemen kopia bat berritzeko.</translation>
-        </message>
-        <message>
-            <source>Search offline files</source>
-            <translation>Bilatu fitxategiak offline</translation>
-        </message>
-        <message>
-            <source>Local edit</source>
-            <translation>Tokiko edizioa</translation>
-        </message>
-        <message>
-            <source>%1 files · %2</source>
-            <translation>%1 artxiboak · %2</translation>
-        </message>
-        <message>
-            <source>Sync now</source>
-            <translation>Sinkronizatu orain.</translation>
-        </message>
-        <message>
-            <source>Export folder to Downloads</source>
-            <translation>Deskargatuetarako karpeta esportatu</translation>
-        </message>
-        <message>
-            <source>Exporting offline folder</source>
-            <translation>Karpeta deskonektatua esportatzea</translation>
-        </message>
-        <message>
-            <source>Remove offline copy</source>
-            <translation>Kopia deskonektatua kentzea</translation>
-        </message>
-        <message>
-            <source>Removing offline copy</source>
-            <translation>Kopia deskonektatua kentzea</translation>
-        </message>
-        <message>
-            <source>No matching offline files.</source>
-            <translation>Ez dago fitxategi bat ere.</translation>
-        </message>
-        <message>
-            <source>Nothing here yet.</source>
-            <translation>Oraindik ez dago ezer.</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>Transferentziak</translation>
-        </message>
-        <message>
-            <source>Queue · %1</source>
-            <translation>Ilara · %1</translation>
-        </message>
-        <message>
-            <source>Sync and backup</source>
-            <translation>Sinkronizazioa eta erreserbak</translation>
-        </message>
-        <message>
-            <source>The download will continue when the connection returns.</source>
-            <translation>Deskarga berriro hasiko da konexioa itzultzen denean.</translation>
-        </message>
-        <message>
-            <source>The queue will retry when the connection returns.</source>
-            <translation>Lerroa berriro saiatuko da konexioa itzultzen denean.</translation>
-        </message>
-        <message>
-            <source>Clear search</source>
-            <translation>Garbitu bilaketa</translation>
-        </message>
-        <message>
-            <source>Offline</source>
-            <translation>Internetetik kanpo</translation>
-        </message>
-        <message>
-            <source>Queue and history</source>
-            <translation>Ilara eta historia</translation>
-        </message>
-        <message>
-            <source>%1 conflicts to review</source>
-            <translation>%1 gatazkak aztertu behar dira</translation>
-        </message>
-        <message>
-            <source>Two-way sync</source>
-            <translation>Bi biderako sinkronizazioa</translation>
-        </message>
-        <message>
-            <source>Camera backup</source>
-            <translation>Kamera-laguntza.</translation>
-        </message>
-        <message>
-            <source>Saved on this phone</source>
-            <translation>Telefono honetan gordeta</translation>
-        </message>
-        <message>
-            <source>Storage</source>
-            <translation>Biltegiratzea</translation>
-        </message>
-        <message>
-            <source>Offline storage</source>
-            <translation>Ez dago lineako biltegiratzerik.</translation>
-        </message>
-        <message>
-            <source>Available offline</source>
-            <translation>Ez dago linean</translation>
-        </message>
         <message>
             <source>All files</source>
             <translation>All files</translation>
@@ -4294,8 +4314,80 @@
             <translation>Artxiboak</translation>
         </message>
         <message>
+            <source>Local edit</source>
+            <translation>Tokiko edizioa</translation>
+        </message>
+        <message>
+            <source>%1 files · %2</source>
+            <translation>%1 artxiboak · %2</translation>
+        </message>
+        <message>
+            <source>Search offline files</source>
+            <translation>Bilatu fitxategiak offline</translation>
+        </message>
+        <message>
+            <source>Clear search</source>
+            <translation>Garbitu bilaketa</translation>
+        </message>
+        <message>
+            <source>Sync now</source>
+            <translation>Sinkronizatu orain.</translation>
+        </message>
+        <message>
+            <source>Export folder to Downloads</source>
+            <translation>Deskargatuetarako karpeta esportatu</translation>
+        </message>
+        <message>
+            <source>Exporting offline folder</source>
+            <translation>Karpeta deskonektatua esportatzea</translation>
+        </message>
+        <message>
+            <source>Remove offline copy</source>
+            <translation>Kopia deskonektatua kentzea</translation>
+        </message>
+        <message>
+            <source>Removing offline copy</source>
+            <translation>Kopia deskonektatua kentzea</translation>
+        </message>
+        <message>
+            <source>Copy diagnostic report</source>
+            <translation>Kopia bat diagnostikoaren txostena</translation>
+        </message>
+        <message>
+            <source>Offline</source>
+            <translation>Internetetik kanpo</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>Transferentziak</translation>
+        </message>
+        <message>
+            <source>Sync and backup</source>
+            <translation>Sinkronizazioa eta erreserbak</translation>
+        </message>
+        <message>
+            <source>Offline storage</source>
+            <translation>Ez dago lineako biltegiratzerik.</translation>
+        </message>
+        <message>
+            <source>Unlock offline storage</source>
+            <translation>Desblokeatu ez dagoen biltegia</translation>
+        </message>
+        <message>
+            <source>Remember sign-in</source>
+            <translation>Gogoratu izena ematea.</translation>
+        </message>
+        <message>
             <source>File type</source>
             <translation>Artxibo mota</translation>
+        </message>
+        <message>
+            <source>No matching offline files.</source>
+            <translation>Ez dago fitxategi bat ere.</translation>
+        </message>
+        <message>
+            <source>Nothing here yet.</source>
+            <translation>Oraindik ez dago ezer.</translation>
         </message>
     </context>
     <context>
@@ -4414,12 +4506,12 @@
             <translation>PDF ireki</translation>
         </message>
         <message>
-            <source>%1 of %2</source>
-            <translation>%1 %2 artean</translation>
-        </message>
-        <message>
             <source>Previous</source>
             <translation>Aurrekoak</translation>
+        </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation>%1 %2 artean</translation>
         </message>
         <message>
             <source>Next</source>
@@ -4507,6 +4599,48 @@
         <message>
             <source>Storage</source>
             <translation>Biltegiratzea</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewZoom</name>
+        <message>
+            <source>Zoom out</source>
+            <translation>Zoom out</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Reset zoom</source>
+            <translation>Reset zoom</translation>
+        </message>
+        <message>
+            <source>Zoom in</source>
+            <translation>Zoom egin</translation>
+        </message>
+    </context>
+    <context>
+        <name>ProfileCleanupDialog</name>
+        <message>
+            <source>Clean up saved profile</source>
+            <translation>Garbitu gordetako profila</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Jarraitu.</translation>
+        </message>
+        <message>
+            <source>Delete encrypted offline copies</source>
+            <translation>Ezabatu lineaz kanpoko kopia zifratuak</translation>
+        </message>
+        <message>
+            <source>Remove %1 from this phone?</source>
+            <translation>%1 telefono honetatik kendu?</translation>
+        </message>
+        <message>
+            <source>Removing the offline key makes any remaining copies unreadable.</source>
+            <translation>Lineaz kanpoko gakoa kentzen bada, geratzen diren kopiak ezin izango dira irakurri.</translation>
         </message>
     </context>
     <context>
@@ -4654,12 +4788,20 @@
             <translation>Deskarga egiteko aurrerapena</translation>
         </message>
         <message>
+            <source>Check cloud destination</source>
+            <translation>Egiaztatu hodeiko helburua</translation>
+        </message>
+        <message>
             <source>Retry now</source>
             <translation>Saiatu berriro.</translation>
         </message>
         <message>
             <source>Run this transfer next</source>
             <translation>Hurrengo transferentzia.</translation>
+        </message>
+        <message>
+            <source>Allow upload retry</source>
+            <translation>Baimendu berriro igotzea</translation>
         </message>
         <message>
             <source>Move to front</source>
@@ -4672,14 +4814,6 @@
         <message>
             <source>Remove from queue</source>
             <translation>Ilara kentzea</translation>
-        </message>
-        <message>
-            <source>Allow upload retry</source>
-            <translation>Baimendu berriro igotzea</translation>
-        </message>
-        <message>
-            <source>Check cloud destination</source>
-            <translation>Egiaztatu hodeiko helburua</translation>
         </message>
     </context>
     <context>
@@ -4705,6 +4839,10 @@
             <translation>Aukeratutako kontuak gordetze operazio seguru bat du, berreskuratzeko zain.</translation>
         </message>
         <message>
+            <source>Secure storage did not confirm the change. Restart the phone before recovery.</source>
+            <translation>Biltegi seguruak ez du baieztatu aldaketa.</translation>
+        </message>
+        <message>
             <source>The saved account needs recovery.</source>
             <translation>Kontu gordeak berreskuratu behar du.</translation>
         </message>
@@ -4721,16 +4859,16 @@
             <translation>Biltegiratze segurua ez da erantzun.</translation>
         </message>
         <message>
-            <source>Secure storage did not confirm the change. Restart the phone before recovery.</source>
-            <translation>Biltegi seguruak ez du baieztatu aldaketa.</translation>
-        </message>
-        <message>
             <source>Secure storage request refused.</source>
             <translation>Gordeleku seguruaren eskaera baztertua.</translation>
         </message>
         <message>
             <source>Secure storage outcome uncertain (service code %1). Restart the phone before recovery. Revoke uncertain remote sessions in the official client.</source>
             <translation>Biltegiratze-emaitza segurua ezegonkorra (zerbitzu kodea %1).</translation>
+        </message>
+        <message>
+            <source>This saved sign-in has no offline storage key.</source>
+            <translation>Sarbide gorde honek ez du biltegiratze-giltzarik.</translation>
         </message>
         <message>
             <source>Retry the saved sign-in to authenticate.</source>
@@ -4789,10 +4927,6 @@
             <translation>Giltza irekitzea eten da pantaila blokeatuz.</translation>
         </message>
         <message>
-            <source>This saved sign-in has no offline storage key.</source>
-            <translation>Sarbide gorde honek ez du biltegiratze-giltzarik.</translation>
-        </message>
-        <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
             <translation>Gorde zen MEGA saioa ez dabil.</translation>
         </message>
@@ -4812,9 +4946,25 @@
             <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
             <translation>Probatu berriro DriveFish M irekita eta pantaila irekita.</translation>
         </message>
+        <message>
+            <source>This saved profile belongs to a different app identity.</source>
+            <translation>Gordetako profila beste aplikazio-identitate bati dagokio.</translation>
+        </message>
+        <message>
+            <source>Sailfish Secrets denied profile removal.</source>
+            <translation>Sailfish Secrets zerbitzuak ez du profila kentzea baimendu.</translation>
+        </message>
+        <message>
+            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
+            <translation>Saio-hasiera kendu da. Errepikatu garbiketa lineaz kanpoko kopiak kentzeko.</translation>
+        </message>
     </context>
     <context>
         <name>RememberedSignInPage</name>
+        <message>
+            <source>Unlock offline storage</source>
+            <translation>Desblokeatu ez dagoen biltegia</translation>
+        </message>
         <message>
             <source>Remember sign-in</source>
             <translation>Gogoratu izena ematea.</translation>
@@ -4828,24 +4978,12 @@
             <translation>Lehenik sartu Mega-n eta gero itzuli hona.</translation>
         </message>
         <message>
-            <source>Wait for the current operation to finish.</source>
-            <translation>Itxaron operazioa bukatu arte.</translation>
-        </message>
-        <message>
-            <source>Save a protected session and enable encrypted offline storage.</source>
-            <translation>Saia zaitez saio babestu bat eta deskonektatu ez-linean gordetzea ahalbidetu.</translation>
-        </message>
-        <message>
             <source>Update saved sign-in</source>
             <translation>Egunkariaren sarrera salbatuak</translation>
         </message>
         <message>
             <source>Save this sign-in</source>
             <translation>Gorde izen-ematea.</translation>
-        </message>
-        <message>
-            <source>Unlock offline storage</source>
-            <translation>Desblokeatu ez dagoen biltegia</translation>
         </message>
         <message>
             <source>Open Offline files</source>
@@ -4889,10 +5027,6 @@
         <message>
             <source>Keep download progress</source>
             <translation>Jarraitu deskargatzen</translation>
-        </message>
-        <message>
-            <source>Keep a private partial file in the destination so this download can continue after an interruption.</source>
-            <translation>Gorde fitxategi partzial pribatu bat helmuga-gunean deskarga hau eten ondoren jarrai dezan.</translation>
         </message>
         <message>
             <source>Choose destination</source>
@@ -5151,12 +5285,12 @@
             <translation>Deskonektatu</translation>
         </message>
         <message>
-            <source>Remove from favourites</source>
-            <translation>Atseginetakoak kendu</translation>
-        </message>
-        <message>
             <source>Add to favourites</source>
             <translation>Atseginak gehitu</translation>
+        </message>
+        <message>
+            <source>Remove from favourites</source>
+            <translation>Atseginetakoak kendu</translation>
         </message>
         <message>
             <source>Move to Rubbish Bin</source>
@@ -5177,6 +5311,25 @@
         <message>
             <source>Items</source>
             <translation>Artikuluak</translation>
+        </message>
+    </context>
+    <context>
+        <name>SelectionControls</name>
+        <message>
+            <source>Exit selection</source>
+            <translation>Irteera aukeraketa</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <translation>Denak</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Clear</translation>
+        </message>
+        <message>
+            <source>Actions</source>
+            <translation>Ekintzak</translation>
         </message>
     </context>
     <context>
@@ -5202,24 +5355,24 @@
             <translation>Baieztatu.</translation>
         </message>
         <message>
-            <source>Save this MEGA session with the existing offline encryption key.</source>
-            <translation>Gorde MEGA saioa desaktibatu gabeko enkriptazio gakoarekin.</translation>
-        </message>
-        <message>
-            <source>Sailfish protects your saved sign-in and offline encryption key. DriveFish M will try to resume automatically when your phone is unlocked.</source>
-            <translation>Sailfishek zure segurtasun-aukera eta deskonektatze-gakoa babesten ditu.</translation>
-        </message>
-        <message>
-            <source>End the current MEGA session.</source>
-            <translation>Amaitu da egungo MEGA saioa.</translation>
-        </message>
-        <message>
             <source>Remove the saved credential and offline key from this phone. The remote MEGA session stays active.</source>
             <translation>Kendu gorde den agiriak eta deskonektatu beharreko giltza telefono honetatik.</translation>
         </message>
     </context>
     <context>
         <name>SettingsPage</name>
+        <message>
+            <source>About</source>
+            <translation>- Zer?</translation>
+        </message>
+        <message>
+            <source>DriveFish M %1</source>
+            <translation>DriveFish M %1</translation>
+        </message>
+        <message>
+            <source>Copy diagnostic report</source>
+            <translation>Kopia bat diagnostikoaren txostena</translation>
+        </message>
         <message>
             <source>Settings</source>
             <translation>Jarriera</translation>
@@ -5233,12 +5386,24 @@
             <translation>Itxura</translation>
         </message>
         <message>
-            <source>Ambience, file layout and text size</source>
-            <translation>Ingurua, fitxategien antolaketa eta testu-tamaina</translation>
+            <source>Storage</source>
+            <translation>Biltegiratzea</translation>
+        </message>
+        <message>
+            <source>Account</source>
+            <translation>Kontua</translation>
+        </message>
+        <message>
+            <source>MEGA account</source>
+            <translation>Kontu handiak</translation>
         </message>
         <message>
             <source>Language</source>
             <translation>Hizkuntza</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>Transferentziak</translation>
         </message>
         <message>
             <source>Privacy and security</source>
@@ -5275,46 +5440,6 @@
         <message>
             <source>Not saved</source>
             <translation>Ez dago salbatuta.</translation>
-        </message>
-        <message>
-            <source>Device authentication protects remembered credentials. The worker is cleared on screen-off or touch lock; with automatic background sync off, ordinary app switching retains the worker for up to five minutes.</source>
-            <translation>Gailuaren autentifikazioak oroitzen diren identifikazio-agiriak babesten ditu. Langilea garbitu egiten da pantaila itzali edo ukitu-blokean; atzeko planoaren sinkronizazioa desaktibatzen bada, aplikazio arruntak aldatzeak langilea bost minutu arte mantentzen du.</translation>
-        </message>
-        <message>
-            <source>About</source>
-            <translation>- Zer?</translation>
-        </message>
-        <message>
-            <source>DriveFish M %1</source>
-            <translation>DriveFish M %1</translation>
-        </message>
-        <message>
-            <source>Copy diagnostic report</source>
-            <translation>Kopia bat diagnostikoaren txostena</translation>
-        </message>
-        <message>
-            <source>MEGA account</source>
-            <translation>Kontu handiak</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>Transferentziak</translation>
-        </message>
-        <message>
-            <source>Account</source>
-            <translation>Kontua</translation>
-        </message>
-        <message>
-            <source>Cloud storage</source>
-            <translation>Hodeiko biltegiratzea</translation>
-        </message>
-        <message>
-            <source>Storage</source>
-            <translation>Biltegiratzea</translation>
-        </message>
-        <message>
-            <source>Download and sync folders</source>
-            <translation>Download and sync folders</translation>
         </message>
     </context>
     <context>
@@ -5411,6 +5536,41 @@ Itxi aplikazioa eta ireki berriro.</translation>
         </message>
     </context>
     <context>
+        <name>StorageSettingsPage</name>
+        <message>
+            <source>Storage</source>
+            <translation>Biltegiratzea</translation>
+        </message>
+        <message>
+            <source>Default download folder</source>
+            <translation>Default download folder</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Deskargatu</translation>
+        </message>
+        <message>
+            <source>Default sync folder</source>
+            <translation>Default sync folder</translation>
+        </message>
+        <message>
+            <source>Documents/DriveFish M</source>
+            <translation>Documents/DriveFish M</translation>
+        </message>
+        <message>
+            <source>Reset default folders</source>
+            <translation>Reset default folders</translation>
+        </message>
+        <message>
+            <source>Offline storage</source>
+            <translation>Ez dago lineako biltegiratzerik.</translation>
+        </message>
+        <message>
+            <source>Unlock offline storage</source>
+            <translation>Desblokeatu ez dagoen biltegia</translation>
+        </message>
+    </context>
+    <context>
         <name>SyncComparisonPage</name>
         <message>
             <source>Compare copies</source>
@@ -5460,6 +5620,10 @@ Itxi aplikazioa eta ireki berriro.</translation>
             <translation>Deskarga-kontuak sinkronizatzeko</translation>
         </message>
         <message>
+            <source>Choose device or memory card folder</source>
+            <translation>Choose device or memory card folder</translation>
+        </message>
+        <message>
             <source>Camera roll</source>
             <translation>Kamera-errolda</translation>
         </message>
@@ -5486,10 +5650,6 @@ Itxi aplikazioa eta ireki berriro.</translation>
         <message>
             <source>Sync changes in both directions. The local folder is readable by other apps. Use Offline files for an encrypted local copy.</source>
             <translation>Bi norabideetan aldatzen diren aldaketak sinkronizatu. Tokiko karpeta beste aplikazio batzuek irakur ditzakete.</translation>
-        </message>
-        <message>
-            <source>Choose device or memory card folder</source>
-            <translation>Choose device or memory card folder</translation>
         </message>
     </context>
     <context>
@@ -5713,30 +5873,37 @@ Itxi aplikazioa eta ireki berriro.</translation>
         </message>
     </context>
     <context>
-        <name>SyncsPage</name>
-        <message>
-            <source>Camera backup</source>
-            <translation>Kamera-laguntza.</translation>
-        </message>
+        <name>SyncSettingsPage</name>
         <message>
             <source>Sync and backup</source>
             <translation>Sinkronizazioa eta erreserbak</translation>
         </message>
         <message>
-            <source>Unlock remembered sign-in to manage sync.</source>
-            <translation>Ireki sinkronizazioa kudeatzeko izena ematea.</translation>
+            <source>Automatic sync</source>
+            <translation>Automatikoa sinkronizazioa</translation>
         </message>
         <message>
-            <source>Choose where to back up photos and videos from your camera roll.</source>
-            <translation>Aukeratu non egin behar dituzun argazkiak eta bideoak.</translation>
+            <source>Sync while minimised</source>
+            <translation>Sinkronizazioa gutxienez</translation>
         </message>
         <message>
-            <source>Open a folder in Drive and choose Folder actions to set up sync.</source>
-            <translation>Ireki karpeta bat Drive-n eta hautatu Karpeta ekintzak sinkronizazioa konfiguratzeko.</translation>
+            <source>Automatic sync on Wi-Fi only</source>
+            <translation>Wi-Fi-rekin bakarrik sinkronizatzen da automatikoki.</translation>
         </message>
+        <message>
+            <source>Sync while locked or closed</source>
+            <translation>Sinkronizazioa itxita edo itxita dagoenean</translation>
+        </message>
+    </context>
+    <context>
+        <name>SyncsPage</name>
         <message>
             <source>Add camera backup</source>
             <translation>Kamera-laguntza gehitu</translation>
+        </message>
+        <message>
+            <source>Set up sync</source>
+            <translation>Sinkronizazioa konfiguratzea</translation>
         </message>
         <message>
             <source>Automatic sync settings</source>
@@ -5747,16 +5914,28 @@ Itxi aplikazioa eta ireki berriro.</translation>
             <translation>Eten korronte sinkronizazioa</translation>
         </message>
         <message>
+            <source>Camera backup</source>
+            <translation>Kamera-laguntza.</translation>
+        </message>
+        <message>
+            <source>Sync and backup</source>
+            <translation>Sinkronizazioa eta erreserbak</translation>
+        </message>
+        <message>
+            <source>Browse Drive from Files</source>
+            <translation>Arakatu unitatea Fitxategiak aplikaziotik</translation>
+        </message>
+        <message>
+            <source>Download-only sync</source>
+            <translation>Deskarga-kontuak sinkronizatzeko</translation>
+        </message>
+        <message>
             <source>%1 conflicts to review</source>
             <translation>%1 gatazkak aztertu behar dira</translation>
         </message>
         <message>
             <source>Paused</source>
             <translation>Atseden hartu</translation>
-        </message>
-        <message>
-            <source>Download-only sync</source>
-            <translation>Deskarga-kontuak sinkronizatzeko</translation>
         </message>
         <message>
             <source>Upload-only backup</source>
@@ -5822,14 +6001,6 @@ Itxi aplikazioa eta ireki berriro.</translation>
             <source>Resolve conflict</source>
             <translation>Gatazka konpontzea</translation>
         </message>
-        <message>
-            <source>Browse Drive from Files</source>
-            <translation>Arakatu unitatea Fitxategiak aplikaziotik</translation>
-        </message>
-        <message>
-            <source>Set up sync</source>
-            <translation>Sinkronizazioa konfiguratzea</translation>
-        </message>
     </context>
     <context>
         <name>TransferDetailsPage</name>
@@ -5874,10 +6045,76 @@ Itxi aplikazioa eta ireki berriro.</translation>
         </message>
     </context>
     <context>
+        <name>TransferSettingsPage</name>
+        <message>
+            <source>Transfers</source>
+            <translation>Transferentziak</translation>
+        </message>
+        <message>
+            <source>Download location</source>
+            <translation>Deskargatu lekuak</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Deskargatu</translation>
+        </message>
+        <message>
+            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep DriveFish M open during transfers.</source>
+            <translation>Kargatu eta salbatu bakoitzak 8 GiBko artxiboak babesten ditu.</translation>
+        </message>
+        <message>
+            <source>Transfer speed limits</source>
+            <translation>Transferentzia abiadura muga</translation>
+        </message>
+        <message>
+            <source>Manual transfers on Wi-Fi only</source>
+            <translation>Wi-Fi bidezko eskuzko transferentziak bakarrik</translation>
+        </message>
+        <message>
+            <source>Continue queue after a failed transfer</source>
+            <translation>Jarraitu ilaran transferentzia huts egin ondoren.</translation>
+        </message>
+        <message>
+            <source>Parallel queue transfers</source>
+            <translation>Ordezko transferentziak</translation>
+        </message>
+        <message>
+            <source>Keep download progress</source>
+            <translation>Jarraitu deskargatzen</translation>
+        </message>
+        <message>
+            <source>Keep upload progress</source>
+            <translation>Gorde igoeren aurrerapena</translation>
+        </message>
+    </context>
+    <context>
+        <name>TransferSummary</name>
+        <message>
+            <source>Downloading</source>
+            <translation>Deskargatu</translation>
+        </message>
+        <message>
+            <source>Uploading</source>
+            <translation>Kargatu</translation>
+        </message>
+    </context>
+    <context>
         <name>TransfersPage</name>
+        <message>
+            <source>Remove interrupted folder copy</source>
+            <translation>Kendu etendako karpeta-kopia</translation>
+        </message>
         <message>
             <source>Stop waiting for a connection</source>
             <translation>Ez itxaron lotura bat izateko.</translation>
+        </message>
+        <message>
+            <source>Pause after active files</source>
+            <translation>Aktiboak eta gero etenaldi bat</translation>
+        </message>
+        <message>
+            <source>Run queue</source>
+            <translation>Ilara martxan jarrai dezala</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
@@ -5886,10 +6123,6 @@ Itxi aplikazioa eta ireki berriro.</translation>
         <message>
             <source>Clearing transfer history</source>
             <translation>Transferentzia historiala garbitzea</translation>
-        </message>
-        <message>
-            <source>Pause after active files</source>
-            <translation>Aktiboak eta gero etenaldi bat</translation>
         </message>
         <message>
             <source>Transfers</source>
@@ -5902,70 +6135,6 @@ Itxi aplikazioa eta ireki berriro.</translation>
         <message>
             <source>History</source>
             <translation>Historia</translation>
-        </message>
-        <message>
-            <source>Resume file</source>
-            <translation>Jarraitu artxiboa</translation>
-        </message>
-        <message>
-            <source>Pause file</source>
-            <translation>Pausa artxiboa</translation>
-        </message>
-        <message>
-            <source>Cancel transfer</source>
-            <translation>Transferentzia bertan behera uztea</translation>
-        </message>
-        <message>
-            <source>The download will continue when the connection returns.</source>
-            <translation>Deskarga berriro hasiko da konexioa itzultzen denean.</translation>
-        </message>
-        <message>
-            <source>Queue · %1</source>
-            <translation>Ilara · %1</translation>
-        </message>
-        <message>
-            <source>Run queue</source>
-            <translation>Ilara martxan jarrai dezala</translation>
-        </message>
-        <message>
-            <source>No files in the queue.</source>
-            <translation>Ez dago artxiboik ilaran.</translation>
-        </message>
-        <message>
-            <source>Unlock offline storage to use the transfer queue.</source>
-            <translation>Desblokeatu ez-linea den biltegiratzea transferentzia-zerrendan erabiltzeko.</translation>
-        </message>
-        <message>
-            <source>Current transfer</source>
-            <translation>Jarraipena</translation>
-        </message>
-        <message>
-            <source>Queued</source>
-            <translation>Ilara</translation>
-        </message>
-        <message>
-            <source>Recent transfers</source>
-            <translation>Azken transferentziak</translation>
-        </message>
-        <message>
-            <source>Finished transfers appear here.</source>
-            <translation>Hemen agertzen dira transferentzia bukatuak.</translation>
-        </message>
-        <message>
-            <source>Allow upload retry</source>
-            <translation>Baimendu berriro igotzea</translation>
-        </message>
-        <message>
-            <source>Check cloud destination</source>
-            <translation>Egiaztatu hodeiko helburua</translation>
-        </message>
-        <message>
-            <source>Remove interrupted folder copy</source>
-            <translation>Kendu etendako karpeta-kopia</translation>
-        </message>
-        <message>
-            <source>Resume folder copy</source>
-            <translation>Berrekin karpeta kopiatzeari</translation>
         </message>
         <message>
             <source>Transfer type</source>
@@ -5988,8 +6157,64 @@ Itxi aplikazioa eta ireki berriro.</translation>
             <translation>Filter by filename</translation>
         </message>
         <message>
+            <source>Current transfer</source>
+            <translation>Jarraipena</translation>
+        </message>
+        <message>
+            <source>Resume file</source>
+            <translation>Jarraitu artxiboa</translation>
+        </message>
+        <message>
+            <source>Pause file</source>
+            <translation>Pausa artxiboa</translation>
+        </message>
+        <message>
+            <source>Cancel transfer</source>
+            <translation>Transferentzia bertan behera uztea</translation>
+        </message>
+        <message>
+            <source>The download will continue when the connection returns.</source>
+            <translation>Deskarga berriro hasiko da konexioa itzultzen denean.</translation>
+        </message>
+        <message>
+            <source>Resume folder copy</source>
+            <translation>Berrekin karpeta kopiatzeari</translation>
+        </message>
+        <message>
+            <source>Allow upload retry</source>
+            <translation>Baimendu berriro igotzea</translation>
+        </message>
+        <message>
+            <source>Check cloud destination</source>
+            <translation>Egiaztatu hodeiko helburua</translation>
+        </message>
+        <message>
+            <source>Recent transfers</source>
+            <translation>Azken transferentziak</translation>
+        </message>
+        <message>
+            <source>Queue · %1</source>
+            <translation>Ilara · %1</translation>
+        </message>
+        <message>
+            <source>Queued</source>
+            <translation>Ilara</translation>
+        </message>
+        <message>
             <source>No matching transfers.</source>
             <translation>No matching transfers.</translation>
+        </message>
+        <message>
+            <source>Finished transfers appear here.</source>
+            <translation>Hemen agertzen dira transferentzia bukatuak.</translation>
+        </message>
+        <message>
+            <source>No files in the queue.</source>
+            <translation>Ez dago artxiboik ilaran.</translation>
+        </message>
+        <message>
+            <source>Unlock offline storage to use the transfer queue.</source>
+            <translation>Desblokeatu ez-linea den biltegiratzea transferentzia-zerrendan erabiltzeko.</translation>
         </message>
     </context>
     <context>
@@ -6031,22 +6256,6 @@ Itxi aplikazioa eta ireki berriro.</translation>
             <translation>Karpeta bat gora</translation>
         </message>
         <message>
-            <source>Files and folders</source>
-            <translation>Fitxategiak eta karpetak</translation>
-        </message>
-        <message>
-            <source>No eligible files here.</source>
-            <translation>Hemen ez dago artxibo onik.</translation>
-        </message>
-        <message>
-            <source>Clear %1 selected</source>
-            <translation>%1 garbi aukeratu</translation>
-        </message>
-        <message>
-            <source>Selected</source>
-            <translation>Aukeratu</translation>
-        </message>
-        <message>
             <source>Deselect this folder</source>
             <translation>Deselect this folder</translation>
         </message>
@@ -6055,12 +6264,28 @@ Itxi aplikazioa eta ireki berriro.</translation>
             <translation>Select this folder</translation>
         </message>
         <message>
+            <source>Files and folders</source>
+            <translation>Fitxategiak eta karpetak</translation>
+        </message>
+        <message>
+            <source>No eligible files here.</source>
+            <translation>Hemen ez dago artxibo onik.</translation>
+        </message>
+        <message>
             <source>Select a file up to 8 GiB.</source>
             <translation>Select a file up to 8 GiB.</translation>
         </message>
         <message>
             <source>Open a folder to browse it, or tap its selection icon.</source>
             <translation>Open a folder to browse it, or tap its selection icon.</translation>
+        </message>
+        <message>
+            <source>Clear %1 selected</source>
+            <translation>%1 garbi aukeratu</translation>
+        </message>
+        <message>
+            <source>Selected</source>
+            <translation>Aukeratu</translation>
         </message>
         <message>
             <source>Deselect folder</source>
@@ -6111,304 +6336,10 @@ Itxi aplikazioa eta ireki berriro.</translation>
         </message>
     </context>
     <context>
-        <name>DriveFilesPage</name>
-        <message>
-            <source>Browse Drive from Files</source>
-            <translation>Arakatu unitatea Fitxategiak aplikaziotik</translation>
-        </message>
-        <message>
-            <source>Copy folder path</source>
-            <translation>Kopiatu karpetaren bidea</translation>
-        </message>
-        <message>
-            <source>Download-only sync</source>
-            <translation>Deskarga-kontuak sinkronizatzeko</translation>
-        </message>
-        <message>
-            <source>Live MEGA Drive</source>
-            <translation>Zuzeneko sarbidea MEGA unitatera</translation>
-        </message>
-        <message>
-            <source>Local folder</source>
-            <translation>Karpeta lokala</translation>
-        </message>
-        <message>
-            <source>Open local folder</source>
-            <translation>Zabaldu tokiko karpeta</translation>
-        </message>
-        <message>
-            <source>Sync now</source>
-            <translation>Sinkronizatu orain.</translation>
-        </message>
-        <message>
-            <source>Choose cloud folder</source>
-            <translation>Aukeratu hodeiko karpeta</translation>
-        </message>
-    </context>
-    <context>
-        <name>SyncSettingsPage</name>
-        <message>
-            <source>Sync and backup</source>
-            <translation>Sinkronizazioa eta erreserbak</translation>
-        </message>
-        <message>
-            <source>Automatic sync</source>
-            <translation>Automatikoa sinkronizazioa</translation>
-        </message>
-        <message>
-            <source>Watch local sync folders and check for cloud changes on each pair’s schedule. Offline copies refresh every 15 minutes.</source>
-            <translation>Begiratu tokiko sinkronizazio karpetak eta begiratu bietako bakoitzaren ordutegian lainoan gertatzen diren aldaketak.</translation>
-        </message>
-        <message>
-            <source>Sync while minimized</source>
-            <translation>Sinkronizazioa gutxienez</translation>
-        </message>
-        <message>
-            <source>Runs while DriveFish M is open and the screen is unlocked. Pauses when the screen turns off.</source>
-            <translation>DriveFish M irekita dagoenean eta pantaila irekita dagoenean, gelditzen da.</translation>
-        </message>
-        <message>
-            <source>Automatic sync on Wi-Fi only</source>
-            <translation>Wi-Fi-rekin bakarrik sinkronizatzen da automatikoki.</translation>
-        </message>
-        <message>
-            <source>Sync while locked or closed</source>
-            <translation>Sinkronizazioa itxita edo itxita dagoenean</translation>
-        </message>
-        <message>
-            <source>Allows the background service to use this account’s saved MEGA session and sync folders while the phone is awake. Sailfish must make the saved credential available without a prompt.</source>
-            <translation>Atzeko zerbitzuak kontu honen aurreztuen MEGA saioa erabiltzeko eta telefonoa esna dagoen bitartean karpetak sinkronizatzeko aukera ematen du.</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSettingsPage</name>
-        <message>
-            <source>Transfers</source>
-            <translation>Transferentziak</translation>
-        </message>
-        <message>
-            <source>Download location</source>
-            <translation>Deskargatu lekuak</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Deskargatu</translation>
-        </message>
-        <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep DriveFish M open during transfers.</source>
-            <translation>Kargatu eta salbatu bakoitzak 8 GiBko artxiboak babesten ditu.</translation>
-        </message>
-        <message>
-            <source>Transfer speed limits</source>
-            <translation>Transferentzia abiadura muga</translation>
-        </message>
-        <message>
-            <source>Manual transfers on Wi-Fi only</source>
-            <translation>Wi-Fi bidezko eskuzko transferentziak bakarrik</translation>
-        </message>
-        <message>
-            <source>Applies to uploads, downloads and the transfer queue.</source>
-            <translation>Kargatu, deskargatu eta transferentzia-lehenera aplikatzen da.</translation>
-        </message>
-        <message>
-            <source>Continue queue after a failed transfer</source>
-            <translation>Jarraitu ilaran transferentzia huts egin ondoren.</translation>
-        </message>
-        <message>
-            <source>Keep failed files in the queue for review.</source>
-            <translation>Gorde huts egin duten artxiboak ilaran berrikusteko.</translation>
-        </message>
-        <message>
-            <source>Parallel queue transfers</source>
-            <translation>Ordezko transferentziak</translation>
-        </message>
-        <message>
-            <source>Start up to three consecutive uploads or downloads together.</source>
-            <translation>Hiru igoera jarraian batera.</translation>
-        </message>
-        <message>
-            <source>Keep download progress</source>
-            <translation>Jarraitu deskargatzen</translation>
-        </message>
-        <message>
-            <source>Keep a private partial file in the destination so this download can continue after an interruption.</source>
-            <translation>Gorde fitxategi partzial pribatu bat helmuga-gunean deskarga hau eten ondoren jarrai dezan.</translation>
-        </message>
-        <message>
-            <source>Keep upload progress</source>
-            <translation>Gorde igoeren aurrerapena</translation>
-        </message>
-        <message>
-            <source>Resume uploads while MEGA still accepts the upload session.</source>
-            <translation>Berrekin igoerei MEGAk igoera-saioa onartzen duen bitartean.</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSummary</name>
-        <message>
-            <source>Downloading</source>
-            <translation>Deskargatu</translation>
-        </message>
-        <message>
-            <source>Uploading</source>
-            <translation>Kargatu</translation>
-        </message>
-    </context>
-    <context>
-        <name>CloudBrowserPage</name>
-        <message>
-            <source>Cloud drive</source>
-            <translation>Hodeiaren bidez</translation>
-        </message>
-    </context>
-    <context>
-        <name>DriveShortcuts</name>
-        <message>
-            <source>Favourites</source>
-            <translation>Atseginak</translation>
-        </message>
-        <message>
-            <source>Recent files</source>
-            <translation>Artxiboak</translation>
-        </message>
-        <message>
-            <source>Shared</source>
-            <translation>Partekatuak</translation>
-        </message>
-        <message>
-            <source>Rubbish Bin</source>
-            <translation>Zakarrontzia</translation>
-        </message>
-        <message>
-            <source>Photos</source>
-            <translation>Argazkiak</translation>
-        </message>
-        <message>
-            <source>Settings</source>
-            <translation>Jarriera</translation>
-        </message>
-    </context>
-    <context>
-        <name>SelectionControls</name>
-        <message>
-            <source>Exit selection</source>
-            <translation>Irteera aukeraketa</translation>
-        </message>
-        <message>
-            <source>Actions</source>
-            <translation>Ekintzak</translation>
-        </message>
-        <message>
-            <source>All</source>
-            <translation>Denak</translation>
-        </message>
-        <message>
-            <source>Clear</source>
-            <translation>Clear</translation>
-        </message>
-    </context>
-    <context>
         <name>WorkspaceHeading</name>
         <message>
             <source>Back</source>
             <translation>Atzera</translation>
-        </message>
-    </context>
-    <context>
-        <name>DeviceLocations</name>
-        <message>
-            <source>Location</source>
-            <translation>Kokapena</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Deskargatu</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>Dokumentuak</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>Argazkiak</translation>
-        </message>
-        <message>
-            <source>Videos</source>
-            <translation>Bideoa</translation>
-        </message>
-        <message>
-            <source>Music</source>
-            <translation>Musika</translation>
-        </message>
-        <message>
-            <source>Memory card</source>
-            <translation>Memory card</translation>
-        </message>
-        <message>
-            <source>Internal storage</source>
-            <translation>Internal storage</translation>
-        </message>
-        <message>
-            <source>Public</source>
-            <translation>Public</translation>
-        </message>
-    </context>
-    <context>
-        <name>PreviewZoom</name>
-        <message>
-            <source>Zoom out</source>
-            <translation>Zoom out</translation>
-        </message>
-        <message>
-            <source>%1%</source>
-            <translation>%1%</translation>
-        </message>
-        <message>
-            <source>Reset zoom</source>
-            <translation>Reset zoom</translation>
-        </message>
-        <message>
-            <source>Zoom in</source>
-            <translation>Zoom egin</translation>
-        </message>
-    </context>
-    <context>
-        <name>StorageSettingsPage</name>
-        <message>
-            <source>Storage</source>
-            <translation>Biltegiratzea</translation>
-        </message>
-        <message>
-            <source>Default download folder</source>
-            <translation>Default download folder</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Deskargatu</translation>
-        </message>
-        <message>
-            <source>Default sync folder</source>
-            <translation>Default sync folder</translation>
-        </message>
-        <message>
-            <source>Documents/DriveFish M</source>
-            <translation>Documents/DriveFish M</translation>
-        </message>
-        <message>
-            <source>DriveFish M creates a subfolder here for each new sync pair unless you choose a folder when setting it up.</source>
-            <translation>DriveFish M creates a subfolder here for each new sync pair unless you choose a folder when setting it up.</translation>
-        </message>
-        <message>
-            <source>Reset default folders</source>
-            <translation>Reset default folders</translation>
-        </message>
-        <message>
-            <source>Offline storage</source>
-            <translation>Ez dago lineako biltegiratzerik.</translation>
-        </message>
-        <message>
-            <source>Unlock offline storage</source>
-            <translation>Desblokeatu ez dagoen biltegia</translation>
         </message>
     </context>
 </TS>

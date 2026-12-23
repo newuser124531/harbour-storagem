@@ -7,6 +7,14 @@
             <source>Diagnostic report copied</source>
             <translation>Diagnostikas pārskats nokopēts</translation>
         </message>
+        <message>
+            <source>An unofficial Sailfish OS client for MEGA cloud storage.</source>
+            <translation>Neoficiāls Sailfish OS klients MEGA mākoņkrātuvei.</translation>
+        </message>
+        <message>
+            <source>MEGA Terms of Service</source>
+            <translation>MEGA pakalpojumu sniegšanas noteikumi</translation>
+        </message>
     </context>
     <context>
         <name>AccountAccessPage</name>
@@ -406,20 +414,28 @@
             <translation>Izskatījums</translation>
         </message>
         <message>
-            <source>Background</source>
-            <translation>Nozvanība</translation>
+            <source>Preview</source>
+            <translation>Previzūra</translation>
         </message>
         <message>
-            <source>Plain</source>
-            <translation>Neapstrādāts</translation>
+            <source>Documents</source>
+            <translation>Ar dokumentiem</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Sīkdatnes</translation>
+        </message>
+        <message>
+            <source>Background</source>
+            <translation>Nozvanība</translation>
         </message>
         <message>
             <source>Sailfish Ambience</source>
             <translation>Sāgļu zivju atmosfēra</translation>
         </message>
         <message>
-            <source>Files</source>
-            <translation>Datums</translation>
+            <source>Plain</source>
+            <translation>Neapstrādāts</translation>
         </message>
         <message>
             <source>List density</source>
@@ -436,22 +452,6 @@
         <message>
             <source>Comfortable</source>
             <translation>Komforti</translation>
-        </message>
-        <message>
-            <source>Grid view in Drive</source>
-            <translation>Grid redzējums diska</translation>
-        </message>
-        <message>
-            <source>Preview</source>
-            <translation>Previzūra</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>Ar dokumentiem</translation>
-        </message>
-        <message>
-            <source>Folder</source>
-            <translation>Sīkdatnes</translation>
         </message>
         <message>
             <source>Text size</source>
@@ -484,6 +484,14 @@
         <message>
             <source>Reset size and spacing</source>
             <translation>Atiestatīt lielumu un atstarpes</translation>
+        </message>
+        <message>
+            <source>Files</source>
+            <translation>Datums</translation>
+        </message>
+        <message>
+            <source>Grid view in Drive</source>
+            <translation>Grid redzējums diska</translation>
         </message>
     </context>
     <context>
@@ -589,7 +597,22 @@
         </message>
     </context>
     <context>
+        <name>CloudBrowserPage</name>
+        <message>
+            <source>Cloud drive</source>
+            <translation>Mūsekļa disks</translation>
+        </message>
+    </context>
+    <context>
         <name>CloudFileRow</name>
+        <message>
+            <source>Selected</source>
+            <translation>Izvēlēts</translation>
+        </message>
+        <message>
+            <source>Select items</source>
+            <translation>Izvēlējiet posteņus</translation>
+        </message>
         <message>
             <source>Folder access</source>
             <translation>Sīkdatnes piekļuve</translation>
@@ -627,14 +650,6 @@
             <translation>%1 · Neatkarīgi no interneta</translation>
         </message>
         <message>
-            <source>Selected</source>
-            <translation>Izvēlēts</translation>
-        </message>
-        <message>
-            <source>Select items</source>
-            <translation>Izvēlējiet posteņus</translation>
-        </message>
-        <message>
             <source>Actions for %1</source>
             <translation>Darījumi par %1</translation>
         </message>
@@ -642,8 +657,12 @@
     <context>
         <name>CloudGridTile</name>
         <message>
-            <source>Available offline</source>
-            <translation>Ir pieejams ārpus interneta</translation>
+            <source>Selected</source>
+            <translation>Izvēlēts</translation>
+        </message>
+        <message>
+            <source>Select items</source>
+            <translation>Izvēlējiet posteņus</translation>
         </message>
         <message>
             <source>Details</source>
@@ -662,20 +681,44 @@
             <translation>Vairākas darbības</translation>
         </message>
         <message>
-            <source>Selected</source>
-            <translation>Izvēlēts</translation>
-        </message>
-        <message>
-            <source>Select items</source>
-            <translation>Izvēlējiet posteņus</translation>
-        </message>
-        <message>
             <source>Actions for %1</source>
             <translation>Darījumi par %1</translation>
+        </message>
+        <message>
+            <source>Available offline</source>
+            <translation>Ir pieejams ārpus interneta</translation>
         </message>
     </context>
     <context>
         <name>CloudWorkspace</name>
+        <message>
+            <source>Select up to %1 items</source>
+            <translation>Izvēli līdz %1 punktu</translation>
+        </message>
+        <message>
+            <source>Select all</source>
+            <translation>Izvēli visus</translation>
+        </message>
+        <message>
+            <source>Favourites</source>
+            <translation>Mīlestības</translation>
+        </message>
+        <message>
+            <source>Recent files</source>
+            <translation>Jaunākie datori</translation>
+        </message>
+        <message>
+            <source>Shared</source>
+            <translation>Apvienota</translation>
+        </message>
+        <message>
+            <source>Rubbish Bin</source>
+            <translation>Atkritne</translation>
+        </message>
+        <message>
+            <source>Photos</source>
+            <translation>Sīkdatnes</translation>
+        </message>
         <message>
             <source>Search</source>
             <translation>Iecerēšana</translation>
@@ -701,10 +744,6 @@
             <translation>%1 izvēlēts</translation>
         </message>
         <message>
-            <source>Select up to %1 items</source>
-            <translation>Izvēli līdz %1 punktu</translation>
-        </message>
-        <message>
             <source>Use this folder</source>
             <translation>Izmanto šo mapju</translation>
         </message>
@@ -717,8 +756,12 @@
             <translation>Augšupielādēt</translation>
         </message>
         <message>
-            <source>Select all</source>
-            <translation>Izvēli visus</translation>
+            <source>Offline</source>
+            <translation>Neatkarīgi no interneta</translation>
+        </message>
+        <message>
+            <source>Select items</source>
+            <translation>Izvēlējiet posteņus</translation>
         </message>
         <message>
             <source>Search cloud drive</source>
@@ -737,8 +780,8 @@
             <translation>Sīkdatnes</translation>
         </message>
         <message>
-            <source>Photos</source>
-            <translation>Sīkdatnes</translation>
+            <source>Filters</source>
+            <translation>Filters</translation>
         </message>
         <message>
             <source>Videos</source>
@@ -755,6 +798,10 @@
         <message>
             <source>Links</source>
             <translation>Saistības</translation>
+        </message>
+        <message>
+            <source>File Requests</source>
+            <translation>Datu pieprasījumi</translation>
         </message>
         <message>
             <source>Open a different destination folder.</source>
@@ -816,38 +863,6 @@
             <source>Load more</source>
             <translation>Uzpildīt vairāk</translation>
         </message>
-        <message>
-            <source>Favourites</source>
-            <translation>Mīlestības</translation>
-        </message>
-        <message>
-            <source>Recent files</source>
-            <translation>Jaunākie datori</translation>
-        </message>
-        <message>
-            <source>Shared</source>
-            <translation>Apvienota</translation>
-        </message>
-        <message>
-            <source>Rubbish Bin</source>
-            <translation>Atkritne</translation>
-        </message>
-        <message>
-            <source>Select items</source>
-            <translation>Izvēlējiet posteņus</translation>
-        </message>
-        <message>
-            <source>File Requests</source>
-            <translation>Datu pieprasījumi</translation>
-        </message>
-        <message>
-            <source>Offline</source>
-            <translation>Neatkarīgi no interneta</translation>
-        </message>
-        <message>
-            <source>Filters</source>
-            <translation>Filters</translation>
-        </message>
     </context>
     <context>
         <name>ContactSecurityPage</name>
@@ -875,10 +890,6 @@
     <context>
         <name>CoverPage</name>
         <message>
-            <source>Cloud drive</source>
-            <translation>Mūsekļa disks</translation>
-        </message>
-        <message>
             <source>Sync and backup</source>
             <translation>Sinhronizācija un rezervju</translation>
         </message>
@@ -889,6 +900,10 @@
         <message>
             <source>Uploading</source>
             <translation>Uzlabojums</translation>
+        </message>
+        <message>
+            <source>Cloud drive</source>
+            <translation>Mūsekļa disks</translation>
         </message>
     </context>
     <context>
@@ -984,6 +999,10 @@
     <context>
         <name>DeviceFolderPage</name>
         <message>
+            <source>Choose folder</source>
+            <translation>Choose folder</translation>
+        </message>
+        <message>
             <source>Use this folder</source>
             <translation>Izmanto šo mapju</translation>
         </message>
@@ -991,48 +1010,110 @@
             <source>Up one folder</source>
             <translation>Uz vienu mapju</translation>
         </message>
+    </context>
+    <context>
+        <name>DeviceLocations</name>
         <message>
-            <source>Choose folder</source>
-            <translation>Choose folder</translation>
+            <source>Location</source>
+            <translation>Uzlikums</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Izņemšanas</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Ar dokumentiem</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Sākumi</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Vides</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Muzika</translation>
+        </message>
+        <message>
+            <source>Memory card</source>
+            <translation>Memory card</translation>
+        </message>
+        <message>
+            <source>Internal storage</source>
+            <translation>Internal storage</translation>
+        </message>
+        <message>
+            <source>Public</source>
+            <translation>Public</translation>
+        </message>
+    </context>
+    <context>
+        <name>DriveFilesPage</name>
+        <message>
+            <source>Browse Drive from Files</source>
+            <translation>Pārlūkot disku lietotnē Faili</translation>
+        </message>
+        <message>
+            <source>Live MEGA Drive</source>
+            <translation>Tieša piekļuve MEGA diskam</translation>
+        </message>
+        <message>
+            <source>Copy folder path</source>
+            <translation>Kopēt mapes ceļu</translation>
+        </message>
+        <message>
+            <source>Local folder</source>
+            <translation>Vietējā mape</translation>
+        </message>
+        <message>
+            <source>Open local folder</source>
+            <translation>Atver vietējo mapju</translation>
+        </message>
+        <message>
+            <source>Sync now</source>
+            <translation>Sinkronisojiet</translation>
+        </message>
+        <message>
+            <source>Download-only sync</source>
+            <translation>Sinkronēšana tikai uz lejupielādēm</translation>
+        </message>
+        <message>
+            <source>Choose cloud folder</source>
+            <translation>Izvēlēties mākonī esošu mapi</translation>
         </message>
     </context>
     <context>
         <name>DrivePullDownMenu</name>
         <message>
-            <source>Search shared files</source>
-            <translation>Izmeklējiet kopējās datumus</translation>
+            <source>Select items</source>
+            <translation>Izvēlējiet posteņus</translation>
         </message>
         <message>
             <source>New folder</source>
             <translation>Jauno mapju</translation>
         </message>
         <message>
-            <source>Clear selection</source>
-            <translation>Atšķirīgs izvēle</translation>
-        </message>
-        <message>
-            <source>Select items</source>
-            <translation>Izvēlējiet posteņus</translation>
-        </message>
-        <message>
-            <source>Empty Rubbish Bin</source>
-            <translation>Tuva traksne</translation>
+            <source>Sort and view</source>
+            <translation>Sortēšana un izskats</translation>
         </message>
         <message>
             <source>Folder actions</source>
             <translation>Sīkdatņu darbības</translation>
         </message>
         <message>
-            <source>Refresh</source>
-            <translation>Atgūstot</translation>
-        </message>
-        <message>
-            <source>Sort and view</source>
-            <translation>Sortēšana un izskats</translation>
+            <source>Search shared files</source>
+            <translation>Izmeklējiet kopējās datumus</translation>
         </message>
         <message>
             <source>Upload to shared folder</source>
             <translation>Uzpildīt uz dalīto mapju</translation>
+        </message>
+        <message>
+            <source>Empty Rubbish Bin</source>
+            <translation>Tuva traksne</translation>
         </message>
         <message>
             <source>Albums</source>
@@ -1043,12 +1124,47 @@
             <translation>Kontacti un paziņojumi</translation>
         </message>
         <message>
+            <source>Refresh</source>
+            <translation>Atgūstot</translation>
+        </message>
+        <message>
+            <source>Clear selection</source>
+            <translation>Atšķirīgs izvēle</translation>
+        </message>
+        <message>
             <source>Actions</source>
             <translation>Iestādes</translation>
         </message>
         <message>
             <source>Exit selection</source>
             <translation>Izlasīšanas izvēle</translation>
+        </message>
+    </context>
+    <context>
+        <name>DriveShortcuts</name>
+        <message>
+            <source>Favourites</source>
+            <translation>Mīlestības</translation>
+        </message>
+        <message>
+            <source>Recent files</source>
+            <translation>Jaunākie datori</translation>
+        </message>
+        <message>
+            <source>Shared</source>
+            <translation>Apvienota</translation>
+        </message>
+        <message>
+            <source>Rubbish Bin</source>
+            <translation>Atkritne</translation>
+        </message>
+        <message>
+            <source>Photos</source>
+            <translation>Sīkdatnes</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>Jautājumi</translation>
         </message>
     </context>
     <context>
@@ -1088,10 +1204,6 @@
         <message>
             <source>Accept files only</source>
             <translation>Atņem tikai failus</translation>
-        </message>
-        <message>
-            <source>Contributors can upload files individually.</source>
-            <translation>Piekārtošanas dalībnieki var individuāli uzlaukt datumus.</translation>
         </message>
     </context>
     <context>
@@ -1436,6 +1548,18 @@
             <translation>Sīkdatņu darbības</translation>
         </message>
         <message>
+            <source>New folder</source>
+            <translation>Jauno mapju</translation>
+        </message>
+        <message>
+            <source>Sort and view</source>
+            <translation>Sortēšana un izskats</translation>
+        </message>
+        <message>
+            <source>Refresh folder</source>
+            <translation>Atkārtojiet mapes</translation>
+        </message>
+        <message>
             <source>Make folder available offline</source>
             <translation>Jautājiet mapes bez interneta</translation>
         </message>
@@ -1458,18 +1582,6 @@
         <message>
             <source>Import MEGA link</source>
             <translation>Importa MEGA savienojums</translation>
-        </message>
-        <message>
-            <source>Refresh folder</source>
-            <translation>Atkārtojiet mapes</translation>
-        </message>
-        <message>
-            <source>New folder</source>
-            <translation>Jauno mapju</translation>
-        </message>
-        <message>
-            <source>Sort and view</source>
-            <translation>Sortēšana un izskats</translation>
         </message>
     </context>
     <context>
@@ -1853,8 +1965,20 @@
             <translation>Darbnieku termiņš pārsniedza.</translation>
         </message>
         <message>
+            <source>Moved.</source>
+            <translation>Izsludināts.</translation>
+        </message>
+        <message>
+            <source>Could not move the offline vault.</source>
+            <translation>Neizdevās pārvietot bezsaistes glabātuvi.</translation>
+        </message>
+        <message>
             <source>Could not apply transfer speed settings.</source>
             <translation>Nevarēja piemērot pārvešanas ātruma iestatījumus.</translation>
+        </message>
+        <message>
+            <source>Open DriveFish M</source>
+            <translation>Atvērtas megapismas</translation>
         </message>
         <message>
             <source>Cannot disable core dumps (errno %1). No login attempted.</source>
@@ -1913,10 +2037,6 @@
             <translation>Neatkarēju aizsargātu pārvešanas līniju.</translation>
         </message>
         <message>
-            <source>Could not prepare this download. Check the file, destination and available space.</source>
-            <translation>Nevaru sagatavot šo lejupielādēšanu.</translation>
-        </message>
-        <message>
             <source>A file with that name already exists in the destination folder.</source>
             <translation>Tas ir pirmais, kas ir bijis publicēts.</translation>
         </message>
@@ -1967,10 +2087,6 @@
         <message>
             <source>Preparing large upload…</source>
             <translation>Priekšlikums par lielu uzlaidi...</translation>
-        </message>
-        <message>
-            <source>Could not stage the selected file. Check its name, size, permissions and available RAM.</source>
-            <translation>Nevaru izlēgt failu.</translation>
         </message>
         <message>
             <source>Could not clear private upload staging.</source>
@@ -2041,16 +2157,16 @@
             <translation>Atbalsta lejupielādēto datoru.</translation>
         </message>
         <message>
+            <source>Pausing…</source>
+            <translation>Pauzis...</translation>
+        </message>
+        <message>
             <source>Paused</source>
             <translation>Pauzis</translation>
         </message>
         <message>
             <source>Resuming…</source>
             <translation>Atkārtoju...</translation>
-        </message>
-        <message>
-            <source>Pausing…</source>
-            <translation>Pauzis...</translation>
         </message>
         <message>
             <source>Copying %1 / %2 MiB</source>
@@ -2185,12 +2301,12 @@
             <translation>Atmest</translation>
         </message>
         <message>
-            <source>Download refused: file changed, limit reached or insufficient storage.</source>
-            <translation>Izņemšana noraidīta: ir mainīts fails, ir sasniegts ierobežojums vai nav pietiekami daudz uzglabāšanas.</translation>
-        </message>
-        <message>
             <source>The file was saved. The private download progress folder could not be removed.</source>
             <translation>Fails bija saglabāts. privāta lejupielādēšanas progress galda nevarēja tikt izdzēsta.</translation>
+        </message>
+        <message>
+            <source>Could not clear private download staging.</source>
+            <translation>Nevaru atvērt privātu lejupielādājumu.</translation>
         </message>
         <message>
             <source>Saved in Downloads.</source>
@@ -2277,10 +2393,6 @@
             <translation>Kopija.</translation>
         </message>
         <message>
-            <source>Moved.</source>
-            <translation>Izsludināts.</translation>
-        </message>
-        <message>
             <source>Favourites updated.</source>
             <translation>Liebākie atjaunināti.</translation>
         </message>
@@ -2291,10 +2403,6 @@
         <message>
             <source>Moved to Rubbish Bin.</source>
             <translation>Izvietots uz tratu.</translation>
-        </message>
-        <message>
-            <source>Cloud change refused: name collision, changed item or unavailable destination.</source>
-            <translation>Obsesu mainīšana noraidīta: nosaukuma saskaties, mainīts priekšmets vai neatbalsta galamērķis.</translation>
         </message>
         <message>
             <source>Signed out of MEGA.</source>
@@ -2465,6 +2573,14 @@
             <translation>Neatkarīgi no tā, kā ir saglabāta reģistrācija.</translation>
         </message>
         <message>
+            <source>Moving encrypted offline storage…</source>
+            <translation>Notiek šifrētās bezsaistes krātuves pārvietošana…</translation>
+        </message>
+        <message>
+            <source>Reconnect the memory card or restore the offline storage folder.</source>
+            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
+        </message>
+        <message>
             <source>Encrypted copies are stored on this device.</source>
             <translation>Šī ierīce glabā šifrētas kopijas.</translation>
         </message>
@@ -2625,10 +2741,6 @@
             <translation>Uz vietas ir trūkstā faila vai neviens instalēts skatītājs nevarēja to atvērt.</translation>
         </message>
         <message>
-            <source>Check the account details, MEGA email link or recovery key and try again.</source>
-            <translation>Izmeklējiet konta datus, MEGA e-pastu linkus vai atgūšanas slepu un mēģiniet atkal.</translation>
-        </message>
-        <message>
             <source>Contacting MEGA…</source>
             <translation>Sazinies ar MEGA...</translation>
         </message>
@@ -2657,12 +2769,16 @@
             <translation>%1 izmantoti · %2 pieejami</translation>
         </message>
         <message>
-            <source>Offline storage limit updated.</source>
-            <translation>Atbalsta pārrobežu glabāšanas ierobežojums.</translation>
+            <source>Phone</source>
+            <translation>Tālrunis</translation>
         </message>
         <message>
             <source>Could not change the limit. Make sure it is above the space currently used.</source>
             <translation>Nevaru mainīt robežvērtību.</translation>
+        </message>
+        <message>
+            <source>Offline storage limit updated.</source>
+            <translation>Atbalsta pārrobežu glabāšanas ierobežojums.</translation>
         </message>
         <message>
             <source>Offline copy removed.</source>
@@ -2829,10 +2945,6 @@
             <translation>Datu mainīja vai nevarēja lejupielādēt.</translation>
         </message>
         <message>
-            <source>Could not clear private download staging.</source>
-            <translation>Nevaru atvērt privātu lejupielādājumu.</translation>
-        </message>
-        <message>
             <source>Could not encrypt the offline file.</source>
             <translation>Nevaru šifrēt neattiecas datoru.</translation>
         </message>
@@ -2867,6 +2979,22 @@
         <message>
             <source>Finish or discard the pending upload before adding more files.</source>
             <translation>pabeigtu vai nošķērdotu gaidīto iekļaušanu pirms pievienošanas vēl failus.</translation>
+        </message>
+        <message>
+            <source>Choose readable files or folders with distinct names.</source>
+            <translation>Choose readable files or folders with distinct names.</translation>
+        </message>
+        <message>
+            <source>Resume or remove the interrupted folder copy in Transfers.</source>
+            <translation>Sadaļā Pārsūtīšana atsāciet vai noņemiet pārtraukto mapes kopēšanu.</translation>
+        </message>
+        <message>
+            <source>Upload selection complete.</source>
+            <translation>Upload selection complete.</translation>
+        </message>
+        <message>
+            <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
+            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
         </message>
         <message>
             <source>Sailfish Share opened DriveFish M without delivering a file. Try sharing from Documents or Downloads.</source>
@@ -2961,12 +3089,16 @@
             <translation>Nevaru atvērt privātu salīdzinājumu.</translation>
         </message>
         <message>
-            <source>Use Export and open to view this file in another app.</source>
-            <translation>Izmantojiet Export un atvērtu, lai pārskats šo failā citā aplikācijā.</translation>
+            <source>Not enough private preview space.</source>
+            <translation>Nepietiek privātas vietas priekšskatījumam.</translation>
         </message>
         <message>
             <source>Could not authenticate the offline copy.</source>
             <translation>Nevaru autentificēt kopējumu ārpus interneta.</translation>
+        </message>
+        <message>
+            <source>Use Export and open to view this file in another app.</source>
+            <translation>Izmantojiet Export un atvērtu, lai pārskats šo failā citā aplikācijā.</translation>
         </message>
         <message>
             <source>Could not clear private preview staging.</source>
@@ -2995,6 +3127,10 @@
         <message>
             <source>Preview unavailable. Use Open in Sailfish from the file's actions.</source>
             <translation>Izmantojiet "Aukts" "Sailfish" no failu darbības.</translation>
+        </message>
+        <message>
+            <source>Cloud Drive</source>
+            <translation>Mākoņdisks</translation>
         </message>
         <message>
             <source>That folder already has a sync pair.</source>
@@ -3049,6 +3185,14 @@
             <translation>Savienojiet uz Wi-Fi, lai sāktu kopiēt šo mapē.</translation>
         </message>
         <message>
+            <source>Queued upload could not be confirmed. Inspect its cloud destination before retrying.</source>
+            <translation>Neatkarīgi no tā, kā tas ir.</translation>
+        </message>
+        <message>
+            <source>The local sync folder or checkpoint is unavailable.</source>
+            <translation>Nosaukums: "Pārvadītājprogrammas"</translation>
+        </message>
+        <message>
             <source>Creating the destination folder…</source>
             <translation>Ja izveidojam galamērķa mapju...</translation>
         </message>
@@ -3087,10 +3231,6 @@
         <message>
             <source>Connect the charger to start this camera backup.</source>
             <translation>Savienojiet iekārtotājus, lai sāktu kamera rezerves.</translation>
-        </message>
-        <message>
-            <source>The local sync folder or checkpoint is unavailable.</source>
-            <translation>Nosaukums: "Pārvadītājprogrammas"</translation>
         </message>
         <message>
             <source>Checking the camera roll…</source>
@@ -3163,6 +3303,10 @@
         <message>
             <source>Could not clear private sync upload staging.</source>
             <translation>Nevaru atvērt privātu sinhronizācijas uzlabojumu.</translation>
+        </message>
+        <message>
+            <source>Unexpected queued upload reply.</source>
+            <translation>Nepiecēlots uzlabojums.</translation>
         </message>
         <message>
             <source>Unexpected sync reply.</source>
@@ -3321,10 +3465,6 @@
             <translation>Konta darbība nav pieejama.</translation>
         </message>
         <message>
-            <source>The public link or folder could not be opened. Check the key, password and link expiry.</source>
-            <translation>Jaunās saiknes vai mapes nevar atvērt.</translation>
-        </message>
-        <message>
             <source>Albums are unavailable.</source>
             <translation>Albumi nav pieejami.</translation>
         </message>
@@ -3339,10 +3479,6 @@
         <message>
             <source>File details are unavailable.</source>
             <translation>Datora detaļas nav pieejamas.</translation>
-        </message>
-        <message>
-            <source>MEGA refused the operation. Check the item, permissions and destination.</source>
-            <translation>MEGA noraidīja operāciju.</translation>
         </message>
         <message>
             <source>Invalid MEGA plans reply.</source>
@@ -3453,6 +3589,10 @@
             <translation>Izmanto aprakstu līdz 3000 UTF-8 baitu.</translation>
         </message>
         <message>
+            <source>The default download folder is unavailable.</source>
+            <translation>The default download folder is unavailable.</translation>
+        </message>
+        <message>
             <source>The protected queue holds up to %1 items. Reduce the selection or run the queue.</source>
             <translation>Apgādinātajai sarkanā ir līdz %1 elementi.</translation>
         </message>
@@ -3525,6 +3665,10 @@
             <translation>Izmantots virszemes virszemes nav pieejams. Izņem šo elementu un pievieno datoru atkal.</translation>
         </message>
         <message>
+            <source>The queued file changed or could not be prepared. Remove it and add the current copy.</source>
+            <translation>Izveidojiet un pievienojiet pašreizējo kopiju.</translation>
+        </message>
+        <message>
             <source>Could not prepare resumable upload. Check the original file and space in Downloads.</source>
             <translation>Neatbalsta atkārtojamā uzlabojuma sagatavošana.</translation>
         </message>
@@ -3537,12 +3681,16 @@
             <translation>Izkārnījumos nav pieejama iekļaušana.</translation>
         </message>
         <message>
-            <source>The queued file changed or could not be prepared. Remove it and add the current copy.</source>
-            <translation>Izveidojiet un pievienojiet pašreizējo kopiju.</translation>
-        </message>
-        <message>
             <source>The queued download is unavailable.</source>
             <translation>Izkārnījumu izņemšana nav pieejama.</translation>
+        </message>
+        <message>
+            <source>The queued download folder is unavailable.</source>
+            <translation>The queued download folder is unavailable.</translation>
+        </message>
+        <message>
+            <source>Could not prepare the queued download in its destination folder.</source>
+            <translation>Could not prepare the queued download in its destination folder.</translation>
         </message>
         <message>
             <source>Could not prepare the queued download.</source>
@@ -3589,6 +3737,10 @@
             <translation>Neatbilstoši sarunu pārvedumu rezultāti.</translation>
         </message>
         <message>
+            <source>Saved in the destination folder</source>
+            <translation>Saved in the destination folder</translation>
+        </message>
+        <message>
             <source>The transfer stopped or could not be saved.</source>
             <translation>Nodarbinātība apturēta vai nevarēja tikt izglābtā.</translation>
         </message>
@@ -3601,20 +3753,16 @@
             <translation>Dažas pārskaitījumus nevarēja saglabāt.</translation>
         </message>
         <message>
-            <source>Unexpected queued upload reply.</source>
-            <translation>Nepiecēlots uzlabojums.</translation>
-        </message>
-        <message>
-            <source>Queued upload could not be confirmed. Inspect its cloud destination before retrying.</source>
-            <translation>Neatkarīgi no tā, kā tas ir.</translation>
+            <source>Protected transfer queue unavailable.</source>
+            <translation>Apgādināta pārvešanas sarkana nav pieejama.</translation>
         </message>
         <message>
             <source>Upload refused. Check the cloud destination for a name collision.</source>
             <translation>Uzpildīšana noraidīta.</translation>
         </message>
         <message>
-            <source>Protected transfer queue unavailable.</source>
-            <translation>Apgādināta pārvešanas sarkana nav pieejama.</translation>
+            <source>Could not save the file in the destination folder.</source>
+            <translation>Could not save the file in the destination folder.</translation>
         </message>
         <message>
             <source>Could not clear private transfer staging.</source>
@@ -3729,10 +3877,6 @@
             <translation>Arīsu pieprasījumu rezultāts nav apstiprināts.</translation>
         </message>
         <message>
-            <source>MEGA declined the request. Check whether the folder already has a request, share or public link.</source>
-            <translation>MEGA atzina pieprasījumu.</translation>
-        </message>
-        <message>
             <source>This File Request is unavailable. Check its current status on MEGA.</source>
             <translation>Šī failu pieprasījums nav pieejams.</translation>
         </message>
@@ -3789,72 +3933,72 @@
             <translation>"DriveFish M" ir aizturēts.</translation>
         </message>
         <message>
-            <source>Cloud Drive</source>
-            <translation>Mākoņdisks</translation>
+            <source>Profile cleanup interrupted.</source>
+            <translation>Profila tīrīšana tika pārtraukta.</translation>
         </message>
         <message>
-            <source>Resume or remove the interrupted folder copy in Transfers.</source>
-            <translation>Sadaļā Pārsūtīšana atsāciet vai noņemiet pārtraukto mapes kopēšanu.</translation>
+            <source>Could not prepare this download. Check the file, destination, and available space.</source>
+            <translation>Nevaru sagatavot šo lejupielādēšanu.</translation>
         </message>
         <message>
-            <source>Not enough private preview space.</source>
-            <translation>Nepietiek privātas vietas priekšskatījumam.</translation>
+            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
+            <translation>Nevaru izlēgt failu.</translation>
         </message>
         <message>
-            <source>Moving encrypted offline storage…</source>
-            <translation>Notiek šifrētās bezsaistes krātuves pārvietošana…</translation>
+            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
+            <translation>Izņemšana noraidīta: ir mainīts fails, ir sasniegts ierobežojums vai nav pietiekami daudz uzglabāšanas.</translation>
         </message>
         <message>
-            <source>Phone</source>
-            <translation>Tālrunis</translation>
+            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
+            <translation>Obsesu mainīšana noraidīta: nosaukuma saskaties, mainīts priekšmets vai neatbalsta galamērķis.</translation>
         </message>
         <message>
-            <source>Could not move the offline vault.</source>
-            <translation>Neizdevās pārvietot bezsaistes glabātuvi.</translation>
+            <source>Device security code was not verified.</source>
+            <translation>Ierīces drošības kods netika apstiprināts.</translation>
         </message>
         <message>
-            <source>Open DriveFish M</source>
-            <translation>Atvērtas megapismas</translation>
+            <source>Remove saved sign-in</source>
+            <translation>Izņem saglabāto reģistrāciju</translation>
         </message>
         <message>
-            <source>Choose readable files or folders with distinct names.</source>
-            <translation>Choose readable files or folders with distinct names.</translation>
+            <source>Could not save this sign-in.</source>
+            <translation>Neizdevās saglabāt šo pierakstīšanos.</translation>
         </message>
         <message>
-            <source>Upload selection complete.</source>
-            <translation>Upload selection complete.</translation>
+            <source>Finish the shared upload before saving this sign-in.</source>
+            <translation>Pabeidziet kopīgoto failu augšupielādi pirms pierakstīšanās saglabāšanas.</translation>
         </message>
         <message>
-            <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
-            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
+            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
+            <translation>Izmeklējiet konta datus, MEGA e-pastu linkus vai atgūšanas slepu un mēģiniet atkal.</translation>
         </message>
         <message>
-            <source>The default download folder is unavailable.</source>
-            <translation>The default download folder is unavailable.</translation>
+            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
+            <translation>Jaunās saiknes vai mapes nevar atvērt.</translation>
         </message>
         <message>
-            <source>The queued download folder is unavailable.</source>
-            <translation>The queued download folder is unavailable.</translation>
+            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
+            <translation>MEGA noraidīja operāciju.</translation>
         </message>
         <message>
-            <source>Could not prepare the queued download in its destination folder.</source>
-            <translation>Could not prepare the queued download in its destination folder.</translation>
-        </message>
-        <message>
-            <source>Saved in the destination folder</source>
-            <translation>Saved in the destination folder</translation>
-        </message>
-        <message>
-            <source>Could not save the file in the destination folder.</source>
-            <translation>Could not save the file in the destination folder.</translation>
-        </message>
-        <message>
-            <source>Reconnect the memory card or restore the offline storage folder.</source>
-            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
+            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
+            <translation>MEGA atzina pieprasījumu.</translation>
         </message>
     </context>
     <context>
         <name>LiveAccountPage</name>
+        <message>
+            <source>Cloud drive</source>
+            <translation>Mūsekļa disks</translation>
+        </message>
+        <message>
+            <source>Create MEGA account</source>
+            <translation>Jautājums:</translation>
+        </message>
+        <message>
+            <source>Recover MEGA account</source>
+            <translation>Atgūšana MEGA konta</translation>
+        </message>
         <message>
             <source>Two-step verification</source>
             <translation>Divu posmu pārbaude</translation>
@@ -3892,18 +4036,6 @@
             <translation>Atkāpties ar salas vārdi</translation>
         </message>
         <message>
-            <source>Offline files</source>
-            <translation>Arīsi ārpus interneta</translation>
-        </message>
-        <message>
-            <source>Remove saved sign-in</source>
-            <translation>Izņem saglabāto reģistrāciju</translation>
-        </message>
-        <message>
-            <source>MEGA accounts</source>
-            <translation>MEGA kontu</translation>
-        </message>
-        <message>
             <source>Email address</source>
             <translation>E-pasta adrese</translation>
         </message>
@@ -3912,16 +4044,12 @@
             <translation>Paslēpces</translation>
         </message>
         <message>
+            <source>Remember sign-in</source>
+            <translation>Atcerieties reģistrēties</translation>
+        </message>
+        <message>
             <source>Sign in</source>
             <translation>Atkāpties</translation>
-        </message>
-        <message>
-            <source>Create MEGA account</source>
-            <translation>Jautājums:</translation>
-        </message>
-        <message>
-            <source>Recover MEGA account</source>
-            <translation>Atgūšana MEGA konta</translation>
         </message>
         <message>
             <source>Authentication code</source>
@@ -3936,6 +4064,22 @@
             <translation>Atcelt reģistrāciju</translation>
         </message>
         <message>
+            <source>Clean up saved profile</source>
+            <translation>Notīrīt saglabāto profilu</translation>
+        </message>
+        <message>
+            <source>Start a fresh sign-in</source>
+            <translation>Sākt jaunu pierakstīšanos</translation>
+        </message>
+        <message>
+            <source>Offline files</source>
+            <translation>Arīsi ārpus interneta</translation>
+        </message>
+        <message>
+            <source>MEGA accounts</source>
+            <translation>MEGA kontu</translation>
+        </message>
+        <message>
             <source>The cloud drive could not load.</source>
             <translation>Obsē nav iespējams iekļūst.</translation>
         </message>
@@ -3943,16 +4087,16 @@
             <source>Sign out</source>
             <translation>Izskatiet</translation>
         </message>
-        <message>
-            <source>Cloud drive</source>
-            <translation>Mūsekļa disks</translation>
-        </message>
     </context>
     <context>
         <name>MediaViewport</name>
         <message>
             <source>%1 / %2</source>
             <translation>%1 / %2</translation>
+        </message>
+        <message>
+            <source>Loading media…</source>
+            <translation>Ielādē multividi…</translation>
         </message>
         <message>
             <source>Back 15 seconds</source>
@@ -3969,10 +4113,6 @@
         <message>
             <source>Forward 15 seconds</source>
             <translation>15 sekundas uz priekšu</translation>
-        </message>
-        <message>
-            <source>Loading media…</source>
-            <translation>Ielādē multividi…</translation>
         </message>
     </context>
     <context>
@@ -4002,16 +4142,16 @@
             <translation>Šī Pdf priekšizskats izmanto Pērnputes dokumentu Pdf skatītāju.</translation>
         </message>
         <message>
+            <source>This video could not be played here. Try opening it in Sailfish.</source>
+            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
+        </message>
+        <message>
             <source>This file could not be opened in DriveFish M.</source>
             <translation>Šī faila nevarēja atvērt "DriveFish M"</translation>
         </message>
         <message>
             <source>Open in Sailfish</source>
             <translation>Atvērtas pa žūru</translation>
-        </message>
-        <message>
-            <source>This video could not be played here. Try opening it in Sailfish.</source>
-            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
     </context>
     <context>
@@ -4059,6 +4199,14 @@
     <context>
         <name>OfflineFilePage</name>
         <message>
+            <source>Details</source>
+            <translation>Detalizēti</translation>
+        </message>
+        <message>
+            <source>Actions</source>
+            <translation>Iestādes</translation>
+        </message>
+        <message>
             <source>Preview in DriveFish M</source>
             <translation>Prejūras video "DriveFish M"</translation>
         </message>
@@ -4077,14 +4225,6 @@
         <message>
             <source>Upload edit as a new cloud version</source>
             <translation>Uzlabojot redakciju kā jaunu debesis versiju</translation>
-        </message>
-        <message>
-            <source>Details</source>
-            <translation>Detalizēti</translation>
-        </message>
-        <message>
-            <source>Actions</source>
-            <translation>Iestādes</translation>
         </message>
         <message>
             <source>Sync now</source>
@@ -4118,36 +4258,12 @@
             <translation>Saimniekot</translation>
         </message>
         <message>
-            <source>Maximum saved data</source>
-            <translation>maksimāli saglabātie dati</translation>
-        </message>
-        <message>
-            <source>Saved offline</source>
-            <translation>Saglabāts bezsaistei</translation>
-        </message>
-        <message>
-            <source>Available on %1</source>
-            <translation>Pieejams ierīcē %1</translation>
-        </message>
-        <message>
             <source>Move</source>
             <translation>Pārvietot</translation>
         </message>
         <message>
             <source>Storage</source>
             <translation>Saimniekošana</translation>
-        </message>
-        <message>
-            <source>%1 kept free</source>
-            <translation>%1 tiek atstāti brīvi</translation>
-        </message>
-        <message>
-            <source>Move encrypted files locally.</source>
-            <translation>Pārvietojiet šifrētos failus ierīcē.</translation>
-        </message>
-        <message>
-            <source>Not enough free space.</source>
-            <translation>Nepietiek brīvas vietas.</translation>
         </message>
         <message>
             <source>Choose a storage folder</source>
@@ -4157,125 +4273,29 @@
             <source>Internal storage</source>
             <translation>Internal storage</translation>
         </message>
+        <message>
+            <source>Maximum saved data</source>
+            <translation>maksimāli saglabātie dati</translation>
+        </message>
+        <message>
+            <source>%1 kept free</source>
+            <translation>%1 tiek atstāti brīvi</translation>
+        </message>
+        <message>
+            <source>Not enough free space.</source>
+            <translation>Nepietiek brīvas vietas.</translation>
+        </message>
+        <message>
+            <source>Saved offline</source>
+            <translation>Saglabāts bezsaistei</translation>
+        </message>
+        <message>
+            <source>Available on %1</source>
+            <translation>Pieejams ierīcē %1</translation>
+        </message>
     </context>
     <context>
         <name>OfflinePage</name>
-        <message>
-            <source>Copy diagnostic report</source>
-            <translation>Diagnētiskās ziņojuma kopija</translation>
-        </message>
-        <message>
-            <source>Unlock offline storage</source>
-            <translation>Atsludināt neattiecas uzglabāšanas</translation>
-        </message>
-        <message>
-            <source>Remember sign-in</source>
-            <translation>Atcerieties reģistrēties</translation>
-        </message>
-        <message>
-            <source>In Drive, use an item's actions to save it for offline access. Tap Sync now here to refresh a copy.</source>
-            <translation>Ja esat lietojis "Drive", izmantojiet elementu darbības, lai to saglabātu piekļuvei ārpusdzīves.</translation>
-        </message>
-        <message>
-            <source>Search offline files</source>
-            <translation>Izmeklējiet datumus ārpus interneta</translation>
-        </message>
-        <message>
-            <source>Local edit</source>
-            <translation>Ievietošana vietējā redakcijā</translation>
-        </message>
-        <message>
-            <source>%1 files · %2</source>
-            <translation>%1 failus · %2</translation>
-        </message>
-        <message>
-            <source>Sync now</source>
-            <translation>Sinkronisojiet</translation>
-        </message>
-        <message>
-            <source>Export folder to Downloads</source>
-            <translation>Izveides galda uz lejupielādēm</translation>
-        </message>
-        <message>
-            <source>Exporting offline folder</source>
-            <translation>Izvešana ārpuslēmuma</translation>
-        </message>
-        <message>
-            <source>Remove offline copy</source>
-            <translation>Izņem no interneta kopējumu</translation>
-        </message>
-        <message>
-            <source>Removing offline copy</source>
-            <translation>Izņemšana no interneta</translation>
-        </message>
-        <message>
-            <source>No matching offline files.</source>
-            <translation>Nevienlīdzīgas filmas.</translation>
-        </message>
-        <message>
-            <source>Nothing here yet.</source>
-            <translation>Šeit vēl nekas.</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>Nodarbinātības valsts aģentūra</translation>
-        </message>
-        <message>
-            <source>Queue · %1</source>
-            <translation>Katrā · %1</translation>
-        </message>
-        <message>
-            <source>Sync and backup</source>
-            <translation>Sinhronizācija un rezervju</translation>
-        </message>
-        <message>
-            <source>The download will continue when the connection returns.</source>
-            <translation>Izņemšana turpināsies, kad atgriezīsies savienojums.</translation>
-        </message>
-        <message>
-            <source>The queue will retry when the connection returns.</source>
-            <translation>Reizē atkal mēģinās, kad atgriežas savienojums.</translation>
-        </message>
-        <message>
-            <source>Clear search</source>
-            <translation>Notīrīt meklēšanu</translation>
-        </message>
-        <message>
-            <source>Offline</source>
-            <translation>Neatkarīgi no interneta</translation>
-        </message>
-        <message>
-            <source>Queue and history</source>
-            <translation>Rinda un vēsture</translation>
-        </message>
-        <message>
-            <source>%1 conflicts to review</source>
-            <translation>%1 konflikti, kas jāpārskata</translation>
-        </message>
-        <message>
-            <source>Two-way sync</source>
-            <translation>Divu virzienā sinhronizācija</translation>
-        </message>
-        <message>
-            <source>Camera backup</source>
-            <translation>Kameras aizstāvēšana</translation>
-        </message>
-        <message>
-            <source>Saved on this phone</source>
-            <translation>Saglabāts šajā tālrunī</translation>
-        </message>
-        <message>
-            <source>Storage</source>
-            <translation>Saimniekošana</translation>
-        </message>
-        <message>
-            <source>Offline storage</source>
-            <translation>Neatkarīgi no interneta</translation>
-        </message>
-        <message>
-            <source>Available offline</source>
-            <translation>Ir pieejams ārpus interneta</translation>
-        </message>
         <message>
             <source>All files</source>
             <translation>All files</translation>
@@ -4301,8 +4321,80 @@
             <translation>Arhivē</translation>
         </message>
         <message>
+            <source>Local edit</source>
+            <translation>Ievietošana vietējā redakcijā</translation>
+        </message>
+        <message>
+            <source>%1 files · %2</source>
+            <translation>%1 failus · %2</translation>
+        </message>
+        <message>
+            <source>Search offline files</source>
+            <translation>Izmeklējiet datumus ārpus interneta</translation>
+        </message>
+        <message>
+            <source>Clear search</source>
+            <translation>Notīrīt meklēšanu</translation>
+        </message>
+        <message>
+            <source>Sync now</source>
+            <translation>Sinkronisojiet</translation>
+        </message>
+        <message>
+            <source>Export folder to Downloads</source>
+            <translation>Izveides galda uz lejupielādēm</translation>
+        </message>
+        <message>
+            <source>Exporting offline folder</source>
+            <translation>Izvešana ārpuslēmuma</translation>
+        </message>
+        <message>
+            <source>Remove offline copy</source>
+            <translation>Izņem no interneta kopējumu</translation>
+        </message>
+        <message>
+            <source>Removing offline copy</source>
+            <translation>Izņemšana no interneta</translation>
+        </message>
+        <message>
+            <source>Copy diagnostic report</source>
+            <translation>Diagnētiskās ziņojuma kopija</translation>
+        </message>
+        <message>
+            <source>Offline</source>
+            <translation>Neatkarīgi no interneta</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>Nodarbinātības valsts aģentūra</translation>
+        </message>
+        <message>
+            <source>Sync and backup</source>
+            <translation>Sinhronizācija un rezervju</translation>
+        </message>
+        <message>
+            <source>Offline storage</source>
+            <translation>Neatkarīgi no interneta</translation>
+        </message>
+        <message>
+            <source>Unlock offline storage</source>
+            <translation>Atsludināt neattiecas uzglabāšanas</translation>
+        </message>
+        <message>
+            <source>Remember sign-in</source>
+            <translation>Atcerieties reģistrēties</translation>
+        </message>
+        <message>
             <source>File type</source>
             <translation>Datu tips</translation>
+        </message>
+        <message>
+            <source>No matching offline files.</source>
+            <translation>Nevienlīdzīgas filmas.</translation>
+        </message>
+        <message>
+            <source>Nothing here yet.</source>
+            <translation>Šeit vēl nekas.</translation>
         </message>
     </context>
     <context>
@@ -4421,12 +4513,12 @@
             <translation>Atklājiet pdf</translation>
         </message>
         <message>
-            <source>%1 of %2</source>
-            <translation>%1 no %2</translation>
-        </message>
-        <message>
             <source>Previous</source>
             <translation>Vārds</translation>
+        </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation>%1 no %2</translation>
         </message>
         <message>
             <source>Next</source>
@@ -4514,6 +4606,48 @@
         <message>
             <source>Storage</source>
             <translation>Saimniekošana</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewZoom</name>
+        <message>
+            <source>Zoom out</source>
+            <translation>Zoom out</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Reset zoom</source>
+            <translation>Reset zoom</translation>
+        </message>
+        <message>
+            <source>Zoom in</source>
+            <translation>Izkļūt</translation>
+        </message>
+    </context>
+    <context>
+        <name>ProfileCleanupDialog</name>
+        <message>
+            <source>Clean up saved profile</source>
+            <translation>Notīrīt saglabāto profilu</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Turpiniet</translation>
+        </message>
+        <message>
+            <source>Delete encrypted offline copies</source>
+            <translation>Dzēst šifrētās bezsaistes kopijas</translation>
+        </message>
+        <message>
+            <source>Remove %1 from this phone?</source>
+            <translation>Noņemt %1 no šī tālruņa?</translation>
+        </message>
+        <message>
+            <source>Removing the offline key makes any remaining copies unreadable.</source>
+            <translation>Pēc bezsaistes atslēgas noņemšanas atlikušās kopijas vairs nevarēs nolasīt.</translation>
         </message>
     </context>
     <context>
@@ -4661,12 +4795,20 @@
             <translation>Izšķirošanas no lejupielādē</translation>
         </message>
         <message>
+            <source>Check cloud destination</source>
+            <translation>Pārbaudīt galamērķi mākonī</translation>
+        </message>
+        <message>
             <source>Retry now</source>
             <translation>Izdzīvojiet vēlreiz.</translation>
         </message>
         <message>
             <source>Run this transfer next</source>
             <translation>Turpiniet šo pārvedumu</translation>
+        </message>
+        <message>
+            <source>Allow upload retry</source>
+            <translation>Atļaut atkārtot augšupielādi</translation>
         </message>
         <message>
             <source>Move to front</source>
@@ -4679,14 +4821,6 @@
         <message>
             <source>Remove from queue</source>
             <translation>Izņem no sarkanā</translation>
-        </message>
-        <message>
-            <source>Allow upload retry</source>
-            <translation>Atļaut atkārtot augšupielādi</translation>
-        </message>
-        <message>
-            <source>Check cloud destination</source>
-            <translation>Pārbaudīt galamērķi mākonī</translation>
         </message>
     </context>
     <context>
@@ -4712,6 +4846,10 @@
             <translation>Izvēlētajā kontā ir drošs uzglabāšanas process, kas gaidāms, līdz tas tiks atjaunots.</translation>
         </message>
         <message>
+            <source>Secure storage did not confirm the change. Restart the phone before recovery.</source>
+            <translation>Nepieciešama uzglabāšana nav apstiprinājusi mainījumu.</translation>
+        </message>
+        <message>
             <source>The saved account needs recovery.</source>
             <translation>Izsludināta kontā ir jāaizpilda.</translation>
         </message>
@@ -4728,16 +4866,16 @@
             <translation>Neatbildēja drošs uzglabāšanas sistēma.</translation>
         </message>
         <message>
-            <source>Secure storage did not confirm the change. Restart the phone before recovery.</source>
-            <translation>Nepieciešama uzglabāšana nav apstiprinājusi mainījumu.</translation>
-        </message>
-        <message>
             <source>Secure storage request refused.</source>
             <translation>Atbalstai glabāšanas pieprasījumam noraidīts.</translation>
         </message>
         <message>
             <source>Secure storage outcome uncertain (service code %1). Restart the phone before recovery. Revoke uncertain remote sessions in the official client.</source>
             <translation>Saistībā ar datu uzglabāšanas rezultātu nav skaidrs (servis kods %1).</translation>
+        </message>
+        <message>
+            <source>This saved sign-in has no offline storage key.</source>
+            <translation>Šai saglabātai reģistrācijai nav neattiecas uzglabāšanas slejas.</translation>
         </message>
         <message>
             <source>Retry the saved sign-in to authenticate.</source>
@@ -4796,10 +4934,6 @@
             <translation>Atklājiet, kas pārtraukta ar ekrāna slēgšanu.</translation>
         </message>
         <message>
-            <source>This saved sign-in has no offline storage key.</source>
-            <translation>Šai saglabātai reģistrācijai nav neattiecas uzglabāšanas slejas.</translation>
-        </message>
-        <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
             <translation>Savēta MEGA sesija nav spēkā.</translation>
         </message>
@@ -4819,9 +4953,25 @@
             <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
             <translation>Izdzīvojiet ar "DriveFish M" atvērtu un ekrānu atslokotu.</translation>
         </message>
+        <message>
+            <source>This saved profile belongs to a different app identity.</source>
+            <translation>Šis saglabātais profils pieder citam lietotnes identifikatoram.</translation>
+        </message>
+        <message>
+            <source>Sailfish Secrets denied profile removal.</source>
+            <translation>Sailfish Secrets liedza profila noņemšanu.</translation>
+        </message>
+        <message>
+            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
+            <translation>Pierakstīšanās noņemta. Atkārtojiet tīrīšanu, lai dzēstu bezsaistes kopijas.</translation>
+        </message>
     </context>
     <context>
         <name>RememberedSignInPage</name>
+        <message>
+            <source>Unlock offline storage</source>
+            <translation>Atsludināt neattiecas uzglabāšanas</translation>
+        </message>
         <message>
             <source>Remember sign-in</source>
             <translation>Atcerieties reģistrēties</translation>
@@ -4835,24 +4985,12 @@
             <translation>Paslēdzies MEGA, un tad atgriezies.</translation>
         </message>
         <message>
-            <source>Wait for the current operation to finish.</source>
-            <translation>Atceries, līdz beidzas pašreizējā operācija.</translation>
-        </message>
-        <message>
-            <source>Save a protected session and enable encrypted offline storage.</source>
-            <translation>Savārojiet aizsargātu sesiju un ļaujot šifrētas neattiecas uzglabāšanas.</translation>
-        </message>
-        <message>
             <source>Update saved sign-in</source>
             <translation>Jautājums par saglabāto reģistrāciju</translation>
         </message>
         <message>
             <source>Save this sign-in</source>
             <translation>Savājiet šo reģistrāciju</translation>
-        </message>
-        <message>
-            <source>Unlock offline storage</source>
-            <translation>Atsludināt neattiecas uzglabāšanas</translation>
         </message>
         <message>
             <source>Open Offline files</source>
@@ -4896,10 +5034,6 @@
         <message>
             <source>Keep download progress</source>
             <translation>Turpiniet lejupielādēt progresus</translation>
-        </message>
-        <message>
-            <source>Keep a private partial file in the destination so this download can continue after an interruption.</source>
-            <translation>Uz vietas glabā privātu daļēju failus, lai pēc pārtraukuma lejupielādēšana varētu turpināt.</translation>
         </message>
         <message>
             <source>Choose destination</source>
@@ -5158,12 +5292,12 @@
             <translation>Jautājums:</translation>
         </message>
         <message>
-            <source>Remove from favourites</source>
-            <translation>Izņem no mīļākajām</translation>
-        </message>
-        <message>
             <source>Add to favourites</source>
             <translation>Sīkdatnes</translation>
+        </message>
+        <message>
+            <source>Remove from favourites</source>
+            <translation>Izņem no mīļākajām</translation>
         </message>
         <message>
             <source>Move to Rubbish Bin</source>
@@ -5184,6 +5318,25 @@
         <message>
             <source>Items</source>
             <translation>Pamatos</translation>
+        </message>
+    </context>
+    <context>
+        <name>SelectionControls</name>
+        <message>
+            <source>Exit selection</source>
+            <translation>Izlasīšanas izvēle</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <translation>Viņiem visiem</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Clear</translation>
+        </message>
+        <message>
+            <source>Actions</source>
+            <translation>Iestādes</translation>
         </message>
     </context>
     <context>
@@ -5209,24 +5362,24 @@
             <translation>Apstiprināt</translation>
         </message>
         <message>
-            <source>Save this MEGA session with the existing offline encryption key.</source>
-            <translation>Savārieties šo MEGA sesiju ar esošu ārpusdzīves šifru sleju.</translation>
-        </message>
-        <message>
-            <source>Sailfish protects your saved sign-in and offline encryption key. DriveFish M will try to resume automatically when your phone is unlocked.</source>
-            <translation>Sail fish aizsargā jūsu saglabāto reģistrācijas un ārpusdzīves šifru sleju.</translation>
-        </message>
-        <message>
-            <source>End the current MEGA session.</source>
-            <translation>Beidzas MEGA sesijas.</translation>
-        </message>
-        <message>
             <source>Remove the saved credential and offline key from this phone. The remote MEGA session stays active.</source>
             <translation>Izņem saglabāto kredītrīkli un ārkārtas sleju no telefona.</translation>
         </message>
     </context>
     <context>
         <name>SettingsPage</name>
+        <message>
+            <source>About</source>
+            <translation>Par</translation>
+        </message>
+        <message>
+            <source>DriveFish M %1</source>
+            <translation>DriveFish M %1</translation>
+        </message>
+        <message>
+            <source>Copy diagnostic report</source>
+            <translation>Diagnētiskās ziņojuma kopija</translation>
+        </message>
         <message>
             <source>Settings</source>
             <translation>Jautājumi</translation>
@@ -5240,12 +5393,24 @@
             <translation>Izskatījums</translation>
         </message>
         <message>
-            <source>Ambience, file layout and text size</source>
-            <translation>Apģērbs, datoru sastāva un teksta lielums</translation>
+            <source>Storage</source>
+            <translation>Saimniekošana</translation>
+        </message>
+        <message>
+            <source>Account</source>
+            <translation>Konts</translation>
+        </message>
+        <message>
+            <source>MEGA account</source>
+            <translation>MEGA konta</translation>
         </message>
         <message>
             <source>Language</source>
             <translation>Valoda</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>Nodarbinātības valsts aģentūra</translation>
         </message>
         <message>
             <source>Privacy and security</source>
@@ -5282,46 +5447,6 @@
         <message>
             <source>Not saved</source>
             <translation>Neizlikts</translation>
-        </message>
-        <message>
-            <source>Device authentication protects remembered credentials. The worker is cleared on screen-off or touch lock; with automatic background sync off, ordinary app switching retains the worker for up to five minutes.</source>
-            <translation>Ja jūs esat lietojis šo ierīci, jums ir jānosaka, ka tas ir nepieciešams.</translation>
-        </message>
-        <message>
-            <source>About</source>
-            <translation>Par</translation>
-        </message>
-        <message>
-            <source>DriveFish M %1</source>
-            <translation>DriveFish M %1</translation>
-        </message>
-        <message>
-            <source>Copy diagnostic report</source>
-            <translation>Diagnētiskās ziņojuma kopija</translation>
-        </message>
-        <message>
-            <source>MEGA account</source>
-            <translation>MEGA konta</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>Nodarbinātības valsts aģentūra</translation>
-        </message>
-        <message>
-            <source>Account</source>
-            <translation>Konts</translation>
-        </message>
-        <message>
-            <source>Cloud storage</source>
-            <translation>Mākoņkrātuve</translation>
-        </message>
-        <message>
-            <source>Storage</source>
-            <translation>Saimniekošana</translation>
-        </message>
-        <message>
-            <source>Download and sync folders</source>
-            <translation>Download and sync folders</translation>
         </message>
     </context>
     <context>
@@ -5418,6 +5543,41 @@ Aizveriet lietotni un atveriet to vēlreiz.</translation>
         </message>
     </context>
     <context>
+        <name>StorageSettingsPage</name>
+        <message>
+            <source>Storage</source>
+            <translation>Saimniekošana</translation>
+        </message>
+        <message>
+            <source>Default download folder</source>
+            <translation>Default download folder</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Izņemšanas</translation>
+        </message>
+        <message>
+            <source>Default sync folder</source>
+            <translation>Default sync folder</translation>
+        </message>
+        <message>
+            <source>Documents/DriveFish M</source>
+            <translation>Documents/DriveFish M</translation>
+        </message>
+        <message>
+            <source>Reset default folders</source>
+            <translation>Reset default folders</translation>
+        </message>
+        <message>
+            <source>Offline storage</source>
+            <translation>Neatkarīgi no interneta</translation>
+        </message>
+        <message>
+            <source>Unlock offline storage</source>
+            <translation>Atsludināt neattiecas uzglabāšanas</translation>
+        </message>
+    </context>
+    <context>
         <name>SyncComparisonPage</name>
         <message>
             <source>Compare copies</source>
@@ -5467,6 +5627,10 @@ Aizveriet lietotni un atveriet to vēlreiz.</translation>
             <translation>Sinkronēšana tikai uz lejupielādēm</translation>
         </message>
         <message>
+            <source>Choose device or memory card folder</source>
+            <translation>Choose device or memory card folder</translation>
+        </message>
+        <message>
             <source>Camera roll</source>
             <translation>Kameras rulls</translation>
         </message>
@@ -5493,10 +5657,6 @@ Aizveriet lietotni un atveriet to vēlreiz.</translation>
         <message>
             <source>Sync changes in both directions. The local folder is readable by other apps. Use Offline files for an encrypted local copy.</source>
             <translation>Sinhronizēt izmaiņas abās virzienās.</translation>
-        </message>
-        <message>
-            <source>Choose device or memory card folder</source>
-            <translation>Choose device or memory card folder</translation>
         </message>
     </context>
     <context>
@@ -5720,30 +5880,37 @@ Aizveriet lietotni un atveriet to vēlreiz.</translation>
         </message>
     </context>
     <context>
-        <name>SyncsPage</name>
-        <message>
-            <source>Camera backup</source>
-            <translation>Kameras aizstāvēšana</translation>
-        </message>
+        <name>SyncSettingsPage</name>
         <message>
             <source>Sync and backup</source>
             <translation>Sinhronizācija un rezervju</translation>
         </message>
         <message>
-            <source>Unlock remembered sign-in to manage sync.</source>
-            <translation>Atsludināt atcerētos ierakstus, lai pārvaldītu sinhronizāciju.</translation>
+            <source>Automatic sync</source>
+            <translation>automātiska sinhronizācija</translation>
         </message>
         <message>
-            <source>Choose where to back up photos and videos from your camera roll.</source>
-            <translation>Izvēli, kur veikt fotogrāfijas un video kopvirtu no fotoaparāta.</translation>
+            <source>Sync while minimised</source>
+            <translation>Sinhronizācija, lai gan ir samazināta</translation>
         </message>
         <message>
-            <source>Open a folder in Drive and choose Folder actions to set up sync.</source>
-            <translation>Atver datoru "Drive" un izvēlieties Datora darbības, lai iestatītu sinkronizāciju.</translation>
+            <source>Automatic sync on Wi-Fi only</source>
+            <translation>Jautājums:</translation>
         </message>
+        <message>
+            <source>Sync while locked or closed</source>
+            <translation>Sinhronizācija, kamēr ir slēgta vai aizsludināta</translation>
+        </message>
+    </context>
+    <context>
+        <name>SyncsPage</name>
         <message>
             <source>Add camera backup</source>
             <translation>Sīkdatnes kamera</translation>
+        </message>
+        <message>
+            <source>Set up sync</source>
+            <translation>Sīkdatnes sinkronizācija</translation>
         </message>
         <message>
             <source>Automatic sync settings</source>
@@ -5754,16 +5921,28 @@ Aizveriet lietotni un atveriet to vēlreiz.</translation>
             <translation>Atstājiet sadales sinhronizāciju</translation>
         </message>
         <message>
+            <source>Camera backup</source>
+            <translation>Kameras aizstāvēšana</translation>
+        </message>
+        <message>
+            <source>Sync and backup</source>
+            <translation>Sinhronizācija un rezervju</translation>
+        </message>
+        <message>
+            <source>Browse Drive from Files</source>
+            <translation>Pārlūkot disku lietotnē Faili</translation>
+        </message>
+        <message>
+            <source>Download-only sync</source>
+            <translation>Sinkronēšana tikai uz lejupielādēm</translation>
+        </message>
+        <message>
             <source>%1 conflicts to review</source>
             <translation>%1 konflikti, kas jāpārskata</translation>
         </message>
         <message>
             <source>Paused</source>
             <translation>Pauzis</translation>
-        </message>
-        <message>
-            <source>Download-only sync</source>
-            <translation>Sinkronēšana tikai uz lejupielādēm</translation>
         </message>
         <message>
             <source>Upload-only backup</source>
@@ -5829,14 +6008,6 @@ Aizveriet lietotni un atveriet to vēlreiz.</translation>
             <source>Resolve conflict</source>
             <translation>Strīdumu risināšana</translation>
         </message>
-        <message>
-            <source>Browse Drive from Files</source>
-            <translation>Pārlūkot disku lietotnē Faili</translation>
-        </message>
-        <message>
-            <source>Set up sync</source>
-            <translation>Sīkdatnes sinkronizācija</translation>
-        </message>
     </context>
     <context>
         <name>TransferDetailsPage</name>
@@ -5881,10 +6052,76 @@ Aizveriet lietotni un atveriet to vēlreiz.</translation>
         </message>
     </context>
     <context>
+        <name>TransferSettingsPage</name>
+        <message>
+            <source>Transfers</source>
+            <translation>Nodarbinātības valsts aģentūra</translation>
+        </message>
+        <message>
+            <source>Download location</source>
+            <translation>Izlabojuma vieta</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Izņemšanas</translation>
+        </message>
+        <message>
+            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep DriveFish M open during transfers.</source>
+            <translation>Atsevišķi uzlabojumi un saglabātie uzlabojumi atbalsta datumus līdz 8 GiB.</translation>
+        </message>
+        <message>
+            <source>Transfer speed limits</source>
+            <translation>Nosaukums: sabiedrība ar ierobežotu atbildību "PRODUCTIONS"</translation>
+        </message>
+        <message>
+            <source>Manual transfers on Wi-Fi only</source>
+            <translation>Manuali pārvedumi tikai ar Wi-Fi</translation>
+        </message>
+        <message>
+            <source>Continue queue after a failed transfer</source>
+            <translation>Turpiniet sarunu pēc neveiksmīga pārveduma</translation>
+        </message>
+        <message>
+            <source>Parallel queue transfers</source>
+            <translation>Paralelās sarkanās pārskaitīšanas</translation>
+        </message>
+        <message>
+            <source>Keep download progress</source>
+            <translation>Turpiniet lejupielādēt progresus</translation>
+        </message>
+        <message>
+            <source>Keep upload progress</source>
+            <translation>Saglabāt augšupielādes norisi</translation>
+        </message>
+    </context>
+    <context>
+        <name>TransferSummary</name>
+        <message>
+            <source>Downloading</source>
+            <translation>Izņemšana</translation>
+        </message>
+        <message>
+            <source>Uploading</source>
+            <translation>Uzlabojums</translation>
+        </message>
+    </context>
+    <context>
         <name>TransfersPage</name>
+        <message>
+            <source>Remove interrupted folder copy</source>
+            <translation>Noņemt pārtraukto mapes kopēšanu</translation>
+        </message>
         <message>
             <source>Stop waiting for a connection</source>
             <translation>Nē, neceru, ka būtu savienojums.</translation>
+        </message>
+        <message>
+            <source>Pause after active files</source>
+            <translation>Pauza pēc aktīviem datoriem</translation>
+        </message>
+        <message>
+            <source>Run queue</source>
+            <translation>Izvadīt sarunu</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
@@ -5893,10 +6130,6 @@ Aizveriet lietotni un atveriet to vēlreiz.</translation>
         <message>
             <source>Clearing transfer history</source>
             <translation>Nosacījumi no pārskaitījumu datu</translation>
-        </message>
-        <message>
-            <source>Pause after active files</source>
-            <translation>Pauza pēc aktīviem datoriem</translation>
         </message>
         <message>
             <source>Transfers</source>
@@ -5909,70 +6142,6 @@ Aizveriet lietotni un atveriet to vēlreiz.</translation>
         <message>
             <source>History</source>
             <translation>Saraksts</translation>
-        </message>
-        <message>
-            <source>Resume file</source>
-            <translation>Atkarībā no datu</translation>
-        </message>
-        <message>
-            <source>Pause file</source>
-            <translation>Pausa dators</translation>
-        </message>
-        <message>
-            <source>Cancel transfer</source>
-            <translation>Atcelt pārvedumu</translation>
-        </message>
-        <message>
-            <source>The download will continue when the connection returns.</source>
-            <translation>Izņemšana turpināsies, kad atgriezīsies savienojums.</translation>
-        </message>
-        <message>
-            <source>Queue · %1</source>
-            <translation>Katrā · %1</translation>
-        </message>
-        <message>
-            <source>Run queue</source>
-            <translation>Izvadīt sarunu</translation>
-        </message>
-        <message>
-            <source>No files in the queue.</source>
-            <translation>Neatkarīgi no failu.</translation>
-        </message>
-        <message>
-            <source>Unlock offline storage to use the transfer queue.</source>
-            <translation>Atsludināt neattiecas uzglabāšanas sistēmu, lai izmantotu pārvešanas sargu.</translation>
-        </message>
-        <message>
-            <source>Current transfer</source>
-            <translation>Jautājums</translation>
-        </message>
-        <message>
-            <source>Queued</source>
-            <translation>Rīcēji</translation>
-        </message>
-        <message>
-            <source>Recent transfers</source>
-            <translation>Jaundzimušo pārvedumu</translation>
-        </message>
-        <message>
-            <source>Finished transfers appear here.</source>
-            <translation>Tur ir pabeigti pārvedumi.</translation>
-        </message>
-        <message>
-            <source>Allow upload retry</source>
-            <translation>Atļaut atkārtot augšupielādi</translation>
-        </message>
-        <message>
-            <source>Check cloud destination</source>
-            <translation>Pārbaudīt galamērķi mākonī</translation>
-        </message>
-        <message>
-            <source>Remove interrupted folder copy</source>
-            <translation>Noņemt pārtraukto mapes kopēšanu</translation>
-        </message>
-        <message>
-            <source>Resume folder copy</source>
-            <translation>Atsākt mapes kopēšanu</translation>
         </message>
         <message>
             <source>Transfer type</source>
@@ -5995,8 +6164,64 @@ Aizveriet lietotni un atveriet to vēlreiz.</translation>
             <translation>Filter by filename</translation>
         </message>
         <message>
+            <source>Current transfer</source>
+            <translation>Jautājums</translation>
+        </message>
+        <message>
+            <source>Resume file</source>
+            <translation>Atkarībā no datu</translation>
+        </message>
+        <message>
+            <source>Pause file</source>
+            <translation>Pausa dators</translation>
+        </message>
+        <message>
+            <source>Cancel transfer</source>
+            <translation>Atcelt pārvedumu</translation>
+        </message>
+        <message>
+            <source>The download will continue when the connection returns.</source>
+            <translation>Izņemšana turpināsies, kad atgriezīsies savienojums.</translation>
+        </message>
+        <message>
+            <source>Resume folder copy</source>
+            <translation>Atsākt mapes kopēšanu</translation>
+        </message>
+        <message>
+            <source>Allow upload retry</source>
+            <translation>Atļaut atkārtot augšupielādi</translation>
+        </message>
+        <message>
+            <source>Check cloud destination</source>
+            <translation>Pārbaudīt galamērķi mākonī</translation>
+        </message>
+        <message>
+            <source>Recent transfers</source>
+            <translation>Jaundzimušo pārvedumu</translation>
+        </message>
+        <message>
+            <source>Queue · %1</source>
+            <translation>Katrā · %1</translation>
+        </message>
+        <message>
+            <source>Queued</source>
+            <translation>Rīcēji</translation>
+        </message>
+        <message>
             <source>No matching transfers.</source>
             <translation>No matching transfers.</translation>
+        </message>
+        <message>
+            <source>Finished transfers appear here.</source>
+            <translation>Tur ir pabeigti pārvedumi.</translation>
+        </message>
+        <message>
+            <source>No files in the queue.</source>
+            <translation>Neatkarīgi no failu.</translation>
+        </message>
+        <message>
+            <source>Unlock offline storage to use the transfer queue.</source>
+            <translation>Atsludināt neattiecas uzglabāšanas sistēmu, lai izmantotu pārvešanas sargu.</translation>
         </message>
     </context>
     <context>
@@ -6038,22 +6263,6 @@ Aizveriet lietotni un atveriet to vēlreiz.</translation>
             <translation>Uz vienu mapju</translation>
         </message>
         <message>
-            <source>Files and folders</source>
-            <translation>Datubāzes un mapes</translation>
-        </message>
-        <message>
-            <source>No eligible files here.</source>
-            <translation>Tur nav atbilstošu datoru.</translation>
-        </message>
-        <message>
-            <source>Clear %1 selected</source>
-            <translation>Atbalsta %1</translation>
-        </message>
-        <message>
-            <source>Selected</source>
-            <translation>Izvēlēts</translation>
-        </message>
-        <message>
             <source>Deselect this folder</source>
             <translation>Deselect this folder</translation>
         </message>
@@ -6062,12 +6271,28 @@ Aizveriet lietotni un atveriet to vēlreiz.</translation>
             <translation>Select this folder</translation>
         </message>
         <message>
+            <source>Files and folders</source>
+            <translation>Datubāzes un mapes</translation>
+        </message>
+        <message>
+            <source>No eligible files here.</source>
+            <translation>Tur nav atbilstošu datoru.</translation>
+        </message>
+        <message>
             <source>Select a file up to 8 GiB.</source>
             <translation>Select a file up to 8 GiB.</translation>
         </message>
         <message>
             <source>Open a folder to browse it, or tap its selection icon.</source>
             <translation>Open a folder to browse it, or tap its selection icon.</translation>
+        </message>
+        <message>
+            <source>Clear %1 selected</source>
+            <translation>Atbalsta %1</translation>
+        </message>
+        <message>
+            <source>Selected</source>
+            <translation>Izvēlēts</translation>
         </message>
         <message>
             <source>Deselect folder</source>
@@ -6118,304 +6343,10 @@ Aizveriet lietotni un atveriet to vēlreiz.</translation>
         </message>
     </context>
     <context>
-        <name>DriveFilesPage</name>
-        <message>
-            <source>Browse Drive from Files</source>
-            <translation>Pārlūkot disku lietotnē Faili</translation>
-        </message>
-        <message>
-            <source>Copy folder path</source>
-            <translation>Kopēt mapes ceļu</translation>
-        </message>
-        <message>
-            <source>Download-only sync</source>
-            <translation>Sinkronēšana tikai uz lejupielādēm</translation>
-        </message>
-        <message>
-            <source>Live MEGA Drive</source>
-            <translation>Tieša piekļuve MEGA diskam</translation>
-        </message>
-        <message>
-            <source>Local folder</source>
-            <translation>Vietējā mape</translation>
-        </message>
-        <message>
-            <source>Open local folder</source>
-            <translation>Atver vietējo mapju</translation>
-        </message>
-        <message>
-            <source>Sync now</source>
-            <translation>Sinkronisojiet</translation>
-        </message>
-        <message>
-            <source>Choose cloud folder</source>
-            <translation>Izvēlēties mākonī esošu mapi</translation>
-        </message>
-    </context>
-    <context>
-        <name>SyncSettingsPage</name>
-        <message>
-            <source>Sync and backup</source>
-            <translation>Sinhronizācija un rezervju</translation>
-        </message>
-        <message>
-            <source>Automatic sync</source>
-            <translation>automātiska sinhronizācija</translation>
-        </message>
-        <message>
-            <source>Watch local sync folders and check for cloud changes on each pair’s schedule. Offline copies refresh every 15 minutes.</source>
-            <translation>Uzskati vietējos sinhronizācijas galdaņus un pārbaudīt, vai katra para grafikā ir mainījušies debesis.</translation>
-        </message>
-        <message>
-            <source>Sync while minimized</source>
-            <translation>Sinhronizācija, lai gan ir samazināta</translation>
-        </message>
-        <message>
-            <source>Runs while DriveFish M is open and the screen is unlocked. Pauses when the screen turns off.</source>
-            <translation>Tas darbojas, kamēr "DriveFish M" ir atvērta un ekrāns ir atslokts.</translation>
-        </message>
-        <message>
-            <source>Automatic sync on Wi-Fi only</source>
-            <translation>Jautājums:</translation>
-        </message>
-        <message>
-            <source>Sync while locked or closed</source>
-            <translation>Sinhronizācija, kamēr ir slēgta vai aizsludināta</translation>
-        </message>
-        <message>
-            <source>Allows the background service to use this account’s saved MEGA session and sync folders while the phone is awake. Sailfish must make the saved credential available without a prompt.</source>
-            <translation>Atšķirībā no tā, kas ir pieejama, ir iespējams izmantot MEGA sesiju un sinkronizēt mapes, kamēr telefons ir tur.</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSettingsPage</name>
-        <message>
-            <source>Transfers</source>
-            <translation>Nodarbinātības valsts aģentūra</translation>
-        </message>
-        <message>
-            <source>Download location</source>
-            <translation>Izlabojuma vieta</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Izņemšanas</translation>
-        </message>
-        <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep DriveFish M open during transfers.</source>
-            <translation>Atsevišķi uzlabojumi un saglabātie uzlabojumi atbalsta datumus līdz 8 GiB.</translation>
-        </message>
-        <message>
-            <source>Transfer speed limits</source>
-            <translation>Nosaukums: sabiedrība ar ierobežotu atbildību "PRODUCTIONS"</translation>
-        </message>
-        <message>
-            <source>Manual transfers on Wi-Fi only</source>
-            <translation>Manuali pārvedumi tikai ar Wi-Fi</translation>
-        </message>
-        <message>
-            <source>Applies to uploads, downloads and the transfer queue.</source>
-            <translation>Tas attiecas uz iekļūšanu, lejupielādēšanu un pārskaitīšanas sargu.</translation>
-        </message>
-        <message>
-            <source>Continue queue after a failed transfer</source>
-            <translation>Turpiniet sarunu pēc neveiksmīga pārveduma</translation>
-        </message>
-        <message>
-            <source>Keep failed files in the queue for review.</source>
-            <translation>Uzskata sarkanā vietā saglabāt nesaprotamus datumus.</translation>
-        </message>
-        <message>
-            <source>Parallel queue transfers</source>
-            <translation>Paralelās sarkanās pārskaitīšanas</translation>
-        </message>
-        <message>
-            <source>Start up to three consecutive uploads or downloads together.</source>
-            <translation>Uzstājiet līdz trim pēc kārtas uzlabojumiem vai izlabojumiem kopā.</translation>
-        </message>
-        <message>
-            <source>Keep download progress</source>
-            <translation>Turpiniet lejupielādēt progresus</translation>
-        </message>
-        <message>
-            <source>Keep a private partial file in the destination so this download can continue after an interruption.</source>
-            <translation>Uz vietas glabā privātu daļēju failus, lai pēc pārtraukuma lejupielādēšana varētu turpināt.</translation>
-        </message>
-        <message>
-            <source>Keep upload progress</source>
-            <translation>Saglabāt augšupielādes norisi</translation>
-        </message>
-        <message>
-            <source>Resume uploads while MEGA still accepts the upload session.</source>
-            <translation>Atsākt augšupielādi, kamēr MEGA vēl pieņem augšupielādes sesiju.</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSummary</name>
-        <message>
-            <source>Downloading</source>
-            <translation>Izņemšana</translation>
-        </message>
-        <message>
-            <source>Uploading</source>
-            <translation>Uzlabojums</translation>
-        </message>
-    </context>
-    <context>
-        <name>CloudBrowserPage</name>
-        <message>
-            <source>Cloud drive</source>
-            <translation>Mūsekļa disks</translation>
-        </message>
-    </context>
-    <context>
-        <name>DriveShortcuts</name>
-        <message>
-            <source>Favourites</source>
-            <translation>Mīlestības</translation>
-        </message>
-        <message>
-            <source>Recent files</source>
-            <translation>Jaunākie datori</translation>
-        </message>
-        <message>
-            <source>Shared</source>
-            <translation>Apvienota</translation>
-        </message>
-        <message>
-            <source>Rubbish Bin</source>
-            <translation>Atkritne</translation>
-        </message>
-        <message>
-            <source>Photos</source>
-            <translation>Sīkdatnes</translation>
-        </message>
-        <message>
-            <source>Settings</source>
-            <translation>Jautājumi</translation>
-        </message>
-    </context>
-    <context>
-        <name>SelectionControls</name>
-        <message>
-            <source>Exit selection</source>
-            <translation>Izlasīšanas izvēle</translation>
-        </message>
-        <message>
-            <source>Actions</source>
-            <translation>Iestādes</translation>
-        </message>
-        <message>
-            <source>All</source>
-            <translation>Viņiem visiem</translation>
-        </message>
-        <message>
-            <source>Clear</source>
-            <translation>Clear</translation>
-        </message>
-    </context>
-    <context>
         <name>WorkspaceHeading</name>
         <message>
             <source>Back</source>
             <translation>Atpakaļ</translation>
-        </message>
-    </context>
-    <context>
-        <name>DeviceLocations</name>
-        <message>
-            <source>Location</source>
-            <translation>Uzlikums</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Izņemšanas</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>Ar dokumentiem</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>Sākumi</translation>
-        </message>
-        <message>
-            <source>Videos</source>
-            <translation>Vides</translation>
-        </message>
-        <message>
-            <source>Music</source>
-            <translation>Muzika</translation>
-        </message>
-        <message>
-            <source>Memory card</source>
-            <translation>Memory card</translation>
-        </message>
-        <message>
-            <source>Internal storage</source>
-            <translation>Internal storage</translation>
-        </message>
-        <message>
-            <source>Public</source>
-            <translation>Public</translation>
-        </message>
-    </context>
-    <context>
-        <name>PreviewZoom</name>
-        <message>
-            <source>Zoom out</source>
-            <translation>Zoom out</translation>
-        </message>
-        <message>
-            <source>%1%</source>
-            <translation>%1%</translation>
-        </message>
-        <message>
-            <source>Reset zoom</source>
-            <translation>Reset zoom</translation>
-        </message>
-        <message>
-            <source>Zoom in</source>
-            <translation>Izkļūt</translation>
-        </message>
-    </context>
-    <context>
-        <name>StorageSettingsPage</name>
-        <message>
-            <source>Storage</source>
-            <translation>Saimniekošana</translation>
-        </message>
-        <message>
-            <source>Default download folder</source>
-            <translation>Default download folder</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Izņemšanas</translation>
-        </message>
-        <message>
-            <source>Default sync folder</source>
-            <translation>Default sync folder</translation>
-        </message>
-        <message>
-            <source>Documents/DriveFish M</source>
-            <translation>Documents/DriveFish M</translation>
-        </message>
-        <message>
-            <source>DriveFish M creates a subfolder here for each new sync pair unless you choose a folder when setting it up.</source>
-            <translation>DriveFish M creates a subfolder here for each new sync pair unless you choose a folder when setting it up.</translation>
-        </message>
-        <message>
-            <source>Reset default folders</source>
-            <translation>Reset default folders</translation>
-        </message>
-        <message>
-            <source>Offline storage</source>
-            <translation>Neatkarīgi no interneta</translation>
-        </message>
-        <message>
-            <source>Unlock offline storage</source>
-            <translation>Atsludināt neattiecas uzglabāšanas</translation>
         </message>
     </context>
 </TS>

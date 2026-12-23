@@ -207,7 +207,7 @@ LiveAccount::LiveAccount(UiPreferences& prefs, Mode mode, QObject* parent)
     profileCleanupResumeDeadline_.setSingleShot(true);
     connect(&profileCleanupResumeDeadline_, &QTimer::timeout, this, [this] {
         cancelProfileCleanup();
-        append(tr("Open DriveFish M and approve profile cleanup again."));
+        append(tr("Profile cleanup interrupted."));
     });
     setupLifecycle();
 }
@@ -357,7 +357,7 @@ void LiveAccount::startDownload(const QString& id,bool openAfter,bool shareAfter
             const auto destination=folder.isEmpty()&&!openAfter&&!shareAfter?downloadDestination():folder;
             if(!downloadItem(row,openAfter,destination,name,keep)){
                 shareAfterDownload_ = false;
-                append(tr("Could not prepare this download. Check the file, destination and available space."));
+                append(tr("Could not prepare this download. Check the file, destination, and available space."));
             }
             return;
         }
@@ -689,7 +689,7 @@ void LiveAccount::uploadFrom(const QString& directory,const QString& filename,co
     }
     std::uint64_t bytes=0;
     if(directory.isEmpty()||!mf::upload::stage(QFile::encodeName(directory).toStdString(),QFile::encodeName(filename).toStdString(),QFile::encodeName(cache_->path()).toStdString(),bytes)){
-        append(tr("Could not stage the selected file. Check its name, size, permissions and available RAM."));return;
+        append(tr("Could not stage the selected file. Check its name, size, permissions, and available RAM."));return;
     }
     if(!prepareProgress(quint64(bytes))){
         if(!QFile::remove(cache_->path()+QLatin1Char('/')+QString::fromLatin1(mf::upload::payload))){stop(tr("Could not clear private upload staging."));return;}

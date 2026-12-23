@@ -130,11 +130,8 @@ Page {
                 visible: page.showPasswordForm
                 enabled: liveAccount.canRememberOnSignIn
                 text: qsTr("Remember sign-in")
-                description: liveAccount.sharedFileCount > 0
-                    ? qsTr("Finish the shared upload before saving your sign-in.")
-                    : liveAccount.hasSavedSession && !enabled
-                    ? qsTr("Unlock offline storage first to update your saved sign-in.")
-                    : qsTr("Use Sailfish secure storage for future sign-ins.")
+                description: liveAccount.hasSavedSession && !enabled && liveAccount.sharedFileCount === 0
+                    ? qsTranslate("RememberedSignInPage", "Unlock offline storage") : ""
             }
             Button {
                 anchors.horizontalCenter: parent.horizontalCenter

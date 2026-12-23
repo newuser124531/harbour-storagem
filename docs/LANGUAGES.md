@@ -1,5 +1,7 @@
 # Language coverage
 
-Open **Settings → Language** to choose an interface language. The build includes 47 Qt translation catalogues, including English and separate variants for Simplified Chinese, Traditional Chinese and Hong Kong Chinese. The app’s language list records each supported language. [Language list](../translations/languages.json)
+Choose an interface language in **Settings → Preferences → Language**. DriveFish M ships the same 47 languages as AtlasFish and DeejayFish. English uses British English, and Portuguese uses European Portuguese. Simplified Chinese, Traditional Chinese, Hong Kong Chinese, and Cantonese have separate catalogues. [Language list](../translations/languages.json)
 
-To check coverage and placeholders, run `python3 tools/check-translations.py --require-all` from the repository root with Qt Linguist installed. Report mistranslations with the selected language and the screen where the text appears. [Contributing](../CONTRIBUTING.md)
+All messages extracted from DriveFish M’s QML and C++ sources are included in each catalogue. Sailfish security prompts, system controls, filenames, and service-provided content can use the system language or the source text.
+
+Run `python3 tools/check-translations.py --require-all` from the repository root with Qt Linguist installed. Report mistranslations with the selected language and the screen where the text appears. [Contributing](../CONTRIBUTING.md)

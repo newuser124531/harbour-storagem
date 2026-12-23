@@ -27,7 +27,7 @@ void LiveAccount::accountAccess(const QString& action,const QString& first,const
         }
     }
     if(frame.isEmpty()){
-        append(tr("Check the account details, MEGA email link or recovery key and try again."));
+        append(tr("Check the account details, MEGA email link, or recovery key and try again."));
         return;
     }
     frame+='\n';

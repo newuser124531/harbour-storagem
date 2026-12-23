@@ -7,6 +7,14 @@
             <source>Diagnostic report copied</source>
             <translation>Raportul de diagnosticare a fost copiat</translation>
         </message>
+        <message>
+            <source>An unofficial Sailfish OS client for MEGA cloud storage.</source>
+            <translation>Un client Sailfish OS neoficial pentru stocarea în cloud MEGA.</translation>
+        </message>
+        <message>
+            <source>MEGA Terms of Service</source>
+            <translation>Termenii și condițiile MEGA</translation>
+        </message>
     </context>
     <context>
         <name>AccountAccessPage</name>
@@ -406,20 +414,28 @@
             <translation>Apariţia</translation>
         </message>
         <message>
-            <source>Background</source>
-            <translation>Învăţământul</translation>
+            <source>Preview</source>
+            <translation>Previzualizare</translation>
         </message>
         <message>
-            <source>Plain</source>
-            <translation>Cârmă</translation>
+            <source>Documents</source>
+            <translation>Cărți de informații</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Carte de tip</translation>
+        </message>
+        <message>
+            <source>Background</source>
+            <translation>Învăţământul</translation>
         </message>
         <message>
             <source>Sailfish Ambience</source>
             <translation>Înconjurătorul de peşte</translation>
         </message>
         <message>
-            <source>Files</source>
-            <translation>Fișiere</translation>
+            <source>Plain</source>
+            <translation>Cârmă</translation>
         </message>
         <message>
             <source>List density</source>
@@ -436,22 +452,6 @@
         <message>
             <source>Comfortable</source>
             <translation>Comod</translation>
-        </message>
-        <message>
-            <source>Grid view in Drive</source>
-            <translation>Privirea rețelei în drive</translation>
-        </message>
-        <message>
-            <source>Preview</source>
-            <translation>Previzualizare</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>Cărți de informații</translation>
-        </message>
-        <message>
-            <source>Folder</source>
-            <translation>Carte de tip</translation>
         </message>
         <message>
             <source>Text size</source>
@@ -484,6 +484,14 @@
         <message>
             <source>Reset size and spacing</source>
             <translation>Resetează dimensiunile și spațierea</translation>
+        </message>
+        <message>
+            <source>Files</source>
+            <translation>Fișiere</translation>
+        </message>
+        <message>
+            <source>Grid view in Drive</source>
+            <translation>Privirea rețelei în drive</translation>
         </message>
     </context>
     <context>
@@ -589,7 +597,22 @@
         </message>
     </context>
     <context>
+        <name>CloudBrowserPage</name>
+        <message>
+            <source>Cloud drive</source>
+            <translation>Discul în cloud</translation>
+        </message>
+    </context>
+    <context>
         <name>CloudFileRow</name>
+        <message>
+            <source>Selected</source>
+            <translation>Alegerea</translation>
+        </message>
+        <message>
+            <source>Select items</source>
+            <translation>Alegerea elementelor</translation>
+        </message>
         <message>
             <source>Folder access</source>
             <translation>Acces la dosare</translation>
@@ -627,14 +650,6 @@
             <translation>%1 · offline</translation>
         </message>
         <message>
-            <source>Selected</source>
-            <translation>Alegerea</translation>
-        </message>
-        <message>
-            <source>Select items</source>
-            <translation>Alegerea elementelor</translation>
-        </message>
-        <message>
             <source>Actions for %1</source>
             <translation>Acțiuni pentru %1</translation>
         </message>
@@ -642,8 +657,12 @@
     <context>
         <name>CloudGridTile</name>
         <message>
-            <source>Available offline</source>
-            <translation>Disponibil offline</translation>
+            <source>Selected</source>
+            <translation>Alegerea</translation>
+        </message>
+        <message>
+            <source>Select items</source>
+            <translation>Alegerea elementelor</translation>
         </message>
         <message>
             <source>Details</source>
@@ -662,20 +681,44 @@
             <translation>Mai multe acțiuni</translation>
         </message>
         <message>
-            <source>Selected</source>
-            <translation>Alegerea</translation>
-        </message>
-        <message>
-            <source>Select items</source>
-            <translation>Alegerea elementelor</translation>
-        </message>
-        <message>
             <source>Actions for %1</source>
             <translation>Acțiuni pentru %1</translation>
+        </message>
+        <message>
+            <source>Available offline</source>
+            <translation>Disponibil offline</translation>
         </message>
     </context>
     <context>
         <name>CloudWorkspace</name>
+        <message>
+            <source>Select up to %1 items</source>
+            <translation>Alegerea până la %1 de elemente</translation>
+        </message>
+        <message>
+            <source>Select all</source>
+            <translation>Alege toate</translation>
+        </message>
+        <message>
+            <source>Favourites</source>
+            <translation>Favoriţi</translation>
+        </message>
+        <message>
+            <source>Recent files</source>
+            <translation>Fișiere recente</translation>
+        </message>
+        <message>
+            <source>Shared</source>
+            <translation>Comparţionarea</translation>
+        </message>
+        <message>
+            <source>Rubbish Bin</source>
+            <translation>Coș de gunoi</translation>
+        </message>
+        <message>
+            <source>Photos</source>
+            <translation>Fotonele</translation>
+        </message>
         <message>
             <source>Search</source>
             <translation>Căutare</translation>
@@ -701,10 +744,6 @@
             <translation>%1 selectat</translation>
         </message>
         <message>
-            <source>Select up to %1 items</source>
-            <translation>Alegerea până la %1 de elemente</translation>
-        </message>
-        <message>
             <source>Use this folder</source>
             <translation>Fă- o folderă</translation>
         </message>
@@ -717,8 +756,12 @@
             <translation>Încarcă</translation>
         </message>
         <message>
-            <source>Select all</source>
-            <translation>Alege toate</translation>
+            <source>Offline</source>
+            <translation>Descriere:</translation>
+        </message>
+        <message>
+            <source>Select items</source>
+            <translation>Alegerea elementelor</translation>
         </message>
         <message>
             <source>Search cloud drive</source>
@@ -737,8 +780,8 @@
             <translation>Părți</translation>
         </message>
         <message>
-            <source>Photos</source>
-            <translation>Fotonele</translation>
+            <source>Filters</source>
+            <translation>Filters</translation>
         </message>
         <message>
             <source>Videos</source>
@@ -755,6 +798,10 @@
         <message>
             <source>Links</source>
             <translation>Înversiuni</translation>
+        </message>
+        <message>
+            <source>File Requests</source>
+            <translation>Solicitări de fişiere</translation>
         </message>
         <message>
             <source>Open a different destination folder.</source>
@@ -816,38 +863,6 @@
             <source>Load more</source>
             <translation>încărcătură</translation>
         </message>
-        <message>
-            <source>Favourites</source>
-            <translation>Favoriţi</translation>
-        </message>
-        <message>
-            <source>Recent files</source>
-            <translation>Fișiere recente</translation>
-        </message>
-        <message>
-            <source>Shared</source>
-            <translation>Comparţionarea</translation>
-        </message>
-        <message>
-            <source>Rubbish Bin</source>
-            <translation>Coș de gunoi</translation>
-        </message>
-        <message>
-            <source>Select items</source>
-            <translation>Alegerea elementelor</translation>
-        </message>
-        <message>
-            <source>File Requests</source>
-            <translation>Solicitări de fişiere</translation>
-        </message>
-        <message>
-            <source>Offline</source>
-            <translation>Descriere:</translation>
-        </message>
-        <message>
-            <source>Filters</source>
-            <translation>Filters</translation>
-        </message>
     </context>
     <context>
         <name>ContactSecurityPage</name>
@@ -875,10 +890,6 @@
     <context>
         <name>CoverPage</name>
         <message>
-            <source>Cloud drive</source>
-            <translation>Discul în cloud</translation>
-        </message>
-        <message>
             <source>Sync and backup</source>
             <translation>Sincronizare și rezervă</translation>
         </message>
@@ -889,6 +900,10 @@
         <message>
             <source>Uploading</source>
             <translation>Descărcare</translation>
+        </message>
+        <message>
+            <source>Cloud drive</source>
+            <translation>Discul în cloud</translation>
         </message>
     </context>
     <context>
@@ -984,6 +999,10 @@
     <context>
         <name>DeviceFolderPage</name>
         <message>
+            <source>Choose folder</source>
+            <translation>Choose folder</translation>
+        </message>
+        <message>
             <source>Use this folder</source>
             <translation>Fă- o folderă</translation>
         </message>
@@ -991,48 +1010,110 @@
             <source>Up one folder</source>
             <translation>Un dosar mai sus</translation>
         </message>
+    </context>
+    <context>
+        <name>DeviceLocations</name>
         <message>
-            <source>Choose folder</source>
-            <translation>Choose folder</translation>
+            <source>Location</source>
+            <translation>Localizare</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Descărcări</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Cărți de informații</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Pozele</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Videoclipuri</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Muzică</translation>
+        </message>
+        <message>
+            <source>Memory card</source>
+            <translation>Memory card</translation>
+        </message>
+        <message>
+            <source>Internal storage</source>
+            <translation>Internal storage</translation>
+        </message>
+        <message>
+            <source>Public</source>
+            <translation>Public</translation>
+        </message>
+    </context>
+    <context>
+        <name>DriveFilesPage</name>
+        <message>
+            <source>Browse Drive from Files</source>
+            <translation>Răsfoiește unitatea din aplicația Fișiere</translation>
+        </message>
+        <message>
+            <source>Live MEGA Drive</source>
+            <translation>Acces direct la unitatea MEGA</translation>
+        </message>
+        <message>
+            <source>Copy folder path</source>
+            <translation>Copiază calea dosarului</translation>
+        </message>
+        <message>
+            <source>Local folder</source>
+            <translation>Dosar local</translation>
+        </message>
+        <message>
+            <source>Open local folder</source>
+            <translation>Deschide cartiera locală</translation>
+        </message>
+        <message>
+            <source>Sync now</source>
+            <translation>Sincronizaţi acum</translation>
+        </message>
+        <message>
+            <source>Download-only sync</source>
+            <translation>Sincronizare doar pentru descărcare</translation>
+        </message>
+        <message>
+            <source>Choose cloud folder</source>
+            <translation>Alege un dosar în cloud</translation>
         </message>
     </context>
     <context>
         <name>DrivePullDownMenu</name>
         <message>
-            <source>Search shared files</source>
-            <translation>Căutarea fişierelor partajate</translation>
+            <source>Select items</source>
+            <translation>Alegerea elementelor</translation>
         </message>
         <message>
             <source>New folder</source>
             <translation>Nove dosare</translation>
         </message>
         <message>
-            <source>Clear selection</source>
-            <translation>Alegere clară</translation>
-        </message>
-        <message>
-            <source>Select items</source>
-            <translation>Alegerea elementelor</translation>
-        </message>
-        <message>
-            <source>Empty Rubbish Bin</source>
-            <translation>Un gunoi de gunoi gol</translation>
+            <source>Sort and view</source>
+            <translation>Sortare și vizualizare</translation>
         </message>
         <message>
             <source>Folder actions</source>
             <translation>Acțiuni cu dosarul</translation>
         </message>
         <message>
-            <source>Refresh</source>
-            <translation>Refrenare</translation>
-        </message>
-        <message>
-            <source>Sort and view</source>
-            <translation>Sortare și vizualizare</translation>
+            <source>Search shared files</source>
+            <translation>Căutarea fişierelor partajate</translation>
         </message>
         <message>
             <source>Upload to shared folder</source>
             <translation>Cargarea în dosarul împărțit</translation>
+        </message>
+        <message>
+            <source>Empty Rubbish Bin</source>
+            <translation>Un gunoi de gunoi gol</translation>
         </message>
         <message>
             <source>Albums</source>
@@ -1043,12 +1124,47 @@
             <translation>Contacte și notificări</translation>
         </message>
         <message>
+            <source>Refresh</source>
+            <translation>Refrenare</translation>
+        </message>
+        <message>
+            <source>Clear selection</source>
+            <translation>Alegere clară</translation>
+        </message>
+        <message>
             <source>Actions</source>
             <translation>Acțiuni</translation>
         </message>
         <message>
             <source>Exit selection</source>
             <translation>Selekție de ieșire</translation>
+        </message>
+    </context>
+    <context>
+        <name>DriveShortcuts</name>
+        <message>
+            <source>Favourites</source>
+            <translation>Favoriţi</translation>
+        </message>
+        <message>
+            <source>Recent files</source>
+            <translation>Fișiere recente</translation>
+        </message>
+        <message>
+            <source>Shared</source>
+            <translation>Comparţionarea</translation>
+        </message>
+        <message>
+            <source>Rubbish Bin</source>
+            <translation>Coș de gunoi</translation>
+        </message>
+        <message>
+            <source>Photos</source>
+            <translation>Fotonele</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>Setări</translation>
         </message>
     </context>
     <context>
@@ -1088,10 +1204,6 @@
         <message>
             <source>Accept files only</source>
             <translation>Acceptăm doar fişiere</translation>
-        </message>
-        <message>
-            <source>Contributors can upload files individually.</source>
-            <translation>Consiliuștii pot încărca fișierele individual.</translation>
         </message>
     </context>
     <context>
@@ -1436,6 +1548,18 @@
             <translation>Acțiuni cu dosarul</translation>
         </message>
         <message>
+            <source>New folder</source>
+            <translation>Nove dosare</translation>
+        </message>
+        <message>
+            <source>Sort and view</source>
+            <translation>Sortare și vizualizare</translation>
+        </message>
+        <message>
+            <source>Refresh folder</source>
+            <translation>Războiul de dosare</translation>
+        </message>
+        <message>
             <source>Make folder available offline</source>
             <translation>Fă dosarul disponibil offline</translation>
         </message>
@@ -1458,18 +1582,6 @@
         <message>
             <source>Import MEGA link</source>
             <translation>Importaţi linkul MEGA</translation>
-        </message>
-        <message>
-            <source>Refresh folder</source>
-            <translation>Războiul de dosare</translation>
-        </message>
-        <message>
-            <source>New folder</source>
-            <translation>Nove dosare</translation>
-        </message>
-        <message>
-            <source>Sort and view</source>
-            <translation>Sortare și vizualizare</translation>
         </message>
     </context>
     <context>
@@ -1853,8 +1965,20 @@
             <translation>Termenul de lucru a depăşit.</translation>
         </message>
         <message>
+            <source>Moved.</source>
+            <translation>- Mişcat.</translation>
+        </message>
+        <message>
+            <source>Could not move the offline vault.</source>
+            <translation>Seiful offline nu a putut fi mutat.</translation>
+        </message>
+        <message>
             <source>Could not apply transfer speed settings.</source>
             <translation>Nu am putut aplica setările de viteză de transfer.</translation>
+        </message>
+        <message>
+            <source>Open DriveFish M</source>
+            <translation>Deschideţi megafiş</translation>
         </message>
         <message>
             <source>Cannot disable core dumps (errno %1). No login attempted.</source>
@@ -1913,10 +2037,6 @@
             <translation>Nu am putut salva coada de transfer protejată.</translation>
         </message>
         <message>
-            <source>Could not prepare this download. Check the file, destination and available space.</source>
-            <translation>Nu am putut pregăti acest download.</translation>
-        </message>
-        <message>
             <source>A file with that name already exists in the destination folder.</source>
             <translation>Un fişier cu acest nume există deja în dosarul de destinaţie.</translation>
         </message>
@@ -1967,10 +2087,6 @@
         <message>
             <source>Preparing large upload…</source>
             <translation>Pregatind un mare încărcare...</translation>
-        </message>
-        <message>
-            <source>Could not stage the selected file. Check its name, size, permissions and available RAM.</source>
-            <translation>Nu a putut să înregistreze fişierul selectat.</translation>
         </message>
         <message>
             <source>Could not clear private upload staging.</source>
@@ -2041,16 +2157,16 @@
             <translation>- verificarea fișierului descărcat...</translation>
         </message>
         <message>
+            <source>Pausing…</source>
+            <translation>O pauză...</translation>
+        </message>
+        <message>
             <source>Paused</source>
             <translation>Pauză</translation>
         </message>
         <message>
             <source>Resuming…</source>
             <translation>Reîncepem...</translation>
-        </message>
-        <message>
-            <source>Pausing…</source>
-            <translation>O pauză...</translation>
         </message>
         <message>
             <source>Copying %1 / %2 MiB</source>
@@ -2185,12 +2301,12 @@
             <translation>Refuz</translation>
         </message>
         <message>
-            <source>Download refused: file changed, limit reached or insufficient storage.</source>
-            <translation>Descărcare refuzată: fișier modificat, limită atinsă sau stocare insuficientă.</translation>
-        </message>
-        <message>
             <source>The file was saved. The private download progress folder could not be removed.</source>
             <translation>Fișierul a fost salvat. dosarul de progres al descărcării private nu a putut fi eliminat.</translation>
+        </message>
+        <message>
+            <source>Could not clear private download staging.</source>
+            <translation>Nu am putut să deschid înregistrarea de descărcare privată.</translation>
         </message>
         <message>
             <source>Saved in Downloads.</source>
@@ -2277,10 +2393,6 @@
             <translation>- Am copiat.</translation>
         </message>
         <message>
-            <source>Moved.</source>
-            <translation>- Mişcat.</translation>
-        </message>
-        <message>
             <source>Favourites updated.</source>
             <translation>Favoriţi actualizaţi.</translation>
         </message>
@@ -2291,10 +2403,6 @@
         <message>
             <source>Moved to Rubbish Bin.</source>
             <translation>S-a mutat la gunoi.</translation>
-        </message>
-        <message>
-            <source>Cloud change refused: name collision, changed item or unavailable destination.</source>
-            <translation>Schimbarea cloud-ului a fost refuzată: coliziune de nume, schimbare a articolului sau destinație indisponibilă.</translation>
         </message>
         <message>
             <source>Signed out of MEGA.</source>
@@ -2465,6 +2573,14 @@
             <translation>Nu pot proteja memoria înainte de descărcarea log-inului salvat.</translation>
         </message>
         <message>
+            <source>Moving encrypted offline storage…</source>
+            <translation>Se mută spațiul de stocare offline criptat…</translation>
+        </message>
+        <message>
+            <source>Reconnect the memory card or restore the offline storage folder.</source>
+            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
+        </message>
+        <message>
             <source>Encrypted copies are stored on this device.</source>
             <translation>Copiile criptate sunt stocate pe acest dispozitiv.</translation>
         </message>
@@ -2625,10 +2741,6 @@
             <translation>Fișierul local lipsește sau niciun vizualizator instalat nu a putut să-l deschidă.</translation>
         </message>
         <message>
-            <source>Check the account details, MEGA email link or recovery key and try again.</source>
-            <translation>Așteptați detaliile contului, linkul de e-mail MEGA sau cheia de recuperare și încercați din nou.</translation>
-        </message>
-        <message>
             <source>Contacting MEGA…</source>
             <translation>Să contactez MEGA...</translation>
         </message>
@@ -2657,12 +2769,16 @@
             <translation>%1 utilizate · %2 disponibile</translation>
         </message>
         <message>
-            <source>Offline storage limit updated.</source>
-            <translation>limita de stocare offline actualizat.</translation>
+            <source>Phone</source>
+            <translation>Telefon</translation>
         </message>
         <message>
             <source>Could not change the limit. Make sure it is above the space currently used.</source>
             <translation>Nu am putut schimba limita.</translation>
+        </message>
+        <message>
+            <source>Offline storage limit updated.</source>
+            <translation>limita de stocare offline actualizat.</translation>
         </message>
         <message>
             <source>Offline copy removed.</source>
@@ -2829,10 +2945,6 @@
             <translation>Un fişier a fost modificat sau nu a putut fi descărcat.</translation>
         </message>
         <message>
-            <source>Could not clear private download staging.</source>
-            <translation>Nu am putut să deschid înregistrarea de descărcare privată.</translation>
-        </message>
-        <message>
             <source>Could not encrypt the offline file.</source>
             <translation>Nu am putut cripta fişierul offline.</translation>
         </message>
@@ -2867,6 +2979,22 @@
         <message>
             <source>Finish or discard the pending upload before adding more files.</source>
             <translation>Încheie sau arunca încărcarea în curs de descărcare înainte de a adăuga alte fișiere.</translation>
+        </message>
+        <message>
+            <source>Choose readable files or folders with distinct names.</source>
+            <translation>Choose readable files or folders with distinct names.</translation>
+        </message>
+        <message>
+            <source>Resume or remove the interrupted folder copy in Transfers.</source>
+            <translation>Reia sau elimină copierea întreruptă a dosarului din Transferuri.</translation>
+        </message>
+        <message>
+            <source>Upload selection complete.</source>
+            <translation>Upload selection complete.</translation>
+        </message>
+        <message>
+            <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
+            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
         </message>
         <message>
             <source>Sailfish Share opened DriveFish M without delivering a file. Try sharing from Documents or Downloads.</source>
@@ -2961,12 +3089,16 @@
             <translation>Nu am putut să deschid prealabil compararea privată.</translation>
         </message>
         <message>
-            <source>Use Export and open to view this file in another app.</source>
-            <translation>Fă exportul și deschide pentru a vizualiza acest fișier într-o altă aplicație.</translation>
+            <source>Not enough private preview space.</source>
+            <translation>Spațiu privat insuficient pentru previzualizare.</translation>
         </message>
         <message>
             <source>Could not authenticate the offline copy.</source>
             <translation>Nu am putut autentifica copia offline.</translation>
+        </message>
+        <message>
+            <source>Use Export and open to view this file in another app.</source>
+            <translation>Fă exportul și deschide pentru a vizualiza acest fișier într-o altă aplicație.</translation>
         </message>
         <message>
             <source>Could not clear private preview staging.</source>
@@ -2995,6 +3127,10 @@
         <message>
             <source>Preview unavailable. Use Open in Sailfish from the file's actions.</source>
             <translation>Fă-ţi clic pe "Acesta în SailFish" din fişiere.</translation>
+        </message>
+        <message>
+            <source>Cloud Drive</source>
+            <translation>Unitate în cloud</translation>
         </message>
         <message>
             <source>That folder already has a sync pair.</source>
@@ -3049,6 +3185,14 @@
             <translation>Se conectează la Wi-Fi pentru a începe să copiați acest dosar.</translation>
         </message>
         <message>
+            <source>Queued upload could not be confirmed. Inspect its cloud destination before retrying.</source>
+            <translation>Nu a putut fi confirmat încărcarea în coadă.</translation>
+        </message>
+        <message>
+            <source>The local sync folder or checkpoint is unavailable.</source>
+            <translation>N- este disponibil dosarul local de sincronizare sau punctul de verificare.</translation>
+        </message>
+        <message>
             <source>Creating the destination folder…</source>
             <translation>- Să creez dosarul de destinaţie...</translation>
         </message>
@@ -3087,10 +3231,6 @@
         <message>
             <source>Connect the charger to start this camera backup.</source>
             <translation>Acoperiţi încărcătorul pentru a porni camera de rezervă.</translation>
-        </message>
-        <message>
-            <source>The local sync folder or checkpoint is unavailable.</source>
-            <translation>N- este disponibil dosarul local de sincronizare sau punctul de verificare.</translation>
         </message>
         <message>
             <source>Checking the camera roll…</source>
@@ -3163,6 +3303,10 @@
         <message>
             <source>Could not clear private sync upload staging.</source>
             <translation>Nu am putut să curăţesc înregistrarea de încărcare a sincronizării private.</translation>
+        </message>
+        <message>
+            <source>Unexpected queued upload reply.</source>
+            <translation>Răspundere de încărcare in coadă neașteptată.</translation>
         </message>
         <message>
             <source>Unexpected sync reply.</source>
@@ -3321,10 +3465,6 @@
             <translation>Acţiunea contului nu este disponibilă.</translation>
         </message>
         <message>
-            <source>The public link or folder could not be opened. Check the key, password and link expiry.</source>
-            <translation>Nu a putut fi deschisă adresa publică.</translation>
-        </message>
-        <message>
             <source>Albums are unavailable.</source>
             <translation>Nu sunt disponibile albume.</translation>
         </message>
@@ -3339,10 +3479,6 @@
         <message>
             <source>File details are unavailable.</source>
             <translation>Detaliile dosarului nu sunt disponibile.</translation>
-        </message>
-        <message>
-            <source>MEGA refused the operation. Check the item, permissions and destination.</source>
-            <translation>MEGA a refuzat operaţiunea.</translation>
         </message>
         <message>
             <source>Invalid MEGA plans reply.</source>
@@ -3453,6 +3589,10 @@
             <translation>Fă o descriere de până la 3.000 de bați UTF-8.</translation>
         </message>
         <message>
+            <source>The default download folder is unavailable.</source>
+            <translation>The default download folder is unavailable.</translation>
+        </message>
+        <message>
             <source>The protected queue holds up to %1 items. Reduce the selection or run the queue.</source>
             <translation>Coada protejată poate avea până la %1 de elemente.</translation>
         </message>
@@ -3525,6 +3665,10 @@
             <translation>Fontea de coadă nu este disponibilă.</translation>
         </message>
         <message>
+            <source>The queued file changed or could not be prepared. Remove it and add the current copy.</source>
+            <translation>Fișierul de coadă a fost schimbat sau nu a putut fi pregătit.</translation>
+        </message>
+        <message>
             <source>Could not prepare resumable upload. Check the original file and space in Downloads.</source>
             <translation>Nu a putut pregăti încărcătura reîncărcătoare.</translation>
         </message>
@@ -3537,12 +3681,16 @@
             <translation>Nu sunt disponibile încărcările de coadă.</translation>
         </message>
         <message>
-            <source>The queued file changed or could not be prepared. Remove it and add the current copy.</source>
-            <translation>Fișierul de coadă a fost schimbat sau nu a putut fi pregătit.</translation>
-        </message>
-        <message>
             <source>The queued download is unavailable.</source>
             <translation>Descărcarea în coadă nu este disponibilă.</translation>
+        </message>
+        <message>
+            <source>The queued download folder is unavailable.</source>
+            <translation>The queued download folder is unavailable.</translation>
+        </message>
+        <message>
+            <source>Could not prepare the queued download in its destination folder.</source>
+            <translation>Could not prepare the queued download in its destination folder.</translation>
         </message>
         <message>
             <source>Could not prepare the queued download.</source>
@@ -3589,6 +3737,10 @@
             <translation>Recetate invalide de transfer al coarelor.</translation>
         </message>
         <message>
+            <source>Saved in the destination folder</source>
+            <translation>Saved in the destination folder</translation>
+        </message>
+        <message>
             <source>The transfer stopped or could not be saved.</source>
             <translation>transferul a fost oprit sau nu a putut fi salvat.</translation>
         </message>
@@ -3601,20 +3753,16 @@
             <translation>Câteva transferuri nu au putut fi salvate.</translation>
         </message>
         <message>
-            <source>Unexpected queued upload reply.</source>
-            <translation>Răspundere de încărcare in coadă neașteptată.</translation>
-        </message>
-        <message>
-            <source>Queued upload could not be confirmed. Inspect its cloud destination before retrying.</source>
-            <translation>Nu a putut fi confirmat încărcarea în coadă.</translation>
+            <source>Protected transfer queue unavailable.</source>
+            <translation>Coada de transfer protejată nu este disponibilă.</translation>
         </message>
         <message>
             <source>Upload refused. Check the cloud destination for a name collision.</source>
             <translation>În cazul în care nu sunt încărcate, verifică destinaţia cloudului pentru o coliziune de nume.</translation>
         </message>
         <message>
-            <source>Protected transfer queue unavailable.</source>
-            <translation>Coada de transfer protejată nu este disponibilă.</translation>
+            <source>Could not save the file in the destination folder.</source>
+            <translation>Could not save the file in the destination folder.</translation>
         </message>
         <message>
             <source>Could not clear private transfer staging.</source>
@@ -3729,10 +3877,6 @@
             <translation>Recetarea cererii de fişiere nu a putut fi confirmată.</translation>
         </message>
         <message>
-            <source>MEGA declined the request. Check whether the folder already has a request, share or public link.</source>
-            <translation>MEGA a refuzat cererea. verificați dacă dosarul are deja o cerere, împărțire sau link public.</translation>
-        </message>
-        <message>
             <source>This File Request is unavailable. Check its current status on MEGA.</source>
             <translation>Nu este disponibilă această cerere de fişier.</translation>
         </message>
@@ -3789,72 +3933,72 @@
             <translation>- DriveFish M e încuiată.</translation>
         </message>
         <message>
-            <source>Cloud Drive</source>
-            <translation>Unitate în cloud</translation>
+            <source>Profile cleanup interrupted.</source>
+            <translation>Curățarea profilului a fost întreruptă.</translation>
         </message>
         <message>
-            <source>Resume or remove the interrupted folder copy in Transfers.</source>
-            <translation>Reia sau elimină copierea întreruptă a dosarului din Transferuri.</translation>
+            <source>Could not prepare this download. Check the file, destination, and available space.</source>
+            <translation>Nu am putut pregăti acest download.</translation>
         </message>
         <message>
-            <source>Not enough private preview space.</source>
-            <translation>Spațiu privat insuficient pentru previzualizare.</translation>
+            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
+            <translation>Nu a putut să înregistreze fişierul selectat.</translation>
         </message>
         <message>
-            <source>Moving encrypted offline storage…</source>
-            <translation>Se mută spațiul de stocare offline criptat…</translation>
+            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
+            <translation>Descărcare refuzată: fișier modificat, limită atinsă sau stocare insuficientă.</translation>
         </message>
         <message>
-            <source>Phone</source>
-            <translation>Telefon</translation>
+            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
+            <translation>Schimbarea cloud-ului a fost refuzată: coliziune de nume, schimbare a articolului sau destinație indisponibilă.</translation>
         </message>
         <message>
-            <source>Could not move the offline vault.</source>
-            <translation>Seiful offline nu a putut fi mutat.</translation>
+            <source>Device security code was not verified.</source>
+            <translation>Codul de securitate al dispozitivului nu a fost verificat.</translation>
         </message>
         <message>
-            <source>Open DriveFish M</source>
-            <translation>Deschideţi megafiş</translation>
+            <source>Remove saved sign-in</source>
+            <translation>Îndepărtaţi log- in salvat</translation>
         </message>
         <message>
-            <source>Choose readable files or folders with distinct names.</source>
-            <translation>Choose readable files or folders with distinct names.</translation>
+            <source>Could not save this sign-in.</source>
+            <translation>Această autentificare nu a putut fi salvată.</translation>
         </message>
         <message>
-            <source>Upload selection complete.</source>
-            <translation>Upload selection complete.</translation>
+            <source>Finish the shared upload before saving this sign-in.</source>
+            <translation>Terminați încărcarea fișierelor partajate înainte de a salva această autentificare.</translation>
         </message>
         <message>
-            <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
-            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
+            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
+            <translation>Așteptați detaliile contului, linkul de e-mail MEGA sau cheia de recuperare și încercați din nou.</translation>
         </message>
         <message>
-            <source>The default download folder is unavailable.</source>
-            <translation>The default download folder is unavailable.</translation>
+            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
+            <translation>Nu a putut fi deschisă adresa publică.</translation>
         </message>
         <message>
-            <source>The queued download folder is unavailable.</source>
-            <translation>The queued download folder is unavailable.</translation>
+            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
+            <translation>MEGA a refuzat operaţiunea.</translation>
         </message>
         <message>
-            <source>Could not prepare the queued download in its destination folder.</source>
-            <translation>Could not prepare the queued download in its destination folder.</translation>
-        </message>
-        <message>
-            <source>Saved in the destination folder</source>
-            <translation>Saved in the destination folder</translation>
-        </message>
-        <message>
-            <source>Could not save the file in the destination folder.</source>
-            <translation>Could not save the file in the destination folder.</translation>
-        </message>
-        <message>
-            <source>Reconnect the memory card or restore the offline storage folder.</source>
-            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
+            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
+            <translation>MEGA a refuzat cererea. verificați dacă dosarul are deja o cerere, împărțire sau link public.</translation>
         </message>
     </context>
     <context>
         <name>LiveAccountPage</name>
+        <message>
+            <source>Cloud drive</source>
+            <translation>Discul în cloud</translation>
+        </message>
+        <message>
+            <source>Create MEGA account</source>
+            <translation>A crea un cont MEGA</translation>
+        </message>
+        <message>
+            <source>Recover MEGA account</source>
+            <translation>Riscoperire contul MEGA</translation>
+        </message>
         <message>
             <source>Two-step verification</source>
             <translation>Verificarea în două etape</translation>
@@ -3892,18 +4036,6 @@
             <translation>Se conectează cu parola</translation>
         </message>
         <message>
-            <source>Offline files</source>
-            <translation>Fișiere offline</translation>
-        </message>
-        <message>
-            <source>Remove saved sign-in</source>
-            <translation>Îndepărtaţi log- in salvat</translation>
-        </message>
-        <message>
-            <source>MEGA accounts</source>
-            <translation>Comentariile MEGA</translation>
-        </message>
-        <message>
             <source>Email address</source>
             <translation>Adresul de e-mail</translation>
         </message>
@@ -3912,16 +4044,12 @@
             <translation>Cuvântul de acces</translation>
         </message>
         <message>
+            <source>Remember sign-in</source>
+            <translation>Amintiţi-vă de semnare</translation>
+        </message>
+        <message>
             <source>Sign in</source>
             <translation>Semnaţi-vă .</translation>
-        </message>
-        <message>
-            <source>Create MEGA account</source>
-            <translation>A crea un cont MEGA</translation>
-        </message>
-        <message>
-            <source>Recover MEGA account</source>
-            <translation>Riscoperire contul MEGA</translation>
         </message>
         <message>
             <source>Authentication code</source>
@@ -3936,6 +4064,22 @@
             <translation>Anularea înregistrării</translation>
         </message>
         <message>
+            <source>Clean up saved profile</source>
+            <translation>Curăță profilul salvat</translation>
+        </message>
+        <message>
+            <source>Start a fresh sign-in</source>
+            <translation>Începe o autentificare nouă</translation>
+        </message>
+        <message>
+            <source>Offline files</source>
+            <translation>Fișiere offline</translation>
+        </message>
+        <message>
+            <source>MEGA accounts</source>
+            <translation>Comentariile MEGA</translation>
+        </message>
+        <message>
             <source>The cloud drive could not load.</source>
             <translation>Discul cloud nu s-a încărcat.</translation>
         </message>
@@ -3943,16 +4087,16 @@
             <source>Sign out</source>
             <translation>Înregistraţi-vă .</translation>
         </message>
-        <message>
-            <source>Cloud drive</source>
-            <translation>Discul în cloud</translation>
-        </message>
     </context>
     <context>
         <name>MediaViewport</name>
         <message>
             <source>%1 / %2</source>
             <translation>%1 / %2</translation>
+        </message>
+        <message>
+            <source>Loading media…</source>
+            <translation>Se încarcă fișierul media…</translation>
         </message>
         <message>
             <source>Back 15 seconds</source>
@@ -3969,10 +4113,6 @@
         <message>
             <source>Forward 15 seconds</source>
             <translation>În avans 15 secunde</translation>
-        </message>
-        <message>
-            <source>Loading media…</source>
-            <translation>Se încarcă fișierul media…</translation>
         </message>
     </context>
     <context>
@@ -4002,16 +4142,16 @@
             <translation>Prealabilul de pe acest document se folosește de vizualizatorul de documente Sail fish.</translation>
         </message>
         <message>
+            <source>This video could not be played here. Try opening it in Sailfish.</source>
+            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
+        </message>
+        <message>
             <source>This file could not be opened in DriveFish M.</source>
             <translation>Fișierul nu a putut fi deschis în DriveFish M.</translation>
         </message>
         <message>
             <source>Open in Sailfish</source>
             <translation>Deschis în Pălărie</translation>
-        </message>
-        <message>
-            <source>This video could not be played here. Try opening it in Sailfish.</source>
-            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
     </context>
     <context>
@@ -4059,6 +4199,14 @@
     <context>
         <name>OfflineFilePage</name>
         <message>
+            <source>Details</source>
+            <translation>Detalii</translation>
+        </message>
+        <message>
+            <source>Actions</source>
+            <translation>Acțiuni</translation>
+        </message>
+        <message>
             <source>Preview in DriveFish M</source>
             <translation>Previzualizare în DriveFish M</translation>
         </message>
@@ -4077,14 +4225,6 @@
         <message>
             <source>Upload edit as a new cloud version</source>
             <translation>Descărcați editarea ca o nouă versiune în cloud</translation>
-        </message>
-        <message>
-            <source>Details</source>
-            <translation>Detalii</translation>
-        </message>
-        <message>
-            <source>Actions</source>
-            <translation>Acțiuni</translation>
         </message>
         <message>
             <source>Sync now</source>
@@ -4118,36 +4258,12 @@
             <translation>Salvaţi</translation>
         </message>
         <message>
-            <source>Maximum saved data</source>
-            <translation>Datele stocate maxime</translation>
-        </message>
-        <message>
-            <source>Saved offline</source>
-            <translation>Salvat offline</translation>
-        </message>
-        <message>
-            <source>Available on %1</source>
-            <translation>Disponibil pe %1</translation>
-        </message>
-        <message>
             <source>Move</source>
             <translation>Mută</translation>
         </message>
         <message>
             <source>Storage</source>
             <translation>Depozite</translation>
-        </message>
-        <message>
-            <source>%1 kept free</source>
-            <translation>Se păstrează %1 liberi</translation>
-        </message>
-        <message>
-            <source>Move encrypted files locally.</source>
-            <translation>Mută local fișierele criptate.</translation>
-        </message>
-        <message>
-            <source>Not enough free space.</source>
-            <translation>Nu există suficient spațiu liber.</translation>
         </message>
         <message>
             <source>Choose a storage folder</source>
@@ -4157,125 +4273,29 @@
             <source>Internal storage</source>
             <translation>Internal storage</translation>
         </message>
+        <message>
+            <source>Maximum saved data</source>
+            <translation>Datele stocate maxime</translation>
+        </message>
+        <message>
+            <source>%1 kept free</source>
+            <translation>Se păstrează %1 liberi</translation>
+        </message>
+        <message>
+            <source>Not enough free space.</source>
+            <translation>Nu există suficient spațiu liber.</translation>
+        </message>
+        <message>
+            <source>Saved offline</source>
+            <translation>Salvat offline</translation>
+        </message>
+        <message>
+            <source>Available on %1</source>
+            <translation>Disponibil pe %1</translation>
+        </message>
     </context>
     <context>
         <name>OfflinePage</name>
-        <message>
-            <source>Copy diagnostic report</source>
-            <translation>Copiere a raportului de diagnosticare</translation>
-        </message>
-        <message>
-            <source>Unlock offline storage</source>
-            <translation>Desblochează stocarea offline</translation>
-        </message>
-        <message>
-            <source>Remember sign-in</source>
-            <translation>Amintiţi-vă de semnare</translation>
-        </message>
-        <message>
-            <source>In Drive, use an item's actions to save it for offline access. Tap Sync now here to refresh a copy.</source>
-            <translation>În drive, folosește acțiunile unui element pentru a-l salva pentru accesul offline.</translation>
-        </message>
-        <message>
-            <source>Search offline files</source>
-            <translation>Căutați fișiere offline</translation>
-        </message>
-        <message>
-            <source>Local edit</source>
-            <translation>Edita locală</translation>
-        </message>
-        <message>
-            <source>%1 files · %2</source>
-            <translation>%1 fişiere · %2</translation>
-        </message>
-        <message>
-            <source>Sync now</source>
-            <translation>Sincronizaţi acum</translation>
-        </message>
-        <message>
-            <source>Export folder to Downloads</source>
-            <translation>Exportarea dosarului la Descărcări</translation>
-        </message>
-        <message>
-            <source>Exporting offline folder</source>
-            <translation>Exportarea de dosare offline</translation>
-        </message>
-        <message>
-            <source>Remove offline copy</source>
-            <translation>Simulează copia offline</translation>
-        </message>
-        <message>
-            <source>Removing offline copy</source>
-            <translation>Îndepărtarea copiilor offline</translation>
-        </message>
-        <message>
-            <source>No matching offline files.</source>
-            <translation>Nu se potrivesc fişiere offline.</translation>
-        </message>
-        <message>
-            <source>Nothing here yet.</source>
-            <translation>Nu e nimic aici încă.</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>Cursuri</translation>
-        </message>
-        <message>
-            <source>Queue · %1</source>
-            <translation>Coada · %1</translation>
-        </message>
-        <message>
-            <source>Sync and backup</source>
-            <translation>Sincronizare și rezervă</translation>
-        </message>
-        <message>
-            <source>The download will continue when the connection returns.</source>
-            <translation>Descărcarea va continua când conexiunea se întoarce.</translation>
-        </message>
-        <message>
-            <source>The queue will retry when the connection returns.</source>
-            <translation>Coada va încerca din nou când se întoarce conexiunea.</translation>
-        </message>
-        <message>
-            <source>Clear search</source>
-            <translation>Șterge căutarea</translation>
-        </message>
-        <message>
-            <source>Offline</source>
-            <translation>Descriere:</translation>
-        </message>
-        <message>
-            <source>Queue and history</source>
-            <translation>Coadă și istoric</translation>
-        </message>
-        <message>
-            <source>%1 conflicts to review</source>
-            <translation>%1 conflicte de reexaminat</translation>
-        </message>
-        <message>
-            <source>Two-way sync</source>
-            <translation>Sincronizare în două direcții</translation>
-        </message>
-        <message>
-            <source>Camera backup</source>
-            <translation>- Rezervarea camerei</translation>
-        </message>
-        <message>
-            <source>Saved on this phone</source>
-            <translation>Salvat pe acest telefon</translation>
-        </message>
-        <message>
-            <source>Storage</source>
-            <translation>Depozite</translation>
-        </message>
-        <message>
-            <source>Offline storage</source>
-            <translation>Depozitație offline</translation>
-        </message>
-        <message>
-            <source>Available offline</source>
-            <translation>Disponibil offline</translation>
-        </message>
         <message>
             <source>All files</source>
             <translation>All files</translation>
@@ -4301,8 +4321,80 @@
             <translation>Arhive</translation>
         </message>
         <message>
+            <source>Local edit</source>
+            <translation>Edita locală</translation>
+        </message>
+        <message>
+            <source>%1 files · %2</source>
+            <translation>%1 fişiere · %2</translation>
+        </message>
+        <message>
+            <source>Search offline files</source>
+            <translation>Căutați fișiere offline</translation>
+        </message>
+        <message>
+            <source>Clear search</source>
+            <translation>Șterge căutarea</translation>
+        </message>
+        <message>
+            <source>Sync now</source>
+            <translation>Sincronizaţi acum</translation>
+        </message>
+        <message>
+            <source>Export folder to Downloads</source>
+            <translation>Exportarea dosarului la Descărcări</translation>
+        </message>
+        <message>
+            <source>Exporting offline folder</source>
+            <translation>Exportarea de dosare offline</translation>
+        </message>
+        <message>
+            <source>Remove offline copy</source>
+            <translation>Simulează copia offline</translation>
+        </message>
+        <message>
+            <source>Removing offline copy</source>
+            <translation>Îndepărtarea copiilor offline</translation>
+        </message>
+        <message>
+            <source>Copy diagnostic report</source>
+            <translation>Copiere a raportului de diagnosticare</translation>
+        </message>
+        <message>
+            <source>Offline</source>
+            <translation>Descriere:</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>Cursuri</translation>
+        </message>
+        <message>
+            <source>Sync and backup</source>
+            <translation>Sincronizare și rezervă</translation>
+        </message>
+        <message>
+            <source>Offline storage</source>
+            <translation>Depozitație offline</translation>
+        </message>
+        <message>
+            <source>Unlock offline storage</source>
+            <translation>Desblochează stocarea offline</translation>
+        </message>
+        <message>
+            <source>Remember sign-in</source>
+            <translation>Amintiţi-vă de semnare</translation>
+        </message>
+        <message>
             <source>File type</source>
             <translation>TIP de fişier</translation>
+        </message>
+        <message>
+            <source>No matching offline files.</source>
+            <translation>Nu se potrivesc fişiere offline.</translation>
+        </message>
+        <message>
+            <source>Nothing here yet.</source>
+            <translation>Nu e nimic aici încă.</translation>
         </message>
     </context>
     <context>
@@ -4421,12 +4513,12 @@
             <translation>Desblochează-l</translation>
         </message>
         <message>
-            <source>%1 of %2</source>
-            <translation>%1 din %2</translation>
-        </message>
-        <message>
             <source>Previous</source>
             <translation>Anterior</translation>
+        </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation>%1 din %2</translation>
         </message>
         <message>
             <source>Next</source>
@@ -4514,6 +4606,48 @@
         <message>
             <source>Storage</source>
             <translation>Depozite</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewZoom</name>
+        <message>
+            <source>Zoom out</source>
+            <translation>Zoom out</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Reset zoom</source>
+            <translation>Reset zoom</translation>
+        </message>
+        <message>
+            <source>Zoom in</source>
+            <translation>- Îmbunătăţeşte-te .</translation>
+        </message>
+    </context>
+    <context>
+        <name>ProfileCleanupDialog</name>
+        <message>
+            <source>Clean up saved profile</source>
+            <translation>Curăță profilul salvat</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>În continuare</translation>
+        </message>
+        <message>
+            <source>Delete encrypted offline copies</source>
+            <translation>Șterge copiile offline criptate</translation>
+        </message>
+        <message>
+            <source>Remove %1 from this phone?</source>
+            <translation>Eliminați %1 de pe acest telefon?</translation>
+        </message>
+        <message>
+            <source>Removing the offline key makes any remaining copies unreadable.</source>
+            <translation>Eliminarea cheii offline face imposibilă citirea copiilor rămase.</translation>
         </message>
     </context>
     <context>
@@ -4661,12 +4795,20 @@
             <translation>Disculparea progresului descărcării</translation>
         </message>
         <message>
+            <source>Check cloud destination</source>
+            <translation>Verifică destinația din cloud</translation>
+        </message>
+        <message>
             <source>Retry now</source>
             <translation>Încearcă din nou .</translation>
         </message>
         <message>
             <source>Run this transfer next</source>
             <translation>Fă transferul următor.</translation>
+        </message>
+        <message>
+            <source>Allow upload retry</source>
+            <translation>Permite reîncercarea încărcării</translation>
         </message>
         <message>
             <source>Move to front</source>
@@ -4679,14 +4821,6 @@
         <message>
             <source>Remove from queue</source>
             <translation>Îndepărtaţi de la coadă</translation>
-        </message>
-        <message>
-            <source>Allow upload retry</source>
-            <translation>Permite reîncercarea încărcării</translation>
-        </message>
-        <message>
-            <source>Check cloud destination</source>
-            <translation>Verifică destinația din cloud</translation>
         </message>
     </context>
     <context>
@@ -4712,6 +4846,10 @@
             <translation>Comentariile selectate au o operațiune de stocare securizată în așteptare la recuperare.</translation>
         </message>
         <message>
+            <source>Secure storage did not confirm the change. Restart the phone before recovery.</source>
+            <translation>Depozita securizată nu a confirmat schimbarea.</translation>
+        </message>
+        <message>
             <source>The saved account needs recovery.</source>
             <translation>Conţul salvat trebuie recuperat.</translation>
         </message>
@@ -4728,16 +4866,16 @@
             <translation>Depozita securizată nu a răspuns.</translation>
         </message>
         <message>
-            <source>Secure storage did not confirm the change. Restart the phone before recovery.</source>
-            <translation>Depozita securizată nu a confirmat schimbarea.</translation>
-        </message>
-        <message>
             <source>Secure storage request refused.</source>
             <translation>Recrutarea cererii de depozitare securizată.</translation>
         </message>
         <message>
             <source>Secure storage outcome uncertain (service code %1). Restart the phone before recovery. Revoke uncertain remote sessions in the official client.</source>
             <translation>Rezultatul stocării securizate nu a putut fi confirmat (cod de serviciu %1). Repornește telefonul înainte de recuperare. Revocă sesiunile la distanță incerte din aplicația oficială.</translation>
+        </message>
+        <message>
+            <source>This saved sign-in has no offline storage key.</source>
+            <translation>Înregistrarea salvată nu are cheie de stocare offline.</translation>
         </message>
         <message>
             <source>Retry the saved sign-in to authenticate.</source>
@@ -4796,10 +4934,6 @@
             <translation>Desblocarea este întreruptă prin blocare a ecranului.</translation>
         </message>
         <message>
-            <source>This saved sign-in has no offline storage key.</source>
-            <translation>Înregistrarea salvată nu are cheie de stocare offline.</translation>
-        </message>
-        <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
             <translation>Sesiunea MEGA salvată este invalidă. Alegeți Înregistrați-vă cu parola.</translation>
         </message>
@@ -4819,9 +4953,25 @@
             <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
             <translation>Încearcă din nou cu DriveFish M deschis şi ecranul desblocat.</translation>
         </message>
+        <message>
+            <source>This saved profile belongs to a different app identity.</source>
+            <translation>Profilul salvat aparține altei identități de aplicație.</translation>
+        </message>
+        <message>
+            <source>Sailfish Secrets denied profile removal.</source>
+            <translation>Sailfish Secrets a refuzat eliminarea profilului.</translation>
+        </message>
+        <message>
+            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
+            <translation>Autentificarea a fost eliminată. Reluați curățarea pentru a elimina copiile offline.</translation>
+        </message>
     </context>
     <context>
         <name>RememberedSignInPage</name>
+        <message>
+            <source>Unlock offline storage</source>
+            <translation>Desblochează stocarea offline</translation>
+        </message>
         <message>
             <source>Remember sign-in</source>
             <translation>Amintiţi-vă de semnare</translation>
@@ -4835,24 +4985,12 @@
             <translation>Înregistraţi-vă la MEGA mai întâi, apoi întoarceţi-vă aici.</translation>
         </message>
         <message>
-            <source>Wait for the current operation to finish.</source>
-            <translation>Aşteaptă până termină operaţiunea actuală.</translation>
-        </message>
-        <message>
-            <source>Save a protected session and enable encrypted offline storage.</source>
-            <translation>Salvați o sesiune protejată și activați stocarea închisă offline.</translation>
-        </message>
-        <message>
             <source>Update saved sign-in</source>
             <translation>Accesarea la actualizare</translation>
         </message>
         <message>
             <source>Save this sign-in</source>
             <translation>Salvaţi-vă acest semn de înregistrare</translation>
-        </message>
-        <message>
-            <source>Unlock offline storage</source>
-            <translation>Desblochează stocarea offline</translation>
         </message>
         <message>
             <source>Open Offline files</source>
@@ -4896,10 +5034,6 @@
         <message>
             <source>Keep download progress</source>
             <translation>Ţineţi-vă de descărcare</translation>
-        </message>
-        <message>
-            <source>Keep a private partial file in the destination so this download can continue after an interruption.</source>
-            <translation>Păstrați un fișier parțial privat în destinație astfel încât această descărcare să poată continua după o întrerupere.</translation>
         </message>
         <message>
             <source>Choose destination</source>
@@ -5158,12 +5292,12 @@
             <translation>Disponibil offline</translation>
         </message>
         <message>
-            <source>Remove from favourites</source>
-            <translation>Îndepărtaţi din preferatele</translation>
-        </message>
-        <message>
             <source>Add to favourites</source>
             <translation>Adăugați la favorite</translation>
+        </message>
+        <message>
+            <source>Remove from favourites</source>
+            <translation>Îndepărtaţi din preferatele</translation>
         </message>
         <message>
             <source>Move to Rubbish Bin</source>
@@ -5184,6 +5318,25 @@
         <message>
             <source>Items</source>
             <translation>Citește</translation>
+        </message>
+    </context>
+    <context>
+        <name>SelectionControls</name>
+        <message>
+            <source>Exit selection</source>
+            <translation>Selekție de ieșire</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <translation>Toţi</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Clear</translation>
+        </message>
+        <message>
+            <source>Actions</source>
+            <translation>Acțiuni</translation>
         </message>
     </context>
     <context>
@@ -5209,24 +5362,24 @@
             <translation>Confirmă</translation>
         </message>
         <message>
-            <source>Save this MEGA session with the existing offline encryption key.</source>
-            <translation>Salvați această sesiune MEGA cu cheia de criptare offline existentă.</translation>
-        </message>
-        <message>
-            <source>Sailfish protects your saved sign-in and offline encryption key. DriveFish M will try to resume automatically when your phone is unlocked.</source>
-            <translation>Sail fish protejează cheia de criptare log-in şi offline.</translation>
-        </message>
-        <message>
-            <source>End the current MEGA session.</source>
-            <translation>Încheie sesiunea actuală de MEGA.</translation>
-        </message>
-        <message>
             <source>Remove the saved credential and offline key from this phone. The remote MEGA session stays active.</source>
             <translation>Îndepărtați credentialile salvate și cheia offline din acest telefon.</translation>
         </message>
     </context>
     <context>
         <name>SettingsPage</name>
+        <message>
+            <source>About</source>
+            <translation>Despre</translation>
+        </message>
+        <message>
+            <source>DriveFish M %1</source>
+            <translation>DriveFish M %1</translation>
+        </message>
+        <message>
+            <source>Copy diagnostic report</source>
+            <translation>Copiere a raportului de diagnosticare</translation>
+        </message>
         <message>
             <source>Settings</source>
             <translation>Setări</translation>
@@ -5240,12 +5393,24 @@
             <translation>Apariţia</translation>
         </message>
         <message>
-            <source>Ambience, file layout and text size</source>
-            <translation>Ambienta, formatul fișierului și dimensiunea textului</translation>
+            <source>Storage</source>
+            <translation>Depozite</translation>
+        </message>
+        <message>
+            <source>Account</source>
+            <translation>Cont</translation>
+        </message>
+        <message>
+            <source>MEGA account</source>
+            <translation>contul MEGA</translation>
         </message>
         <message>
             <source>Language</source>
             <translation>Limbă</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>Cursuri</translation>
         </message>
         <message>
             <source>Privacy and security</source>
@@ -5282,46 +5447,6 @@
         <message>
             <source>Not saved</source>
             <translation>Nu este salvat</translation>
-        </message>
-        <message>
-            <source>Device authentication protects remembered credentials. The worker is cleared on screen-off or touch lock; with automatic background sync off, ordinary app switching retains the worker for up to five minutes.</source>
-            <translation>Authentificarea dispozitivului protejează credențiale amintite. lucrătorul este eliberat pe ecran sau cu încuierea touch; cu sincronizarea automată a fondului oprit, schimbarea obișnuită de aplicație păstrează lucrătorul timp de până la cinci minute.</translation>
-        </message>
-        <message>
-            <source>About</source>
-            <translation>Despre</translation>
-        </message>
-        <message>
-            <source>DriveFish M %1</source>
-            <translation>DriveFish M %1</translation>
-        </message>
-        <message>
-            <source>Copy diagnostic report</source>
-            <translation>Copiere a raportului de diagnosticare</translation>
-        </message>
-        <message>
-            <source>MEGA account</source>
-            <translation>contul MEGA</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>Cursuri</translation>
-        </message>
-        <message>
-            <source>Account</source>
-            <translation>Cont</translation>
-        </message>
-        <message>
-            <source>Cloud storage</source>
-            <translation>Stocare în cloud</translation>
-        </message>
-        <message>
-            <source>Storage</source>
-            <translation>Depozite</translation>
-        </message>
-        <message>
-            <source>Download and sync folders</source>
-            <translation>Download and sync folders</translation>
         </message>
     </context>
     <context>
@@ -5418,6 +5543,41 @@ Close and reopen the app.</source>
         </message>
     </context>
     <context>
+        <name>StorageSettingsPage</name>
+        <message>
+            <source>Storage</source>
+            <translation>Depozite</translation>
+        </message>
+        <message>
+            <source>Default download folder</source>
+            <translation>Default download folder</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Descărcări</translation>
+        </message>
+        <message>
+            <source>Default sync folder</source>
+            <translation>Default sync folder</translation>
+        </message>
+        <message>
+            <source>Documents/DriveFish M</source>
+            <translation>Documents/DriveFish M</translation>
+        </message>
+        <message>
+            <source>Reset default folders</source>
+            <translation>Reset default folders</translation>
+        </message>
+        <message>
+            <source>Offline storage</source>
+            <translation>Depozitație offline</translation>
+        </message>
+        <message>
+            <source>Unlock offline storage</source>
+            <translation>Desblochează stocarea offline</translation>
+        </message>
+    </context>
+    <context>
         <name>SyncComparisonPage</name>
         <message>
             <source>Compare copies</source>
@@ -5467,6 +5627,10 @@ Close and reopen the app.</source>
             <translation>Sincronizare doar pentru descărcare</translation>
         </message>
         <message>
+            <source>Choose device or memory card folder</source>
+            <translation>Choose device or memory card folder</translation>
+        </message>
+        <message>
             <source>Camera roll</source>
             <translation>Ruloare de cameră</translation>
         </message>
@@ -5493,10 +5657,6 @@ Close and reopen the app.</source>
         <message>
             <source>Sync changes in both directions. The local folder is readable by other apps. Use Offline files for an encrypted local copy.</source>
             <translation>Simcronizați modificările în ambele direcții. Pultura locală este citita de alte aplicații. Fă-le offline pentru o copie locală criptată.</translation>
-        </message>
-        <message>
-            <source>Choose device or memory card folder</source>
-            <translation>Choose device or memory card folder</translation>
         </message>
     </context>
     <context>
@@ -5720,30 +5880,37 @@ Close and reopen the app.</source>
         </message>
     </context>
     <context>
-        <name>SyncsPage</name>
-        <message>
-            <source>Camera backup</source>
-            <translation>- Rezervarea camerei</translation>
-        </message>
+        <name>SyncSettingsPage</name>
         <message>
             <source>Sync and backup</source>
             <translation>Sincronizare și rezervă</translation>
         </message>
         <message>
-            <source>Unlock remembered sign-in to manage sync.</source>
-            <translation>Desblochează log-in amintit pentru a gestiona sincronizarea.</translation>
+            <source>Automatic sync</source>
+            <translation>Sincronizare automată</translation>
         </message>
         <message>
-            <source>Choose where to back up photos and videos from your camera roll.</source>
-            <translation>Alege unde să faci o copie de rezervă a fotografiilor şi video-urilor din rola ta de cameră.</translation>
+            <source>Sync while minimised</source>
+            <translation>Simcronizați în timp ce este minim</translation>
         </message>
         <message>
-            <source>Open a folder in Drive and choose Folder actions to set up sync.</source>
-            <translation>Deschide un dosar în Discul și alege acțiunile de dosar pentru a configura sincronizarea.</translation>
+            <source>Automatic sync on Wi-Fi only</source>
+            <translation>Sincronizare automată numai pe Wi-Fi</translation>
         </message>
+        <message>
+            <source>Sync while locked or closed</source>
+            <translation>Simcronizare în timp ce este blocată sau închisă</translation>
+        </message>
+    </context>
+    <context>
+        <name>SyncsPage</name>
         <message>
             <source>Add camera backup</source>
             <translation>Adăugați camera de rezervă</translation>
+        </message>
+        <message>
+            <source>Set up sync</source>
+            <translation>- Înregistrează sincronizarea</translation>
         </message>
         <message>
             <source>Automatic sync settings</source>
@@ -5754,16 +5921,28 @@ Close and reopen the app.</source>
             <translation>Opriţi sincronizarea curentului</translation>
         </message>
         <message>
+            <source>Camera backup</source>
+            <translation>- Rezervarea camerei</translation>
+        </message>
+        <message>
+            <source>Sync and backup</source>
+            <translation>Sincronizare și rezervă</translation>
+        </message>
+        <message>
+            <source>Browse Drive from Files</source>
+            <translation>Răsfoiește unitatea din aplicația Fișiere</translation>
+        </message>
+        <message>
+            <source>Download-only sync</source>
+            <translation>Sincronizare doar pentru descărcare</translation>
+        </message>
+        <message>
             <source>%1 conflicts to review</source>
             <translation>%1 conflicte de reexaminat</translation>
         </message>
         <message>
             <source>Paused</source>
             <translation>Pauză</translation>
-        </message>
-        <message>
-            <source>Download-only sync</source>
-            <translation>Sincronizare doar pentru descărcare</translation>
         </message>
         <message>
             <source>Upload-only backup</source>
@@ -5829,14 +6008,6 @@ Close and reopen the app.</source>
             <source>Resolve conflict</source>
             <translation>Resolvarea conflictelor</translation>
         </message>
-        <message>
-            <source>Browse Drive from Files</source>
-            <translation>Răsfoiește unitatea din aplicația Fișiere</translation>
-        </message>
-        <message>
-            <source>Set up sync</source>
-            <translation>- Înregistrează sincronizarea</translation>
-        </message>
     </context>
     <context>
         <name>TransferDetailsPage</name>
@@ -5881,10 +6052,76 @@ Close and reopen the app.</source>
         </message>
     </context>
     <context>
+        <name>TransferSettingsPage</name>
+        <message>
+            <source>Transfers</source>
+            <translation>Cursuri</translation>
+        </message>
+        <message>
+            <source>Download location</source>
+            <translation>Localizare de descărcare</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Descărcări</translation>
+        </message>
+        <message>
+            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep DriveFish M open during transfers.</source>
+            <translation>Înregistrările individuale și înregistrările de descărcare suportă fișiere până la 8 GiB.</translation>
+        </message>
+        <message>
+            <source>Transfer speed limits</source>
+            <translation>limitele de viteză de transfer</translation>
+        </message>
+        <message>
+            <source>Manual transfers on Wi-Fi only</source>
+            <translation>transferuri manuale numai prin Wi-Fi</translation>
+        </message>
+        <message>
+            <source>Continue queue after a failed transfer</source>
+            <translation>Rămâi în coadă după un transfer eşuat</translation>
+        </message>
+        <message>
+            <source>Parallel queue transfers</source>
+            <translation>Cursuri de coadă paralele</translation>
+        </message>
+        <message>
+            <source>Keep download progress</source>
+            <translation>Ţineţi-vă de descărcare</translation>
+        </message>
+        <message>
+            <source>Keep upload progress</source>
+            <translation>Salvează progresul încărcării</translation>
+        </message>
+    </context>
+    <context>
+        <name>TransferSummary</name>
+        <message>
+            <source>Downloading</source>
+            <translation>Descărcare</translation>
+        </message>
+        <message>
+            <source>Uploading</source>
+            <translation>Descărcare</translation>
+        </message>
+    </context>
+    <context>
         <name>TransfersPage</name>
+        <message>
+            <source>Remove interrupted folder copy</source>
+            <translation>Elimină copierea întreruptă a dosarului</translation>
+        </message>
         <message>
             <source>Stop waiting for a connection</source>
             <translation>Nu mai astepta la o legatura</translation>
+        </message>
+        <message>
+            <source>Pause after active files</source>
+            <translation>Pauza după fișiere active</translation>
+        </message>
+        <message>
+            <source>Run queue</source>
+            <translation>Fă coadă</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
@@ -5893,10 +6130,6 @@ Close and reopen the app.</source>
         <message>
             <source>Clearing transfer history</source>
             <translation>Înregistrarea transferurilor de compensare</translation>
-        </message>
-        <message>
-            <source>Pause after active files</source>
-            <translation>Pauza după fișiere active</translation>
         </message>
         <message>
             <source>Transfers</source>
@@ -5909,70 +6142,6 @@ Close and reopen the app.</source>
         <message>
             <source>History</source>
             <translation>istorie</translation>
-        </message>
-        <message>
-            <source>Resume file</source>
-            <translation>Fişier de reînviere</translation>
-        </message>
-        <message>
-            <source>Pause file</source>
-            <translation>Fişier de pauză</translation>
-        </message>
-        <message>
-            <source>Cancel transfer</source>
-            <translation>Anularea transferului</translation>
-        </message>
-        <message>
-            <source>The download will continue when the connection returns.</source>
-            <translation>Descărcarea va continua când conexiunea se întoarce.</translation>
-        </message>
-        <message>
-            <source>Queue · %1</source>
-            <translation>Coada · %1</translation>
-        </message>
-        <message>
-            <source>Run queue</source>
-            <translation>Fă coadă</translation>
-        </message>
-        <message>
-            <source>No files in the queue.</source>
-            <translation>Nu sunt fişiere în coadă.</translation>
-        </message>
-        <message>
-            <source>Unlock offline storage to use the transfer queue.</source>
-            <translation>Desblochează stocarea offline pentru a utiliza coada de transfer.</translation>
-        </message>
-        <message>
-            <source>Current transfer</source>
-            <translation>transferul curent</translation>
-        </message>
-        <message>
-            <source>Queued</source>
-            <translation>În coadă</translation>
-        </message>
-        <message>
-            <source>Recent transfers</source>
-            <translation>Cerințe de transfer</translation>
-        </message>
-        <message>
-            <source>Finished transfers appear here.</source>
-            <translation>Încheierile transferei apar aici.</translation>
-        </message>
-        <message>
-            <source>Allow upload retry</source>
-            <translation>Permite reîncercarea încărcării</translation>
-        </message>
-        <message>
-            <source>Check cloud destination</source>
-            <translation>Verifică destinația din cloud</translation>
-        </message>
-        <message>
-            <source>Remove interrupted folder copy</source>
-            <translation>Elimină copierea întreruptă a dosarului</translation>
-        </message>
-        <message>
-            <source>Resume folder copy</source>
-            <translation>Reia copierea dosarului</translation>
         </message>
         <message>
             <source>Transfer type</source>
@@ -5995,8 +6164,64 @@ Close and reopen the app.</source>
             <translation>Filter by filename</translation>
         </message>
         <message>
+            <source>Current transfer</source>
+            <translation>transferul curent</translation>
+        </message>
+        <message>
+            <source>Resume file</source>
+            <translation>Fişier de reînviere</translation>
+        </message>
+        <message>
+            <source>Pause file</source>
+            <translation>Fişier de pauză</translation>
+        </message>
+        <message>
+            <source>Cancel transfer</source>
+            <translation>Anularea transferului</translation>
+        </message>
+        <message>
+            <source>The download will continue when the connection returns.</source>
+            <translation>Descărcarea va continua când conexiunea se întoarce.</translation>
+        </message>
+        <message>
+            <source>Resume folder copy</source>
+            <translation>Reia copierea dosarului</translation>
+        </message>
+        <message>
+            <source>Allow upload retry</source>
+            <translation>Permite reîncercarea încărcării</translation>
+        </message>
+        <message>
+            <source>Check cloud destination</source>
+            <translation>Verifică destinația din cloud</translation>
+        </message>
+        <message>
+            <source>Recent transfers</source>
+            <translation>Cerințe de transfer</translation>
+        </message>
+        <message>
+            <source>Queue · %1</source>
+            <translation>Coada · %1</translation>
+        </message>
+        <message>
+            <source>Queued</source>
+            <translation>În coadă</translation>
+        </message>
+        <message>
             <source>No matching transfers.</source>
             <translation>No matching transfers.</translation>
+        </message>
+        <message>
+            <source>Finished transfers appear here.</source>
+            <translation>Încheierile transferei apar aici.</translation>
+        </message>
+        <message>
+            <source>No files in the queue.</source>
+            <translation>Nu sunt fişiere în coadă.</translation>
+        </message>
+        <message>
+            <source>Unlock offline storage to use the transfer queue.</source>
+            <translation>Desblochează stocarea offline pentru a utiliza coada de transfer.</translation>
         </message>
     </context>
     <context>
@@ -6038,22 +6263,6 @@ Close and reopen the app.</source>
             <translation>Un dosar mai sus</translation>
         </message>
         <message>
-            <source>Files and folders</source>
-            <translation>Fișiere și dosare</translation>
-        </message>
-        <message>
-            <source>No eligible files here.</source>
-            <translation>Nu există fişiere eligibile aici.</translation>
-        </message>
-        <message>
-            <source>Clear %1 selected</source>
-            <translation>Curat %1 selectat</translation>
-        </message>
-        <message>
-            <source>Selected</source>
-            <translation>Alegerea</translation>
-        </message>
-        <message>
             <source>Deselect this folder</source>
             <translation>Deselect this folder</translation>
         </message>
@@ -6062,12 +6271,28 @@ Close and reopen the app.</source>
             <translation>Select this folder</translation>
         </message>
         <message>
+            <source>Files and folders</source>
+            <translation>Fișiere și dosare</translation>
+        </message>
+        <message>
+            <source>No eligible files here.</source>
+            <translation>Nu există fişiere eligibile aici.</translation>
+        </message>
+        <message>
             <source>Select a file up to 8 GiB.</source>
             <translation>Select a file up to 8 GiB.</translation>
         </message>
         <message>
             <source>Open a folder to browse it, or tap its selection icon.</source>
             <translation>Open a folder to browse it, or tap its selection icon.</translation>
+        </message>
+        <message>
+            <source>Clear %1 selected</source>
+            <translation>Curat %1 selectat</translation>
+        </message>
+        <message>
+            <source>Selected</source>
+            <translation>Alegerea</translation>
         </message>
         <message>
             <source>Deselect folder</source>
@@ -6118,304 +6343,10 @@ Close and reopen the app.</source>
         </message>
     </context>
     <context>
-        <name>DriveFilesPage</name>
-        <message>
-            <source>Browse Drive from Files</source>
-            <translation>Răsfoiește unitatea din aplicația Fișiere</translation>
-        </message>
-        <message>
-            <source>Copy folder path</source>
-            <translation>Copiază calea dosarului</translation>
-        </message>
-        <message>
-            <source>Download-only sync</source>
-            <translation>Sincronizare doar pentru descărcare</translation>
-        </message>
-        <message>
-            <source>Live MEGA Drive</source>
-            <translation>Acces direct la unitatea MEGA</translation>
-        </message>
-        <message>
-            <source>Local folder</source>
-            <translation>Dosar local</translation>
-        </message>
-        <message>
-            <source>Open local folder</source>
-            <translation>Deschide cartiera locală</translation>
-        </message>
-        <message>
-            <source>Sync now</source>
-            <translation>Sincronizaţi acum</translation>
-        </message>
-        <message>
-            <source>Choose cloud folder</source>
-            <translation>Alege un dosar în cloud</translation>
-        </message>
-    </context>
-    <context>
-        <name>SyncSettingsPage</name>
-        <message>
-            <source>Sync and backup</source>
-            <translation>Sincronizare și rezervă</translation>
-        </message>
-        <message>
-            <source>Automatic sync</source>
-            <translation>Sincronizare automată</translation>
-        </message>
-        <message>
-            <source>Watch local sync folders and check for cloud changes on each pair’s schedule. Offline copies refresh every 15 minutes.</source>
-            <translation>Uitați-vă la dosarele locale de sincronizare și verificați modificările în cloud pe fiecare program.</translation>
-        </message>
-        <message>
-            <source>Sync while minimized</source>
-            <translation>Simcronizați în timp ce este minim</translation>
-        </message>
-        <message>
-            <source>Runs while DriveFish M is open and the screen is unlocked. Pauses when the screen turns off.</source>
-            <translation>Funcţionează în timp ce DriveFish M este deschis şi ecranul e desblocat.</translation>
-        </message>
-        <message>
-            <source>Automatic sync on Wi-Fi only</source>
-            <translation>Sincronizare automată numai pe Wi-Fi</translation>
-        </message>
-        <message>
-            <source>Sync while locked or closed</source>
-            <translation>Simcronizare în timp ce este blocată sau închisă</translation>
-        </message>
-        <message>
-            <source>Allows the background service to use this account’s saved MEGA session and sync folders while the phone is awake. Sailfish must make the saved credential available without a prompt.</source>
-            <translation>Permițează serviciului de fundal să utilizeze această sesiune MEGA salvată din cont și să sincronizeze dosarele în timp ce telefonul este treaz.</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSettingsPage</name>
-        <message>
-            <source>Transfers</source>
-            <translation>Cursuri</translation>
-        </message>
-        <message>
-            <source>Download location</source>
-            <translation>Localizare de descărcare</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Descărcări</translation>
-        </message>
-        <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep DriveFish M open during transfers.</source>
-            <translation>Înregistrările individuale și înregistrările de descărcare suportă fișiere până la 8 GiB.</translation>
-        </message>
-        <message>
-            <source>Transfer speed limits</source>
-            <translation>limitele de viteză de transfer</translation>
-        </message>
-        <message>
-            <source>Manual transfers on Wi-Fi only</source>
-            <translation>transferuri manuale numai prin Wi-Fi</translation>
-        </message>
-        <message>
-            <source>Applies to uploads, downloads and the transfer queue.</source>
-            <translation>Se aplică încărcăturilor, descărcăturilor și cozii de transfer.</translation>
-        </message>
-        <message>
-            <source>Continue queue after a failed transfer</source>
-            <translation>Rămâi în coadă după un transfer eşuat</translation>
-        </message>
-        <message>
-            <source>Keep failed files in the queue for review.</source>
-            <translation>Păstrați fișiere eșuate în coadă pentru revizuire.</translation>
-        </message>
-        <message>
-            <source>Parallel queue transfers</source>
-            <translation>Cursuri de coadă paralele</translation>
-        </message>
-        <message>
-            <source>Start up to three consecutive uploads or downloads together.</source>
-            <translation>Începe până la trei încărcături sau descărcări consecutive împreună.</translation>
-        </message>
-        <message>
-            <source>Keep download progress</source>
-            <translation>Ţineţi-vă de descărcare</translation>
-        </message>
-        <message>
-            <source>Keep a private partial file in the destination so this download can continue after an interruption.</source>
-            <translation>Păstrați un fișier parțial privat în destinație astfel încât această descărcare să poată continua după o întrerupere.</translation>
-        </message>
-        <message>
-            <source>Keep upload progress</source>
-            <translation>Salvează progresul încărcării</translation>
-        </message>
-        <message>
-            <source>Resume uploads while MEGA still accepts the upload session.</source>
-            <translation>Reia încărcările cât timp MEGA acceptă încă sesiunea de încărcare.</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSummary</name>
-        <message>
-            <source>Downloading</source>
-            <translation>Descărcare</translation>
-        </message>
-        <message>
-            <source>Uploading</source>
-            <translation>Descărcare</translation>
-        </message>
-    </context>
-    <context>
-        <name>CloudBrowserPage</name>
-        <message>
-            <source>Cloud drive</source>
-            <translation>Discul în cloud</translation>
-        </message>
-    </context>
-    <context>
-        <name>DriveShortcuts</name>
-        <message>
-            <source>Favourites</source>
-            <translation>Favoriţi</translation>
-        </message>
-        <message>
-            <source>Recent files</source>
-            <translation>Fișiere recente</translation>
-        </message>
-        <message>
-            <source>Shared</source>
-            <translation>Comparţionarea</translation>
-        </message>
-        <message>
-            <source>Rubbish Bin</source>
-            <translation>Coș de gunoi</translation>
-        </message>
-        <message>
-            <source>Photos</source>
-            <translation>Fotonele</translation>
-        </message>
-        <message>
-            <source>Settings</source>
-            <translation>Setări</translation>
-        </message>
-    </context>
-    <context>
-        <name>SelectionControls</name>
-        <message>
-            <source>Exit selection</source>
-            <translation>Selekție de ieșire</translation>
-        </message>
-        <message>
-            <source>Actions</source>
-            <translation>Acțiuni</translation>
-        </message>
-        <message>
-            <source>All</source>
-            <translation>Toţi</translation>
-        </message>
-        <message>
-            <source>Clear</source>
-            <translation>Clear</translation>
-        </message>
-    </context>
-    <context>
         <name>WorkspaceHeading</name>
         <message>
             <source>Back</source>
             <translation>Înapoi</translation>
-        </message>
-    </context>
-    <context>
-        <name>DeviceLocations</name>
-        <message>
-            <source>Location</source>
-            <translation>Localizare</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Descărcări</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>Cărți de informații</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>Pozele</translation>
-        </message>
-        <message>
-            <source>Videos</source>
-            <translation>Videoclipuri</translation>
-        </message>
-        <message>
-            <source>Music</source>
-            <translation>Muzică</translation>
-        </message>
-        <message>
-            <source>Memory card</source>
-            <translation>Memory card</translation>
-        </message>
-        <message>
-            <source>Internal storage</source>
-            <translation>Internal storage</translation>
-        </message>
-        <message>
-            <source>Public</source>
-            <translation>Public</translation>
-        </message>
-    </context>
-    <context>
-        <name>PreviewZoom</name>
-        <message>
-            <source>Zoom out</source>
-            <translation>Zoom out</translation>
-        </message>
-        <message>
-            <source>%1%</source>
-            <translation>%1%</translation>
-        </message>
-        <message>
-            <source>Reset zoom</source>
-            <translation>Reset zoom</translation>
-        </message>
-        <message>
-            <source>Zoom in</source>
-            <translation>- Îmbunătăţeşte-te .</translation>
-        </message>
-    </context>
-    <context>
-        <name>StorageSettingsPage</name>
-        <message>
-            <source>Storage</source>
-            <translation>Depozite</translation>
-        </message>
-        <message>
-            <source>Default download folder</source>
-            <translation>Default download folder</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Descărcări</translation>
-        </message>
-        <message>
-            <source>Default sync folder</source>
-            <translation>Default sync folder</translation>
-        </message>
-        <message>
-            <source>Documents/DriveFish M</source>
-            <translation>Documents/DriveFish M</translation>
-        </message>
-        <message>
-            <source>DriveFish M creates a subfolder here for each new sync pair unless you choose a folder when setting it up.</source>
-            <translation>DriveFish M creates a subfolder here for each new sync pair unless you choose a folder when setting it up.</translation>
-        </message>
-        <message>
-            <source>Reset default folders</source>
-            <translation>Reset default folders</translation>
-        </message>
-        <message>
-            <source>Offline storage</source>
-            <translation>Depozitație offline</translation>
-        </message>
-        <message>
-            <source>Unlock offline storage</source>
-            <translation>Desblochează stocarea offline</translation>
         </message>
     </context>
 </TS>

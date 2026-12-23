@@ -16,7 +16,7 @@ For private releases, add a fine-grained GitHub token under Harpoon’s **Settin
 2. Verify the RPM checksum using the companion file. On a Mac, open Terminal in the download folder and run `shasum -a 256 -c 'downloaded-file.rpm.sha256'`, substituting the actual checksum filename.
 3. Open the verified RPM from Sailfish downloads to install it. With Developer Mode, you can also run `devel-su rpm -Uvh <path-to-rpm>` on the phone.
 
-Close DriveFish M before upgrading. When moving from the previous beta package, install the new RPM over the existing one so it can retain the settings and offline storage identity. Check saved sign-in, offline files and sync after upgrading. [Release checklist](RELEASE-CHECKLIST.md)
+Close DriveFish M before upgrading. When moving from the previous beta package, install the new RPM over the existing one so it can retain the settings and offline storage identity. Check saved sign-in, offline files, and sync after upgrading. [Release checklist](RELEASE-CHECKLIST.md)
 
 ## After installation
 

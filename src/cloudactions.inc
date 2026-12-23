@@ -465,10 +465,10 @@ bool LiveAccount::handleCloudReply(bool exited)
             if(activityOffset_!=0){fetchActivity(activityKind_,0);return true;}
             accountActivity_.clear();
         }
-        append(activityListing?tr("Account activity is unavailable."):publicListing?tr("The public link or folder could not be opened. Check the key, password and link expiry."):albumListing?tr("Albums are unavailable."):versionsListing ? tr("Version history is unavailable.") :
+        append(activityListing?tr("Account activity is unavailable."):publicListing?tr("The public link or folder could not be opened. Check the key, password, and link expiry."):albumListing?tr("Albums are unavailable."):versionsListing ? tr("Version history is unavailable.") :
                accessListing ? tr("Folder access is unavailable.") :
                nodeDetails ? tr("File details are unavailable.") :
-               tr("MEGA refused the operation. Check the item, permissions and destination."));
+               tr("MEGA refused the operation. Check the item, permissions, and destination."));
         return true;
     }
     if(planListing){

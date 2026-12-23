@@ -26,14 +26,6 @@ Page {
                     pickedFolder: function(path) { return liveAccount.setDefaultStorageFolder(true, path) }
                 })
             }
-            Label {
-                x: app.workspaceMargin
-                width: parent.width - 2*x
-                text: qsTr("DriveFish M creates a subfolder here for each new sync pair unless you choose a folder when setting it up.")
-                color: app.muted
-                font.pixelSize: app.fileMetaSize
-                wrapMode: Text.Wrap
-            }
             HubRow {
                 kind: "back"; title: qsTr("Reset default folders")
                 visible: uiPrefs.downloadFolder !== "" || uiPrefs.syncFolder !== ""

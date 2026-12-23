@@ -72,9 +72,8 @@ Dialog {
             Label {
                 x: Theme.horizontalPageMargin
                 width: parent.width - 2 * x
-                visible: !dialog.drive.current && dialog.drive.id !== undefined
-                text: dialog.drive.canMove ? qsTr("Move encrypted files locally.") :
-                                             qsTr("Not enough free space.")
+                visible: !dialog.drive.current && dialog.drive.id !== undefined && !dialog.drive.canMove
+                text: qsTr("Not enough free space.")
                 color: app.muted
                 wrapMode: Text.Wrap
             }

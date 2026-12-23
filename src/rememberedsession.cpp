@@ -332,8 +332,8 @@ void RememberedSession::run(Request* r,bool mutating,Done done,bool deleting,boo
                                           : QStringLiteral("DRIVEFISH_SECRETS_DELETE_PERMISSION_DENIED"));
             if (persist(phase_, false)) {
                 tell(ownerMismatch
-                    ? tr("Sailfish Secrets says this saved profile belongs to a different app identity. You can start a fresh sign-in.")
-                    : tr("Sailfish Secrets denied permission to remove this profile. You can start a fresh sign-in."));
+                    ? tr("This saved profile belongs to a different app identity.")
+                    : tr("Sailfish Secrets denied profile removal."));
             }
         } else if(timedOut_||(mutating&&!ok)){
             emit diagnostic(QStringLiteral("DRIVEFISH_SECRETS_MUTATION_FAILED %1 %2")
@@ -483,7 +483,7 @@ void RememberedSession::deleteCollection(const std::function<bool()>& removeCopi
         if (removeCopies && (!current || !foreground() || !removeCopies())) {
             // Keep the journal entry so the user can finish removing offline
             // copies after reconnecting storage or unlocking the phone.
-            tell(tr("The saved credential was removed. Run cleanup again to finish removing the offline copies."));
+            tell(tr("Sign-in removed. Run cleanup again to remove offline copies."));
             return;
         }
         accounts_.remove(id_);

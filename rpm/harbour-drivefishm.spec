@@ -4,7 +4,7 @@ Name: harbour-drivefishm
 %global __provides_exclude_from ^/usr/libexec/harbour-drivefishm/image-codecs/.*$
 # LibRaw ships beside the preview executable.
 %global __requires_exclude ^libraw_r[.]so[.][0-9]+([(]|$)
-Version: 0.39.11
+Version: 0.39.12
 Release: 1
 Summary: An unofficial Sailfish OS client for MEGA cloud storage
 Group: Qt/Qt
@@ -33,9 +33,9 @@ BuildRequires: qt5-qttools-linguist
 
 %description
 An unofficial Sailfish OS client for MEGA cloud storage. Browse photos and folders, search
-files, manage public links and run batch actions. Supports transfer
+files, manage public links, and run batch actions. Supports transfer
 queues, saved accounts, protected sign-in, encrypted offline copies,
-two-way folder sync, camera backup, File Requests and scheduled sync.
+two-way folder sync, camera backup, File Requests, and scheduled sync.
 
 %prep
 %setup -q -n %{name}-%{version}
@@ -124,6 +124,9 @@ install -m 0644 COPYRIGHT %{buildroot}%{_datadir}/%{app_identity}/COPYRIGHT
 %{_datadir}/icons/hicolor/*/apps/%{app_identity}.png
 
 %changelog
+* Wed Dec 23 2026 DriveFish M maintainers - 0.39.12-1
+- Put saved files first in Offline, simplify interface copy, and complete the translation catalogues.
+
 * Wed Dec 23 2026 DriveFish M maintainers - 0.39.11-1
 - Handle Secrets deletion permission denials and keep the sign-in pulley clear of the cutout.
 

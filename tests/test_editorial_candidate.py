@@ -106,6 +106,18 @@ assert.deepEqual(batchIds, []);
 '''
         subprocess.run(['node','-e',js],check=True,timeout=10)
     @unittest.skipUnless(shutil.which('node'),'JavaScript runtime required')
+    def test_offline_home_displays_files_below_compact_actions(self):
+        page = (ROOT / 'qml/pages/OfflinePage.qml').read_text()
+        header = page.split('header: Column', 1)[1].split('delegate: CloudFileRow', 1)[0]
+        self.assertIn('page.showCopies ? page.snapshotRows : page.displayedFiles', page)
+        for action, target in [('Transfers', 'TransfersPage'), ('Sync and backup', 'SyncsPage'),
+                               ('Offline storage', 'OfflineLimitDialog')]:
+            self.assertIn('text: qsTr("' + action + '")', header)
+            self.assertIn('Qt.resolvedUrl("' + target + '.qml")', header)
+        self.assertIn('page.searchOpen || page.filtering', header)
+        self.assertIn('fileTypePicker.currentIndex = 0', page)
+        self.assertNotIn('In Drive, use an item', page)
+
     def test_offline_shortcut_uses_current_page_stack(self):
         shell=(ROOT/'qml/harbour-drivefishm.qml').read_text()
         navigation=shell[shell.index('    function offlineRoot()'):shell.index('    Component.onCompleted:')]

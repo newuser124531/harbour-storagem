@@ -186,7 +186,7 @@ void LiveAccount::receive(QProcess* p,bool exited){
         }
         else if(output_=="DOWNLOAD-REFUSED\n"){
             if(waiting)append(tr("The download will continue when the connection returns."));
-            else {recordTransfer(true,false,tr("Refused"));append(tr("Download refused: file changed, limit reached or insufficient storage."));}
+            else {recordTransfer(true,false,tr("Refused"));append(tr("Download refused: file changed, limit reached, or insufficient storage."));}
         }
         else if(cache_){
             const QString source=cache_->path()+QLatin1Char('/')+QString::fromLatin1(mf::download::payload);
@@ -311,7 +311,7 @@ void LiveAccount::receive(QProcess* p,bool exited){
             managementAction_.clear();wipe(output_);
             if(!viewMode_.isEmpty())requestView(viewMode_,viewTerm_,0);else list(folder,0);return;
         }
-        managementAction_.clear();append(tr("Cloud change refused: name collision, changed item or unavailable destination."));
+        managementAction_.clear();append(tr("Cloud change refused: name collision, changed item, or unavailable destination."));
     }
     else if(kind==LogoutReply){
         const bool revokeSaved = usingSavedSession_;

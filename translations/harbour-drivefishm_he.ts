@@ -7,6 +7,14 @@
             <source>Diagnostic report copied</source>
             <translation>דוח האבחון הועתק</translation>
         </message>
+        <message>
+            <source>An unofficial Sailfish OS client for MEGA cloud storage.</source>
+            <translation>לקוח לא רשמי ל־Sailfish OS עבור אחסון הענן של MEGA.</translation>
+        </message>
+        <message>
+            <source>MEGA Terms of Service</source>
+            <translation>תנאי השירות של MEGA</translation>
+        </message>
     </context>
     <context>
         <name>AccountAccessPage</name>
@@ -406,20 +414,28 @@
             <translation>מראה</translation>
         </message>
         <message>
-            <source>Background</source>
-            <translation>רקע</translation>
+            <source>Preview</source>
+            <translation>תצוגה ראשונה</translation>
         </message>
         <message>
-            <source>Plain</source>
-            <translation>פשט</translation>
+            <source>Documents</source>
+            <translation>מסמכים</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>תיק</translation>
+        </message>
+        <message>
+            <source>Background</source>
+            <translation>רקע</translation>
         </message>
         <message>
             <source>Sailfish Ambience</source>
             <translation>סביבה של דגים צהריים</translation>
         </message>
         <message>
-            <source>Files</source>
-            <translation>קבצים</translation>
+            <source>Plain</source>
+            <translation>פשט</translation>
         </message>
         <message>
             <source>List density</source>
@@ -436,22 +452,6 @@
         <message>
             <source>Comfortable</source>
             <translation>נוח</translation>
-        </message>
-        <message>
-            <source>Grid view in Drive</source>
-            <translation>תצוגה של רשת ב-Drive</translation>
-        </message>
-        <message>
-            <source>Preview</source>
-            <translation>תצוגה ראשונה</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>מסמכים</translation>
-        </message>
-        <message>
-            <source>Folder</source>
-            <translation>תיק</translation>
         </message>
         <message>
             <source>Text size</source>
@@ -484,6 +484,14 @@
         <message>
             <source>Reset size and spacing</source>
             <translation>איפוס גודל ומרווחים</translation>
+        </message>
+        <message>
+            <source>Files</source>
+            <translation>קבצים</translation>
+        </message>
+        <message>
+            <source>Grid view in Drive</source>
+            <translation>תצוגה של רשת ב-Drive</translation>
         </message>
     </context>
     <context>
@@ -589,7 +597,22 @@
         </message>
     </context>
     <context>
+        <name>CloudBrowserPage</name>
+        <message>
+            <source>Cloud drive</source>
+            <translation>כונן ענן</translation>
+        </message>
+    </context>
+    <context>
         <name>CloudFileRow</name>
+        <message>
+            <source>Selected</source>
+            <translation>נבחר</translation>
+        </message>
+        <message>
+            <source>Select items</source>
+            <translation>בחר פריטים</translation>
+        </message>
         <message>
             <source>Folder access</source>
             <translation>גישה לקדמות</translation>
@@ -627,14 +650,6 @@
             <translation>%1 · מקוונת</translation>
         </message>
         <message>
-            <source>Selected</source>
-            <translation>נבחר</translation>
-        </message>
-        <message>
-            <source>Select items</source>
-            <translation>בחר פריטים</translation>
-        </message>
-        <message>
             <source>Actions for %1</source>
             <translation>פעולות עבור %1</translation>
         </message>
@@ -642,8 +657,12 @@
     <context>
         <name>CloudGridTile</name>
         <message>
-            <source>Available offline</source>
-            <translation>זמין מחוץ לתוכנה</translation>
+            <source>Selected</source>
+            <translation>נבחר</translation>
+        </message>
+        <message>
+            <source>Select items</source>
+            <translation>בחר פריטים</translation>
         </message>
         <message>
             <source>Details</source>
@@ -662,20 +681,44 @@
             <translation>פעולות נוספות</translation>
         </message>
         <message>
-            <source>Selected</source>
-            <translation>נבחר</translation>
-        </message>
-        <message>
-            <source>Select items</source>
-            <translation>בחר פריטים</translation>
-        </message>
-        <message>
             <source>Actions for %1</source>
             <translation>פעולות עבור %1</translation>
+        </message>
+        <message>
+            <source>Available offline</source>
+            <translation>זמין מחוץ לתוכנה</translation>
         </message>
     </context>
     <context>
         <name>CloudWorkspace</name>
+        <message>
+            <source>Select up to %1 items</source>
+            <translation>בחר עד %1 פריטים</translation>
+        </message>
+        <message>
+            <source>Select all</source>
+            <translation>בחר כל</translation>
+        </message>
+        <message>
+            <source>Favourites</source>
+            <translation>הפופולריים</translation>
+        </message>
+        <message>
+            <source>Recent files</source>
+            <translation>קבצים קרובים</translation>
+        </message>
+        <message>
+            <source>Shared</source>
+            <translation>משותפים</translation>
+        </message>
+        <message>
+            <source>Rubbish Bin</source>
+            <translation>סל המיחזור</translation>
+        </message>
+        <message>
+            <source>Photos</source>
+            <translation>תמונות</translation>
+        </message>
         <message>
             <source>Search</source>
             <translation>חיפוש</translation>
@@ -701,10 +744,6 @@
             <translation>%1 נבחר</translation>
         </message>
         <message>
-            <source>Select up to %1 items</source>
-            <translation>בחר עד %1 פריטים</translation>
-        </message>
-        <message>
             <source>Use this folder</source>
             <translation>השתמשו בתיק הזה</translation>
         </message>
@@ -717,8 +756,12 @@
             <translation>העלאה</translation>
         </message>
         <message>
-            <source>Select all</source>
-            <translation>בחר כל</translation>
+            <source>Offline</source>
+            <translation>לא מקוונים</translation>
+        </message>
+        <message>
+            <source>Select items</source>
+            <translation>בחר פריטים</translation>
         </message>
         <message>
             <source>Search cloud drive</source>
@@ -737,8 +780,8 @@
             <translation>תיקיות</translation>
         </message>
         <message>
-            <source>Photos</source>
-            <translation>תמונות</translation>
+            <source>Filters</source>
+            <translation>Filters</translation>
         </message>
         <message>
             <source>Videos</source>
@@ -755,6 +798,10 @@
         <message>
             <source>Links</source>
             <translation>קישורים</translation>
+        </message>
+        <message>
+            <source>File Requests</source>
+            <translation>בקשות קבצים</translation>
         </message>
         <message>
             <source>Open a different destination folder.</source>
@@ -816,38 +863,6 @@
             <source>Load more</source>
             <translation>תטעיו עוד</translation>
         </message>
-        <message>
-            <source>Favourites</source>
-            <translation>הפופולריים</translation>
-        </message>
-        <message>
-            <source>Recent files</source>
-            <translation>קבצים קרובים</translation>
-        </message>
-        <message>
-            <source>Shared</source>
-            <translation>משותפים</translation>
-        </message>
-        <message>
-            <source>Rubbish Bin</source>
-            <translation>סל המיחזור</translation>
-        </message>
-        <message>
-            <source>Select items</source>
-            <translation>בחר פריטים</translation>
-        </message>
-        <message>
-            <source>File Requests</source>
-            <translation>בקשות קבצים</translation>
-        </message>
-        <message>
-            <source>Offline</source>
-            <translation>לא מקוונים</translation>
-        </message>
-        <message>
-            <source>Filters</source>
-            <translation>Filters</translation>
-        </message>
     </context>
     <context>
         <name>ContactSecurityPage</name>
@@ -875,10 +890,6 @@
     <context>
         <name>CoverPage</name>
         <message>
-            <source>Cloud drive</source>
-            <translation>כונן ענן</translation>
-        </message>
-        <message>
             <source>Sync and backup</source>
             <translation>סינכרון וגיבוי</translation>
         </message>
@@ -889,6 +900,10 @@
         <message>
             <source>Uploading</source>
             <translation>העברת</translation>
+        </message>
+        <message>
+            <source>Cloud drive</source>
+            <translation>כונן ענן</translation>
         </message>
     </context>
     <context>
@@ -984,6 +999,10 @@
     <context>
         <name>DeviceFolderPage</name>
         <message>
+            <source>Choose folder</source>
+            <translation>Choose folder</translation>
+        </message>
+        <message>
             <source>Use this folder</source>
             <translation>השתמשו בתיק הזה</translation>
         </message>
@@ -991,48 +1010,110 @@
             <source>Up one folder</source>
             <translation>עד תיק אחד</translation>
         </message>
+    </context>
+    <context>
+        <name>DeviceLocations</name>
         <message>
-            <source>Choose folder</source>
-            <translation>Choose folder</translation>
+            <source>Location</source>
+            <translation>מיקום</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>הורדות</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>מסמכים</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>תמונות</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>וידאו</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>מוזיקה</translation>
+        </message>
+        <message>
+            <source>Memory card</source>
+            <translation>Memory card</translation>
+        </message>
+        <message>
+            <source>Internal storage</source>
+            <translation>Internal storage</translation>
+        </message>
+        <message>
+            <source>Public</source>
+            <translation>Public</translation>
+        </message>
+    </context>
+    <context>
+        <name>DriveFilesPage</name>
+        <message>
+            <source>Browse Drive from Files</source>
+            <translation>עיון בכונן דרך ״קבצים״</translation>
+        </message>
+        <message>
+            <source>Live MEGA Drive</source>
+            <translation>גישה ישירה לכונן MEGA</translation>
+        </message>
+        <message>
+            <source>Copy folder path</source>
+            <translation>העתקת נתיב התיקייה</translation>
+        </message>
+        <message>
+            <source>Local folder</source>
+            <translation>תיקייה מקומית</translation>
+        </message>
+        <message>
+            <source>Open local folder</source>
+            <translation>פתח תיק מקומי</translation>
+        </message>
+        <message>
+            <source>Sync now</source>
+            <translation>סינכרון עכשיו</translation>
+        </message>
+        <message>
+            <source>Download-only sync</source>
+            <translation>סינכרון רק עבור הורדה</translation>
+        </message>
+        <message>
+            <source>Choose cloud folder</source>
+            <translation>בחירת תיקייה בענן</translation>
         </message>
     </context>
     <context>
         <name>DrivePullDownMenu</name>
         <message>
-            <source>Search shared files</source>
-            <translation>חיפוש קבצים משותפים</translation>
+            <source>Select items</source>
+            <translation>בחר פריטים</translation>
         </message>
         <message>
             <source>New folder</source>
             <translation>תיק חדש</translation>
         </message>
         <message>
-            <source>Clear selection</source>
-            <translation>בחירה ברורה</translation>
-        </message>
-        <message>
-            <source>Select items</source>
-            <translation>בחר פריטים</translation>
-        </message>
-        <message>
-            <source>Empty Rubbish Bin</source>
-            <translation>חבית זבל ריקה</translation>
+            <source>Sort and view</source>
+            <translation>סורט וראי</translation>
         </message>
         <message>
             <source>Folder actions</source>
             <translation>פעולות תיק</translation>
         </message>
         <message>
-            <source>Refresh</source>
-            <translation>מרענן</translation>
-        </message>
-        <message>
-            <source>Sort and view</source>
-            <translation>סורט וראי</translation>
+            <source>Search shared files</source>
+            <translation>חיפוש קבצים משותפים</translation>
         </message>
         <message>
             <source>Upload to shared folder</source>
             <translation>תעלה למגוון משותף</translation>
+        </message>
+        <message>
+            <source>Empty Rubbish Bin</source>
+            <translation>חבית זבל ריקה</translation>
         </message>
         <message>
             <source>Albums</source>
@@ -1043,12 +1124,47 @@
             <translation>קשרים והודעות</translation>
         </message>
         <message>
+            <source>Refresh</source>
+            <translation>מרענן</translation>
+        </message>
+        <message>
+            <source>Clear selection</source>
+            <translation>בחירה ברורה</translation>
+        </message>
+        <message>
             <source>Actions</source>
             <translation>פעולות</translation>
         </message>
         <message>
             <source>Exit selection</source>
             <translation>בחירת היציאה</translation>
+        </message>
+    </context>
+    <context>
+        <name>DriveShortcuts</name>
+        <message>
+            <source>Favourites</source>
+            <translation>הפופולריים</translation>
+        </message>
+        <message>
+            <source>Recent files</source>
+            <translation>קבצים קרובים</translation>
+        </message>
+        <message>
+            <source>Shared</source>
+            <translation>משותפים</translation>
+        </message>
+        <message>
+            <source>Rubbish Bin</source>
+            <translation>סל המיחזור</translation>
+        </message>
+        <message>
+            <source>Photos</source>
+            <translation>תמונות</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>הגדרות</translation>
         </message>
     </context>
     <context>
@@ -1088,10 +1204,6 @@
         <message>
             <source>Accept files only</source>
             <translation>קבל רק קבצים</translation>
-        </message>
-        <message>
-            <source>Contributors can upload files individually.</source>
-            <translation>משתתפים יכולים להעלות קבצים בנפרד.</translation>
         </message>
     </context>
     <context>
@@ -1436,6 +1548,18 @@
             <translation>פעולות תיק</translation>
         </message>
         <message>
+            <source>New folder</source>
+            <translation>תיק חדש</translation>
+        </message>
+        <message>
+            <source>Sort and view</source>
+            <translation>סורט וראי</translation>
+        </message>
+        <message>
+            <source>Refresh folder</source>
+            <translation>תיקון חידוש</translation>
+        </message>
+        <message>
             <source>Make folder available offline</source>
             <translation>תעשה את התיקיות זמינות מקוונת</translation>
         </message>
@@ -1458,18 +1582,6 @@
         <message>
             <source>Import MEGA link</source>
             <translation>קישור מייג"א</translation>
-        </message>
-        <message>
-            <source>Refresh folder</source>
-            <translation>תיקון חידוש</translation>
-        </message>
-        <message>
-            <source>New folder</source>
-            <translation>תיק חדש</translation>
-        </message>
-        <message>
-            <source>Sort and view</source>
-            <translation>סורט וראי</translation>
         </message>
     </context>
     <context>
@@ -1853,8 +1965,20 @@
             <translation>מועד הפסקת העבודה עבר.</translation>
         </message>
         <message>
+            <source>Moved.</source>
+            <translation>נעים.</translation>
+        </message>
+        <message>
+            <source>Could not move the offline vault.</source>
+            <translation>לא ניתן להעביר את הכספת הלא מקוונת.</translation>
+        </message>
+        <message>
             <source>Could not apply transfer speed settings.</source>
             <translation>לא יכולנו ליישם הגדרות מהירות העברה.</translation>
+        </message>
+        <message>
+            <source>Open DriveFish M</source>
+            <translation>פתח "מגפיש"</translation>
         </message>
         <message>
             <source>Cannot disable core dumps (errno %1). No login attempted.</source>
@@ -1913,10 +2037,6 @@
             <translation>לא הצלחתי לשמור את קו ההעברות המוגנת.</translation>
         </message>
         <message>
-            <source>Could not prepare this download. Check the file, destination and available space.</source>
-            <translation>לא הצלחתי להכין את הורדה זו.</translation>
-        </message>
-        <message>
             <source>A file with that name already exists in the destination folder.</source>
             <translation>קבוצה עם השם הזה כבר קיימת בתיקיית היעד.</translation>
         </message>
@@ -1967,10 +2087,6 @@
         <message>
             <source>Preparing large upload…</source>
             <translation>אני מכין את ההפרש הגדול...</translation>
-        </message>
-        <message>
-            <source>Could not stage the selected file. Check its name, size, permissions and available RAM.</source>
-            <translation>לא יכולתי להציג את הקובץ הנבחר. בדוק את שמו, גודל, הרשויות והראם הזמין.</translation>
         </message>
         <message>
             <source>Could not clear private upload staging.</source>
@@ -2041,16 +2157,16 @@
             <translation>אימת קבצים הורדנו...</translation>
         </message>
         <message>
+            <source>Pausing…</source>
+            <translation>הפסקת...</translation>
+        </message>
+        <message>
             <source>Paused</source>
             <translation>הפסקת</translation>
         </message>
         <message>
             <source>Resuming…</source>
             <translation>אני חוזר...</translation>
-        </message>
-        <message>
-            <source>Pausing…</source>
-            <translation>הפסקת...</translation>
         </message>
         <message>
             <source>Copying %1 / %2 MiB</source>
@@ -2185,12 +2301,12 @@
             <translation>סירוב</translation>
         </message>
         <message>
-            <source>Download refused: file changed, limit reached or insufficient storage.</source>
-            <translation>הורדה נדחתה: קבוצה שונה, גבול הגיע או לא מספיק אחסון.</translation>
-        </message>
-        <message>
             <source>The file was saved. The private download progress folder could not be removed.</source>
             <translation>הקובץ נשמר. תיק התקדמות הורדה פרטי לא יכול להסיר.</translation>
+        </message>
+        <message>
+            <source>Could not clear private download staging.</source>
+            <translation>לא יכולתי לנקות את ההצבעה הפרטית.</translation>
         </message>
         <message>
             <source>Saved in Downloads.</source>
@@ -2276,10 +2392,6 @@
             <translation>העתק.</translation>
         </message>
         <message>
-            <source>Moved.</source>
-            <translation>נעים.</translation>
-        </message>
-        <message>
             <source>Favourites updated.</source>
             <translation>המועדפים עדכונים.</translation>
         </message>
@@ -2290,10 +2402,6 @@
         <message>
             <source>Moved to Rubbish Bin.</source>
             <translation>עברו לבריכת האשפה.</translation>
-        </message>
-        <message>
-            <source>Cloud change refused: name collision, changed item or unavailable destination.</source>
-            <translation>שינוי ענן נדחה: קישור שם, פריט שונה או יעד לא זמין.</translation>
         </message>
         <message>
             <source>Signed out of MEGA.</source>
@@ -2462,6 +2570,14 @@
             <translation>לא יכול להגן על הזיכרון לפני פתיחת הכניסה החוסרת.</translation>
         </message>
         <message>
+            <source>Moving encrypted offline storage…</source>
+            <translation>האחסון המוצפן הלא מקוון מועבר…</translation>
+        </message>
+        <message>
+            <source>Reconnect the memory card or restore the offline storage folder.</source>
+            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
+        </message>
+        <message>
             <source>Encrypted copies are stored on this device.</source>
             <translation>עותקים מוצפנים מאוחסרים במכשיר הזה.</translation>
         </message>
@@ -2622,10 +2738,6 @@
             <translation>הקובץ המקומי חסר או לא הצופה המוסממת יכול לפתוח אותו.</translation>
         </message>
         <message>
-            <source>Check the account details, MEGA email link or recovery key and try again.</source>
-            <translation>בדוק את פרטי החשבון, קישור דוא"ל MEGA או מפתח התאוששות ותנסה שוב.</translation>
-        </message>
-        <message>
             <source>Contacting MEGA…</source>
             <translation>ליצור קשר עם MEGA...</translation>
         </message>
@@ -2654,12 +2766,16 @@
             <translation>%1 השתמשו · %2 זמינים</translation>
         </message>
         <message>
-            <source>Offline storage limit updated.</source>
-            <translation>שיכון של גבול אחסון מקוון.</translation>
+            <source>Phone</source>
+            <translation>טלפון</translation>
         </message>
         <message>
             <source>Could not change the limit. Make sure it is above the space currently used.</source>
             <translation>לא יכולנו לשנות את הגבול, רק לוודא שהוא מעל המרחב הנשתמש בו כרגע.</translation>
+        </message>
+        <message>
+            <source>Offline storage limit updated.</source>
+            <translation>שיכון של גבול אחסון מקוון.</translation>
         </message>
         <message>
             <source>Offline copy removed.</source>
@@ -2826,10 +2942,6 @@
             <translation>קבוצה השתנתה או לא ניתן להוריד.</translation>
         </message>
         <message>
-            <source>Could not clear private download staging.</source>
-            <translation>לא יכולתי לנקות את ההצבעה הפרטית.</translation>
-        </message>
-        <message>
             <source>Could not encrypt the offline file.</source>
             <translation>לא הצלחתי לחבר את הקובץ מחוץ לקו.</translation>
         </message>
@@ -2864,6 +2976,22 @@
         <message>
             <source>Finish or discard the pending upload before adding more files.</source>
             <translation>לסיים או זרק את ההעלה המתמתין לפני שתוסיף עוד קבצים.</translation>
+        </message>
+        <message>
+            <source>Choose readable files or folders with distinct names.</source>
+            <translation>Choose readable files or folders with distinct names.</translation>
+        </message>
+        <message>
+            <source>Resume or remove the interrupted folder copy in Transfers.</source>
+            <translation>אפשר להמשיך או להסיר את העתקת התיקייה שנקטעה במסך ההעברות.</translation>
+        </message>
+        <message>
+            <source>Upload selection complete.</source>
+            <translation>Upload selection complete.</translation>
+        </message>
+        <message>
+            <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
+            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
         </message>
         <message>
             <source>Sailfish Share opened DriveFish M without delivering a file. Try sharing from Documents or Downloads.</source>
@@ -2958,12 +3086,16 @@
             <translation>לא יכולתי לנקות את ההשקפה הפרטית של השוואה.</translation>
         </message>
         <message>
-            <source>Use Export and open to view this file in another app.</source>
-            <translation>השתמש ב- Export ופתח כדי להציג את הקובץ הזה באפליקציה אחרת.</translation>
+            <source>Not enough private preview space.</source>
+            <translation>אין די מקום פרטי לתצוגה מקדימה.</translation>
         </message>
         <message>
             <source>Could not authenticate the offline copy.</source>
             <translation>לא הצלחתי לאהנות את העותק מקוון.</translation>
+        </message>
+        <message>
+            <source>Use Export and open to view this file in another app.</source>
+            <translation>השתמש ב- Export ופתח כדי להציג את הקובץ הזה באפליקציה אחרת.</translation>
         </message>
         <message>
             <source>Could not clear private preview staging.</source>
@@ -2992,6 +3124,10 @@
         <message>
             <source>Preview unavailable. Use Open in Sailfish from the file's actions.</source>
             <translation>תצוגה מקדימה לא זמינה. השתמשו בפתיחה בסילפיש מהפעולות של הקובץ.</translation>
+        </message>
+        <message>
+            <source>Cloud Drive</source>
+            <translation>כונן בענן</translation>
         </message>
         <message>
             <source>That folder already has a sync pair.</source>
@@ -3046,6 +3182,14 @@
             <translation>חיבור ל- Wi-Fi כדי להתחיל להעתיק את תיקון זה.</translation>
         </message>
         <message>
+            <source>Queued upload could not be confirmed. Inspect its cloud destination before retrying.</source>
+            <translation>לא ניתן לאשר את ההצבת במציבים.</translation>
+        </message>
+        <message>
+            <source>The local sync folder or checkpoint is unavailable.</source>
+            <translation>תיק הסינכרון המקומי או נקודת בדיקת לא זמינים.</translation>
+        </message>
+        <message>
             <source>Creating the destination folder…</source>
             <translation>יצירת תיק יעד...</translation>
         </message>
@@ -3084,10 +3228,6 @@
         <message>
             <source>Connect the charger to start this camera backup.</source>
             <translation>תתחבר את המשאב כדי להתחיל את גיבוי מצלמה.</translation>
-        </message>
-        <message>
-            <source>The local sync folder or checkpoint is unavailable.</source>
-            <translation>תיק הסינכרון המקומי או נקודת בדיקת לא זמינים.</translation>
         </message>
         <message>
             <source>Checking the camera roll…</source>
@@ -3160,6 +3300,10 @@
         <message>
             <source>Could not clear private sync upload staging.</source>
             <translation>לא יכולתי לנקות את ההצבעה של העברת סינכרון הפרטי.</translation>
+        </message>
+        <message>
+            <source>Unexpected queued upload reply.</source>
+            <translation>תשובה לא צפויה של תור העברת קווים.</translation>
         </message>
         <message>
             <source>Unexpected sync reply.</source>
@@ -3318,10 +3462,6 @@
             <translation>פעילות חשבון אינה זמינה.</translation>
         </message>
         <message>
-            <source>The public link or folder could not be opened. Check the key, password and link expiry.</source>
-            <translation>הקשר הציבורי או תיק לא יכול להיפתח. בדוק את המפתח, הסיסמה והסגירת הקישור.</translation>
-        </message>
-        <message>
             <source>Albums are unavailable.</source>
             <translation>אלבומים אינם זמינים.</translation>
         </message>
@@ -3336,10 +3476,6 @@
         <message>
             <source>File details are unavailable.</source>
             <translation>פרטי הקובץ אינם זמינים.</translation>
-        </message>
-        <message>
-            <source>MEGA refused the operation. Check the item, permissions and destination.</source>
-            <translation>מגה סירבה את המבצע, בדוק את האפליקציה, הרשויות והיעד.</translation>
         </message>
         <message>
             <source>Invalid MEGA plans reply.</source>
@@ -3449,6 +3585,10 @@
             <translation>השתמשו בתיאור של עד 3,000 בייטים UTF-8.</translation>
         </message>
         <message>
+            <source>The default download folder is unavailable.</source>
+            <translation>The default download folder is unavailable.</translation>
+        </message>
+        <message>
             <source>The protected queue holds up to %1 items. Reduce the selection or run the queue.</source>
             <translation>הקו המוגנת מחזיק עד %1 פריטים.</translation>
         </message>
@@ -3520,6 +3660,10 @@
             <translation>מקור המורה אינו זמין. להסיר את הפריט הזה ולהוסיף את הקובץ שוב.</translation>
         </message>
         <message>
+            <source>The queued file changed or could not be prepared. Remove it and add the current copy.</source>
+            <translation>הקובץ המלא בתור השתנה או לא יכול להיות מוכן.</translation>
+        </message>
+        <message>
             <source>Could not prepare resumable upload. Check the original file and space in Downloads.</source>
             <translation>לא הצלחתי להכין את ההפעלה שניתן לשאוף. בדוק את הקובץ המקורי ואת החלל ב-Downloads.</translation>
         </message>
@@ -3532,12 +3676,16 @@
             <translation>לא ניתן להעלות במצבים. בדוק את הקובץ המקור ואת הזיכרון הזמין.</translation>
         </message>
         <message>
-            <source>The queued file changed or could not be prepared. Remove it and add the current copy.</source>
-            <translation>הקובץ המלא בתור השתנה או לא יכול להיות מוכן.</translation>
-        </message>
-        <message>
             <source>The queued download is unavailable.</source>
             <translation>ההורדה במצבים לא זמינה.</translation>
+        </message>
+        <message>
+            <source>The queued download folder is unavailable.</source>
+            <translation>The queued download folder is unavailable.</translation>
+        </message>
+        <message>
+            <source>Could not prepare the queued download in its destination folder.</source>
+            <translation>Could not prepare the queued download in its destination folder.</translation>
         </message>
         <message>
             <source>Could not prepare the queued download.</source>
@@ -3582,6 +3730,10 @@
             <translation>תוצאות העברה לא נכונות.</translation>
         </message>
         <message>
+            <source>Saved in the destination folder</source>
+            <translation>Saved in the destination folder</translation>
+        </message>
+        <message>
             <source>The transfer stopped or could not be saved.</source>
             <translation>העברה עצרה או לא ניתן להציל.</translation>
         </message>
@@ -3594,20 +3746,16 @@
             <translation>חלק מההעברה לא הצליחו להציל.</translation>
         </message>
         <message>
-            <source>Unexpected queued upload reply.</source>
-            <translation>תשובה לא צפויה של תור העברת קווים.</translation>
-        </message>
-        <message>
-            <source>Queued upload could not be confirmed. Inspect its cloud destination before retrying.</source>
-            <translation>לא ניתן לאשר את ההצבת במציבים.</translation>
+            <source>Protected transfer queue unavailable.</source>
+            <translation>קו העברה מוגנת לא זמין.</translation>
         </message>
         <message>
             <source>Upload refused. Check the cloud destination for a name collision.</source>
             <translation>לא הוצאתי את ההודעה, בדוק את יעד ענן אם יש קישור בשם.</translation>
         </message>
         <message>
-            <source>Protected transfer queue unavailable.</source>
-            <translation>קו העברה מוגנת לא זמין.</translation>
+            <source>Could not save the file in the destination folder.</source>
+            <translation>Could not save the file in the destination folder.</translation>
         </message>
         <message>
             <source>Could not clear private transfer staging.</source>
@@ -3722,10 +3870,6 @@
             <translation>תוצאות בקשת קבצים לא ניתן לאשר. בדוק בקשות קבצים על MEGA לפני ניסיון נוסף.</translation>
         </message>
         <message>
-            <source>MEGA declined the request. Check whether the folder already has a request, share or public link.</source>
-            <translation>MEGA סירבה את ההצעה. בדוק אם בתיק כבר יש בקשה, שיתוף או קישור ציבורי.</translation>
-        </message>
-        <message>
             <source>This File Request is unavailable. Check its current status on MEGA.</source>
             <translation>בקשה קבצים זו אינה זמינה. בדוק את המצב הנוכחי שלה ב- MEGA.</translation>
         </message>
@@ -3782,72 +3926,72 @@
             <translation>מגאפיש נעול.</translation>
         </message>
         <message>
-            <source>Cloud Drive</source>
-            <translation>כונן בענן</translation>
+            <source>Profile cleanup interrupted.</source>
+            <translation>ניקוי הפרופיל הופסק.</translation>
         </message>
         <message>
-            <source>Resume or remove the interrupted folder copy in Transfers.</source>
-            <translation>אפשר להמשיך או להסיר את העתקת התיקייה שנקטעה במסך ההעברות.</translation>
+            <source>Could not prepare this download. Check the file, destination, and available space.</source>
+            <translation>לא הצלחתי להכין את הורדה זו.</translation>
         </message>
         <message>
-            <source>Not enough private preview space.</source>
-            <translation>אין די מקום פרטי לתצוגה מקדימה.</translation>
+            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
+            <translation>לא יכולתי להציג את הקובץ הנבחר. בדוק את שמו, גודל, הרשויות והראם הזמין.</translation>
         </message>
         <message>
-            <source>Moving encrypted offline storage…</source>
-            <translation>האחסון המוצפן הלא מקוון מועבר…</translation>
+            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
+            <translation>הורדה נדחתה: קבוצה שונה, גבול הגיע או לא מספיק אחסון.</translation>
         </message>
         <message>
-            <source>Phone</source>
-            <translation>טלפון</translation>
+            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
+            <translation>שינוי ענן נדחה: קישור שם, פריט שונה או יעד לא זמין.</translation>
         </message>
         <message>
-            <source>Could not move the offline vault.</source>
-            <translation>לא ניתן להעביר את הכספת הלא מקוונת.</translation>
+            <source>Device security code was not verified.</source>
+            <translation>קוד האבטחה של המכשיר לא אומת.</translation>
         </message>
         <message>
-            <source>Open DriveFish M</source>
-            <translation>פתח "מגפיש"</translation>
+            <source>Remove saved sign-in</source>
+            <translation>להסיר את ההשגשה הנחסנת</translation>
         </message>
         <message>
-            <source>Choose readable files or folders with distinct names.</source>
-            <translation>Choose readable files or folders with distinct names.</translation>
+            <source>Could not save this sign-in.</source>
+            <translation>לא ניתן לשמור את פרטי ההתחברות האלה.</translation>
         </message>
         <message>
-            <source>Upload selection complete.</source>
-            <translation>Upload selection complete.</translation>
+            <source>Finish the shared upload before saving this sign-in.</source>
+            <translation>יש לסיים להעלות את הקבצים ששותפו לפני שמירת ההתחברות.</translation>
         </message>
         <message>
-            <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
-            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
+            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
+            <translation>בדוק את פרטי החשבון, קישור דוא"ל MEGA או מפתח התאוששות ותנסה שוב.</translation>
         </message>
         <message>
-            <source>The default download folder is unavailable.</source>
-            <translation>The default download folder is unavailable.</translation>
+            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
+            <translation>הקשר הציבורי או תיק לא יכול להיפתח. בדוק את המפתח, הסיסמה והסגירת הקישור.</translation>
         </message>
         <message>
-            <source>The queued download folder is unavailable.</source>
-            <translation>The queued download folder is unavailable.</translation>
+            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
+            <translation>מגה סירבה את המבצע, בדוק את האפליקציה, הרשויות והיעד.</translation>
         </message>
         <message>
-            <source>Could not prepare the queued download in its destination folder.</source>
-            <translation>Could not prepare the queued download in its destination folder.</translation>
-        </message>
-        <message>
-            <source>Saved in the destination folder</source>
-            <translation>Saved in the destination folder</translation>
-        </message>
-        <message>
-            <source>Could not save the file in the destination folder.</source>
-            <translation>Could not save the file in the destination folder.</translation>
-        </message>
-        <message>
-            <source>Reconnect the memory card or restore the offline storage folder.</source>
-            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
+            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
+            <translation>MEGA סירבה את ההצעה. בדוק אם בתיק כבר יש בקשה, שיתוף או קישור ציבורי.</translation>
         </message>
     </context>
     <context>
         <name>LiveAccountPage</name>
+        <message>
+            <source>Cloud drive</source>
+            <translation>כונן ענן</translation>
+        </message>
+        <message>
+            <source>Create MEGA account</source>
+            <translation>ליצור חשבון MEGA</translation>
+        </message>
+        <message>
+            <source>Recover MEGA account</source>
+            <translation>קבלת חשבון MEGA</translation>
+        </message>
         <message>
             <source>Two-step verification</source>
             <translation>אימות בשני צעדים</translation>
@@ -3885,18 +4029,6 @@
             <translation>כניסה עם סיסמה</translation>
         </message>
         <message>
-            <source>Offline files</source>
-            <translation>קבצים מחוץ לקו</translation>
-        </message>
-        <message>
-            <source>Remove saved sign-in</source>
-            <translation>להסיר את ההשגשה הנחסנת</translation>
-        </message>
-        <message>
-            <source>MEGA accounts</source>
-            <translation>חשבונות MEGA</translation>
-        </message>
-        <message>
             <source>Email address</source>
             <translation>כתובת דואר אלקטרוני</translation>
         </message>
@@ -3905,16 +4037,12 @@
             <translation>סיסמה</translation>
         </message>
         <message>
+            <source>Remember sign-in</source>
+            <translation>זכור חישוב.</translation>
+        </message>
+        <message>
             <source>Sign in</source>
             <translation>חישוב</translation>
-        </message>
-        <message>
-            <source>Create MEGA account</source>
-            <translation>ליצור חשבון MEGA</translation>
-        </message>
-        <message>
-            <source>Recover MEGA account</source>
-            <translation>קבלת חשבון MEGA</translation>
         </message>
         <message>
             <source>Authentication code</source>
@@ -3929,6 +4057,22 @@
             <translation>ביטול ההשגחה</translation>
         </message>
         <message>
+            <source>Clean up saved profile</source>
+            <translation>ניקוי הפרופיל השמור</translation>
+        </message>
+        <message>
+            <source>Start a fresh sign-in</source>
+            <translation>התחברות מחדש</translation>
+        </message>
+        <message>
+            <source>Offline files</source>
+            <translation>קבצים מחוץ לקו</translation>
+        </message>
+        <message>
+            <source>MEGA accounts</source>
+            <translation>חשבונות MEGA</translation>
+        </message>
+        <message>
             <source>The cloud drive could not load.</source>
             <translation>הכונן הענן לא יכול היה להטען.</translation>
         </message>
@@ -3936,16 +4080,16 @@
             <source>Sign out</source>
             <translation>תירשם</translation>
         </message>
-        <message>
-            <source>Cloud drive</source>
-            <translation>כונן ענן</translation>
-        </message>
     </context>
     <context>
         <name>MediaViewport</name>
         <message>
             <source>%1 / %2</source>
             <translation>%1 / %2</translation>
+        </message>
+        <message>
+            <source>Loading media…</source>
+            <translation>טעינת מדיה…</translation>
         </message>
         <message>
             <source>Back 15 seconds</source>
@@ -3962,10 +4106,6 @@
         <message>
             <source>Forward 15 seconds</source>
             <translation>קדימה 15 שניות</translation>
-        </message>
-        <message>
-            <source>Loading media…</source>
-            <translation>טעינת מדיה…</translation>
         </message>
     </context>
     <context>
@@ -3995,16 +4135,16 @@
             <translation>הצפייה המקדימה של פד"פ זו משתמשת במבטא פד"ף של מסמכים סילפיש.</translation>
         </message>
         <message>
+            <source>This video could not be played here. Try opening it in Sailfish.</source>
+            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
+        </message>
+        <message>
             <source>This file could not be opened in DriveFish M.</source>
             <translation>הקובץ הזה לא יכול היה להיפתח ב"מגפיש".</translation>
         </message>
         <message>
             <source>Open in Sailfish</source>
             <translation>פותחים בסילפיש</translation>
-        </message>
-        <message>
-            <source>This video could not be played here. Try opening it in Sailfish.</source>
-            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
     </context>
     <context>
@@ -4052,6 +4192,14 @@
     <context>
         <name>OfflineFilePage</name>
         <message>
+            <source>Details</source>
+            <translation>פרטים</translation>
+        </message>
+        <message>
+            <source>Actions</source>
+            <translation>פעולות</translation>
+        </message>
+        <message>
             <source>Preview in DriveFish M</source>
             <translation>תצוגה ראשונה ב-DriveFish M</translation>
         </message>
@@ -4070,14 +4218,6 @@
         <message>
             <source>Upload edit as a new cloud version</source>
             <translation>תורם עורך כמו גרסה ענקית חדשה</translation>
-        </message>
-        <message>
-            <source>Details</source>
-            <translation>פרטים</translation>
-        </message>
-        <message>
-            <source>Actions</source>
-            <translation>פעולות</translation>
         </message>
         <message>
             <source>Sync now</source>
@@ -4111,36 +4251,12 @@
             <translation>שמור</translation>
         </message>
         <message>
-            <source>Maximum saved data</source>
-            <translation>נתונים מקסימליים שנחסכו</translation>
-        </message>
-        <message>
-            <source>Saved offline</source>
-            <translation>נשמר לשימוש לא מקוון</translation>
-        </message>
-        <message>
-            <source>Available on %1</source>
-            <translation>שטח פנוי ב־%1</translation>
-        </message>
-        <message>
             <source>Move</source>
             <translation>העברה</translation>
         </message>
         <message>
             <source>Storage</source>
             <translation>אחסון</translation>
-        </message>
-        <message>
-            <source>%1 kept free</source>
-            <translation>%1 יישארו פנויים</translation>
-        </message>
-        <message>
-            <source>Move encrypted files locally.</source>
-            <translation>העברת קבצים מוצפנים באופן מקומי.</translation>
-        </message>
-        <message>
-            <source>Not enough free space.</source>
-            <translation>אין מספיק מקום פנוי.</translation>
         </message>
         <message>
             <source>Choose a storage folder</source>
@@ -4150,125 +4266,29 @@
             <source>Internal storage</source>
             <translation>Internal storage</translation>
         </message>
+        <message>
+            <source>Maximum saved data</source>
+            <translation>נתונים מקסימליים שנחסכו</translation>
+        </message>
+        <message>
+            <source>%1 kept free</source>
+            <translation>%1 יישארו פנויים</translation>
+        </message>
+        <message>
+            <source>Not enough free space.</source>
+            <translation>אין מספיק מקום פנוי.</translation>
+        </message>
+        <message>
+            <source>Saved offline</source>
+            <translation>נשמר לשימוש לא מקוון</translation>
+        </message>
+        <message>
+            <source>Available on %1</source>
+            <translation>שטח פנוי ב־%1</translation>
+        </message>
     </context>
     <context>
         <name>OfflinePage</name>
-        <message>
-            <source>Copy diagnostic report</source>
-            <translation>עותק דו"ח האבחון</translation>
-        </message>
-        <message>
-            <source>Unlock offline storage</source>
-            <translation>פותח אחסון מקוון</translation>
-        </message>
-        <message>
-            <source>Remember sign-in</source>
-            <translation>זכור חישוב.</translation>
-        </message>
-        <message>
-            <source>In Drive, use an item's actions to save it for offline access. Tap Sync now here to refresh a copy.</source>
-            <translation>בדריף, השתמש באקציות של פריט כדי לשמור אותו עבור גישה מקוונת. לחץ על סינכרון עכשיו כאן כדי לעדכן עותק.</translation>
-        </message>
-        <message>
-            <source>Search offline files</source>
-            <translation>חיפוש קבצים מחוץ לקו</translation>
-        </message>
-        <message>
-            <source>Local edit</source>
-            <translation>עורך מקומי</translation>
-        </message>
-        <message>
-            <source>%1 files · %2</source>
-            <translation>%1 קבצים · %2</translation>
-        </message>
-        <message>
-            <source>Sync now</source>
-            <translation>סינכרון עכשיו</translation>
-        </message>
-        <message>
-            <source>Export folder to Downloads</source>
-            <translation>תיקיון תיקיות למורד</translation>
-        </message>
-        <message>
-            <source>Exporting offline folder</source>
-            <translation>ייצוא תיקיות מקוונת</translation>
-        </message>
-        <message>
-            <source>Remove offline copy</source>
-            <translation>להסיר עותק מקוון</translation>
-        </message>
-        <message>
-            <source>Removing offline copy</source>
-            <translation>הסרת עותק מקוון</translation>
-        </message>
-        <message>
-            <source>No matching offline files.</source>
-            <translation>אין קבצים מתאימים מחוץ לקו.</translation>
-        </message>
-        <message>
-            <source>Nothing here yet.</source>
-            <translation>עדיין לא.</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>העברות</translation>
-        </message>
-        <message>
-            <source>Queue · %1</source>
-            <translation>שורה · %1</translation>
-        </message>
-        <message>
-            <source>Sync and backup</source>
-            <translation>סינכרון וגיבוי</translation>
-        </message>
-        <message>
-            <source>The download will continue when the connection returns.</source>
-            <translation>ההורדה תמשיך כאשר החיבור יחזור.</translation>
-        </message>
-        <message>
-            <source>The queue will retry when the connection returns.</source>
-            <translation>השורה תנסה שוב כשהקשר יחזור.</translation>
-        </message>
-        <message>
-            <source>Clear search</source>
-            <translation>ניקוי החיפוש</translation>
-        </message>
-        <message>
-            <source>Offline</source>
-            <translation>לא מקוונים</translation>
-        </message>
-        <message>
-            <source>Queue and history</source>
-            <translation>תור והיסטוריה</translation>
-        </message>
-        <message>
-            <source>%1 conflicts to review</source>
-            <translation>%1 סכסוכים</translation>
-        </message>
-        <message>
-            <source>Two-way sync</source>
-            <translation>סינכרון דו-כיווני</translation>
-        </message>
-        <message>
-            <source>Camera backup</source>
-            <translation>גיבוי מצלמה</translation>
-        </message>
-        <message>
-            <source>Saved on this phone</source>
-            <translation>נשמר בטלפון הזה</translation>
-        </message>
-        <message>
-            <source>Storage</source>
-            <translation>אחסון</translation>
-        </message>
-        <message>
-            <source>Offline storage</source>
-            <translation>אחסון מקוון</translation>
-        </message>
-        <message>
-            <source>Available offline</source>
-            <translation>זמין מחוץ לתוכנה</translation>
-        </message>
         <message>
             <source>All files</source>
             <translation>All files</translation>
@@ -4294,8 +4314,80 @@
             <translation>ארכיונים</translation>
         </message>
         <message>
+            <source>Local edit</source>
+            <translation>עורך מקומי</translation>
+        </message>
+        <message>
+            <source>%1 files · %2</source>
+            <translation>%1 קבצים · %2</translation>
+        </message>
+        <message>
+            <source>Search offline files</source>
+            <translation>חיפוש קבצים מחוץ לקו</translation>
+        </message>
+        <message>
+            <source>Clear search</source>
+            <translation>ניקוי החיפוש</translation>
+        </message>
+        <message>
+            <source>Sync now</source>
+            <translation>סינכרון עכשיו</translation>
+        </message>
+        <message>
+            <source>Export folder to Downloads</source>
+            <translation>תיקיון תיקיות למורד</translation>
+        </message>
+        <message>
+            <source>Exporting offline folder</source>
+            <translation>ייצוא תיקיות מקוונת</translation>
+        </message>
+        <message>
+            <source>Remove offline copy</source>
+            <translation>להסיר עותק מקוון</translation>
+        </message>
+        <message>
+            <source>Removing offline copy</source>
+            <translation>הסרת עותק מקוון</translation>
+        </message>
+        <message>
+            <source>Copy diagnostic report</source>
+            <translation>עותק דו"ח האבחון</translation>
+        </message>
+        <message>
+            <source>Offline</source>
+            <translation>לא מקוונים</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>העברות</translation>
+        </message>
+        <message>
+            <source>Sync and backup</source>
+            <translation>סינכרון וגיבוי</translation>
+        </message>
+        <message>
+            <source>Offline storage</source>
+            <translation>אחסון מקוון</translation>
+        </message>
+        <message>
+            <source>Unlock offline storage</source>
+            <translation>פותח אחסון מקוון</translation>
+        </message>
+        <message>
+            <source>Remember sign-in</source>
+            <translation>זכור חישוב.</translation>
+        </message>
+        <message>
             <source>File type</source>
             <translation>סוג הקובץ</translation>
+        </message>
+        <message>
+            <source>No matching offline files.</source>
+            <translation>אין קבצים מתאימים מחוץ לקו.</translation>
+        </message>
+        <message>
+            <source>Nothing here yet.</source>
+            <translation>עדיין לא.</translation>
         </message>
     </context>
     <context>
@@ -4414,12 +4506,12 @@
             <translation>פותח את הדף</translation>
         </message>
         <message>
-            <source>%1 of %2</source>
-            <translation>%1 מתוך %2</translation>
-        </message>
-        <message>
             <source>Previous</source>
             <translation>הקודם</translation>
+        </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation>%1 מתוך %2</translation>
         </message>
         <message>
             <source>Next</source>
@@ -4507,6 +4599,48 @@
         <message>
             <source>Storage</source>
             <translation>אחסון</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewZoom</name>
+        <message>
+            <source>Zoom out</source>
+            <translation>Zoom out</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Reset zoom</source>
+            <translation>Reset zoom</translation>
+        </message>
+        <message>
+            <source>Zoom in</source>
+            <translation>הזום</translation>
+        </message>
+    </context>
+    <context>
+        <name>ProfileCleanupDialog</name>
+        <message>
+            <source>Clean up saved profile</source>
+            <translation>ניקוי הפרופיל השמור</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>המשך</translation>
+        </message>
+        <message>
+            <source>Delete encrypted offline copies</source>
+            <translation>מחיקת עותקים מוצפנים לשימוש לא מקוון</translation>
+        </message>
+        <message>
+            <source>Remove %1 from this phone?</source>
+            <translation>להסיר את %1 מהטלפון הזה?</translation>
+        </message>
+        <message>
+            <source>Removing the offline key makes any remaining copies unreadable.</source>
+            <translation>הסרת המפתח לגישה לא מקוונת תמנע קריאה של העותקים שנותרו.</translation>
         </message>
     </context>
     <context>
@@ -4654,12 +4788,20 @@
             <translation>זריקה של התקדמות הורדה</translation>
         </message>
         <message>
+            <source>Check cloud destination</source>
+            <translation>בדיקת היעד בענן</translation>
+        </message>
+        <message>
             <source>Retry now</source>
             <translation>נסה שוב עכשיו.</translation>
         </message>
         <message>
             <source>Run this transfer next</source>
             <translation>תעשה את העברה הבאה.</translation>
+        </message>
+        <message>
+            <source>Allow upload retry</source>
+            <translation>לאפשר ניסיון העלאה נוסף</translation>
         </message>
         <message>
             <source>Move to front</source>
@@ -4672,14 +4814,6 @@
         <message>
             <source>Remove from queue</source>
             <translation>תורידו מהצורה</translation>
-        </message>
-        <message>
-            <source>Allow upload retry</source>
-            <translation>לאפשר ניסיון העלאה נוסף</translation>
-        </message>
-        <message>
-            <source>Check cloud destination</source>
-            <translation>בדיקת היעד בענן</translation>
         </message>
     </context>
     <context>
@@ -4705,6 +4839,10 @@
             <translation>החשבון הנבחר יש פעילות אחסון מאובטחת עד שיאושש.</translation>
         </message>
         <message>
+            <source>Secure storage did not confirm the change. Restart the phone before recovery.</source>
+            <translation>מאחסון בטוח לא אישר את השינוי.</translation>
+        </message>
+        <message>
             <source>The saved account needs recovery.</source>
             <translation>החשבון הנחסך זקוק לשחזור.</translation>
         </message>
@@ -4721,16 +4859,16 @@
             <translation>האחסון הבטוח לא הגיב.</translation>
         </message>
         <message>
-            <source>Secure storage did not confirm the change. Restart the phone before recovery.</source>
-            <translation>מאחסון בטוח לא אישר את השינוי.</translation>
-        </message>
-        <message>
             <source>Secure storage request refused.</source>
             <translation>בקשה לאחסון מאובטח נדחה.</translation>
         </message>
         <message>
             <source>Secure storage outcome uncertain (service code %1). Restart the phone before recovery. Revoke uncertain remote sessions in the official client.</source>
             <translation>תוצאה מאחסון בטוחה לא ידועה (קוד שירות %1). תחזרי את הטלפון לפני השיקום. ביטל פגישות מרחוק לא ידועות במבקש הרשמי.</translation>
+        </message>
+        <message>
+            <source>This saved sign-in has no offline storage key.</source>
+            <translation>לחשבון הזה לא יש מפתח אחסון מקוון.</translation>
         </message>
         <message>
             <source>Retry the saved sign-in to authenticate.</source>
@@ -4789,10 +4927,6 @@
             <translation>פתיחת מנעול נפרצה על ידי נעילה של המסך.</translation>
         </message>
         <message>
-            <source>This saved sign-in has no offline storage key.</source>
-            <translation>לחשבון הזה לא יש מפתח אחסון מקוון.</translation>
-        </message>
-        <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
             <translation>הפגישה MEGA הנחסנת אינה תקפה. בחרו להיכנס באמצעות סיסמה.</translation>
         </message>
@@ -4812,9 +4946,25 @@
             <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
             <translation>פתיחת המנעול נפרעה, תנסה שוב עם מגאפיש פתוח והמסך פותח.</translation>
         </message>
+        <message>
+            <source>This saved profile belongs to a different app identity.</source>
+            <translation>הפרופיל השמור שייך לזהות יישום אחרת.</translation>
+        </message>
+        <message>
+            <source>Sailfish Secrets denied profile removal.</source>
+            <translation>Sailfish Secrets דחה את הבקשה להסרת הפרופיל.</translation>
+        </message>
+        <message>
+            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
+            <translation>ההתחברות הוסרה. יש להפעיל שוב את הניקוי כדי להסיר את העותקים הלא מקוונים.</translation>
+        </message>
     </context>
     <context>
         <name>RememberedSignInPage</name>
+        <message>
+            <source>Unlock offline storage</source>
+            <translation>פותח אחסון מקוון</translation>
+        </message>
         <message>
             <source>Remember sign-in</source>
             <translation>זכור חישוב.</translation>
@@ -4828,24 +4978,12 @@
             <translation>תתחתן עם MEGA קודם, ואז תחזור לכאן.</translation>
         </message>
         <message>
-            <source>Wait for the current operation to finish.</source>
-            <translation>חכו עד שהפעולה הנוכחית תסתיים.</translation>
-        </message>
-        <message>
-            <source>Save a protected session and enable encrypted offline storage.</source>
-            <translation>שמור פגישה מוגנת ופעיל אחסון מקוון מוצפן.</translation>
-        </message>
-        <message>
             <source>Update saved sign-in</source>
             <translation>עדכון חישוב כניסה</translation>
         </message>
         <message>
             <source>Save this sign-in</source>
             <translation>שמור את ההשגחה הזאת.</translation>
-        </message>
-        <message>
-            <source>Unlock offline storage</source>
-            <translation>פותח אחסון מקוון</translation>
         </message>
         <message>
             <source>Open Offline files</source>
@@ -4889,10 +5027,6 @@
         <message>
             <source>Keep download progress</source>
             <translation>תמשיך להוריד את התקדמות</translation>
-        </message>
-        <message>
-            <source>Keep a private partial file in the destination so this download can continue after an interruption.</source>
-            <translation>שמרו על קבוצה חלקית פרטית בביקוי כדי שתוכל להוריד את זה לאחר הפסקת.</translation>
         </message>
         <message>
             <source>Choose destination</source>
@@ -5151,12 +5285,12 @@
             <translation>תעשה זמין מחוץ לאפליקציה</translation>
         </message>
         <message>
-            <source>Remove from favourites</source>
-            <translation>תוספת מ"הפובילטים".</translation>
-        </message>
-        <message>
             <source>Add to favourites</source>
             <translation>הוסף לפופולריים</translation>
+        </message>
+        <message>
+            <source>Remove from favourites</source>
+            <translation>תוספת מ"הפובילטים".</translation>
         </message>
         <message>
             <source>Move to Rubbish Bin</source>
@@ -5177,6 +5311,25 @@
         <message>
             <source>Items</source>
             <translation>סוגי</translation>
+        </message>
+    </context>
+    <context>
+        <name>SelectionControls</name>
+        <message>
+            <source>Exit selection</source>
+            <translation>בחירת היציאה</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <translation>כל אחד</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Clear</translation>
+        </message>
+        <message>
+            <source>Actions</source>
+            <translation>פעולות</translation>
         </message>
     </context>
     <context>
@@ -5202,24 +5355,24 @@
             <translation>אישר</translation>
         </message>
         <message>
-            <source>Save this MEGA session with the existing offline encryption key.</source>
-            <translation>שמור את הפגישה MEGA עם מפתח ההצפנה המקיים מחוץ לרשת.</translation>
-        </message>
-        <message>
-            <source>Sailfish protects your saved sign-in and offline encryption key. DriveFish M will try to resume automatically when your phone is unlocked.</source>
-            <translation>סיילפיש מגן על המפתח ההצפנה שלך. מגאפיש ינסה להמשיך באופן אוטומטי כאשר הטלפון שלך פותח.</translation>
-        </message>
-        <message>
-            <source>End the current MEGA session.</source>
-            <translation>לסיים את הפגישה ה-MEGA הנוכחית.</translation>
-        </message>
-        <message>
             <source>Remove the saved credential and offline key from this phone. The remote MEGA session stays active.</source>
             <translation>הורידו את תעודת ההסמכה הנחזוקה והפתור מקוון מהטלפון הזה.</translation>
         </message>
     </context>
     <context>
         <name>SettingsPage</name>
+        <message>
+            <source>About</source>
+            <translation>על</translation>
+        </message>
+        <message>
+            <source>DriveFish M %1</source>
+            <translation>DriveFish M %1</translation>
+        </message>
+        <message>
+            <source>Copy diagnostic report</source>
+            <translation>עותק דו"ח האבחון</translation>
+        </message>
         <message>
             <source>Settings</source>
             <translation>הגדרות</translation>
@@ -5233,12 +5386,24 @@
             <translation>מראה</translation>
         </message>
         <message>
-            <source>Ambience, file layout and text size</source>
-            <translation>סביבת הקובץ, תכנון הקובץ וגודל הטקסט</translation>
+            <source>Storage</source>
+            <translation>אחסון</translation>
+        </message>
+        <message>
+            <source>Account</source>
+            <translation>חשבון</translation>
+        </message>
+        <message>
+            <source>MEGA account</source>
+            <translation>חשבון MEGA</translation>
         </message>
         <message>
             <source>Language</source>
             <translation>שפה</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>העברות</translation>
         </message>
         <message>
             <source>Privacy and security</source>
@@ -5275,46 +5440,6 @@
         <message>
             <source>Not saved</source>
             <translation>לא נשמר</translation>
-        </message>
-        <message>
-            <source>Device authentication protects remembered credentials. The worker is cleared on screen-off or touch lock; with automatic background sync off, ordinary app switching retains the worker for up to five minutes.</source>
-            <translation>אימות המכשיר מגן על תעודות זהות שנזכרות. העובד נברא ב-screen-off או כוונת ידיעה; עם סינכרון רקע אוטומטי, חיבור אפליקציה רגיל מחזיק את העובד עד חמש דקות.</translation>
-        </message>
-        <message>
-            <source>About</source>
-            <translation>על</translation>
-        </message>
-        <message>
-            <source>DriveFish M %1</source>
-            <translation>DriveFish M %1</translation>
-        </message>
-        <message>
-            <source>Copy diagnostic report</source>
-            <translation>עותק דו"ח האבחון</translation>
-        </message>
-        <message>
-            <source>MEGA account</source>
-            <translation>חשבון MEGA</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>העברות</translation>
-        </message>
-        <message>
-            <source>Account</source>
-            <translation>חשבון</translation>
-        </message>
-        <message>
-            <source>Cloud storage</source>
-            <translation>אחסון בענן</translation>
-        </message>
-        <message>
-            <source>Storage</source>
-            <translation>אחסון</translation>
-        </message>
-        <message>
-            <source>Download and sync folders</source>
-            <translation>Download and sync folders</translation>
         </message>
     </context>
     <context>
@@ -5411,6 +5536,41 @@ Close and reopen the app.</source>
         </message>
     </context>
     <context>
+        <name>StorageSettingsPage</name>
+        <message>
+            <source>Storage</source>
+            <translation>אחסון</translation>
+        </message>
+        <message>
+            <source>Default download folder</source>
+            <translation>Default download folder</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>הורדות</translation>
+        </message>
+        <message>
+            <source>Default sync folder</source>
+            <translation>Default sync folder</translation>
+        </message>
+        <message>
+            <source>Documents/DriveFish M</source>
+            <translation>Documents/DriveFish M</translation>
+        </message>
+        <message>
+            <source>Reset default folders</source>
+            <translation>Reset default folders</translation>
+        </message>
+        <message>
+            <source>Offline storage</source>
+            <translation>אחסון מקוון</translation>
+        </message>
+        <message>
+            <source>Unlock offline storage</source>
+            <translation>פותח אחסון מקוון</translation>
+        </message>
+    </context>
+    <context>
         <name>SyncComparisonPage</name>
         <message>
             <source>Compare copies</source>
@@ -5460,6 +5620,10 @@ Close and reopen the app.</source>
             <translation>סינכרון רק עבור הורדה</translation>
         </message>
         <message>
+            <source>Choose device or memory card folder</source>
+            <translation>Choose device or memory card folder</translation>
+        </message>
+        <message>
             <source>Camera roll</source>
             <translation>רול מצלמה</translation>
         </message>
@@ -5486,10 +5650,6 @@ Close and reopen the app.</source>
         <message>
             <source>Sync changes in both directions. The local folder is readable by other apps. Use Offline files for an encrypted local copy.</source>
             <translation>סינכרון שינויים בשתי הכיוונים. תיק המקומי ניתן לקרוא על ידי אפליקציות אחרות. השתמש בקבצים מקומיות עבור עותק מקומי מוצפן.</translation>
-        </message>
-        <message>
-            <source>Choose device or memory card folder</source>
-            <translation>Choose device or memory card folder</translation>
         </message>
     </context>
     <context>
@@ -5713,30 +5873,37 @@ Close and reopen the app.</source>
         </message>
     </context>
     <context>
-        <name>SyncsPage</name>
-        <message>
-            <source>Camera backup</source>
-            <translation>גיבוי מצלמה</translation>
-        </message>
+        <name>SyncSettingsPage</name>
         <message>
             <source>Sync and backup</source>
             <translation>סינכרון וגיבוי</translation>
         </message>
         <message>
-            <source>Unlock remembered sign-in to manage sync.</source>
-            <translation>פתח את ההכנסה הנזכרת כדי לנהל סינכרון.</translation>
+            <source>Automatic sync</source>
+            <translation>סינכרון אוטומטי</translation>
         </message>
         <message>
-            <source>Choose where to back up photos and videos from your camera roll.</source>
-            <translation>בחר איפה לשמור תמונות וידאו מהקלטת המצלמה שלך.</translation>
+            <source>Sync while minimised</source>
+            <translation>סינכרון בזמן מינימום</translation>
         </message>
         <message>
-            <source>Open a folder in Drive and choose Folder actions to set up sync.</source>
-            <translation>פתח תיקון בדריף ולחליט את פעולות התיקון כדי להגדיר סינכרון.</translation>
+            <source>Automatic sync on Wi-Fi only</source>
+            <translation>סינכרון אוטומטי רק ב-Wi-Fi</translation>
         </message>
+        <message>
+            <source>Sync while locked or closed</source>
+            <translation>סינכרון בזמן נעול או סגור</translation>
+        </message>
+    </context>
+    <context>
+        <name>SyncsPage</name>
         <message>
             <source>Add camera backup</source>
             <translation>הוסף גיבוי מצלמה</translation>
+        </message>
+        <message>
+            <source>Set up sync</source>
+            <translation>תקין סינכרון</translation>
         </message>
         <message>
             <source>Automatic sync settings</source>
@@ -5747,16 +5914,28 @@ Close and reopen the app.</source>
             <translation>עצור סינכרון זרם</translation>
         </message>
         <message>
+            <source>Camera backup</source>
+            <translation>גיבוי מצלמה</translation>
+        </message>
+        <message>
+            <source>Sync and backup</source>
+            <translation>סינכרון וגיבוי</translation>
+        </message>
+        <message>
+            <source>Browse Drive from Files</source>
+            <translation>עיון בכונן דרך ״קבצים״</translation>
+        </message>
+        <message>
+            <source>Download-only sync</source>
+            <translation>סינכרון רק עבור הורדה</translation>
+        </message>
+        <message>
             <source>%1 conflicts to review</source>
             <translation>%1 סכסוכים</translation>
         </message>
         <message>
             <source>Paused</source>
             <translation>הפסקת</translation>
-        </message>
-        <message>
-            <source>Download-only sync</source>
-            <translation>סינכרון רק עבור הורדה</translation>
         </message>
         <message>
             <source>Upload-only backup</source>
@@ -5822,14 +6001,6 @@ Close and reopen the app.</source>
             <source>Resolve conflict</source>
             <translation>פתרון סכסוך</translation>
         </message>
-        <message>
-            <source>Browse Drive from Files</source>
-            <translation>עיון בכונן דרך ״קבצים״</translation>
-        </message>
-        <message>
-            <source>Set up sync</source>
-            <translation>תקין סינכרון</translation>
-        </message>
     </context>
     <context>
         <name>TransferDetailsPage</name>
@@ -5874,10 +6045,76 @@ Close and reopen the app.</source>
         </message>
     </context>
     <context>
+        <name>TransferSettingsPage</name>
+        <message>
+            <source>Transfers</source>
+            <translation>העברות</translation>
+        </message>
+        <message>
+            <source>Download location</source>
+            <translation>מיקום הורדה</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>הורדות</translation>
+        </message>
+        <message>
+            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep DriveFish M open during transfers.</source>
+            <translation>העלימות בודדים ועיצובים מאוחרים תומכים בקבצים עד 8 ג'י.</translation>
+        </message>
+        <message>
+            <source>Transfer speed limits</source>
+            <translation>גבולות מהירות העברה</translation>
+        </message>
+        <message>
+            <source>Manual transfers on Wi-Fi only</source>
+            <translation>העברת ידנית רק באמצעות Wi-Fi</translation>
+        </message>
+        <message>
+            <source>Continue queue after a failed transfer</source>
+            <translation>המשך בתור לאחר העברה לא נכשלה</translation>
+        </message>
+        <message>
+            <source>Parallel queue transfers</source>
+            <translation>העברות בשורה מקבילת</translation>
+        </message>
+        <message>
+            <source>Keep download progress</source>
+            <translation>תמשיך להוריד את התקדמות</translation>
+        </message>
+        <message>
+            <source>Keep upload progress</source>
+            <translation>שמירת התקדמות ההעלאה</translation>
+        </message>
+    </context>
+    <context>
+        <name>TransferSummary</name>
+        <message>
+            <source>Downloading</source>
+            <translation>הורדה</translation>
+        </message>
+        <message>
+            <source>Uploading</source>
+            <translation>העברת</translation>
+        </message>
+    </context>
+    <context>
         <name>TransfersPage</name>
+        <message>
+            <source>Remove interrupted folder copy</source>
+            <translation>הסרת העתקת התיקייה שנקטעה</translation>
+        </message>
         <message>
             <source>Stop waiting for a connection</source>
             <translation>תפסיק לחכות לקשר.</translation>
+        </message>
+        <message>
+            <source>Pause after active files</source>
+            <translation>הפסקת לאחר קבצים פעילים</translation>
+        </message>
+        <message>
+            <source>Run queue</source>
+            <translation>תפעיל בתור</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
@@ -5886,10 +6123,6 @@ Close and reopen the app.</source>
         <message>
             <source>Clearing transfer history</source>
             <translation>היסטוריה של העברה</translation>
-        </message>
-        <message>
-            <source>Pause after active files</source>
-            <translation>הפסקת לאחר קבצים פעילים</translation>
         </message>
         <message>
             <source>Transfers</source>
@@ -5902,70 +6135,6 @@ Close and reopen the app.</source>
         <message>
             <source>History</source>
             <translation>היסטוריה</translation>
-        </message>
-        <message>
-            <source>Resume file</source>
-            <translation>תיק התארים</translation>
-        </message>
-        <message>
-            <source>Pause file</source>
-            <translation>תיק הפסקה</translation>
-        </message>
-        <message>
-            <source>Cancel transfer</source>
-            <translation>ביטול העברה</translation>
-        </message>
-        <message>
-            <source>The download will continue when the connection returns.</source>
-            <translation>ההורדה תמשיך כאשר החיבור יחזור.</translation>
-        </message>
-        <message>
-            <source>Queue · %1</source>
-            <translation>שורה · %1</translation>
-        </message>
-        <message>
-            <source>Run queue</source>
-            <translation>תפעיל בתור</translation>
-        </message>
-        <message>
-            <source>No files in the queue.</source>
-            <translation>אין קבצים בתור.</translation>
-        </message>
-        <message>
-            <source>Unlock offline storage to use the transfer queue.</source>
-            <translation>פתח את החומר מחוץ לתפקוד כדי להשתמש בשורה של העברה.</translation>
-        </message>
-        <message>
-            <source>Current transfer</source>
-            <translation>העברה הנוכחית</translation>
-        </message>
-        <message>
-            <source>Queued</source>
-            <translation>קו</translation>
-        </message>
-        <message>
-            <source>Recent transfers</source>
-            <translation>העברות האחרונות</translation>
-        </message>
-        <message>
-            <source>Finished transfers appear here.</source>
-            <translation>העברת הנתונים הושלמה כאן.</translation>
-        </message>
-        <message>
-            <source>Allow upload retry</source>
-            <translation>לאפשר ניסיון העלאה נוסף</translation>
-        </message>
-        <message>
-            <source>Check cloud destination</source>
-            <translation>בדיקת היעד בענן</translation>
-        </message>
-        <message>
-            <source>Remove interrupted folder copy</source>
-            <translation>הסרת העתקת התיקייה שנקטעה</translation>
-        </message>
-        <message>
-            <source>Resume folder copy</source>
-            <translation>המשך העתקת התיקייה</translation>
         </message>
         <message>
             <source>Transfer type</source>
@@ -5988,8 +6157,64 @@ Close and reopen the app.</source>
             <translation>Filter by filename</translation>
         </message>
         <message>
+            <source>Current transfer</source>
+            <translation>העברה הנוכחית</translation>
+        </message>
+        <message>
+            <source>Resume file</source>
+            <translation>תיק התארים</translation>
+        </message>
+        <message>
+            <source>Pause file</source>
+            <translation>תיק הפסקה</translation>
+        </message>
+        <message>
+            <source>Cancel transfer</source>
+            <translation>ביטול העברה</translation>
+        </message>
+        <message>
+            <source>The download will continue when the connection returns.</source>
+            <translation>ההורדה תמשיך כאשר החיבור יחזור.</translation>
+        </message>
+        <message>
+            <source>Resume folder copy</source>
+            <translation>המשך העתקת התיקייה</translation>
+        </message>
+        <message>
+            <source>Allow upload retry</source>
+            <translation>לאפשר ניסיון העלאה נוסף</translation>
+        </message>
+        <message>
+            <source>Check cloud destination</source>
+            <translation>בדיקת היעד בענן</translation>
+        </message>
+        <message>
+            <source>Recent transfers</source>
+            <translation>העברות האחרונות</translation>
+        </message>
+        <message>
+            <source>Queue · %1</source>
+            <translation>שורה · %1</translation>
+        </message>
+        <message>
+            <source>Queued</source>
+            <translation>קו</translation>
+        </message>
+        <message>
             <source>No matching transfers.</source>
             <translation>No matching transfers.</translation>
+        </message>
+        <message>
+            <source>Finished transfers appear here.</source>
+            <translation>העברת הנתונים הושלמה כאן.</translation>
+        </message>
+        <message>
+            <source>No files in the queue.</source>
+            <translation>אין קבצים בתור.</translation>
+        </message>
+        <message>
+            <source>Unlock offline storage to use the transfer queue.</source>
+            <translation>פתח את החומר מחוץ לתפקוד כדי להשתמש בשורה של העברה.</translation>
         </message>
     </context>
     <context>
@@ -6031,22 +6256,6 @@ Close and reopen the app.</source>
             <translation>עד תיק אחד</translation>
         </message>
         <message>
-            <source>Files and folders</source>
-            <translation>קבצים ומגדרות</translation>
-        </message>
-        <message>
-            <source>No eligible files here.</source>
-            <translation>אין כאן קבצים ראויים.</translation>
-        </message>
-        <message>
-            <source>Clear %1 selected</source>
-            <translation>נבחרת %1</translation>
-        </message>
-        <message>
-            <source>Selected</source>
-            <translation>נבחר</translation>
-        </message>
-        <message>
             <source>Deselect this folder</source>
             <translation>Deselect this folder</translation>
         </message>
@@ -6055,12 +6264,28 @@ Close and reopen the app.</source>
             <translation>Select this folder</translation>
         </message>
         <message>
+            <source>Files and folders</source>
+            <translation>קבצים ומגדרות</translation>
+        </message>
+        <message>
+            <source>No eligible files here.</source>
+            <translation>אין כאן קבצים ראויים.</translation>
+        </message>
+        <message>
             <source>Select a file up to 8 GiB.</source>
             <translation>Select a file up to 8 GiB.</translation>
         </message>
         <message>
             <source>Open a folder to browse it, or tap its selection icon.</source>
             <translation>Open a folder to browse it, or tap its selection icon.</translation>
+        </message>
+        <message>
+            <source>Clear %1 selected</source>
+            <translation>נבחרת %1</translation>
+        </message>
+        <message>
+            <source>Selected</source>
+            <translation>נבחר</translation>
         </message>
         <message>
             <source>Deselect folder</source>
@@ -6111,304 +6336,10 @@ Close and reopen the app.</source>
         </message>
     </context>
     <context>
-        <name>DriveFilesPage</name>
-        <message>
-            <source>Browse Drive from Files</source>
-            <translation>עיון בכונן דרך ״קבצים״</translation>
-        </message>
-        <message>
-            <source>Copy folder path</source>
-            <translation>העתקת נתיב התיקייה</translation>
-        </message>
-        <message>
-            <source>Download-only sync</source>
-            <translation>סינכרון רק עבור הורדה</translation>
-        </message>
-        <message>
-            <source>Live MEGA Drive</source>
-            <translation>גישה ישירה לכונן MEGA</translation>
-        </message>
-        <message>
-            <source>Local folder</source>
-            <translation>תיקייה מקומית</translation>
-        </message>
-        <message>
-            <source>Open local folder</source>
-            <translation>פתח תיק מקומי</translation>
-        </message>
-        <message>
-            <source>Sync now</source>
-            <translation>סינכרון עכשיו</translation>
-        </message>
-        <message>
-            <source>Choose cloud folder</source>
-            <translation>בחירת תיקייה בענן</translation>
-        </message>
-    </context>
-    <context>
-        <name>SyncSettingsPage</name>
-        <message>
-            <source>Sync and backup</source>
-            <translation>סינכרון וגיבוי</translation>
-        </message>
-        <message>
-            <source>Automatic sync</source>
-            <translation>סינכרון אוטומטי</translation>
-        </message>
-        <message>
-            <source>Watch local sync folders and check for cloud changes on each pair’s schedule. Offline copies refresh every 15 minutes.</source>
-            <translation>צפו בתיקיות סינכרון מקומיות ותבדקו אם יש שינויים בשכבה על לוח הזוג של כל זוג. עותקים מקוונים מתחדשים כל 15 דקות.</translation>
-        </message>
-        <message>
-            <source>Sync while minimized</source>
-            <translation>סינכרון בזמן מינימום</translation>
-        </message>
-        <message>
-            <source>Runs while DriveFish M is open and the screen is unlocked. Pauses when the screen turns off.</source>
-            <translation>זה פועל בזמן שהמגפיש פתוח והמסך פותח. הוא מפסיק כאשר המסך מתכבה.</translation>
-        </message>
-        <message>
-            <source>Automatic sync on Wi-Fi only</source>
-            <translation>סינכרון אוטומטי רק ב-Wi-Fi</translation>
-        </message>
-        <message>
-            <source>Sync while locked or closed</source>
-            <translation>סינכרון בזמן נעול או סגור</translation>
-        </message>
-        <message>
-            <source>Allows the background service to use this account’s saved MEGA session and sync folders while the phone is awake. Sailfish must make the saved credential available without a prompt.</source>
-            <translation>מאפשר לשירות ההשקע להשתמש באקונה זו ⁇ הפגישה MEGA המאוחרת ולהתעדכן תיבות בזמן שהטלפון ער.</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSettingsPage</name>
-        <message>
-            <source>Transfers</source>
-            <translation>העברות</translation>
-        </message>
-        <message>
-            <source>Download location</source>
-            <translation>מיקום הורדה</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>הורדות</translation>
-        </message>
-        <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep DriveFish M open during transfers.</source>
-            <translation>העלימות בודדים ועיצובים מאוחרים תומכים בקבצים עד 8 ג'י.</translation>
-        </message>
-        <message>
-            <source>Transfer speed limits</source>
-            <translation>גבולות מהירות העברה</translation>
-        </message>
-        <message>
-            <source>Manual transfers on Wi-Fi only</source>
-            <translation>העברת ידנית רק באמצעות Wi-Fi</translation>
-        </message>
-        <message>
-            <source>Applies to uploads, downloads and the transfer queue.</source>
-            <translation>חל על העריכות, הורדות וציבת ההעברות.</translation>
-        </message>
-        <message>
-            <source>Continue queue after a failed transfer</source>
-            <translation>המשך בתור לאחר העברה לא נכשלה</translation>
-        </message>
-        <message>
-            <source>Keep failed files in the queue for review.</source>
-            <translation>שמרו על קבצים נכשלים בתור כדי לעבור עליהם.</translation>
-        </message>
-        <message>
-            <source>Parallel queue transfers</source>
-            <translation>העברות בשורה מקבילת</translation>
-        </message>
-        <message>
-            <source>Start up to three consecutive uploads or downloads together.</source>
-            <translation>התחל עד שלוש תשלומים או הורדות רצופים יחד.</translation>
-        </message>
-        <message>
-            <source>Keep download progress</source>
-            <translation>תמשיך להוריד את התקדמות</translation>
-        </message>
-        <message>
-            <source>Keep a private partial file in the destination so this download can continue after an interruption.</source>
-            <translation>שמרו על קבוצה חלקית פרטית בביקוי כדי שתוכל להוריד את זה לאחר הפסקת.</translation>
-        </message>
-        <message>
-            <source>Keep upload progress</source>
-            <translation>שמירת התקדמות ההעלאה</translation>
-        </message>
-        <message>
-            <source>Resume uploads while MEGA still accepts the upload session.</source>
-            <translation>אפשר להמשיך להעלות כל עוד MEGA מקבלת את סשן ההעלאה.</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSummary</name>
-        <message>
-            <source>Downloading</source>
-            <translation>הורדה</translation>
-        </message>
-        <message>
-            <source>Uploading</source>
-            <translation>העברת</translation>
-        </message>
-    </context>
-    <context>
-        <name>CloudBrowserPage</name>
-        <message>
-            <source>Cloud drive</source>
-            <translation>כונן ענן</translation>
-        </message>
-    </context>
-    <context>
-        <name>DriveShortcuts</name>
-        <message>
-            <source>Favourites</source>
-            <translation>הפופולריים</translation>
-        </message>
-        <message>
-            <source>Recent files</source>
-            <translation>קבצים קרובים</translation>
-        </message>
-        <message>
-            <source>Shared</source>
-            <translation>משותפים</translation>
-        </message>
-        <message>
-            <source>Rubbish Bin</source>
-            <translation>סל המיחזור</translation>
-        </message>
-        <message>
-            <source>Photos</source>
-            <translation>תמונות</translation>
-        </message>
-        <message>
-            <source>Settings</source>
-            <translation>הגדרות</translation>
-        </message>
-    </context>
-    <context>
-        <name>SelectionControls</name>
-        <message>
-            <source>Exit selection</source>
-            <translation>בחירת היציאה</translation>
-        </message>
-        <message>
-            <source>Actions</source>
-            <translation>פעולות</translation>
-        </message>
-        <message>
-            <source>All</source>
-            <translation>כל אחד</translation>
-        </message>
-        <message>
-            <source>Clear</source>
-            <translation>Clear</translation>
-        </message>
-    </context>
-    <context>
         <name>WorkspaceHeading</name>
         <message>
             <source>Back</source>
             <translation>חזרה</translation>
-        </message>
-    </context>
-    <context>
-        <name>DeviceLocations</name>
-        <message>
-            <source>Location</source>
-            <translation>מיקום</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>הורדות</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>מסמכים</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>תמונות</translation>
-        </message>
-        <message>
-            <source>Videos</source>
-            <translation>וידאו</translation>
-        </message>
-        <message>
-            <source>Music</source>
-            <translation>מוזיקה</translation>
-        </message>
-        <message>
-            <source>Memory card</source>
-            <translation>Memory card</translation>
-        </message>
-        <message>
-            <source>Internal storage</source>
-            <translation>Internal storage</translation>
-        </message>
-        <message>
-            <source>Public</source>
-            <translation>Public</translation>
-        </message>
-    </context>
-    <context>
-        <name>PreviewZoom</name>
-        <message>
-            <source>Zoom out</source>
-            <translation>Zoom out</translation>
-        </message>
-        <message>
-            <source>%1%</source>
-            <translation>%1%</translation>
-        </message>
-        <message>
-            <source>Reset zoom</source>
-            <translation>Reset zoom</translation>
-        </message>
-        <message>
-            <source>Zoom in</source>
-            <translation>הזום</translation>
-        </message>
-    </context>
-    <context>
-        <name>StorageSettingsPage</name>
-        <message>
-            <source>Storage</source>
-            <translation>אחסון</translation>
-        </message>
-        <message>
-            <source>Default download folder</source>
-            <translation>Default download folder</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>הורדות</translation>
-        </message>
-        <message>
-            <source>Default sync folder</source>
-            <translation>Default sync folder</translation>
-        </message>
-        <message>
-            <source>Documents/DriveFish M</source>
-            <translation>Documents/DriveFish M</translation>
-        </message>
-        <message>
-            <source>DriveFish M creates a subfolder here for each new sync pair unless you choose a folder when setting it up.</source>
-            <translation>DriveFish M creates a subfolder here for each new sync pair unless you choose a folder when setting it up.</translation>
-        </message>
-        <message>
-            <source>Reset default folders</source>
-            <translation>Reset default folders</translation>
-        </message>
-        <message>
-            <source>Offline storage</source>
-            <translation>אחסון מקוון</translation>
-        </message>
-        <message>
-            <source>Unlock offline storage</source>
-            <translation>פותח אחסון מקוון</translation>
         </message>
     </context>
 </TS>

@@ -44,7 +44,6 @@ Dialog {
                 id: keepProgress
                 visible: dialog.supportsResume
                 text: qsTr("Keep download progress")
-                description: qsTr("Keep a private partial file in the destination so this download can continue after an interruption.")
             }
             HubRow {
                 kind: "folder"; title: qsTr("Choose destination")

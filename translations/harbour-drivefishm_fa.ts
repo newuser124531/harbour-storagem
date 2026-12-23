@@ -7,6 +7,14 @@
             <source>Diagnostic report copied</source>
             <translation>گزارش عیب‌یابی کپی شد</translation>
         </message>
+        <message>
+            <source>An unofficial Sailfish OS client for MEGA cloud storage.</source>
+            <translation>یک کارخواه غیررسمی Sailfish OS برای فضای ابری MEGA.</translation>
+        </message>
+        <message>
+            <source>MEGA Terms of Service</source>
+            <translation>شرایط استفاده از خدمات MEGA</translation>
+        </message>
     </context>
     <context>
         <name>AccountAccessPage</name>
@@ -406,20 +414,28 @@
             <translation>ظاهر</translation>
         </message>
         <message>
-            <source>Background</source>
-            <translation>پس زمینه</translation>
+            <source>Preview</source>
+            <translation>پیش نمایش</translation>
         </message>
         <message>
-            <source>Plain</source>
-            <translation>ساده</translation>
+            <source>Documents</source>
+            <translation>اسناد</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>پوشه</translation>
+        </message>
+        <message>
+            <source>Background</source>
+            <translation>پس زمینه</translation>
         </message>
         <message>
             <source>Sailfish Ambience</source>
             <translation>محیط ماهی های سیلاب</translation>
         </message>
         <message>
-            <source>Files</source>
-            <translation>فایل ها</translation>
+            <source>Plain</source>
+            <translation>ساده</translation>
         </message>
         <message>
             <source>List density</source>
@@ -436,22 +452,6 @@
         <message>
             <source>Comfortable</source>
             <translation>راحت</translation>
-        </message>
-        <message>
-            <source>Grid view in Drive</source>
-            <translation>دید شبکه در دیسک</translation>
-        </message>
-        <message>
-            <source>Preview</source>
-            <translation>پیش نمایش</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>اسناد</translation>
-        </message>
-        <message>
-            <source>Folder</source>
-            <translation>پوشه</translation>
         </message>
         <message>
             <source>Text size</source>
@@ -484,6 +484,14 @@
         <message>
             <source>Reset size and spacing</source>
             <translation>بازنشانی اندازه و فاصله</translation>
+        </message>
+        <message>
+            <source>Files</source>
+            <translation>فایل ها</translation>
+        </message>
+        <message>
+            <source>Grid view in Drive</source>
+            <translation>دید شبکه در دیسک</translation>
         </message>
     </context>
     <context>
@@ -589,7 +597,22 @@
         </message>
     </context>
     <context>
+        <name>CloudBrowserPage</name>
+        <message>
+            <source>Cloud drive</source>
+            <translation>درایو ابر</translation>
+        </message>
+    </context>
+    <context>
         <name>CloudFileRow</name>
+        <message>
+            <source>Selected</source>
+            <translation>انتخاب شده</translation>
+        </message>
+        <message>
+            <source>Select items</source>
+            <translation>موارد را انتخاب کنید</translation>
+        </message>
         <message>
             <source>Folder access</source>
             <translation>دسترسی به پوشه</translation>
@@ -627,14 +650,6 @@
             <translation>%1 · غیر آنلاین</translation>
         </message>
         <message>
-            <source>Selected</source>
-            <translation>انتخاب شده</translation>
-        </message>
-        <message>
-            <source>Select items</source>
-            <translation>موارد را انتخاب کنید</translation>
-        </message>
-        <message>
             <source>Actions for %1</source>
             <translation>اقدامات برای %1</translation>
         </message>
@@ -642,8 +657,12 @@
     <context>
         <name>CloudGridTile</name>
         <message>
-            <source>Available offline</source>
-            <translation>در دسترس نیست</translation>
+            <source>Selected</source>
+            <translation>انتخاب شده</translation>
+        </message>
+        <message>
+            <source>Select items</source>
+            <translation>موارد را انتخاب کنید</translation>
         </message>
         <message>
             <source>Details</source>
@@ -662,20 +681,44 @@
             <translation>اقدامات بیشتر</translation>
         </message>
         <message>
-            <source>Selected</source>
-            <translation>انتخاب شده</translation>
-        </message>
-        <message>
-            <source>Select items</source>
-            <translation>موارد را انتخاب کنید</translation>
-        </message>
-        <message>
             <source>Actions for %1</source>
             <translation>اقدامات برای %1</translation>
+        </message>
+        <message>
+            <source>Available offline</source>
+            <translation>در دسترس نیست</translation>
         </message>
     </context>
     <context>
         <name>CloudWorkspace</name>
+        <message>
+            <source>Select up to %1 items</source>
+            <translation>تا %1 کالا را انتخاب کنید</translation>
+        </message>
+        <message>
+            <source>Select all</source>
+            <translation>همه را انتخاب کنید</translation>
+        </message>
+        <message>
+            <source>Favourites</source>
+            <translation>محبوبیت ها</translation>
+        </message>
+        <message>
+            <source>Recent files</source>
+            <translation>فایل های اخیر</translation>
+        </message>
+        <message>
+            <source>Shared</source>
+            <translation>اشتراک گذاری</translation>
+        </message>
+        <message>
+            <source>Rubbish Bin</source>
+            <translation>سطل زباله</translation>
+        </message>
+        <message>
+            <source>Photos</source>
+            <translation>عکس ها</translation>
+        </message>
         <message>
             <source>Search</source>
             <translation>جستجو</translation>
@@ -701,10 +744,6 @@
             <translation>%1 انتخاب شده</translation>
         </message>
         <message>
-            <source>Select up to %1 items</source>
-            <translation>تا %1 کالا را انتخاب کنید</translation>
-        </message>
-        <message>
             <source>Use this folder</source>
             <translation>از این پوشه استفاده کنید</translation>
         </message>
@@ -717,8 +756,12 @@
             <translation>بارگذاری</translation>
         </message>
         <message>
-            <source>Select all</source>
-            <translation>همه را انتخاب کنید</translation>
+            <source>Offline</source>
+            <translation>آف لائن</translation>
+        </message>
+        <message>
+            <source>Select items</source>
+            <translation>موارد را انتخاب کنید</translation>
         </message>
         <message>
             <source>Search cloud drive</source>
@@ -737,8 +780,8 @@
             <translation>پوشه ها</translation>
         </message>
         <message>
-            <source>Photos</source>
-            <translation>عکس ها</translation>
+            <source>Filters</source>
+            <translation>Filters</translation>
         </message>
         <message>
             <source>Videos</source>
@@ -755,6 +798,10 @@
         <message>
             <source>Links</source>
             <translation>لینک ها</translation>
+        </message>
+        <message>
+            <source>File Requests</source>
+            <translation>درخواست های فایل</translation>
         </message>
         <message>
             <source>Open a different destination folder.</source>
@@ -816,38 +863,6 @@
             <source>Load more</source>
             <translation>باردار شدن بیشتر</translation>
         </message>
-        <message>
-            <source>Favourites</source>
-            <translation>محبوبیت ها</translation>
-        </message>
-        <message>
-            <source>Recent files</source>
-            <translation>فایل های اخیر</translation>
-        </message>
-        <message>
-            <source>Shared</source>
-            <translation>اشتراک گذاری</translation>
-        </message>
-        <message>
-            <source>Rubbish Bin</source>
-            <translation>سطل زباله</translation>
-        </message>
-        <message>
-            <source>Select items</source>
-            <translation>موارد را انتخاب کنید</translation>
-        </message>
-        <message>
-            <source>File Requests</source>
-            <translation>درخواست های فایل</translation>
-        </message>
-        <message>
-            <source>Offline</source>
-            <translation>آف لائن</translation>
-        </message>
-        <message>
-            <source>Filters</source>
-            <translation>Filters</translation>
-        </message>
     </context>
     <context>
         <name>ContactSecurityPage</name>
@@ -875,10 +890,6 @@
     <context>
         <name>CoverPage</name>
         <message>
-            <source>Cloud drive</source>
-            <translation>درایو ابر</translation>
-        </message>
-        <message>
             <source>Sync and backup</source>
             <translation>همگام سازی و پشتیبان گیری</translation>
         </message>
@@ -889,6 +900,10 @@
         <message>
             <source>Uploading</source>
             <translation>بارگذاری</translation>
+        </message>
+        <message>
+            <source>Cloud drive</source>
+            <translation>درایو ابر</translation>
         </message>
     </context>
     <context>
@@ -984,6 +999,10 @@
     <context>
         <name>DeviceFolderPage</name>
         <message>
+            <source>Choose folder</source>
+            <translation>Choose folder</translation>
+        </message>
+        <message>
             <source>Use this folder</source>
             <translation>از این پوشه استفاده کنید</translation>
         </message>
@@ -991,48 +1010,110 @@
             <source>Up one folder</source>
             <translation>یک پوشه بالا</translation>
         </message>
+    </context>
+    <context>
+        <name>DeviceLocations</name>
         <message>
-            <source>Choose folder</source>
-            <translation>Choose folder</translation>
+            <source>Location</source>
+            <translation>مکان</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>دانلود</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>اسناد</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>عکس ها</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>ویدیو ها</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>موسیقی</translation>
+        </message>
+        <message>
+            <source>Memory card</source>
+            <translation>Memory card</translation>
+        </message>
+        <message>
+            <source>Internal storage</source>
+            <translation>Internal storage</translation>
+        </message>
+        <message>
+            <source>Public</source>
+            <translation>Public</translation>
+        </message>
+    </context>
+    <context>
+        <name>DriveFilesPage</name>
+        <message>
+            <source>Browse Drive from Files</source>
+            <translation>مرور درایو از برنامهٔ فایل‌ها</translation>
+        </message>
+        <message>
+            <source>Live MEGA Drive</source>
+            <translation>دسترسی مستقیم به درایو MEGA</translation>
+        </message>
+        <message>
+            <source>Copy folder path</source>
+            <translation>کپی مسیر پوشه</translation>
+        </message>
+        <message>
+            <source>Local folder</source>
+            <translation>پوشهٔ محلی</translation>
+        </message>
+        <message>
+            <source>Open local folder</source>
+            <translation>پوشه محلی را باز کنید</translation>
+        </message>
+        <message>
+            <source>Sync now</source>
+            <translation>هم زماني</translation>
+        </message>
+        <message>
+            <source>Download-only sync</source>
+            <translation>همگام سازی فقط برای دانلود</translation>
+        </message>
+        <message>
+            <source>Choose cloud folder</source>
+            <translation>انتخاب پوشهٔ ابری</translation>
         </message>
     </context>
     <context>
         <name>DrivePullDownMenu</name>
         <message>
-            <source>Search shared files</source>
-            <translation>جستجو برای فایل های مشترک</translation>
+            <source>Select items</source>
+            <translation>موارد را انتخاب کنید</translation>
         </message>
         <message>
             <source>New folder</source>
             <translation>پوشه جدید</translation>
         </message>
         <message>
-            <source>Clear selection</source>
-            <translation>انتخاب واضح</translation>
-        </message>
-        <message>
-            <source>Select items</source>
-            <translation>موارد را انتخاب کنید</translation>
-        </message>
-        <message>
-            <source>Empty Rubbish Bin</source>
-            <translation>سطل زباله خالی</translation>
+            <source>Sort and view</source>
+            <translation>دسته بندی و مشاهده</translation>
         </message>
         <message>
             <source>Folder actions</source>
             <translation>فعالیت های پوشه</translation>
         </message>
         <message>
-            <source>Refresh</source>
-            <translation>تازه کردن</translation>
-        </message>
-        <message>
-            <source>Sort and view</source>
-            <translation>دسته بندی و مشاهده</translation>
+            <source>Search shared files</source>
+            <translation>جستجو برای فایل های مشترک</translation>
         </message>
         <message>
             <source>Upload to shared folder</source>
             <translation>بارگذاری به پوشه مشترک</translation>
+        </message>
+        <message>
+            <source>Empty Rubbish Bin</source>
+            <translation>سطل زباله خالی</translation>
         </message>
         <message>
             <source>Albums</source>
@@ -1043,12 +1124,47 @@
             <translation>تماس ها و اطلاعیه ها</translation>
         </message>
         <message>
+            <source>Refresh</source>
+            <translation>تازه کردن</translation>
+        </message>
+        <message>
+            <source>Clear selection</source>
+            <translation>انتخاب واضح</translation>
+        </message>
+        <message>
             <source>Actions</source>
             <translation>اقدامات</translation>
         </message>
         <message>
             <source>Exit selection</source>
             <translation>انتخاب خروج</translation>
+        </message>
+    </context>
+    <context>
+        <name>DriveShortcuts</name>
+        <message>
+            <source>Favourites</source>
+            <translation>محبوبیت ها</translation>
+        </message>
+        <message>
+            <source>Recent files</source>
+            <translation>فایل های اخیر</translation>
+        </message>
+        <message>
+            <source>Shared</source>
+            <translation>اشتراک گذاری</translation>
+        </message>
+        <message>
+            <source>Rubbish Bin</source>
+            <translation>سطل زباله</translation>
+        </message>
+        <message>
+            <source>Photos</source>
+            <translation>عکس ها</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>تنظیمات</translation>
         </message>
     </context>
     <context>
@@ -1088,10 +1204,6 @@
         <message>
             <source>Accept files only</source>
             <translation>فقط پرونده ها رو قبول کن</translation>
-        </message>
-        <message>
-            <source>Contributors can upload files individually.</source>
-            <translation>مشارکت کنندگان می توانند فایل ها را به صورت جداگانه اپلوڈ کنند.</translation>
         </message>
     </context>
     <context>
@@ -1436,6 +1548,18 @@
             <translation>فعالیت های پوشه</translation>
         </message>
         <message>
+            <source>New folder</source>
+            <translation>پوشه جدید</translation>
+        </message>
+        <message>
+            <source>Sort and view</source>
+            <translation>دسته بندی و مشاهده</translation>
+        </message>
+        <message>
+            <source>Refresh folder</source>
+            <translation>پوشه تازه</translation>
+        </message>
+        <message>
             <source>Make folder available offline</source>
             <translation>پوشه ها را از طریق اینترنت در دسترس قرار دهید</translation>
         </message>
@@ -1458,18 +1582,6 @@
         <message>
             <source>Import MEGA link</source>
             <translation>واردات MEGA لینک</translation>
-        </message>
-        <message>
-            <source>Refresh folder</source>
-            <translation>پوشه تازه</translation>
-        </message>
-        <message>
-            <source>New folder</source>
-            <translation>پوشه جدید</translation>
-        </message>
-        <message>
-            <source>Sort and view</source>
-            <translation>دسته بندی و مشاهده</translation>
         </message>
     </context>
     <context>
@@ -1853,8 +1965,20 @@
             <translation>زمان کارکن ها از حد گذشته</translation>
         </message>
         <message>
+            <source>Moved.</source>
+            <translation>حرکت کرد</translation>
+        </message>
+        <message>
+            <source>Could not move the offline vault.</source>
+            <translation>انتقال مخزن آفلاین ممکن نشد.</translation>
+        </message>
+        <message>
             <source>Could not apply transfer speed settings.</source>
             <translation>نتونستم تنظیمات سرعت انتقال رو اجرا کنم</translation>
+        </message>
+        <message>
+            <source>Open DriveFish M</source>
+            <translation>مگافيش باز</translation>
         </message>
         <message>
             <source>Cannot disable core dumps (errno %1). No login attempted.</source>
@@ -1913,10 +2037,6 @@
             <translation>نتونستم صف حفاظت شده انتقال رو حفظ کنم</translation>
         </message>
         <message>
-            <source>Could not prepare this download. Check the file, destination and available space.</source>
-            <translation>نتونستم اين دانلود رو آماده کنم.فايل، مقصد و فضاي موجود رو چک کن</translation>
-        </message>
-        <message>
             <source>A file with that name already exists in the destination folder.</source>
             <translation>یک فایل با این نام در حال حاضر در پوشه مقصد وجود دارد.</translation>
         </message>
@@ -1967,10 +2087,6 @@
         <message>
             <source>Preparing large upload…</source>
             <translation>آماده کردن بارگذاری بزرگ...</translation>
-        </message>
-        <message>
-            <source>Could not stage the selected file. Check its name, size, permissions and available RAM.</source>
-            <translation>نتونستم فایل انتخاب شده رو به صورت مرحله ای برسونم. اسمش، اندازه اش، مجوزها و رام موجودش رو چک کن</translation>
         </message>
         <message>
             <source>Could not clear private upload staging.</source>
@@ -2041,16 +2157,16 @@
             <translation>...تحقق از فایل های دانلود شده</translation>
         </message>
         <message>
+            <source>Pausing…</source>
+            <translation>... توقف</translation>
+        </message>
+        <message>
             <source>Paused</source>
             <translation>توقف</translation>
         </message>
         <message>
             <source>Resuming…</source>
             <translation>ادامه میدم...</translation>
-        </message>
-        <message>
-            <source>Pausing…</source>
-            <translation>... توقف</translation>
         </message>
         <message>
             <source>Copying %1 / %2 MiB</source>
@@ -2185,12 +2301,12 @@
             <translation>رد شد</translation>
         </message>
         <message>
-            <source>Download refused: file changed, limit reached or insufficient storage.</source>
-            <translation>دانلود رد شده: فایل تغییر کرده، حد محدود به دست آمده یا ذخیره سازی کافی نیست.</translation>
-        </message>
-        <message>
             <source>The file was saved. The private download progress folder could not be removed.</source>
             <translation>فایل ذخیره شده بود. پوشه ی پیشرفت دانلود خصوصی نمی توان حذف کرد.</translation>
+        </message>
+        <message>
+            <source>Could not clear private download staging.</source>
+            <translation>نتونستم مرحله ي دانلود خصوصي رو پاک کنم</translation>
         </message>
         <message>
             <source>Saved in Downloads.</source>
@@ -2275,10 +2391,6 @@
             <translation>کپی شده</translation>
         </message>
         <message>
-            <source>Moved.</source>
-            <translation>حرکت کرد</translation>
-        </message>
-        <message>
             <source>Favourites updated.</source>
             <translation>محبوبيت ها به روز شده</translation>
         </message>
@@ -2289,10 +2401,6 @@
         <message>
             <source>Moved to Rubbish Bin.</source>
             <translation>به سمت کوسه ي زباله منتقل شد</translation>
-        </message>
-        <message>
-            <source>Cloud change refused: name collision, changed item or unavailable destination.</source>
-            <translation>تغییر ابر رد شد: برخورد نام، تغییر آیتم یا مقصد غیر قابل دسترس.</translation>
         </message>
         <message>
             <source>Signed out of MEGA.</source>
@@ -2459,6 +2567,14 @@
             <translation>نمیتونم حافظه رو قبل از باز کردن ورود ذخیره شده محافظت کنم</translation>
         </message>
         <message>
+            <source>Moving encrypted offline storage…</source>
+            <translation>در حال انتقال فضای ذخیره‌سازی رمزنگاری‌شدهٔ آفلاین…</translation>
+        </message>
+        <message>
+            <source>Reconnect the memory card or restore the offline storage folder.</source>
+            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
+        </message>
+        <message>
             <source>Encrypted copies are stored on this device.</source>
             <translation>کپی های رمزگذاری شده در این دستگاه ذخیره می شوند.</translation>
         </message>
@@ -2619,10 +2735,6 @@
             <translation>فایل محلی گم شده یا هیچ بیننده نصب نشده ای قادر به باز کردنش نیست.</translation>
         </message>
         <message>
-            <source>Check the account details, MEGA email link or recovery key and try again.</source>
-            <translation>اطلاعات حساب، لینک ایمیل MEGA یا کلید بازیابی را چک کنید و دوباره امتحان کنید.</translation>
-        </message>
-        <message>
             <source>Contacting MEGA…</source>
             <translation>با مگا تماس بگيرم</translation>
         </message>
@@ -2651,12 +2763,16 @@
             <translation>%1 استفاده شده · %2 در دسترس</translation>
         </message>
         <message>
-            <source>Offline storage limit updated.</source>
-            <translation>محدوده ذخیره سازی غیر آنلاین به روز شده</translation>
+            <source>Phone</source>
+            <translation>تلفن</translation>
         </message>
         <message>
             <source>Could not change the limit. Make sure it is above the space currently used.</source>
             <translation>نتونستم حد رو عوض کنم مطمئن شو که بالاتر از فضای فعلی هست</translation>
+        </message>
+        <message>
+            <source>Offline storage limit updated.</source>
+            <translation>محدوده ذخیره سازی غیر آنلاین به روز شده</translation>
         </message>
         <message>
             <source>Offline copy removed.</source>
@@ -2823,10 +2939,6 @@
             <translation>یک فایل تغییر کرده یا نمی توان آن را دانلود کرد.</translation>
         </message>
         <message>
-            <source>Could not clear private download staging.</source>
-            <translation>نتونستم مرحله ي دانلود خصوصي رو پاک کنم</translation>
-        </message>
-        <message>
             <source>Could not encrypt the offline file.</source>
             <translation>نتونستم فایل آفلاين رو رمزنگاري کنم</translation>
         </message>
@@ -2861,6 +2973,22 @@
         <message>
             <source>Finish or discard the pending upload before adding more files.</source>
             <translation>قبل از اضافه کردن فایل های بیشتر، بارگذاری منتظر را تمام کنید یا حذف کنید.</translation>
+        </message>
+        <message>
+            <source>Choose readable files or folders with distinct names.</source>
+            <translation>Choose readable files or folders with distinct names.</translation>
+        </message>
+        <message>
+            <source>Resume or remove the interrupted folder copy in Transfers.</source>
+            <translation>در بخش انتقال‌ها، کپی متوقف‌شدهٔ پوشه را ادامه دهید یا حذف کنید.</translation>
+        </message>
+        <message>
+            <source>Upload selection complete.</source>
+            <translation>Upload selection complete.</translation>
+        </message>
+        <message>
+            <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
+            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
         </message>
         <message>
             <source>Sailfish Share opened DriveFish M without delivering a file. Try sharing from Documents or Downloads.</source>
@@ -2955,12 +3083,16 @@
             <translation>نتونستم از نظر نظريه هاي جريان خصوصي استفاده کنم</translation>
         </message>
         <message>
-            <source>Use Export and open to view this file in another app.</source>
-            <translation>با استفاده از Export و باز کردن این فایل را در برنامه دیگری مشاهده کنید.</translation>
+            <source>Not enough private preview space.</source>
+            <translation>فضای خصوصی کافی برای پیش‌نمایش وجود ندارد.</translation>
         </message>
         <message>
             <source>Could not authenticate the offline copy.</source>
             <translation>نتونستم کپي آفلاين رو تاييد کنم</translation>
+        </message>
+        <message>
+            <source>Use Export and open to view this file in another app.</source>
+            <translation>با استفاده از Export و باز کردن این فایل را در برنامه دیگری مشاهده کنید.</translation>
         </message>
         <message>
             <source>Could not clear private preview staging.</source>
@@ -2989,6 +3121,10 @@
         <message>
             <source>Preview unavailable. Use Open in Sailfish from the file's actions.</source>
             <translation>پیش نمایش در دسترس نیست از کاراي پرونده استفاده کن</translation>
+        </message>
+        <message>
+            <source>Cloud Drive</source>
+            <translation>درایو ابری</translation>
         </message>
         <message>
             <source>That folder already has a sync pair.</source>
@@ -3043,6 +3179,14 @@
             <translation>با وای فای وصل شوید تا شروع به کپی کردن این پوشه کنید.</translation>
         </message>
         <message>
+            <source>Queued upload could not be confirmed. Inspect its cloud destination before retrying.</source>
+            <translation>.پرداخت قطار تایید نشد. قبل از دوباره تلاش، مقصد ابرش رو بررسی کن</translation>
+        </message>
+        <message>
+            <source>The local sync folder or checkpoint is unavailable.</source>
+            <translation>پوشه همگام سازی محلی یا نقطه بازرسی در دسترس نیست.</translation>
+        </message>
+        <message>
             <source>Creating the destination folder…</source>
             <translation>...توليد پوشه مقصد</translation>
         </message>
@@ -3081,10 +3225,6 @@
         <message>
             <source>Connect the charger to start this camera backup.</source>
             <translation>شارژر رو وصل کن تا این دوربین پشتیبان بشه</translation>
-        </message>
-        <message>
-            <source>The local sync folder or checkpoint is unavailable.</source>
-            <translation>پوشه همگام سازی محلی یا نقطه بازرسی در دسترس نیست.</translation>
         </message>
         <message>
             <source>Checking the camera roll…</source>
@@ -3157,6 +3297,10 @@
         <message>
             <source>Could not clear private sync upload staging.</source>
             <translation>نتونستم مرحله ي اپلود همگامي خصوصي رو پاک کنم</translation>
+        </message>
+        <message>
+            <source>Unexpected queued upload reply.</source>
+            <translation>پاسخ ارسال قطار غیر منتظره</translation>
         </message>
         <message>
             <source>Unexpected sync reply.</source>
@@ -3315,10 +3459,6 @@
             <translation>فعالیت حساب در دسترس نیست</translation>
         </message>
         <message>
-            <source>The public link or folder could not be opened. Check the key, password and link expiry.</source>
-            <translation>لینک یا پوشه عمومی باز نشد. کلید، رمز عبور و انقضاء لینک را بررسی کنید.</translation>
-        </message>
-        <message>
             <source>Albums are unavailable.</source>
             <translation>آلبوم ها در دسترس نیستند.</translation>
         </message>
@@ -3333,10 +3473,6 @@
         <message>
             <source>File details are unavailable.</source>
             <translation>جزئیات پرونده در دسترس نیست</translation>
-        </message>
-        <message>
-            <source>MEGA refused the operation. Check the item, permissions and destination.</source>
-            <translation>ميگا از اين عمليات رد کرد، امتياز ها و مقصد رو چک کن</translation>
         </message>
         <message>
             <source>Invalid MEGA plans reply.</source>
@@ -3445,6 +3581,10 @@
             <translation>از یک توصیف تا 3000 بایت UTF-8 استفاده کنید.</translation>
         </message>
         <message>
+            <source>The default download folder is unavailable.</source>
+            <translation>The default download folder is unavailable.</translation>
+        </message>
+        <message>
             <source>The protected queue holds up to %1 items. Reduce the selection or run the queue.</source>
             <translation>صف محافظت شده تا %1 عنصر را نگه دارد. انتخاب را کاهش دهید یا صف را اجرا کنید.</translation>
         </message>
@@ -3515,6 +3655,10 @@
             <translation>منبع صف در دسترس نیست. این عنصر را حذف کنید و فایل را دوباره اضافه کنید.</translation>
         </message>
         <message>
+            <source>The queued file changed or could not be prepared. Remove it and add the current copy.</source>
+            <translation>فایل صف تغییر کرده یا نمی توان آماده کرد. آن را حذف کنید و نسخه فعلی را اضافه کنید.</translation>
+        </message>
+        <message>
             <source>Could not prepare resumable upload. Check the original file and space in Downloads.</source>
             <translation>نتونستم اپلود مجدد را آماده کنم. فایل اصلی و فضای دانلود را بررسی کنید.</translation>
         </message>
@@ -3527,12 +3671,16 @@
             <translation>بارگذاری قطار در دسترس نیست. فایل منبع و حافظه موجود را بررسی کنید.</translation>
         </message>
         <message>
-            <source>The queued file changed or could not be prepared. Remove it and add the current copy.</source>
-            <translation>فایل صف تغییر کرده یا نمی توان آماده کرد. آن را حذف کنید و نسخه فعلی را اضافه کنید.</translation>
-        </message>
-        <message>
             <source>The queued download is unavailable.</source>
             <translation>دانلود قطار در دسترس نیست.</translation>
+        </message>
+        <message>
+            <source>The queued download folder is unavailable.</source>
+            <translation>The queued download folder is unavailable.</translation>
+        </message>
+        <message>
+            <source>Could not prepare the queued download in its destination folder.</source>
+            <translation>Could not prepare the queued download in its destination folder.</translation>
         </message>
         <message>
             <source>Could not prepare the queued download.</source>
@@ -3575,6 +3723,10 @@
             <translation>نتایج انتقال قطار ناشناخته</translation>
         </message>
         <message>
+            <source>Saved in the destination folder</source>
+            <translation>Saved in the destination folder</translation>
+        </message>
+        <message>
             <source>The transfer stopped or could not be saved.</source>
             <translation>انتقال متوقف شده يا نميتونست نجات بشه</translation>
         </message>
@@ -3587,20 +3739,16 @@
             <translation>بعضی از انتقال ها نمیتونن ذخیره شوند.</translation>
         </message>
         <message>
-            <source>Unexpected queued upload reply.</source>
-            <translation>پاسخ ارسال قطار غیر منتظره</translation>
-        </message>
-        <message>
-            <source>Queued upload could not be confirmed. Inspect its cloud destination before retrying.</source>
-            <translation>.پرداخت قطار تایید نشد. قبل از دوباره تلاش، مقصد ابرش رو بررسی کن</translation>
+            <source>Protected transfer queue unavailable.</source>
+            <translation>صف انتقال محافظت شده در دسترس نیست</translation>
         </message>
         <message>
             <source>Upload refused. Check the cloud destination for a name collision.</source>
             <translation>بارگذاری رد شد، هدف ابری رو چک کن تا اسم تصادف کنه</translation>
         </message>
         <message>
-            <source>Protected transfer queue unavailable.</source>
-            <translation>صف انتقال محافظت شده در دسترس نیست</translation>
+            <source>Could not save the file in the destination folder.</source>
+            <translation>Could not save the file in the destination folder.</translation>
         </message>
         <message>
             <source>Could not clear private transfer staging.</source>
@@ -3715,10 +3863,6 @@
             <translation>نتیجه درخواست فایل تایید نشد. قبل از دوباره تلاش، درخواست های فایل را در MEGA بررسی کنید.</translation>
         </message>
         <message>
-            <source>MEGA declined the request. Check whether the folder already has a request, share or public link.</source>
-            <translation>میگا درخواست را رد کرد. بررسی کنید که آیا پوشه قبلاً یک درخواست، اشتراک یا لینک عمومی دارد.</translation>
-        </message>
-        <message>
             <source>This File Request is unavailable. Check its current status on MEGA.</source>
             <translation>این درخواست فایل در دسترس نیست. وضعیت فعلی آن را در MEGA بررسی کنید.</translation>
         </message>
@@ -3775,72 +3919,72 @@
             <translation>مگافيش قفل شده</translation>
         </message>
         <message>
-            <source>Cloud Drive</source>
-            <translation>درایو ابری</translation>
+            <source>Profile cleanup interrupted.</source>
+            <translation>پاک‌سازی نمایه متوقف شد.</translation>
         </message>
         <message>
-            <source>Resume or remove the interrupted folder copy in Transfers.</source>
-            <translation>در بخش انتقال‌ها، کپی متوقف‌شدهٔ پوشه را ادامه دهید یا حذف کنید.</translation>
+            <source>Could not prepare this download. Check the file, destination, and available space.</source>
+            <translation>نتونستم اين دانلود رو آماده کنم.فايل، مقصد و فضاي موجود رو چک کن</translation>
         </message>
         <message>
-            <source>Not enough private preview space.</source>
-            <translation>فضای خصوصی کافی برای پیش‌نمایش وجود ندارد.</translation>
+            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
+            <translation>نتونستم فایل انتخاب شده رو به صورت مرحله ای برسونم. اسمش، اندازه اش، مجوزها و رام موجودش رو چک کن</translation>
         </message>
         <message>
-            <source>Moving encrypted offline storage…</source>
-            <translation>در حال انتقال فضای ذخیره‌سازی رمزنگاری‌شدهٔ آفلاین…</translation>
+            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
+            <translation>دانلود رد شده: فایل تغییر کرده، حد محدود به دست آمده یا ذخیره سازی کافی نیست.</translation>
         </message>
         <message>
-            <source>Phone</source>
-            <translation>تلفن</translation>
+            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
+            <translation>تغییر ابر رد شد: برخورد نام، تغییر آیتم یا مقصد غیر قابل دسترس.</translation>
         </message>
         <message>
-            <source>Could not move the offline vault.</source>
-            <translation>انتقال مخزن آفلاین ممکن نشد.</translation>
+            <source>Device security code was not verified.</source>
+            <translation>کد امنیتی دستگاه تأیید نشد.</translation>
         </message>
         <message>
-            <source>Open DriveFish M</source>
-            <translation>مگافيش باز</translation>
+            <source>Remove saved sign-in</source>
+            <translation>حذف ثبت نام ذخیره شده</translation>
         </message>
         <message>
-            <source>Choose readable files or folders with distinct names.</source>
-            <translation>Choose readable files or folders with distinct names.</translation>
+            <source>Could not save this sign-in.</source>
+            <translation>این ورود ذخیره نشد.</translation>
         </message>
         <message>
-            <source>Upload selection complete.</source>
-            <translation>Upload selection complete.</translation>
+            <source>Finish the shared upload before saving this sign-in.</source>
+            <translation>پیش از ذخیرهٔ ورود، بارگذاری فایل‌های هم‌رسانی‌شده را تمام کنید.</translation>
         </message>
         <message>
-            <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
-            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
+            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
+            <translation>اطلاعات حساب، لینک ایمیل MEGA یا کلید بازیابی را چک کنید و دوباره امتحان کنید.</translation>
         </message>
         <message>
-            <source>The default download folder is unavailable.</source>
-            <translation>The default download folder is unavailable.</translation>
+            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
+            <translation>لینک یا پوشه عمومی باز نشد. کلید، رمز عبور و انقضاء لینک را بررسی کنید.</translation>
         </message>
         <message>
-            <source>The queued download folder is unavailable.</source>
-            <translation>The queued download folder is unavailable.</translation>
+            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
+            <translation>ميگا از اين عمليات رد کرد، امتياز ها و مقصد رو چک کن</translation>
         </message>
         <message>
-            <source>Could not prepare the queued download in its destination folder.</source>
-            <translation>Could not prepare the queued download in its destination folder.</translation>
-        </message>
-        <message>
-            <source>Saved in the destination folder</source>
-            <translation>Saved in the destination folder</translation>
-        </message>
-        <message>
-            <source>Could not save the file in the destination folder.</source>
-            <translation>Could not save the file in the destination folder.</translation>
-        </message>
-        <message>
-            <source>Reconnect the memory card or restore the offline storage folder.</source>
-            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
+            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
+            <translation>میگا درخواست را رد کرد. بررسی کنید که آیا پوشه قبلاً یک درخواست، اشتراک یا لینک عمومی دارد.</translation>
         </message>
     </context>
     <context>
         <name>LiveAccountPage</name>
+        <message>
+            <source>Cloud drive</source>
+            <translation>درایو ابر</translation>
+        </message>
+        <message>
+            <source>Create MEGA account</source>
+            <translation>ایجاد حساب MEGA</translation>
+        </message>
+        <message>
+            <source>Recover MEGA account</source>
+            <translation>حساب MEGA را بازیافت کنید</translation>
+        </message>
         <message>
             <source>Two-step verification</source>
             <translation>بررسی دو مرحله ای</translation>
@@ -3878,18 +4022,6 @@
             <translation>با رمز عبور وارد شوید</translation>
         </message>
         <message>
-            <source>Offline files</source>
-            <translation>فایل های غیر آنلاین</translation>
-        </message>
-        <message>
-            <source>Remove saved sign-in</source>
-            <translation>حذف ثبت نام ذخیره شده</translation>
-        </message>
-        <message>
-            <source>MEGA accounts</source>
-            <translation>حساب های MEGA</translation>
-        </message>
-        <message>
             <source>Email address</source>
             <translation>آدرس ایمیل</translation>
         </message>
@@ -3898,16 +4030,12 @@
             <translation>رمز عبور</translation>
         </message>
         <message>
+            <source>Remember sign-in</source>
+            <translation>يادت باشه که وارد شده</translation>
+        </message>
+        <message>
             <source>Sign in</source>
             <translation>وارد شوید</translation>
-        </message>
-        <message>
-            <source>Create MEGA account</source>
-            <translation>ایجاد حساب MEGA</translation>
-        </message>
-        <message>
-            <source>Recover MEGA account</source>
-            <translation>حساب MEGA را بازیافت کنید</translation>
         </message>
         <message>
             <source>Authentication code</source>
@@ -3922,6 +4050,22 @@
             <translation>ثبت نام را لغو کنید</translation>
         </message>
         <message>
+            <source>Clean up saved profile</source>
+            <translation>پاک‌سازی نمایهٔ ذخیره‌شده</translation>
+        </message>
+        <message>
+            <source>Start a fresh sign-in</source>
+            <translation>شروع ورود تازه</translation>
+        </message>
+        <message>
+            <source>Offline files</source>
+            <translation>فایل های غیر آنلاین</translation>
+        </message>
+        <message>
+            <source>MEGA accounts</source>
+            <translation>حساب های MEGA</translation>
+        </message>
+        <message>
             <source>The cloud drive could not load.</source>
             <translation>دستگاه ابر نتونست بارش کنه</translation>
         </message>
@@ -3929,16 +4073,16 @@
             <source>Sign out</source>
             <translation>از اينجا خارج شو</translation>
         </message>
-        <message>
-            <source>Cloud drive</source>
-            <translation>درایو ابر</translation>
-        </message>
     </context>
     <context>
         <name>MediaViewport</name>
         <message>
             <source>%1 / %2</source>
             <translation>%1 / %2</translation>
+        </message>
+        <message>
+            <source>Loading media…</source>
+            <translation>در حال بارگیری رسانه…</translation>
         </message>
         <message>
             <source>Back 15 seconds</source>
@@ -3955,10 +4099,6 @@
         <message>
             <source>Forward 15 seconds</source>
             <translation>15 ثانیه جلوتر</translation>
-        </message>
-        <message>
-            <source>Loading media…</source>
-            <translation>در حال بارگیری رسانه…</translation>
         </message>
     </context>
     <context>
@@ -3988,16 +4128,16 @@
             <translation>این پیش نمایش پی دی اف از مرورگر پی دی اف اسناد Sailfish استفاده می کند.</translation>
         </message>
         <message>
+            <source>This video could not be played here. Try opening it in Sailfish.</source>
+            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
+        </message>
+        <message>
             <source>This file could not be opened in DriveFish M.</source>
             <translation>اين پرونده رو نمي تونيم در ميگا فيش باز کنيم</translation>
         </message>
         <message>
             <source>Open in Sailfish</source>
             <translation>باز در ماهی های سیلاب</translation>
-        </message>
-        <message>
-            <source>This video could not be played here. Try opening it in Sailfish.</source>
-            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
     </context>
     <context>
@@ -4045,6 +4185,14 @@
     <context>
         <name>OfflineFilePage</name>
         <message>
+            <source>Details</source>
+            <translation>جزئیات</translation>
+        </message>
+        <message>
+            <source>Actions</source>
+            <translation>اقدامات</translation>
+        </message>
+        <message>
             <source>Preview in DriveFish M</source>
             <translation>پیش نمایش در میگافیش</translation>
         </message>
@@ -4063,14 +4211,6 @@
         <message>
             <source>Upload edit as a new cloud version</source>
             <translation>ویرایش را به عنوان نسخه جدید ابر آپلود کنید</translation>
-        </message>
-        <message>
-            <source>Details</source>
-            <translation>جزئیات</translation>
-        </message>
-        <message>
-            <source>Actions</source>
-            <translation>اقدامات</translation>
         </message>
         <message>
             <source>Sync now</source>
@@ -4104,36 +4244,12 @@
             <translation>نگهدار</translation>
         </message>
         <message>
-            <source>Maximum saved data</source>
-            <translation>حداکثر داده های ذخیره شده</translation>
-        </message>
-        <message>
-            <source>Saved offline</source>
-            <translation>آفلاین ذخیره شد</translation>
-        </message>
-        <message>
-            <source>Available on %1</source>
-            <translation>فضای آزاد در %1</translation>
-        </message>
-        <message>
             <source>Move</source>
             <translation>انتقال</translation>
         </message>
         <message>
             <source>Storage</source>
             <translation>ذخیره سازی</translation>
-        </message>
-        <message>
-            <source>%1 kept free</source>
-            <translation>%1 خالی می‌ماند</translation>
-        </message>
-        <message>
-            <source>Move encrypted files locally.</source>
-            <translation>فایل‌های رمزنگاری‌شده را به‌صورت محلی منتقل کنید.</translation>
-        </message>
-        <message>
-            <source>Not enough free space.</source>
-            <translation>فضای آزاد کافی نیست.</translation>
         </message>
         <message>
             <source>Choose a storage folder</source>
@@ -4143,125 +4259,29 @@
             <source>Internal storage</source>
             <translation>Internal storage</translation>
         </message>
+        <message>
+            <source>Maximum saved data</source>
+            <translation>حداکثر داده های ذخیره شده</translation>
+        </message>
+        <message>
+            <source>%1 kept free</source>
+            <translation>%1 خالی می‌ماند</translation>
+        </message>
+        <message>
+            <source>Not enough free space.</source>
+            <translation>فضای آزاد کافی نیست.</translation>
+        </message>
+        <message>
+            <source>Saved offline</source>
+            <translation>آفلاین ذخیره شد</translation>
+        </message>
+        <message>
+            <source>Available on %1</source>
+            <translation>فضای آزاد در %1</translation>
+        </message>
     </context>
     <context>
         <name>OfflinePage</name>
-        <message>
-            <source>Copy diagnostic report</source>
-            <translation>کپی گزارش تشخیصی</translation>
-        </message>
-        <message>
-            <source>Unlock offline storage</source>
-            <translation>ذخیره سازی غیر فعال را باز کنید</translation>
-        </message>
-        <message>
-            <source>Remember sign-in</source>
-            <translation>يادت باشه که وارد شده</translation>
-        </message>
-        <message>
-            <source>In Drive, use an item's actions to save it for offline access. Tap Sync now here to refresh a copy.</source>
-            <translation>در درایو، از اقدامات یک عنصر برای ذخیره آن برای دسترسی غیر فعال استفاده کنید. برای تازه کردن کپی، اکنون روی همگام سازی کلیک کنید.</translation>
-        </message>
-        <message>
-            <source>Search offline files</source>
-            <translation>جستجو در فایل های غیر فعال</translation>
-        </message>
-        <message>
-            <source>Local edit</source>
-            <translation>ویرایش محلی</translation>
-        </message>
-        <message>
-            <source>%1 files · %2</source>
-            <translation>%1 فایل · %2</translation>
-        </message>
-        <message>
-            <source>Sync now</source>
-            <translation>هم زماني</translation>
-        </message>
-        <message>
-            <source>Export folder to Downloads</source>
-            <translation>صادر کردن پوشه به دانلود ها</translation>
-        </message>
-        <message>
-            <source>Exporting offline folder</source>
-            <translation>صادر کردن پوشه های غیر فعال</translation>
-        </message>
-        <message>
-            <source>Remove offline copy</source>
-            <translation>کپی های غیر فعال را حذف کنید</translation>
-        </message>
-        <message>
-            <source>Removing offline copy</source>
-            <translation>حذف کپی غیر فعال</translation>
-        </message>
-        <message>
-            <source>No matching offline files.</source>
-            <translation>هیچ فایل های غیر فعال مطابقت ندارد.</translation>
-        </message>
-        <message>
-            <source>Nothing here yet.</source>
-            <translation>هنوز چيزي اينجا نيست</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>انتقال</translation>
-        </message>
-        <message>
-            <source>Queue · %1</source>
-            <translation>صف · %1</translation>
-        </message>
-        <message>
-            <source>Sync and backup</source>
-            <translation>همگام سازی و پشتیبان گیری</translation>
-        </message>
-        <message>
-            <source>The download will continue when the connection returns.</source>
-            <translation>دانلود وقتي که اتصال دوباره برقرار بشه ادامه ميده</translation>
-        </message>
-        <message>
-            <source>The queue will retry when the connection returns.</source>
-            <translation>قطار وقتي که اتصال دوباره پيدا بشه دوباره تلاش ميکنه</translation>
-        </message>
-        <message>
-            <source>Clear search</source>
-            <translation>پاک کردن جستجو</translation>
-        </message>
-        <message>
-            <source>Offline</source>
-            <translation>آف لائن</translation>
-        </message>
-        <message>
-            <source>Queue and history</source>
-            <translation>صف و تاریخچه</translation>
-        </message>
-        <message>
-            <source>%1 conflicts to review</source>
-            <translation>%1 تعارضات مورد بررسی</translation>
-        </message>
-        <message>
-            <source>Two-way sync</source>
-            <translation>همگام سازی دو طرفه</translation>
-        </message>
-        <message>
-            <source>Camera backup</source>
-            <translation>پشتیبان دوربین</translation>
-        </message>
-        <message>
-            <source>Saved on this phone</source>
-            <translation>ذخیره‌شده در این تلفن</translation>
-        </message>
-        <message>
-            <source>Storage</source>
-            <translation>ذخیره سازی</translation>
-        </message>
-        <message>
-            <source>Offline storage</source>
-            <translation>ذخیره سازی غیر آنلاین</translation>
-        </message>
-        <message>
-            <source>Available offline</source>
-            <translation>در دسترس نیست</translation>
-        </message>
         <message>
             <source>All files</source>
             <translation>All files</translation>
@@ -4287,8 +4307,80 @@
             <translation>آرکائیو</translation>
         </message>
         <message>
+            <source>Local edit</source>
+            <translation>ویرایش محلی</translation>
+        </message>
+        <message>
+            <source>%1 files · %2</source>
+            <translation>%1 فایل · %2</translation>
+        </message>
+        <message>
+            <source>Search offline files</source>
+            <translation>جستجو در فایل های غیر فعال</translation>
+        </message>
+        <message>
+            <source>Clear search</source>
+            <translation>پاک کردن جستجو</translation>
+        </message>
+        <message>
+            <source>Sync now</source>
+            <translation>هم زماني</translation>
+        </message>
+        <message>
+            <source>Export folder to Downloads</source>
+            <translation>صادر کردن پوشه به دانلود ها</translation>
+        </message>
+        <message>
+            <source>Exporting offline folder</source>
+            <translation>صادر کردن پوشه های غیر فعال</translation>
+        </message>
+        <message>
+            <source>Remove offline copy</source>
+            <translation>کپی های غیر فعال را حذف کنید</translation>
+        </message>
+        <message>
+            <source>Removing offline copy</source>
+            <translation>حذف کپی غیر فعال</translation>
+        </message>
+        <message>
+            <source>Copy diagnostic report</source>
+            <translation>کپی گزارش تشخیصی</translation>
+        </message>
+        <message>
+            <source>Offline</source>
+            <translation>آف لائن</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>انتقال</translation>
+        </message>
+        <message>
+            <source>Sync and backup</source>
+            <translation>همگام سازی و پشتیبان گیری</translation>
+        </message>
+        <message>
+            <source>Offline storage</source>
+            <translation>ذخیره سازی غیر آنلاین</translation>
+        </message>
+        <message>
+            <source>Unlock offline storage</source>
+            <translation>ذخیره سازی غیر فعال را باز کنید</translation>
+        </message>
+        <message>
+            <source>Remember sign-in</source>
+            <translation>يادت باشه که وارد شده</translation>
+        </message>
+        <message>
             <source>File type</source>
             <translation>نوع فایل</translation>
+        </message>
+        <message>
+            <source>No matching offline files.</source>
+            <translation>هیچ فایل های غیر فعال مطابقت ندارد.</translation>
+        </message>
+        <message>
+            <source>Nothing here yet.</source>
+            <translation>هنوز چيزي اينجا نيست</translation>
         </message>
     </context>
     <context>
@@ -4407,12 +4499,12 @@
             <translation>باز کردن پی دی اف</translation>
         </message>
         <message>
-            <source>%1 of %2</source>
-            <translation>%1 از %2</translation>
-        </message>
-        <message>
             <source>Previous</source>
             <translation>قبلی</translation>
+        </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation>%1 از %2</translation>
         </message>
         <message>
             <source>Next</source>
@@ -4500,6 +4592,48 @@
         <message>
             <source>Storage</source>
             <translation>ذخیره سازی</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewZoom</name>
+        <message>
+            <source>Zoom out</source>
+            <translation>Zoom out</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Reset zoom</source>
+            <translation>Reset zoom</translation>
+        </message>
+        <message>
+            <source>Zoom in</source>
+            <translation>زوم کن</translation>
+        </message>
+    </context>
+    <context>
+        <name>ProfileCleanupDialog</name>
+        <message>
+            <source>Clean up saved profile</source>
+            <translation>پاک‌سازی نمایهٔ ذخیره‌شده</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>ادامه بده</translation>
+        </message>
+        <message>
+            <source>Delete encrypted offline copies</source>
+            <translation>حذف نسخه‌های آفلاین رمزگذاری‌شده</translation>
+        </message>
+        <message>
+            <source>Remove %1 from this phone?</source>
+            <translation>%1 از این تلفن حذف شود؟</translation>
+        </message>
+        <message>
+            <source>Removing the offline key makes any remaining copies unreadable.</source>
+            <translation>با حذف کلید آفلاین، نسخه‌های باقی‌مانده خواندنی نخواهند بود.</translation>
         </message>
     </context>
     <context>
@@ -4647,12 +4781,20 @@
             <translation>رد کردن پیشرفت دانلود</translation>
         </message>
         <message>
+            <source>Check cloud destination</source>
+            <translation>بررسی مقصد در فضای ابری</translation>
+        </message>
+        <message>
             <source>Retry now</source>
             <translation>حالا دوباره امتحان کن</translation>
         </message>
         <message>
             <source>Run this transfer next</source>
             <translation>بعدش اين انتقال رو انجام بده</translation>
+        </message>
+        <message>
+            <source>Allow upload retry</source>
+            <translation>اجازه به تلاش دوباره برای بارگذاری</translation>
         </message>
         <message>
             <source>Move to front</source>
@@ -4665,14 +4807,6 @@
         <message>
             <source>Remove from queue</source>
             <translation>از صف حذف</translation>
-        </message>
-        <message>
-            <source>Allow upload retry</source>
-            <translation>اجازه به تلاش دوباره برای بارگذاری</translation>
-        </message>
-        <message>
-            <source>Check cloud destination</source>
-            <translation>بررسی مقصد در فضای ابری</translation>
         </message>
     </context>
     <context>
@@ -4698,6 +4832,10 @@
             <translation>حساب انتخاب شده دارای عملیات ذخیره سازی امن است تا زمان بازیابی.</translation>
         </message>
         <message>
+            <source>Secure storage did not confirm the change. Restart the phone before recovery.</source>
+            <translation>ذخیره سازی امن تغییر رو تایید نکرد</translation>
+        </message>
+        <message>
             <source>The saved account needs recovery.</source>
             <translation>حساب ذخیره شده نیاز به بازیابی دارد.</translation>
         </message>
@@ -4714,16 +4852,16 @@
             <translation>ذخیره سازی امن جواب نداد دوباره سعی کن وارد شدن ذخیره شده رو بکنی</translation>
         </message>
         <message>
-            <source>Secure storage did not confirm the change. Restart the phone before recovery.</source>
-            <translation>ذخیره سازی امن تغییر رو تایید نکرد</translation>
-        </message>
-        <message>
             <source>Secure storage request refused.</source>
             <translation>درخواست ذخیره سازی امن رد شد</translation>
         </message>
         <message>
             <source>Secure storage outcome uncertain (service code %1). Restart the phone before recovery. Revoke uncertain remote sessions in the official client.</source>
             <translation>نتیجه ذخیره سازی امن نامطمئن (کد سرویس %1) ، تلفن را قبل از بازیابی دوباره راه اندازی کنید. جلسات دور دراز نامطمئن در مشتری رسمی را لغو کنید.</translation>
+        </message>
+        <message>
+            <source>This saved sign-in has no offline storage key.</source>
+            <translation>اين ساجد شدن خوندي کليد ذخیره اي از بين خط نداره</translation>
         </message>
         <message>
             <source>Retry the saved sign-in to authenticate.</source>
@@ -4782,10 +4920,6 @@
             <translation>باز کردن قفل با قفل کردن صفحه نمایش قطع شده</translation>
         </message>
         <message>
-            <source>This saved sign-in has no offline storage key.</source>
-            <translation>اين ساجد شدن خوندي کليد ذخیره اي از بين خط نداره</translation>
-        </message>
-        <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
             <translation>جلسه MEGA ذخیره شده باطل است. با رمز عبور وارد شوید را انتخاب کنید.</translation>
         </message>
@@ -4805,9 +4939,25 @@
             <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
             <translation>باز کردن قطع شده دوباره امتحان کن با باز کردن مگافيش و باز کردن صفحه</translation>
         </message>
+        <message>
+            <source>This saved profile belongs to a different app identity.</source>
+            <translation>این نمایهٔ ذخیره‌شده به شناسهٔ برنامهٔ دیگری تعلق دارد.</translation>
+        </message>
+        <message>
+            <source>Sailfish Secrets denied profile removal.</source>
+            <translation>Sailfish Secrets اجازهٔ حذف نمایه را نداد.</translation>
+        </message>
+        <message>
+            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
+            <translation>ورود حذف شد. برای حذف نسخه‌های آفلاین، پاک‌سازی را دوباره اجرا کنید.</translation>
+        </message>
     </context>
     <context>
         <name>RememberedSignInPage</name>
+        <message>
+            <source>Unlock offline storage</source>
+            <translation>ذخیره سازی غیر فعال را باز کنید</translation>
+        </message>
         <message>
             <source>Remember sign-in</source>
             <translation>يادت باشه که وارد شده</translation>
@@ -4821,24 +4971,12 @@
             <translation>اول به "مگا" وارد شو و بعد برگرد اينجا</translation>
         </message>
         <message>
-            <source>Wait for the current operation to finish.</source>
-            <translation>منتظر اين عمليات رو باش</translation>
-        </message>
-        <message>
-            <source>Save a protected session and enable encrypted offline storage.</source>
-            <translation>یک جلسه محافظت شده را ذخیره کنید و ذخیره سازی غیررسمی رمزگذاری شده را فعال کنید.</translation>
-        </message>
-        <message>
             <source>Update saved sign-in</source>
             <translation>تازه کردن ثبت نام ذخیره شده</translation>
         </message>
         <message>
             <source>Save this sign-in</source>
             <translation>اين ثبت نام رو نگه دار</translation>
-        </message>
-        <message>
-            <source>Unlock offline storage</source>
-            <translation>ذخیره سازی غیر فعال را باز کنید</translation>
         </message>
         <message>
             <source>Open Offline files</source>
@@ -4882,10 +5020,6 @@
         <message>
             <source>Keep download progress</source>
             <translation>ادامه پیشرفت دانلود</translation>
-        </message>
-        <message>
-            <source>Keep a private partial file in the destination so this download can continue after an interruption.</source>
-            <translation>یک فایل جزئی خصوصی را در مقصد نگه دارید تا این دانلود بعد از وقفه ادامه یابد.</translation>
         </message>
         <message>
             <source>Choose destination</source>
@@ -5144,12 +5278,12 @@
             <translation>در دسترس قرار دهید</translation>
         </message>
         <message>
-            <source>Remove from favourites</source>
-            <translation>از favorites حذف کنید</translation>
-        </message>
-        <message>
             <source>Add to favourites</source>
             <translation>به محبوب ها اضافه کنید</translation>
+        </message>
+        <message>
+            <source>Remove from favourites</source>
+            <translation>از favorites حذف کنید</translation>
         </message>
         <message>
             <source>Move to Rubbish Bin</source>
@@ -5170,6 +5304,25 @@
         <message>
             <source>Items</source>
             <translation>آیتم ها</translation>
+        </message>
+    </context>
+    <context>
+        <name>SelectionControls</name>
+        <message>
+            <source>Exit selection</source>
+            <translation>انتخاب خروج</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <translation>همه</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Clear</translation>
+        </message>
+        <message>
+            <source>Actions</source>
+            <translation>اقدامات</translation>
         </message>
     </context>
     <context>
@@ -5195,24 +5348,24 @@
             <translation>تایید</translation>
         </message>
         <message>
-            <source>Save this MEGA session with the existing offline encryption key.</source>
-            <translation>این جلسه MEGA را با کلید رمزگذاری آفلاین موجود ذخیره کنید.</translation>
-        </message>
-        <message>
-            <source>Sailfish protects your saved sign-in and offline encryption key. DriveFish M will try to resume automatically when your phone is unlocked.</source>
-            <translation>Sailfish کلید رمزگذاری ذخیره شده و غیر فعال شما را محافظت می کند.</translation>
-        </message>
-        <message>
-            <source>End the current MEGA session.</source>
-            <translation>جلسه ميگا رو تموم کن</translation>
-        </message>
-        <message>
             <source>Remove the saved credential and offline key from this phone. The remote MEGA session stays active.</source>
             <translation>اسناد ذخیره شده و کلید آفلاین را از این تلفن حذف کنید. جلسه میگا دورود فعال خواهد ماند.</translation>
         </message>
     </context>
     <context>
         <name>SettingsPage</name>
+        <message>
+            <source>About</source>
+            <translation>در مورد</translation>
+        </message>
+        <message>
+            <source>DriveFish M %1</source>
+            <translation>DriveFish M %1</translation>
+        </message>
+        <message>
+            <source>Copy diagnostic report</source>
+            <translation>کپی گزارش تشخیصی</translation>
+        </message>
         <message>
             <source>Settings</source>
             <translation>تنظیمات</translation>
@@ -5226,12 +5379,24 @@
             <translation>ظاهر</translation>
         </message>
         <message>
-            <source>Ambience, file layout and text size</source>
-            <translation>محیط، طرح فایل و اندازه متن</translation>
+            <source>Storage</source>
+            <translation>ذخیره سازی</translation>
+        </message>
+        <message>
+            <source>Account</source>
+            <translation>حساب</translation>
+        </message>
+        <message>
+            <source>MEGA account</source>
+            <translation>حساب MEGA</translation>
         </message>
         <message>
             <source>Language</source>
             <translation>زبان</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>انتقال</translation>
         </message>
         <message>
             <source>Privacy and security</source>
@@ -5268,46 +5433,6 @@
         <message>
             <source>Not saved</source>
             <translation>حفظ نشده</translation>
-        </message>
-        <message>
-            <source>Device authentication protects remembered credentials. The worker is cleared on screen-off or touch lock; with automatic background sync off, ordinary app switching retains the worker for up to five minutes.</source>
-            <translation>تأیید هویت دستگاه، اعتبارات به یادآوری شده را محافظت می کند. کارکن در صفحه نمایش یا قفل لمس پاک می شود؛ با هم وقت سازی خودکار پس زمینه خاموش، تغییر برنامه معمولی کارکن را تا پنج دقیقه نگه می دارد.</translation>
-        </message>
-        <message>
-            <source>About</source>
-            <translation>در مورد</translation>
-        </message>
-        <message>
-            <source>DriveFish M %1</source>
-            <translation>DriveFish M %1</translation>
-        </message>
-        <message>
-            <source>Copy diagnostic report</source>
-            <translation>کپی گزارش تشخیصی</translation>
-        </message>
-        <message>
-            <source>MEGA account</source>
-            <translation>حساب MEGA</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>انتقال</translation>
-        </message>
-        <message>
-            <source>Account</source>
-            <translation>حساب</translation>
-        </message>
-        <message>
-            <source>Cloud storage</source>
-            <translation>فضای ذخیره‌سازی ابری</translation>
-        </message>
-        <message>
-            <source>Storage</source>
-            <translation>ذخیره سازی</translation>
-        </message>
-        <message>
-            <source>Download and sync folders</source>
-            <translation>Download and sync folders</translation>
         </message>
     </context>
     <context>
@@ -5404,6 +5529,41 @@ Close and reopen the app.</source>
         </message>
     </context>
     <context>
+        <name>StorageSettingsPage</name>
+        <message>
+            <source>Storage</source>
+            <translation>ذخیره سازی</translation>
+        </message>
+        <message>
+            <source>Default download folder</source>
+            <translation>Default download folder</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>دانلود</translation>
+        </message>
+        <message>
+            <source>Default sync folder</source>
+            <translation>Default sync folder</translation>
+        </message>
+        <message>
+            <source>Documents/DriveFish M</source>
+            <translation>Documents/DriveFish M</translation>
+        </message>
+        <message>
+            <source>Reset default folders</source>
+            <translation>Reset default folders</translation>
+        </message>
+        <message>
+            <source>Offline storage</source>
+            <translation>ذخیره سازی غیر آنلاین</translation>
+        </message>
+        <message>
+            <source>Unlock offline storage</source>
+            <translation>ذخیره سازی غیر فعال را باز کنید</translation>
+        </message>
+    </context>
+    <context>
         <name>SyncComparisonPage</name>
         <message>
             <source>Compare copies</source>
@@ -5453,6 +5613,10 @@ Close and reopen the app.</source>
             <translation>همگام سازی فقط برای دانلود</translation>
         </message>
         <message>
+            <source>Choose device or memory card folder</source>
+            <translation>Choose device or memory card folder</translation>
+        </message>
+        <message>
             <source>Camera roll</source>
             <translation>رول دوربین</translation>
         </message>
@@ -5479,10 +5643,6 @@ Close and reopen the app.</source>
         <message>
             <source>Sync changes in both directions. The local folder is readable by other apps. Use Offline files for an encrypted local copy.</source>
             <translation>تغییراتی را در هر دو جهت هم وقت سازید. پوشه محلی توسط برنامه های دیگر قابل خواندن است. از فایل های آفلاین برای یک کپی محلی رمزگذاری شده استفاده کنید.</translation>
-        </message>
-        <message>
-            <source>Choose device or memory card folder</source>
-            <translation>Choose device or memory card folder</translation>
         </message>
     </context>
     <context>
@@ -5706,30 +5866,37 @@ Close and reopen the app.</source>
         </message>
     </context>
     <context>
-        <name>SyncsPage</name>
-        <message>
-            <source>Camera backup</source>
-            <translation>پشتیبان دوربین</translation>
-        </message>
+        <name>SyncSettingsPage</name>
         <message>
             <source>Sync and backup</source>
             <translation>همگام سازی و پشتیبان گیری</translation>
         </message>
         <message>
-            <source>Unlock remembered sign-in to manage sync.</source>
-            <translation>.از يادش رفته براي هماهنگي بازي كن</translation>
+            <source>Automatic sync</source>
+            <translation>همگام سازی خودکار</translation>
         </message>
         <message>
-            <source>Choose where to back up photos and videos from your camera roll.</source>
-            <translation>انتخاب کنید که کجا عکس ها و ویدیوهای خود را از رول دوربین پشتیبان بگیرید.</translation>
+            <source>Sync while minimised</source>
+            <translation>هم وقت سازی در حالی که به حداقل رساندن</translation>
         </message>
         <message>
-            <source>Open a folder in Drive and choose Folder actions to set up sync.</source>
-            <translation>یک پوشه را در "Drive" باز کنید و برای تنظیم همبستگی، اقدامات پوشه را انتخاب کنید.</translation>
+            <source>Automatic sync on Wi-Fi only</source>
+            <translation>همگام سازی خودکار فقط در Wi-Fi</translation>
         </message>
+        <message>
+            <source>Sync while locked or closed</source>
+            <translation>همگام سازی در زمان قفل شدن یا بسته شدن</translation>
+        </message>
+    </context>
+    <context>
+        <name>SyncsPage</name>
         <message>
             <source>Add camera backup</source>
             <translation>اضافه کردن پشتیبان دوربین</translation>
+        </message>
+        <message>
+            <source>Set up sync</source>
+            <translation>همگام سازی تنظیم کنید</translation>
         </message>
         <message>
             <source>Automatic sync settings</source>
@@ -5740,16 +5907,28 @@ Close and reopen the app.</source>
             <translation>همگام سازی جریان را متوقف کنید</translation>
         </message>
         <message>
+            <source>Camera backup</source>
+            <translation>پشتیبان دوربین</translation>
+        </message>
+        <message>
+            <source>Sync and backup</source>
+            <translation>همگام سازی و پشتیبان گیری</translation>
+        </message>
+        <message>
+            <source>Browse Drive from Files</source>
+            <translation>مرور درایو از برنامهٔ فایل‌ها</translation>
+        </message>
+        <message>
+            <source>Download-only sync</source>
+            <translation>همگام سازی فقط برای دانلود</translation>
+        </message>
+        <message>
             <source>%1 conflicts to review</source>
             <translation>%1 تعارضات مورد بررسی</translation>
         </message>
         <message>
             <source>Paused</source>
             <translation>توقف</translation>
-        </message>
-        <message>
-            <source>Download-only sync</source>
-            <translation>همگام سازی فقط برای دانلود</translation>
         </message>
         <message>
             <source>Upload-only backup</source>
@@ -5815,14 +5994,6 @@ Close and reopen the app.</source>
             <source>Resolve conflict</source>
             <translation>حل اختلافات</translation>
         </message>
-        <message>
-            <source>Browse Drive from Files</source>
-            <translation>مرور درایو از برنامهٔ فایل‌ها</translation>
-        </message>
-        <message>
-            <source>Set up sync</source>
-            <translation>همگام سازی تنظیم کنید</translation>
-        </message>
     </context>
     <context>
         <name>TransferDetailsPage</name>
@@ -5867,10 +6038,76 @@ Close and reopen the app.</source>
         </message>
     </context>
     <context>
+        <name>TransferSettingsPage</name>
+        <message>
+            <source>Transfers</source>
+            <translation>انتقال</translation>
+        </message>
+        <message>
+            <source>Download location</source>
+            <translation>مکان دانلود</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>دانلود</translation>
+        </message>
+        <message>
+            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep DriveFish M open during transfers.</source>
+            <translation>اپلود های فردی و دانلود های ذخیره شده از فایل های 8 GiB پشتیبانی می کنند. در هنگام انتقال، مگافیش را باز نگه دارید.</translation>
+        </message>
+        <message>
+            <source>Transfer speed limits</source>
+            <translation>محدودیت سرعت انتقال</translation>
+        </message>
+        <message>
+            <source>Manual transfers on Wi-Fi only</source>
+            <translation>انتقال دستی فقط از طریق Wi-Fi</translation>
+        </message>
+        <message>
+            <source>Continue queue after a failed transfer</source>
+            <translation>بعد از انتقال شکست خورده قطار ادامه دهید</translation>
+        </message>
+        <message>
+            <source>Parallel queue transfers</source>
+            <translation>انتقال های قطار موازی</translation>
+        </message>
+        <message>
+            <source>Keep download progress</source>
+            <translation>ادامه پیشرفت دانلود</translation>
+        </message>
+        <message>
+            <source>Keep upload progress</source>
+            <translation>ذخیرهٔ پیشرفت بارگذاری</translation>
+        </message>
+    </context>
+    <context>
+        <name>TransferSummary</name>
+        <message>
+            <source>Downloading</source>
+            <translation>دانلود</translation>
+        </message>
+        <message>
+            <source>Uploading</source>
+            <translation>بارگذاری</translation>
+        </message>
+    </context>
+    <context>
         <name>TransfersPage</name>
+        <message>
+            <source>Remove interrupted folder copy</source>
+            <translation>حذف عملیات متوقف‌شدهٔ کپی پوشه</translation>
+        </message>
         <message>
             <source>Stop waiting for a connection</source>
             <translation>صبر نکن تا ارتباط برقرار بشه</translation>
+        </message>
+        <message>
+            <source>Pause after active files</source>
+            <translation>توقف پس از فایل های فعال</translation>
+        </message>
+        <message>
+            <source>Run queue</source>
+            <translation>قطار اجرا کنید</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
@@ -5879,10 +6116,6 @@ Close and reopen the app.</source>
         <message>
             <source>Clearing transfer history</source>
             <translation>تاریخچه انتقال تخفیف</translation>
-        </message>
-        <message>
-            <source>Pause after active files</source>
-            <translation>توقف پس از فایل های فعال</translation>
         </message>
         <message>
             <source>Transfers</source>
@@ -5895,70 +6128,6 @@ Close and reopen the app.</source>
         <message>
             <source>History</source>
             <translation>تاریخ</translation>
-        </message>
-        <message>
-            <source>Resume file</source>
-            <translation>فایل ادامه مطلب</translation>
-        </message>
-        <message>
-            <source>Pause file</source>
-            <translation>فایل توقف</translation>
-        </message>
-        <message>
-            <source>Cancel transfer</source>
-            <translation>لغو انتقال</translation>
-        </message>
-        <message>
-            <source>The download will continue when the connection returns.</source>
-            <translation>دانلود وقتي که اتصال دوباره برقرار بشه ادامه ميده</translation>
-        </message>
-        <message>
-            <source>Queue · %1</source>
-            <translation>صف · %1</translation>
-        </message>
-        <message>
-            <source>Run queue</source>
-            <translation>قطار اجرا کنید</translation>
-        </message>
-        <message>
-            <source>No files in the queue.</source>
-            <translation>پرونده اي در صف نيست</translation>
-        </message>
-        <message>
-            <source>Unlock offline storage to use the transfer queue.</source>
-            <translation>ذخیره سازی غیر فعال را باز کنید تا از صف انتقال استفاده کنید.</translation>
-        </message>
-        <message>
-            <source>Current transfer</source>
-            <translation>انتقال فعلی</translation>
-        </message>
-        <message>
-            <source>Queued</source>
-            <translation>صف بندی</translation>
-        </message>
-        <message>
-            <source>Recent transfers</source>
-            <translation>انتقال های اخیر</translation>
-        </message>
-        <message>
-            <source>Finished transfers appear here.</source>
-            <translation>انتقال تمام شده اينجا ظاهر ميشه</translation>
-        </message>
-        <message>
-            <source>Allow upload retry</source>
-            <translation>اجازه به تلاش دوباره برای بارگذاری</translation>
-        </message>
-        <message>
-            <source>Check cloud destination</source>
-            <translation>بررسی مقصد در فضای ابری</translation>
-        </message>
-        <message>
-            <source>Remove interrupted folder copy</source>
-            <translation>حذف عملیات متوقف‌شدهٔ کپی پوشه</translation>
-        </message>
-        <message>
-            <source>Resume folder copy</source>
-            <translation>ادامهٔ کپی پوشه</translation>
         </message>
         <message>
             <source>Transfer type</source>
@@ -5981,8 +6150,64 @@ Close and reopen the app.</source>
             <translation>Filter by filename</translation>
         </message>
         <message>
+            <source>Current transfer</source>
+            <translation>انتقال فعلی</translation>
+        </message>
+        <message>
+            <source>Resume file</source>
+            <translation>فایل ادامه مطلب</translation>
+        </message>
+        <message>
+            <source>Pause file</source>
+            <translation>فایل توقف</translation>
+        </message>
+        <message>
+            <source>Cancel transfer</source>
+            <translation>لغو انتقال</translation>
+        </message>
+        <message>
+            <source>The download will continue when the connection returns.</source>
+            <translation>دانلود وقتي که اتصال دوباره برقرار بشه ادامه ميده</translation>
+        </message>
+        <message>
+            <source>Resume folder copy</source>
+            <translation>ادامهٔ کپی پوشه</translation>
+        </message>
+        <message>
+            <source>Allow upload retry</source>
+            <translation>اجازه به تلاش دوباره برای بارگذاری</translation>
+        </message>
+        <message>
+            <source>Check cloud destination</source>
+            <translation>بررسی مقصد در فضای ابری</translation>
+        </message>
+        <message>
+            <source>Recent transfers</source>
+            <translation>انتقال های اخیر</translation>
+        </message>
+        <message>
+            <source>Queue · %1</source>
+            <translation>صف · %1</translation>
+        </message>
+        <message>
+            <source>Queued</source>
+            <translation>صف بندی</translation>
+        </message>
+        <message>
             <source>No matching transfers.</source>
             <translation>No matching transfers.</translation>
+        </message>
+        <message>
+            <source>Finished transfers appear here.</source>
+            <translation>انتقال تمام شده اينجا ظاهر ميشه</translation>
+        </message>
+        <message>
+            <source>No files in the queue.</source>
+            <translation>پرونده اي در صف نيست</translation>
+        </message>
+        <message>
+            <source>Unlock offline storage to use the transfer queue.</source>
+            <translation>ذخیره سازی غیر فعال را باز کنید تا از صف انتقال استفاده کنید.</translation>
         </message>
     </context>
     <context>
@@ -6024,22 +6249,6 @@ Close and reopen the app.</source>
             <translation>یک پوشه بالا</translation>
         </message>
         <message>
-            <source>Files and folders</source>
-            <translation>فایل ها و پوشه ها</translation>
-        </message>
-        <message>
-            <source>No eligible files here.</source>
-            <translation>هیچ پرونده ای که در اینجا ثبت شده باشه</translation>
-        </message>
-        <message>
-            <source>Clear %1 selected</source>
-            <translation>پاک کردن %1 انتخاب شده</translation>
-        </message>
-        <message>
-            <source>Selected</source>
-            <translation>انتخاب شده</translation>
-        </message>
-        <message>
             <source>Deselect this folder</source>
             <translation>Deselect this folder</translation>
         </message>
@@ -6048,12 +6257,28 @@ Close and reopen the app.</source>
             <translation>Select this folder</translation>
         </message>
         <message>
+            <source>Files and folders</source>
+            <translation>فایل ها و پوشه ها</translation>
+        </message>
+        <message>
+            <source>No eligible files here.</source>
+            <translation>هیچ پرونده ای که در اینجا ثبت شده باشه</translation>
+        </message>
+        <message>
             <source>Select a file up to 8 GiB.</source>
             <translation>Select a file up to 8 GiB.</translation>
         </message>
         <message>
             <source>Open a folder to browse it, or tap its selection icon.</source>
             <translation>Open a folder to browse it, or tap its selection icon.</translation>
+        </message>
+        <message>
+            <source>Clear %1 selected</source>
+            <translation>پاک کردن %1 انتخاب شده</translation>
+        </message>
+        <message>
+            <source>Selected</source>
+            <translation>انتخاب شده</translation>
         </message>
         <message>
             <source>Deselect folder</source>
@@ -6104,304 +6329,10 @@ Close and reopen the app.</source>
         </message>
     </context>
     <context>
-        <name>DriveFilesPage</name>
-        <message>
-            <source>Browse Drive from Files</source>
-            <translation>مرور درایو از برنامهٔ فایل‌ها</translation>
-        </message>
-        <message>
-            <source>Copy folder path</source>
-            <translation>کپی مسیر پوشه</translation>
-        </message>
-        <message>
-            <source>Download-only sync</source>
-            <translation>همگام سازی فقط برای دانلود</translation>
-        </message>
-        <message>
-            <source>Live MEGA Drive</source>
-            <translation>دسترسی مستقیم به درایو MEGA</translation>
-        </message>
-        <message>
-            <source>Local folder</source>
-            <translation>پوشهٔ محلی</translation>
-        </message>
-        <message>
-            <source>Open local folder</source>
-            <translation>پوشه محلی را باز کنید</translation>
-        </message>
-        <message>
-            <source>Sync now</source>
-            <translation>هم زماني</translation>
-        </message>
-        <message>
-            <source>Choose cloud folder</source>
-            <translation>انتخاب پوشهٔ ابری</translation>
-        </message>
-    </context>
-    <context>
-        <name>SyncSettingsPage</name>
-        <message>
-            <source>Sync and backup</source>
-            <translation>همگام سازی و پشتیبان گیری</translation>
-        </message>
-        <message>
-            <source>Automatic sync</source>
-            <translation>همگام سازی خودکار</translation>
-        </message>
-        <message>
-            <source>Watch local sync folders and check for cloud changes on each pair’s schedule. Offline copies refresh every 15 minutes.</source>
-            <translation>پوشه های همگام سازی محلی را مشاهده کنید و تغییرات ابر در هر جفت برنامه را بررسی کنید. نسخه های آفلاین هر 15 دقیقه تجدید می شوند.</translation>
-        </message>
-        <message>
-            <source>Sync while minimized</source>
-            <translation>هم وقت سازی در حالی که به حداقل رساندن</translation>
-        </message>
-        <message>
-            <source>Runs while DriveFish M is open and the screen is unlocked. Pauses when the screen turns off.</source>
-            <translation>وقتي که ميگافيش باز شده و صفحه باز شده، اجرا ميشه. وقتي که صفحه خاموش ميشه توقف ميکنه.</translation>
-        </message>
-        <message>
-            <source>Automatic sync on Wi-Fi only</source>
-            <translation>همگام سازی خودکار فقط در Wi-Fi</translation>
-        </message>
-        <message>
-            <source>Sync while locked or closed</source>
-            <translation>همگام سازی در زمان قفل شدن یا بسته شدن</translation>
-        </message>
-        <message>
-            <source>Allows the background service to use this account’s saved MEGA session and sync folders while the phone is awake. Sailfish must make the saved credential available without a prompt.</source>
-            <translation>به سرویس پس زمینه اجازه می دهد تا از این حساب استفاده کند ⁇  جلسات MEGA ذخیره شده و پوشه های همگام سازی را در حالی که تلفن بیدار است. Sailfish باید اعتبار ذخیره شده را بدون اطلاع رسانی در دسترس قرار دهد.</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSettingsPage</name>
-        <message>
-            <source>Transfers</source>
-            <translation>انتقال</translation>
-        </message>
-        <message>
-            <source>Download location</source>
-            <translation>مکان دانلود</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>دانلود</translation>
-        </message>
-        <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep DriveFish M open during transfers.</source>
-            <translation>اپلود های فردی و دانلود های ذخیره شده از فایل های 8 GiB پشتیبانی می کنند. در هنگام انتقال، مگافیش را باز نگه دارید.</translation>
-        </message>
-        <message>
-            <source>Transfer speed limits</source>
-            <translation>محدودیت سرعت انتقال</translation>
-        </message>
-        <message>
-            <source>Manual transfers on Wi-Fi only</source>
-            <translation>انتقال دستی فقط از طریق Wi-Fi</translation>
-        </message>
-        <message>
-            <source>Applies to uploads, downloads and the transfer queue.</source>
-            <translation>برای اپلود ها، دانلود ها و صف انتقال اعمال می شود.</translation>
-        </message>
-        <message>
-            <source>Continue queue after a failed transfer</source>
-            <translation>بعد از انتقال شکست خورده قطار ادامه دهید</translation>
-        </message>
-        <message>
-            <source>Keep failed files in the queue for review.</source>
-            <translation>پرونده های شکست خورده رو در صف برای بررسی نگه دار</translation>
-        </message>
-        <message>
-            <source>Parallel queue transfers</source>
-            <translation>انتقال های قطار موازی</translation>
-        </message>
-        <message>
-            <source>Start up to three consecutive uploads or downloads together.</source>
-            <translation>شروع به سه بار در یک قطار آپلود یا دانلود با هم.</translation>
-        </message>
-        <message>
-            <source>Keep download progress</source>
-            <translation>ادامه پیشرفت دانلود</translation>
-        </message>
-        <message>
-            <source>Keep a private partial file in the destination so this download can continue after an interruption.</source>
-            <translation>یک فایل جزئی خصوصی را در مقصد نگه دارید تا این دانلود بعد از وقفه ادامه یابد.</translation>
-        </message>
-        <message>
-            <source>Keep upload progress</source>
-            <translation>ذخیرهٔ پیشرفت بارگذاری</translation>
-        </message>
-        <message>
-            <source>Resume uploads while MEGA still accepts the upload session.</source>
-            <translation>تا زمانی که MEGA نشست بارگذاری را می‌پذیرد، بارگذاری را ادامه دهید.</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSummary</name>
-        <message>
-            <source>Downloading</source>
-            <translation>دانلود</translation>
-        </message>
-        <message>
-            <source>Uploading</source>
-            <translation>بارگذاری</translation>
-        </message>
-    </context>
-    <context>
-        <name>CloudBrowserPage</name>
-        <message>
-            <source>Cloud drive</source>
-            <translation>درایو ابر</translation>
-        </message>
-    </context>
-    <context>
-        <name>DriveShortcuts</name>
-        <message>
-            <source>Favourites</source>
-            <translation>محبوبیت ها</translation>
-        </message>
-        <message>
-            <source>Recent files</source>
-            <translation>فایل های اخیر</translation>
-        </message>
-        <message>
-            <source>Shared</source>
-            <translation>اشتراک گذاری</translation>
-        </message>
-        <message>
-            <source>Rubbish Bin</source>
-            <translation>سطل زباله</translation>
-        </message>
-        <message>
-            <source>Photos</source>
-            <translation>عکس ها</translation>
-        </message>
-        <message>
-            <source>Settings</source>
-            <translation>تنظیمات</translation>
-        </message>
-    </context>
-    <context>
-        <name>SelectionControls</name>
-        <message>
-            <source>Exit selection</source>
-            <translation>انتخاب خروج</translation>
-        </message>
-        <message>
-            <source>Actions</source>
-            <translation>اقدامات</translation>
-        </message>
-        <message>
-            <source>All</source>
-            <translation>همه</translation>
-        </message>
-        <message>
-            <source>Clear</source>
-            <translation>Clear</translation>
-        </message>
-    </context>
-    <context>
         <name>WorkspaceHeading</name>
         <message>
             <source>Back</source>
             <translation>بازگشت</translation>
-        </message>
-    </context>
-    <context>
-        <name>DeviceLocations</name>
-        <message>
-            <source>Location</source>
-            <translation>مکان</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>دانلود</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>اسناد</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>عکس ها</translation>
-        </message>
-        <message>
-            <source>Videos</source>
-            <translation>ویدیو ها</translation>
-        </message>
-        <message>
-            <source>Music</source>
-            <translation>موسیقی</translation>
-        </message>
-        <message>
-            <source>Memory card</source>
-            <translation>Memory card</translation>
-        </message>
-        <message>
-            <source>Internal storage</source>
-            <translation>Internal storage</translation>
-        </message>
-        <message>
-            <source>Public</source>
-            <translation>Public</translation>
-        </message>
-    </context>
-    <context>
-        <name>PreviewZoom</name>
-        <message>
-            <source>Zoom out</source>
-            <translation>Zoom out</translation>
-        </message>
-        <message>
-            <source>%1%</source>
-            <translation>%1%</translation>
-        </message>
-        <message>
-            <source>Reset zoom</source>
-            <translation>Reset zoom</translation>
-        </message>
-        <message>
-            <source>Zoom in</source>
-            <translation>زوم کن</translation>
-        </message>
-    </context>
-    <context>
-        <name>StorageSettingsPage</name>
-        <message>
-            <source>Storage</source>
-            <translation>ذخیره سازی</translation>
-        </message>
-        <message>
-            <source>Default download folder</source>
-            <translation>Default download folder</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>دانلود</translation>
-        </message>
-        <message>
-            <source>Default sync folder</source>
-            <translation>Default sync folder</translation>
-        </message>
-        <message>
-            <source>Documents/DriveFish M</source>
-            <translation>Documents/DriveFish M</translation>
-        </message>
-        <message>
-            <source>DriveFish M creates a subfolder here for each new sync pair unless you choose a folder when setting it up.</source>
-            <translation>DriveFish M creates a subfolder here for each new sync pair unless you choose a folder when setting it up.</translation>
-        </message>
-        <message>
-            <source>Reset default folders</source>
-            <translation>Reset default folders</translation>
-        </message>
-        <message>
-            <source>Offline storage</source>
-            <translation>ذخیره سازی غیر آنلاین</translation>
-        </message>
-        <message>
-            <source>Unlock offline storage</source>
-            <translation>ذخیره سازی غیر فعال را باز کنید</translation>
         </message>
     </context>
 </TS>

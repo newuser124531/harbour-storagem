@@ -45,20 +45,18 @@ Page {
                 HubRow {
                     kind: "appearance"
                     title: qsTr("Appearance")
-                    detail: qsTr("Ambience, file layout and text size")
                     onClicked: pageStack.push(Qt.resolvedUrl("AppearancePage.qml"))
                 }
                 HubRow {
                     kind: "storage"
                     title: qsTr("Storage")
-                    detail: qsTr("Download and sync folders")
                     onClicked: pageStack.push(Qt.resolvedUrl("StorageSettingsPage.qml"))
                 }
                 WorkspaceSection { text: qsTr("Account") }
                 HubRow {
                     kind: "cloud"
                     title: qsTr("MEGA account")
-                    detail: liveAccount.accountInfo.email || qsTr("Cloud storage")
+                    detail: liveAccount.accountInfo.email || ""
                     enabled: liveAccount.active
                     onClicked: pageStack.push(Qt.resolvedUrl("CloudAccountPage.qml"))
                 }
@@ -103,14 +101,6 @@ Page {
                         (liveAccount.offlineReady ? qsTr("Offline storage unlocked") : qsTr("Saved on this device")) :
                         qsTr("Not saved")
                     onClicked: pageStack.push(Qt.resolvedUrl("RememberedSignInPage.qml"))
-                }
-                Label {
-                    x: app.workspaceMargin
-                    width: parent.width - 2 * x
-                    text: qsTr("Device authentication protects remembered credentials. The worker is cleared on screen-off or touch lock; with automatic background sync off, ordinary app switching retains the worker for up to five minutes.")
-                    font.pixelSize: app.fileMetaSize
-                    color: app.muted
-                    wrapMode: Text.Wrap
                 }
             }
         }

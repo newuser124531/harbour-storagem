@@ -7,6 +7,14 @@
             <source>Diagnostic report copied</source>
             <translation>S’ha copiat l’informe de diagnòstic</translation>
         </message>
+        <message>
+            <source>An unofficial Sailfish OS client for MEGA cloud storage.</source>
+            <translation>Un client no oficial de l'emmagatzematge al núvol de MEGA per a Sailfish OS.</translation>
+        </message>
+        <message>
+            <source>MEGA Terms of Service</source>
+            <translation>Condicions del servei de MEGA</translation>
+        </message>
     </context>
     <context>
         <name>AccountAccessPage</name>
@@ -406,20 +414,28 @@
             <translation>Aparició</translation>
         </message>
         <message>
-            <source>Background</source>
-            <translation>El seu antecedent</translation>
+            <source>Preview</source>
+            <translation>Preview</translation>
         </message>
         <message>
-            <source>Plain</source>
-            <translation>Pla</translation>
+            <source>Documents</source>
+            <translation>Documents</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Carregador</translation>
+        </message>
+        <message>
+            <source>Background</source>
+            <translation>El seu antecedent</translation>
         </message>
         <message>
             <source>Sailfish Ambience</source>
             <translation>Ambient de la maresca</translation>
         </message>
         <message>
-            <source>Files</source>
-            <translation>Arxius</translation>
+            <source>Plain</source>
+            <translation>Pla</translation>
         </message>
         <message>
             <source>List density</source>
@@ -436,22 +452,6 @@
         <message>
             <source>Comfortable</source>
             <translation>Comfort</translation>
-        </message>
-        <message>
-            <source>Grid view in Drive</source>
-            <translation>Vista de la xarxa en Drive</translation>
-        </message>
-        <message>
-            <source>Preview</source>
-            <translation>Preview</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>Documents</translation>
-        </message>
-        <message>
-            <source>Folder</source>
-            <translation>Carregador</translation>
         </message>
         <message>
             <source>Text size</source>
@@ -484,6 +484,14 @@
         <message>
             <source>Reset size and spacing</source>
             <translation>Restableix la mida i l’espaiat</translation>
+        </message>
+        <message>
+            <source>Files</source>
+            <translation>Arxius</translation>
+        </message>
+        <message>
+            <source>Grid view in Drive</source>
+            <translation>Vista de la xarxa en Drive</translation>
         </message>
     </context>
     <context>
@@ -589,7 +597,22 @@
         </message>
     </context>
     <context>
+        <name>CloudBrowserPage</name>
+        <message>
+            <source>Cloud drive</source>
+            <translation>Drive en nuvol</translation>
+        </message>
+    </context>
+    <context>
         <name>CloudFileRow</name>
+        <message>
+            <source>Selected</source>
+            <translation>Seleccionat</translation>
+        </message>
+        <message>
+            <source>Select items</source>
+            <translation>Seleccionar elements</translation>
+        </message>
         <message>
             <source>Folder access</source>
             <translation>Accès a les carpetes</translation>
@@ -627,14 +650,6 @@
             <translation>%1 · Offline</translation>
         </message>
         <message>
-            <source>Selected</source>
-            <translation>Seleccionat</translation>
-        </message>
-        <message>
-            <source>Select items</source>
-            <translation>Seleccionar elements</translation>
-        </message>
-        <message>
             <source>Actions for %1</source>
             <translation>Acions per a %1</translation>
         </message>
@@ -642,8 +657,12 @@
     <context>
         <name>CloudGridTile</name>
         <message>
-            <source>Available offline</source>
-            <translation>Disponible fora de línia</translation>
+            <source>Selected</source>
+            <translation>Seleccionat</translation>
+        </message>
+        <message>
+            <source>Select items</source>
+            <translation>Seleccionar elements</translation>
         </message>
         <message>
             <source>Details</source>
@@ -662,20 +681,44 @@
             <translation>Més accions</translation>
         </message>
         <message>
-            <source>Selected</source>
-            <translation>Seleccionat</translation>
-        </message>
-        <message>
-            <source>Select items</source>
-            <translation>Seleccionar elements</translation>
-        </message>
-        <message>
             <source>Actions for %1</source>
             <translation>Acions per a %1</translation>
+        </message>
+        <message>
+            <source>Available offline</source>
+            <translation>Disponible fora de línia</translation>
         </message>
     </context>
     <context>
         <name>CloudWorkspace</name>
+        <message>
+            <source>Select up to %1 items</source>
+            <translation>Seleccionar fins a %1 items</translation>
+        </message>
+        <message>
+            <source>Select all</source>
+            <translation>Seleccioneu tots</translation>
+        </message>
+        <message>
+            <source>Favourites</source>
+            <translation>Favorits</translation>
+        </message>
+        <message>
+            <source>Recent files</source>
+            <translation>Arxius recents</translation>
+        </message>
+        <message>
+            <source>Shared</source>
+            <translation>Compartit</translation>
+        </message>
+        <message>
+            <source>Rubbish Bin</source>
+            <translation>Paperera</translation>
+        </message>
+        <message>
+            <source>Photos</source>
+            <translation>Fotografies</translation>
+        </message>
         <message>
             <source>Search</source>
             <translation>Buscar</translation>
@@ -701,10 +744,6 @@
             <translation>%1 seleccionat</translation>
         </message>
         <message>
-            <source>Select up to %1 items</source>
-            <translation>Seleccionar fins a %1 items</translation>
-        </message>
-        <message>
             <source>Use this folder</source>
             <translation>Utilitzeu aquesta carpeta</translation>
         </message>
@@ -717,8 +756,12 @@
             <translation>Carrega</translation>
         </message>
         <message>
-            <source>Select all</source>
-            <translation>Seleccioneu tots</translation>
+            <source>Offline</source>
+            <translation>Offline</translation>
+        </message>
+        <message>
+            <source>Select items</source>
+            <translation>Seleccionar elements</translation>
         </message>
         <message>
             <source>Search cloud drive</source>
@@ -737,8 +780,8 @@
             <translation>Carregadisses</translation>
         </message>
         <message>
-            <source>Photos</source>
-            <translation>Fotografies</translation>
+            <source>Filters</source>
+            <translation>Filters</translation>
         </message>
         <message>
             <source>Videos</source>
@@ -755,6 +798,10 @@
         <message>
             <source>Links</source>
             <translation>Lincs</translation>
+        </message>
+        <message>
+            <source>File Requests</source>
+            <translation>Solicitations de fitxers</translation>
         </message>
         <message>
             <source>Open a different destination folder.</source>
@@ -816,38 +863,6 @@
             <source>Load more</source>
             <translation>Carrega més</translation>
         </message>
-        <message>
-            <source>Favourites</source>
-            <translation>Favorits</translation>
-        </message>
-        <message>
-            <source>Recent files</source>
-            <translation>Arxius recents</translation>
-        </message>
-        <message>
-            <source>Shared</source>
-            <translation>Compartit</translation>
-        </message>
-        <message>
-            <source>Rubbish Bin</source>
-            <translation>Paperera</translation>
-        </message>
-        <message>
-            <source>Select items</source>
-            <translation>Seleccionar elements</translation>
-        </message>
-        <message>
-            <source>File Requests</source>
-            <translation>Solicitations de fitxers</translation>
-        </message>
-        <message>
-            <source>Offline</source>
-            <translation>Offline</translation>
-        </message>
-        <message>
-            <source>Filters</source>
-            <translation>Filters</translation>
-        </message>
     </context>
     <context>
         <name>ContactSecurityPage</name>
@@ -875,10 +890,6 @@
     <context>
         <name>CoverPage</name>
         <message>
-            <source>Cloud drive</source>
-            <translation>Drive en nuvol</translation>
-        </message>
-        <message>
             <source>Sync and backup</source>
             <translation>Sincronizació i respaldi</translation>
         </message>
@@ -889,6 +900,10 @@
         <message>
             <source>Uploading</source>
             <translation>Carregament</translation>
+        </message>
+        <message>
+            <source>Cloud drive</source>
+            <translation>Drive en nuvol</translation>
         </message>
     </context>
     <context>
@@ -984,6 +999,10 @@
     <context>
         <name>DeviceFolderPage</name>
         <message>
+            <source>Choose folder</source>
+            <translation>Choose folder</translation>
+        </message>
+        <message>
             <source>Use this folder</source>
             <translation>Utilitzeu aquesta carpeta</translation>
         </message>
@@ -991,48 +1010,110 @@
             <source>Up one folder</source>
             <translation>Un cartell</translation>
         </message>
+    </context>
+    <context>
+        <name>DeviceLocations</name>
         <message>
-            <source>Choose folder</source>
-            <translation>Choose folder</translation>
+            <source>Location</source>
+            <translation>L'ubicació</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Descargues</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Documents</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Fotografies</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Vídeos</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Música</translation>
+        </message>
+        <message>
+            <source>Memory card</source>
+            <translation>Memory card</translation>
+        </message>
+        <message>
+            <source>Internal storage</source>
+            <translation>Internal storage</translation>
+        </message>
+        <message>
+            <source>Public</source>
+            <translation>Public</translation>
+        </message>
+    </context>
+    <context>
+        <name>DriveFilesPage</name>
+        <message>
+            <source>Browse Drive from Files</source>
+            <translation>Explora la unitat des de Fitxers</translation>
+        </message>
+        <message>
+            <source>Live MEGA Drive</source>
+            <translation>Unitat MEGA en directe</translation>
+        </message>
+        <message>
+            <source>Copy folder path</source>
+            <translation>Copia el camí de la carpeta</translation>
+        </message>
+        <message>
+            <source>Local folder</source>
+            <translation>Carpeta local</translation>
+        </message>
+        <message>
+            <source>Open local folder</source>
+            <translation>Obre la carpeta local</translation>
+        </message>
+        <message>
+            <source>Sync now</source>
+            <translation>Sincroniza ara</translation>
+        </message>
+        <message>
+            <source>Download-only sync</source>
+            <translation>Sincronizació només per descarregar</translation>
+        </message>
+        <message>
+            <source>Choose cloud folder</source>
+            <translation>Tria una carpeta al núvol</translation>
         </message>
     </context>
     <context>
         <name>DrivePullDownMenu</name>
         <message>
-            <source>Search shared files</source>
-            <translation>Buscar arxius compartits</translation>
+            <source>Select items</source>
+            <translation>Seleccionar elements</translation>
         </message>
         <message>
             <source>New folder</source>
             <translation>Nova carpeta</translation>
         </message>
         <message>
-            <source>Clear selection</source>
-            <translation>Selecció clara</translation>
-        </message>
-        <message>
-            <source>Select items</source>
-            <translation>Seleccionar elements</translation>
-        </message>
-        <message>
-            <source>Empty Rubbish Bin</source>
-            <translation>Un contenidor de residus buit</translation>
+            <source>Sort and view</source>
+            <translation>Sort i vista</translation>
         </message>
         <message>
             <source>Folder actions</source>
             <translation>Accions de carpeta</translation>
         </message>
         <message>
-            <source>Refresh</source>
-            <translation>Refrescar</translation>
-        </message>
-        <message>
-            <source>Sort and view</source>
-            <translation>Sort i vista</translation>
+            <source>Search shared files</source>
+            <translation>Buscar arxius compartits</translation>
         </message>
         <message>
             <source>Upload to shared folder</source>
             <translation>Carrega a la carpeta compartida</translation>
+        </message>
+        <message>
+            <source>Empty Rubbish Bin</source>
+            <translation>Un contenidor de residus buit</translation>
         </message>
         <message>
             <source>Albums</source>
@@ -1043,12 +1124,47 @@
             <translation>Contactes i notificacions</translation>
         </message>
         <message>
+            <source>Refresh</source>
+            <translation>Refrescar</translation>
+        </message>
+        <message>
+            <source>Clear selection</source>
+            <translation>Selecció clara</translation>
+        </message>
+        <message>
             <source>Actions</source>
             <translation>Accions</translation>
         </message>
         <message>
             <source>Exit selection</source>
             <translation>Selecció de sortida</translation>
+        </message>
+    </context>
+    <context>
+        <name>DriveShortcuts</name>
+        <message>
+            <source>Favourites</source>
+            <translation>Favorits</translation>
+        </message>
+        <message>
+            <source>Recent files</source>
+            <translation>Arxius recents</translation>
+        </message>
+        <message>
+            <source>Shared</source>
+            <translation>Compartit</translation>
+        </message>
+        <message>
+            <source>Rubbish Bin</source>
+            <translation>Paperera</translation>
+        </message>
+        <message>
+            <source>Photos</source>
+            <translation>Fotografies</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>Configuracions</translation>
         </message>
     </context>
     <context>
@@ -1088,10 +1204,6 @@
         <message>
             <source>Accept files only</source>
             <translation>Només accepta arxius</translation>
-        </message>
-        <message>
-            <source>Contributors can upload files individually.</source>
-            <translation>Els contribuents poden carregar arxius individualment.</translation>
         </message>
     </context>
     <context>
@@ -1436,6 +1548,18 @@
             <translation>Accions de carpeta</translation>
         </message>
         <message>
+            <source>New folder</source>
+            <translation>Nova carpeta</translation>
+        </message>
+        <message>
+            <source>Sort and view</source>
+            <translation>Sort i vista</translation>
+        </message>
+        <message>
+            <source>Refresh folder</source>
+            <translation>Refrescar la carpeta</translation>
+        </message>
+        <message>
             <source>Make folder available offline</source>
             <translation>Fer disponible la carpeta fora de línia</translation>
         </message>
@@ -1458,18 +1582,6 @@
         <message>
             <source>Import MEGA link</source>
             <translation>Import de MEGA enllaç</translation>
-        </message>
-        <message>
-            <source>Refresh folder</source>
-            <translation>Refrescar la carpeta</translation>
-        </message>
-        <message>
-            <source>New folder</source>
-            <translation>Nova carpeta</translation>
-        </message>
-        <message>
-            <source>Sort and view</source>
-            <translation>Sort i vista</translation>
         </message>
     </context>
     <context>
@@ -1853,8 +1965,20 @@
             <translation>El termini de treball ha superat.</translation>
         </message>
         <message>
+            <source>Moved.</source>
+            <translation>Es va moure.</translation>
+        </message>
+        <message>
+            <source>Could not move the offline vault.</source>
+            <translation>No s'ha pogut moure el dipòsit fora de línia.</translation>
+        </message>
+        <message>
             <source>Could not apply transfer speed settings.</source>
             <translation>No es poden aplicar les configuracions de velocitat de transferència.</translation>
+        </message>
+        <message>
+            <source>Open DriveFish M</source>
+            <translation>Desfer DriveFish M</translation>
         </message>
         <message>
             <source>Cannot disable core dumps (errno %1). No login attempted.</source>
@@ -1913,10 +2037,6 @@
             <translation>No vaig poder salvar la fila de transferències protegida.</translation>
         </message>
         <message>
-            <source>Could not prepare this download. Check the file, destination and available space.</source>
-            <translation>No vaig poder preparar aquesta descarga.</translation>
-        </message>
-        <message>
             <source>A file with that name already exists in the destination folder.</source>
             <translation>Un fitxer amb aquest nom ja existeix en la carpeta de destinació.</translation>
         </message>
@@ -1967,10 +2087,6 @@
         <message>
             <source>Preparing large upload…</source>
             <translation>Preparant un gran subministrament...</translation>
-        </message>
-        <message>
-            <source>Could not stage the selected file. Check its name, size, permissions and available RAM.</source>
-            <translation>No es va poder posar en escena el fitxer seleccionat.</translation>
         </message>
         <message>
             <source>Could not clear private upload staging.</source>
@@ -2041,16 +2157,16 @@
             <translation>Verificar el fitxer descarregat...</translation>
         </message>
         <message>
+            <source>Pausing…</source>
+            <translation>Pausa...</translation>
+        </message>
+        <message>
             <source>Paused</source>
             <translation>Pausa</translation>
         </message>
         <message>
             <source>Resuming…</source>
             <translation>Recomençar...</translation>
-        </message>
-        <message>
-            <source>Pausing…</source>
-            <translation>Pausa...</translation>
         </message>
         <message>
             <source>Copying %1 / %2 MiB</source>
@@ -2185,12 +2301,12 @@
             <translation>Refusada</translation>
         </message>
         <message>
-            <source>Download refused: file changed, limit reached or insufficient storage.</source>
-            <translation>Recusat el descarregar: fichier canviat, límit assolit o emmagatzematge insuficient.</translation>
-        </message>
-        <message>
             <source>The file was saved. The private download progress folder could not be removed.</source>
             <translation>El fitxer s'ha guardat. La carpeta privada de progress descarregats no es va poder eliminar.</translation>
+        </message>
+        <message>
+            <source>Could not clear private download staging.</source>
+            <translation>No vaig poder desliurar la fase de descarrega privada.</translation>
         </message>
         <message>
             <source>Saved in Downloads.</source>
@@ -2276,10 +2392,6 @@
             <translation>- Es va copiar.</translation>
         </message>
         <message>
-            <source>Moved.</source>
-            <translation>Es va moure.</translation>
-        </message>
-        <message>
             <source>Favourites updated.</source>
             <translation>Favorits actualitzats.</translation>
         </message>
@@ -2290,10 +2402,6 @@
         <message>
             <source>Moved to Rubbish Bin.</source>
             <translation>Es va traslladar a la caixeta de residus.</translation>
-        </message>
-        <message>
-            <source>Cloud change refused: name collision, changed item or unavailable destination.</source>
-            <translation>Canvi de nube rebutjat: col·lisió del nom, article canviat o destinació no disponible.</translation>
         </message>
         <message>
             <source>Signed out of MEGA.</source>
@@ -2462,6 +2570,14 @@
             <translation>No pot protegir la memòria abans de desbloquejar l'entrada guardada.</translation>
         </message>
         <message>
+            <source>Moving encrypted offline storage…</source>
+            <translation>S'està movent l'emmagatzematge xifrat fora de línia…</translation>
+        </message>
+        <message>
+            <source>Reconnect the memory card or restore the offline storage folder.</source>
+            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
+        </message>
+        <message>
             <source>Encrypted copies are stored on this device.</source>
             <translation>Les còpies encriptades estan emmagatzemades en aquest dispositiu.</translation>
         </message>
@@ -2622,10 +2738,6 @@
             <translation>El fitxer local falta o cap visualador instal·lat pot obrir-lo.</translation>
         </message>
         <message>
-            <source>Check the account details, MEGA email link or recovery key and try again.</source>
-            <translation>Vegeu els detalls de compte, el enllaç de correu electrònic MEGA o la clau de recuperació i intenteu de nou.</translation>
-        </message>
-        <message>
             <source>Contacting MEGA…</source>
             <translation>Contactar amb MEGA...</translation>
         </message>
@@ -2654,12 +2766,16 @@
             <translation>%1 utilitzat · %2 disponible</translation>
         </message>
         <message>
-            <source>Offline storage limit updated.</source>
-            <translation>Llimitació de almacenament offline actualitzada.</translation>
+            <source>Phone</source>
+            <translation>Telèfon</translation>
         </message>
         <message>
             <source>Could not change the limit. Make sure it is above the space currently used.</source>
             <translation>No es pot canviar el límit.</translation>
+        </message>
+        <message>
+            <source>Offline storage limit updated.</source>
+            <translation>Llimitació de almacenament offline actualitzada.</translation>
         </message>
         <message>
             <source>Offline copy removed.</source>
@@ -2826,10 +2942,6 @@
             <translation>Un fitxer ha canviat o no es pot descarregar.</translation>
         </message>
         <message>
-            <source>Could not clear private download staging.</source>
-            <translation>No vaig poder desliurar la fase de descarrega privada.</translation>
-        </message>
-        <message>
             <source>Could not encrypt the offline file.</source>
             <translation>No vaig poder encriptar el fitxer fora de línia.</translation>
         </message>
@@ -2864,6 +2976,22 @@
         <message>
             <source>Finish or discard the pending upload before adding more files.</source>
             <translation>Acabar o descartar la submissió pendent abans d'ajustar més arxius.</translation>
+        </message>
+        <message>
+            <source>Choose readable files or folders with distinct names.</source>
+            <translation>Choose readable files or folders with distinct names.</translation>
+        </message>
+        <message>
+            <source>Resume or remove the interrupted folder copy in Transfers.</source>
+            <translation>Reprèn o elimina la còpia interrompuda de la carpeta a Transferències.</translation>
+        </message>
+        <message>
+            <source>Upload selection complete.</source>
+            <translation>Upload selection complete.</translation>
+        </message>
+        <message>
+            <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
+            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
         </message>
         <message>
             <source>Sailfish Share opened DriveFish M without delivering a file. Try sharing from Documents or Downloads.</source>
@@ -2958,12 +3086,16 @@
             <translation>No vaig poder desliurar la vista previa de comparació privada.</translation>
         </message>
         <message>
-            <source>Use Export and open to view this file in another app.</source>
-            <translation>Utilitzeu Export i obri per veure aquest fitxer en una altra aplicació.</translation>
+            <source>Not enough private preview space.</source>
+            <translation>No hi ha prou espai privat per a la previsualització.</translation>
         </message>
         <message>
             <source>Could not authenticate the offline copy.</source>
             <translation>No es va poder autenticar la còpia offline.</translation>
+        </message>
+        <message>
+            <source>Use Export and open to view this file in another app.</source>
+            <translation>Utilitzeu Export i obri per veure aquest fitxer en una altra aplicació.</translation>
         </message>
         <message>
             <source>Could not clear private preview staging.</source>
@@ -2992,6 +3124,10 @@
         <message>
             <source>Preview unavailable. Use Open in Sailfish from the file's actions.</source>
             <translation>Preview no està disponible. Utilitzeu Open en Sailfish des de les accions del fitxer.</translation>
+        </message>
+        <message>
+            <source>Cloud Drive</source>
+            <translation>Unitat al núvol</translation>
         </message>
         <message>
             <source>That folder already has a sync pair.</source>
@@ -3046,6 +3182,14 @@
             <translation>Conectar-se a Wi-Fi per començar a copiar aquesta carpeta.</translation>
         </message>
         <message>
+            <source>Queued upload could not be confirmed. Inspect its cloud destination before retrying.</source>
+            <translation>No es va confirmar la càrrega en fila.</translation>
+        </message>
+        <message>
+            <source>The local sync folder or checkpoint is unavailable.</source>
+            <translation>La carpeta de sincronizació local o el punt de control no està disponible.</translation>
+        </message>
+        <message>
             <source>Creating the destination folder…</source>
             <translation>Creant la carpeta de destinació...</translation>
         </message>
@@ -3084,10 +3228,6 @@
         <message>
             <source>Connect the charger to start this camera backup.</source>
             <translation>Coneix el carregador per iniciar la càmera de seguretat.</translation>
-        </message>
-        <message>
-            <source>The local sync folder or checkpoint is unavailable.</source>
-            <translation>La carpeta de sincronizació local o el punt de control no està disponible.</translation>
         </message>
         <message>
             <source>Checking the camera roll…</source>
@@ -3160,6 +3300,10 @@
         <message>
             <source>Could not clear private sync upload staging.</source>
             <translation>No vaig poder desactivar la sincronizació privada de les instal·lacions.</translation>
+        </message>
+        <message>
+            <source>Unexpected queued upload reply.</source>
+            <translation>Una resposta inesperada de submissos en fila.</translation>
         </message>
         <message>
             <source>Unexpected sync reply.</source>
@@ -3318,10 +3462,6 @@
             <translation>L'activitat de la compte no està disponible.</translation>
         </message>
         <message>
-            <source>The public link or folder could not be opened. Check the key, password and link expiry.</source>
-            <translation>El enllaç públic o carpeta no es va poder obrir.</translation>
-        </message>
-        <message>
             <source>Albums are unavailable.</source>
             <translation>Els àlbums no estan disponibles.</translation>
         </message>
@@ -3336,10 +3476,6 @@
         <message>
             <source>File details are unavailable.</source>
             <translation>No hi ha dades de l'arxiu.</translation>
-        </message>
-        <message>
-            <source>MEGA refused the operation. Check the item, permissions and destination.</source>
-            <translation>MEGA ha rebutjat l'operació.</translation>
         </message>
         <message>
             <source>Invalid MEGA plans reply.</source>
@@ -3449,6 +3585,10 @@
             <translation>Utilitzeu una descripció de fins a 3.000 bytes UTF-8.</translation>
         </message>
         <message>
+            <source>The default download folder is unavailable.</source>
+            <translation>The default download folder is unavailable.</translation>
+        </message>
+        <message>
             <source>The protected queue holds up to %1 items. Reduce the selection or run the queue.</source>
             <translation>La fila protegida té fins a %1 items. Redueix la selecció o executa la fila.</translation>
         </message>
@@ -3520,6 +3660,10 @@
             <translation>La font en fila no està disponible. Elimina aquest element i afegir el fitxer de nou.</translation>
         </message>
         <message>
+            <source>The queued file changed or could not be prepared. Remove it and add the current copy.</source>
+            <translation>El fixiu en fila ha canviat o no es pot preparar.</translation>
+        </message>
+        <message>
             <source>Could not prepare resumable upload. Check the original file and space in Downloads.</source>
             <translation>No es va poder preparar la submission re-enable.</translation>
         </message>
@@ -3532,12 +3676,16 @@
             <translation>La càrrega en fila no està disponible.</translation>
         </message>
         <message>
-            <source>The queued file changed or could not be prepared. Remove it and add the current copy.</source>
-            <translation>El fixiu en fila ha canviat o no es pot preparar.</translation>
-        </message>
-        <message>
             <source>The queued download is unavailable.</source>
             <translation>La descàrrega en fila no està disponible.</translation>
+        </message>
+        <message>
+            <source>The queued download folder is unavailable.</source>
+            <translation>The queued download folder is unavailable.</translation>
+        </message>
+        <message>
+            <source>Could not prepare the queued download in its destination folder.</source>
+            <translation>Could not prepare the queued download in its destination folder.</translation>
         </message>
         <message>
             <source>Could not prepare the queued download.</source>
@@ -3582,6 +3730,10 @@
             <translation>Resultats de transferència en fila invalides.</translation>
         </message>
         <message>
+            <source>Saved in the destination folder</source>
+            <translation>Saved in the destination folder</translation>
+        </message>
+        <message>
             <source>The transfer stopped or could not be saved.</source>
             <translation>La transferència s'ha aturat o no es pot salvar.</translation>
         </message>
@@ -3594,20 +3746,16 @@
             <translation>Alguns transferiments no es poden salvar.</translation>
         </message>
         <message>
-            <source>Unexpected queued upload reply.</source>
-            <translation>Una resposta inesperada de submissos en fila.</translation>
-        </message>
-        <message>
-            <source>Queued upload could not be confirmed. Inspect its cloud destination before retrying.</source>
-            <translation>No es va confirmar la càrrega en fila.</translation>
+            <source>Protected transfer queue unavailable.</source>
+            <translation>La fila de transferència protegida no està disponible.</translation>
         </message>
         <message>
             <source>Upload refused. Check the cloud destination for a name collision.</source>
             <translation>Recusat la càrrega, comprova el destí del núvol per a una col·lisió de nom.</translation>
         </message>
         <message>
-            <source>Protected transfer queue unavailable.</source>
-            <translation>La fila de transferència protegida no està disponible.</translation>
+            <source>Could not save the file in the destination folder.</source>
+            <translation>Could not save the file in the destination folder.</translation>
         </message>
         <message>
             <source>Could not clear private transfer staging.</source>
@@ -3722,10 +3870,6 @@
             <translation>Resultat de la petició de fitxers no es va confirmar.</translation>
         </message>
         <message>
-            <source>MEGA declined the request. Check whether the folder already has a request, share or public link.</source>
-            <translation>MEGA ha rebutjat la petició. Vegeu si el carregat ja té una petició, compartir o enllaç públic.</translation>
-        </message>
-        <message>
             <source>This File Request is unavailable. Check its current status on MEGA.</source>
             <translation>Aquesta petició de fitxer no està disponible. Verifica el seu estat actual en MEGA.</translation>
         </message>
@@ -3782,72 +3926,72 @@
             <translation>DriveFish M està tancat.</translation>
         </message>
         <message>
-            <source>Cloud Drive</source>
-            <translation>Unitat al núvol</translation>
+            <source>Profile cleanup interrupted.</source>
+            <translation>S'ha interromput la neteja del perfil.</translation>
         </message>
         <message>
-            <source>Resume or remove the interrupted folder copy in Transfers.</source>
-            <translation>Reprèn o elimina la còpia interrompuda de la carpeta a Transferències.</translation>
+            <source>Could not prepare this download. Check the file, destination, and available space.</source>
+            <translation>No vaig poder preparar aquesta descarga.</translation>
         </message>
         <message>
-            <source>Not enough private preview space.</source>
-            <translation>No hi ha prou espai privat per a la previsualització.</translation>
+            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
+            <translation>No es va poder posar en escena el fitxer seleccionat.</translation>
         </message>
         <message>
-            <source>Moving encrypted offline storage…</source>
-            <translation>S'està movent l'emmagatzematge xifrat fora de línia…</translation>
+            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
+            <translation>Recusat el descarregar: fichier canviat, límit assolit o emmagatzematge insuficient.</translation>
         </message>
         <message>
-            <source>Phone</source>
-            <translation>Telèfon</translation>
+            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
+            <translation>Canvi de nube rebutjat: col·lisió del nom, article canviat o destinació no disponible.</translation>
         </message>
         <message>
-            <source>Could not move the offline vault.</source>
-            <translation>No s'ha pogut moure el dipòsit fora de línia.</translation>
+            <source>Device security code was not verified.</source>
+            <translation>No s'ha verificat el codi de seguretat del dispositiu.</translation>
         </message>
         <message>
-            <source>Open DriveFish M</source>
-            <translation>Desfer DriveFish M</translation>
+            <source>Remove saved sign-in</source>
+            <translation>Eliminar la segnatura salvat</translation>
         </message>
         <message>
-            <source>Choose readable files or folders with distinct names.</source>
-            <translation>Choose readable files or folders with distinct names.</translation>
+            <source>Could not save this sign-in.</source>
+            <translation>No s'ha pogut desar aquest inici de sessió.</translation>
         </message>
         <message>
-            <source>Upload selection complete.</source>
-            <translation>Upload selection complete.</translation>
+            <source>Finish the shared upload before saving this sign-in.</source>
+            <translation>Acabeu de pujar els fitxers compartits abans de desar aquest inici de sessió.</translation>
         </message>
         <message>
-            <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
-            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
+            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
+            <translation>Vegeu els detalls de compte, el enllaç de correu electrònic MEGA o la clau de recuperació i intenteu de nou.</translation>
         </message>
         <message>
-            <source>The default download folder is unavailable.</source>
-            <translation>The default download folder is unavailable.</translation>
+            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
+            <translation>El enllaç públic o carpeta no es va poder obrir.</translation>
         </message>
         <message>
-            <source>The queued download folder is unavailable.</source>
-            <translation>The queued download folder is unavailable.</translation>
+            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
+            <translation>MEGA ha rebutjat l'operació.</translation>
         </message>
         <message>
-            <source>Could not prepare the queued download in its destination folder.</source>
-            <translation>Could not prepare the queued download in its destination folder.</translation>
-        </message>
-        <message>
-            <source>Saved in the destination folder</source>
-            <translation>Saved in the destination folder</translation>
-        </message>
-        <message>
-            <source>Could not save the file in the destination folder.</source>
-            <translation>Could not save the file in the destination folder.</translation>
-        </message>
-        <message>
-            <source>Reconnect the memory card or restore the offline storage folder.</source>
-            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
+            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
+            <translation>MEGA ha rebutjat la petició. Vegeu si el carregat ja té una petició, compartir o enllaç públic.</translation>
         </message>
     </context>
     <context>
         <name>LiveAccountPage</name>
+        <message>
+            <source>Cloud drive</source>
+            <translation>Drive en nuvol</translation>
+        </message>
+        <message>
+            <source>Create MEGA account</source>
+            <translation>Creació de compte MEGA</translation>
+        </message>
+        <message>
+            <source>Recover MEGA account</source>
+            <translation>Recuperació de compte MEGA</translation>
+        </message>
         <message>
             <source>Two-step verification</source>
             <translation>Verificació en dos passos</translation>
@@ -3885,18 +4029,6 @@
             <translation>Inscriure-se amb contrasenya</translation>
         </message>
         <message>
-            <source>Offline files</source>
-            <translation>Arxius fora de línia</translation>
-        </message>
-        <message>
-            <source>Remove saved sign-in</source>
-            <translation>Eliminar la segnatura salvat</translation>
-        </message>
-        <message>
-            <source>MEGA accounts</source>
-            <translation>Contes MEGA</translation>
-        </message>
-        <message>
             <source>Email address</source>
             <translation>Direcció de correu electrònic</translation>
         </message>
@@ -3905,16 +4037,12 @@
             <translation>Password</translation>
         </message>
         <message>
+            <source>Remember sign-in</source>
+            <translation>Recorda la inscripció</translation>
+        </message>
+        <message>
             <source>Sign in</source>
             <translation>Inscriure-se</translation>
-        </message>
-        <message>
-            <source>Create MEGA account</source>
-            <translation>Creació de compte MEGA</translation>
-        </message>
-        <message>
-            <source>Recover MEGA account</source>
-            <translation>Recuperació de compte MEGA</translation>
         </message>
         <message>
             <source>Authentication code</source>
@@ -3929,6 +4057,22 @@
             <translation>Cancel·lar la inscripció</translation>
         </message>
         <message>
+            <source>Clean up saved profile</source>
+            <translation>Neteja el perfil desat</translation>
+        </message>
+        <message>
+            <source>Start a fresh sign-in</source>
+            <translation>Inicia una sessió nova</translation>
+        </message>
+        <message>
+            <source>Offline files</source>
+            <translation>Arxius fora de línia</translation>
+        </message>
+        <message>
+            <source>MEGA accounts</source>
+            <translation>Contes MEGA</translation>
+        </message>
+        <message>
             <source>The cloud drive could not load.</source>
             <translation>La nuvola no va poder carregar.</translation>
         </message>
@@ -3936,16 +4080,16 @@
             <source>Sign out</source>
             <translation>Sorteix</translation>
         </message>
-        <message>
-            <source>Cloud drive</source>
-            <translation>Drive en nuvol</translation>
-        </message>
     </context>
     <context>
         <name>MediaViewport</name>
         <message>
             <source>%1 / %2</source>
             <translation>%1 / %2</translation>
+        </message>
+        <message>
+            <source>Loading media…</source>
+            <translation>S’està carregant el contingut multimèdia…</translation>
         </message>
         <message>
             <source>Back 15 seconds</source>
@@ -3962,10 +4106,6 @@
         <message>
             <source>Forward 15 seconds</source>
             <translation>A endavant 15 segons</translation>
-        </message>
-        <message>
-            <source>Loading media…</source>
-            <translation>S’està carregant el contingut multimèdia…</translation>
         </message>
     </context>
     <context>
@@ -3995,16 +4135,16 @@
             <translation>Aquesta vista previa de PDF utilitza el visualitzador de documents de la pesca de vela.</translation>
         </message>
         <message>
+            <source>This video could not be played here. Try opening it in Sailfish.</source>
+            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
+        </message>
+        <message>
             <source>This file could not be opened in DriveFish M.</source>
             <translation>Aquest fitxer no es va poder obrir en DriveFish M.</translation>
         </message>
         <message>
             <source>Open in Sailfish</source>
             <translation>Apert en la mar</translation>
-        </message>
-        <message>
-            <source>This video could not be played here. Try opening it in Sailfish.</source>
-            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
     </context>
     <context>
@@ -4052,6 +4192,14 @@
     <context>
         <name>OfflineFilePage</name>
         <message>
+            <source>Details</source>
+            <translation>Detalls</translation>
+        </message>
+        <message>
+            <source>Actions</source>
+            <translation>Accions</translation>
+        </message>
+        <message>
             <source>Preview in DriveFish M</source>
             <translation>Preview en DriveFish M</translation>
         </message>
@@ -4070,14 +4218,6 @@
         <message>
             <source>Upload edit as a new cloud version</source>
             <translation>Submarcar la edició com una nova versió de nuvol</translation>
-        </message>
-        <message>
-            <source>Details</source>
-            <translation>Detalls</translation>
-        </message>
-        <message>
-            <source>Actions</source>
-            <translation>Accions</translation>
         </message>
         <message>
             <source>Sync now</source>
@@ -4111,36 +4251,12 @@
             <translation>Salvar</translation>
         </message>
         <message>
-            <source>Maximum saved data</source>
-            <translation>Maxims de dades emmagatzemades</translation>
-        </message>
-        <message>
-            <source>Saved offline</source>
-            <translation>Desat per a ús fora de línia</translation>
-        </message>
-        <message>
-            <source>Available on %1</source>
-            <translation>Disponible a %1</translation>
-        </message>
-        <message>
             <source>Move</source>
             <translation>Mou</translation>
         </message>
         <message>
             <source>Storage</source>
             <translation>Emmagatzematge</translation>
-        </message>
-        <message>
-            <source>%1 kept free</source>
-            <translation>Es mantenen %1 lliures</translation>
-        </message>
-        <message>
-            <source>Move encrypted files locally.</source>
-            <translation>Mou els fitxers xifrats localment.</translation>
-        </message>
-        <message>
-            <source>Not enough free space.</source>
-            <translation>No hi ha prou espai lliure.</translation>
         </message>
         <message>
             <source>Choose a storage folder</source>
@@ -4150,125 +4266,29 @@
             <source>Internal storage</source>
             <translation>Internal storage</translation>
         </message>
+        <message>
+            <source>Maximum saved data</source>
+            <translation>Maxims de dades emmagatzemades</translation>
+        </message>
+        <message>
+            <source>%1 kept free</source>
+            <translation>Es mantenen %1 lliures</translation>
+        </message>
+        <message>
+            <source>Not enough free space.</source>
+            <translation>No hi ha prou espai lliure.</translation>
+        </message>
+        <message>
+            <source>Saved offline</source>
+            <translation>Desat per a ús fora de línia</translation>
+        </message>
+        <message>
+            <source>Available on %1</source>
+            <translation>Disponible a %1</translation>
+        </message>
     </context>
     <context>
         <name>OfflinePage</name>
-        <message>
-            <source>Copy diagnostic report</source>
-            <translation>Copia del informe de diagnòstic</translation>
-        </message>
-        <message>
-            <source>Unlock offline storage</source>
-            <translation>Desbloquejar el almacenament offline</translation>
-        </message>
-        <message>
-            <source>Remember sign-in</source>
-            <translation>Recorda la inscripció</translation>
-        </message>
-        <message>
-            <source>In Drive, use an item's actions to save it for offline access. Tap Sync now here to refresh a copy.</source>
-            <translation>En Drive, utilitzeu les accions d'un article per guardar-lo per a l'accés offline.</translation>
-        </message>
-        <message>
-            <source>Search offline files</source>
-            <translation>Buscar arxius fora de línia</translation>
-        </message>
-        <message>
-            <source>Local edit</source>
-            <translation>Modificació local</translation>
-        </message>
-        <message>
-            <source>%1 files · %2</source>
-            <translation>%1 arxius · %2</translation>
-        </message>
-        <message>
-            <source>Sync now</source>
-            <translation>Sincroniza ara</translation>
-        </message>
-        <message>
-            <source>Export folder to Downloads</source>
-            <translation>Exportar carpeta a Descargues</translation>
-        </message>
-        <message>
-            <source>Exporting offline folder</source>
-            <translation>Exportar carpeta fora de línia</translation>
-        </message>
-        <message>
-            <source>Remove offline copy</source>
-            <translation>Eliminar còpia fora de línia</translation>
-        </message>
-        <message>
-            <source>Removing offline copy</source>
-            <translation>Retirar còpia fora de línia</translation>
-        </message>
-        <message>
-            <source>No matching offline files.</source>
-            <translation>No hi ha fitxers coincidents.</translation>
-        </message>
-        <message>
-            <source>Nothing here yet.</source>
-            <translation>Encara no hi ha res.</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>Transferències</translation>
-        </message>
-        <message>
-            <source>Queue · %1</source>
-            <translation>Coda · %1</translation>
-        </message>
-        <message>
-            <source>Sync and backup</source>
-            <translation>Sincronizació i respaldi</translation>
-        </message>
-        <message>
-            <source>The download will continue when the connection returns.</source>
-            <translation>La descarga continuarà quan la connexió torni.</translation>
-        </message>
-        <message>
-            <source>The queue will retry when the connection returns.</source>
-            <translation>La fila tornarà a intentar-se quan la connexió torni.</translation>
-        </message>
-        <message>
-            <source>Clear search</source>
-            <translation>Esborra la cerca</translation>
-        </message>
-        <message>
-            <source>Offline</source>
-            <translation>Offline</translation>
-        </message>
-        <message>
-            <source>Queue and history</source>
-            <translation>Cua i historial</translation>
-        </message>
-        <message>
-            <source>%1 conflicts to review</source>
-            <translation>%1 conflictes a revisar</translation>
-        </message>
-        <message>
-            <source>Two-way sync</source>
-            <translation>Sincronizació bidireccional</translation>
-        </message>
-        <message>
-            <source>Camera backup</source>
-            <translation>Càmera de seguretat</translation>
-        </message>
-        <message>
-            <source>Saved on this phone</source>
-            <translation>Desat en aquest telèfon</translation>
-        </message>
-        <message>
-            <source>Storage</source>
-            <translation>Emmagatzematge</translation>
-        </message>
-        <message>
-            <source>Offline storage</source>
-            <translation>Emmagatzematge a la xarxa</translation>
-        </message>
-        <message>
-            <source>Available offline</source>
-            <translation>Disponible fora de línia</translation>
-        </message>
         <message>
             <source>All files</source>
             <translation>All files</translation>
@@ -4294,8 +4314,80 @@
             <translation>Arxius</translation>
         </message>
         <message>
+            <source>Local edit</source>
+            <translation>Modificació local</translation>
+        </message>
+        <message>
+            <source>%1 files · %2</source>
+            <translation>%1 arxius · %2</translation>
+        </message>
+        <message>
+            <source>Search offline files</source>
+            <translation>Buscar arxius fora de línia</translation>
+        </message>
+        <message>
+            <source>Clear search</source>
+            <translation>Esborra la cerca</translation>
+        </message>
+        <message>
+            <source>Sync now</source>
+            <translation>Sincroniza ara</translation>
+        </message>
+        <message>
+            <source>Export folder to Downloads</source>
+            <translation>Exportar carpeta a Descargues</translation>
+        </message>
+        <message>
+            <source>Exporting offline folder</source>
+            <translation>Exportar carpeta fora de línia</translation>
+        </message>
+        <message>
+            <source>Remove offline copy</source>
+            <translation>Eliminar còpia fora de línia</translation>
+        </message>
+        <message>
+            <source>Removing offline copy</source>
+            <translation>Retirar còpia fora de línia</translation>
+        </message>
+        <message>
+            <source>Copy diagnostic report</source>
+            <translation>Copia del informe de diagnòstic</translation>
+        </message>
+        <message>
+            <source>Offline</source>
+            <translation>Offline</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>Transferències</translation>
+        </message>
+        <message>
+            <source>Sync and backup</source>
+            <translation>Sincronizació i respaldi</translation>
+        </message>
+        <message>
+            <source>Offline storage</source>
+            <translation>Emmagatzematge a la xarxa</translation>
+        </message>
+        <message>
+            <source>Unlock offline storage</source>
+            <translation>Desbloquejar el almacenament offline</translation>
+        </message>
+        <message>
+            <source>Remember sign-in</source>
+            <translation>Recorda la inscripció</translation>
+        </message>
+        <message>
             <source>File type</source>
             <translation>Tip de fitxer</translation>
+        </message>
+        <message>
+            <source>No matching offline files.</source>
+            <translation>No hi ha fitxers coincidents.</translation>
+        </message>
+        <message>
+            <source>Nothing here yet.</source>
+            <translation>Encara no hi ha res.</translation>
         </message>
     </context>
     <context>
@@ -4414,12 +4506,12 @@
             <translation>Desbloquejar PDF</translation>
         </message>
         <message>
-            <source>%1 of %2</source>
-            <translation>%1 de les %2</translation>
-        </message>
-        <message>
             <source>Previous</source>
             <translation>Anterior</translation>
+        </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation>%1 de les %2</translation>
         </message>
         <message>
             <source>Next</source>
@@ -4507,6 +4599,48 @@
         <message>
             <source>Storage</source>
             <translation>Emmagatzematge</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewZoom</name>
+        <message>
+            <source>Zoom out</source>
+            <translation>Zoom out</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Reset zoom</source>
+            <translation>Reset zoom</translation>
+        </message>
+        <message>
+            <source>Zoom in</source>
+            <translation>Enxumeu</translation>
+        </message>
+    </context>
+    <context>
+        <name>ProfileCleanupDialog</name>
+        <message>
+            <source>Clean up saved profile</source>
+            <translation>Neteja el perfil desat</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Continuar</translation>
+        </message>
+        <message>
+            <source>Delete encrypted offline copies</source>
+            <translation>Suprimeix les còpies xifrades fora de línia</translation>
+        </message>
+        <message>
+            <source>Remove %1 from this phone?</source>
+            <translation>Voleu eliminar %1 d'aquest telèfon?</translation>
+        </message>
+        <message>
+            <source>Removing the offline key makes any remaining copies unreadable.</source>
+            <translation>Si suprimiu la clau fora de línia, les còpies restants no es podran llegir.</translation>
         </message>
     </context>
     <context>
@@ -4654,12 +4788,20 @@
             <translation>Recargar progressos de descarregar</translation>
         </message>
         <message>
+            <source>Check cloud destination</source>
+            <translation>Comprova la destinació al núvol</translation>
+        </message>
+        <message>
             <source>Retry now</source>
             <translation>Torneu a intentar-ho ara.</translation>
         </message>
         <message>
             <source>Run this transfer next</source>
             <translation>Fes aquest trasllat següent</translation>
+        </message>
+        <message>
+            <source>Allow upload retry</source>
+            <translation>Permet tornar a pujar el fitxer</translation>
         </message>
         <message>
             <source>Move to front</source>
@@ -4672,14 +4814,6 @@
         <message>
             <source>Remove from queue</source>
             <translation>Retirar de la fila</translation>
-        </message>
-        <message>
-            <source>Allow upload retry</source>
-            <translation>Permet tornar a pujar el fitxer</translation>
-        </message>
-        <message>
-            <source>Check cloud destination</source>
-            <translation>Comprova la destinació al núvol</translation>
         </message>
     </context>
     <context>
@@ -4705,6 +4839,10 @@
             <translation>El compte seleccionat té una operació de almacenament segura en espera de la recuperació.</translation>
         </message>
         <message>
+            <source>Secure storage did not confirm the change. Restart the phone before recovery.</source>
+            <translation>El seu emmagatzematge segur no confirma el canvi.</translation>
+        </message>
+        <message>
             <source>The saved account needs recovery.</source>
             <translation>La conta salvada necessita recuperació.</translation>
         </message>
@@ -4721,16 +4859,16 @@
             <translation>L'emmagatzematge segur no va respondre.</translation>
         </message>
         <message>
-            <source>Secure storage did not confirm the change. Restart the phone before recovery.</source>
-            <translation>El seu emmagatzematge segur no confirma el canvi.</translation>
-        </message>
-        <message>
             <source>Secure storage request refused.</source>
             <translation>Recusada la petició de conservació segura.</translation>
         </message>
         <message>
             <source>Secure storage outcome uncertain (service code %1). Restart the phone before recovery. Revoke uncertain remote sessions in the official client.</source>
             <translation>Resulta de almacenament segur incert (códi de servei %1). Reiniciar el telèfon abans de la recuperació.</translation>
+        </message>
+        <message>
+            <source>This saved sign-in has no offline storage key.</source>
+            <translation>Aquesta connexió guardada no té clau de memòria offline.</translation>
         </message>
         <message>
             <source>Retry the saved sign-in to authenticate.</source>
@@ -4789,10 +4927,6 @@
             <translation>Desbloquejar interrompu per bloquejar l'ecrani.</translation>
         </message>
         <message>
-            <source>This saved sign-in has no offline storage key.</source>
-            <translation>Aquesta connexió guardada no té clau de memòria offline.</translation>
-        </message>
-        <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
             <translation>La sessió MEGA guardada és invalida. Seleccioneu Enregistrar-se amb contrasenya.</translation>
         </message>
@@ -4812,9 +4946,25 @@
             <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
             <translation>Desbloquejar interrompu. Torna a intentar amb DriveFish M obert i l'ecràn desbloquejat.</translation>
         </message>
+        <message>
+            <source>This saved profile belongs to a different app identity.</source>
+            <translation>El perfil desat pertany a una altra identitat d'aplicació.</translation>
+        </message>
+        <message>
+            <source>Sailfish Secrets denied profile removal.</source>
+            <translation>Sailfish Secrets ha denegat l'eliminació del perfil.</translation>
+        </message>
+        <message>
+            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
+            <translation>S'ha suprimit l'inici de sessió. Torneu a executar la neteja per suprimir les còpies fora de línia.</translation>
+        </message>
     </context>
     <context>
         <name>RememberedSignInPage</name>
+        <message>
+            <source>Unlock offline storage</source>
+            <translation>Desbloquejar el almacenament offline</translation>
+        </message>
         <message>
             <source>Remember sign-in</source>
             <translation>Recorda la inscripció</translation>
@@ -4828,24 +4978,12 @@
             <translation>Primer, connecta amb MEGA i després torna aquí.</translation>
         </message>
         <message>
-            <source>Wait for the current operation to finish.</source>
-            <translation>Esperem que finalitzi l'operació actual.</translation>
-        </message>
-        <message>
-            <source>Save a protected session and enable encrypted offline storage.</source>
-            <translation>Emmagatzemar una sessió protegida i permetre l'emmagatzematge encriptat fora de línia.</translation>
-        </message>
-        <message>
             <source>Update saved sign-in</source>
             <translation>Actualitzar l'accés guardat</translation>
         </message>
         <message>
             <source>Save this sign-in</source>
             <translation>Guarda aquesta inscripció</translation>
-        </message>
-        <message>
-            <source>Unlock offline storage</source>
-            <translation>Desbloquejar el almacenament offline</translation>
         </message>
         <message>
             <source>Open Offline files</source>
@@ -4889,10 +5027,6 @@
         <message>
             <source>Keep download progress</source>
             <translation>Mantingui el progrés de descarrega</translation>
-        </message>
-        <message>
-            <source>Keep a private partial file in the destination so this download can continue after an interruption.</source>
-            <translation>Mantenir un fitxer parcial privat en la destinació per tal que aquesta descarga pugui continuar després d'una interrupció.</translation>
         </message>
         <message>
             <source>Choose destination</source>
@@ -5151,12 +5285,12 @@
             <translation>Disponible fora de línia</translation>
         </message>
         <message>
-            <source>Remove from favourites</source>
-            <translation>Eliminar de favorits</translation>
-        </message>
-        <message>
             <source>Add to favourites</source>
             <translation>Ajuntar a favorits</translation>
+        </message>
+        <message>
+            <source>Remove from favourites</source>
+            <translation>Eliminar de favorits</translation>
         </message>
         <message>
             <source>Move to Rubbish Bin</source>
@@ -5177,6 +5311,25 @@
         <message>
             <source>Items</source>
             <translation>Articles</translation>
+        </message>
+    </context>
+    <context>
+        <name>SelectionControls</name>
+        <message>
+            <source>Exit selection</source>
+            <translation>Selecció de sortida</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <translation>Tots ells</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Clear</translation>
+        </message>
+        <message>
+            <source>Actions</source>
+            <translation>Accions</translation>
         </message>
     </context>
     <context>
@@ -5202,24 +5355,24 @@
             <translation>Confirmació</translation>
         </message>
         <message>
-            <source>Save this MEGA session with the existing offline encryption key.</source>
-            <translation>Salvar aquesta sessió MEGA amb la clau de criptografia offline existent.</translation>
-        </message>
-        <message>
-            <source>Sailfish protects your saved sign-in and offline encryption key. DriveFish M will try to resume automatically when your phone is unlocked.</source>
-            <translation>Sailfish protegeix la clau de criptografia salvat i offline. DriveFish M intentarà reiniciar automàticament quan el telèfon està desblocat.</translation>
-        </message>
-        <message>
-            <source>End the current MEGA session.</source>
-            <translation>Acabar la sessió actual de MEGA.</translation>
-        </message>
-        <message>
             <source>Remove the saved credential and offline key from this phone. The remote MEGA session stays active.</source>
             <translation>Elimina la credencial salvada i la clau offline d'aquest telèfon. La sessió remota MEGA es manté activa.</translation>
         </message>
     </context>
     <context>
         <name>SettingsPage</name>
+        <message>
+            <source>About</source>
+            <translation>Sobre</translation>
+        </message>
+        <message>
+            <source>DriveFish M %1</source>
+            <translation>DriveFish M %1</translation>
+        </message>
+        <message>
+            <source>Copy diagnostic report</source>
+            <translation>Copia del informe de diagnòstic</translation>
+        </message>
         <message>
             <source>Settings</source>
             <translation>Configuracions</translation>
@@ -5233,12 +5386,24 @@
             <translation>Aparició</translation>
         </message>
         <message>
-            <source>Ambience, file layout and text size</source>
-            <translation>Ambient, disposició de fitxer i mida del text</translation>
+            <source>Storage</source>
+            <translation>Emmagatzematge</translation>
+        </message>
+        <message>
+            <source>Account</source>
+            <translation>Compte</translation>
+        </message>
+        <message>
+            <source>MEGA account</source>
+            <translation>Conta MEGA</translation>
         </message>
         <message>
             <source>Language</source>
             <translation>Idioma</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>Transferències</translation>
         </message>
         <message>
             <source>Privacy and security</source>
@@ -5275,46 +5440,6 @@
         <message>
             <source>Not saved</source>
             <translation>No es va salvar</translation>
-        </message>
-        <message>
-            <source>Device authentication protects remembered credentials. The worker is cleared on screen-off or touch lock; with automatic background sync off, ordinary app switching retains the worker for up to five minutes.</source>
-            <translation>L'autenticació de dispositiu protegeix les credencials recordades. El treballador es desliura en la pantalla o el bloqueig táctil; amb sincronizació automàtica del fons, l'aplicatiu ordinari que s'interrompe manté el treballador fins a cinc minuts.</translation>
-        </message>
-        <message>
-            <source>About</source>
-            <translation>Sobre</translation>
-        </message>
-        <message>
-            <source>DriveFish M %1</source>
-            <translation>DriveFish M %1</translation>
-        </message>
-        <message>
-            <source>Copy diagnostic report</source>
-            <translation>Copia del informe de diagnòstic</translation>
-        </message>
-        <message>
-            <source>MEGA account</source>
-            <translation>Conta MEGA</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>Transferències</translation>
-        </message>
-        <message>
-            <source>Account</source>
-            <translation>Compte</translation>
-        </message>
-        <message>
-            <source>Cloud storage</source>
-            <translation>Emmagatzematge al núvol</translation>
-        </message>
-        <message>
-            <source>Storage</source>
-            <translation>Emmagatzematge</translation>
-        </message>
-        <message>
-            <source>Download and sync folders</source>
-            <translation>Download and sync folders</translation>
         </message>
     </context>
     <context>
@@ -5411,6 +5536,41 @@ Tanqueu l'aplicació i torneu-la a obrir.</translation>
         </message>
     </context>
     <context>
+        <name>StorageSettingsPage</name>
+        <message>
+            <source>Storage</source>
+            <translation>Emmagatzematge</translation>
+        </message>
+        <message>
+            <source>Default download folder</source>
+            <translation>Default download folder</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Descargues</translation>
+        </message>
+        <message>
+            <source>Default sync folder</source>
+            <translation>Default sync folder</translation>
+        </message>
+        <message>
+            <source>Documents/DriveFish M</source>
+            <translation>Documents/DriveFish M</translation>
+        </message>
+        <message>
+            <source>Reset default folders</source>
+            <translation>Reset default folders</translation>
+        </message>
+        <message>
+            <source>Offline storage</source>
+            <translation>Emmagatzematge a la xarxa</translation>
+        </message>
+        <message>
+            <source>Unlock offline storage</source>
+            <translation>Desbloquejar el almacenament offline</translation>
+        </message>
+    </context>
+    <context>
         <name>SyncComparisonPage</name>
         <message>
             <source>Compare copies</source>
@@ -5460,6 +5620,10 @@ Tanqueu l'aplicació i torneu-la a obrir.</translation>
             <translation>Sincronizació només per descarregar</translation>
         </message>
         <message>
+            <source>Choose device or memory card folder</source>
+            <translation>Choose device or memory card folder</translation>
+        </message>
+        <message>
             <source>Camera roll</source>
             <translation>Roll de càmera</translation>
         </message>
@@ -5486,10 +5650,6 @@ Tanqueu l'aplicació i torneu-la a obrir.</translation>
         <message>
             <source>Sync changes in both directions. The local folder is readable by other apps. Use Offline files for an encrypted local copy.</source>
             <translation>Sincroniza canvis en les dues direccions. La carpeta local és llegible per altres aplicacions. Utilitzeu arxius Offline per una còpia local codificada.</translation>
-        </message>
-        <message>
-            <source>Choose device or memory card folder</source>
-            <translation>Choose device or memory card folder</translation>
         </message>
     </context>
     <context>
@@ -5713,30 +5873,37 @@ Tanqueu l'aplicació i torneu-la a obrir.</translation>
         </message>
     </context>
     <context>
-        <name>SyncsPage</name>
-        <message>
-            <source>Camera backup</source>
-            <translation>Càmera de seguretat</translation>
-        </message>
+        <name>SyncSettingsPage</name>
         <message>
             <source>Sync and backup</source>
             <translation>Sincronizació i respaldi</translation>
         </message>
         <message>
-            <source>Unlock remembered sign-in to manage sync.</source>
-            <translation>Desbloquejar recordat de la connexió per gestionar la sincronizació.</translation>
+            <source>Automatic sync</source>
+            <translation>Sincronificació automàtica</translation>
         </message>
         <message>
-            <source>Choose where to back up photos and videos from your camera roll.</source>
-            <translation>Seleccioneu on fer una copia de seguretat de les fotos i vídeos del vostre rodatge de càmera.</translation>
+            <source>Sync while minimised</source>
+            <translation>Sincronizació mentre es minimiza</translation>
         </message>
         <message>
-            <source>Open a folder in Drive and choose Folder actions to set up sync.</source>
-            <translation>Abrir una carpeta en Drive i seleccionar accions Carpeta per configurar la sincronizació.</translation>
+            <source>Automatic sync on Wi-Fi only</source>
+            <translation>Sincronificació automàtica només en Wi-Fi</translation>
         </message>
+        <message>
+            <source>Sync while locked or closed</source>
+            <translation>Sincronizació mentre està tancada o tancada</translation>
+        </message>
+    </context>
+    <context>
+        <name>SyncsPage</name>
         <message>
             <source>Add camera backup</source>
             <translation>Agrega la càmera de seguretat</translation>
+        </message>
+        <message>
+            <source>Set up sync</source>
+            <translation>Configurar sincronizació</translation>
         </message>
         <message>
             <source>Automatic sync settings</source>
@@ -5747,16 +5914,28 @@ Tanqueu l'aplicació i torneu-la a obrir.</translation>
             <translation>S'arrèngeix la sincronizació de corrent</translation>
         </message>
         <message>
+            <source>Camera backup</source>
+            <translation>Càmera de seguretat</translation>
+        </message>
+        <message>
+            <source>Sync and backup</source>
+            <translation>Sincronizació i respaldi</translation>
+        </message>
+        <message>
+            <source>Browse Drive from Files</source>
+            <translation>Explora la unitat des de Fitxers</translation>
+        </message>
+        <message>
+            <source>Download-only sync</source>
+            <translation>Sincronizació només per descarregar</translation>
+        </message>
+        <message>
             <source>%1 conflicts to review</source>
             <translation>%1 conflictes a revisar</translation>
         </message>
         <message>
             <source>Paused</source>
             <translation>Pausa</translation>
-        </message>
-        <message>
-            <source>Download-only sync</source>
-            <translation>Sincronizació només per descarregar</translation>
         </message>
         <message>
             <source>Upload-only backup</source>
@@ -5822,14 +6001,6 @@ Tanqueu l'aplicació i torneu-la a obrir.</translation>
             <source>Resolve conflict</source>
             <translation>Resoldre conflictes</translation>
         </message>
-        <message>
-            <source>Browse Drive from Files</source>
-            <translation>Explora la unitat des de Fitxers</translation>
-        </message>
-        <message>
-            <source>Set up sync</source>
-            <translation>Configurar sincronizació</translation>
-        </message>
     </context>
     <context>
         <name>TransferDetailsPage</name>
@@ -5874,10 +6045,76 @@ Tanqueu l'aplicació i torneu-la a obrir.</translation>
         </message>
     </context>
     <context>
+        <name>TransferSettingsPage</name>
+        <message>
+            <source>Transfers</source>
+            <translation>Transferències</translation>
+        </message>
+        <message>
+            <source>Download location</source>
+            <translation>Lloc de descarregar</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Descargues</translation>
+        </message>
+        <message>
+            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep DriveFish M open during transfers.</source>
+            <translation>Les càrregues individuals i les descarregades salvades donen suport a fitxers fins a 8 GiB. Mantingui DriveFish M obert durant les transferències.</translation>
+        </message>
+        <message>
+            <source>Transfer speed limits</source>
+            <translation>Limits de velocitat de transferència</translation>
+        </message>
+        <message>
+            <source>Manual transfers on Wi-Fi only</source>
+            <translation>Transferències manuales només a través de Wi-Fi</translation>
+        </message>
+        <message>
+            <source>Continue queue after a failed transfer</source>
+            <translation>Continuar en fila després d'una transferència fallida</translation>
+        </message>
+        <message>
+            <source>Parallel queue transfers</source>
+            <translation>Transferències de fila paral·lela</translation>
+        </message>
+        <message>
+            <source>Keep download progress</source>
+            <translation>Mantingui el progrés de descarrega</translation>
+        </message>
+        <message>
+            <source>Keep upload progress</source>
+            <translation>Conserva el progrés de les pujades</translation>
+        </message>
+    </context>
+    <context>
+        <name>TransferSummary</name>
+        <message>
+            <source>Downloading</source>
+            <translation>Descargar</translation>
+        </message>
+        <message>
+            <source>Uploading</source>
+            <translation>Carregament</translation>
+        </message>
+    </context>
+    <context>
         <name>TransfersPage</name>
+        <message>
+            <source>Remove interrupted folder copy</source>
+            <translation>Elimina la còpia interrompuda de la carpeta</translation>
+        </message>
         <message>
             <source>Stop waiting for a connection</source>
             <translation>Deixa d'esperar una connexió</translation>
+        </message>
+        <message>
+            <source>Pause after active files</source>
+            <translation>Pausa després dels arxius actius</translation>
+        </message>
+        <message>
+            <source>Run queue</source>
+            <translation>Reaccionar en fila</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
@@ -5886,10 +6123,6 @@ Tanqueu l'aplicació i torneu-la a obrir.</translation>
         <message>
             <source>Clearing transfer history</source>
             <translation>Història de transferències de compensació</translation>
-        </message>
-        <message>
-            <source>Pause after active files</source>
-            <translation>Pausa després dels arxius actius</translation>
         </message>
         <message>
             <source>Transfers</source>
@@ -5902,70 +6135,6 @@ Tanqueu l'aplicació i torneu-la a obrir.</translation>
         <message>
             <source>History</source>
             <translation>Història</translation>
-        </message>
-        <message>
-            <source>Resume file</source>
-            <translation>Arxiu de resum</translation>
-        </message>
-        <message>
-            <source>Pause file</source>
-            <translation>Arxiu de pausa</translation>
-        </message>
-        <message>
-            <source>Cancel transfer</source>
-            <translation>Cancel·lar la transferència</translation>
-        </message>
-        <message>
-            <source>The download will continue when the connection returns.</source>
-            <translation>La descarga continuarà quan la connexió torni.</translation>
-        </message>
-        <message>
-            <source>Queue · %1</source>
-            <translation>Coda · %1</translation>
-        </message>
-        <message>
-            <source>Run queue</source>
-            <translation>Reaccionar en fila</translation>
-        </message>
-        <message>
-            <source>No files in the queue.</source>
-            <translation>No hi ha fitxers a la fila.</translation>
-        </message>
-        <message>
-            <source>Unlock offline storage to use the transfer queue.</source>
-            <translation>Desbloquejar el almacenament offline per utilitzar la fila de transferències.</translation>
-        </message>
-        <message>
-            <source>Current transfer</source>
-            <translation>Transferència actual</translation>
-        </message>
-        <message>
-            <source>Queued</source>
-            <translation>En fila</translation>
-        </message>
-        <message>
-            <source>Recent transfers</source>
-            <translation>Transferències recents</translation>
-        </message>
-        <message>
-            <source>Finished transfers appear here.</source>
-            <translation>Les transferències finalitzades apareixen aquí.</translation>
-        </message>
-        <message>
-            <source>Allow upload retry</source>
-            <translation>Permet tornar a pujar el fitxer</translation>
-        </message>
-        <message>
-            <source>Check cloud destination</source>
-            <translation>Comprova la destinació al núvol</translation>
-        </message>
-        <message>
-            <source>Remove interrupted folder copy</source>
-            <translation>Elimina la còpia interrompuda de la carpeta</translation>
-        </message>
-        <message>
-            <source>Resume folder copy</source>
-            <translation>Reprèn la còpia de la carpeta</translation>
         </message>
         <message>
             <source>Transfer type</source>
@@ -5988,8 +6157,64 @@ Tanqueu l'aplicació i torneu-la a obrir.</translation>
             <translation>Filter by filename</translation>
         </message>
         <message>
+            <source>Current transfer</source>
+            <translation>Transferència actual</translation>
+        </message>
+        <message>
+            <source>Resume file</source>
+            <translation>Arxiu de resum</translation>
+        </message>
+        <message>
+            <source>Pause file</source>
+            <translation>Arxiu de pausa</translation>
+        </message>
+        <message>
+            <source>Cancel transfer</source>
+            <translation>Cancel·lar la transferència</translation>
+        </message>
+        <message>
+            <source>The download will continue when the connection returns.</source>
+            <translation>La descarga continuarà quan la connexió torni.</translation>
+        </message>
+        <message>
+            <source>Resume folder copy</source>
+            <translation>Reprèn la còpia de la carpeta</translation>
+        </message>
+        <message>
+            <source>Allow upload retry</source>
+            <translation>Permet tornar a pujar el fitxer</translation>
+        </message>
+        <message>
+            <source>Check cloud destination</source>
+            <translation>Comprova la destinació al núvol</translation>
+        </message>
+        <message>
+            <source>Recent transfers</source>
+            <translation>Transferències recents</translation>
+        </message>
+        <message>
+            <source>Queue · %1</source>
+            <translation>Coda · %1</translation>
+        </message>
+        <message>
+            <source>Queued</source>
+            <translation>En fila</translation>
+        </message>
+        <message>
             <source>No matching transfers.</source>
             <translation>No matching transfers.</translation>
+        </message>
+        <message>
+            <source>Finished transfers appear here.</source>
+            <translation>Les transferències finalitzades apareixen aquí.</translation>
+        </message>
+        <message>
+            <source>No files in the queue.</source>
+            <translation>No hi ha fitxers a la fila.</translation>
+        </message>
+        <message>
+            <source>Unlock offline storage to use the transfer queue.</source>
+            <translation>Desbloquejar el almacenament offline per utilitzar la fila de transferències.</translation>
         </message>
     </context>
     <context>
@@ -6031,22 +6256,6 @@ Tanqueu l'aplicació i torneu-la a obrir.</translation>
             <translation>Un cartell</translation>
         </message>
         <message>
-            <source>Files and folders</source>
-            <translation>Arxius i carregats</translation>
-        </message>
-        <message>
-            <source>No eligible files here.</source>
-            <translation>No hi ha fitxers elegibles.</translation>
-        </message>
-        <message>
-            <source>Clear %1 selected</source>
-            <translation>Curat %1 seleccionat</translation>
-        </message>
-        <message>
-            <source>Selected</source>
-            <translation>Seleccionat</translation>
-        </message>
-        <message>
             <source>Deselect this folder</source>
             <translation>Deselect this folder</translation>
         </message>
@@ -6055,12 +6264,28 @@ Tanqueu l'aplicació i torneu-la a obrir.</translation>
             <translation>Select this folder</translation>
         </message>
         <message>
+            <source>Files and folders</source>
+            <translation>Arxius i carregats</translation>
+        </message>
+        <message>
+            <source>No eligible files here.</source>
+            <translation>No hi ha fitxers elegibles.</translation>
+        </message>
+        <message>
             <source>Select a file up to 8 GiB.</source>
             <translation>Select a file up to 8 GiB.</translation>
         </message>
         <message>
             <source>Open a folder to browse it, or tap its selection icon.</source>
             <translation>Open a folder to browse it, or tap its selection icon.</translation>
+        </message>
+        <message>
+            <source>Clear %1 selected</source>
+            <translation>Curat %1 seleccionat</translation>
+        </message>
+        <message>
+            <source>Selected</source>
+            <translation>Seleccionat</translation>
         </message>
         <message>
             <source>Deselect folder</source>
@@ -6111,304 +6336,10 @@ Tanqueu l'aplicació i torneu-la a obrir.</translation>
         </message>
     </context>
     <context>
-        <name>DriveFilesPage</name>
-        <message>
-            <source>Browse Drive from Files</source>
-            <translation>Explora la unitat des de Fitxers</translation>
-        </message>
-        <message>
-            <source>Copy folder path</source>
-            <translation>Copia el camí de la carpeta</translation>
-        </message>
-        <message>
-            <source>Download-only sync</source>
-            <translation>Sincronizació només per descarregar</translation>
-        </message>
-        <message>
-            <source>Live MEGA Drive</source>
-            <translation>Unitat MEGA en directe</translation>
-        </message>
-        <message>
-            <source>Local folder</source>
-            <translation>Carpeta local</translation>
-        </message>
-        <message>
-            <source>Open local folder</source>
-            <translation>Obre la carpeta local</translation>
-        </message>
-        <message>
-            <source>Sync now</source>
-            <translation>Sincroniza ara</translation>
-        </message>
-        <message>
-            <source>Choose cloud folder</source>
-            <translation>Tria una carpeta al núvol</translation>
-        </message>
-    </context>
-    <context>
-        <name>SyncSettingsPage</name>
-        <message>
-            <source>Sync and backup</source>
-            <translation>Sincronizació i respaldi</translation>
-        </message>
-        <message>
-            <source>Automatic sync</source>
-            <translation>Sincronificació automàtica</translation>
-        </message>
-        <message>
-            <source>Watch local sync folders and check for cloud changes on each pair’s schedule. Offline copies refresh every 15 minutes.</source>
-            <translation>Mira les carregades de sincronizació locals i comprovar els canvis en el núvol en cada parell de horaris.</translation>
-        </message>
-        <message>
-            <source>Sync while minimized</source>
-            <translation>Sincronizació mentre es minimiza</translation>
-        </message>
-        <message>
-            <source>Runs while DriveFish M is open and the screen is unlocked. Pauses when the screen turns off.</source>
-            <translation>Funciona mentre DriveFish M està obert i l'ecrana desbloquejada.</translation>
-        </message>
-        <message>
-            <source>Automatic sync on Wi-Fi only</source>
-            <translation>Sincronificació automàtica només en Wi-Fi</translation>
-        </message>
-        <message>
-            <source>Sync while locked or closed</source>
-            <translation>Sincronizació mentre està tancada o tancada</translation>
-        </message>
-        <message>
-            <source>Allows the background service to use this account’s saved MEGA session and sync folders while the phone is awake. Sailfish must make the saved credential available without a prompt.</source>
-            <translation>Permet al servei de fons utilitzar aquesta sessió MEGA guardada i sincronizar les carregades mentre el telèfon està despert. Sailfish ha de posar a disposició la credencial guardada sense una petició.</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSettingsPage</name>
-        <message>
-            <source>Transfers</source>
-            <translation>Transferències</translation>
-        </message>
-        <message>
-            <source>Download location</source>
-            <translation>Lloc de descarregar</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Descargues</translation>
-        </message>
-        <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep DriveFish M open during transfers.</source>
-            <translation>Les càrregues individuals i les descarregades salvades donen suport a fitxers fins a 8 GiB. Mantingui DriveFish M obert durant les transferències.</translation>
-        </message>
-        <message>
-            <source>Transfer speed limits</source>
-            <translation>Limits de velocitat de transferència</translation>
-        </message>
-        <message>
-            <source>Manual transfers on Wi-Fi only</source>
-            <translation>Transferències manuales només a través de Wi-Fi</translation>
-        </message>
-        <message>
-            <source>Applies to uploads, downloads and the transfer queue.</source>
-            <translation>Aplica a les càrregues, descarregaments i la fila de transferències.</translation>
-        </message>
-        <message>
-            <source>Continue queue after a failed transfer</source>
-            <translation>Continuar en fila després d'una transferència fallida</translation>
-        </message>
-        <message>
-            <source>Keep failed files in the queue for review.</source>
-            <translation>Mantingueu els arxius fallits a la fila per revisar-los.</translation>
-        </message>
-        <message>
-            <source>Parallel queue transfers</source>
-            <translation>Transferències de fila paral·lela</translation>
-        </message>
-        <message>
-            <source>Start up to three consecutive uploads or downloads together.</source>
-            <translation>Començar fins a tres càrrecs o descarregues consecutives junts.</translation>
-        </message>
-        <message>
-            <source>Keep download progress</source>
-            <translation>Mantingui el progrés de descarrega</translation>
-        </message>
-        <message>
-            <source>Keep a private partial file in the destination so this download can continue after an interruption.</source>
-            <translation>Mantenir un fitxer parcial privat en la destinació per tal que aquesta descarga pugui continuar després d'una interrupció.</translation>
-        </message>
-        <message>
-            <source>Keep upload progress</source>
-            <translation>Conserva el progrés de les pujades</translation>
-        </message>
-        <message>
-            <source>Resume uploads while MEGA still accepts the upload session.</source>
-            <translation>Reprèn les pujades mentre MEGA encara accepti la sessió de pujada.</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSummary</name>
-        <message>
-            <source>Downloading</source>
-            <translation>Descargar</translation>
-        </message>
-        <message>
-            <source>Uploading</source>
-            <translation>Carregament</translation>
-        </message>
-    </context>
-    <context>
-        <name>CloudBrowserPage</name>
-        <message>
-            <source>Cloud drive</source>
-            <translation>Drive en nuvol</translation>
-        </message>
-    </context>
-    <context>
-        <name>DriveShortcuts</name>
-        <message>
-            <source>Favourites</source>
-            <translation>Favorits</translation>
-        </message>
-        <message>
-            <source>Recent files</source>
-            <translation>Arxius recents</translation>
-        </message>
-        <message>
-            <source>Shared</source>
-            <translation>Compartit</translation>
-        </message>
-        <message>
-            <source>Rubbish Bin</source>
-            <translation>Paperera</translation>
-        </message>
-        <message>
-            <source>Photos</source>
-            <translation>Fotografies</translation>
-        </message>
-        <message>
-            <source>Settings</source>
-            <translation>Configuracions</translation>
-        </message>
-    </context>
-    <context>
-        <name>SelectionControls</name>
-        <message>
-            <source>Exit selection</source>
-            <translation>Selecció de sortida</translation>
-        </message>
-        <message>
-            <source>Actions</source>
-            <translation>Accions</translation>
-        </message>
-        <message>
-            <source>All</source>
-            <translation>Tots ells</translation>
-        </message>
-        <message>
-            <source>Clear</source>
-            <translation>Clear</translation>
-        </message>
-    </context>
-    <context>
         <name>WorkspaceHeading</name>
         <message>
             <source>Back</source>
             <translation>Enrere</translation>
-        </message>
-    </context>
-    <context>
-        <name>DeviceLocations</name>
-        <message>
-            <source>Location</source>
-            <translation>L'ubicació</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Descargues</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>Documents</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>Fotografies</translation>
-        </message>
-        <message>
-            <source>Videos</source>
-            <translation>Vídeos</translation>
-        </message>
-        <message>
-            <source>Music</source>
-            <translation>Música</translation>
-        </message>
-        <message>
-            <source>Memory card</source>
-            <translation>Memory card</translation>
-        </message>
-        <message>
-            <source>Internal storage</source>
-            <translation>Internal storage</translation>
-        </message>
-        <message>
-            <source>Public</source>
-            <translation>Public</translation>
-        </message>
-    </context>
-    <context>
-        <name>PreviewZoom</name>
-        <message>
-            <source>Zoom out</source>
-            <translation>Zoom out</translation>
-        </message>
-        <message>
-            <source>%1%</source>
-            <translation>%1%</translation>
-        </message>
-        <message>
-            <source>Reset zoom</source>
-            <translation>Reset zoom</translation>
-        </message>
-        <message>
-            <source>Zoom in</source>
-            <translation>Enxumeu</translation>
-        </message>
-    </context>
-    <context>
-        <name>StorageSettingsPage</name>
-        <message>
-            <source>Storage</source>
-            <translation>Emmagatzematge</translation>
-        </message>
-        <message>
-            <source>Default download folder</source>
-            <translation>Default download folder</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Descargues</translation>
-        </message>
-        <message>
-            <source>Default sync folder</source>
-            <translation>Default sync folder</translation>
-        </message>
-        <message>
-            <source>Documents/DriveFish M</source>
-            <translation>Documents/DriveFish M</translation>
-        </message>
-        <message>
-            <source>DriveFish M creates a subfolder here for each new sync pair unless you choose a folder when setting it up.</source>
-            <translation>DriveFish M creates a subfolder here for each new sync pair unless you choose a folder when setting it up.</translation>
-        </message>
-        <message>
-            <source>Reset default folders</source>
-            <translation>Reset default folders</translation>
-        </message>
-        <message>
-            <source>Offline storage</source>
-            <translation>Emmagatzematge a la xarxa</translation>
-        </message>
-        <message>
-            <source>Unlock offline storage</source>
-            <translation>Desbloquejar el almacenament offline</translation>
         </message>
     </context>
 </TS>

@@ -3,7 +3,7 @@
 ## Getting started
 
 1. Open DriveFish M and sign in to your MEGA account. Tick **Remember sign-in** if you want to save this session. Complete two-factor authentication if required, then respond to any Sailfish secure storage prompt.
-2. Tap **Drive** and open a folder. Tap a file to preview it, or open its action menu to download it, move it or make it available offline.
+2. Tap **Drive** and open a folder. Tap a file to preview it, or open its action menu to download it, move it, or make it available offline.
 3. Open **Offline** to view saved files and transfers. You can also configure folder sync and camera backup there.
 
 ## Screenshots
@@ -12,15 +12,16 @@ Screenshots are pending.
 
 ## Using the app
 
-- **Drive** opens cloud files. Use the shortcuts for favourites, recent files, shared items and the Rubbish Bin. Pull down for the current folder’s actions, use the three dots on a file, or press and hold to select several items.
-- **Offline** shows local copies. Unlock offline storage through Sailfish when requested. Open it from the Drive shortcut. Transfers, sync and backups are available there. Filter offline copies by file type, or look up saved downloads in Transfers → History.
-- **Photos** is a shortcut in Drive. DriveFish M previews common images and supported camera RAW. HEIC, HEIF and HIF files use the device’s image readers. Use **Open in Sailfish** from the file’s actions to hand it to a compatible system app.
-- **Documents and media** open in DriveFish M where a compatible viewer is available. HEVC playback depends on the device’s GStreamer codecs. Use the zoom buttons or pinch in text, Office and PDF previews. PDFs have continuous and single-page modes.
+- **Drive** opens cloud files. Use the shortcuts for favourites, recent files, shared items, and the Rubbish Bin. Pull down for the current folder’s actions, use the three dots on a file, or press and hold to select several items.
+- **Offline** lists saved folders and files directly below **Transfers**, **Sync and backup**, and **Offline storage**. Open it from the Drive shortcut. Pull down to search or filter by file type. Find saved downloads in **Transfers → History**.
+- **Photos** is a shortcut in Drive. DriveFish M previews common images and supported camera RAW. HEIC, HEIF, and HIF files use the device’s image readers. Use **Open in Sailfish** from the file’s actions to hand it to a compatible system app.
+- **Documents and media** open in DriveFish M where a compatible viewer is available. HEVC playback depends on the device’s GStreamer codecs. Use the zoom buttons or pinch in text, Office, and PDF previews. PDFs have continuous and single-page modes.
 - **Upload** lets you select files and folders together. Tap a folder to browse it, or use its selection icon to upload the entire tree. The Transfers queue accepts individual files and holds up to 256 jobs.
 - **Settings → Storage** sets the default download destination and the parent folder for new sync pairs. Choose an exact local folder when setting up a pair. The picker shows shared folders permitted by Sailjail and mounted cards. Use a card filesystem that supports Unix file ownership and permissions, such as ext4, for sync and resumable downloads.
 - **Offline storage** can move the encrypted vault into a folder on the phone or memory card, while keeping 20 GB free. The move copies the local ciphertext without contacting MEGA.
-- **Sync** can change both the phone and the cloud. Review the linked folders, direction and conflict settings before enabling it. Keep an independent backup of important files.
+- **Sync** can change both the phone and the cloud. Review the linked folders, direction, and conflict settings before enabling it. Keep an independent backup of important files.
 - **Remember sign-in** stores the session and offline key through Sailfish Secrets. Signing out of MEGA keeps the offline key. **Remove saved sign-in** is available in Settings. It removes that profile’s saved credential and offline key, which can leave existing encrypted offline copies inaccessible.
 - On the reconnect screen, **Clean up saved profile** asks for the phone’s Sailfish security code. **Delete encrypted offline copies** is unticked by default. A profile removal deletes the offline key even when the encrypted files are left on disk. Reconnect any card used by the profile before ticking the deletion option. If Sailfish Secrets denies permission to remove the credential, use **Start a fresh sign-in** to leave the old profile in place and use your MEGA account in a new local profile.
+- **Automatic sync** follows the schedule for each folder pair. Offline copies refresh every 15 minutes. **Sync while locked or closed** uses the account’s saved session while the phone is awake and Sailfish can unlock secure storage without prompting.
 - **Public links** let others access the linked files. Sharing or exporting local copies can make them available to other apps via Sailfish permissions.
 - **Settings → About** shows the installed build and can copy a report for troubleshooting. The [feature tracker](FEATURE-TRACKER.md) records compatibility and known limits.

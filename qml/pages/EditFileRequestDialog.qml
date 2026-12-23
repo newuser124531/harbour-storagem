@@ -61,7 +61,6 @@ Dialog {
                 id: noFolders
                 width: parent.width
                 text: qsTr("Accept files only")
-                description: qsTr("Contributors can upload files individually.")
                 checked: dialog.settings.filesOnly
             }
         }

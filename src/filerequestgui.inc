@@ -283,7 +283,7 @@ bool LiveAccount::handleFileRequestReply(bool exited)
     expected_=None;
     if(output_==refused){
         wipe(output_);
-        append(action=="CREATE"?tr("MEGA declined the request. Check whether the folder already has a request, share or public link."):
+        append(action=="CREATE"?tr("MEGA declined the request. Check whether the folder already has a request, share, or public link."):
             tr("This File Request is unavailable. Check its current status on MEGA."));
         return true;
     }

@@ -7,6 +7,14 @@
             <source>Diagnostic report copied</source>
             <translation>Diagnoserapport gekopieerd</translation>
         </message>
+        <message>
+            <source>An unofficial Sailfish OS client for MEGA cloud storage.</source>
+            <translation>Een onofficiële Sailfish OS-client voor MEGA-cloudopslag.</translation>
+        </message>
+        <message>
+            <source>MEGA Terms of Service</source>
+            <translation>Servicevoorwaarden van MEGA</translation>
+        </message>
     </context>
     <context>
         <name>AccountAccessPage</name>
@@ -406,20 +414,28 @@
             <translation>Uiterlijk</translation>
         </message>
         <message>
-            <source>Background</source>
-            <translation>Achtergrond</translation>
+            <source>Preview</source>
+            <translation>Voorbeeld</translation>
         </message>
         <message>
-            <source>Plain</source>
-            <translation>De plaat</translation>
+            <source>Documents</source>
+            <translation>De documenten</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Geheugen</translation>
+        </message>
+        <message>
+            <source>Background</source>
+            <translation>Achtergrond</translation>
         </message>
         <message>
             <source>Sailfish Ambience</source>
             <translation>Vloegvis omgeving</translation>
         </message>
         <message>
-            <source>Files</source>
-            <translation>Dossiers</translation>
+            <source>Plain</source>
+            <translation>De plaat</translation>
         </message>
         <message>
             <source>List density</source>
@@ -436,22 +452,6 @@
         <message>
             <source>Comfortable</source>
             <translation>Comfortabel</translation>
-        </message>
-        <message>
-            <source>Grid view in Drive</source>
-            <translation>Gitterweergave in Drive</translation>
-        </message>
-        <message>
-            <source>Preview</source>
-            <translation>Voorbeeld</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>De documenten</translation>
-        </message>
-        <message>
-            <source>Folder</source>
-            <translation>Geheugen</translation>
         </message>
         <message>
             <source>Text size</source>
@@ -484,6 +484,14 @@
         <message>
             <source>Reset size and spacing</source>
             <translation>Grootte en tussenruimte herstellen</translation>
+        </message>
+        <message>
+            <source>Files</source>
+            <translation>Dossiers</translation>
+        </message>
+        <message>
+            <source>Grid view in Drive</source>
+            <translation>Gitterweergave in Drive</translation>
         </message>
     </context>
     <context>
@@ -589,7 +597,22 @@
         </message>
     </context>
     <context>
+        <name>CloudBrowserPage</name>
+        <message>
+            <source>Cloud drive</source>
+            <translation>Cloud drive</translation>
+        </message>
+    </context>
+    <context>
         <name>CloudFileRow</name>
+        <message>
+            <source>Selected</source>
+            <translation>Uitgeven</translation>
+        </message>
+        <message>
+            <source>Select items</source>
+            <translation>Selecteer items</translation>
+        </message>
         <message>
             <source>Folder access</source>
             <translation>Toegang tot mappen</translation>
@@ -627,14 +650,6 @@
             <translation>%1 · Offline</translation>
         </message>
         <message>
-            <source>Selected</source>
-            <translation>Uitgeven</translation>
-        </message>
-        <message>
-            <source>Select items</source>
-            <translation>Selecteer items</translation>
-        </message>
-        <message>
             <source>Actions for %1</source>
             <translation>Acties voor %1</translation>
         </message>
@@ -642,8 +657,12 @@
     <context>
         <name>CloudGridTile</name>
         <message>
-            <source>Available offline</source>
-            <translation>Beschikbaar offline</translation>
+            <source>Selected</source>
+            <translation>Uitgeven</translation>
+        </message>
+        <message>
+            <source>Select items</source>
+            <translation>Selecteer items</translation>
         </message>
         <message>
             <source>Details</source>
@@ -662,20 +681,44 @@
             <translation>Meer acties</translation>
         </message>
         <message>
-            <source>Selected</source>
-            <translation>Uitgeven</translation>
-        </message>
-        <message>
-            <source>Select items</source>
-            <translation>Selecteer items</translation>
-        </message>
-        <message>
             <source>Actions for %1</source>
             <translation>Acties voor %1</translation>
+        </message>
+        <message>
+            <source>Available offline</source>
+            <translation>Beschikbaar offline</translation>
         </message>
     </context>
     <context>
         <name>CloudWorkspace</name>
+        <message>
+            <source>Select up to %1 items</source>
+            <translation>Selecteer tot %1 items</translation>
+        </message>
+        <message>
+            <source>Select all</source>
+            <translation>Selecteer alle</translation>
+        </message>
+        <message>
+            <source>Favourites</source>
+            <translation>Gefavoriete</translation>
+        </message>
+        <message>
+            <source>Recent files</source>
+            <translation>Recente bestanden</translation>
+        </message>
+        <message>
+            <source>Shared</source>
+            <translation>Gezamenlijk</translation>
+        </message>
+        <message>
+            <source>Rubbish Bin</source>
+            <translation>Prullenbak</translation>
+        </message>
+        <message>
+            <source>Photos</source>
+            <translation>Foto's</translation>
+        </message>
         <message>
             <source>Search</source>
             <translation>Zoek</translation>
@@ -701,10 +744,6 @@
             <translation>%1 geselecteerd</translation>
         </message>
         <message>
-            <source>Select up to %1 items</source>
-            <translation>Selecteer tot %1 items</translation>
-        </message>
-        <message>
             <source>Use this folder</source>
             <translation>Gebruik dit mapje</translation>
         </message>
@@ -717,8 +756,12 @@
             <translation>Upload</translation>
         </message>
         <message>
-            <source>Select all</source>
-            <translation>Selecteer alle</translation>
+            <source>Offline</source>
+            <translation>Offline</translation>
+        </message>
+        <message>
+            <source>Select items</source>
+            <translation>Selecteer items</translation>
         </message>
         <message>
             <source>Search cloud drive</source>
@@ -737,8 +780,8 @@
             <translation>Mogelijkheden</translation>
         </message>
         <message>
-            <source>Photos</source>
-            <translation>Foto's</translation>
+            <source>Filters</source>
+            <translation>Filters</translation>
         </message>
         <message>
             <source>Videos</source>
@@ -755,6 +798,10 @@
         <message>
             <source>Links</source>
             <translation>Links</translation>
+        </message>
+        <message>
+            <source>File Requests</source>
+            <translation>Bestandsverzoeken</translation>
         </message>
         <message>
             <source>Open a different destination folder.</source>
@@ -816,38 +863,6 @@
             <source>Load more</source>
             <translation>Meer laden</translation>
         </message>
-        <message>
-            <source>Favourites</source>
-            <translation>Gefavoriete</translation>
-        </message>
-        <message>
-            <source>Recent files</source>
-            <translation>Recente bestanden</translation>
-        </message>
-        <message>
-            <source>Shared</source>
-            <translation>Gezamenlijk</translation>
-        </message>
-        <message>
-            <source>Rubbish Bin</source>
-            <translation>Prullenbak</translation>
-        </message>
-        <message>
-            <source>Select items</source>
-            <translation>Selecteer items</translation>
-        </message>
-        <message>
-            <source>File Requests</source>
-            <translation>Bestandsverzoeken</translation>
-        </message>
-        <message>
-            <source>Offline</source>
-            <translation>Offline</translation>
-        </message>
-        <message>
-            <source>Filters</source>
-            <translation>Filters</translation>
-        </message>
     </context>
     <context>
         <name>ContactSecurityPage</name>
@@ -875,10 +890,6 @@
     <context>
         <name>CoverPage</name>
         <message>
-            <source>Cloud drive</source>
-            <translation>Cloud drive</translation>
-        </message>
-        <message>
             <source>Sync and backup</source>
             <translation>Synchronisatie en back-up</translation>
         </message>
@@ -889,6 +900,10 @@
         <message>
             <source>Uploading</source>
             <translation>Uploading</translation>
+        </message>
+        <message>
+            <source>Cloud drive</source>
+            <translation>Cloud drive</translation>
         </message>
     </context>
     <context>
@@ -984,6 +999,10 @@
     <context>
         <name>DeviceFolderPage</name>
         <message>
+            <source>Choose folder</source>
+            <translation>Choose folder</translation>
+        </message>
+        <message>
             <source>Use this folder</source>
             <translation>Gebruik dit mapje</translation>
         </message>
@@ -991,48 +1010,110 @@
             <source>Up one folder</source>
             <translation>Een map op</translation>
         </message>
+    </context>
+    <context>
+        <name>DeviceLocations</name>
         <message>
-            <source>Choose folder</source>
-            <translation>Choose folder</translation>
+            <source>Location</source>
+            <translation>Plaats</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Afladen</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>De documenten</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Foto's</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Video's</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Muziek</translation>
+        </message>
+        <message>
+            <source>Memory card</source>
+            <translation>Memory card</translation>
+        </message>
+        <message>
+            <source>Internal storage</source>
+            <translation>Internal storage</translation>
+        </message>
+        <message>
+            <source>Public</source>
+            <translation>Public</translation>
+        </message>
+    </context>
+    <context>
+        <name>DriveFilesPage</name>
+        <message>
+            <source>Browse Drive from Files</source>
+            <translation>Doorzoek de schijf vanuit Bestanden</translation>
+        </message>
+        <message>
+            <source>Live MEGA Drive</source>
+            <translation>Directe toegang tot de MEGA-schijf</translation>
+        </message>
+        <message>
+            <source>Copy folder path</source>
+            <translation>Mappad kopiëren</translation>
+        </message>
+        <message>
+            <source>Local folder</source>
+            <translation>Lokale map</translation>
+        </message>
+        <message>
+            <source>Open local folder</source>
+            <translation>Open een lokaal map</translation>
+        </message>
+        <message>
+            <source>Sync now</source>
+            <translation>Synchroniseren nu</translation>
+        </message>
+        <message>
+            <source>Download-only sync</source>
+            <translation>Synchronisatie alleen voor download</translation>
+        </message>
+        <message>
+            <source>Choose cloud folder</source>
+            <translation>Cloudmap kiezen</translation>
         </message>
     </context>
     <context>
         <name>DrivePullDownMenu</name>
         <message>
-            <source>Search shared files</source>
-            <translation>Zoek naar gedeelde bestanden</translation>
+            <source>Select items</source>
+            <translation>Selecteer items</translation>
         </message>
         <message>
             <source>New folder</source>
             <translation>Nieuw map</translation>
         </message>
         <message>
-            <source>Clear selection</source>
-            <translation>Een duidelijke selectie</translation>
-        </message>
-        <message>
-            <source>Select items</source>
-            <translation>Selecteer items</translation>
-        </message>
-        <message>
-            <source>Empty Rubbish Bin</source>
-            <translation>Een lege vuilnisbak</translation>
+            <source>Sort and view</source>
+            <translation>Sorting en weergave</translation>
         </message>
         <message>
             <source>Folder actions</source>
             <translation>Handelen met het opnemen van mappen</translation>
         </message>
         <message>
-            <source>Refresh</source>
-            <translation>Verfrissingen</translation>
-        </message>
-        <message>
-            <source>Sort and view</source>
-            <translation>Sorting en weergave</translation>
+            <source>Search shared files</source>
+            <translation>Zoek naar gedeelde bestanden</translation>
         </message>
         <message>
             <source>Upload to shared folder</source>
             <translation>Upload naar gedeelde map</translation>
+        </message>
+        <message>
+            <source>Empty Rubbish Bin</source>
+            <translation>Een lege vuilnisbak</translation>
         </message>
         <message>
             <source>Albums</source>
@@ -1043,12 +1124,47 @@
             <translation>Contacten en meldingen</translation>
         </message>
         <message>
+            <source>Refresh</source>
+            <translation>Verfrissingen</translation>
+        </message>
+        <message>
+            <source>Clear selection</source>
+            <translation>Een duidelijke selectie</translation>
+        </message>
+        <message>
             <source>Actions</source>
             <translation>Acties</translation>
         </message>
         <message>
             <source>Exit selection</source>
             <translation>Uitgangsactie</translation>
+        </message>
+    </context>
+    <context>
+        <name>DriveShortcuts</name>
+        <message>
+            <source>Favourites</source>
+            <translation>Gefavoriete</translation>
+        </message>
+        <message>
+            <source>Recent files</source>
+            <translation>Recente bestanden</translation>
+        </message>
+        <message>
+            <source>Shared</source>
+            <translation>Gezamenlijk</translation>
+        </message>
+        <message>
+            <source>Rubbish Bin</source>
+            <translation>Prullenbak</translation>
+        </message>
+        <message>
+            <source>Photos</source>
+            <translation>Foto's</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>Instellingen</translation>
         </message>
     </context>
     <context>
@@ -1088,10 +1204,6 @@
         <message>
             <source>Accept files only</source>
             <translation>Alleen bestanden accepteren</translation>
-        </message>
-        <message>
-            <source>Contributors can upload files individually.</source>
-            <translation>De bijdragen kunnen individueel bestanden uploaden.</translation>
         </message>
     </context>
     <context>
@@ -1436,6 +1548,18 @@
             <translation>Handelen met het opnemen van mappen</translation>
         </message>
         <message>
+            <source>New folder</source>
+            <translation>Nieuw map</translation>
+        </message>
+        <message>
+            <source>Sort and view</source>
+            <translation>Sorting en weergave</translation>
+        </message>
+        <message>
+            <source>Refresh folder</source>
+            <translation>Vernieuwen van het mappenmap</translation>
+        </message>
+        <message>
             <source>Make folder available offline</source>
             <translation>Maak het mappen offline beschikbaar</translation>
         </message>
@@ -1458,18 +1582,6 @@
         <message>
             <source>Import MEGA link</source>
             <translation>Import MEGA-link</translation>
-        </message>
-        <message>
-            <source>Refresh folder</source>
-            <translation>Vernieuwen van het mappenmap</translation>
-        </message>
-        <message>
-            <source>New folder</source>
-            <translation>Nieuw map</translation>
-        </message>
-        <message>
-            <source>Sort and view</source>
-            <translation>Sorting en weergave</translation>
         </message>
     </context>
     <context>
@@ -1853,8 +1965,20 @@
             <translation>De werknemer is overschreden.</translation>
         </message>
         <message>
+            <source>Moved.</source>
+            <translation>- Het is bewegen.</translation>
+        </message>
+        <message>
+            <source>Could not move the offline vault.</source>
+            <translation>Kan de offlinekluis niet verplaatsen.</translation>
+        </message>
+        <message>
             <source>Could not apply transfer speed settings.</source>
             <translation>De snelheidsinstellingen van de overdracht konden niet worden toegepast.</translation>
+        </message>
+        <message>
+            <source>Open DriveFish M</source>
+            <translation>Open DriveFish M</translation>
         </message>
         <message>
             <source>Cannot disable core dumps (errno %1). No login attempted.</source>
@@ -1913,10 +2037,6 @@
             <translation>Ik kon de beschermde transfer wachtrij niet opslaan.</translation>
         </message>
         <message>
-            <source>Could not prepare this download. Check the file, destination and available space.</source>
-            <translation>Ik kon deze download niet voorbereiden.</translation>
-        </message>
-        <message>
             <source>A file with that name already exists in the destination folder.</source>
             <translation>Een bestand met die naam bestaat al in de bestemmingsscherm.</translation>
         </message>
@@ -1967,10 +2087,6 @@
         <message>
             <source>Preparing large upload…</source>
             <translation>Ik maak grote uploads...</translation>
-        </message>
-        <message>
-            <source>Could not stage the selected file. Check its name, size, permissions and available RAM.</source>
-            <translation>Ik kon het geselecteerde bestand niet in kaart brengen.</translation>
         </message>
         <message>
             <source>Could not clear private upload staging.</source>
@@ -2041,16 +2157,16 @@
             <translation>Het verifiëren van het gedownload bestand...</translation>
         </message>
         <message>
+            <source>Pausing…</source>
+            <translation>Ik stop.</translation>
+        </message>
+        <message>
             <source>Paused</source>
             <translation>Pauze</translation>
         </message>
         <message>
             <source>Resuming…</source>
             <translation>We hervatten...</translation>
-        </message>
-        <message>
-            <source>Pausing…</source>
-            <translation>Ik stop.</translation>
         </message>
         <message>
             <source>Copying %1 / %2 MiB</source>
@@ -2185,12 +2301,12 @@
             <translation>Weigerd</translation>
         </message>
         <message>
-            <source>Download refused: file changed, limit reached or insufficient storage.</source>
-            <translation>Download geweigerd: bestand is gewijzigd, de limiet is bereikt of er is onvoldoende opslag.</translation>
-        </message>
-        <message>
             <source>The file was saved. The private download progress folder could not be removed.</source>
             <translation>Het bestand is opgeslagen. De privé-aflaad- folder kon niet worden verwijderd.</translation>
+        </message>
+        <message>
+            <source>Could not clear private download staging.</source>
+            <translation>Ik kon de privé downloads niet doormaken.</translation>
         </message>
         <message>
             <source>Saved in Downloads.</source>
@@ -2276,10 +2392,6 @@
             <translation>- Ik heb hem gekopieerd.</translation>
         </message>
         <message>
-            <source>Moved.</source>
-            <translation>- Het is bewegen.</translation>
-        </message>
-        <message>
             <source>Favourites updated.</source>
             <translation>Favorieten bijgewerkt.</translation>
         </message>
@@ -2290,10 +2402,6 @@
         <message>
             <source>Moved to Rubbish Bin.</source>
             <translation>Verhuisd naar de vuilnisbak.</translation>
-        </message>
-        <message>
-            <source>Cloud change refused: name collision, changed item or unavailable destination.</source>
-            <translation>Cloud-wijziging geweigerd: naamcollisie, gewijzigd item of niet beschikbaar bestemming.</translation>
         </message>
         <message>
             <source>Signed out of MEGA.</source>
@@ -2462,6 +2570,14 @@
             <translation>Kan het geheugen niet beschermen voordat je opgeslagen login ontsluit.</translation>
         </message>
         <message>
+            <source>Moving encrypted offline storage…</source>
+            <translation>Versleutelde offlineopslag wordt verplaatst…</translation>
+        </message>
+        <message>
+            <source>Reconnect the memory card or restore the offline storage folder.</source>
+            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
+        </message>
+        <message>
             <source>Encrypted copies are stored on this device.</source>
             <translation>Gecodeerde kopieën worden op dit apparaat opgeslagen.</translation>
         </message>
@@ -2622,10 +2738,6 @@
             <translation>Het lokale bestand is ontbrekend of geen geïnstalleerde kijker kon het openen.</translation>
         </message>
         <message>
-            <source>Check the account details, MEGA email link or recovery key and try again.</source>
-            <translation>Controleer de accountgegevens, MEGA-e-maillink of herstelsleutel en probeer het opnieuw.</translation>
-        </message>
-        <message>
             <source>Contacting MEGA…</source>
             <translation>Ik neem MEGA in contact.</translation>
         </message>
@@ -2654,12 +2766,16 @@
             <translation>%1 gebruikt · %2 beschikbaar</translation>
         </message>
         <message>
-            <source>Offline storage limit updated.</source>
-            <translation>Offline opslaggrens bijgewerkt.</translation>
+            <source>Phone</source>
+            <translation>Telefoon</translation>
         </message>
         <message>
             <source>Could not change the limit. Make sure it is above the space currently used.</source>
             <translation>Zorg dat het hoger is dan de ruimte die je nu gebruikt.</translation>
+        </message>
+        <message>
+            <source>Offline storage limit updated.</source>
+            <translation>Offline opslaggrens bijgewerkt.</translation>
         </message>
         <message>
             <source>Offline copy removed.</source>
@@ -2826,10 +2942,6 @@
             <translation>Een bestand is gewijzigd of niet te downloaden.</translation>
         </message>
         <message>
-            <source>Could not clear private download staging.</source>
-            <translation>Ik kon de privé downloads niet doormaken.</translation>
-        </message>
-        <message>
             <source>Could not encrypt the offline file.</source>
             <translation>Kan het offline bestand niet versleutelen.</translation>
         </message>
@@ -2864,6 +2976,22 @@
         <message>
             <source>Finish or discard the pending upload before adding more files.</source>
             <translation>Maak de opladen af of verwijder ze voordat je meer bestanden toevoegt.</translation>
+        </message>
+        <message>
+            <source>Choose readable files or folders with distinct names.</source>
+            <translation>Choose readable files or folders with distinct names.</translation>
+        </message>
+        <message>
+            <source>Resume or remove the interrupted folder copy in Transfers.</source>
+            <translation>Hervat of verwijder de onderbroken mapkopie bij Overdrachten.</translation>
+        </message>
+        <message>
+            <source>Upload selection complete.</source>
+            <translation>Upload selection complete.</translation>
+        </message>
+        <message>
+            <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
+            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
         </message>
         <message>
             <source>Sailfish Share opened DriveFish M without delivering a file. Try sharing from Documents or Downloads.</source>
@@ -2958,12 +3086,16 @@
             <translation>Ik kon de privégebruikersvoorziening niet afschrijven.</translation>
         </message>
         <message>
-            <source>Use Export and open to view this file in another app.</source>
-            <translation>Gebruik Export en open om dit bestand in een andere app te bekijken.</translation>
+            <source>Not enough private preview space.</source>
+            <translation>Onvoldoende privéruimte voor het voorbeeld.</translation>
         </message>
         <message>
             <source>Could not authenticate the offline copy.</source>
             <translation>Kan de offline kopie niet authenticeren.</translation>
+        </message>
+        <message>
+            <source>Use Export and open to view this file in another app.</source>
+            <translation>Gebruik Export en open om dit bestand in een andere app te bekijken.</translation>
         </message>
         <message>
             <source>Could not clear private preview staging.</source>
@@ -2992,6 +3124,10 @@
         <message>
             <source>Preview unavailable. Use Open in Sailfish from the file's actions.</source>
             <translation>Gebruik Open in Sailfish uit de actie van het bestand.</translation>
+        </message>
+        <message>
+            <source>Cloud Drive</source>
+            <translation>Cloudschijf</translation>
         </message>
         <message>
             <source>That folder already has a sync pair.</source>
@@ -3046,6 +3182,14 @@
             <translation>Verbind je aan Wi-Fi om deze map te kopiëren.</translation>
         </message>
         <message>
+            <source>Queued upload could not be confirmed. Inspect its cloud destination before retrying.</source>
+            <translation>De upload in de rij is niet bevestigd.</translation>
+        </message>
+        <message>
+            <source>The local sync folder or checkpoint is unavailable.</source>
+            <translation>De lokale synchronisatie map of checkpoint is niet beschikbaar.</translation>
+        </message>
+        <message>
             <source>Creating the destination folder…</source>
             <translation>Het maken van de bestemming map...</translation>
         </message>
@@ -3084,10 +3228,6 @@
         <message>
             <source>Connect the charger to start this camera backup.</source>
             <translation>Verbind de oplader om deze camera te starten.</translation>
-        </message>
-        <message>
-            <source>The local sync folder or checkpoint is unavailable.</source>
-            <translation>De lokale synchronisatie map of checkpoint is niet beschikbaar.</translation>
         </message>
         <message>
             <source>Checking the camera roll…</source>
@@ -3160,6 +3300,10 @@
         <message>
             <source>Could not clear private sync upload staging.</source>
             <translation>Ik kon de private sync uploads niet verwijderen.</translation>
+        </message>
+        <message>
+            <source>Unexpected queued upload reply.</source>
+            <translation>Onverwacht wachtrij opladen antwoord.</translation>
         </message>
         <message>
             <source>Unexpected sync reply.</source>
@@ -3318,10 +3462,6 @@
             <translation>Account activiteit is niet beschikbaar.</translation>
         </message>
         <message>
-            <source>The public link or folder could not be opened. Check the key, password and link expiry.</source>
-            <translation>De openbare link of map kon niet worden geopend. Controleer de sleutel, het wachtwoord en de vervaldatum van de link.</translation>
-        </message>
-        <message>
             <source>Albums are unavailable.</source>
             <translation>Albums zijn niet beschikbaar.</translation>
         </message>
@@ -3336,10 +3476,6 @@
         <message>
             <source>File details are unavailable.</source>
             <translation>De gegevens zijn niet beschikbaar.</translation>
-        </message>
-        <message>
-            <source>MEGA refused the operation. Check the item, permissions and destination.</source>
-            <translation>MEGA weigerde de operatie.</translation>
         </message>
         <message>
             <source>Invalid MEGA plans reply.</source>
@@ -3449,6 +3585,10 @@
             <translation>Gebruik een beschrijving van tot 3.000 UTF-8 bytes.</translation>
         </message>
         <message>
+            <source>The default download folder is unavailable.</source>
+            <translation>The default download folder is unavailable.</translation>
+        </message>
+        <message>
             <source>The protected queue holds up to %1 items. Reduce the selection or run the queue.</source>
             <translation>De beschermde wachtrij bevat tot %1 items.</translation>
         </message>
@@ -3520,6 +3660,10 @@
             <translation>De wachtrijbron is niet beschikbaar. Verwijder dit item en voeg het bestand opnieuw toe.</translation>
         </message>
         <message>
+            <source>The queued file changed or could not be prepared. Remove it and add the current copy.</source>
+            <translation>Het file dat in de wachtrij staat is veranderd of niet kan worden voorbereid.</translation>
+        </message>
+        <message>
             <source>Could not prepare resumable upload. Check the original file and space in Downloads.</source>
             <translation>Ik kon niet opnieuw uploaden.</translation>
         </message>
@@ -3532,12 +3676,16 @@
             <translation>De wachtrij is niet beschikbaar.</translation>
         </message>
         <message>
-            <source>The queued file changed or could not be prepared. Remove it and add the current copy.</source>
-            <translation>Het file dat in de wachtrij staat is veranderd of niet kan worden voorbereid.</translation>
-        </message>
-        <message>
             <source>The queued download is unavailable.</source>
             <translation>De download is niet beschikbaar.</translation>
+        </message>
+        <message>
+            <source>The queued download folder is unavailable.</source>
+            <translation>The queued download folder is unavailable.</translation>
+        </message>
+        <message>
+            <source>Could not prepare the queued download in its destination folder.</source>
+            <translation>Could not prepare the queued download in its destination folder.</translation>
         </message>
         <message>
             <source>Could not prepare the queued download.</source>
@@ -3582,6 +3730,10 @@
             <translation>Niet geldig resultaat van de overdracht in de wachtrij.</translation>
         </message>
         <message>
+            <source>Saved in the destination folder</source>
+            <translation>Saved in the destination folder</translation>
+        </message>
+        <message>
             <source>The transfer stopped or could not be saved.</source>
             <translation>De overdracht is gestopt of niet gered.</translation>
         </message>
@@ -3594,20 +3746,16 @@
             <translation>Sommige overdrachten konden niet worden opgeslagen.</translation>
         </message>
         <message>
-            <source>Unexpected queued upload reply.</source>
-            <translation>Onverwacht wachtrij opladen antwoord.</translation>
-        </message>
-        <message>
-            <source>Queued upload could not be confirmed. Inspect its cloud destination before retrying.</source>
-            <translation>De upload in de rij is niet bevestigd.</translation>
+            <source>Protected transfer queue unavailable.</source>
+            <translation>Beschermde transfer wachtrij niet beschikbaar.</translation>
         </message>
         <message>
             <source>Upload refused. Check the cloud destination for a name collision.</source>
             <translation>Weigerde upload, kijk of er een botsing is.</translation>
         </message>
         <message>
-            <source>Protected transfer queue unavailable.</source>
-            <translation>Beschermde transfer wachtrij niet beschikbaar.</translation>
+            <source>Could not save the file in the destination folder.</source>
+            <translation>Could not save the file in the destination folder.</translation>
         </message>
         <message>
             <source>Could not clear private transfer staging.</source>
@@ -3722,10 +3870,6 @@
             <translation>Het resultaat van het bestandsaanvraag niet bevestigd. Controleer de bestandsanvraag op MEGA voordat u opnieuw probeert.</translation>
         </message>
         <message>
-            <source>MEGA declined the request. Check whether the folder already has a request, share or public link.</source>
-            <translation>MEGA heeft het verzoek geweigerd. Controleer of de map al een verzoek, deel of publieke link bevat.</translation>
-        </message>
-        <message>
             <source>This File Request is unavailable. Check its current status on MEGA.</source>
             <translation>Dit bestandsaanvraag is niet beschikbaar. Controleer de huidige status op MEGA.</translation>
         </message>
@@ -3782,72 +3926,72 @@
             <translation>DriveFish M is gesloten.</translation>
         </message>
         <message>
-            <source>Cloud Drive</source>
-            <translation>Cloudschijf</translation>
+            <source>Profile cleanup interrupted.</source>
+            <translation>Het opschonen van het profiel is onderbroken.</translation>
         </message>
         <message>
-            <source>Resume or remove the interrupted folder copy in Transfers.</source>
-            <translation>Hervat of verwijder de onderbroken mapkopie bij Overdrachten.</translation>
+            <source>Could not prepare this download. Check the file, destination, and available space.</source>
+            <translation>Ik kon deze download niet voorbereiden.</translation>
         </message>
         <message>
-            <source>Not enough private preview space.</source>
-            <translation>Onvoldoende privéruimte voor het voorbeeld.</translation>
+            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
+            <translation>Ik kon het geselecteerde bestand niet in kaart brengen.</translation>
         </message>
         <message>
-            <source>Moving encrypted offline storage…</source>
-            <translation>Versleutelde offlineopslag wordt verplaatst…</translation>
+            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
+            <translation>Download geweigerd: bestand is gewijzigd, de limiet is bereikt of er is onvoldoende opslag.</translation>
         </message>
         <message>
-            <source>Phone</source>
-            <translation>Telefoon</translation>
+            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
+            <translation>Cloud-wijziging geweigerd: naamcollisie, gewijzigd item of niet beschikbaar bestemming.</translation>
         </message>
         <message>
-            <source>Could not move the offline vault.</source>
-            <translation>Kan de offlinekluis niet verplaatsen.</translation>
+            <source>Device security code was not verified.</source>
+            <translation>De beveiligingscode van het apparaat is niet geverifieerd.</translation>
         </message>
         <message>
-            <source>Open DriveFish M</source>
-            <translation>Open DriveFish M</translation>
+            <source>Remove saved sign-in</source>
+            <translation>Verwijder opgeslagen inlog</translation>
         </message>
         <message>
-            <source>Choose readable files or folders with distinct names.</source>
-            <translation>Choose readable files or folders with distinct names.</translation>
+            <source>Could not save this sign-in.</source>
+            <translation>Deze aanmelding kon niet worden opgeslagen.</translation>
         </message>
         <message>
-            <source>Upload selection complete.</source>
-            <translation>Upload selection complete.</translation>
+            <source>Finish the shared upload before saving this sign-in.</source>
+            <translation>Voltooi het uploaden van de gedeelde bestanden voordat je deze aanmelding opslaat.</translation>
         </message>
         <message>
-            <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
-            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
+            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
+            <translation>Controleer de accountgegevens, MEGA-e-maillink of herstelsleutel en probeer het opnieuw.</translation>
         </message>
         <message>
-            <source>The default download folder is unavailable.</source>
-            <translation>The default download folder is unavailable.</translation>
+            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
+            <translation>De openbare link of map kon niet worden geopend. Controleer de sleutel, het wachtwoord en de vervaldatum van de link.</translation>
         </message>
         <message>
-            <source>The queued download folder is unavailable.</source>
-            <translation>The queued download folder is unavailable.</translation>
+            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
+            <translation>MEGA weigerde de operatie.</translation>
         </message>
         <message>
-            <source>Could not prepare the queued download in its destination folder.</source>
-            <translation>Could not prepare the queued download in its destination folder.</translation>
-        </message>
-        <message>
-            <source>Saved in the destination folder</source>
-            <translation>Saved in the destination folder</translation>
-        </message>
-        <message>
-            <source>Could not save the file in the destination folder.</source>
-            <translation>Could not save the file in the destination folder.</translation>
-        </message>
-        <message>
-            <source>Reconnect the memory card or restore the offline storage folder.</source>
-            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
+            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
+            <translation>MEGA heeft het verzoek geweigerd. Controleer of de map al een verzoek, deel of publieke link bevat.</translation>
         </message>
     </context>
     <context>
         <name>LiveAccountPage</name>
+        <message>
+            <source>Cloud drive</source>
+            <translation>Cloud drive</translation>
+        </message>
+        <message>
+            <source>Create MEGA account</source>
+            <translation>Maak een MEGA-account</translation>
+        </message>
+        <message>
+            <source>Recover MEGA account</source>
+            <translation>Rekuperatie van MEGA-rekening</translation>
+        </message>
         <message>
             <source>Two-step verification</source>
             <translation>Twee-stapscheurcontrole</translation>
@@ -3885,18 +4029,6 @@
             <translation>Log in met wachtwoord</translation>
         </message>
         <message>
-            <source>Offline files</source>
-            <translation>Offline bestanden</translation>
-        </message>
-        <message>
-            <source>Remove saved sign-in</source>
-            <translation>Verwijder opgeslagen inlog</translation>
-        </message>
-        <message>
-            <source>MEGA accounts</source>
-            <translation>MEGA-rekeningen</translation>
-        </message>
-        <message>
             <source>Email address</source>
             <translation>E-mailadres</translation>
         </message>
@@ -3905,16 +4037,12 @@
             <translation>Passwoord</translation>
         </message>
         <message>
+            <source>Remember sign-in</source>
+            <translation>Onthoud je aanmelding .</translation>
+        </message>
+        <message>
             <source>Sign in</source>
             <translation>Inloggen</translation>
-        </message>
-        <message>
-            <source>Create MEGA account</source>
-            <translation>Maak een MEGA-account</translation>
-        </message>
-        <message>
-            <source>Recover MEGA account</source>
-            <translation>Rekuperatie van MEGA-rekening</translation>
         </message>
         <message>
             <source>Authentication code</source>
@@ -3929,6 +4057,22 @@
             <translation>Inlog annuleren</translation>
         </message>
         <message>
+            <source>Clean up saved profile</source>
+            <translation>Opgeslagen profiel opschonen</translation>
+        </message>
+        <message>
+            <source>Start a fresh sign-in</source>
+            <translation>Opnieuw aanmelden</translation>
+        </message>
+        <message>
+            <source>Offline files</source>
+            <translation>Offline bestanden</translation>
+        </message>
+        <message>
+            <source>MEGA accounts</source>
+            <translation>MEGA-rekeningen</translation>
+        </message>
+        <message>
             <source>The cloud drive could not load.</source>
             <translation>De cloud drive kon niet laden.</translation>
         </message>
@@ -3936,16 +4080,16 @@
             <source>Sign out</source>
             <translation>- Ik ben er niet .</translation>
         </message>
-        <message>
-            <source>Cloud drive</source>
-            <translation>Cloud drive</translation>
-        </message>
     </context>
     <context>
         <name>MediaViewport</name>
         <message>
             <source>%1 / %2</source>
             <translation>%1 / %2</translation>
+        </message>
+        <message>
+            <source>Loading media…</source>
+            <translation>Media laden…</translation>
         </message>
         <message>
             <source>Back 15 seconds</source>
@@ -3962,10 +4106,6 @@
         <message>
             <source>Forward 15 seconds</source>
             <translation>15 seconden vooruit</translation>
-        </message>
-        <message>
-            <source>Loading media…</source>
-            <translation>Media laden…</translation>
         </message>
     </context>
     <context>
@@ -3995,16 +4135,16 @@
             <translation>Deze PDF-voorbeeld maakt gebruik van de Sailfish Documents PDF-kijk.</translation>
         </message>
         <message>
+            <source>This video could not be played here. Try opening it in Sailfish.</source>
+            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
+        </message>
+        <message>
             <source>This file could not be opened in DriveFish M.</source>
             <translation>Dit bestand kon niet geopend worden in DriveFish M.</translation>
         </message>
         <message>
             <source>Open in Sailfish</source>
             <translation>Open in de zeilvissen</translation>
-        </message>
-        <message>
-            <source>This video could not be played here. Try opening it in Sailfish.</source>
-            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
     </context>
     <context>
@@ -4052,6 +4192,14 @@
     <context>
         <name>OfflineFilePage</name>
         <message>
+            <source>Details</source>
+            <translation>Details</translation>
+        </message>
+        <message>
+            <source>Actions</source>
+            <translation>Acties</translation>
+        </message>
+        <message>
             <source>Preview in DriveFish M</source>
             <translation>Voorbeeld in DriveFish M</translation>
         </message>
@@ -4070,14 +4218,6 @@
         <message>
             <source>Upload edit as a new cloud version</source>
             <translation>Upload edit als een nieuwe cloudversie</translation>
-        </message>
-        <message>
-            <source>Details</source>
-            <translation>Details</translation>
-        </message>
-        <message>
-            <source>Actions</source>
-            <translation>Acties</translation>
         </message>
         <message>
             <source>Sync now</source>
@@ -4111,36 +4251,12 @@
             <translation>Slaan</translation>
         </message>
         <message>
-            <source>Maximum saved data</source>
-            <translation>Maximale opgeslagen gegevens</translation>
-        </message>
-        <message>
-            <source>Saved offline</source>
-            <translation>Offline opgeslagen</translation>
-        </message>
-        <message>
-            <source>Available on %1</source>
-            <translation>Beschikbaar op %1</translation>
-        </message>
-        <message>
             <source>Move</source>
             <translation>Verplaatsen</translation>
         </message>
         <message>
             <source>Storage</source>
             <translation>Opberging</translation>
-        </message>
-        <message>
-            <source>%1 kept free</source>
-            <translation>%1 blijft vrij</translation>
-        </message>
-        <message>
-            <source>Move encrypted files locally.</source>
-            <translation>Verplaats versleutelde bestanden lokaal.</translation>
-        </message>
-        <message>
-            <source>Not enough free space.</source>
-            <translation>Niet genoeg vrije ruimte.</translation>
         </message>
         <message>
             <source>Choose a storage folder</source>
@@ -4150,125 +4266,29 @@
             <source>Internal storage</source>
             <translation>Internal storage</translation>
         </message>
+        <message>
+            <source>Maximum saved data</source>
+            <translation>Maximale opgeslagen gegevens</translation>
+        </message>
+        <message>
+            <source>%1 kept free</source>
+            <translation>%1 blijft vrij</translation>
+        </message>
+        <message>
+            <source>Not enough free space.</source>
+            <translation>Niet genoeg vrije ruimte.</translation>
+        </message>
+        <message>
+            <source>Saved offline</source>
+            <translation>Offline opgeslagen</translation>
+        </message>
+        <message>
+            <source>Available on %1</source>
+            <translation>Beschikbaar op %1</translation>
+        </message>
     </context>
     <context>
         <name>OfflinePage</name>
-        <message>
-            <source>Copy diagnostic report</source>
-            <translation>Kopie van het diagnostisch rapport</translation>
-        </message>
-        <message>
-            <source>Unlock offline storage</source>
-            <translation>Ontsluit offline opslag</translation>
-        </message>
-        <message>
-            <source>Remember sign-in</source>
-            <translation>Onthoud je aanmelding .</translation>
-        </message>
-        <message>
-            <source>In Drive, use an item's actions to save it for offline access. Tap Sync now here to refresh a copy.</source>
-            <translation>In Drive, gebruik de acties van een item om het te bewaren voor offline toegang. Tik nu op Sync hier om een kopie te vernieuwen.</translation>
-        </message>
-        <message>
-            <source>Search offline files</source>
-            <translation>Zoek offline bestanden</translation>
-        </message>
-        <message>
-            <source>Local edit</source>
-            <translation>Lokale bewerking</translation>
-        </message>
-        <message>
-            <source>%1 files · %2</source>
-            <translation>%1 bestanden · %2</translation>
-        </message>
-        <message>
-            <source>Sync now</source>
-            <translation>Synchroniseren nu</translation>
-        </message>
-        <message>
-            <source>Export folder to Downloads</source>
-            <translation>Export map naar Downloads</translation>
-        </message>
-        <message>
-            <source>Exporting offline folder</source>
-            <translation>Het exporteren van offline map</translation>
-        </message>
-        <message>
-            <source>Remove offline copy</source>
-            <translation>Afschaaf offline kopie</translation>
-        </message>
-        <message>
-            <source>Removing offline copy</source>
-            <translation>Afschaffing van offline kopie</translation>
-        </message>
-        <message>
-            <source>No matching offline files.</source>
-            <translation>Geen overeenkomstige offline bestanden.</translation>
-        </message>
-        <message>
-            <source>Nothing here yet.</source>
-            <translation>Er is nog niets.</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>Overdrachten</translation>
-        </message>
-        <message>
-            <source>Queue · %1</source>
-            <translation>Lijst · %1</translation>
-        </message>
-        <message>
-            <source>Sync and backup</source>
-            <translation>Synchronisatie en back-up</translation>
-        </message>
-        <message>
-            <source>The download will continue when the connection returns.</source>
-            <translation>De download gaat door als de verbinding terugkomt.</translation>
-        </message>
-        <message>
-            <source>The queue will retry when the connection returns.</source>
-            <translation>De wachtrij zal opnieuw proberen als de verbinding terugkomt.</translation>
-        </message>
-        <message>
-            <source>Clear search</source>
-            <translation>Zoekopdracht wissen</translation>
-        </message>
-        <message>
-            <source>Offline</source>
-            <translation>Offline</translation>
-        </message>
-        <message>
-            <source>Queue and history</source>
-            <translation>Wachtrij en geschiedenis</translation>
-        </message>
-        <message>
-            <source>%1 conflicts to review</source>
-            <translation>%1 conflicten die moeten worden herzien</translation>
-        </message>
-        <message>
-            <source>Two-way sync</source>
-            <translation>Twin-way synchronisatie</translation>
-        </message>
-        <message>
-            <source>Camera backup</source>
-            <translation>- De camera is terug.</translation>
-        </message>
-        <message>
-            <source>Saved on this phone</source>
-            <translation>Opgeslagen op deze telefoon</translation>
-        </message>
-        <message>
-            <source>Storage</source>
-            <translation>Opberging</translation>
-        </message>
-        <message>
-            <source>Offline storage</source>
-            <translation>Offline opslag</translation>
-        </message>
-        <message>
-            <source>Available offline</source>
-            <translation>Beschikbaar offline</translation>
-        </message>
         <message>
             <source>All files</source>
             <translation>All files</translation>
@@ -4294,8 +4314,80 @@
             <translation>Archieven</translation>
         </message>
         <message>
+            <source>Local edit</source>
+            <translation>Lokale bewerking</translation>
+        </message>
+        <message>
+            <source>%1 files · %2</source>
+            <translation>%1 bestanden · %2</translation>
+        </message>
+        <message>
+            <source>Search offline files</source>
+            <translation>Zoek offline bestanden</translation>
+        </message>
+        <message>
+            <source>Clear search</source>
+            <translation>Zoekopdracht wissen</translation>
+        </message>
+        <message>
+            <source>Sync now</source>
+            <translation>Synchroniseren nu</translation>
+        </message>
+        <message>
+            <source>Export folder to Downloads</source>
+            <translation>Export map naar Downloads</translation>
+        </message>
+        <message>
+            <source>Exporting offline folder</source>
+            <translation>Het exporteren van offline map</translation>
+        </message>
+        <message>
+            <source>Remove offline copy</source>
+            <translation>Afschaaf offline kopie</translation>
+        </message>
+        <message>
+            <source>Removing offline copy</source>
+            <translation>Afschaffing van offline kopie</translation>
+        </message>
+        <message>
+            <source>Copy diagnostic report</source>
+            <translation>Kopie van het diagnostisch rapport</translation>
+        </message>
+        <message>
+            <source>Offline</source>
+            <translation>Offline</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>Overdrachten</translation>
+        </message>
+        <message>
+            <source>Sync and backup</source>
+            <translation>Synchronisatie en back-up</translation>
+        </message>
+        <message>
+            <source>Offline storage</source>
+            <translation>Offline opslag</translation>
+        </message>
+        <message>
+            <source>Unlock offline storage</source>
+            <translation>Ontsluit offline opslag</translation>
+        </message>
+        <message>
+            <source>Remember sign-in</source>
+            <translation>Onthoud je aanmelding .</translation>
+        </message>
+        <message>
             <source>File type</source>
             <translation>Fijletype</translation>
+        </message>
+        <message>
+            <source>No matching offline files.</source>
+            <translation>Geen overeenkomstige offline bestanden.</translation>
+        </message>
+        <message>
+            <source>Nothing here yet.</source>
+            <translation>Er is nog niets.</translation>
         </message>
     </context>
     <context>
@@ -4414,12 +4506,12 @@
             <translation>PDF-oplos</translation>
         </message>
         <message>
-            <source>%1 of %2</source>
-            <translation>%1 van de %2</translation>
-        </message>
-        <message>
             <source>Previous</source>
             <translation>Eerder</translation>
+        </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation>%1 van de %2</translation>
         </message>
         <message>
             <source>Next</source>
@@ -4507,6 +4599,48 @@
         <message>
             <source>Storage</source>
             <translation>Opberging</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewZoom</name>
+        <message>
+            <source>Zoom out</source>
+            <translation>Zoom out</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Reset zoom</source>
+            <translation>Reset zoom</translation>
+        </message>
+        <message>
+            <source>Zoom in</source>
+            <translation>Zoom in</translation>
+        </message>
+    </context>
+    <context>
+        <name>ProfileCleanupDialog</name>
+        <message>
+            <source>Clean up saved profile</source>
+            <translation>Opgeslagen profiel opschonen</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Ga door</translation>
+        </message>
+        <message>
+            <source>Delete encrypted offline copies</source>
+            <translation>Versleutelde offlinekopieën verwijderen</translation>
+        </message>
+        <message>
+            <source>Remove %1 from this phone?</source>
+            <translation>%1 van deze telefoon verwijderen?</translation>
+        </message>
+        <message>
+            <source>Removing the offline key makes any remaining copies unreadable.</source>
+            <translation>Als je de offlinesleutel verwijdert, worden de resterende kopieën onleesbaar.</translation>
         </message>
     </context>
     <context>
@@ -4654,12 +4788,20 @@
             <translation>Download progress afwijzen</translation>
         </message>
         <message>
+            <source>Check cloud destination</source>
+            <translation>Controleer de doelmap in de cloud</translation>
+        </message>
+        <message>
             <source>Retry now</source>
             <translation>Probeer het nu weer.</translation>
         </message>
         <message>
             <source>Run this transfer next</source>
             <translation>Doe deze overdracht volgende.</translation>
+        </message>
+        <message>
+            <source>Allow upload retry</source>
+            <translation>Opnieuw uploaden toestaan</translation>
         </message>
         <message>
             <source>Move to front</source>
@@ -4672,14 +4814,6 @@
         <message>
             <source>Remove from queue</source>
             <translation>Verwijder uit de wachtrij</translation>
-        </message>
-        <message>
-            <source>Allow upload retry</source>
-            <translation>Opnieuw uploaden toestaan</translation>
-        </message>
-        <message>
-            <source>Check cloud destination</source>
-            <translation>Controleer de doelmap in de cloud</translation>
         </message>
     </context>
     <context>
@@ -4705,6 +4839,10 @@
             <translation>De geselecteerde rekening heeft een beveiligde opslagoperatie in afwachting van herstel.</translation>
         </message>
         <message>
+            <source>Secure storage did not confirm the change. Restart the phone before recovery.</source>
+            <translation>De beveiligde opslag bevestigde de verandering niet.</translation>
+        </message>
+        <message>
             <source>The saved account needs recovery.</source>
             <translation>Het opgeslagen account moet worden hersteld.</translation>
         </message>
@@ -4721,16 +4859,16 @@
             <translation>De beveiligde opslag heeft niet gereageerd.</translation>
         </message>
         <message>
-            <source>Secure storage did not confirm the change. Restart the phone before recovery.</source>
-            <translation>De beveiligde opslag bevestigde de verandering niet.</translation>
-        </message>
-        <message>
             <source>Secure storage request refused.</source>
             <translation>Veilig opslag verzoek geweigerd.</translation>
         </message>
         <message>
             <source>Secure storage outcome uncertain (service code %1). Restart the phone before recovery. Revoke uncertain remote sessions in the official client.</source>
             <translation>Beveiligde opslagresultaat onzeker (servicecode %1). Herstarten van de telefoon voordat het wordt hersteld.</translation>
+        </message>
+        <message>
+            <source>This saved sign-in has no offline storage key.</source>
+            <translation>Deze opgeslagen inlog heeft geen offline opslagsleutel.</translation>
         </message>
         <message>
             <source>Retry the saved sign-in to authenticate.</source>
@@ -4789,10 +4927,6 @@
             <translation>Ontsluiting onderbroken door het scherm te sluiten.</translation>
         </message>
         <message>
-            <source>This saved sign-in has no offline storage key.</source>
-            <translation>Deze opgeslagen inlog heeft geen offline opslagsleutel.</translation>
-        </message>
-        <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
             <translation>De opgeslagen MEGA-sessie is ongeldig. Selecteer Login met wachtwoord.</translation>
         </message>
@@ -4812,9 +4946,25 @@
             <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
             <translation>Probeer het opnieuw met DriveFish M open en het scherm los.</translation>
         </message>
+        <message>
+            <source>This saved profile belongs to a different app identity.</source>
+            <translation>Dit opgeslagen profiel hoort bij een andere app-identiteit.</translation>
+        </message>
+        <message>
+            <source>Sailfish Secrets denied profile removal.</source>
+            <translation>Sailfish Secrets stond het verwijderen van het profiel niet toe.</translation>
+        </message>
+        <message>
+            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
+            <translation>Aanmelding verwijderd. Voer de opschoning opnieuw uit om de offlinekopieën te verwijderen.</translation>
+        </message>
     </context>
     <context>
         <name>RememberedSignInPage</name>
+        <message>
+            <source>Unlock offline storage</source>
+            <translation>Ontsluit offline opslag</translation>
+        </message>
         <message>
             <source>Remember sign-in</source>
             <translation>Onthoud je aanmelding .</translation>
@@ -4828,24 +4978,12 @@
             <translation>Eerst inloggen bij MEGA, dan terugkeren.</translation>
         </message>
         <message>
-            <source>Wait for the current operation to finish.</source>
-            <translation>Wacht tot de huidige operatie af is.</translation>
-        </message>
-        <message>
-            <source>Save a protected session and enable encrypted offline storage.</source>
-            <translation>Speer een beschermde sessie en maak gecodeerde offline opslag mogelijk.</translation>
-        </message>
-        <message>
             <source>Update saved sign-in</source>
             <translation>Update gestoorde inlog</translation>
         </message>
         <message>
             <source>Save this sign-in</source>
             <translation>Bewaar deze inlog.</translation>
-        </message>
-        <message>
-            <source>Unlock offline storage</source>
-            <translation>Ontsluit offline opslag</translation>
         </message>
         <message>
             <source>Open Offline files</source>
@@ -4889,10 +5027,6 @@
         <message>
             <source>Keep download progress</source>
             <translation>Hou de download voortgang</translation>
-        </message>
-        <message>
-            <source>Keep a private partial file in the destination so this download can continue after an interruption.</source>
-            <translation>Houd een privé gedeeltelijk bestand in de bestemming zodat deze download na een onderbreking kan doorgaan.</translation>
         </message>
         <message>
             <source>Choose destination</source>
@@ -5151,12 +5285,12 @@
             <translation>Offline beschikbaar maken</translation>
         </message>
         <message>
-            <source>Remove from favourites</source>
-            <translation>Verwijder uit favorieten</translation>
-        </message>
-        <message>
             <source>Add to favourites</source>
             <translation>Voeg toe aan favorieten</translation>
+        </message>
+        <message>
+            <source>Remove from favourites</source>
+            <translation>Verwijder uit favorieten</translation>
         </message>
         <message>
             <source>Move to Rubbish Bin</source>
@@ -5177,6 +5311,25 @@
         <message>
             <source>Items</source>
             <translation>Artikel</translation>
+        </message>
+    </context>
+    <context>
+        <name>SelectionControls</name>
+        <message>
+            <source>Exit selection</source>
+            <translation>Uitgangsactie</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <translation>- Allemaal.</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Clear</translation>
+        </message>
+        <message>
+            <source>Actions</source>
+            <translation>Acties</translation>
         </message>
     </context>
     <context>
@@ -5202,24 +5355,24 @@
             <translation>Bevestiging</translation>
         </message>
         <message>
-            <source>Save this MEGA session with the existing offline encryption key.</source>
-            <translation>Speel deze MEGA-sessie met de bestaande offline encryptie sleutel.</translation>
-        </message>
-        <message>
-            <source>Sailfish protects your saved sign-in and offline encryption key. DriveFish M will try to resume automatically when your phone is unlocked.</source>
-            <translation>Sailfish beschermt uw opgeslagen inlog- en offline-code. DriveFish M zal proberen om automatisch te hervatten wanneer uw telefoon is ontsloten.</translation>
-        </message>
-        <message>
-            <source>End the current MEGA session.</source>
-            <translation>Beëindigen van de huidige MEGA sessie.</translation>
-        </message>
-        <message>
             <source>Remove the saved credential and offline key from this phone. The remote MEGA session stays active.</source>
             <translation>Verwijder de opgeslagen credentials en offline-sleutel van deze telefoon. De remote MEGA sessie blijft actief.</translation>
         </message>
     </context>
     <context>
         <name>SettingsPage</name>
+        <message>
+            <source>About</source>
+            <translation>Over de</translation>
+        </message>
+        <message>
+            <source>DriveFish M %1</source>
+            <translation>DriveFish M %1</translation>
+        </message>
+        <message>
+            <source>Copy diagnostic report</source>
+            <translation>Kopie van het diagnostisch rapport</translation>
+        </message>
         <message>
             <source>Settings</source>
             <translation>Instellingen</translation>
@@ -5233,12 +5386,24 @@
             <translation>Uiterlijk</translation>
         </message>
         <message>
-            <source>Ambience, file layout and text size</source>
-            <translation>Omgeving, bestandsinstellingen en tekstgrootte</translation>
+            <source>Storage</source>
+            <translation>Opberging</translation>
+        </message>
+        <message>
+            <source>Account</source>
+            <translation>Account</translation>
+        </message>
+        <message>
+            <source>MEGA account</source>
+            <translation>MEGA-rekening</translation>
         </message>
         <message>
             <source>Language</source>
             <translation>Taal</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>Overdrachten</translation>
         </message>
         <message>
             <source>Privacy and security</source>
@@ -5275,46 +5440,6 @@
         <message>
             <source>Not saved</source>
             <translation>Niet opgeslagen</translation>
-        </message>
-        <message>
-            <source>Device authentication protects remembered credentials. The worker is cleared on screen-off or touch lock; with automatic background sync off, ordinary app switching retains the worker for up to five minutes.</source>
-            <translation>De werknemer wordt op screen-off of touchlock gecleard; bij automatische achtergrondsync is de gewone app-switching de werknemer maximaal vijf minuten bewaart.</translation>
-        </message>
-        <message>
-            <source>About</source>
-            <translation>Over de</translation>
-        </message>
-        <message>
-            <source>DriveFish M %1</source>
-            <translation>DriveFish M %1</translation>
-        </message>
-        <message>
-            <source>Copy diagnostic report</source>
-            <translation>Kopie van het diagnostisch rapport</translation>
-        </message>
-        <message>
-            <source>MEGA account</source>
-            <translation>MEGA-rekening</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>Overdrachten</translation>
-        </message>
-        <message>
-            <source>Account</source>
-            <translation>Account</translation>
-        </message>
-        <message>
-            <source>Cloud storage</source>
-            <translation>Cloudopslag</translation>
-        </message>
-        <message>
-            <source>Storage</source>
-            <translation>Opberging</translation>
-        </message>
-        <message>
-            <source>Download and sync folders</source>
-            <translation>Download and sync folders</translation>
         </message>
     </context>
     <context>
@@ -5411,6 +5536,41 @@ Sluit de app en open deze opnieuw.</translation>
         </message>
     </context>
     <context>
+        <name>StorageSettingsPage</name>
+        <message>
+            <source>Storage</source>
+            <translation>Opberging</translation>
+        </message>
+        <message>
+            <source>Default download folder</source>
+            <translation>Default download folder</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Afladen</translation>
+        </message>
+        <message>
+            <source>Default sync folder</source>
+            <translation>Default sync folder</translation>
+        </message>
+        <message>
+            <source>Documents/DriveFish M</source>
+            <translation>Documents/DriveFish M</translation>
+        </message>
+        <message>
+            <source>Reset default folders</source>
+            <translation>Reset default folders</translation>
+        </message>
+        <message>
+            <source>Offline storage</source>
+            <translation>Offline opslag</translation>
+        </message>
+        <message>
+            <source>Unlock offline storage</source>
+            <translation>Ontsluit offline opslag</translation>
+        </message>
+    </context>
+    <context>
         <name>SyncComparisonPage</name>
         <message>
             <source>Compare copies</source>
@@ -5460,6 +5620,10 @@ Sluit de app en open deze opnieuw.</translation>
             <translation>Synchronisatie alleen voor download</translation>
         </message>
         <message>
+            <source>Choose device or memory card folder</source>
+            <translation>Choose device or memory card folder</translation>
+        </message>
+        <message>
             <source>Camera roll</source>
             <translation>Camera roll</translation>
         </message>
@@ -5486,10 +5650,6 @@ Sluit de app en open deze opnieuw.</translation>
         <message>
             <source>Sync changes in both directions. The local folder is readable by other apps. Use Offline files for an encrypted local copy.</source>
             <translation>Synchroniseren van wijzigingen in beide richtingen. De lokale map is leesbaar door andere apps. Gebruik offline bestanden voor een gecodeerde lokale kopie.</translation>
-        </message>
-        <message>
-            <source>Choose device or memory card folder</source>
-            <translation>Choose device or memory card folder</translation>
         </message>
     </context>
     <context>
@@ -5713,30 +5873,37 @@ Sluit de app en open deze opnieuw.</translation>
         </message>
     </context>
     <context>
-        <name>SyncsPage</name>
-        <message>
-            <source>Camera backup</source>
-            <translation>- De camera is terug.</translation>
-        </message>
+        <name>SyncSettingsPage</name>
         <message>
             <source>Sync and backup</source>
             <translation>Synchronisatie en back-up</translation>
         </message>
         <message>
-            <source>Unlock remembered sign-in to manage sync.</source>
-            <translation>Ontsluit de ingeschreven aanmelding om synchronisatie te beheren.</translation>
+            <source>Automatic sync</source>
+            <translation>Automatische synchronisatie</translation>
         </message>
         <message>
-            <source>Choose where to back up photos and videos from your camera roll.</source>
-            <translation>Kies waar je foto's en video's van je camera roll back-up wilt maken.</translation>
+            <source>Sync while minimised</source>
+            <translation>Synchroniseren terwijl het minimaal is</translation>
         </message>
         <message>
-            <source>Open a folder in Drive and choose Folder actions to set up sync.</source>
-            <translation>Open een map in Drive en kies voor de actie Folder om synchronisatie te instellen.</translation>
+            <source>Automatic sync on Wi-Fi only</source>
+            <translation>Automatische synchronisatie op Wi-Fi alleen</translation>
         </message>
+        <message>
+            <source>Sync while locked or closed</source>
+            <translation>Synchroniseren terwijl het gesloten of gesloten is</translation>
+        </message>
+    </context>
+    <context>
+        <name>SyncsPage</name>
         <message>
             <source>Add camera backup</source>
             <translation>Voeg een camera back-up toe</translation>
+        </message>
+        <message>
+            <source>Set up sync</source>
+            <translation>Synchronisatie instellen</translation>
         </message>
         <message>
             <source>Automatic sync settings</source>
@@ -5747,16 +5914,28 @@ Sluit de app en open deze opnieuw.</translation>
             <translation>Stop stroomsync</translation>
         </message>
         <message>
+            <source>Camera backup</source>
+            <translation>- De camera is terug.</translation>
+        </message>
+        <message>
+            <source>Sync and backup</source>
+            <translation>Synchronisatie en back-up</translation>
+        </message>
+        <message>
+            <source>Browse Drive from Files</source>
+            <translation>Doorzoek de schijf vanuit Bestanden</translation>
+        </message>
+        <message>
+            <source>Download-only sync</source>
+            <translation>Synchronisatie alleen voor download</translation>
+        </message>
+        <message>
             <source>%1 conflicts to review</source>
             <translation>%1 conflicten die moeten worden herzien</translation>
         </message>
         <message>
             <source>Paused</source>
             <translation>Pauze</translation>
-        </message>
-        <message>
-            <source>Download-only sync</source>
-            <translation>Synchronisatie alleen voor download</translation>
         </message>
         <message>
             <source>Upload-only backup</source>
@@ -5822,14 +6001,6 @@ Sluit de app en open deze opnieuw.</translation>
             <source>Resolve conflict</source>
             <translation>Conflict oplossen</translation>
         </message>
-        <message>
-            <source>Browse Drive from Files</source>
-            <translation>Doorzoek de schijf vanuit Bestanden</translation>
-        </message>
-        <message>
-            <source>Set up sync</source>
-            <translation>Synchronisatie instellen</translation>
-        </message>
     </context>
     <context>
         <name>TransferDetailsPage</name>
@@ -5874,10 +6045,76 @@ Sluit de app en open deze opnieuw.</translation>
         </message>
     </context>
     <context>
+        <name>TransferSettingsPage</name>
+        <message>
+            <source>Transfers</source>
+            <translation>Overdrachten</translation>
+        </message>
+        <message>
+            <source>Download location</source>
+            <translation>Locatie van download</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Afladen</translation>
+        </message>
+        <message>
+            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep DriveFish M open during transfers.</source>
+            <translation>Individuele uploades en opgeslagen downloads ondersteunen bestanden tot 8 GiB. Houd DriveFish M open tijdens overdrachten.</translation>
+        </message>
+        <message>
+            <source>Transfer speed limits</source>
+            <translation>Verplaatssnelheidslimieten</translation>
+        </message>
+        <message>
+            <source>Manual transfers on Wi-Fi only</source>
+            <translation>Alleen handmatige overdrachten via Wi-Fi</translation>
+        </message>
+        <message>
+            <source>Continue queue after a failed transfer</source>
+            <translation>Doorgaan met de wachtrij na een mislukte overdracht</translation>
+        </message>
+        <message>
+            <source>Parallel queue transfers</source>
+            <translation>Parallelle wachtrijstransfers</translation>
+        </message>
+        <message>
+            <source>Keep download progress</source>
+            <translation>Hou de download voortgang</translation>
+        </message>
+        <message>
+            <source>Keep upload progress</source>
+            <translation>Uploadvoortgang bewaren</translation>
+        </message>
+    </context>
+    <context>
+        <name>TransferSummary</name>
+        <message>
+            <source>Downloading</source>
+            <translation>Download</translation>
+        </message>
+        <message>
+            <source>Uploading</source>
+            <translation>Uploading</translation>
+        </message>
+    </context>
+    <context>
         <name>TransfersPage</name>
+        <message>
+            <source>Remove interrupted folder copy</source>
+            <translation>Onderbroken mapkopie verwijderen</translation>
+        </message>
         <message>
             <source>Stop waiting for a connection</source>
             <translation>Stop met wachten op een verbinding.</translation>
+        </message>
+        <message>
+            <source>Pause after active files</source>
+            <translation>Pauze na actieve bestanden</translation>
+        </message>
+        <message>
+            <source>Run queue</source>
+            <translation>Uitvoeren van de wachtrij</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
@@ -5886,10 +6123,6 @@ Sluit de app en open deze opnieuw.</translation>
         <message>
             <source>Clearing transfer history</source>
             <translation>Verklaring van de overdrachtsgeschiedenis</translation>
-        </message>
-        <message>
-            <source>Pause after active files</source>
-            <translation>Pauze na actieve bestanden</translation>
         </message>
         <message>
             <source>Transfers</source>
@@ -5902,70 +6135,6 @@ Sluit de app en open deze opnieuw.</translation>
         <message>
             <source>History</source>
             <translation>Geschiedenis</translation>
-        </message>
-        <message>
-            <source>Resume file</source>
-            <translation>Resume bestand</translation>
-        </message>
-        <message>
-            <source>Pause file</source>
-            <translation>Pauze bestand</translation>
-        </message>
-        <message>
-            <source>Cancel transfer</source>
-            <translation>Verzegeling van de overdracht</translation>
-        </message>
-        <message>
-            <source>The download will continue when the connection returns.</source>
-            <translation>De download gaat door als de verbinding terugkomt.</translation>
-        </message>
-        <message>
-            <source>Queue · %1</source>
-            <translation>Lijst · %1</translation>
-        </message>
-        <message>
-            <source>Run queue</source>
-            <translation>Uitvoeren van de wachtrij</translation>
-        </message>
-        <message>
-            <source>No files in the queue.</source>
-            <translation>Geen bestanden in de rij.</translation>
-        </message>
-        <message>
-            <source>Unlock offline storage to use the transfer queue.</source>
-            <translation>Ontsluit offline opslag om de overdrachtsreeks te gebruiken.</translation>
-        </message>
-        <message>
-            <source>Current transfer</source>
-            <translation>Huidige overdracht</translation>
-        </message>
-        <message>
-            <source>Queued</source>
-            <translation>In de rij</translation>
-        </message>
-        <message>
-            <source>Recent transfers</source>
-            <translation>Recente overdrachten</translation>
-        </message>
-        <message>
-            <source>Finished transfers appear here.</source>
-            <translation>De afgeronde overdrachten verschijnen hier.</translation>
-        </message>
-        <message>
-            <source>Allow upload retry</source>
-            <translation>Opnieuw uploaden toestaan</translation>
-        </message>
-        <message>
-            <source>Check cloud destination</source>
-            <translation>Controleer de doelmap in de cloud</translation>
-        </message>
-        <message>
-            <source>Remove interrupted folder copy</source>
-            <translation>Onderbroken mapkopie verwijderen</translation>
-        </message>
-        <message>
-            <source>Resume folder copy</source>
-            <translation>Kopiëren van map hervatten</translation>
         </message>
         <message>
             <source>Transfer type</source>
@@ -5988,8 +6157,64 @@ Sluit de app en open deze opnieuw.</translation>
             <translation>Filter by filename</translation>
         </message>
         <message>
+            <source>Current transfer</source>
+            <translation>Huidige overdracht</translation>
+        </message>
+        <message>
+            <source>Resume file</source>
+            <translation>Resume bestand</translation>
+        </message>
+        <message>
+            <source>Pause file</source>
+            <translation>Pauze bestand</translation>
+        </message>
+        <message>
+            <source>Cancel transfer</source>
+            <translation>Verzegeling van de overdracht</translation>
+        </message>
+        <message>
+            <source>The download will continue when the connection returns.</source>
+            <translation>De download gaat door als de verbinding terugkomt.</translation>
+        </message>
+        <message>
+            <source>Resume folder copy</source>
+            <translation>Kopiëren van map hervatten</translation>
+        </message>
+        <message>
+            <source>Allow upload retry</source>
+            <translation>Opnieuw uploaden toestaan</translation>
+        </message>
+        <message>
+            <source>Check cloud destination</source>
+            <translation>Controleer de doelmap in de cloud</translation>
+        </message>
+        <message>
+            <source>Recent transfers</source>
+            <translation>Recente overdrachten</translation>
+        </message>
+        <message>
+            <source>Queue · %1</source>
+            <translation>Lijst · %1</translation>
+        </message>
+        <message>
+            <source>Queued</source>
+            <translation>In de rij</translation>
+        </message>
+        <message>
             <source>No matching transfers.</source>
             <translation>No matching transfers.</translation>
+        </message>
+        <message>
+            <source>Finished transfers appear here.</source>
+            <translation>De afgeronde overdrachten verschijnen hier.</translation>
+        </message>
+        <message>
+            <source>No files in the queue.</source>
+            <translation>Geen bestanden in de rij.</translation>
+        </message>
+        <message>
+            <source>Unlock offline storage to use the transfer queue.</source>
+            <translation>Ontsluit offline opslag om de overdrachtsreeks te gebruiken.</translation>
         </message>
     </context>
     <context>
@@ -6031,22 +6256,6 @@ Sluit de app en open deze opnieuw.</translation>
             <translation>Een map op</translation>
         </message>
         <message>
-            <source>Files and folders</source>
-            <translation>Files en mappen</translation>
-        </message>
-        <message>
-            <source>No eligible files here.</source>
-            <translation>Geen dossier hier.</translation>
-        </message>
-        <message>
-            <source>Clear %1 selected</source>
-            <translation>Clear %1 geselecteerd</translation>
-        </message>
-        <message>
-            <source>Selected</source>
-            <translation>Uitgeven</translation>
-        </message>
-        <message>
             <source>Deselect this folder</source>
             <translation>Deselect this folder</translation>
         </message>
@@ -6055,12 +6264,28 @@ Sluit de app en open deze opnieuw.</translation>
             <translation>Select this folder</translation>
         </message>
         <message>
+            <source>Files and folders</source>
+            <translation>Files en mappen</translation>
+        </message>
+        <message>
+            <source>No eligible files here.</source>
+            <translation>Geen dossier hier.</translation>
+        </message>
+        <message>
             <source>Select a file up to 8 GiB.</source>
             <translation>Select a file up to 8 GiB.</translation>
         </message>
         <message>
             <source>Open a folder to browse it, or tap its selection icon.</source>
             <translation>Open a folder to browse it, or tap its selection icon.</translation>
+        </message>
+        <message>
+            <source>Clear %1 selected</source>
+            <translation>Clear %1 geselecteerd</translation>
+        </message>
+        <message>
+            <source>Selected</source>
+            <translation>Uitgeven</translation>
         </message>
         <message>
             <source>Deselect folder</source>
@@ -6111,304 +6336,10 @@ Sluit de app en open deze opnieuw.</translation>
         </message>
     </context>
     <context>
-        <name>DriveFilesPage</name>
-        <message>
-            <source>Browse Drive from Files</source>
-            <translation>Doorzoek de schijf vanuit Bestanden</translation>
-        </message>
-        <message>
-            <source>Copy folder path</source>
-            <translation>Mappad kopiëren</translation>
-        </message>
-        <message>
-            <source>Download-only sync</source>
-            <translation>Synchronisatie alleen voor download</translation>
-        </message>
-        <message>
-            <source>Live MEGA Drive</source>
-            <translation>Directe toegang tot de MEGA-schijf</translation>
-        </message>
-        <message>
-            <source>Local folder</source>
-            <translation>Lokale map</translation>
-        </message>
-        <message>
-            <source>Open local folder</source>
-            <translation>Open een lokaal map</translation>
-        </message>
-        <message>
-            <source>Sync now</source>
-            <translation>Synchroniseren nu</translation>
-        </message>
-        <message>
-            <source>Choose cloud folder</source>
-            <translation>Cloudmap kiezen</translation>
-        </message>
-    </context>
-    <context>
-        <name>SyncSettingsPage</name>
-        <message>
-            <source>Sync and backup</source>
-            <translation>Synchronisatie en back-up</translation>
-        </message>
-        <message>
-            <source>Automatic sync</source>
-            <translation>Automatische synchronisatie</translation>
-        </message>
-        <message>
-            <source>Watch local sync folders and check for cloud changes on each pair’s schedule. Offline copies refresh every 15 minutes.</source>
-            <translation>Bekijk lokale synchronisatiemappen en kijk of er veranderinge zijn in de cloud op elk paar schema.</translation>
-        </message>
-        <message>
-            <source>Sync while minimized</source>
-            <translation>Synchroniseren terwijl het minimaal is</translation>
-        </message>
-        <message>
-            <source>Runs while DriveFish M is open and the screen is unlocked. Pauses when the screen turns off.</source>
-            <translation>Het werkt als DriveFish M open is en het scherm opengesteld is.</translation>
-        </message>
-        <message>
-            <source>Automatic sync on Wi-Fi only</source>
-            <translation>Automatische synchronisatie op Wi-Fi alleen</translation>
-        </message>
-        <message>
-            <source>Sync while locked or closed</source>
-            <translation>Synchroniseren terwijl het gesloten of gesloten is</translation>
-        </message>
-        <message>
-            <source>Allows the background service to use this account’s saved MEGA session and sync folders while the phone is awake. Sailfish must make the saved credential available without a prompt.</source>
-            <translation>De achtergronddienst kan deze account gebruiken  ⁇ s gespaarde MEGA-sessie en synchroniseren mappen terwijl de telefoon wakker is.</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSettingsPage</name>
-        <message>
-            <source>Transfers</source>
-            <translation>Overdrachten</translation>
-        </message>
-        <message>
-            <source>Download location</source>
-            <translation>Locatie van download</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Afladen</translation>
-        </message>
-        <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep DriveFish M open during transfers.</source>
-            <translation>Individuele uploades en opgeslagen downloads ondersteunen bestanden tot 8 GiB. Houd DriveFish M open tijdens overdrachten.</translation>
-        </message>
-        <message>
-            <source>Transfer speed limits</source>
-            <translation>Verplaatssnelheidslimieten</translation>
-        </message>
-        <message>
-            <source>Manual transfers on Wi-Fi only</source>
-            <translation>Alleen handmatige overdrachten via Wi-Fi</translation>
-        </message>
-        <message>
-            <source>Applies to uploads, downloads and the transfer queue.</source>
-            <translation>Dit geldt voor uploaden, downloads en de overdrachtsreeks.</translation>
-        </message>
-        <message>
-            <source>Continue queue after a failed transfer</source>
-            <translation>Doorgaan met de wachtrij na een mislukte overdracht</translation>
-        </message>
-        <message>
-            <source>Keep failed files in the queue for review.</source>
-            <translation>Hou de mislukte bestanden in de rij voor beoordeling.</translation>
-        </message>
-        <message>
-            <source>Parallel queue transfers</source>
-            <translation>Parallelle wachtrijstransfers</translation>
-        </message>
-        <message>
-            <source>Start up to three consecutive uploads or downloads together.</source>
-            <translation>Start tot drie opeenvolgende uploaden of downloads samen.</translation>
-        </message>
-        <message>
-            <source>Keep download progress</source>
-            <translation>Hou de download voortgang</translation>
-        </message>
-        <message>
-            <source>Keep a private partial file in the destination so this download can continue after an interruption.</source>
-            <translation>Houd een privé gedeeltelijk bestand in de bestemming zodat deze download na een onderbreking kan doorgaan.</translation>
-        </message>
-        <message>
-            <source>Keep upload progress</source>
-            <translation>Uploadvoortgang bewaren</translation>
-        </message>
-        <message>
-            <source>Resume uploads while MEGA still accepts the upload session.</source>
-            <translation>Hervat uploads zolang MEGA de uploadsessie nog accepteert.</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSummary</name>
-        <message>
-            <source>Downloading</source>
-            <translation>Download</translation>
-        </message>
-        <message>
-            <source>Uploading</source>
-            <translation>Uploading</translation>
-        </message>
-    </context>
-    <context>
-        <name>CloudBrowserPage</name>
-        <message>
-            <source>Cloud drive</source>
-            <translation>Cloud drive</translation>
-        </message>
-    </context>
-    <context>
-        <name>DriveShortcuts</name>
-        <message>
-            <source>Favourites</source>
-            <translation>Gefavoriete</translation>
-        </message>
-        <message>
-            <source>Recent files</source>
-            <translation>Recente bestanden</translation>
-        </message>
-        <message>
-            <source>Shared</source>
-            <translation>Gezamenlijk</translation>
-        </message>
-        <message>
-            <source>Rubbish Bin</source>
-            <translation>Prullenbak</translation>
-        </message>
-        <message>
-            <source>Photos</source>
-            <translation>Foto's</translation>
-        </message>
-        <message>
-            <source>Settings</source>
-            <translation>Instellingen</translation>
-        </message>
-    </context>
-    <context>
-        <name>SelectionControls</name>
-        <message>
-            <source>Exit selection</source>
-            <translation>Uitgangsactie</translation>
-        </message>
-        <message>
-            <source>Actions</source>
-            <translation>Acties</translation>
-        </message>
-        <message>
-            <source>All</source>
-            <translation>- Allemaal.</translation>
-        </message>
-        <message>
-            <source>Clear</source>
-            <translation>Clear</translation>
-        </message>
-    </context>
-    <context>
         <name>WorkspaceHeading</name>
         <message>
             <source>Back</source>
             <translation>Terug</translation>
-        </message>
-    </context>
-    <context>
-        <name>DeviceLocations</name>
-        <message>
-            <source>Location</source>
-            <translation>Plaats</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Afladen</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>De documenten</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>Foto's</translation>
-        </message>
-        <message>
-            <source>Videos</source>
-            <translation>Video's</translation>
-        </message>
-        <message>
-            <source>Music</source>
-            <translation>Muziek</translation>
-        </message>
-        <message>
-            <source>Memory card</source>
-            <translation>Memory card</translation>
-        </message>
-        <message>
-            <source>Internal storage</source>
-            <translation>Internal storage</translation>
-        </message>
-        <message>
-            <source>Public</source>
-            <translation>Public</translation>
-        </message>
-    </context>
-    <context>
-        <name>PreviewZoom</name>
-        <message>
-            <source>Zoom out</source>
-            <translation>Zoom out</translation>
-        </message>
-        <message>
-            <source>%1%</source>
-            <translation>%1%</translation>
-        </message>
-        <message>
-            <source>Reset zoom</source>
-            <translation>Reset zoom</translation>
-        </message>
-        <message>
-            <source>Zoom in</source>
-            <translation>Zoom in</translation>
-        </message>
-    </context>
-    <context>
-        <name>StorageSettingsPage</name>
-        <message>
-            <source>Storage</source>
-            <translation>Opberging</translation>
-        </message>
-        <message>
-            <source>Default download folder</source>
-            <translation>Default download folder</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Afladen</translation>
-        </message>
-        <message>
-            <source>Default sync folder</source>
-            <translation>Default sync folder</translation>
-        </message>
-        <message>
-            <source>Documents/DriveFish M</source>
-            <translation>Documents/DriveFish M</translation>
-        </message>
-        <message>
-            <source>DriveFish M creates a subfolder here for each new sync pair unless you choose a folder when setting it up.</source>
-            <translation>DriveFish M creates a subfolder here for each new sync pair unless you choose a folder when setting it up.</translation>
-        </message>
-        <message>
-            <source>Reset default folders</source>
-            <translation>Reset default folders</translation>
-        </message>
-        <message>
-            <source>Offline storage</source>
-            <translation>Offline opslag</translation>
-        </message>
-        <message>
-            <source>Unlock offline storage</source>
-            <translation>Ontsluit offline opslag</translation>
         </message>
     </context>
 </TS>

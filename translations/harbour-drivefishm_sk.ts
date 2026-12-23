@@ -7,6 +7,14 @@
             <source>Diagnostic report copied</source>
             <translation>Diagnostická správa bola skopírovaná</translation>
         </message>
+        <message>
+            <source>An unofficial Sailfish OS client for MEGA cloud storage.</source>
+            <translation>Neoficiálny klient cloudového úložiska MEGA pre Sailfish OS.</translation>
+        </message>
+        <message>
+            <source>MEGA Terms of Service</source>
+            <translation>Podmienky používania služby MEGA</translation>
+        </message>
     </context>
     <context>
         <name>AccountAccessPage</name>
@@ -406,20 +414,28 @@
             <translation>Výhľad</translation>
         </message>
         <message>
-            <source>Background</source>
-            <translation>Pôvod</translation>
+            <source>Preview</source>
+            <translation>Prehľad</translation>
         </message>
         <message>
-            <source>Plain</source>
-            <translation>- Čistá</translation>
+            <source>Documents</source>
+            <translation>Dokumenty</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Složka</translation>
+        </message>
+        <message>
+            <source>Background</source>
+            <translation>Pôvod</translation>
         </message>
         <message>
             <source>Sailfish Ambience</source>
             <translation>Oblasť plachtov</translation>
         </message>
         <message>
-            <source>Files</source>
-            <translation>Súbory</translation>
+            <source>Plain</source>
+            <translation>- Čistá</translation>
         </message>
         <message>
             <source>List density</source>
@@ -436,22 +452,6 @@
         <message>
             <source>Comfortable</source>
             <translation>V pohodlí</translation>
-        </message>
-        <message>
-            <source>Grid view in Drive</source>
-            <translation>Výhľad siete v disku</translation>
-        </message>
-        <message>
-            <source>Preview</source>
-            <translation>Prehľad</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>Dokumenty</translation>
-        </message>
-        <message>
-            <source>Folder</source>
-            <translation>Složka</translation>
         </message>
         <message>
             <source>Text size</source>
@@ -484,6 +484,14 @@
         <message>
             <source>Reset size and spacing</source>
             <translation>Obnoviť veľkosti a rozostupy</translation>
+        </message>
+        <message>
+            <source>Files</source>
+            <translation>Súbory</translation>
+        </message>
+        <message>
+            <source>Grid view in Drive</source>
+            <translation>Výhľad siete v disku</translation>
         </message>
     </context>
     <context>
@@ -589,7 +597,22 @@
         </message>
     </context>
     <context>
+        <name>CloudBrowserPage</name>
+        <message>
+            <source>Cloud drive</source>
+            <translation>Oblakový pohon</translation>
+        </message>
+    </context>
+    <context>
         <name>CloudFileRow</name>
+        <message>
+            <source>Selected</source>
+            <translation>Vyberané</translation>
+        </message>
+        <message>
+            <source>Select items</source>
+            <translation>Vyberte položky</translation>
+        </message>
         <message>
             <source>Folder access</source>
             <translation>Prístup do priečinka</translation>
@@ -627,14 +650,6 @@
             <translation>%1 · Zónne</translation>
         </message>
         <message>
-            <source>Selected</source>
-            <translation>Vyberané</translation>
-        </message>
-        <message>
-            <source>Select items</source>
-            <translation>Vyberte položky</translation>
-        </message>
-        <message>
             <source>Actions for %1</source>
             <translation>Akcie na %1</translation>
         </message>
@@ -642,8 +657,12 @@
     <context>
         <name>CloudGridTile</name>
         <message>
-            <source>Available offline</source>
-            <translation>K dispozícii mimo internetu</translation>
+            <source>Selected</source>
+            <translation>Vyberané</translation>
+        </message>
+        <message>
+            <source>Select items</source>
+            <translation>Vyberte položky</translation>
         </message>
         <message>
             <source>Details</source>
@@ -662,20 +681,44 @@
             <translation>Vydávanie opatrení</translation>
         </message>
         <message>
-            <source>Selected</source>
-            <translation>Vyberané</translation>
-        </message>
-        <message>
-            <source>Select items</source>
-            <translation>Vyberte položky</translation>
-        </message>
-        <message>
             <source>Actions for %1</source>
             <translation>Akcie na %1</translation>
+        </message>
+        <message>
+            <source>Available offline</source>
+            <translation>K dispozícii mimo internetu</translation>
         </message>
     </context>
     <context>
         <name>CloudWorkspace</name>
+        <message>
+            <source>Select up to %1 items</source>
+            <translation>Vyberte až %1 položok</translation>
+        </message>
+        <message>
+            <source>Select all</source>
+            <translation>Vyberte všetky</translation>
+        </message>
+        <message>
+            <source>Favourites</source>
+            <translation>Obľúbené</translation>
+        </message>
+        <message>
+            <source>Recent files</source>
+            <translation>Nováhy súbory</translation>
+        </message>
+        <message>
+            <source>Shared</source>
+            <translation>Spolupráca</translation>
+        </message>
+        <message>
+            <source>Rubbish Bin</source>
+            <translation>Kôš</translation>
+        </message>
+        <message>
+            <source>Photos</source>
+            <translation>Snímky</translation>
+        </message>
         <message>
             <source>Search</source>
             <translation>Vyhľadávanie</translation>
@@ -701,10 +744,6 @@
             <translation>%1 vybrané</translation>
         </message>
         <message>
-            <source>Select up to %1 items</source>
-            <translation>Vyberte až %1 položok</translation>
-        </message>
-        <message>
             <source>Use this folder</source>
             <translation>Využite tento priebeh</translation>
         </message>
@@ -717,8 +756,12 @@
             <translation>Nahrať</translation>
         </message>
         <message>
-            <source>Select all</source>
-            <translation>Vyberte všetky</translation>
+            <source>Offline</source>
+            <translation>Zlyn</translation>
+        </message>
+        <message>
+            <source>Select items</source>
+            <translation>Vyberte položky</translation>
         </message>
         <message>
             <source>Search cloud drive</source>
@@ -737,8 +780,8 @@
             <translation>Složky</translation>
         </message>
         <message>
-            <source>Photos</source>
-            <translation>Snímky</translation>
+            <source>Filters</source>
+            <translation>Filters</translation>
         </message>
         <message>
             <source>Videos</source>
@@ -755,6 +798,10 @@
         <message>
             <source>Links</source>
             <translation>Vzájomné prepojenia</translation>
+        </message>
+        <message>
+            <source>File Requests</source>
+            <translation>Žiadosti o súbor</translation>
         </message>
         <message>
             <source>Open a different destination folder.</source>
@@ -816,38 +863,6 @@
             <source>Load more</source>
             <translation>Naložiť viac</translation>
         </message>
-        <message>
-            <source>Favourites</source>
-            <translation>Obľúbené</translation>
-        </message>
-        <message>
-            <source>Recent files</source>
-            <translation>Nováhy súbory</translation>
-        </message>
-        <message>
-            <source>Shared</source>
-            <translation>Spolupráca</translation>
-        </message>
-        <message>
-            <source>Rubbish Bin</source>
-            <translation>Kôš</translation>
-        </message>
-        <message>
-            <source>Select items</source>
-            <translation>Vyberte položky</translation>
-        </message>
-        <message>
-            <source>File Requests</source>
-            <translation>Žiadosti o súbor</translation>
-        </message>
-        <message>
-            <source>Offline</source>
-            <translation>Zlyn</translation>
-        </message>
-        <message>
-            <source>Filters</source>
-            <translation>Filters</translation>
-        </message>
     </context>
     <context>
         <name>ContactSecurityPage</name>
@@ -875,10 +890,6 @@
     <context>
         <name>CoverPage</name>
         <message>
-            <source>Cloud drive</source>
-            <translation>Oblakový pohon</translation>
-        </message>
-        <message>
             <source>Sync and backup</source>
             <translation>S synchronizáciou a zálohou</translation>
         </message>
@@ -889,6 +900,10 @@
         <message>
             <source>Uploading</source>
             <translation>Uploadač</translation>
+        </message>
+        <message>
+            <source>Cloud drive</source>
+            <translation>Oblakový pohon</translation>
         </message>
     </context>
     <context>
@@ -984,6 +999,10 @@
     <context>
         <name>DeviceFolderPage</name>
         <message>
+            <source>Choose folder</source>
+            <translation>Choose folder</translation>
+        </message>
+        <message>
             <source>Use this folder</source>
             <translation>Využite tento priebeh</translation>
         </message>
@@ -991,48 +1010,110 @@
             <source>Up one folder</source>
             <translation>Vytiahnite jeden priečok</translation>
         </message>
+    </context>
+    <context>
+        <name>DeviceLocations</name>
         <message>
-            <source>Choose folder</source>
-            <translation>Choose folder</translation>
+            <source>Location</source>
+            <translation>Miesto</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Sťahovanie</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Dokumenty</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Snímky</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Videá</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Hra</translation>
+        </message>
+        <message>
+            <source>Memory card</source>
+            <translation>Memory card</translation>
+        </message>
+        <message>
+            <source>Internal storage</source>
+            <translation>Internal storage</translation>
+        </message>
+        <message>
+            <source>Public</source>
+            <translation>Public</translation>
+        </message>
+    </context>
+    <context>
+        <name>DriveFilesPage</name>
+        <message>
+            <source>Browse Drive from Files</source>
+            <translation>Prehliadať Disk v aplikácii Súbory</translation>
+        </message>
+        <message>
+            <source>Live MEGA Drive</source>
+            <translation>Priamy prístup k disku MEGA</translation>
+        </message>
+        <message>
+            <source>Copy folder path</source>
+            <translation>Kopírovať cestu k priečinku</translation>
+        </message>
+        <message>
+            <source>Local folder</source>
+            <translation>Lokálny priečinok</translation>
+        </message>
+        <message>
+            <source>Open local folder</source>
+            <translation>Otvorte lokálny priebeh</translation>
+        </message>
+        <message>
+            <source>Sync now</source>
+            <translation>S synchronizáciou</translation>
+        </message>
+        <message>
+            <source>Download-only sync</source>
+            <translation>Synchronizácia len pre stiahnutie</translation>
+        </message>
+        <message>
+            <source>Choose cloud folder</source>
+            <translation>Vybrať priečinok v cloude</translation>
         </message>
     </context>
     <context>
         <name>DrivePullDownMenu</name>
         <message>
-            <source>Search shared files</source>
-            <translation>Vyhľadávanie zdieľaných súborov</translation>
+            <source>Select items</source>
+            <translation>Vyberte položky</translation>
         </message>
         <message>
             <source>New folder</source>
             <translation>Nové priečinky</translation>
         </message>
         <message>
-            <source>Clear selection</source>
-            <translation>Čistá výběr</translation>
-        </message>
-        <message>
-            <source>Select items</source>
-            <translation>Vyberte položky</translation>
-        </message>
-        <message>
-            <source>Empty Rubbish Bin</source>
-            <translation>Pustý odpadkový kôň</translation>
+            <source>Sort and view</source>
+            <translation>Sortovanie a zobrazenie</translation>
         </message>
         <message>
             <source>Folder actions</source>
             <translation>Akcie priečinkov</translation>
         </message>
         <message>
-            <source>Refresh</source>
-            <translation>Zopätovanie</translation>
-        </message>
-        <message>
-            <source>Sort and view</source>
-            <translation>Sortovanie a zobrazenie</translation>
+            <source>Search shared files</source>
+            <translation>Vyhľadávanie zdieľaných súborov</translation>
         </message>
         <message>
             <source>Upload to shared folder</source>
             <translation>Uploadať do zdieľaného priečinku</translation>
+        </message>
+        <message>
+            <source>Empty Rubbish Bin</source>
+            <translation>Pustý odpadkový kôň</translation>
         </message>
         <message>
             <source>Albums</source>
@@ -1043,12 +1124,47 @@
             <translation>kontakty a oznámenia</translation>
         </message>
         <message>
+            <source>Refresh</source>
+            <translation>Zopätovanie</translation>
+        </message>
+        <message>
+            <source>Clear selection</source>
+            <translation>Čistá výběr</translation>
+        </message>
+        <message>
             <source>Actions</source>
             <translation>Akcie</translation>
         </message>
         <message>
             <source>Exit selection</source>
             <translation>Výber výstupov</translation>
+        </message>
+    </context>
+    <context>
+        <name>DriveShortcuts</name>
+        <message>
+            <source>Favourites</source>
+            <translation>Obľúbené</translation>
+        </message>
+        <message>
+            <source>Recent files</source>
+            <translation>Nováhy súbory</translation>
+        </message>
+        <message>
+            <source>Shared</source>
+            <translation>Spolupráca</translation>
+        </message>
+        <message>
+            <source>Rubbish Bin</source>
+            <translation>Kôš</translation>
+        </message>
+        <message>
+            <source>Photos</source>
+            <translation>Snímky</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>Ustanovenia</translation>
         </message>
     </context>
     <context>
@@ -1088,10 +1204,6 @@
         <message>
             <source>Accept files only</source>
             <translation>Prijímanie súborov</translation>
-        </message>
-        <message>
-            <source>Contributors can upload files individually.</source>
-            <translation>Príspevníci môžu nahrávať súbory individuálne.</translation>
         </message>
     </context>
     <context>
@@ -1436,6 +1548,18 @@
             <translation>Akcie priečinkov</translation>
         </message>
         <message>
+            <source>New folder</source>
+            <translation>Nové priečinky</translation>
+        </message>
+        <message>
+            <source>Sort and view</source>
+            <translation>Sortovanie a zobrazenie</translation>
+        </message>
+        <message>
+            <source>Refresh folder</source>
+            <translation>Zopracovať priečink</translation>
+        </message>
+        <message>
             <source>Make folder available offline</source>
             <translation>Učiní priečinkový priebeh mimo pripojenia</translation>
         </message>
@@ -1458,18 +1582,6 @@
         <message>
             <source>Import MEGA link</source>
             <translation>Importujte prepojenie MEGA</translation>
-        </message>
-        <message>
-            <source>Refresh folder</source>
-            <translation>Zopracovať priečink</translation>
-        </message>
-        <message>
-            <source>New folder</source>
-            <translation>Nové priečinky</translation>
-        </message>
-        <message>
-            <source>Sort and view</source>
-            <translation>Sortovanie a zobrazenie</translation>
         </message>
     </context>
     <context>
@@ -1853,8 +1965,20 @@
             <translation>Dlžka pre pracovníkov prekročila termín.</translation>
         </message>
         <message>
+            <source>Moved.</source>
+            <translation>- Presun.</translation>
+        </message>
+        <message>
+            <source>Could not move the offline vault.</source>
+            <translation>Úložisko offline sa nepodarilo presunúť.</translation>
+        </message>
+        <message>
             <source>Could not apply transfer speed settings.</source>
             <translation>Nešlo aplikovať nastavenia rýchlosti prenosu.</translation>
+        </message>
+        <message>
+            <source>Open DriveFish M</source>
+            <translation>Otvorte DriveFish M</translation>
         </message>
         <message>
             <source>Cannot disable core dumps (errno %1). No login attempted.</source>
@@ -1913,10 +2037,6 @@
             <translation>Nemohol ušetriť chránenú priečku prevodov.</translation>
         </message>
         <message>
-            <source>Could not prepare this download. Check the file, destination and available space.</source>
-            <translation>Nepodařilo sa to prečítať.</translation>
-        </message>
-        <message>
             <source>A file with that name already exists in the destination folder.</source>
             <translation>Súbor s týmto názvom už existuje v cieľovej priečinkách.</translation>
         </message>
@@ -1967,10 +2087,6 @@
         <message>
             <source>Preparing large upload…</source>
             <translation>Pripravovanie veľkého nahrania...</translation>
-        </message>
-        <message>
-            <source>Could not stage the selected file. Check its name, size, permissions and available RAM.</source>
-            <translation>Nešlo nastaviť vybraný súbor. Zistite jeho názov, veľkosť, povolenia a dostupný pamäť.</translation>
         </message>
         <message>
             <source>Could not clear private upload staging.</source>
@@ -2041,16 +2157,16 @@
             <translation>- Zverifikácia stiahnutého súboru...</translation>
         </message>
         <message>
+            <source>Pausing…</source>
+            <translation>Zastavte sa...</translation>
+        </message>
+        <message>
             <source>Paused</source>
             <translation>Zastavba</translation>
         </message>
         <message>
             <source>Resuming…</source>
             <translation>- Znova...</translation>
-        </message>
-        <message>
-            <source>Pausing…</source>
-            <translation>Zastavte sa...</translation>
         </message>
         <message>
             <source>Copying %1 / %2 MiB</source>
@@ -2185,12 +2301,12 @@
             <translation>Odmietol</translation>
         </message>
         <message>
-            <source>Download refused: file changed, limit reached or insufficient storage.</source>
-            <translation>Odmietnutie stiahnutia: zmenený súbor, dosiahnutý limit alebo nedostatočné skladovanie.</translation>
-        </message>
-        <message>
             <source>The file was saved. The private download progress folder could not be removed.</source>
             <translation>Súbor bol uložený.</translation>
+        </message>
+        <message>
+            <source>Could not clear private download staging.</source>
+            <translation>Nešlo mi vyčistiť súkromné stagovanie.</translation>
         </message>
         <message>
             <source>Saved in Downloads.</source>
@@ -2277,10 +2393,6 @@
             <translation>- Kopíroval.</translation>
         </message>
         <message>
-            <source>Moved.</source>
-            <translation>- Presun.</translation>
-        </message>
-        <message>
             <source>Favourites updated.</source>
             <translation>Obľúbené aktualizované.</translation>
         </message>
@@ -2291,10 +2403,6 @@
         <message>
             <source>Moved to Rubbish Bin.</source>
             <translation>Presťahoval sa do odpadkového kontajnera.</translation>
-        </message>
-        <message>
-            <source>Cloud change refused: name collision, changed item or unavailable destination.</source>
-            <translation>Zmena cloudu bola zamietnutá: název, zmenená položka alebo nedostupná destinácia.</translation>
         </message>
         <message>
             <source>Signed out of MEGA.</source>
@@ -2465,6 +2573,14 @@
             <translation>Nezachraňuje pamäť pred odomknutím uloženého prihlášky.</translation>
         </message>
         <message>
+            <source>Moving encrypted offline storage…</source>
+            <translation>Presúva sa šifrované úložisko offline…</translation>
+        </message>
+        <message>
+            <source>Reconnect the memory card or restore the offline storage folder.</source>
+            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
+        </message>
+        <message>
             <source>Encrypted copies are stored on this device.</source>
             <translation>Na tomto zariadení sú uložené šifrované kópie.</translation>
         </message>
@@ -2625,10 +2741,6 @@
             <translation>Miestny súbor chýba alebo ho žiadny nainštalovaný zobrazovateľ nemohol otvoriť.</translation>
         </message>
         <message>
-            <source>Check the account details, MEGA email link or recovery key and try again.</source>
-            <translation>Prečítajte si podrobnosti o účte, odkaz na e-mailu MEGA alebo kľúč na obnovu a skúste znova.</translation>
-        </message>
-        <message>
             <source>Contacting MEGA…</source>
             <translation>- Zapojiť sa s MEGA...</translation>
         </message>
@@ -2657,12 +2769,16 @@
             <translation>%1 použité · %2 dostupné</translation>
         </message>
         <message>
-            <source>Offline storage limit updated.</source>
-            <translation>Odatovaný limit skladovania mimo siete.</translation>
+            <source>Phone</source>
+            <translation>Telefón</translation>
         </message>
         <message>
             <source>Could not change the limit. Make sure it is above the space currently used.</source>
             <translation>Nezmenili sme limit, ale upevňujte sa, že je nad miestom.</translation>
+        </message>
+        <message>
+            <source>Offline storage limit updated.</source>
+            <translation>Odatovaný limit skladovania mimo siete.</translation>
         </message>
         <message>
             <source>Offline copy removed.</source>
@@ -2829,10 +2945,6 @@
             <translation>Súbor sa zmenil alebo nemohol byť stiahnutý.</translation>
         </message>
         <message>
-            <source>Could not clear private download staging.</source>
-            <translation>Nešlo mi vyčistiť súkromné stagovanie.</translation>
-        </message>
-        <message>
             <source>Could not encrypt the offline file.</source>
             <translation>Nešlo šifrovať súbor mimo prevádzky.</translation>
         </message>
@@ -2867,6 +2979,22 @@
         <message>
             <source>Finish or discard the pending upload before adding more files.</source>
             <translation>Končí alebo vyneche čakajúci nahrávanie pred pridaním ďalších súborov.</translation>
+        </message>
+        <message>
+            <source>Choose readable files or folders with distinct names.</source>
+            <translation>Choose readable files or folders with distinct names.</translation>
+        </message>
+        <message>
+            <source>Resume or remove the interrupted folder copy in Transfers.</source>
+            <translation>V časti Prenosy pokračujte v prerušenom kopírovaní priečinka alebo ho odstráňte.</translation>
+        </message>
+        <message>
+            <source>Upload selection complete.</source>
+            <translation>Upload selection complete.</translation>
+        </message>
+        <message>
+            <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
+            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
         </message>
         <message>
             <source>Sailfish Share opened DriveFish M without delivering a file. Try sharing from Documents or Downloads.</source>
@@ -2961,12 +3089,16 @@
             <translation>Nevedel som vyčistiť privátnu porovnávaciu prehliadku.</translation>
         </message>
         <message>
-            <source>Use Export and open to view this file in another app.</source>
-            <translation>Využite Export a otvorte si tento súbor v inej aplikácii.</translation>
+            <source>Not enough private preview space.</source>
+            <translation>Nedostatok súkromného miesta na náhľad.</translation>
         </message>
         <message>
             <source>Could not authenticate the offline copy.</source>
             <translation>Nešlo to overiť kopii.</translation>
+        </message>
+        <message>
+            <source>Use Export and open to view this file in another app.</source>
+            <translation>Využite Export a otvorte si tento súbor v inej aplikácii.</translation>
         </message>
         <message>
             <source>Could not clear private preview staging.</source>
@@ -2995,6 +3127,10 @@
         <message>
             <source>Preview unavailable. Use Open in Sailfish from the file's actions.</source>
             <translation>Preverenie nie je k dispozícii.</translation>
+        </message>
+        <message>
+            <source>Cloud Drive</source>
+            <translation>Cloudový disk</translation>
         </message>
         <message>
             <source>That folder already has a sync pair.</source>
@@ -3049,6 +3185,14 @@
             <translation>Pripojte sa k Wi-Fi, aby ste začali kopírovať túto priečinkovú zložku.</translation>
         </message>
         <message>
+            <source>Queued upload could not be confirmed. Inspect its cloud destination before retrying.</source>
+            <translation>Nepozorujte miesto, kde je v oblaku.</translation>
+        </message>
+        <message>
+            <source>The local sync folder or checkpoint is unavailable.</source>
+            <translation>Nespôsobí sa, aby sa v prípade potreby vyhľadávala lokalita.</translation>
+        </message>
+        <message>
             <source>Creating the destination folder…</source>
             <translation>Vytvorenie adresárnej mapy...</translation>
         </message>
@@ -3087,10 +3231,6 @@
         <message>
             <source>Connect the charger to start this camera backup.</source>
             <translation>Pridajte nabíjač, aby sme začali zálohovať kameru.</translation>
-        </message>
-        <message>
-            <source>The local sync folder or checkpoint is unavailable.</source>
-            <translation>Nespôsobí sa, aby sa v prípade potreby vyhľadávala lokalita.</translation>
         </message>
         <message>
             <source>Checking the camera roll…</source>
@@ -3163,6 +3303,10 @@
         <message>
             <source>Could not clear private sync upload staging.</source>
             <translation>Nešlo to vymazať súkromné synchronizovanie nahrávania.</translation>
+        </message>
+        <message>
+            <source>Unexpected queued upload reply.</source>
+            <translation>Nečakane zadávajúca odpoveď.</translation>
         </message>
         <message>
             <source>Unexpected sync reply.</source>
@@ -3321,10 +3465,6 @@
             <translation>Aktíva účtu nie je k dispozícii.</translation>
         </message>
         <message>
-            <source>The public link or folder could not be opened. Check the key, password and link expiry.</source>
-            <translation>Nešlo otvoriť verejný odkaz alebo priečink.</translation>
-        </message>
-        <message>
             <source>Albums are unavailable.</source>
             <translation>Albumu nie je k dispozícii.</translation>
         </message>
@@ -3339,10 +3479,6 @@
         <message>
             <source>File details are unavailable.</source>
             <translation>Podrobnosti sú nedostupné.</translation>
-        </message>
-        <message>
-            <source>MEGA refused the operation. Check the item, permissions and destination.</source>
-            <translation>MEGA odmietla operáciu, skontrolujte položku, povolenia a cieľ.</translation>
         </message>
         <message>
             <source>Invalid MEGA plans reply.</source>
@@ -3453,6 +3589,10 @@
             <translation>Využite opis až 3000 bytov UTF-8.</translation>
         </message>
         <message>
+            <source>The default download folder is unavailable.</source>
+            <translation>The default download folder is unavailable.</translation>
+        </message>
+        <message>
             <source>The protected queue holds up to %1 items. Reduce the selection or run the queue.</source>
             <translation>Zaistená riadka obsahuje až %1 položiek.</translation>
         </message>
@@ -3525,6 +3665,10 @@
             <translation>Vyriešiť tento položka a pridať súbor znova.</translation>
         </message>
         <message>
+            <source>The queued file changed or could not be prepared. Remove it and add the current copy.</source>
+            <translation>V prípade, že sa súbor v rade zmenil alebo nebol pripravený, odstráňte ho a pridajte aktuálnu kópiu.</translation>
+        </message>
+        <message>
             <source>Could not prepare resumable upload. Check the original file and space in Downloads.</source>
             <translation>Nešlo pripraviť obnoviteľný nahrať. Prečítajte si pôvodný súbor a priestor v stiahnutí.</translation>
         </message>
@@ -3537,12 +3681,16 @@
             <translation>Nevyhľadávajte zdrojový súbor a dostupnú pamäť.</translation>
         </message>
         <message>
-            <source>The queued file changed or could not be prepared. Remove it and add the current copy.</source>
-            <translation>V prípade, že sa súbor v rade zmenil alebo nebol pripravený, odstráňte ho a pridajte aktuálnu kópiu.</translation>
-        </message>
-        <message>
             <source>The queued download is unavailable.</source>
             <translation>Zobraziť sa nebude.</translation>
+        </message>
+        <message>
+            <source>The queued download folder is unavailable.</source>
+            <translation>The queued download folder is unavailable.</translation>
+        </message>
+        <message>
+            <source>Could not prepare the queued download in its destination folder.</source>
+            <translation>Could not prepare the queued download in its destination folder.</translation>
         </message>
         <message>
             <source>Could not prepare the queued download.</source>
@@ -3589,6 +3737,10 @@
             <translation>Neplatné výsledky prenosu v rade.</translation>
         </message>
         <message>
+            <source>Saved in the destination folder</source>
+            <translation>Saved in the destination folder</translation>
+        </message>
+        <message>
             <source>The transfer stopped or could not be saved.</source>
             <translation>Prenosy sa zastavili alebo nemohli byť zachránené.</translation>
         </message>
@@ -3601,20 +3753,16 @@
             <translation>Niekoľko transferov sa nedalo uložiť, zostávajú v rade.</translation>
         </message>
         <message>
-            <source>Unexpected queued upload reply.</source>
-            <translation>Nečakane zadávajúca odpoveď.</translation>
-        </message>
-        <message>
-            <source>Queued upload could not be confirmed. Inspect its cloud destination before retrying.</source>
-            <translation>Nepozorujte miesto, kde je v oblaku.</translation>
+            <source>Protected transfer queue unavailable.</source>
+            <translation>Zabezpečená priebežná linka nie je k dispozícii.</translation>
         </message>
         <message>
             <source>Upload refused. Check the cloud destination for a name collision.</source>
             <translation>Odmietol sa nahrať, skontrolujte miesto určenia na název.</translation>
         </message>
         <message>
-            <source>Protected transfer queue unavailable.</source>
-            <translation>Zabezpečená priebežná linka nie je k dispozícii.</translation>
+            <source>Could not save the file in the destination folder.</source>
+            <translation>Could not save the file in the destination folder.</translation>
         </message>
         <message>
             <source>Could not clear private transfer staging.</source>
@@ -3729,10 +3877,6 @@
             <translation>Výstup žiadosti o súbor nebol potvrdený.</translation>
         </message>
         <message>
-            <source>MEGA declined the request. Check whether the folder already has a request, share or public link.</source>
-            <translation>MEGA žiadosť zamietol. Zistite, či má priečink už žiadosť, zdieľanie alebo verejný odkaz.</translation>
-        </message>
-        <message>
             <source>This File Request is unavailable. Check its current status on MEGA.</source>
             <translation>Žiadosť o súbor nie je k dispozícii. Prečítajte si jej aktuálny stav na MEGA.</translation>
         </message>
@@ -3789,72 +3933,72 @@
             <translation>-DriveFish M je zamknutý.</translation>
         </message>
         <message>
-            <source>Cloud Drive</source>
-            <translation>Cloudový disk</translation>
+            <source>Profile cleanup interrupted.</source>
+            <translation>Čistenie profilu bolo prerušené.</translation>
         </message>
         <message>
-            <source>Resume or remove the interrupted folder copy in Transfers.</source>
-            <translation>V časti Prenosy pokračujte v prerušenom kopírovaní priečinka alebo ho odstráňte.</translation>
+            <source>Could not prepare this download. Check the file, destination, and available space.</source>
+            <translation>Nepodařilo sa to prečítať.</translation>
         </message>
         <message>
-            <source>Not enough private preview space.</source>
-            <translation>Nedostatok súkromného miesta na náhľad.</translation>
+            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
+            <translation>Nešlo nastaviť vybraný súbor. Zistite jeho názov, veľkosť, povolenia a dostupný pamäť.</translation>
         </message>
         <message>
-            <source>Moving encrypted offline storage…</source>
-            <translation>Presúva sa šifrované úložisko offline…</translation>
+            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
+            <translation>Odmietnutie stiahnutia: zmenený súbor, dosiahnutý limit alebo nedostatočné skladovanie.</translation>
         </message>
         <message>
-            <source>Phone</source>
-            <translation>Telefón</translation>
+            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
+            <translation>Zmena cloudu bola zamietnutá: název, zmenená položka alebo nedostupná destinácia.</translation>
         </message>
         <message>
-            <source>Could not move the offline vault.</source>
-            <translation>Úložisko offline sa nepodarilo presunúť.</translation>
+            <source>Device security code was not verified.</source>
+            <translation>Bezpečnostný kód zariadenia sa neoveril.</translation>
         </message>
         <message>
-            <source>Open DriveFish M</source>
-            <translation>Otvorte DriveFish M</translation>
+            <source>Remove saved sign-in</source>
+            <translation>Odstrániť uložené prihlásenie</translation>
         </message>
         <message>
-            <source>Choose readable files or folders with distinct names.</source>
-            <translation>Choose readable files or folders with distinct names.</translation>
+            <source>Could not save this sign-in.</source>
+            <translation>Toto prihlásenie sa nepodarilo uložiť.</translation>
         </message>
         <message>
-            <source>Upload selection complete.</source>
-            <translation>Upload selection complete.</translation>
+            <source>Finish the shared upload before saving this sign-in.</source>
+            <translation>Pred uložením prihlásenia dokončite nahrávanie zdieľaných súborov.</translation>
         </message>
         <message>
-            <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
-            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
+            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
+            <translation>Prečítajte si podrobnosti o účte, odkaz na e-mailu MEGA alebo kľúč na obnovu a skúste znova.</translation>
         </message>
         <message>
-            <source>The default download folder is unavailable.</source>
-            <translation>The default download folder is unavailable.</translation>
+            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
+            <translation>Nešlo otvoriť verejný odkaz alebo priečink.</translation>
         </message>
         <message>
-            <source>The queued download folder is unavailable.</source>
-            <translation>The queued download folder is unavailable.</translation>
+            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
+            <translation>MEGA odmietla operáciu, skontrolujte položku, povolenia a cieľ.</translation>
         </message>
         <message>
-            <source>Could not prepare the queued download in its destination folder.</source>
-            <translation>Could not prepare the queued download in its destination folder.</translation>
-        </message>
-        <message>
-            <source>Saved in the destination folder</source>
-            <translation>Saved in the destination folder</translation>
-        </message>
-        <message>
-            <source>Could not save the file in the destination folder.</source>
-            <translation>Could not save the file in the destination folder.</translation>
-        </message>
-        <message>
-            <source>Reconnect the memory card or restore the offline storage folder.</source>
-            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
+            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
+            <translation>MEGA žiadosť zamietol. Zistite, či má priečink už žiadosť, zdieľanie alebo verejný odkaz.</translation>
         </message>
     </context>
     <context>
         <name>LiveAccountPage</name>
+        <message>
+            <source>Cloud drive</source>
+            <translation>Oblakový pohon</translation>
+        </message>
+        <message>
+            <source>Create MEGA account</source>
+            <translation>Vytvorenie účtu v MEGA</translation>
+        </message>
+        <message>
+            <source>Recover MEGA account</source>
+            <translation>Vytvorenie účtu MEGA</translation>
+        </message>
         <message>
             <source>Two-step verification</source>
             <translation>Dvostupňové overenie</translation>
@@ -3892,18 +4036,6 @@
             <translation>Vstupte pomocou hesla</translation>
         </message>
         <message>
-            <source>Offline files</source>
-            <translation>Súbory mimo siete</translation>
-        </message>
-        <message>
-            <source>Remove saved sign-in</source>
-            <translation>Odstrániť uložené prihlásenie</translation>
-        </message>
-        <message>
-            <source>MEGA accounts</source>
-            <translation>Účty MEGA</translation>
-        </message>
-        <message>
             <source>Email address</source>
             <translation>E-mailo</translation>
         </message>
@@ -3912,16 +4044,12 @@
             <translation>Hovory</translation>
         </message>
         <message>
+            <source>Remember sign-in</source>
+            <translation>Pamätajte si prihlásenie</translation>
+        </message>
+        <message>
             <source>Sign in</source>
             <translation>Prihláste sa</translation>
-        </message>
-        <message>
-            <source>Create MEGA account</source>
-            <translation>Vytvorenie účtu v MEGA</translation>
-        </message>
-        <message>
-            <source>Recover MEGA account</source>
-            <translation>Vytvorenie účtu MEGA</translation>
         </message>
         <message>
             <source>Authentication code</source>
@@ -3936,6 +4064,22 @@
             <translation>Odvolanie prihlásenia</translation>
         </message>
         <message>
+            <source>Clean up saved profile</source>
+            <translation>Vyčistiť uložený profil</translation>
+        </message>
+        <message>
+            <source>Start a fresh sign-in</source>
+            <translation>Začať nové prihlásenie</translation>
+        </message>
+        <message>
+            <source>Offline files</source>
+            <translation>Súbory mimo siete</translation>
+        </message>
+        <message>
+            <source>MEGA accounts</source>
+            <translation>Účty MEGA</translation>
+        </message>
+        <message>
             <source>The cloud drive could not load.</source>
             <translation>- Oblakový pohon sa nemohol načítať.</translation>
         </message>
@@ -3943,16 +4087,16 @@
             <source>Sign out</source>
             <translation>Vyhláste sa .</translation>
         </message>
-        <message>
-            <source>Cloud drive</source>
-            <translation>Oblakový pohon</translation>
-        </message>
     </context>
     <context>
         <name>MediaViewport</name>
         <message>
             <source>%1 / %2</source>
             <translation>%1 / %2</translation>
+        </message>
+        <message>
+            <source>Loading media…</source>
+            <translation>Načítavajú sa médiá…</translation>
         </message>
         <message>
             <source>Back 15 seconds</source>
@@ -3969,10 +4113,6 @@
         <message>
             <source>Forward 15 seconds</source>
             <translation>15 sekúnd dopredu</translation>
-        </message>
-        <message>
-            <source>Loading media…</source>
-            <translation>Načítavajú sa médiá…</translation>
         </message>
     </context>
     <context>
@@ -4002,16 +4142,16 @@
             <translation>V tomto predbežnom zobrazení sa používa prehliadač SailFish dokumentov.</translation>
         </message>
         <message>
+            <source>This video could not be played here. Try opening it in Sailfish.</source>
+            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
+        </message>
+        <message>
             <source>This file could not be opened in DriveFish M.</source>
             <translation>V "DriveFish M" sa tento súbor nemohol otvoriť.</translation>
         </message>
         <message>
             <source>Open in Sailfish</source>
             <translation>Otvorené v plachových rybách</translation>
-        </message>
-        <message>
-            <source>This video could not be played here. Try opening it in Sailfish.</source>
-            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
     </context>
     <context>
@@ -4059,6 +4199,14 @@
     <context>
         <name>OfflineFilePage</name>
         <message>
+            <source>Details</source>
+            <translation>Podrobnosti</translation>
+        </message>
+        <message>
+            <source>Actions</source>
+            <translation>Akcie</translation>
+        </message>
+        <message>
             <source>Preview in DriveFish M</source>
             <translation>Prehľad v "DriveFish M"</translation>
         </message>
@@ -4077,14 +4225,6 @@
         <message>
             <source>Upload edit as a new cloud version</source>
             <translation>Uploada edit ako nová verzia cloudu</translation>
-        </message>
-        <message>
-            <source>Details</source>
-            <translation>Podrobnosti</translation>
-        </message>
-        <message>
-            <source>Actions</source>
-            <translation>Akcie</translation>
         </message>
         <message>
             <source>Sync now</source>
@@ -4118,36 +4258,12 @@
             <translation>Ušetriť</translation>
         </message>
         <message>
-            <source>Maximum saved data</source>
-            <translation>maximálne uložené údaje</translation>
-        </message>
-        <message>
-            <source>Saved offline</source>
-            <translation>Uložené offline</translation>
-        </message>
-        <message>
-            <source>Available on %1</source>
-            <translation>Dostupné na %1</translation>
-        </message>
-        <message>
             <source>Move</source>
             <translation>Presunúť</translation>
         </message>
         <message>
             <source>Storage</source>
             <translation>Skladovanie</translation>
-        </message>
-        <message>
-            <source>%1 kept free</source>
-            <translation>%1 zostane voľných</translation>
-        </message>
-        <message>
-            <source>Move encrypted files locally.</source>
-            <translation>Presunúť šifrované súbory lokálne.</translation>
-        </message>
-        <message>
-            <source>Not enough free space.</source>
-            <translation>Nedostatok voľného miesta.</translation>
         </message>
         <message>
             <source>Choose a storage folder</source>
@@ -4157,125 +4273,29 @@
             <source>Internal storage</source>
             <translation>Internal storage</translation>
         </message>
+        <message>
+            <source>Maximum saved data</source>
+            <translation>maximálne uložené údaje</translation>
+        </message>
+        <message>
+            <source>%1 kept free</source>
+            <translation>%1 zostane voľných</translation>
+        </message>
+        <message>
+            <source>Not enough free space.</source>
+            <translation>Nedostatok voľného miesta.</translation>
+        </message>
+        <message>
+            <source>Saved offline</source>
+            <translation>Uložené offline</translation>
+        </message>
+        <message>
+            <source>Available on %1</source>
+            <translation>Dostupné na %1</translation>
+        </message>
     </context>
     <context>
         <name>OfflinePage</name>
-        <message>
-            <source>Copy diagnostic report</source>
-            <translation>Odpis diagnostickej správy</translation>
-        </message>
-        <message>
-            <source>Unlock offline storage</source>
-            <translation>Odblokovanie neplánovaného ukladania</translation>
-        </message>
-        <message>
-            <source>Remember sign-in</source>
-            <translation>Pamätajte si prihlásenie</translation>
-        </message>
-        <message>
-            <source>In Drive, use an item's actions to save it for offline access. Tap Sync now here to refresh a copy.</source>
-            <translation>V disku použite akcie položky na ich uchovanie pre prístup mimo prevádzky.</translation>
-        </message>
-        <message>
-            <source>Search offline files</source>
-            <translation>Vyhľadávanie súborov mimo internetu</translation>
-        </message>
-        <message>
-            <source>Local edit</source>
-            <translation>Vymena miestneho</translation>
-        </message>
-        <message>
-            <source>%1 files · %2</source>
-            <translation>%1 súborov · %2</translation>
-        </message>
-        <message>
-            <source>Sync now</source>
-            <translation>S synchronizáciou</translation>
-        </message>
-        <message>
-            <source>Export folder to Downloads</source>
-            <translation>Exportujte priečink na stiahnutie</translation>
-        </message>
-        <message>
-            <source>Exporting offline folder</source>
-            <translation>Exportovanie priečinkového priečinku</translation>
-        </message>
-        <message>
-            <source>Remove offline copy</source>
-            <translation>Odstrániť kopie z internetu</translation>
-        </message>
-        <message>
-            <source>Removing offline copy</source>
-            <translation>Odstránenie kopie mimo pripojenia</translation>
-        </message>
-        <message>
-            <source>No matching offline files.</source>
-            <translation>Žiadne zhodné súbory mimo internetu.</translation>
-        </message>
-        <message>
-            <source>Nothing here yet.</source>
-            <translation>- Zatiaľ tu nič nie je.</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>Prenášacie</translation>
-        </message>
-        <message>
-            <source>Queue · %1</source>
-            <translation>Režie · %1</translation>
-        </message>
-        <message>
-            <source>Sync and backup</source>
-            <translation>S synchronizáciou a zálohou</translation>
-        </message>
-        <message>
-            <source>The download will continue when the connection returns.</source>
-            <translation>Sťahovanie bude pokračovať, keď sa pripojenie vráti.</translation>
-        </message>
-        <message>
-            <source>The queue will retry when the connection returns.</source>
-            <translation>Rezervacia sa bude znova pokúšať, keď sa pripojenie vráti.</translation>
-        </message>
-        <message>
-            <source>Clear search</source>
-            <translation>Vymazať vyhľadávanie</translation>
-        </message>
-        <message>
-            <source>Offline</source>
-            <translation>Zlyn</translation>
-        </message>
-        <message>
-            <source>Queue and history</source>
-            <translation>Front a história</translation>
-        </message>
-        <message>
-            <source>%1 conflicts to review</source>
-            <translation>%1 konflikty, ktoré sa majú preskúmať</translation>
-        </message>
-        <message>
-            <source>Two-way sync</source>
-            <translation>Dvousměrné synchronizácia</translation>
-        </message>
-        <message>
-            <source>Camera backup</source>
-            <translation>Záložná kamera</translation>
-        </message>
-        <message>
-            <source>Saved on this phone</source>
-            <translation>Uložené v tomto telefóne</translation>
-        </message>
-        <message>
-            <source>Storage</source>
-            <translation>Skladovanie</translation>
-        </message>
-        <message>
-            <source>Offline storage</source>
-            <translation>Úloženie mimo siete</translation>
-        </message>
-        <message>
-            <source>Available offline</source>
-            <translation>K dispozícii mimo internetu</translation>
-        </message>
         <message>
             <source>All files</source>
             <translation>All files</translation>
@@ -4301,8 +4321,80 @@
             <translation>Archivy</translation>
         </message>
         <message>
+            <source>Local edit</source>
+            <translation>Vymena miestneho</translation>
+        </message>
+        <message>
+            <source>%1 files · %2</source>
+            <translation>%1 súborov · %2</translation>
+        </message>
+        <message>
+            <source>Search offline files</source>
+            <translation>Vyhľadávanie súborov mimo internetu</translation>
+        </message>
+        <message>
+            <source>Clear search</source>
+            <translation>Vymazať vyhľadávanie</translation>
+        </message>
+        <message>
+            <source>Sync now</source>
+            <translation>S synchronizáciou</translation>
+        </message>
+        <message>
+            <source>Export folder to Downloads</source>
+            <translation>Exportujte priečink na stiahnutie</translation>
+        </message>
+        <message>
+            <source>Exporting offline folder</source>
+            <translation>Exportovanie priečinkového priečinku</translation>
+        </message>
+        <message>
+            <source>Remove offline copy</source>
+            <translation>Odstrániť kopie z internetu</translation>
+        </message>
+        <message>
+            <source>Removing offline copy</source>
+            <translation>Odstránenie kopie mimo pripojenia</translation>
+        </message>
+        <message>
+            <source>Copy diagnostic report</source>
+            <translation>Odpis diagnostickej správy</translation>
+        </message>
+        <message>
+            <source>Offline</source>
+            <translation>Zlyn</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>Prenášacie</translation>
+        </message>
+        <message>
+            <source>Sync and backup</source>
+            <translation>S synchronizáciou a zálohou</translation>
+        </message>
+        <message>
+            <source>Offline storage</source>
+            <translation>Úloženie mimo siete</translation>
+        </message>
+        <message>
+            <source>Unlock offline storage</source>
+            <translation>Odblokovanie neplánovaného ukladania</translation>
+        </message>
+        <message>
+            <source>Remember sign-in</source>
+            <translation>Pamätajte si prihlásenie</translation>
+        </message>
+        <message>
             <source>File type</source>
             <translation>Vrh súboru</translation>
+        </message>
+        <message>
+            <source>No matching offline files.</source>
+            <translation>Žiadne zhodné súbory mimo internetu.</translation>
+        </message>
+        <message>
+            <source>Nothing here yet.</source>
+            <translation>- Zatiaľ tu nič nie je.</translation>
         </message>
     </context>
     <context>
@@ -4421,12 +4513,12 @@
             <translation>Odblokovanie</translation>
         </message>
         <message>
-            <source>%1 of %2</source>
-            <translation>%1 z %2</translation>
-        </message>
-        <message>
             <source>Previous</source>
             <translation>Predajné</translation>
+        </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation>%1 z %2</translation>
         </message>
         <message>
             <source>Next</source>
@@ -4514,6 +4606,48 @@
         <message>
             <source>Storage</source>
             <translation>Skladovanie</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewZoom</name>
+        <message>
+            <source>Zoom out</source>
+            <translation>Zoom out</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Reset zoom</source>
+            <translation>Reset zoom</translation>
+        </message>
+        <message>
+            <source>Zoom in</source>
+            <translation>Zoom v</translation>
+        </message>
+    </context>
+    <context>
+        <name>ProfileCleanupDialog</name>
+        <message>
+            <source>Clean up saved profile</source>
+            <translation>Vyčistiť uložený profil</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>- Prečítajte si</translation>
+        </message>
+        <message>
+            <source>Delete encrypted offline copies</source>
+            <translation>Odstrániť šifrované offline kópie</translation>
+        </message>
+        <message>
+            <source>Remove %1 from this phone?</source>
+            <translation>Odstrániť %1 z tohto telefónu?</translation>
+        </message>
+        <message>
+            <source>Removing the offline key makes any remaining copies unreadable.</source>
+            <translation>Po odstránení offline kľúča sa zvyšné kópie nebudú dať čítať.</translation>
         </message>
     </context>
     <context>
@@ -4661,12 +4795,20 @@
             <translation>Odstránenie postupu stiahnutia</translation>
         </message>
         <message>
+            <source>Check cloud destination</source>
+            <translation>Skontrolovať cieľ v cloude</translation>
+        </message>
+        <message>
             <source>Retry now</source>
             <translation>Skúste to znova.</translation>
         </message>
         <message>
             <source>Run this transfer next</source>
             <translation>Prebehni ten prenos ďalej.</translation>
+        </message>
+        <message>
+            <source>Allow upload retry</source>
+            <translation>Povoliť opakovanie nahrávania</translation>
         </message>
         <message>
             <source>Move to front</source>
@@ -4679,14 +4821,6 @@
         <message>
             <source>Remove from queue</source>
             <translation>Odstrániť zo čele</translation>
-        </message>
-        <message>
-            <source>Allow upload retry</source>
-            <translation>Povoliť opakovanie nahrávania</translation>
-        </message>
-        <message>
-            <source>Check cloud destination</source>
-            <translation>Skontrolovať cieľ v cloude</translation>
         </message>
     </context>
     <context>
@@ -4712,6 +4846,10 @@
             <translation>Vybraný účet má bezpečnú prevádzku skladovania do vyčerpania.</translation>
         </message>
         <message>
+            <source>Secure storage did not confirm the change. Restart the phone before recovery.</source>
+            <translation>- Zmena nebola potvrdená.</translation>
+        </message>
+        <message>
             <source>The saved account needs recovery.</source>
             <translation>Ušetrený účet potrebuje obnovu.</translation>
         </message>
@@ -4728,16 +4866,16 @@
             <translation>- Zbavený záznam nereagoval.</translation>
         </message>
         <message>
-            <source>Secure storage did not confirm the change. Restart the phone before recovery.</source>
-            <translation>- Zmena nebola potvrdená.</translation>
-        </message>
-        <message>
             <source>Secure storage request refused.</source>
             <translation>Žiadosť o bezpečnú skladovanie bola zamietnutá.</translation>
         </message>
         <message>
             <source>Secure storage outcome uncertain (service code %1). Restart the phone before recovery. Revoke uncertain remote sessions in the official client.</source>
             <translation>Neistota zabezpečenia uchovávania (kód služby %1).</translation>
+        </message>
+        <message>
+            <source>This saved sign-in has no offline storage key.</source>
+            <translation>Ten uložený prihlásenie nemá žiadny offline ukladanie kľúč.</translation>
         </message>
         <message>
             <source>Retry the saved sign-in to authenticate.</source>
@@ -4796,10 +4934,6 @@
             <translation>Odblokovanie prerušené zablokovaním obrazovky.</translation>
         </message>
         <message>
-            <source>This saved sign-in has no offline storage key.</source>
-            <translation>Ten uložený prihlásenie nemá žiadny offline ukladanie kľúč.</translation>
-        </message>
-        <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
             <translation>Záchraná sécia MEGA je neplatná. Vyberte prihlásenie heslom.</translation>
         </message>
@@ -4819,9 +4953,25 @@
             <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
             <translation>Odblokovanie prerušené. Zkus znova s otvorením a odblokovaním obrazovky.</translation>
         </message>
+        <message>
+            <source>This saved profile belongs to a different app identity.</source>
+            <translation>Tento uložený profil patrí inej identite aplikácie.</translation>
+        </message>
+        <message>
+            <source>Sailfish Secrets denied profile removal.</source>
+            <translation>Služba Sailfish Secrets zamietla odstránenie profilu.</translation>
+        </message>
+        <message>
+            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
+            <translation>Prihlásenie bolo odstránené. Čistenie zopakujte a odstráňte offline kópie.</translation>
+        </message>
     </context>
     <context>
         <name>RememberedSignInPage</name>
+        <message>
+            <source>Unlock offline storage</source>
+            <translation>Odblokovanie neplánovaného ukladania</translation>
+        </message>
         <message>
             <source>Remember sign-in</source>
             <translation>Pamätajte si prihlásenie</translation>
@@ -4835,24 +4985,12 @@
             <translation>Prve sa prihláste do MEGA a potom sa vráťte sem.</translation>
         </message>
         <message>
-            <source>Wait for the current operation to finish.</source>
-            <translation>Počkajte, kým sa táto operácia skončí.</translation>
-        </message>
-        <message>
-            <source>Save a protected session and enable encrypted offline storage.</source>
-            <translation>Ukladajte chránenú sériu a umožnite šifrované neaktivné ukladanie.</translation>
-        </message>
-        <message>
             <source>Update saved sign-in</source>
             <translation>Aktualizácia uložená prihlásenie</translation>
         </message>
         <message>
             <source>Save this sign-in</source>
             <translation>Ušetrite toto prihlásenie</translation>
-        </message>
-        <message>
-            <source>Unlock offline storage</source>
-            <translation>Odblokovanie neplánovaného ukladania</translation>
         </message>
         <message>
             <source>Open Offline files</source>
@@ -4896,10 +5034,6 @@
         <message>
             <source>Keep download progress</source>
             <translation>Udržujte pokrok stiahnutia</translation>
-        </message>
-        <message>
-            <source>Keep a private partial file in the destination so this download can continue after an interruption.</source>
-            <translation>V cieľovom mieste uchovávajte súkromný čiastočný súbor, aby sa tento stiahnutie mohlo pokračovať po prerušení.</translation>
         </message>
         <message>
             <source>Choose destination</source>
@@ -5158,12 +5292,12 @@
             <translation>Uzavádzajte to mimo internetu</translation>
         </message>
         <message>
-            <source>Remove from favourites</source>
-            <translation>Odstránenie z obľúbených</translation>
-        </message>
-        <message>
             <source>Add to favourites</source>
             <translation>Pridať do obľúbených</translation>
+        </message>
+        <message>
+            <source>Remove from favourites</source>
+            <translation>Odstránenie z obľúbených</translation>
         </message>
         <message>
             <source>Move to Rubbish Bin</source>
@@ -5184,6 +5318,25 @@
         <message>
             <source>Items</source>
             <translation>Príspevky</translation>
+        </message>
+    </context>
+    <context>
+        <name>SelectionControls</name>
+        <message>
+            <source>Exit selection</source>
+            <translation>Výber výstupov</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <translation>- Všade</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Clear</translation>
+        </message>
+        <message>
+            <source>Actions</source>
+            <translation>Akcie</translation>
         </message>
     </context>
     <context>
@@ -5209,24 +5362,24 @@
             <translation>Potvrďte</translation>
         </message>
         <message>
-            <source>Save this MEGA session with the existing offline encryption key.</source>
-            <translation>Uložte túto sesciu MEGA pomocou existujúceho šifrovacieho kľúča.</translation>
-        </message>
-        <message>
-            <source>Sailfish protects your saved sign-in and offline encryption key. DriveFish M will try to resume automatically when your phone is unlocked.</source>
-            <translation>Sail fish chráni váš uložený kódový kľúč pre prihlásenie a neplnenie.</translation>
-        </message>
-        <message>
-            <source>End the current MEGA session.</source>
-            <translation>Končí sa súčasná sécia MEGA.</translation>
-        </message>
-        <message>
             <source>Remove the saved credential and offline key from this phone. The remote MEGA session stays active.</source>
             <translation>Znímajte uložené poverenie a vypínacie kľúč z tohto telefónu.</translation>
         </message>
     </context>
     <context>
         <name>SettingsPage</name>
+        <message>
+            <source>About</source>
+            <translation>O</translation>
+        </message>
+        <message>
+            <source>DriveFish M %1</source>
+            <translation>DriveFish M %1</translation>
+        </message>
+        <message>
+            <source>Copy diagnostic report</source>
+            <translation>Odpis diagnostickej správy</translation>
+        </message>
         <message>
             <source>Settings</source>
             <translation>Ustanovenia</translation>
@@ -5240,12 +5393,24 @@
             <translation>Výhľad</translation>
         </message>
         <message>
-            <source>Ambience, file layout and text size</source>
-            <translation>Obsah, rozloženie súboru a veľkosť textu</translation>
+            <source>Storage</source>
+            <translation>Skladovanie</translation>
+        </message>
+        <message>
+            <source>Account</source>
+            <translation>Účet</translation>
+        </message>
+        <message>
+            <source>MEGA account</source>
+            <translation>Účet MEGA</translation>
         </message>
         <message>
             <source>Language</source>
             <translation>Jazyk</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>Prenášacie</translation>
         </message>
         <message>
             <source>Privacy and security</source>
@@ -5282,46 +5447,6 @@
         <message>
             <source>Not saved</source>
             <translation>Nezachytené</translation>
-        </message>
-        <message>
-            <source>Device authentication protects remembered credentials. The worker is cleared on screen-off or touch lock; with automatic background sync off, ordinary app switching retains the worker for up to five minutes.</source>
-            <translation>V prípade, že je používateľ automaticky synchronizovaný, bežné prepínanie aplikácie uchováva pracovníka až päť minút.</translation>
-        </message>
-        <message>
-            <source>About</source>
-            <translation>O</translation>
-        </message>
-        <message>
-            <source>DriveFish M %1</source>
-            <translation>DriveFish M %1</translation>
-        </message>
-        <message>
-            <source>Copy diagnostic report</source>
-            <translation>Odpis diagnostickej správy</translation>
-        </message>
-        <message>
-            <source>MEGA account</source>
-            <translation>Účet MEGA</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>Prenášacie</translation>
-        </message>
-        <message>
-            <source>Account</source>
-            <translation>Účet</translation>
-        </message>
-        <message>
-            <source>Cloud storage</source>
-            <translation>Cloudové úložisko</translation>
-        </message>
-        <message>
-            <source>Storage</source>
-            <translation>Skladovanie</translation>
-        </message>
-        <message>
-            <source>Download and sync folders</source>
-            <translation>Download and sync folders</translation>
         </message>
     </context>
     <context>
@@ -5418,6 +5543,41 @@ Zatvorte aplikáciu a znova ju otvorte.</translation>
         </message>
     </context>
     <context>
+        <name>StorageSettingsPage</name>
+        <message>
+            <source>Storage</source>
+            <translation>Skladovanie</translation>
+        </message>
+        <message>
+            <source>Default download folder</source>
+            <translation>Default download folder</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Sťahovanie</translation>
+        </message>
+        <message>
+            <source>Default sync folder</source>
+            <translation>Default sync folder</translation>
+        </message>
+        <message>
+            <source>Documents/DriveFish M</source>
+            <translation>Documents/DriveFish M</translation>
+        </message>
+        <message>
+            <source>Reset default folders</source>
+            <translation>Reset default folders</translation>
+        </message>
+        <message>
+            <source>Offline storage</source>
+            <translation>Úloženie mimo siete</translation>
+        </message>
+        <message>
+            <source>Unlock offline storage</source>
+            <translation>Odblokovanie neplánovaného ukladania</translation>
+        </message>
+    </context>
+    <context>
         <name>SyncComparisonPage</name>
         <message>
             <source>Compare copies</source>
@@ -5467,6 +5627,10 @@ Zatvorte aplikáciu a znova ju otvorte.</translation>
             <translation>Synchronizácia len pre stiahnutie</translation>
         </message>
         <message>
+            <source>Choose device or memory card folder</source>
+            <translation>Choose device or memory card folder</translation>
+        </message>
+        <message>
             <source>Camera roll</source>
             <translation>Kamery</translation>
         </message>
@@ -5493,10 +5657,6 @@ Zatvorte aplikáciu a znova ju otvorte.</translation>
         <message>
             <source>Sync changes in both directions. The local folder is readable by other apps. Use Offline files for an encrypted local copy.</source>
             <translation>Zsynchronizujte zmeny v oboch smeroch. Mesta je čitateľná inými aplikáciami.</translation>
-        </message>
-        <message>
-            <source>Choose device or memory card folder</source>
-            <translation>Choose device or memory card folder</translation>
         </message>
     </context>
     <context>
@@ -5720,30 +5880,37 @@ Zatvorte aplikáciu a znova ju otvorte.</translation>
         </message>
     </context>
     <context>
-        <name>SyncsPage</name>
-        <message>
-            <source>Camera backup</source>
-            <translation>Záložná kamera</translation>
-        </message>
+        <name>SyncSettingsPage</name>
         <message>
             <source>Sync and backup</source>
             <translation>S synchronizáciou a zálohou</translation>
         </message>
         <message>
-            <source>Unlock remembered sign-in to manage sync.</source>
-            <translation>Odblokovať zapamätané prihlásenie na správu synchronizácie.</translation>
+            <source>Automatic sync</source>
+            <translation>Samotná synchronizácia</translation>
         </message>
         <message>
-            <source>Choose where to back up photos and videos from your camera roll.</source>
-            <translation>Vyberte si miesto, kde si zálohovať fotky a videá z fotoaparátu.</translation>
+            <source>Sync while minimised</source>
+            <translation>Synchronizácia pri minimalizácii</translation>
         </message>
         <message>
-            <source>Open a folder in Drive and choose Folder actions to set up sync.</source>
-            <translation>Otvorte priečink v disku a vyberte Akcie priečinku na nastavenie synchronizácie.</translation>
+            <source>Automatic sync on Wi-Fi only</source>
+            <translation>Samotná synchronizácia na Wi-Fi</translation>
         </message>
+        <message>
+            <source>Sync while locked or closed</source>
+            <translation>S synchronizáciou zablokované alebo zatvorené</translation>
+        </message>
+    </context>
+    <context>
+        <name>SyncsPage</name>
         <message>
             <source>Add camera backup</source>
             <translation>Pridať zálohovanie fotoaparátu</translation>
+        </message>
+        <message>
+            <source>Set up sync</source>
+            <translation>Zložte synchronizáciu</translation>
         </message>
         <message>
             <source>Automatic sync settings</source>
@@ -5754,16 +5921,28 @@ Zatvorte aplikáciu a znova ju otvorte.</translation>
             <translation>Zastavte synchronizáciu prúdu</translation>
         </message>
         <message>
+            <source>Camera backup</source>
+            <translation>Záložná kamera</translation>
+        </message>
+        <message>
+            <source>Sync and backup</source>
+            <translation>S synchronizáciou a zálohou</translation>
+        </message>
+        <message>
+            <source>Browse Drive from Files</source>
+            <translation>Prehliadať Disk v aplikácii Súbory</translation>
+        </message>
+        <message>
+            <source>Download-only sync</source>
+            <translation>Synchronizácia len pre stiahnutie</translation>
+        </message>
+        <message>
             <source>%1 conflicts to review</source>
             <translation>%1 konflikty, ktoré sa majú preskúmať</translation>
         </message>
         <message>
             <source>Paused</source>
             <translation>Zastavba</translation>
-        </message>
-        <message>
-            <source>Download-only sync</source>
-            <translation>Synchronizácia len pre stiahnutie</translation>
         </message>
         <message>
             <source>Upload-only backup</source>
@@ -5829,14 +6008,6 @@ Zatvorte aplikáciu a znova ju otvorte.</translation>
             <source>Resolve conflict</source>
             <translation>Riešenie konfliktov</translation>
         </message>
-        <message>
-            <source>Browse Drive from Files</source>
-            <translation>Prehliadať Disk v aplikácii Súbory</translation>
-        </message>
-        <message>
-            <source>Set up sync</source>
-            <translation>Zložte synchronizáciu</translation>
-        </message>
     </context>
     <context>
         <name>TransferDetailsPage</name>
@@ -5881,10 +6052,76 @@ Zatvorte aplikáciu a znova ju otvorte.</translation>
         </message>
     </context>
     <context>
+        <name>TransferSettingsPage</name>
+        <message>
+            <source>Transfers</source>
+            <translation>Prenášacie</translation>
+        </message>
+        <message>
+            <source>Download location</source>
+            <translation>Miesto stiahnutia</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Sťahovanie</translation>
+        </message>
+        <message>
+            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep DriveFish M open during transfers.</source>
+            <translation>Poskytovanie individuálnych nahrávok a uložených stiahnutí podporuje súbory až do 8 GiB.</translation>
+        </message>
+        <message>
+            <source>Transfer speed limits</source>
+            <translation>Omezená rýchlosť prenosu</translation>
+        </message>
+        <message>
+            <source>Manual transfers on Wi-Fi only</source>
+            <translation>Ručné prevody len na Wi-Fi</translation>
+        </message>
+        <message>
+            <source>Continue queue after a failed transfer</source>
+            <translation>Po neúspechom prenosu pokračujte v rade</translation>
+        </message>
+        <message>
+            <source>Parallel queue transfers</source>
+            <translation>Prevody v rovnakej rade</translation>
+        </message>
+        <message>
+            <source>Keep download progress</source>
+            <translation>Udržujte pokrok stiahnutia</translation>
+        </message>
+        <message>
+            <source>Keep upload progress</source>
+            <translation>Uchovať priebeh nahrávania</translation>
+        </message>
+    </context>
+    <context>
+        <name>TransferSummary</name>
+        <message>
+            <source>Downloading</source>
+            <translation>Sťahovanie</translation>
+        </message>
+        <message>
+            <source>Uploading</source>
+            <translation>Uploadač</translation>
+        </message>
+    </context>
+    <context>
         <name>TransfersPage</name>
+        <message>
+            <source>Remove interrupted folder copy</source>
+            <translation>Odstrániť prerušené kopírovanie priečinka</translation>
+        </message>
         <message>
             <source>Stop waiting for a connection</source>
             <translation>Prestaň čakať na spojenie</translation>
+        </message>
+        <message>
+            <source>Pause after active files</source>
+            <translation>Zastavenie po aktívnych súboroch</translation>
+        </message>
+        <message>
+            <source>Run queue</source>
+            <translation>Vystúpi do čele</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
@@ -5893,10 +6130,6 @@ Zatvorte aplikáciu a znova ju otvorte.</translation>
         <message>
             <source>Clearing transfer history</source>
             <translation>Účtovná správa</translation>
-        </message>
-        <message>
-            <source>Pause after active files</source>
-            <translation>Zastavenie po aktívnych súboroch</translation>
         </message>
         <message>
             <source>Transfers</source>
@@ -5909,70 +6142,6 @@ Zatvorte aplikáciu a znova ju otvorte.</translation>
         <message>
             <source>History</source>
             <translation>História</translation>
-        </message>
-        <message>
-            <source>Resume file</source>
-            <translation>Súbor prečítajte si</translation>
-        </message>
-        <message>
-            <source>Pause file</source>
-            <translation>Súbor pauzy</translation>
-        </message>
-        <message>
-            <source>Cancel transfer</source>
-            <translation>Zrušiť prevod</translation>
-        </message>
-        <message>
-            <source>The download will continue when the connection returns.</source>
-            <translation>Sťahovanie bude pokračovať, keď sa pripojenie vráti.</translation>
-        </message>
-        <message>
-            <source>Queue · %1</source>
-            <translation>Režie · %1</translation>
-        </message>
-        <message>
-            <source>Run queue</source>
-            <translation>Vystúpi do čele</translation>
-        </message>
-        <message>
-            <source>No files in the queue.</source>
-            <translation>Žiadne záznamy v rade.</translation>
-        </message>
-        <message>
-            <source>Unlock offline storage to use the transfer queue.</source>
-            <translation>Odblokovať neplánované úložište na použitie prevodovej riadku.</translation>
-        </message>
-        <message>
-            <source>Current transfer</source>
-            <translation>Predaj v súčasnosti</translation>
-        </message>
-        <message>
-            <source>Queued</source>
-            <translation>V rade</translation>
-        </message>
-        <message>
-            <source>Recent transfers</source>
-            <translation>Nová správa</translation>
-        </message>
-        <message>
-            <source>Finished transfers appear here.</source>
-            <translation>Zárukované transfery sa objavujú tu.</translation>
-        </message>
-        <message>
-            <source>Allow upload retry</source>
-            <translation>Povoliť opakovanie nahrávania</translation>
-        </message>
-        <message>
-            <source>Check cloud destination</source>
-            <translation>Skontrolovať cieľ v cloude</translation>
-        </message>
-        <message>
-            <source>Remove interrupted folder copy</source>
-            <translation>Odstrániť prerušené kopírovanie priečinka</translation>
-        </message>
-        <message>
-            <source>Resume folder copy</source>
-            <translation>Pokračovať v kopírovaní priečinka</translation>
         </message>
         <message>
             <source>Transfer type</source>
@@ -5995,8 +6164,64 @@ Zatvorte aplikáciu a znova ju otvorte.</translation>
             <translation>Filter by filename</translation>
         </message>
         <message>
+            <source>Current transfer</source>
+            <translation>Predaj v súčasnosti</translation>
+        </message>
+        <message>
+            <source>Resume file</source>
+            <translation>Súbor prečítajte si</translation>
+        </message>
+        <message>
+            <source>Pause file</source>
+            <translation>Súbor pauzy</translation>
+        </message>
+        <message>
+            <source>Cancel transfer</source>
+            <translation>Zrušiť prevod</translation>
+        </message>
+        <message>
+            <source>The download will continue when the connection returns.</source>
+            <translation>Sťahovanie bude pokračovať, keď sa pripojenie vráti.</translation>
+        </message>
+        <message>
+            <source>Resume folder copy</source>
+            <translation>Pokračovať v kopírovaní priečinka</translation>
+        </message>
+        <message>
+            <source>Allow upload retry</source>
+            <translation>Povoliť opakovanie nahrávania</translation>
+        </message>
+        <message>
+            <source>Check cloud destination</source>
+            <translation>Skontrolovať cieľ v cloude</translation>
+        </message>
+        <message>
+            <source>Recent transfers</source>
+            <translation>Nová správa</translation>
+        </message>
+        <message>
+            <source>Queue · %1</source>
+            <translation>Režie · %1</translation>
+        </message>
+        <message>
+            <source>Queued</source>
+            <translation>V rade</translation>
+        </message>
+        <message>
             <source>No matching transfers.</source>
             <translation>No matching transfers.</translation>
+        </message>
+        <message>
+            <source>Finished transfers appear here.</source>
+            <translation>Zárukované transfery sa objavujú tu.</translation>
+        </message>
+        <message>
+            <source>No files in the queue.</source>
+            <translation>Žiadne záznamy v rade.</translation>
+        </message>
+        <message>
+            <source>Unlock offline storage to use the transfer queue.</source>
+            <translation>Odblokovať neplánované úložište na použitie prevodovej riadku.</translation>
         </message>
     </context>
     <context>
@@ -6038,22 +6263,6 @@ Zatvorte aplikáciu a znova ju otvorte.</translation>
             <translation>Vytiahnite jeden priečok</translation>
         </message>
         <message>
-            <source>Files and folders</source>
-            <translation>Súbory a priečinky</translation>
-        </message>
-        <message>
-            <source>No eligible files here.</source>
-            <translation>Žiadne oprávnené súbory tu.</translation>
-        </message>
-        <message>
-            <source>Clear %1 selected</source>
-            <translation>Vyberte čistú %1</translation>
-        </message>
-        <message>
-            <source>Selected</source>
-            <translation>Vyberané</translation>
-        </message>
-        <message>
             <source>Deselect this folder</source>
             <translation>Deselect this folder</translation>
         </message>
@@ -6062,12 +6271,28 @@ Zatvorte aplikáciu a znova ju otvorte.</translation>
             <translation>Select this folder</translation>
         </message>
         <message>
+            <source>Files and folders</source>
+            <translation>Súbory a priečinky</translation>
+        </message>
+        <message>
+            <source>No eligible files here.</source>
+            <translation>Žiadne oprávnené súbory tu.</translation>
+        </message>
+        <message>
             <source>Select a file up to 8 GiB.</source>
             <translation>Select a file up to 8 GiB.</translation>
         </message>
         <message>
             <source>Open a folder to browse it, or tap its selection icon.</source>
             <translation>Open a folder to browse it, or tap its selection icon.</translation>
+        </message>
+        <message>
+            <source>Clear %1 selected</source>
+            <translation>Vyberte čistú %1</translation>
+        </message>
+        <message>
+            <source>Selected</source>
+            <translation>Vyberané</translation>
         </message>
         <message>
             <source>Deselect folder</source>
@@ -6118,304 +6343,10 @@ Zatvorte aplikáciu a znova ju otvorte.</translation>
         </message>
     </context>
     <context>
-        <name>DriveFilesPage</name>
-        <message>
-            <source>Browse Drive from Files</source>
-            <translation>Prehliadať Disk v aplikácii Súbory</translation>
-        </message>
-        <message>
-            <source>Copy folder path</source>
-            <translation>Kopírovať cestu k priečinku</translation>
-        </message>
-        <message>
-            <source>Download-only sync</source>
-            <translation>Synchronizácia len pre stiahnutie</translation>
-        </message>
-        <message>
-            <source>Live MEGA Drive</source>
-            <translation>Priamy prístup k disku MEGA</translation>
-        </message>
-        <message>
-            <source>Local folder</source>
-            <translation>Lokálny priečinok</translation>
-        </message>
-        <message>
-            <source>Open local folder</source>
-            <translation>Otvorte lokálny priebeh</translation>
-        </message>
-        <message>
-            <source>Sync now</source>
-            <translation>S synchronizáciou</translation>
-        </message>
-        <message>
-            <source>Choose cloud folder</source>
-            <translation>Vybrať priečinok v cloude</translation>
-        </message>
-    </context>
-    <context>
-        <name>SyncSettingsPage</name>
-        <message>
-            <source>Sync and backup</source>
-            <translation>S synchronizáciou a zálohou</translation>
-        </message>
-        <message>
-            <source>Automatic sync</source>
-            <translation>Samotná synchronizácia</translation>
-        </message>
-        <message>
-            <source>Watch local sync folders and check for cloud changes on each pair’s schedule. Offline copies refresh every 15 minutes.</source>
-            <translation>Sledujte miestne synchronizované priečinky a skontrolujte zmeny v cloude na každých párových rozvrhoch.</translation>
-        </message>
-        <message>
-            <source>Sync while minimized</source>
-            <translation>Synchronizácia pri minimalizácii</translation>
-        </message>
-        <message>
-            <source>Runs while DriveFish M is open and the screen is unlocked. Pauses when the screen turns off.</source>
-            <translation>Beží, keď je DriveFish M otvorený a obrazovka je odomknutá.</translation>
-        </message>
-        <message>
-            <source>Automatic sync on Wi-Fi only</source>
-            <translation>Samotná synchronizácia na Wi-Fi</translation>
-        </message>
-        <message>
-            <source>Sync while locked or closed</source>
-            <translation>S synchronizáciou zablokované alebo zatvorené</translation>
-        </message>
-        <message>
-            <source>Allows the background service to use this account’s saved MEGA session and sync folders while the phone is awake. Sailfish must make the saved credential available without a prompt.</source>
-            <translation>Zobrazuje služby pozadí, aby používali tento účet ⁇ S uložené MEGA sezóny a synchronizovali priečinky, zatiaľ čo telefón je v budí. Sail fish musí urobiť uložené poverenie dostupné bez upozornenia.</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSettingsPage</name>
-        <message>
-            <source>Transfers</source>
-            <translation>Prenášacie</translation>
-        </message>
-        <message>
-            <source>Download location</source>
-            <translation>Miesto stiahnutia</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Sťahovanie</translation>
-        </message>
-        <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep DriveFish M open during transfers.</source>
-            <translation>Poskytovanie individuálnych nahrávok a uložených stiahnutí podporuje súbory až do 8 GiB.</translation>
-        </message>
-        <message>
-            <source>Transfer speed limits</source>
-            <translation>Omezená rýchlosť prenosu</translation>
-        </message>
-        <message>
-            <source>Manual transfers on Wi-Fi only</source>
-            <translation>Ručné prevody len na Wi-Fi</translation>
-        </message>
-        <message>
-            <source>Applies to uploads, downloads and the transfer queue.</source>
-            <translation>To platí pre nahrávky, stiahnutia a prevodovú riadku.</translation>
-        </message>
-        <message>
-            <source>Continue queue after a failed transfer</source>
-            <translation>Po neúspechom prenosu pokračujte v rade</translation>
-        </message>
-        <message>
-            <source>Keep failed files in the queue for review.</source>
-            <translation>Udržujte neúspešné súbory v rade na preskúmanie.</translation>
-        </message>
-        <message>
-            <source>Parallel queue transfers</source>
-            <translation>Prevody v rovnakej rade</translation>
-        </message>
-        <message>
-            <source>Start up to three consecutive uploads or downloads together.</source>
-            <translation>Začniť až tri následné nahraďovanie alebo stiahnutie spolu.</translation>
-        </message>
-        <message>
-            <source>Keep download progress</source>
-            <translation>Udržujte pokrok stiahnutia</translation>
-        </message>
-        <message>
-            <source>Keep a private partial file in the destination so this download can continue after an interruption.</source>
-            <translation>V cieľovom mieste uchovávajte súkromný čiastočný súbor, aby sa tento stiahnutie mohlo pokračovať po prerušení.</translation>
-        </message>
-        <message>
-            <source>Keep upload progress</source>
-            <translation>Uchovať priebeh nahrávania</translation>
-        </message>
-        <message>
-            <source>Resume uploads while MEGA still accepts the upload session.</source>
-            <translation>Pokračujte v nahrávaní, kým MEGA prijíma reláciu nahrávania.</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSummary</name>
-        <message>
-            <source>Downloading</source>
-            <translation>Sťahovanie</translation>
-        </message>
-        <message>
-            <source>Uploading</source>
-            <translation>Uploadač</translation>
-        </message>
-    </context>
-    <context>
-        <name>CloudBrowserPage</name>
-        <message>
-            <source>Cloud drive</source>
-            <translation>Oblakový pohon</translation>
-        </message>
-    </context>
-    <context>
-        <name>DriveShortcuts</name>
-        <message>
-            <source>Favourites</source>
-            <translation>Obľúbené</translation>
-        </message>
-        <message>
-            <source>Recent files</source>
-            <translation>Nováhy súbory</translation>
-        </message>
-        <message>
-            <source>Shared</source>
-            <translation>Spolupráca</translation>
-        </message>
-        <message>
-            <source>Rubbish Bin</source>
-            <translation>Kôš</translation>
-        </message>
-        <message>
-            <source>Photos</source>
-            <translation>Snímky</translation>
-        </message>
-        <message>
-            <source>Settings</source>
-            <translation>Ustanovenia</translation>
-        </message>
-    </context>
-    <context>
-        <name>SelectionControls</name>
-        <message>
-            <source>Exit selection</source>
-            <translation>Výber výstupov</translation>
-        </message>
-        <message>
-            <source>Actions</source>
-            <translation>Akcie</translation>
-        </message>
-        <message>
-            <source>All</source>
-            <translation>- Všade</translation>
-        </message>
-        <message>
-            <source>Clear</source>
-            <translation>Clear</translation>
-        </message>
-    </context>
-    <context>
         <name>WorkspaceHeading</name>
         <message>
             <source>Back</source>
             <translation>Späť</translation>
-        </message>
-    </context>
-    <context>
-        <name>DeviceLocations</name>
-        <message>
-            <source>Location</source>
-            <translation>Miesto</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Sťahovanie</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>Dokumenty</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>Snímky</translation>
-        </message>
-        <message>
-            <source>Videos</source>
-            <translation>Videá</translation>
-        </message>
-        <message>
-            <source>Music</source>
-            <translation>Hra</translation>
-        </message>
-        <message>
-            <source>Memory card</source>
-            <translation>Memory card</translation>
-        </message>
-        <message>
-            <source>Internal storage</source>
-            <translation>Internal storage</translation>
-        </message>
-        <message>
-            <source>Public</source>
-            <translation>Public</translation>
-        </message>
-    </context>
-    <context>
-        <name>PreviewZoom</name>
-        <message>
-            <source>Zoom out</source>
-            <translation>Zoom out</translation>
-        </message>
-        <message>
-            <source>%1%</source>
-            <translation>%1%</translation>
-        </message>
-        <message>
-            <source>Reset zoom</source>
-            <translation>Reset zoom</translation>
-        </message>
-        <message>
-            <source>Zoom in</source>
-            <translation>Zoom v</translation>
-        </message>
-    </context>
-    <context>
-        <name>StorageSettingsPage</name>
-        <message>
-            <source>Storage</source>
-            <translation>Skladovanie</translation>
-        </message>
-        <message>
-            <source>Default download folder</source>
-            <translation>Default download folder</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Sťahovanie</translation>
-        </message>
-        <message>
-            <source>Default sync folder</source>
-            <translation>Default sync folder</translation>
-        </message>
-        <message>
-            <source>Documents/DriveFish M</source>
-            <translation>Documents/DriveFish M</translation>
-        </message>
-        <message>
-            <source>DriveFish M creates a subfolder here for each new sync pair unless you choose a folder when setting it up.</source>
-            <translation>DriveFish M creates a subfolder here for each new sync pair unless you choose a folder when setting it up.</translation>
-        </message>
-        <message>
-            <source>Reset default folders</source>
-            <translation>Reset default folders</translation>
-        </message>
-        <message>
-            <source>Offline storage</source>
-            <translation>Úloženie mimo siete</translation>
-        </message>
-        <message>
-            <source>Unlock offline storage</source>
-            <translation>Odblokovanie neplánovaného ukladania</translation>
         </message>
     </context>
 </TS>

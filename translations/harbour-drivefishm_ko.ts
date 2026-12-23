@@ -7,6 +7,14 @@
             <source>Diagnostic report copied</source>
             <translation>진단 보고서를 복사했습니다</translation>
         </message>
+        <message>
+            <source>An unofficial Sailfish OS client for MEGA cloud storage.</source>
+            <translation>MEGA 클라우드 저장소용 비공식 Sailfish OS 클라이언트입니다.</translation>
+        </message>
+        <message>
+            <source>MEGA Terms of Service</source>
+            <translation>MEGA 서비스 약관</translation>
+        </message>
     </context>
     <context>
         <name>AccountAccessPage</name>
@@ -406,20 +414,28 @@
             <translation>외모</translation>
         </message>
         <message>
-            <source>Background</source>
-            <translation>배경</translation>
+            <source>Preview</source>
+            <translation>미리보기</translation>
         </message>
         <message>
-            <source>Plain</source>
-            <translation>⁇</translation>
+            <source>Documents</source>
+            <translation>문서</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>폴더</translation>
+        </message>
+        <message>
+            <source>Background</source>
+            <translation>배경</translation>
         </message>
         <message>
             <source>Sailfish Ambience</source>
             <translation>배구 어류 환경</translation>
         </message>
         <message>
-            <source>Files</source>
-            <translation>파일</translation>
+            <source>Plain</source>
+            <translation>⁇</translation>
         </message>
         <message>
             <source>List density</source>
@@ -436,22 +452,6 @@
         <message>
             <source>Comfortable</source>
             <translation>편안한</translation>
-        </message>
-        <message>
-            <source>Grid view in Drive</source>
-            <translation>드라이브에서 그리드 보기</translation>
-        </message>
-        <message>
-            <source>Preview</source>
-            <translation>미리보기</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>문서</translation>
-        </message>
-        <message>
-            <source>Folder</source>
-            <translation>폴더</translation>
         </message>
         <message>
             <source>Text size</source>
@@ -484,6 +484,14 @@
         <message>
             <source>Reset size and spacing</source>
             <translation>크기와 간격 초기화</translation>
+        </message>
+        <message>
+            <source>Files</source>
+            <translation>파일</translation>
+        </message>
+        <message>
+            <source>Grid view in Drive</source>
+            <translation>드라이브에서 그리드 보기</translation>
         </message>
     </context>
     <context>
@@ -589,7 +597,22 @@
         </message>
     </context>
     <context>
+        <name>CloudBrowserPage</name>
+        <message>
+            <source>Cloud drive</source>
+            <translation>클라우드 드라이브</translation>
+        </message>
+    </context>
+    <context>
         <name>CloudFileRow</name>
+        <message>
+            <source>Selected</source>
+            <translation>선택</translation>
+        </message>
+        <message>
+            <source>Select items</source>
+            <translation>항목을 선택</translation>
+        </message>
         <message>
             <source>Folder access</source>
             <translation>폴더 액세스</translation>
@@ -627,14 +650,6 @@
             <translation>%1 · 오프라인</translation>
         </message>
         <message>
-            <source>Selected</source>
-            <translation>선택</translation>
-        </message>
-        <message>
-            <source>Select items</source>
-            <translation>항목을 선택</translation>
-        </message>
-        <message>
             <source>Actions for %1</source>
             <translation>%1에 대한 지원</translation>
         </message>
@@ -642,8 +657,12 @@
     <context>
         <name>CloudGridTile</name>
         <message>
-            <source>Available offline</source>
-            <translation>오프라인에서 사용할 수 있습니다</translation>
+            <source>Selected</source>
+            <translation>선택</translation>
+        </message>
+        <message>
+            <source>Select items</source>
+            <translation>항목을 선택</translation>
         </message>
         <message>
             <source>Details</source>
@@ -662,20 +681,44 @@
             <translation>더 많은 활동</translation>
         </message>
         <message>
-            <source>Selected</source>
-            <translation>선택</translation>
-        </message>
-        <message>
-            <source>Select items</source>
-            <translation>항목을 선택</translation>
-        </message>
-        <message>
             <source>Actions for %1</source>
             <translation>%1에 대한 지원</translation>
+        </message>
+        <message>
+            <source>Available offline</source>
+            <translation>오프라인에서 사용할 수 있습니다</translation>
         </message>
     </context>
     <context>
         <name>CloudWorkspace</name>
+        <message>
+            <source>Select up to %1 items</source>
+            <translation>최대 %1개의 항목을 선택</translation>
+        </message>
+        <message>
+            <source>Select all</source>
+            <translation>모두 선택</translation>
+        </message>
+        <message>
+            <source>Favourites</source>
+            <translation>좋아하는 것</translation>
+        </message>
+        <message>
+            <source>Recent files</source>
+            <translation>최근 파일</translation>
+        </message>
+        <message>
+            <source>Shared</source>
+            <translation>공유</translation>
+        </message>
+        <message>
+            <source>Rubbish Bin</source>
+            <translation>휴지통</translation>
+        </message>
+        <message>
+            <source>Photos</source>
+            <translation>사진</translation>
+        </message>
         <message>
             <source>Search</source>
             <translation>검색</translation>
@@ -701,10 +744,6 @@
             <translation>%1 선택</translation>
         </message>
         <message>
-            <source>Select up to %1 items</source>
-            <translation>최대 %1개의 항목을 선택</translation>
-        </message>
-        <message>
             <source>Use this folder</source>
             <translation>이 폴더를 사용</translation>
         </message>
@@ -717,8 +756,12 @@
             <translation>업로드</translation>
         </message>
         <message>
-            <source>Select all</source>
-            <translation>모두 선택</translation>
+            <source>Offline</source>
+            <translation>오프라인</translation>
+        </message>
+        <message>
+            <source>Select items</source>
+            <translation>항목을 선택</translation>
         </message>
         <message>
             <source>Search cloud drive</source>
@@ -737,8 +780,8 @@
             <translation>폴더</translation>
         </message>
         <message>
-            <source>Photos</source>
-            <translation>사진</translation>
+            <source>Filters</source>
+            <translation>Filters</translation>
         </message>
         <message>
             <source>Videos</source>
@@ -755,6 +798,10 @@
         <message>
             <source>Links</source>
             <translation>링크</translation>
+        </message>
+        <message>
+            <source>File Requests</source>
+            <translation>파일 요청</translation>
         </message>
         <message>
             <source>Open a different destination folder.</source>
@@ -816,38 +863,6 @@
             <source>Load more</source>
             <translation>더 많이 로드</translation>
         </message>
-        <message>
-            <source>Favourites</source>
-            <translation>좋아하는 것</translation>
-        </message>
-        <message>
-            <source>Recent files</source>
-            <translation>최근 파일</translation>
-        </message>
-        <message>
-            <source>Shared</source>
-            <translation>공유</translation>
-        </message>
-        <message>
-            <source>Rubbish Bin</source>
-            <translation>휴지통</translation>
-        </message>
-        <message>
-            <source>Select items</source>
-            <translation>항목을 선택</translation>
-        </message>
-        <message>
-            <source>File Requests</source>
-            <translation>파일 요청</translation>
-        </message>
-        <message>
-            <source>Offline</source>
-            <translation>오프라인</translation>
-        </message>
-        <message>
-            <source>Filters</source>
-            <translation>Filters</translation>
-        </message>
     </context>
     <context>
         <name>ContactSecurityPage</name>
@@ -875,10 +890,6 @@
     <context>
         <name>CoverPage</name>
         <message>
-            <source>Cloud drive</source>
-            <translation>클라우드 드라이브</translation>
-        </message>
-        <message>
             <source>Sync and backup</source>
             <translation>동기화 및 백업</translation>
         </message>
@@ -889,6 +900,10 @@
         <message>
             <source>Uploading</source>
             <translation>업로드</translation>
+        </message>
+        <message>
+            <source>Cloud drive</source>
+            <translation>클라우드 드라이브</translation>
         </message>
     </context>
     <context>
@@ -984,6 +999,10 @@
     <context>
         <name>DeviceFolderPage</name>
         <message>
+            <source>Choose folder</source>
+            <translation>Choose folder</translation>
+        </message>
+        <message>
             <source>Use this folder</source>
             <translation>이 폴더를 사용</translation>
         </message>
@@ -991,48 +1010,110 @@
             <source>Up one folder</source>
             <translation>한 폴더를 올려</translation>
         </message>
+    </context>
+    <context>
+        <name>DeviceLocations</name>
         <message>
-            <source>Choose folder</source>
-            <translation>Choose folder</translation>
+            <source>Location</source>
+            <translation>위치</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>다운로드</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>문서</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>사진</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>비디오</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>음악</translation>
+        </message>
+        <message>
+            <source>Memory card</source>
+            <translation>Memory card</translation>
+        </message>
+        <message>
+            <source>Internal storage</source>
+            <translation>Internal storage</translation>
+        </message>
+        <message>
+            <source>Public</source>
+            <translation>Public</translation>
+        </message>
+    </context>
+    <context>
+        <name>DriveFilesPage</name>
+        <message>
+            <source>Browse Drive from Files</source>
+            <translation>파일 앱에서 드라이브 둘러보기</translation>
+        </message>
+        <message>
+            <source>Live MEGA Drive</source>
+            <translation>MEGA 드라이브 바로 접속</translation>
+        </message>
+        <message>
+            <source>Copy folder path</source>
+            <translation>폴더 경로 복사</translation>
+        </message>
+        <message>
+            <source>Local folder</source>
+            <translation>로컬 폴더</translation>
+        </message>
+        <message>
+            <source>Open local folder</source>
+            <translation>로컬 폴더를 열</translation>
+        </message>
+        <message>
+            <source>Sync now</source>
+            <translation>지금 동기화</translation>
+        </message>
+        <message>
+            <source>Download-only sync</source>
+            <translation>다운로드만 동기화</translation>
+        </message>
+        <message>
+            <source>Choose cloud folder</source>
+            <translation>클라우드 폴더 선택</translation>
         </message>
     </context>
     <context>
         <name>DrivePullDownMenu</name>
         <message>
-            <source>Search shared files</source>
-            <translation>공유된 파일을 검색</translation>
+            <source>Select items</source>
+            <translation>항목을 선택</translation>
         </message>
         <message>
             <source>New folder</source>
             <translation>새로운 폴더</translation>
         </message>
         <message>
-            <source>Clear selection</source>
-            <translation>명확한 선택</translation>
-        </message>
-        <message>
-            <source>Select items</source>
-            <translation>항목을 선택</translation>
-        </message>
-        <message>
-            <source>Empty Rubbish Bin</source>
-            <translation>빈 쓰레기통</translation>
+            <source>Sort and view</source>
+            <translation>분류 및 보기</translation>
         </message>
         <message>
             <source>Folder actions</source>
             <translation>폴더 동작</translation>
         </message>
         <message>
-            <source>Refresh</source>
-            <translation>리프레저</translation>
-        </message>
-        <message>
-            <source>Sort and view</source>
-            <translation>분류 및 보기</translation>
+            <source>Search shared files</source>
+            <translation>공유된 파일을 검색</translation>
         </message>
         <message>
             <source>Upload to shared folder</source>
             <translation>공유 폴더에 업로드</translation>
+        </message>
+        <message>
+            <source>Empty Rubbish Bin</source>
+            <translation>빈 쓰레기통</translation>
         </message>
         <message>
             <source>Albums</source>
@@ -1043,12 +1124,47 @@
             <translation>연락처 및 통지</translation>
         </message>
         <message>
+            <source>Refresh</source>
+            <translation>리프레저</translation>
+        </message>
+        <message>
+            <source>Clear selection</source>
+            <translation>명확한 선택</translation>
+        </message>
+        <message>
             <source>Actions</source>
             <translation>행동</translation>
         </message>
         <message>
             <source>Exit selection</source>
             <translation>출구 선택</translation>
+        </message>
+    </context>
+    <context>
+        <name>DriveShortcuts</name>
+        <message>
+            <source>Favourites</source>
+            <translation>좋아하는 것</translation>
+        </message>
+        <message>
+            <source>Recent files</source>
+            <translation>최근 파일</translation>
+        </message>
+        <message>
+            <source>Shared</source>
+            <translation>공유</translation>
+        </message>
+        <message>
+            <source>Rubbish Bin</source>
+            <translation>휴지통</translation>
+        </message>
+        <message>
+            <source>Photos</source>
+            <translation>사진</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>설정</translation>
         </message>
     </context>
     <context>
@@ -1088,10 +1204,6 @@
         <message>
             <source>Accept files only</source>
             <translation>파일만 받아</translation>
-        </message>
-        <message>
-            <source>Contributors can upload files individually.</source>
-            <translation>기여자들은 개별적으로 파일을 업로드할 수 있습니다.</translation>
         </message>
     </context>
     <context>
@@ -1436,6 +1548,18 @@
             <translation>폴더 동작</translation>
         </message>
         <message>
+            <source>New folder</source>
+            <translation>새로운 폴더</translation>
+        </message>
+        <message>
+            <source>Sort and view</source>
+            <translation>분류 및 보기</translation>
+        </message>
+        <message>
+            <source>Refresh folder</source>
+            <translation>리프레저 폴더</translation>
+        </message>
+        <message>
             <source>Make folder available offline</source>
             <translation>폴더를 오프라인에서 사용할 수 있도록</translation>
         </message>
@@ -1458,18 +1582,6 @@
         <message>
             <source>Import MEGA link</source>
             <translation>수입 MEGA 링크</translation>
-        </message>
-        <message>
-            <source>Refresh folder</source>
-            <translation>리프레저 폴더</translation>
-        </message>
-        <message>
-            <source>New folder</source>
-            <translation>새로운 폴더</translation>
-        </message>
-        <message>
-            <source>Sort and view</source>
-            <translation>분류 및 보기</translation>
         </message>
     </context>
     <context>
@@ -1853,8 +1965,20 @@
             <translation>근로자 임기가 넘었다.</translation>
         </message>
         <message>
+            <source>Moved.</source>
+            <translation>움직여</translation>
+        </message>
+        <message>
+            <source>Could not move the offline vault.</source>
+            <translation>오프라인 보관함을 이동할 수 없습니다.</translation>
+        </message>
+        <message>
             <source>Could not apply transfer speed settings.</source>
             <translation>전송 속도 설정을 적용할 수 없었습니다.</translation>
+        </message>
+        <message>
+            <source>Open DriveFish M</source>
+            <translation>메가피쉬를 열</translation>
         </message>
         <message>
             <source>Cannot disable core dumps (errno %1). No login attempted.</source>
@@ -1913,10 +2037,6 @@
             <translation>보호된 전송 줄을 저장할 수 없었습니다.</translation>
         </message>
         <message>
-            <source>Could not prepare this download. Check the file, destination and available space.</source>
-            <translation>이 다운로드 준비할 수 없었어요 파일, 목적지 및 사용 가능한 공간을 확인하세요</translation>
-        </message>
-        <message>
             <source>A file with that name already exists in the destination folder.</source>
             <translation>그 이름의 파일은 이미 목적지 폴더에 있습니다.</translation>
         </message>
@@ -1967,10 +2087,6 @@
         <message>
             <source>Preparing large upload…</source>
             <translation>큰 업로드 준비...</translation>
-        </message>
-        <message>
-            <source>Could not stage the selected file. Check its name, size, permissions and available RAM.</source>
-            <translation>선택된 파일의 주소를 확인할 수 없습니다. 이름, 크기와 권한 및 사용 가능한 램을 확인합니다.</translation>
         </message>
         <message>
             <source>Could not clear private upload staging.</source>
@@ -2041,16 +2157,16 @@
             <translation>다운로드된 파일을 확인하고 있습니다.</translation>
         </message>
         <message>
+            <source>Pausing…</source>
+            <translation>잠시 멈추고...</translation>
+        </message>
+        <message>
             <source>Paused</source>
             <translation>정지</translation>
         </message>
         <message>
             <source>Resuming…</source>
             <translation>다시 시작해...</translation>
-        </message>
-        <message>
-            <source>Pausing…</source>
-            <translation>잠시 멈추고...</translation>
         </message>
         <message>
             <source>Copying %1 / %2 MiB</source>
@@ -2185,12 +2301,12 @@
             <translation>거절</translation>
         </message>
         <message>
-            <source>Download refused: file changed, limit reached or insufficient storage.</source>
-            <translation>다운로드 거부: 파일 변경, 제한이 달성되거나 저장량이 부족합니다.</translation>
-        </message>
-        <message>
             <source>The file was saved. The private download progress folder could not be removed.</source>
             <translation>파일은 저장되었습니다. 개인 다운로드 진행 폴더는 삭제할 수 없었습니다.</translation>
+        </message>
+        <message>
+            <source>Could not clear private download staging.</source>
+            <translation>개인 다운로드 스테이징을 클리어할 수 없었습니다.</translation>
         </message>
         <message>
             <source>Saved in Downloads.</source>
@@ -2275,10 +2391,6 @@
             <translation>복사해서</translation>
         </message>
         <message>
-            <source>Moved.</source>
-            <translation>움직여</translation>
-        </message>
-        <message>
             <source>Favourites updated.</source>
             <translation>좋아하는 게 업데이트됐습니다.</translation>
         </message>
@@ -2289,10 +2401,6 @@
         <message>
             <source>Moved to Rubbish Bin.</source>
             <translation>쓰레기통으로 옮겨</translation>
-        </message>
-        <message>
-            <source>Cloud change refused: name collision, changed item or unavailable destination.</source>
-            <translation>클라우드 변경 거부: 이름 충돌, 변경된 항목 또는 사용할 수 없는 목적지</translation>
         </message>
         <message>
             <source>Signed out of MEGA.</source>
@@ -2459,6 +2567,14 @@
             <translation>저장된 로그인 해제 전에 메모리를 보호할 수 없습니다.</translation>
         </message>
         <message>
+            <source>Moving encrypted offline storage…</source>
+            <translation>암호화된 오프라인 저장소 이동 중…</translation>
+        </message>
+        <message>
+            <source>Reconnect the memory card or restore the offline storage folder.</source>
+            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
+        </message>
+        <message>
             <source>Encrypted copies are stored on this device.</source>
             <translation>암호화된 복사본은 이 장치에 저장됩니다.</translation>
         </message>
@@ -2619,10 +2735,6 @@
             <translation>로컬 파일은 없어지거나 설치된 시청자가 열 수 없습니다.</translation>
         </message>
         <message>
-            <source>Check the account details, MEGA email link or recovery key and try again.</source>
-            <translation>계정 세부사항, MEGA 이메일 링크 또는 복구 키를 확인하고 다시 시도하십시오.</translation>
-        </message>
-        <message>
             <source>Contacting MEGA…</source>
             <translation>메가와 연락...</translation>
         </message>
@@ -2651,12 +2763,16 @@
             <translation>%1 사용 · %2 사용</translation>
         </message>
         <message>
-            <source>Offline storage limit updated.</source>
-            <translation>오프라인 저장 제한 업데이트</translation>
+            <source>Phone</source>
+            <translation>휴대전화</translation>
         </message>
         <message>
             <source>Could not change the limit. Make sure it is above the space currently used.</source>
             <translation>제한을 변경할 수 없었어요. 현재 사용된 공간보다 높았는지 확인하세요.</translation>
+        </message>
+        <message>
+            <source>Offline storage limit updated.</source>
+            <translation>오프라인 저장 제한 업데이트</translation>
         </message>
         <message>
             <source>Offline copy removed.</source>
@@ -2823,10 +2939,6 @@
             <translation>파일은 변경되거나 다운로드할 수 없었습니다.</translation>
         </message>
         <message>
-            <source>Could not clear private download staging.</source>
-            <translation>개인 다운로드 스테이징을 클리어할 수 없었습니다.</translation>
-        </message>
-        <message>
             <source>Could not encrypt the offline file.</source>
             <translation>오프라인 파일 암호화가 안 됐어요</translation>
         </message>
@@ -2861,6 +2973,22 @@
         <message>
             <source>Finish or discard the pending upload before adding more files.</source>
             <translation>추가 파일을 추가하기 전에 대기중의 업로드를 완료하거나 폐기하십시오.</translation>
+        </message>
+        <message>
+            <source>Choose readable files or folders with distinct names.</source>
+            <translation>Choose readable files or folders with distinct names.</translation>
+        </message>
+        <message>
+            <source>Resume or remove the interrupted folder copy in Transfers.</source>
+            <translation>전송에서 중단된 폴더 복사를 이어서 진행하거나 제거하세요.</translation>
+        </message>
+        <message>
+            <source>Upload selection complete.</source>
+            <translation>Upload selection complete.</translation>
+        </message>
+        <message>
+            <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
+            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
         </message>
         <message>
             <source>Sailfish Share opened DriveFish M without delivering a file. Try sharing from Documents or Downloads.</source>
@@ -2955,12 +3083,16 @@
             <translation>개인 비교 미리보기도 정리할 수 없었습니다.</translation>
         </message>
         <message>
-            <source>Use Export and open to view this file in another app.</source>
-            <translation>다른 앱에서 이 파일을 보기 위해 Export을 사용하여 열 수 있습니다.</translation>
+            <source>Not enough private preview space.</source>
+            <translation>미리보기를 위한 비공개 공간이 부족합니다.</translation>
         </message>
         <message>
             <source>Could not authenticate the offline copy.</source>
             <translation>오프라인 복사본을 인증할 수 없었습니다.</translation>
+        </message>
+        <message>
+            <source>Use Export and open to view this file in another app.</source>
+            <translation>다른 앱에서 이 파일을 보기 위해 Export을 사용하여 열 수 있습니다.</translation>
         </message>
         <message>
             <source>Could not clear private preview staging.</source>
@@ -2989,6 +3121,10 @@
         <message>
             <source>Preview unavailable. Use Open in Sailfish from the file's actions.</source>
             <translation>미리보기 가동이 불가능합니다. 파일의 동작에서 Sailfish에 열기를 사용하세요.</translation>
+        </message>
+        <message>
+            <source>Cloud Drive</source>
+            <translation>클라우드 드라이브</translation>
         </message>
         <message>
             <source>That folder already has a sync pair.</source>
@@ -3043,6 +3179,14 @@
             <translation>이 폴더를 복사하기 위해 Wi-Fi에 연결하십시오.</translation>
         </message>
         <message>
+            <source>Queued upload could not be confirmed. Inspect its cloud destination before retrying.</source>
+            <translation>대기열 업로드 확인되지 않았습니다. 다시 시도하기 전에 클라우드 목적지를 검사하십시오.</translation>
+        </message>
+        <message>
+            <source>The local sync folder or checkpoint is unavailable.</source>
+            <translation>로컬 동기화 폴더 또는 체크포인트가 사용되지 않습니다.</translation>
+        </message>
+        <message>
             <source>Creating the destination folder…</source>
             <translation>목적지 폴더를 만드는 것...</translation>
         </message>
@@ -3081,10 +3225,6 @@
         <message>
             <source>Connect the charger to start this camera backup.</source>
             <translation>카메라 백업을 시작하기 위해 충전기를 연결해 주세요</translation>
-        </message>
-        <message>
-            <source>The local sync folder or checkpoint is unavailable.</source>
-            <translation>로컬 동기화 폴더 또는 체크포인트가 사용되지 않습니다.</translation>
         </message>
         <message>
             <source>Checking the camera roll…</source>
@@ -3157,6 +3297,10 @@
         <message>
             <source>Could not clear private sync upload staging.</source>
             <translation>개인 동기화 업로드 스테이지링을 클리어할 수 없었습니다.</translation>
+        </message>
+        <message>
+            <source>Unexpected queued upload reply.</source>
+            <translation>예상치 못한 대기열 업로드 응답.</translation>
         </message>
         <message>
             <source>Unexpected sync reply.</source>
@@ -3315,10 +3459,6 @@
             <translation>계정 활동은 불가능합니다.</translation>
         </message>
         <message>
-            <source>The public link or folder could not be opened. Check the key, password and link expiry.</source>
-            <translation>공개 링크나 폴더는 열 수 없습니다. 키, 비밀번호 및 링크 만료 여부를 확인하세요.</translation>
-        </message>
-        <message>
             <source>Albums are unavailable.</source>
             <translation>음반은 사용할 수 없습니다.</translation>
         </message>
@@ -3333,10 +3473,6 @@
         <message>
             <source>File details are unavailable.</source>
             <translation>파일 세부 사항은 없습니다.</translation>
-        </message>
-        <message>
-            <source>MEGA refused the operation. Check the item, permissions and destination.</source>
-            <translation>메가 작전을 거부했지 항목, 허가 및 목적지를 확인해</translation>
         </message>
         <message>
             <source>Invalid MEGA plans reply.</source>
@@ -3445,6 +3581,10 @@
             <translation>최대 3,000 UTF-8 바이트의 설명을 사용하십시오.</translation>
         </message>
         <message>
+            <source>The default download folder is unavailable.</source>
+            <translation>The default download folder is unavailable.</translation>
+        </message>
+        <message>
             <source>The protected queue holds up to %1 items. Reduce the selection or run the queue.</source>
             <translation>보호된 줄을 %1개까지 포함하고 있습니다. 선택을 줄이거나 줄을 실행하십시오.</translation>
         </message>
@@ -3515,6 +3655,10 @@
             <translation>줄을 서 있는 소스는 사용할 수 없습니다. 이 항목을 제거하고 파일을 다시 추가하십시오.</translation>
         </message>
         <message>
+            <source>The queued file changed or could not be prepared. Remove it and add the current copy.</source>
+            <translation>큐 파일은 변경되거나 준비되지 않았습니다. 삭제하고 현재 복사본을 추가하십시오.</translation>
+        </message>
+        <message>
             <source>Could not prepare resumable upload. Check the original file and space in Downloads.</source>
             <translation>재개 가능한 업로드를 준비할 수 없었습니다. 다운로드에서 원본 파일과 공간을 확인하세요.</translation>
         </message>
@@ -3527,12 +3671,16 @@
             <translation>큐 업로드가 불가능합니다. 소스 파일과 사용 가능한 메모리를 확인하세요.</translation>
         </message>
         <message>
-            <source>The queued file changed or could not be prepared. Remove it and add the current copy.</source>
-            <translation>큐 파일은 변경되거나 준비되지 않았습니다. 삭제하고 현재 복사본을 추가하십시오.</translation>
-        </message>
-        <message>
             <source>The queued download is unavailable.</source>
             <translation>줄을 서서 다운로드 할 수 없습니다.</translation>
+        </message>
+        <message>
+            <source>The queued download folder is unavailable.</source>
+            <translation>The queued download folder is unavailable.</translation>
+        </message>
+        <message>
+            <source>Could not prepare the queued download in its destination folder.</source>
+            <translation>Could not prepare the queued download in its destination folder.</translation>
         </message>
         <message>
             <source>Could not prepare the queued download.</source>
@@ -3575,6 +3723,10 @@
             <translation>비효율적인 큐 전송 결과</translation>
         </message>
         <message>
+            <source>Saved in the destination folder</source>
+            <translation>Saved in the destination folder</translation>
+        </message>
+        <message>
             <source>The transfer stopped or could not be saved.</source>
             <translation>이송이 중단되었거나 구제되지 않았습니다.</translation>
         </message>
@@ -3587,20 +3739,16 @@
             <translation>일부 송출은 저장할 수 없었고, 대기열에 남아있죠.</translation>
         </message>
         <message>
-            <source>Unexpected queued upload reply.</source>
-            <translation>예상치 못한 대기열 업로드 응답.</translation>
-        </message>
-        <message>
-            <source>Queued upload could not be confirmed. Inspect its cloud destination before retrying.</source>
-            <translation>대기열 업로드 확인되지 않았습니다. 다시 시도하기 전에 클라우드 목적지를 검사하십시오.</translation>
+            <source>Protected transfer queue unavailable.</source>
+            <translation>보호된 전송 줄을 사용할 수 없습니다.</translation>
         </message>
         <message>
             <source>Upload refused. Check the cloud destination for a name collision.</source>
             <translation>업로드 거부, 이름 충돌을 확인해</translation>
         </message>
         <message>
-            <source>Protected transfer queue unavailable.</source>
-            <translation>보호된 전송 줄을 사용할 수 없습니다.</translation>
+            <source>Could not save the file in the destination folder.</source>
+            <translation>Could not save the file in the destination folder.</translation>
         </message>
         <message>
             <source>Could not clear private transfer staging.</source>
@@ -3715,10 +3863,6 @@
             <translation>파일 요청 결과 확인되지 않았습니다. 다시 시도하기 전에 MEGA에서 파일 요청을 확인하십시오.</translation>
         </message>
         <message>
-            <source>MEGA declined the request. Check whether the folder already has a request, share or public link.</source>
-            <translation>메가 는 요청 을 거부 하였다. 폴더 에 이미 요청, 공유 또는 공개 링크 가 있는지 확인 하십시오.</translation>
-        </message>
-        <message>
             <source>This File Request is unavailable. Check its current status on MEGA.</source>
             <translation>이 파일 요청은 사용할 수 없습니다. MEGA에서 현재 상태를 확인하세요.</translation>
         </message>
@@ -3775,72 +3919,72 @@
             <translation>메가피쉬는 잠겨있어요</translation>
         </message>
         <message>
-            <source>Cloud Drive</source>
-            <translation>클라우드 드라이브</translation>
+            <source>Profile cleanup interrupted.</source>
+            <translation>프로필 정리가 중단되었습니다.</translation>
         </message>
         <message>
-            <source>Resume or remove the interrupted folder copy in Transfers.</source>
-            <translation>전송에서 중단된 폴더 복사를 이어서 진행하거나 제거하세요.</translation>
+            <source>Could not prepare this download. Check the file, destination, and available space.</source>
+            <translation>이 다운로드 준비할 수 없었어요 파일, 목적지 및 사용 가능한 공간을 확인하세요</translation>
         </message>
         <message>
-            <source>Not enough private preview space.</source>
-            <translation>미리보기를 위한 비공개 공간이 부족합니다.</translation>
+            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
+            <translation>선택된 파일의 주소를 확인할 수 없습니다. 이름, 크기와 권한 및 사용 가능한 램을 확인합니다.</translation>
         </message>
         <message>
-            <source>Moving encrypted offline storage…</source>
-            <translation>암호화된 오프라인 저장소 이동 중…</translation>
+            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
+            <translation>다운로드 거부: 파일 변경, 제한이 달성되거나 저장량이 부족합니다.</translation>
         </message>
         <message>
-            <source>Phone</source>
-            <translation>휴대전화</translation>
+            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
+            <translation>클라우드 변경 거부: 이름 충돌, 변경된 항목 또는 사용할 수 없는 목적지</translation>
         </message>
         <message>
-            <source>Could not move the offline vault.</source>
-            <translation>오프라인 보관함을 이동할 수 없습니다.</translation>
+            <source>Device security code was not verified.</source>
+            <translation>기기 보안 코드를 확인하지 못했습니다.</translation>
         </message>
         <message>
-            <source>Open DriveFish M</source>
-            <translation>메가피쉬를 열</translation>
+            <source>Remove saved sign-in</source>
+            <translation>저장된 로그인 삭제</translation>
         </message>
         <message>
-            <source>Choose readable files or folders with distinct names.</source>
-            <translation>Choose readable files or folders with distinct names.</translation>
+            <source>Could not save this sign-in.</source>
+            <translation>이 로그인 정보를 저장할 수 없습니다.</translation>
         </message>
         <message>
-            <source>Upload selection complete.</source>
-            <translation>Upload selection complete.</translation>
+            <source>Finish the shared upload before saving this sign-in.</source>
+            <translation>이 로그인 정보를 저장하기 전에 공유 파일 업로드를 완료하세요.</translation>
         </message>
         <message>
-            <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
-            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
+            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
+            <translation>계정 세부사항, MEGA 이메일 링크 또는 복구 키를 확인하고 다시 시도하십시오.</translation>
         </message>
         <message>
-            <source>The default download folder is unavailable.</source>
-            <translation>The default download folder is unavailable.</translation>
+            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
+            <translation>공개 링크나 폴더는 열 수 없습니다. 키, 비밀번호 및 링크 만료 여부를 확인하세요.</translation>
         </message>
         <message>
-            <source>The queued download folder is unavailable.</source>
-            <translation>The queued download folder is unavailable.</translation>
+            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
+            <translation>메가 작전을 거부했지 항목, 허가 및 목적지를 확인해</translation>
         </message>
         <message>
-            <source>Could not prepare the queued download in its destination folder.</source>
-            <translation>Could not prepare the queued download in its destination folder.</translation>
-        </message>
-        <message>
-            <source>Saved in the destination folder</source>
-            <translation>Saved in the destination folder</translation>
-        </message>
-        <message>
-            <source>Could not save the file in the destination folder.</source>
-            <translation>Could not save the file in the destination folder.</translation>
-        </message>
-        <message>
-            <source>Reconnect the memory card or restore the offline storage folder.</source>
-            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
+            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
+            <translation>메가 는 요청 을 거부 하였다. 폴더 에 이미 요청, 공유 또는 공개 링크 가 있는지 확인 하십시오.</translation>
         </message>
     </context>
     <context>
         <name>LiveAccountPage</name>
+        <message>
+            <source>Cloud drive</source>
+            <translation>클라우드 드라이브</translation>
+        </message>
+        <message>
+            <source>Create MEGA account</source>
+            <translation>MEGA 계정을 생성</translation>
+        </message>
+        <message>
+            <source>Recover MEGA account</source>
+            <translation>메가 계정을 복구</translation>
+        </message>
         <message>
             <source>Two-step verification</source>
             <translation>2단계 검증</translation>
@@ -3878,18 +4022,6 @@
             <translation>비밀번호로 로그인</translation>
         </message>
         <message>
-            <source>Offline files</source>
-            <translation>오프라인 파일</translation>
-        </message>
-        <message>
-            <source>Remove saved sign-in</source>
-            <translation>저장된 로그인 삭제</translation>
-        </message>
-        <message>
-            <source>MEGA accounts</source>
-            <translation>메가 계좌</translation>
-        </message>
-        <message>
             <source>Email address</source>
             <translation>이메일 주소는</translation>
         </message>
@@ -3898,16 +4030,12 @@
             <translation>비밀번호</translation>
         </message>
         <message>
+            <source>Remember sign-in</source>
+            <translation>로그인 기억하세요</translation>
+        </message>
+        <message>
             <source>Sign in</source>
             <translation>로그인</translation>
-        </message>
-        <message>
-            <source>Create MEGA account</source>
-            <translation>MEGA 계정을 생성</translation>
-        </message>
-        <message>
-            <source>Recover MEGA account</source>
-            <translation>메가 계정을 복구</translation>
         </message>
         <message>
             <source>Authentication code</source>
@@ -3922,6 +4050,22 @@
             <translation>로그인 취소</translation>
         </message>
         <message>
+            <source>Clean up saved profile</source>
+            <translation>저장된 프로필 정리</translation>
+        </message>
+        <message>
+            <source>Start a fresh sign-in</source>
+            <translation>새로 로그인</translation>
+        </message>
+        <message>
+            <source>Offline files</source>
+            <translation>오프라인 파일</translation>
+        </message>
+        <message>
+            <source>MEGA accounts</source>
+            <translation>메가 계좌</translation>
+        </message>
+        <message>
             <source>The cloud drive could not load.</source>
             <translation>클라우드 드라이브가 로드되지 않았습니다.</translation>
         </message>
@@ -3929,16 +4073,16 @@
             <source>Sign out</source>
             <translation>출입</translation>
         </message>
-        <message>
-            <source>Cloud drive</source>
-            <translation>클라우드 드라이브</translation>
-        </message>
     </context>
     <context>
         <name>MediaViewport</name>
         <message>
             <source>%1 / %2</source>
             <translation>%1 / %2</translation>
+        </message>
+        <message>
+            <source>Loading media…</source>
+            <translation>미디어 불러오는 중…</translation>
         </message>
         <message>
             <source>Back 15 seconds</source>
@@ -3955,10 +4099,6 @@
         <message>
             <source>Forward 15 seconds</source>
             <translation>15초 앞으로</translation>
-        </message>
-        <message>
-            <source>Loading media…</source>
-            <translation>미디어 불러오는 중…</translation>
         </message>
     </context>
     <context>
@@ -3988,16 +4128,16 @@
             <translation>이 파일드 프리뷰는 Sailfish 문서의 파일드뷰어를 사용합니다.</translation>
         </message>
         <message>
+            <source>This video could not be played here. Try opening it in Sailfish.</source>
+            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
+        </message>
+        <message>
             <source>This file could not be opened in DriveFish M.</source>
             <translation>이 파일은 메가피쉬에서 열 수 없었습니다.</translation>
         </message>
         <message>
             <source>Open in Sailfish</source>
             <translation>⁇ 어에서 열리는</translation>
-        </message>
-        <message>
-            <source>This video could not be played here. Try opening it in Sailfish.</source>
-            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
     </context>
     <context>
@@ -4045,6 +4185,14 @@
     <context>
         <name>OfflineFilePage</name>
         <message>
+            <source>Details</source>
+            <translation>세부 사항</translation>
+        </message>
+        <message>
+            <source>Actions</source>
+            <translation>행동</translation>
+        </message>
+        <message>
             <source>Preview in DriveFish M</source>
             <translation>메가피쉬에서 미리보기</translation>
         </message>
@@ -4063,14 +4211,6 @@
         <message>
             <source>Upload edit as a new cloud version</source>
             <translation>새로운 클라우드 버전으로 편집을 업로드</translation>
-        </message>
-        <message>
-            <source>Details</source>
-            <translation>세부 사항</translation>
-        </message>
-        <message>
-            <source>Actions</source>
-            <translation>행동</translation>
         </message>
         <message>
             <source>Sync now</source>
@@ -4104,36 +4244,12 @@
             <translation>저장</translation>
         </message>
         <message>
-            <source>Maximum saved data</source>
-            <translation>최대 저장된 데이터</translation>
-        </message>
-        <message>
-            <source>Saved offline</source>
-            <translation>오프라인으로 저장됨</translation>
-        </message>
-        <message>
-            <source>Available on %1</source>
-            <translation>%1의 여유 공간</translation>
-        </message>
-        <message>
             <source>Move</source>
             <translation>이동</translation>
         </message>
         <message>
             <source>Storage</source>
             <translation>저장</translation>
-        </message>
-        <message>
-            <source>%1 kept free</source>
-            <translation>%1의 여유 공간 유지</translation>
-        </message>
-        <message>
-            <source>Move encrypted files locally.</source>
-            <translation>암호화된 파일을 기기에서 바로 이동합니다.</translation>
-        </message>
-        <message>
-            <source>Not enough free space.</source>
-            <translation>여유 공간이 부족합니다.</translation>
         </message>
         <message>
             <source>Choose a storage folder</source>
@@ -4143,125 +4259,29 @@
             <source>Internal storage</source>
             <translation>Internal storage</translation>
         </message>
+        <message>
+            <source>Maximum saved data</source>
+            <translation>최대 저장된 데이터</translation>
+        </message>
+        <message>
+            <source>%1 kept free</source>
+            <translation>%1의 여유 공간 유지</translation>
+        </message>
+        <message>
+            <source>Not enough free space.</source>
+            <translation>여유 공간이 부족합니다.</translation>
+        </message>
+        <message>
+            <source>Saved offline</source>
+            <translation>오프라인으로 저장됨</translation>
+        </message>
+        <message>
+            <source>Available on %1</source>
+            <translation>%1의 여유 공간</translation>
+        </message>
     </context>
     <context>
         <name>OfflinePage</name>
-        <message>
-            <source>Copy diagnostic report</source>
-            <translation>진단 보고서를 복사</translation>
-        </message>
-        <message>
-            <source>Unlock offline storage</source>
-            <translation>오프라인 저장소를 잠금 해제</translation>
-        </message>
-        <message>
-            <source>Remember sign-in</source>
-            <translation>로그인 기억하세요</translation>
-        </message>
-        <message>
-            <source>In Drive, use an item's actions to save it for offline access. Tap Sync now here to refresh a copy.</source>
-            <translation>드라이브에서 항목의 동작을 사용하여 오프라인 액세스에 저장합니다. 이제 여기서 동기화를 누르면 복사본을 업데이트합니다.</translation>
-        </message>
-        <message>
-            <source>Search offline files</source>
-            <translation>오프라인 파일 검색</translation>
-        </message>
-        <message>
-            <source>Local edit</source>
-            <translation>지역 편집</translation>
-        </message>
-        <message>
-            <source>%1 files · %2</source>
-            <translation>%1 파일 · %2</translation>
-        </message>
-        <message>
-            <source>Sync now</source>
-            <translation>지금 동기화</translation>
-        </message>
-        <message>
-            <source>Export folder to Downloads</source>
-            <translation>다운로드 로 폴더를 수출</translation>
-        </message>
-        <message>
-            <source>Exporting offline folder</source>
-            <translation>오프라인 폴더를 수출</translation>
-        </message>
-        <message>
-            <source>Remove offline copy</source>
-            <translation>오프라인 복사본을 제거</translation>
-        </message>
-        <message>
-            <source>Removing offline copy</source>
-            <translation>오프라인 복사본을 제거</translation>
-        </message>
-        <message>
-            <source>No matching offline files.</source>
-            <translation>오프라인 파일도 일치하지 않습니다.</translation>
-        </message>
-        <message>
-            <source>Nothing here yet.</source>
-            <translation>아직 아무것도 안 왔어</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>환승</translation>
-        </message>
-        <message>
-            <source>Queue · %1</source>
-            <translation>순차 · %1</translation>
-        </message>
-        <message>
-            <source>Sync and backup</source>
-            <translation>동기화 및 백업</translation>
-        </message>
-        <message>
-            <source>The download will continue when the connection returns.</source>
-            <translation>연결이 다시 시작되면 다운로드가 계속됩니다.</translation>
-        </message>
-        <message>
-            <source>The queue will retry when the connection returns.</source>
-            <translation>연결이 돌아온 후에 줄을 서서 다시 시도할 것입니다.</translation>
-        </message>
-        <message>
-            <source>Clear search</source>
-            <translation>검색 지우기</translation>
-        </message>
-        <message>
-            <source>Offline</source>
-            <translation>오프라인</translation>
-        </message>
-        <message>
-            <source>Queue and history</source>
-            <translation>대기열 및 기록</translation>
-        </message>
-        <message>
-            <source>%1 conflicts to review</source>
-            <translation>%1 검토해야 할 갈등</translation>
-        </message>
-        <message>
-            <source>Two-way sync</source>
-            <translation>2방향 동기화</translation>
-        </message>
-        <message>
-            <source>Camera backup</source>
-            <translation>카메라 백업</translation>
-        </message>
-        <message>
-            <source>Saved on this phone</source>
-            <translation>이 휴대전화에 저장됨</translation>
-        </message>
-        <message>
-            <source>Storage</source>
-            <translation>저장</translation>
-        </message>
-        <message>
-            <source>Offline storage</source>
-            <translation>오프라인 저장</translation>
-        </message>
-        <message>
-            <source>Available offline</source>
-            <translation>오프라인에서 사용할 수 있습니다</translation>
-        </message>
         <message>
             <source>All files</source>
             <translation>All files</translation>
@@ -4287,8 +4307,80 @@
             <translation>기록물</translation>
         </message>
         <message>
+            <source>Local edit</source>
+            <translation>지역 편집</translation>
+        </message>
+        <message>
+            <source>%1 files · %2</source>
+            <translation>%1 파일 · %2</translation>
+        </message>
+        <message>
+            <source>Search offline files</source>
+            <translation>오프라인 파일 검색</translation>
+        </message>
+        <message>
+            <source>Clear search</source>
+            <translation>검색 지우기</translation>
+        </message>
+        <message>
+            <source>Sync now</source>
+            <translation>지금 동기화</translation>
+        </message>
+        <message>
+            <source>Export folder to Downloads</source>
+            <translation>다운로드 로 폴더를 수출</translation>
+        </message>
+        <message>
+            <source>Exporting offline folder</source>
+            <translation>오프라인 폴더를 수출</translation>
+        </message>
+        <message>
+            <source>Remove offline copy</source>
+            <translation>오프라인 복사본을 제거</translation>
+        </message>
+        <message>
+            <source>Removing offline copy</source>
+            <translation>오프라인 복사본을 제거</translation>
+        </message>
+        <message>
+            <source>Copy diagnostic report</source>
+            <translation>진단 보고서를 복사</translation>
+        </message>
+        <message>
+            <source>Offline</source>
+            <translation>오프라인</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>환승</translation>
+        </message>
+        <message>
+            <source>Sync and backup</source>
+            <translation>동기화 및 백업</translation>
+        </message>
+        <message>
+            <source>Offline storage</source>
+            <translation>오프라인 저장</translation>
+        </message>
+        <message>
+            <source>Unlock offline storage</source>
+            <translation>오프라인 저장소를 잠금 해제</translation>
+        </message>
+        <message>
+            <source>Remember sign-in</source>
+            <translation>로그인 기억하세요</translation>
+        </message>
+        <message>
             <source>File type</source>
             <translation>파일 타입</translation>
+        </message>
+        <message>
+            <source>No matching offline files.</source>
+            <translation>오프라인 파일도 일치하지 않습니다.</translation>
+        </message>
+        <message>
+            <source>Nothing here yet.</source>
+            <translation>아직 아무것도 안 왔어</translation>
         </message>
     </context>
     <context>
@@ -4407,12 +4499,12 @@
             <translation>엽록 파일</translation>
         </message>
         <message>
-            <source>%1 of %2</source>
-            <translation>%1의 %2</translation>
-        </message>
-        <message>
             <source>Previous</source>
             <translation>이전</translation>
+        </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation>%1의 %2</translation>
         </message>
         <message>
             <source>Next</source>
@@ -4500,6 +4592,48 @@
         <message>
             <source>Storage</source>
             <translation>저장</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewZoom</name>
+        <message>
+            <source>Zoom out</source>
+            <translation>Zoom out</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Reset zoom</source>
+            <translation>Reset zoom</translation>
+        </message>
+        <message>
+            <source>Zoom in</source>
+            <translation>확대</translation>
+        </message>
+    </context>
+    <context>
+        <name>ProfileCleanupDialog</name>
+        <message>
+            <source>Clean up saved profile</source>
+            <translation>저장된 프로필 정리</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>계속</translation>
+        </message>
+        <message>
+            <source>Delete encrypted offline copies</source>
+            <translation>암호화된 오프라인 사본 삭제</translation>
+        </message>
+        <message>
+            <source>Remove %1 from this phone?</source>
+            <translation>이 휴대전화에서 %1을(를) 제거할까요?</translation>
+        </message>
+        <message>
+            <source>Removing the offline key makes any remaining copies unreadable.</source>
+            <translation>오프라인 키를 제거하면 남아 있는 사본을 읽을 수 없습니다.</translation>
         </message>
     </context>
     <context>
@@ -4647,12 +4781,20 @@
             <translation>다운로드 진행을 배제</translation>
         </message>
         <message>
+            <source>Check cloud destination</source>
+            <translation>클라우드 저장 위치 확인</translation>
+        </message>
+        <message>
             <source>Retry now</source>
             <translation>다시 시도해 보세요</translation>
         </message>
         <message>
             <source>Run this transfer next</source>
             <translation>다음으로 이송을 실행</translation>
+        </message>
+        <message>
+            <source>Allow upload retry</source>
+            <translation>업로드 재시도 허용</translation>
         </message>
         <message>
             <source>Move to front</source>
@@ -4665,14 +4807,6 @@
         <message>
             <source>Remove from queue</source>
             <translation>줄을 제거</translation>
-        </message>
-        <message>
-            <source>Allow upload retry</source>
-            <translation>업로드 재시도 허용</translation>
-        </message>
-        <message>
-            <source>Check cloud destination</source>
-            <translation>클라우드 저장 위치 확인</translation>
         </message>
     </context>
     <context>
@@ -4698,6 +4832,10 @@
             <translation>선택된 계정은 복구될 때까지 안전한 저장 운영을 가지고 있습니다.</translation>
         </message>
         <message>
+            <source>Secure storage did not confirm the change. Restart the phone before recovery.</source>
+            <translation>보안 저장소에서 변경된 것은 확인되지 않았습니다. 복구 전에 다시 전화 시작</translation>
+        </message>
+        <message>
             <source>The saved account needs recovery.</source>
             <translation>저장된 계정은 복구해야 합니다.</translation>
         </message>
@@ -4714,16 +4852,16 @@
             <translation>보안 저장소 응답하지 않았습니다. 저장된 로그인 다시 시도하십시오.</translation>
         </message>
         <message>
-            <source>Secure storage did not confirm the change. Restart the phone before recovery.</source>
-            <translation>보안 저장소에서 변경된 것은 확인되지 않았습니다. 복구 전에 다시 전화 시작</translation>
-        </message>
-        <message>
             <source>Secure storage request refused.</source>
             <translation>보안 저장 요청은 거절당했습니다.</translation>
         </message>
         <message>
             <source>Secure storage outcome uncertain (service code %1). Restart the phone before recovery. Revoke uncertain remote sessions in the official client.</source>
             <translation>보안 저장 결과 불확실 (서비스 코드 %1). 복구 전에 전화를 다시 시작하십시오. 공식 클라이언트에서 불확실한 원격 세션을 취소합니다.</translation>
+        </message>
+        <message>
+            <source>This saved sign-in has no offline storage key.</source>
+            <translation>이 저장된 로그인에는 오프라인 저장 키가 없습니다.</translation>
         </message>
         <message>
             <source>Retry the saved sign-in to authenticate.</source>
@@ -4782,10 +4920,6 @@
             <translation>스크린 잠금로 차단된 잠금 해제</translation>
         </message>
         <message>
-            <source>This saved sign-in has no offline storage key.</source>
-            <translation>이 저장된 로그인에는 오프라인 저장 키가 없습니다.</translation>
-        </message>
-        <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
             <translation>저장된 MEGA 세션은 무효입니다. 비밀번호로 로그인하세요</translation>
         </message>
@@ -4805,9 +4939,25 @@
             <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
             <translation>잠금 해제 중단된 상태입니다. 메가피쉬를 열어 화면을 열고 다시 시도해보세요.</translation>
         </message>
+        <message>
+            <source>This saved profile belongs to a different app identity.</source>
+            <translation>이 프로필은 다른 앱 식별자에 속해 있습니다.</translation>
+        </message>
+        <message>
+            <source>Sailfish Secrets denied profile removal.</source>
+            <translation>Sailfish Secrets에서 프로필 제거를 거부했습니다.</translation>
+        </message>
+        <message>
+            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
+            <translation>로그인 정보를 제거했습니다. 오프라인 사본을 제거하려면 정리를 다시 실행하세요.</translation>
+        </message>
     </context>
     <context>
         <name>RememberedSignInPage</name>
+        <message>
+            <source>Unlock offline storage</source>
+            <translation>오프라인 저장소를 잠금 해제</translation>
+        </message>
         <message>
             <source>Remember sign-in</source>
             <translation>로그인 기억하세요</translation>
@@ -4821,24 +4971,12 @@
             <translation>먼저 메가에 로그인하고 다시 와</translation>
         </message>
         <message>
-            <source>Wait for the current operation to finish.</source>
-            <translation>현재 작전이 끝날 때까지 기다립니다.</translation>
-        </message>
-        <message>
-            <source>Save a protected session and enable encrypted offline storage.</source>
-            <translation>보호된 세션을 저장하고 암호화된 오프라인 저장 기능을 활성화하십시오.</translation>
-        </message>
-        <message>
             <source>Update saved sign-in</source>
             <translation>저장된 로그인 업데이트</translation>
         </message>
         <message>
             <source>Save this sign-in</source>
             <translation>이 로그인 파일을 저장하세요</translation>
-        </message>
-        <message>
-            <source>Unlock offline storage</source>
-            <translation>오프라인 저장소를 잠금 해제</translation>
         </message>
         <message>
             <source>Open Offline files</source>
@@ -4882,10 +5020,6 @@
         <message>
             <source>Keep download progress</source>
             <translation>다운로드 진행을 계속하십시오</translation>
-        </message>
-        <message>
-            <source>Keep a private partial file in the destination so this download can continue after an interruption.</source>
-            <translation>목적지에는 부분 파일의 개인 파일을 보관하여 중단 후 다운로드가 계속될 수 있습니다.</translation>
         </message>
         <message>
             <source>Choose destination</source>
@@ -5144,12 +5278,12 @@
             <translation>오프라인에서 사용할 수 있도록</translation>
         </message>
         <message>
-            <source>Remove from favourites</source>
-            <translation>좋아하는 것 중 삭제</translation>
-        </message>
-        <message>
             <source>Add to favourites</source>
             <translation>좋아하는 것 들 에 추가</translation>
+        </message>
+        <message>
+            <source>Remove from favourites</source>
+            <translation>좋아하는 것 중 삭제</translation>
         </message>
         <message>
             <source>Move to Rubbish Bin</source>
@@ -5170,6 +5304,25 @@
         <message>
             <source>Items</source>
             <translation>상품</translation>
+        </message>
+    </context>
+    <context>
+        <name>SelectionControls</name>
+        <message>
+            <source>Exit selection</source>
+            <translation>출구 선택</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <translation>모두</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Clear</translation>
+        </message>
+        <message>
+            <source>Actions</source>
+            <translation>행동</translation>
         </message>
     </context>
     <context>
@@ -5195,24 +5348,24 @@
             <translation>확인</translation>
         </message>
         <message>
-            <source>Save this MEGA session with the existing offline encryption key.</source>
-            <translation>기존 오프라인 암호화 키로 MEGA 세션을 저장합니다.</translation>
-        </message>
-        <message>
-            <source>Sailfish protects your saved sign-in and offline encryption key. DriveFish M will try to resume automatically when your phone is unlocked.</source>
-            <translation>Sailfish는 저장된 로그인 및 오프라인 암호 키를 보호합니다. 메가피쉬는 휴대폰이 잠금 풀 때 자동으로 재개하려고 노력합니다.</translation>
-        </message>
-        <message>
-            <source>End the current MEGA session.</source>
-            <translation>현재 메가 세션을 끝낼 수 있습니다.</translation>
-        </message>
-        <message>
             <source>Remove the saved credential and offline key from this phone. The remote MEGA session stays active.</source>
             <translation>이 전화에서 저장된 인증서와 오프라인 키를 제거하십시오. 원격 MEGA 세션은 활성화됩니다.</translation>
         </message>
     </context>
     <context>
         <name>SettingsPage</name>
+        <message>
+            <source>About</source>
+            <translation>에 관한 것</translation>
+        </message>
+        <message>
+            <source>DriveFish M %1</source>
+            <translation>DriveFish M %1</translation>
+        </message>
+        <message>
+            <source>Copy diagnostic report</source>
+            <translation>진단 보고서를 복사</translation>
+        </message>
         <message>
             <source>Settings</source>
             <translation>설정</translation>
@@ -5226,12 +5379,24 @@
             <translation>외모</translation>
         </message>
         <message>
-            <source>Ambience, file layout and text size</source>
-            <translation>환경, 파일 레이아웃 및 텍스트 크기는</translation>
+            <source>Storage</source>
+            <translation>저장</translation>
+        </message>
+        <message>
+            <source>Account</source>
+            <translation>계정</translation>
+        </message>
+        <message>
+            <source>MEGA account</source>
+            <translation>메가 계좌</translation>
         </message>
         <message>
             <source>Language</source>
             <translation>언어</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>환승</translation>
         </message>
         <message>
             <source>Privacy and security</source>
@@ -5268,46 +5433,6 @@
         <message>
             <source>Not saved</source>
             <translation>저장되지 않았습니다</translation>
-        </message>
-        <message>
-            <source>Device authentication protects remembered credentials. The worker is cleared on screen-off or touch lock; with automatic background sync off, ordinary app switching retains the worker for up to five minutes.</source>
-            <translation>장치 인증은 기억되는 신분증을 보호합니다. 작업자는 스크린 종료 또는 터치 잠금에서 삭제됩니다. 자동 배경 동기화 종료로, 일반적인 앱 전환은 최대 5 분 동안 작업자를 유지합니다.</translation>
-        </message>
-        <message>
-            <source>About</source>
-            <translation>에 관한 것</translation>
-        </message>
-        <message>
-            <source>DriveFish M %1</source>
-            <translation>DriveFish M %1</translation>
-        </message>
-        <message>
-            <source>Copy diagnostic report</source>
-            <translation>진단 보고서를 복사</translation>
-        </message>
-        <message>
-            <source>MEGA account</source>
-            <translation>메가 계좌</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>환승</translation>
-        </message>
-        <message>
-            <source>Account</source>
-            <translation>계정</translation>
-        </message>
-        <message>
-            <source>Cloud storage</source>
-            <translation>클라우드 저장 공간</translation>
-        </message>
-        <message>
-            <source>Storage</source>
-            <translation>저장</translation>
-        </message>
-        <message>
-            <source>Download and sync folders</source>
-            <translation>Download and sync folders</translation>
         </message>
     </context>
     <context>
@@ -5404,6 +5529,41 @@ Close and reopen the app.</source>
         </message>
     </context>
     <context>
+        <name>StorageSettingsPage</name>
+        <message>
+            <source>Storage</source>
+            <translation>저장</translation>
+        </message>
+        <message>
+            <source>Default download folder</source>
+            <translation>Default download folder</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>다운로드</translation>
+        </message>
+        <message>
+            <source>Default sync folder</source>
+            <translation>Default sync folder</translation>
+        </message>
+        <message>
+            <source>Documents/DriveFish M</source>
+            <translation>Documents/DriveFish M</translation>
+        </message>
+        <message>
+            <source>Reset default folders</source>
+            <translation>Reset default folders</translation>
+        </message>
+        <message>
+            <source>Offline storage</source>
+            <translation>오프라인 저장</translation>
+        </message>
+        <message>
+            <source>Unlock offline storage</source>
+            <translation>오프라인 저장소를 잠금 해제</translation>
+        </message>
+    </context>
+    <context>
         <name>SyncComparisonPage</name>
         <message>
             <source>Compare copies</source>
@@ -5453,6 +5613,10 @@ Close and reopen the app.</source>
             <translation>다운로드만 동기화</translation>
         </message>
         <message>
+            <source>Choose device or memory card folder</source>
+            <translation>Choose device or memory card folder</translation>
+        </message>
+        <message>
             <source>Camera roll</source>
             <translation>카메라 롤</translation>
         </message>
@@ -5479,10 +5643,6 @@ Close and reopen the app.</source>
         <message>
             <source>Sync changes in both directions. The local folder is readable by other apps. Use Offline files for an encrypted local copy.</source>
             <translation>두 방향으로 변경 사항을 동기화하십시오. 로컬 폴더는 다른 앱에서 읽을 수 있습니다. 암호화된 로컬 복사본을 위해 오프라인 파일을 사용하세요.</translation>
-        </message>
-        <message>
-            <source>Choose device or memory card folder</source>
-            <translation>Choose device or memory card folder</translation>
         </message>
     </context>
     <context>
@@ -5706,30 +5866,37 @@ Close and reopen the app.</source>
         </message>
     </context>
     <context>
-        <name>SyncsPage</name>
-        <message>
-            <source>Camera backup</source>
-            <translation>카메라 백업</translation>
-        </message>
+        <name>SyncSettingsPage</name>
         <message>
             <source>Sync and backup</source>
             <translation>동기화 및 백업</translation>
         </message>
         <message>
-            <source>Unlock remembered sign-in to manage sync.</source>
-            <translation>잠금 기억된 로그인 해제 시크로네이션을 관리하기 위해</translation>
+            <source>Automatic sync</source>
+            <translation>자동 동기화</translation>
         </message>
         <message>
-            <source>Choose where to back up photos and videos from your camera roll.</source>
-            <translation>카메라 롤에서 사진과 비디오를 백업할 곳을 선택하세요.</translation>
+            <source>Sync while minimised</source>
+            <translation>최소화되는 동안 동기화</translation>
         </message>
         <message>
-            <source>Open a folder in Drive and choose Folder actions to set up sync.</source>
-            <translation>드라이브에서 폴더를 열고 동기화를 설정하기 위한 폴더 동작을 선택하십시오.</translation>
+            <source>Automatic sync on Wi-Fi only</source>
+            <translation>와이파이에서만 자동 동기화</translation>
         </message>
+        <message>
+            <source>Sync while locked or closed</source>
+            <translation>잠금 또는 닫힌 상태에서 동기화</translation>
+        </message>
+    </context>
+    <context>
+        <name>SyncsPage</name>
         <message>
             <source>Add camera backup</source>
             <translation>카메라 백업 추가</translation>
+        </message>
+        <message>
+            <source>Set up sync</source>
+            <translation>동기화 설정</translation>
         </message>
         <message>
             <source>Automatic sync settings</source>
@@ -5740,16 +5907,28 @@ Close and reopen the app.</source>
             <translation>전류 동기화 중지</translation>
         </message>
         <message>
+            <source>Camera backup</source>
+            <translation>카메라 백업</translation>
+        </message>
+        <message>
+            <source>Sync and backup</source>
+            <translation>동기화 및 백업</translation>
+        </message>
+        <message>
+            <source>Browse Drive from Files</source>
+            <translation>파일 앱에서 드라이브 둘러보기</translation>
+        </message>
+        <message>
+            <source>Download-only sync</source>
+            <translation>다운로드만 동기화</translation>
+        </message>
+        <message>
             <source>%1 conflicts to review</source>
             <translation>%1 검토해야 할 갈등</translation>
         </message>
         <message>
             <source>Paused</source>
             <translation>정지</translation>
-        </message>
-        <message>
-            <source>Download-only sync</source>
-            <translation>다운로드만 동기화</translation>
         </message>
         <message>
             <source>Upload-only backup</source>
@@ -5815,14 +5994,6 @@ Close and reopen the app.</source>
             <source>Resolve conflict</source>
             <translation>갈등 을 해결 하는 방법</translation>
         </message>
-        <message>
-            <source>Browse Drive from Files</source>
-            <translation>파일 앱에서 드라이브 둘러보기</translation>
-        </message>
-        <message>
-            <source>Set up sync</source>
-            <translation>동기화 설정</translation>
-        </message>
     </context>
     <context>
         <name>TransferDetailsPage</name>
@@ -5867,10 +6038,76 @@ Close and reopen the app.</source>
         </message>
     </context>
     <context>
+        <name>TransferSettingsPage</name>
+        <message>
+            <source>Transfers</source>
+            <translation>환승</translation>
+        </message>
+        <message>
+            <source>Download location</source>
+            <translation>다운로드 위치</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>다운로드</translation>
+        </message>
+        <message>
+            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep DriveFish M open during transfers.</source>
+            <translation>개인 업로드 및 저장된 다운로드는 8 GiB까지의 파일을 지원합니다. 전송 중에 메가피쉬를 열려있게하십시오.</translation>
+        </message>
+        <message>
+            <source>Transfer speed limits</source>
+            <translation>전송 속도 제한</translation>
+        </message>
+        <message>
+            <source>Manual transfers on Wi-Fi only</source>
+            <translation>와이파이에서만 수동 전송</translation>
+        </message>
+        <message>
+            <source>Continue queue after a failed transfer</source>
+            <translation>실패한 전송 후 계속 대기열</translation>
+        </message>
+        <message>
+            <source>Parallel queue transfers</source>
+            <translation>병렬열 전송</translation>
+        </message>
+        <message>
+            <source>Keep download progress</source>
+            <translation>다운로드 진행을 계속하십시오</translation>
+        </message>
+        <message>
+            <source>Keep upload progress</source>
+            <translation>업로드 진행 상태 저장</translation>
+        </message>
+    </context>
+    <context>
+        <name>TransferSummary</name>
+        <message>
+            <source>Downloading</source>
+            <translation>다운로드</translation>
+        </message>
+        <message>
+            <source>Uploading</source>
+            <translation>업로드</translation>
+        </message>
+    </context>
+    <context>
         <name>TransfersPage</name>
+        <message>
+            <source>Remove interrupted folder copy</source>
+            <translation>중단된 폴더 복사 제거</translation>
+        </message>
         <message>
             <source>Stop waiting for a connection</source>
             <translation>연결을 기다리지 마</translation>
+        </message>
+        <message>
+            <source>Pause after active files</source>
+            <translation>활성 파일 후에 일시 중지</translation>
+        </message>
+        <message>
+            <source>Run queue</source>
+            <translation>행렬 실행</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
@@ -5879,10 +6116,6 @@ Close and reopen the app.</source>
         <message>
             <source>Clearing transfer history</source>
             <translation>클리어링 전송 사상</translation>
-        </message>
-        <message>
-            <source>Pause after active files</source>
-            <translation>활성 파일 후에 일시 중지</translation>
         </message>
         <message>
             <source>Transfers</source>
@@ -5895,70 +6128,6 @@ Close and reopen the app.</source>
         <message>
             <source>History</source>
             <translation>역사</translation>
-        </message>
-        <message>
-            <source>Resume file</source>
-            <translation>재개 파일</translation>
-        </message>
-        <message>
-            <source>Pause file</source>
-            <translation>파우즈 파일</translation>
-        </message>
-        <message>
-            <source>Cancel transfer</source>
-            <translation>환승 취소</translation>
-        </message>
-        <message>
-            <source>The download will continue when the connection returns.</source>
-            <translation>연결이 다시 시작되면 다운로드가 계속됩니다.</translation>
-        </message>
-        <message>
-            <source>Queue · %1</source>
-            <translation>순차 · %1</translation>
-        </message>
-        <message>
-            <source>Run queue</source>
-            <translation>행렬 실행</translation>
-        </message>
-        <message>
-            <source>No files in the queue.</source>
-            <translation>큐에 파일도 없지</translation>
-        </message>
-        <message>
-            <source>Unlock offline storage to use the transfer queue.</source>
-            <translation>전송 줄을 사용하기 위해 오프라인 저장소를 잠금 해제합니다.</translation>
-        </message>
-        <message>
-            <source>Current transfer</source>
-            <translation>현재 전송</translation>
-        </message>
-        <message>
-            <source>Queued</source>
-            <translation>순차</translation>
-        </message>
-        <message>
-            <source>Recent transfers</source>
-            <translation>최근 유출</translation>
-        </message>
-        <message>
-            <source>Finished transfers appear here.</source>
-            <translation>이 곳에 완료된 송금이 표시됩니다.</translation>
-        </message>
-        <message>
-            <source>Allow upload retry</source>
-            <translation>업로드 재시도 허용</translation>
-        </message>
-        <message>
-            <source>Check cloud destination</source>
-            <translation>클라우드 저장 위치 확인</translation>
-        </message>
-        <message>
-            <source>Remove interrupted folder copy</source>
-            <translation>중단된 폴더 복사 제거</translation>
-        </message>
-        <message>
-            <source>Resume folder copy</source>
-            <translation>폴더 복사 이어서 진행</translation>
         </message>
         <message>
             <source>Transfer type</source>
@@ -5981,8 +6150,64 @@ Close and reopen the app.</source>
             <translation>Filter by filename</translation>
         </message>
         <message>
+            <source>Current transfer</source>
+            <translation>현재 전송</translation>
+        </message>
+        <message>
+            <source>Resume file</source>
+            <translation>재개 파일</translation>
+        </message>
+        <message>
+            <source>Pause file</source>
+            <translation>파우즈 파일</translation>
+        </message>
+        <message>
+            <source>Cancel transfer</source>
+            <translation>환승 취소</translation>
+        </message>
+        <message>
+            <source>The download will continue when the connection returns.</source>
+            <translation>연결이 다시 시작되면 다운로드가 계속됩니다.</translation>
+        </message>
+        <message>
+            <source>Resume folder copy</source>
+            <translation>폴더 복사 이어서 진행</translation>
+        </message>
+        <message>
+            <source>Allow upload retry</source>
+            <translation>업로드 재시도 허용</translation>
+        </message>
+        <message>
+            <source>Check cloud destination</source>
+            <translation>클라우드 저장 위치 확인</translation>
+        </message>
+        <message>
+            <source>Recent transfers</source>
+            <translation>최근 유출</translation>
+        </message>
+        <message>
+            <source>Queue · %1</source>
+            <translation>순차 · %1</translation>
+        </message>
+        <message>
+            <source>Queued</source>
+            <translation>순차</translation>
+        </message>
+        <message>
             <source>No matching transfers.</source>
             <translation>No matching transfers.</translation>
+        </message>
+        <message>
+            <source>Finished transfers appear here.</source>
+            <translation>이 곳에 완료된 송금이 표시됩니다.</translation>
+        </message>
+        <message>
+            <source>No files in the queue.</source>
+            <translation>큐에 파일도 없지</translation>
+        </message>
+        <message>
+            <source>Unlock offline storage to use the transfer queue.</source>
+            <translation>전송 줄을 사용하기 위해 오프라인 저장소를 잠금 해제합니다.</translation>
         </message>
     </context>
     <context>
@@ -6024,22 +6249,6 @@ Close and reopen the app.</source>
             <translation>한 폴더를 올려</translation>
         </message>
         <message>
-            <source>Files and folders</source>
-            <translation>파일 및 폴더</translation>
-        </message>
-        <message>
-            <source>No eligible files here.</source>
-            <translation>여기에는 자격증 파일도 없습니다.</translation>
-        </message>
-        <message>
-            <source>Clear %1 selected</source>
-            <translation>클리어 %1 선택</translation>
-        </message>
-        <message>
-            <source>Selected</source>
-            <translation>선택</translation>
-        </message>
-        <message>
             <source>Deselect this folder</source>
             <translation>Deselect this folder</translation>
         </message>
@@ -6048,12 +6257,28 @@ Close and reopen the app.</source>
             <translation>Select this folder</translation>
         </message>
         <message>
+            <source>Files and folders</source>
+            <translation>파일 및 폴더</translation>
+        </message>
+        <message>
+            <source>No eligible files here.</source>
+            <translation>여기에는 자격증 파일도 없습니다.</translation>
+        </message>
+        <message>
             <source>Select a file up to 8 GiB.</source>
             <translation>Select a file up to 8 GiB.</translation>
         </message>
         <message>
             <source>Open a folder to browse it, or tap its selection icon.</source>
             <translation>Open a folder to browse it, or tap its selection icon.</translation>
+        </message>
+        <message>
+            <source>Clear %1 selected</source>
+            <translation>클리어 %1 선택</translation>
+        </message>
+        <message>
+            <source>Selected</source>
+            <translation>선택</translation>
         </message>
         <message>
             <source>Deselect folder</source>
@@ -6104,304 +6329,10 @@ Close and reopen the app.</source>
         </message>
     </context>
     <context>
-        <name>DriveFilesPage</name>
-        <message>
-            <source>Browse Drive from Files</source>
-            <translation>파일 앱에서 드라이브 둘러보기</translation>
-        </message>
-        <message>
-            <source>Copy folder path</source>
-            <translation>폴더 경로 복사</translation>
-        </message>
-        <message>
-            <source>Download-only sync</source>
-            <translation>다운로드만 동기화</translation>
-        </message>
-        <message>
-            <source>Live MEGA Drive</source>
-            <translation>MEGA 드라이브 바로 접속</translation>
-        </message>
-        <message>
-            <source>Local folder</source>
-            <translation>로컬 폴더</translation>
-        </message>
-        <message>
-            <source>Open local folder</source>
-            <translation>로컬 폴더를 열</translation>
-        </message>
-        <message>
-            <source>Sync now</source>
-            <translation>지금 동기화</translation>
-        </message>
-        <message>
-            <source>Choose cloud folder</source>
-            <translation>클라우드 폴더 선택</translation>
-        </message>
-    </context>
-    <context>
-        <name>SyncSettingsPage</name>
-        <message>
-            <source>Sync and backup</source>
-            <translation>동기화 및 백업</translation>
-        </message>
-        <message>
-            <source>Automatic sync</source>
-            <translation>자동 동기화</translation>
-        </message>
-        <message>
-            <source>Watch local sync folders and check for cloud changes on each pair’s schedule. Offline copies refresh every 15 minutes.</source>
-            <translation>지역 동기화 폴더를 보고 각각의 쌍의 일정에 대한 클라우드 변경 사항을 확인합니다. 오프라인 복사본은 15 분마다 업데이트됩니다.</translation>
-        </message>
-        <message>
-            <source>Sync while minimized</source>
-            <translation>최소화되는 동안 동기화</translation>
-        </message>
-        <message>
-            <source>Runs while DriveFish M is open and the screen is unlocked. Pauses when the screen turns off.</source>
-            <translation>메가피쉬가 열려 있고 화면이 잠금되지 않은 상태에서 실행됩니다. 화면이 꺼지면 멈추습니다.</translation>
-        </message>
-        <message>
-            <source>Automatic sync on Wi-Fi only</source>
-            <translation>와이파이에서만 자동 동기화</translation>
-        </message>
-        <message>
-            <source>Sync while locked or closed</source>
-            <translation>잠금 또는 닫힌 상태에서 동기화</translation>
-        </message>
-        <message>
-            <source>Allows the background service to use this account’s saved MEGA session and sync folders while the phone is awake. Sailfish must make the saved credential available without a prompt.</source>
-            <translation>배경 서비스에서 전화가 깨어있는 동안 이 계정으로 저장된 MEGA 세션 및 동기화 폴더를 사용할 수 있습니다. Sailfish는 저장 된 자격증을 요청 없이 사용할 수 있도록해야합니다.</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSettingsPage</name>
-        <message>
-            <source>Transfers</source>
-            <translation>환승</translation>
-        </message>
-        <message>
-            <source>Download location</source>
-            <translation>다운로드 위치</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>다운로드</translation>
-        </message>
-        <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep DriveFish M open during transfers.</source>
-            <translation>개인 업로드 및 저장된 다운로드는 8 GiB까지의 파일을 지원합니다. 전송 중에 메가피쉬를 열려있게하십시오.</translation>
-        </message>
-        <message>
-            <source>Transfer speed limits</source>
-            <translation>전송 속도 제한</translation>
-        </message>
-        <message>
-            <source>Manual transfers on Wi-Fi only</source>
-            <translation>와이파이에서만 수동 전송</translation>
-        </message>
-        <message>
-            <source>Applies to uploads, downloads and the transfer queue.</source>
-            <translation>업로드, 다운로드 및 전송 줄을 적용됩니다.</translation>
-        </message>
-        <message>
-            <source>Continue queue after a failed transfer</source>
-            <translation>실패한 전송 후 계속 대기열</translation>
-        </message>
-        <message>
-            <source>Keep failed files in the queue for review.</source>
-            <translation>실패한 파일을 검토하기 위해 줄을 서도록 하십시오.</translation>
-        </message>
-        <message>
-            <source>Parallel queue transfers</source>
-            <translation>병렬열 전송</translation>
-        </message>
-        <message>
-            <source>Start up to three consecutive uploads or downloads together.</source>
-            <translation>3개의 연속 업로드 또는 다운로드까지 함께 시작하십시오.</translation>
-        </message>
-        <message>
-            <source>Keep download progress</source>
-            <translation>다운로드 진행을 계속하십시오</translation>
-        </message>
-        <message>
-            <source>Keep a private partial file in the destination so this download can continue after an interruption.</source>
-            <translation>목적지에는 부분 파일의 개인 파일을 보관하여 중단 후 다운로드가 계속될 수 있습니다.</translation>
-        </message>
-        <message>
-            <source>Keep upload progress</source>
-            <translation>업로드 진행 상태 저장</translation>
-        </message>
-        <message>
-            <source>Resume uploads while MEGA still accepts the upload session.</source>
-            <translation>MEGA가 업로드 세션을 계속 허용하는 동안 업로드를 이어서 진행합니다.</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSummary</name>
-        <message>
-            <source>Downloading</source>
-            <translation>다운로드</translation>
-        </message>
-        <message>
-            <source>Uploading</source>
-            <translation>업로드</translation>
-        </message>
-    </context>
-    <context>
-        <name>CloudBrowserPage</name>
-        <message>
-            <source>Cloud drive</source>
-            <translation>클라우드 드라이브</translation>
-        </message>
-    </context>
-    <context>
-        <name>DriveShortcuts</name>
-        <message>
-            <source>Favourites</source>
-            <translation>좋아하는 것</translation>
-        </message>
-        <message>
-            <source>Recent files</source>
-            <translation>최근 파일</translation>
-        </message>
-        <message>
-            <source>Shared</source>
-            <translation>공유</translation>
-        </message>
-        <message>
-            <source>Rubbish Bin</source>
-            <translation>휴지통</translation>
-        </message>
-        <message>
-            <source>Photos</source>
-            <translation>사진</translation>
-        </message>
-        <message>
-            <source>Settings</source>
-            <translation>설정</translation>
-        </message>
-    </context>
-    <context>
-        <name>SelectionControls</name>
-        <message>
-            <source>Exit selection</source>
-            <translation>출구 선택</translation>
-        </message>
-        <message>
-            <source>Actions</source>
-            <translation>행동</translation>
-        </message>
-        <message>
-            <source>All</source>
-            <translation>모두</translation>
-        </message>
-        <message>
-            <source>Clear</source>
-            <translation>Clear</translation>
-        </message>
-    </context>
-    <context>
         <name>WorkspaceHeading</name>
         <message>
             <source>Back</source>
             <translation>뒤로</translation>
-        </message>
-    </context>
-    <context>
-        <name>DeviceLocations</name>
-        <message>
-            <source>Location</source>
-            <translation>위치</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>다운로드</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>문서</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>사진</translation>
-        </message>
-        <message>
-            <source>Videos</source>
-            <translation>비디오</translation>
-        </message>
-        <message>
-            <source>Music</source>
-            <translation>음악</translation>
-        </message>
-        <message>
-            <source>Memory card</source>
-            <translation>Memory card</translation>
-        </message>
-        <message>
-            <source>Internal storage</source>
-            <translation>Internal storage</translation>
-        </message>
-        <message>
-            <source>Public</source>
-            <translation>Public</translation>
-        </message>
-    </context>
-    <context>
-        <name>PreviewZoom</name>
-        <message>
-            <source>Zoom out</source>
-            <translation>Zoom out</translation>
-        </message>
-        <message>
-            <source>%1%</source>
-            <translation>%1%</translation>
-        </message>
-        <message>
-            <source>Reset zoom</source>
-            <translation>Reset zoom</translation>
-        </message>
-        <message>
-            <source>Zoom in</source>
-            <translation>확대</translation>
-        </message>
-    </context>
-    <context>
-        <name>StorageSettingsPage</name>
-        <message>
-            <source>Storage</source>
-            <translation>저장</translation>
-        </message>
-        <message>
-            <source>Default download folder</source>
-            <translation>Default download folder</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>다운로드</translation>
-        </message>
-        <message>
-            <source>Default sync folder</source>
-            <translation>Default sync folder</translation>
-        </message>
-        <message>
-            <source>Documents/DriveFish M</source>
-            <translation>Documents/DriveFish M</translation>
-        </message>
-        <message>
-            <source>DriveFish M creates a subfolder here for each new sync pair unless you choose a folder when setting it up.</source>
-            <translation>DriveFish M creates a subfolder here for each new sync pair unless you choose a folder when setting it up.</translation>
-        </message>
-        <message>
-            <source>Reset default folders</source>
-            <translation>Reset default folders</translation>
-        </message>
-        <message>
-            <source>Offline storage</source>
-            <translation>오프라인 저장</translation>
-        </message>
-        <message>
-            <source>Unlock offline storage</source>
-            <translation>오프라인 저장소를 잠금 해제</translation>
         </message>
     </context>
 </TS>

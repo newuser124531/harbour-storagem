@@ -2,15 +2,15 @@
 
 <img src="icons/256x256/harbour-drivefishm.png" width="96" alt="DriveFish M icon">
 
-An unofficial Sailfish OS client for MEGA cloud storage. Browse your drive, manage transfers and keep encrypted copies of files on your phone or memory card. [Screenshots](docs/USER-GUIDE.md#screenshots)
+An unofficial Sailfish OS client for MEGA cloud storage. Browse your drive, manage transfers, and keep encrypted copies of files on your phone or memory card. [Screenshots](docs/USER-GUIDE.md#screenshots)
 
 ## Features
 
-- Browse and search your drive, favourites, recent files, photos and shared folders. Restore items from the Rubbish Bin.
-- Upload, download and organise files. Open MEGA links and receive files through Sailfish sharing.
-- Preview supported images, documents and media.
+- Browse and search your drive, favourites, recent files, photos, and shared folders. Restore items from the Rubbish Bin.
+- Upload, download, and organise files. Open MEGA links and receive files through Sailfish sharing.
+- Preview supported images, documents, and media.
 - Keep encrypted offline copies and set up two-way folder sync or camera backup.
-- Switch between saved MEGA accounts, use two-factor authentication and manage public links and File Requests.
+- Switch between saved MEGA accounts, use two-factor authentication, and manage public links and File Requests.
 
 ## Installation
 
@@ -20,7 +20,7 @@ An unofficial Sailfish OS client for MEGA cloud storage. Browse your drive, mana
 
 ## Getting Started
 
-Sign in to MEGA, open **Drive** to browse your files, then use **Offline** to manage local copies and sync. [User guide and screenshots](docs/USER-GUIDE.md)
+Sign in to MEGA, open **Drive** to browse your files, and use **Offline** to manage local copies and sync. [User guide and screenshots](docs/USER-GUIDE.md)
 
 ## Development and maintenance
 
@@ -38,9 +38,9 @@ MEGA can change its services, so compatibility takes ongoing maintenance. Please
 
 ## Credits and licence
 
-DriveFish M is an independent, unofficial and unendorsed project. It builds on the MEGA C++ SDK, Sailfish Silica, Qt, libsodium and LibRaw. The launcher adapts Jolla’s Sailfish icon template, and interface icons use Lucide. [Third-party notices](THIRD_PARTY_NOTICES.md)
+DriveFish M is an independent, unofficial, and unendorsed project. It builds on the MEGA C++ SDK, Sailfish Silica, Qt, libsodium, and LibRaw. The launcher adapts Jolla’s Sailfish icon template, and interface icons use Lucide. [Third-party notices](THIRD_PARTY_NOTICES.md)
 
-MEGA provides the cloud service. Use is subject to MEGA’s Terms of Service, applicable licences and law. Trademarks and media rights belong to their respective owners. [MEGA Terms of Service](https://mega.io/terms) · [MEGA SDK licence](third_party/MEGA-SDK-LICENSE)
+MEGA provides the cloud service. Use is subject to MEGA’s Terms of Service, applicable licences, and law. Trademarks and media rights belong to their respective owners. [MEGA Terms of Service](https://mega.io/terms) · [MEGA SDK licence](third_party/MEGA-SDK-LICENSE)
 
 DriveFish M’s original code is licensed under GPL-3.0-only. Bundled components retain their own copyright notices and licence terms. [Application licence](LICENSE) · [Copyright](COPYRIGHT) · [Corresponding source](docs/DEPENDENCIES.md#gpl-corresponding-source)
 

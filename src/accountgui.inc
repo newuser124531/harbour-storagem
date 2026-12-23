@@ -266,7 +266,7 @@ void LiveAccount::cleanUpSavedProfile(const QString& profile, bool deleteCopies)
     connect(profileCleanup_, &DeviceCodeRequest::finished, this, [this](bool verified) {
         if (!verified) {
             cancelProfileCleanup();
-            append(tr("Device security code was not verified. Nothing was removed."));
+            append(tr("Device security code was not verified."));
             return;
         }
         cleanupVerified_ = true;
@@ -274,8 +274,9 @@ void LiveAccount::cleanUpSavedProfile(const QString& profile, bool deleteCopies)
         profileCleanupResumeDeadline_.start(10000);
         finishProfileCleanup();
     });
-    append(tr("Confirm profile cleanup with your Sailfish security code."));
-    if (profileCleanup_) profileCleanup_->start(tr("Remove the saved DriveFish M profile from this phone."));
+    status_.clear();
+    emit changed();
+    if (profileCleanup_) profileCleanup_->start(tr("Remove saved sign-in"));
 }
 
 void LiveAccount::cancelProfileCleanup()
@@ -298,12 +299,12 @@ void LiveAccount::finishProfileCleanup()
     cancelProfileCleanup();
     // Recheck the selection and screen lock after the system prompt returns.
     if (!canCleanUpSavedProfile() || profile != remembered_.profile()) {
-        append(tr("Profile cleanup was interrupted. Nothing was removed."));
+        append(tr("Profile cleanup interrupted."));
         return;
     }
     status_.clear();
     if (deleteCopies && !OfflineVault::purgeProfileCopies(profile, true)) {
-        append(tr("The offline storage location is unavailable. Reconnect it and try again."));
+        append(tr("Reconnect the memory card or restore the offline storage folder."));
         return;
     }
     offline_.lock();
@@ -411,8 +412,8 @@ bool LiveAccount::handleAccountReply(bool exited){
                 return true;
             }
             storageStatus_ = sharedPaths_.isEmpty()
-                ? tr("Signed in. The saved sign-in could not be updated.")
-                : tr("Signed in. Finish the shared upload before saving this sign-in in Settings.");
+                ? tr("Could not save this sign-in.")
+                : tr("Finish the shared upload before saving this sign-in.");
         }
         if (!backgroundSyncMode()&&!accountIdentity_.isEmpty()) restoreUploadBatch();
         if (!backgroundSyncMode()&&prefs_.automaticSync()&&!accountIdentity_.isEmpty())remoteSyncTimer_.start();

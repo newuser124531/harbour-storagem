@@ -1,9 +1,15 @@
 # Changelog
 
+## 0.39.12
+
+- List offline folders and files directly below compact **Transfers**, **Sync and backup**, and **Offline storage** actions.
+- Remove repetitive help text across the interface and apply Oxford commas in English.
+- Bring all 47 translation catalogues up to date, including About and saved-profile cleanup.
+
 ## 0.39.11
 
 - Keep the reconnect pulley below the display cutout and show a thin idle indicator.
-- Report Secrets permission denials, offer a fresh sign-in and preserve offline copies until Secrets confirms credential removal.
+- Report Secrets permission denials, offer a fresh sign-in, and preserve offline copies until Secrets confirms credential removal.
 
 ## 0.39.10
 
@@ -20,21 +26,21 @@
 ## 0.39.7
 
 - Standardise the README, installation and upgrade instructions, and maintainer disclosure.
-- Add maintenance, language coverage and compatibility guides. Reserve space for screenshots in the user guide.
+- Add maintenance, language coverage, and compatibility guides. Reserve space for screenshots in the user guide.
 
 ## 0.39.6
 
 - Rename the app to DriveFish M and the RPM to `harbour-drivefishm`. Use the red M on a white launcher badge.
 - Retain the existing secure storage identity and recognise existing sync directories when upgrading.
-- Show the built MEGA SDK version, copyright, licence and service terms in About. Check the SDK licence in source and RPM packaging.
-- Isolate build staging, verify the RPM in one offline pass and support resumable private prerelease publication.
+- Show the built MEGA SDK version, copyright, licence, and service terms in About. Check the SDK licence in source and RPM packaging.
+- Isolate build staging, verify the RPM in one offline pass, and support resumable private prerelease publication.
 - Avoid repeated cloud selection and download queue scans when adding files to Transfers.
 
 ## 0.39.5
 
 - Patch the bundled LibRaw decoder and retain previews for supported camera RAW files.
 - Recognise HEIC aliases and H.265 files for preview and camera backup using the codecs available in Sailfish.
-- Record Sailfish package changelogs, RPM keyring entries and signature results during local builds.
+- Record Sailfish package changelogs, RPM keyring entries, and signature results during local builds.
 
 ## 0.39.4
 
@@ -47,18 +53,18 @@
 
 - Reuse the open DriveFish M window when launched again and keep native Sailfish link and file sharing in the foreground app.
 - Keep validated local file paths throughout an upload and use the packaged version in About and diagnostics.
-- Verify native build metadata and the published release state. Refresh installation, architecture and release documentation.
+- Verify native build metadata and the published release state. Refresh installation, architecture, and release documentation.
 
 ## 0.39.1
 
-- Remove the eight-item limit for Drive uploads, Sailfish Share and restored upload batches. The Transfers queue keeps its existing 256-job capacity.
+- Remove the eight-item limit for Drive uploads, Sailfish Share, and restored upload batches. The Transfers queue keeps its existing 256-job capacity.
 
 ## 0.39.0
 
 - Select files and folder trees together for upload. Browse shared phone storage and mounted memory cards.
 - Choose default download and sync folders, and move encrypted offline storage to a chosen folder.
 - Open Offline from Drive. Filter offline files and transfer history, use larger icons and selection controls, and add pictures to albums.
-- Zoom text, source and Office previews. Read PDFs in continuous or single-page mode with larger page controls.
+- Zoom text, source, and Office previews. Read PDFs in continuous or single-page mode with larger page controls.
 - Scale high-resolution video frames in the isolated decoder and offer Sailfish playback if decoding fails.
 
 ## 0.38.5
@@ -69,22 +75,22 @@
 ## 0.38.4
 
 - Read worker commands in blocks and update the transfer display when its values change.
-- Publish private releases from verified local artefacts, with changelog notes and recovery for interrupted draft uploads.
-- Document the app, worker and sync boundaries and the Mac-to-Harpoon release workflow.
+- Publish private releases from verified local artefacts with changelog notes and recovery for interrupted draft uploads.
+- Document the app, worker, and sync boundaries and the Mac-to-Harpoon release workflow.
 
 ## 0.38.3
 
-- Refresh the Sailfish launcher icon with a warmer blue background, a white cloud-fish, a larger eye and a larger M in the MEGA badge.
+- Refresh the Sailfish launcher icon with a warmer blue background, a white cloud-fish, a larger eye, and a larger M in the MEGA badge.
 
 ## 0.38.2
 
-- Remove the demo sign-in, the retired diagnostics panel and its test worker. Settings → About still copies a support report.
-- Use DriveFish M names for installed helpers, MEGA clients and build settings. Keep existing DriveFish M sign-ins, offline vault and transfer checkpoints.
+- Remove the demo sign-in, the retired diagnostics panel, and its test worker. Settings → About still copies a support report.
+- Use DriveFish M names for installed helpers, MEGA clients, and build settings. Keep existing DriveFish M sign-ins, offline vault, and transfer checkpoints.
 - Use the pinned native build for local builds and private release artefacts. Keep the full feature tracker with each version.
 
 ## 0.38.1
 
-- Install DriveFish M with its own sign-in, offline storage, transfer queue and sync rules.
+- Install DriveFish M with its own sign-in, offline storage, transfer queue, and sync rules.
 - Register the Sailfish upload and link routes under the DriveFish M identity and accept public links from `mega.app`.
 
 ## 0.38.0
@@ -96,6 +102,6 @@
 
 - 0.37.0 added app version and support diagnostics to About.
 - 0.36.0 preserved the offline encryption key after remote sign-out and improved recovery of interrupted secure-storage operations.
-- 0.35.0 introduced the DriveFish M name, icon and Browser share support.
+- 0.35.0 introduced the DriveFish M name, icon, and Browser share support.
 - 0.33.0 isolated video decoding in a separate process. 0.32.0 added SD-card vault storage and local vault moves.
 - The [feature tracker](docs/FEATURE-TRACKER.md) records the full feature history and device validation.

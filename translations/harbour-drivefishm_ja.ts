@@ -7,6 +7,14 @@
             <source>Diagnostic report copied</source>
             <translation>診断レポートをコピーしました</translation>
         </message>
+        <message>
+            <source>An unofficial Sailfish OS client for MEGA cloud storage.</source>
+            <translation>MEGA のクラウドストレージに対応した非公式の Sailfish OS クライアントです。</translation>
+        </message>
+        <message>
+            <source>MEGA Terms of Service</source>
+            <translation>MEGA 利用規約</translation>
+        </message>
     </context>
     <context>
         <name>AccountAccessPage</name>
@@ -406,20 +414,28 @@
             <translation>顔</translation>
         </message>
         <message>
-            <source>Background</source>
-            <translation>背景</translation>
+            <source>Preview</source>
+            <translation>プレビュー</translation>
         </message>
         <message>
-            <source>Plain</source>
-            <translation>シンプル</translation>
+            <source>Documents</source>
+            <translation>文書</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>フォルダ</translation>
+        </message>
+        <message>
+            <source>Background</source>
+            <translation>背景</translation>
         </message>
         <message>
             <source>Sailfish Ambience</source>
             <translation>帆魚環境</translation>
         </message>
         <message>
-            <source>Files</source>
-            <translation>ファイル</translation>
+            <source>Plain</source>
+            <translation>シンプル</translation>
         </message>
         <message>
             <source>List density</source>
@@ -436,22 +452,6 @@
         <message>
             <source>Comfortable</source>
             <translation>快適</translation>
-        </message>
-        <message>
-            <source>Grid view in Drive</source>
-            <translation>ドライブでグリッドビュー</translation>
-        </message>
-        <message>
-            <source>Preview</source>
-            <translation>プレビュー</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>文書</translation>
-        </message>
-        <message>
-            <source>Folder</source>
-            <translation>フォルダ</translation>
         </message>
         <message>
             <source>Text size</source>
@@ -484,6 +484,14 @@
         <message>
             <source>Reset size and spacing</source>
             <translation>サイズと間隔をリセット</translation>
+        </message>
+        <message>
+            <source>Files</source>
+            <translation>ファイル</translation>
+        </message>
+        <message>
+            <source>Grid view in Drive</source>
+            <translation>ドライブでグリッドビュー</translation>
         </message>
     </context>
     <context>
@@ -589,7 +597,22 @@
         </message>
     </context>
     <context>
+        <name>CloudBrowserPage</name>
+        <message>
+            <source>Cloud drive</source>
+            <translation>クラウドドライブ</translation>
+        </message>
+    </context>
+    <context>
         <name>CloudFileRow</name>
+        <message>
+            <source>Selected</source>
+            <translation>選択した</translation>
+        </message>
+        <message>
+            <source>Select items</source>
+            <translation>項目を選択する</translation>
+        </message>
         <message>
             <source>Folder access</source>
             <translation>フォルダーアクセス</translation>
@@ -627,14 +650,6 @@
             <translation>%1 · オフライン</translation>
         </message>
         <message>
-            <source>Selected</source>
-            <translation>選択した</translation>
-        </message>
-        <message>
-            <source>Select items</source>
-            <translation>項目を選択する</translation>
-        </message>
-        <message>
             <source>Actions for %1</source>
             <translation>%1に対する措置</translation>
         </message>
@@ -642,8 +657,12 @@
     <context>
         <name>CloudGridTile</name>
         <message>
-            <source>Available offline</source>
-            <translation>オフラインで利用可能</translation>
+            <source>Selected</source>
+            <translation>選択した</translation>
+        </message>
+        <message>
+            <source>Select items</source>
+            <translation>項目を選択する</translation>
         </message>
         <message>
             <source>Details</source>
@@ -662,20 +681,44 @@
             <translation>追加措置</translation>
         </message>
         <message>
-            <source>Selected</source>
-            <translation>選択した</translation>
-        </message>
-        <message>
-            <source>Select items</source>
-            <translation>項目を選択する</translation>
-        </message>
-        <message>
             <source>Actions for %1</source>
             <translation>%1に対する措置</translation>
+        </message>
+        <message>
+            <source>Available offline</source>
+            <translation>オフラインで利用可能</translation>
         </message>
     </context>
     <context>
         <name>CloudWorkspace</name>
+        <message>
+            <source>Select up to %1 items</source>
+            <translation>合計%1項目を選択する</translation>
+        </message>
+        <message>
+            <source>Select all</source>
+            <translation>すべてを選択</translation>
+        </message>
+        <message>
+            <source>Favourites</source>
+            <translation>好きなもの</translation>
+        </message>
+        <message>
+            <source>Recent files</source>
+            <translation>最近のファイル</translation>
+        </message>
+        <message>
+            <source>Shared</source>
+            <translation>共有</translation>
+        </message>
+        <message>
+            <source>Rubbish Bin</source>
+            <translation>ごみ箱</translation>
+        </message>
+        <message>
+            <source>Photos</source>
+            <translation>写真は</translation>
+        </message>
         <message>
             <source>Search</source>
             <translation>検索</translation>
@@ -701,10 +744,6 @@
             <translation>%1 選択された</translation>
         </message>
         <message>
-            <source>Select up to %1 items</source>
-            <translation>合計%1項目を選択する</translation>
-        </message>
-        <message>
             <source>Use this folder</source>
             <translation>このフォルダを使用</translation>
         </message>
@@ -717,8 +756,12 @@
             <translation>アップロード</translation>
         </message>
         <message>
-            <source>Select all</source>
-            <translation>すべてを選択</translation>
+            <source>Offline</source>
+            <translation>オンライン</translation>
+        </message>
+        <message>
+            <source>Select items</source>
+            <translation>項目を選択する</translation>
         </message>
         <message>
             <source>Search cloud drive</source>
@@ -737,8 +780,8 @@
             <translation>フォルダ</translation>
         </message>
         <message>
-            <source>Photos</source>
-            <translation>写真は</translation>
+            <source>Filters</source>
+            <translation>Filters</translation>
         </message>
         <message>
             <source>Videos</source>
@@ -755,6 +798,10 @@
         <message>
             <source>Links</source>
             <translation>リンク</translation>
+        </message>
+        <message>
+            <source>File Requests</source>
+            <translation>ファイル要求</translation>
         </message>
         <message>
             <source>Open a different destination folder.</source>
@@ -816,38 +863,6 @@
             <source>Load more</source>
             <translation>追加加装</translation>
         </message>
-        <message>
-            <source>Favourites</source>
-            <translation>好きなもの</translation>
-        </message>
-        <message>
-            <source>Recent files</source>
-            <translation>最近のファイル</translation>
-        </message>
-        <message>
-            <source>Shared</source>
-            <translation>共有</translation>
-        </message>
-        <message>
-            <source>Rubbish Bin</source>
-            <translation>ごみ箱</translation>
-        </message>
-        <message>
-            <source>Select items</source>
-            <translation>項目を選択する</translation>
-        </message>
-        <message>
-            <source>File Requests</source>
-            <translation>ファイル要求</translation>
-        </message>
-        <message>
-            <source>Offline</source>
-            <translation>オンライン</translation>
-        </message>
-        <message>
-            <source>Filters</source>
-            <translation>Filters</translation>
-        </message>
     </context>
     <context>
         <name>ContactSecurityPage</name>
@@ -875,10 +890,6 @@
     <context>
         <name>CoverPage</name>
         <message>
-            <source>Cloud drive</source>
-            <translation>クラウドドライブ</translation>
-        </message>
-        <message>
             <source>Sync and backup</source>
             <translation>シンクロ化とバックアップ</translation>
         </message>
@@ -889,6 +900,10 @@
         <message>
             <source>Uploading</source>
             <translation>ダウンロード</translation>
+        </message>
+        <message>
+            <source>Cloud drive</source>
+            <translation>クラウドドライブ</translation>
         </message>
     </context>
     <context>
@@ -984,6 +999,10 @@
     <context>
         <name>DeviceFolderPage</name>
         <message>
+            <source>Choose folder</source>
+            <translation>Choose folder</translation>
+        </message>
+        <message>
             <source>Use this folder</source>
             <translation>このフォルダを使用</translation>
         </message>
@@ -991,48 +1010,110 @@
             <source>Up one folder</source>
             <translation>1つのフォルダをアップ</translation>
         </message>
+    </context>
+    <context>
+        <name>DeviceLocations</name>
         <message>
-            <source>Choose folder</source>
-            <translation>Choose folder</translation>
+            <source>Location</source>
+            <translation>場所</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>ダウンロード</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>文書</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>画像</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>ビデオ</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>音楽</translation>
+        </message>
+        <message>
+            <source>Memory card</source>
+            <translation>Memory card</translation>
+        </message>
+        <message>
+            <source>Internal storage</source>
+            <translation>Internal storage</translation>
+        </message>
+        <message>
+            <source>Public</source>
+            <translation>Public</translation>
+        </message>
+    </context>
+    <context>
+        <name>DriveFilesPage</name>
+        <message>
+            <source>Browse Drive from Files</source>
+            <translation>「ファイル」からドライブを閲覧</translation>
+        </message>
+        <message>
+            <source>Live MEGA Drive</source>
+            <translation>MEGA ドライブに直接アクセス</translation>
+        </message>
+        <message>
+            <source>Copy folder path</source>
+            <translation>フォルダーのパスをコピー</translation>
+        </message>
+        <message>
+            <source>Local folder</source>
+            <translation>ローカルフォルダー</translation>
+        </message>
+        <message>
+            <source>Open local folder</source>
+            <translation>ローカルフォルダを開く</translation>
+        </message>
+        <message>
+            <source>Sync now</source>
+            <translation>シンkronise</translation>
+        </message>
+        <message>
+            <source>Download-only sync</source>
+            <translation>ダウンロードのみの同期</translation>
+        </message>
+        <message>
+            <source>Choose cloud folder</source>
+            <translation>クラウドのフォルダーを選択</translation>
         </message>
     </context>
     <context>
         <name>DrivePullDownMenu</name>
         <message>
-            <source>Search shared files</source>
-            <translation>共有ファイル検索</translation>
+            <source>Select items</source>
+            <translation>項目を選択する</translation>
         </message>
         <message>
             <source>New folder</source>
             <translation>新しいフォルダ</translation>
         </message>
         <message>
-            <source>Clear selection</source>
-            <translation>選択が明確</translation>
-        </message>
-        <message>
-            <source>Select items</source>
-            <translation>項目を選択する</translation>
-        </message>
-        <message>
-            <source>Empty Rubbish Bin</source>
-            <translation>廃品箱</translation>
+            <source>Sort and view</source>
+            <translation>排列と表示</translation>
         </message>
         <message>
             <source>Folder actions</source>
             <translation>フォルダーアクション</translation>
         </message>
         <message>
-            <source>Refresh</source>
-            <translation>更新</translation>
-        </message>
-        <message>
-            <source>Sort and view</source>
-            <translation>排列と表示</translation>
+            <source>Search shared files</source>
+            <translation>共有ファイル検索</translation>
         </message>
         <message>
             <source>Upload to shared folder</source>
             <translation>共有フォルダにアップロードする</translation>
+        </message>
+        <message>
+            <source>Empty Rubbish Bin</source>
+            <translation>廃品箱</translation>
         </message>
         <message>
             <source>Albums</source>
@@ -1043,12 +1124,47 @@
             <translation>連絡先と通知</translation>
         </message>
         <message>
+            <source>Refresh</source>
+            <translation>更新</translation>
+        </message>
+        <message>
+            <source>Clear selection</source>
+            <translation>選択が明確</translation>
+        </message>
+        <message>
             <source>Actions</source>
             <translation>行動</translation>
         </message>
         <message>
             <source>Exit selection</source>
             <translation>出口選択</translation>
+        </message>
+    </context>
+    <context>
+        <name>DriveShortcuts</name>
+        <message>
+            <source>Favourites</source>
+            <translation>好きなもの</translation>
+        </message>
+        <message>
+            <source>Recent files</source>
+            <translation>最近のファイル</translation>
+        </message>
+        <message>
+            <source>Shared</source>
+            <translation>共有</translation>
+        </message>
+        <message>
+            <source>Rubbish Bin</source>
+            <translation>ごみ箱</translation>
+        </message>
+        <message>
+            <source>Photos</source>
+            <translation>写真は</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>設定</translation>
         </message>
     </context>
     <context>
@@ -1088,10 +1204,6 @@
         <message>
             <source>Accept files only</source>
             <translation>ファイルのみを承認する</translation>
-        </message>
-        <message>
-            <source>Contributors can upload files individually.</source>
-            <translation>貢献者は個別にファイルをアップロードできます.</translation>
         </message>
     </context>
     <context>
@@ -1436,6 +1548,18 @@
             <translation>フォルダーアクション</translation>
         </message>
         <message>
+            <source>New folder</source>
+            <translation>新しいフォルダ</translation>
+        </message>
+        <message>
+            <source>Sort and view</source>
+            <translation>排列と表示</translation>
+        </message>
+        <message>
+            <source>Refresh folder</source>
+            <translation>フォルダを更新する</translation>
+        </message>
+        <message>
             <source>Make folder available offline</source>
             <translation>オフラインでフォルダを利用できるようにする</translation>
         </message>
@@ -1458,18 +1582,6 @@
         <message>
             <source>Import MEGA link</source>
             <translation>輸入MEGAリンク</translation>
-        </message>
-        <message>
-            <source>Refresh folder</source>
-            <translation>フォルダを更新する</translation>
-        </message>
-        <message>
-            <source>New folder</source>
-            <translation>新しいフォルダ</translation>
-        </message>
-        <message>
-            <source>Sort and view</source>
-            <translation>排列と表示</translation>
         </message>
     </context>
     <context>
@@ -1853,8 +1965,20 @@
             <translation>労働者締め切りが過ぎました</translation>
         </message>
         <message>
+            <source>Moved.</source>
+            <translation>動いた</translation>
+        </message>
+        <message>
+            <source>Could not move the offline vault.</source>
+            <translation>オフライン保管庫を移動できませんでした。</translation>
+        </message>
+        <message>
             <source>Could not apply transfer speed settings.</source>
             <translation>転送速度設定は適用できなかった</translation>
+        </message>
+        <message>
+            <source>Open DriveFish M</source>
+            <translation>メガフィッシュを開ける</translation>
         </message>
         <message>
             <source>Cannot disable core dumps (errno %1). No login attempted.</source>
@@ -1913,10 +2037,6 @@
             <translation>保護された転送列を保存できなかった</translation>
         </message>
         <message>
-            <source>Could not prepare this download. Check the file, destination and available space.</source>
-            <translation>ダウンロードを準備できませんでした ファイル,目的地,利用可能なスペースを確認してください</translation>
-        </message>
-        <message>
             <source>A file with that name already exists in the destination folder.</source>
             <translation>その名前を持つファイルは,すでに目的地フォルダに存在しています.</translation>
         </message>
@@ -1967,10 +2087,6 @@
         <message>
             <source>Preparing large upload…</source>
             <translation>大量のアップロードを準備する</translation>
-        </message>
-        <message>
-            <source>Could not stage the selected file. Check its name, size, permissions and available RAM.</source>
-            <translation>選択したファイルを設定できませんでした.その名前,サイズ,権限と利用可能なRAMを確認してください.</translation>
         </message>
         <message>
             <source>Could not clear private upload staging.</source>
@@ -2041,16 +2157,16 @@
             <translation>ダウンロードしたファイルを確認する...</translation>
         </message>
         <message>
+            <source>Pausing…</source>
+            <translation>停滞する</translation>
+        </message>
+        <message>
             <source>Paused</source>
             <translation>休憩</translation>
         </message>
         <message>
             <source>Resuming…</source>
             <translation>復習する</translation>
-        </message>
-        <message>
-            <source>Pausing…</source>
-            <translation>停滞する</translation>
         </message>
         <message>
             <source>Copying %1 / %2 MiB</source>
@@ -2185,12 +2301,12 @@
             <translation>拒否された</translation>
         </message>
         <message>
-            <source>Download refused: file changed, limit reached or insufficient storage.</source>
-            <translation>ダウンロード拒否:ファイル変更,制限に達または保存不足.</translation>
-        </message>
-        <message>
             <source>The file was saved. The private download progress folder could not be removed.</source>
             <translation>ファイルは保存されました. ダウンロードの進行フォルダは削除できません.</translation>
+        </message>
+        <message>
+            <source>Could not clear private download staging.</source>
+            <translation>ダウンロードのステージを削除できなかった</translation>
         </message>
         <message>
             <source>Saved in Downloads.</source>
@@ -2275,10 +2391,6 @@
             <translation>複製した</translation>
         </message>
         <message>
-            <source>Moved.</source>
-            <translation>動いた</translation>
-        </message>
-        <message>
             <source>Favourites updated.</source>
             <translation>好きなものが更新されました</translation>
         </message>
@@ -2289,10 +2401,6 @@
         <message>
             <source>Moved to Rubbish Bin.</source>
             <translation>ゴミ箱に引っ越した</translation>
-        </message>
-        <message>
-            <source>Cloud change refused: name collision, changed item or unavailable destination.</source>
-            <translation>クラウド変更拒否:名前衝突,変更物件または利用不可の目的地</translation>
         </message>
         <message>
             <source>Signed out of MEGA.</source>
@@ -2459,6 +2567,14 @@
             <translation>保存されたログインを開封する前にメモリを保護できません</translation>
         </message>
         <message>
+            <source>Moving encrypted offline storage…</source>
+            <translation>暗号化されたオフラインストレージを移動中…</translation>
+        </message>
+        <message>
+            <source>Reconnect the memory card or restore the offline storage folder.</source>
+            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
+        </message>
+        <message>
             <source>Encrypted copies are stored on this device.</source>
             <translation>このデバイスに暗号化されたコピーが保存されています.</translation>
         </message>
@@ -2619,10 +2735,6 @@
             <translation>ローカルファイルが欠落し,インストールされたビューアが開けられなかった.</translation>
         </message>
         <message>
-            <source>Check the account details, MEGA email link or recovery key and try again.</source>
-            <translation>口座の詳細,MEGAメールリンクまたは復元キーを確認して再試してください.</translation>
-        </message>
-        <message>
             <source>Contacting MEGA…</source>
             <translation>メガに連絡する</translation>
         </message>
@@ -2651,12 +2763,16 @@
             <translation>%1 使用 · %2 入手可能</translation>
         </message>
         <message>
-            <source>Offline storage limit updated.</source>
-            <translation>オフラインの貯蔵制限が更新されました</translation>
+            <source>Phone</source>
+            <translation>端末</translation>
         </message>
         <message>
             <source>Could not change the limit. Make sure it is above the space currently used.</source>
             <translation>制限を変更できませんでした. 現に使用されているスペースを超えてください.</translation>
+        </message>
+        <message>
+            <source>Offline storage limit updated.</source>
+            <translation>オフラインの貯蔵制限が更新されました</translation>
         </message>
         <message>
             <source>Offline copy removed.</source>
@@ -2823,10 +2939,6 @@
             <translation>ファイルが変更されたり,ダウンロードできない.</translation>
         </message>
         <message>
-            <source>Could not clear private download staging.</source>
-            <translation>ダウンロードのステージを削除できなかった</translation>
-        </message>
-        <message>
             <source>Could not encrypt the offline file.</source>
             <translation>オフラインファイルを暗号化できなかった.</translation>
         </message>
@@ -2861,6 +2973,22 @@
         <message>
             <source>Finish or discard the pending upload before adding more files.</source>
             <translation>追加前に,待機中のアップロードを終了または廃棄します.</translation>
+        </message>
+        <message>
+            <source>Choose readable files or folders with distinct names.</source>
+            <translation>Choose readable files or folders with distinct names.</translation>
+        </message>
+        <message>
+            <source>Resume or remove the interrupted folder copy in Transfers.</source>
+            <translation>「転送」で、中断したフォルダーのコピーを再開するか取り消してください。</translation>
+        </message>
+        <message>
+            <source>Upload selection complete.</source>
+            <translation>Upload selection complete.</translation>
+        </message>
+        <message>
+            <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
+            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
         </message>
         <message>
             <source>Sailfish Share opened DriveFish M without delivering a file. Try sharing from Documents or Downloads.</source>
@@ -2955,12 +3083,16 @@
             <translation>比較の先見をクリアできなかった</translation>
         </message>
         <message>
-            <source>Use Export and open to view this file in another app.</source>
-            <translation>エクポートを使用して,別のアプリでこのファイルを表示します.</translation>
+            <source>Not enough private preview space.</source>
+            <translation>プレビュー用のプライベート領域が不足しています。</translation>
         </message>
         <message>
             <source>Could not authenticate the offline copy.</source>
             <translation>オフラインコピーを認証できませんでした</translation>
+        </message>
+        <message>
+            <source>Use Export and open to view this file in another app.</source>
+            <translation>エクポートを使用して,別のアプリでこのファイルを表示します.</translation>
         </message>
         <message>
             <source>Could not clear private preview staging.</source>
@@ -2989,6 +3121,10 @@
         <message>
             <source>Preview unavailable. Use Open in Sailfish from the file's actions.</source>
             <translation>ファイルのアクションから"Sailfish"で開く</translation>
+        </message>
+        <message>
+            <source>Cloud Drive</source>
+            <translation>クラウドドライブ</translation>
         </message>
         <message>
             <source>That folder already has a sync pair.</source>
@@ -3043,6 +3179,14 @@
             <translation>このフォルダをコピーするためにWi-Fiに接続します.</translation>
         </message>
         <message>
+            <source>Queued upload could not be confirmed. Inspect its cloud destination before retrying.</source>
+            <translation>順番アップは確認できませんでした また試す前にクラウド目的地をチェックしてください</translation>
+        </message>
+        <message>
+            <source>The local sync folder or checkpoint is unavailable.</source>
+            <translation>ローカルシンクレーションフォルダーやチェックポイントは利用できません.</translation>
+        </message>
+        <message>
             <source>Creating the destination folder…</source>
             <translation>目的地フォルダを作成する...</translation>
         </message>
@@ -3081,10 +3225,6 @@
         <message>
             <source>Connect the charger to start this camera backup.</source>
             <translation>カメラのバックアップを起動させるには 充電器をつなげ</translation>
-        </message>
-        <message>
-            <source>The local sync folder or checkpoint is unavailable.</source>
-            <translation>ローカルシンクレーションフォルダーやチェックポイントは利用できません.</translation>
         </message>
         <message>
             <source>Checking the camera roll…</source>
@@ -3157,6 +3297,10 @@
         <message>
             <source>Could not clear private sync upload staging.</source>
             <translation>プライベートシナクロ化アップをクリアできない</translation>
+        </message>
+        <message>
+            <source>Unexpected queued upload reply.</source>
+            <translation>予想外の排列アップ応答.</translation>
         </message>
         <message>
             <source>Unexpected sync reply.</source>
@@ -3315,10 +3459,6 @@
             <translation>口座の活動は利用できません</translation>
         </message>
         <message>
-            <source>The public link or folder could not be opened. Check the key, password and link expiry.</source>
-            <translation>公的なリンクやフォルダを開けられなかった.鍵,パスワード,リンクの有効期限を確認する.</translation>
-        </message>
-        <message>
             <source>Albums are unavailable.</source>
             <translation>アルバムが利用できない</translation>
         </message>
@@ -3333,10 +3473,6 @@
         <message>
             <source>File details are unavailable.</source>
             <translation>ファイル詳細は入手できません</translation>
-        </message>
-        <message>
-            <source>MEGA refused the operation. Check the item, permissions and destination.</source>
-            <translation>メガは操作を拒否した 商品,許可と目的地を確認する</translation>
         </message>
         <message>
             <source>Invalid MEGA plans reply.</source>
@@ -3445,6 +3581,10 @@
             <translation>UTF-8 バイトの3000まで記述を使用します.</translation>
         </message>
         <message>
+            <source>The default download folder is unavailable.</source>
+            <translation>The default download folder is unavailable.</translation>
+        </message>
+        <message>
             <source>The protected queue holds up to %1 items. Reduce the selection or run the queue.</source>
             <translation>保護された列は%1項まで容れる.選択を減らして,列を実行する.</translation>
         </message>
@@ -3515,6 +3655,10 @@
             <translation>列のソースは利用できません.この項目を削除して,ファイルを再び追加します.</translation>
         </message>
         <message>
+            <source>The queued file changed or could not be prepared. Remove it and add the current copy.</source>
+            <translation>列のファイルは変更または準備できませんでした.削除して現在のコピーを追加してください.</translation>
+        </message>
+        <message>
             <source>Could not prepare resumable upload. Check the original file and space in Downloads.</source>
             <translation>ダウンロードの原始ファイルとスペースを確認してください.</translation>
         </message>
@@ -3527,12 +3671,16 @@
             <translation>順番アップは不可.ソースファイルと可用メモリを確認する.</translation>
         </message>
         <message>
-            <source>The queued file changed or could not be prepared. Remove it and add the current copy.</source>
-            <translation>列のファイルは変更または準備できませんでした.削除して現在のコピーを追加してください.</translation>
-        </message>
-        <message>
             <source>The queued download is unavailable.</source>
             <translation>排列のダウンロードは利用できません.</translation>
+        </message>
+        <message>
+            <source>The queued download folder is unavailable.</source>
+            <translation>The queued download folder is unavailable.</translation>
+        </message>
+        <message>
+            <source>Could not prepare the queued download in its destination folder.</source>
+            <translation>Could not prepare the queued download in its destination folder.</translation>
         </message>
         <message>
             <source>Could not prepare the queued download.</source>
@@ -3575,6 +3723,10 @@
             <translation>順番の転送結果は無効です</translation>
         </message>
         <message>
+            <source>Saved in the destination folder</source>
+            <translation>Saved in the destination folder</translation>
+        </message>
+        <message>
             <source>The transfer stopped or could not be saved.</source>
             <translation>転送は停止したか保存できなかった</translation>
         </message>
@@ -3587,20 +3739,16 @@
             <translation>送金も保存できないので 列に並ぶままです</translation>
         </message>
         <message>
-            <source>Unexpected queued upload reply.</source>
-            <translation>予想外の排列アップ応答.</translation>
-        </message>
-        <message>
-            <source>Queued upload could not be confirmed. Inspect its cloud destination before retrying.</source>
-            <translation>順番アップは確認できませんでした また試す前にクラウド目的地をチェックしてください</translation>
+            <source>Protected transfer queue unavailable.</source>
+            <translation>保護された転送列が利用できない</translation>
         </message>
         <message>
             <source>Upload refused. Check the cloud destination for a name collision.</source>
             <translation>ダウンロード拒否 クラウドの目的地を確認して</translation>
         </message>
         <message>
-            <source>Protected transfer queue unavailable.</source>
-            <translation>保護された転送列が利用できない</translation>
+            <source>Could not save the file in the destination folder.</source>
+            <translation>Could not save the file in the destination folder.</translation>
         </message>
         <message>
             <source>Could not clear private transfer staging.</source>
@@ -3715,10 +3863,6 @@
             <translation>ファイル要求の結果は確認できませんでした. 再試する前にMEGAでファイル要求を確認してください.</translation>
         </message>
         <message>
-            <source>MEGA declined the request. Check whether the folder already has a request, share or public link.</source>
-            <translation>MEGA は要求を拒否しました.フォルダには既に要求,共有または公開リンクがあるかどうかを確認してください.</translation>
-        </message>
-        <message>
             <source>This File Request is unavailable. Check its current status on MEGA.</source>
             <translation>このファイル要求は不可用です.MEGAで現在の状態を確認してください.</translation>
         </message>
@@ -3775,72 +3919,72 @@
             <translation>メガフィッシュはロックされています</translation>
         </message>
         <message>
-            <source>Cloud Drive</source>
-            <translation>クラウドドライブ</translation>
+            <source>Profile cleanup interrupted.</source>
+            <translation>プロファイルの整理が中断されました。</translation>
         </message>
         <message>
-            <source>Resume or remove the interrupted folder copy in Transfers.</source>
-            <translation>「転送」で、中断したフォルダーのコピーを再開するか取り消してください。</translation>
+            <source>Could not prepare this download. Check the file, destination, and available space.</source>
+            <translation>ダウンロードを準備できませんでした ファイル,目的地,利用可能なスペースを確認してください</translation>
         </message>
         <message>
-            <source>Not enough private preview space.</source>
-            <translation>プレビュー用のプライベート領域が不足しています。</translation>
+            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
+            <translation>選択したファイルを設定できませんでした.その名前,サイズ,権限と利用可能なRAMを確認してください.</translation>
         </message>
         <message>
-            <source>Moving encrypted offline storage…</source>
-            <translation>暗号化されたオフラインストレージを移動中…</translation>
+            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
+            <translation>ダウンロード拒否:ファイル変更,制限に達または保存不足.</translation>
         </message>
         <message>
-            <source>Phone</source>
-            <translation>端末</translation>
+            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
+            <translation>クラウド変更拒否:名前衝突,変更物件または利用不可の目的地</translation>
         </message>
         <message>
-            <source>Could not move the offline vault.</source>
-            <translation>オフライン保管庫を移動できませんでした。</translation>
+            <source>Device security code was not verified.</source>
+            <translation>端末のセキュリティコードを確認できませんでした。</translation>
         </message>
         <message>
-            <source>Open DriveFish M</source>
-            <translation>メガフィッシュを開ける</translation>
+            <source>Remove saved sign-in</source>
+            <translation>保存されたサインインを削除する</translation>
         </message>
         <message>
-            <source>Choose readable files or folders with distinct names.</source>
-            <translation>Choose readable files or folders with distinct names.</translation>
+            <source>Could not save this sign-in.</source>
+            <translation>このサインインを保存できませんでした。</translation>
         </message>
         <message>
-            <source>Upload selection complete.</source>
-            <translation>Upload selection complete.</translation>
+            <source>Finish the shared upload before saving this sign-in.</source>
+            <translation>サインインを保存する前に、共有ファイルのアップロードを完了してください。</translation>
         </message>
         <message>
-            <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
-            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
+            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
+            <translation>口座の詳細,MEGAメールリンクまたは復元キーを確認して再試してください.</translation>
         </message>
         <message>
-            <source>The default download folder is unavailable.</source>
-            <translation>The default download folder is unavailable.</translation>
+            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
+            <translation>公的なリンクやフォルダを開けられなかった.鍵,パスワード,リンクの有効期限を確認する.</translation>
         </message>
         <message>
-            <source>The queued download folder is unavailable.</source>
-            <translation>The queued download folder is unavailable.</translation>
+            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
+            <translation>メガは操作を拒否した 商品,許可と目的地を確認する</translation>
         </message>
         <message>
-            <source>Could not prepare the queued download in its destination folder.</source>
-            <translation>Could not prepare the queued download in its destination folder.</translation>
-        </message>
-        <message>
-            <source>Saved in the destination folder</source>
-            <translation>Saved in the destination folder</translation>
-        </message>
-        <message>
-            <source>Could not save the file in the destination folder.</source>
-            <translation>Could not save the file in the destination folder.</translation>
-        </message>
-        <message>
-            <source>Reconnect the memory card or restore the offline storage folder.</source>
-            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
+            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
+            <translation>MEGA は要求を拒否しました.フォルダには既に要求,共有または公開リンクがあるかどうかを確認してください.</translation>
         </message>
     </context>
     <context>
         <name>LiveAccountPage</name>
+        <message>
+            <source>Cloud drive</source>
+            <translation>クラウドドライブ</translation>
+        </message>
+        <message>
+            <source>Create MEGA account</source>
+            <translation>MEGAアカウントを作成する</translation>
+        </message>
+        <message>
+            <source>Recover MEGA account</source>
+            <translation>メガ口座回収</translation>
+        </message>
         <message>
             <source>Two-step verification</source>
             <translation>2段階の検証</translation>
@@ -3878,18 +4022,6 @@
             <translation>パスワードでサインインする</translation>
         </message>
         <message>
-            <source>Offline files</source>
-            <translation>オフラインファイル</translation>
-        </message>
-        <message>
-            <source>Remove saved sign-in</source>
-            <translation>保存されたサインインを削除する</translation>
-        </message>
-        <message>
-            <source>MEGA accounts</source>
-            <translation>メガ口座</translation>
-        </message>
-        <message>
             <source>Email address</source>
             <translation>メールアドレス</translation>
         </message>
@@ -3898,16 +4030,12 @@
             <translation>パスワード</translation>
         </message>
         <message>
+            <source>Remember sign-in</source>
+            <translation>サインインを覚えておきましょう</translation>
+        </message>
+        <message>
             <source>Sign in</source>
             <translation>登録する</translation>
-        </message>
-        <message>
-            <source>Create MEGA account</source>
-            <translation>MEGAアカウントを作成する</translation>
-        </message>
-        <message>
-            <source>Recover MEGA account</source>
-            <translation>メガ口座回収</translation>
         </message>
         <message>
             <source>Authentication code</source>
@@ -3922,6 +4050,22 @@
             <translation>登録をキャンセル</translation>
         </message>
         <message>
+            <source>Clean up saved profile</source>
+            <translation>保存済みプロファイルを整理</translation>
+        </message>
+        <message>
+            <source>Start a fresh sign-in</source>
+            <translation>新しくサインイン</translation>
+        </message>
+        <message>
+            <source>Offline files</source>
+            <translation>オフラインファイル</translation>
+        </message>
+        <message>
+            <source>MEGA accounts</source>
+            <translation>メガ口座</translation>
+        </message>
+        <message>
             <source>The cloud drive could not load.</source>
             <translation>クラウドドライブが充電できませんでした</translation>
         </message>
@@ -3929,16 +4073,16 @@
             <source>Sign out</source>
             <translation>署名する</translation>
         </message>
-        <message>
-            <source>Cloud drive</source>
-            <translation>クラウドドライブ</translation>
-        </message>
     </context>
     <context>
         <name>MediaViewport</name>
         <message>
             <source>%1 / %2</source>
             <translation>%1 / %2</translation>
+        </message>
+        <message>
+            <source>Loading media…</source>
+            <translation>メディアを読み込み中…</translation>
         </message>
         <message>
             <source>Back 15 seconds</source>
@@ -3955,10 +4099,6 @@
         <message>
             <source>Forward 15 seconds</source>
             <translation>前へ15秒</translation>
-        </message>
-        <message>
-            <source>Loading media…</source>
-            <translation>メディアを読み込み中…</translation>
         </message>
     </context>
     <context>
@@ -3988,16 +4128,16 @@
             <translation>このPDFプレビューでは Sailfish ドキュメントのPDFビューヤーを使用しています.</translation>
         </message>
         <message>
+            <source>This video could not be played here. Try opening it in Sailfish.</source>
+            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
+        </message>
+        <message>
             <source>This file could not be opened in DriveFish M.</source>
             <translation>このファイルはDriveFishで開けられなかった.</translation>
         </message>
         <message>
             <source>Open in Sailfish</source>
             <translation>帆魚で開いている</translation>
-        </message>
-        <message>
-            <source>This video could not be played here. Try opening it in Sailfish.</source>
-            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
     </context>
     <context>
@@ -4045,6 +4185,14 @@
     <context>
         <name>OfflineFilePage</name>
         <message>
+            <source>Details</source>
+            <translation>詳細</translation>
+        </message>
+        <message>
+            <source>Actions</source>
+            <translation>行動</translation>
+        </message>
+        <message>
             <source>Preview in DriveFish M</source>
             <translation>メガフィッシュのプレビュー</translation>
         </message>
@@ -4063,14 +4211,6 @@
         <message>
             <source>Upload edit as a new cloud version</source>
             <translation>新しいクラウドバージョンとして編集をアップロードする</translation>
-        </message>
-        <message>
-            <source>Details</source>
-            <translation>詳細</translation>
-        </message>
-        <message>
-            <source>Actions</source>
-            <translation>行動</translation>
         </message>
         <message>
             <source>Sync now</source>
@@ -4104,36 +4244,12 @@
             <translation>保存する</translation>
         </message>
         <message>
-            <source>Maximum saved data</source>
-            <translation>最大保存されたデータ</translation>
-        </message>
-        <message>
-            <source>Saved offline</source>
-            <translation>オフライン用に保存済み</translation>
-        </message>
-        <message>
-            <source>Available on %1</source>
-            <translation>%1 の空き容量</translation>
-        </message>
-        <message>
             <source>Move</source>
             <translation>移動</translation>
         </message>
         <message>
             <source>Storage</source>
             <translation>貯蔵</translation>
-        </message>
-        <message>
-            <source>%1 kept free</source>
-            <translation>%1 の空き容量を確保</translation>
-        </message>
-        <message>
-            <source>Move encrypted files locally.</source>
-            <translation>暗号化されたファイルを端末内で移動します。</translation>
-        </message>
-        <message>
-            <source>Not enough free space.</source>
-            <translation>空き容量が足りません。</translation>
         </message>
         <message>
             <source>Choose a storage folder</source>
@@ -4143,125 +4259,29 @@
             <source>Internal storage</source>
             <translation>Internal storage</translation>
         </message>
+        <message>
+            <source>Maximum saved data</source>
+            <translation>最大保存されたデータ</translation>
+        </message>
+        <message>
+            <source>%1 kept free</source>
+            <translation>%1 の空き容量を確保</translation>
+        </message>
+        <message>
+            <source>Not enough free space.</source>
+            <translation>空き容量が足りません。</translation>
+        </message>
+        <message>
+            <source>Saved offline</source>
+            <translation>オフライン用に保存済み</translation>
+        </message>
+        <message>
+            <source>Available on %1</source>
+            <translation>%1 の空き容量</translation>
+        </message>
     </context>
     <context>
         <name>OfflinePage</name>
-        <message>
-            <source>Copy diagnostic report</source>
-            <translation>診断報告のコピー</translation>
-        </message>
-        <message>
-            <source>Unlock offline storage</source>
-            <translation>オフラインストレージを解除</translation>
-        </message>
-        <message>
-            <source>Remember sign-in</source>
-            <translation>サインインを覚えておきましょう</translation>
-        </message>
-        <message>
-            <source>In Drive, use an item's actions to save it for offline access. Tap Sync now here to refresh a copy.</source>
-            <translation>ドライブでは,アイテムのアクションを使用してオフラインアクセスのために保存します.コピーを更新するには,ここでシグネージをクリックしてください.</translation>
-        </message>
-        <message>
-            <source>Search offline files</source>
-            <translation>オフラインファイル検索</translation>
-        </message>
-        <message>
-            <source>Local edit</source>
-            <translation>地方編集</translation>
-        </message>
-        <message>
-            <source>%1 files · %2</source>
-            <translation>%1 ファイル · %2</translation>
-        </message>
-        <message>
-            <source>Sync now</source>
-            <translation>シンkronise</translation>
-        </message>
-        <message>
-            <source>Export folder to Downloads</source>
-            <translation>ダウンロードにフォルダを輸出する</translation>
-        </message>
-        <message>
-            <source>Exporting offline folder</source>
-            <translation>オフラインフォルダを輸出する</translation>
-        </message>
-        <message>
-            <source>Remove offline copy</source>
-            <translation>オフラインコピーを削除</translation>
-        </message>
-        <message>
-            <source>Removing offline copy</source>
-            <translation>オフラインコピーを取り除く</translation>
-        </message>
-        <message>
-            <source>No matching offline files.</source>
-            <translation>ファイルがオフラインで一致しない</translation>
-        </message>
-        <message>
-            <source>Nothing here yet.</source>
-            <translation>まだ何もない</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>移転</translation>
-        </message>
-        <message>
-            <source>Queue · %1</source>
-            <translation>排列 · %1</translation>
-        </message>
-        <message>
-            <source>Sync and backup</source>
-            <translation>シンクロ化とバックアップ</translation>
-        </message>
-        <message>
-            <source>The download will continue when the connection returns.</source>
-            <translation>接続が戻るとダウンロードは続きます</translation>
-        </message>
-        <message>
-            <source>The queue will retry when the connection returns.</source>
-            <translation>接続が戻ると 列は再起動します</translation>
-        </message>
-        <message>
-            <source>Clear search</source>
-            <translation>検索をクリア</translation>
-        </message>
-        <message>
-            <source>Offline</source>
-            <translation>オンライン</translation>
-        </message>
-        <message>
-            <source>Queue and history</source>
-            <translation>キューと履歴</translation>
-        </message>
-        <message>
-            <source>%1 conflicts to review</source>
-            <translation>%1 検討すべき紛争</translation>
-        </message>
-        <message>
-            <source>Two-way sync</source>
-            <translation>双方向同期</translation>
-        </message>
-        <message>
-            <source>Camera backup</source>
-            <translation>カメラバックアップ</translation>
-        </message>
-        <message>
-            <source>Saved on this phone</source>
-            <translation>この端末に保存済み</translation>
-        </message>
-        <message>
-            <source>Storage</source>
-            <translation>貯蔵</translation>
-        </message>
-        <message>
-            <source>Offline storage</source>
-            <translation>オフライン貯蔵</translation>
-        </message>
-        <message>
-            <source>Available offline</source>
-            <translation>オフラインで利用可能</translation>
-        </message>
         <message>
             <source>All files</source>
             <translation>All files</translation>
@@ -4287,8 +4307,80 @@
             <translation>資料庫</translation>
         </message>
         <message>
+            <source>Local edit</source>
+            <translation>地方編集</translation>
+        </message>
+        <message>
+            <source>%1 files · %2</source>
+            <translation>%1 ファイル · %2</translation>
+        </message>
+        <message>
+            <source>Search offline files</source>
+            <translation>オフラインファイル検索</translation>
+        </message>
+        <message>
+            <source>Clear search</source>
+            <translation>検索をクリア</translation>
+        </message>
+        <message>
+            <source>Sync now</source>
+            <translation>シンkronise</translation>
+        </message>
+        <message>
+            <source>Export folder to Downloads</source>
+            <translation>ダウンロードにフォルダを輸出する</translation>
+        </message>
+        <message>
+            <source>Exporting offline folder</source>
+            <translation>オフラインフォルダを輸出する</translation>
+        </message>
+        <message>
+            <source>Remove offline copy</source>
+            <translation>オフラインコピーを削除</translation>
+        </message>
+        <message>
+            <source>Removing offline copy</source>
+            <translation>オフラインコピーを取り除く</translation>
+        </message>
+        <message>
+            <source>Copy diagnostic report</source>
+            <translation>診断報告のコピー</translation>
+        </message>
+        <message>
+            <source>Offline</source>
+            <translation>オンライン</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>移転</translation>
+        </message>
+        <message>
+            <source>Sync and backup</source>
+            <translation>シンクロ化とバックアップ</translation>
+        </message>
+        <message>
+            <source>Offline storage</source>
+            <translation>オフライン貯蔵</translation>
+        </message>
+        <message>
+            <source>Unlock offline storage</source>
+            <translation>オフラインストレージを解除</translation>
+        </message>
+        <message>
+            <source>Remember sign-in</source>
+            <translation>サインインを覚えておきましょう</translation>
+        </message>
+        <message>
             <source>File type</source>
             <translation>ファイルタイプ</translation>
+        </message>
+        <message>
+            <source>No matching offline files.</source>
+            <translation>ファイルがオフラインで一致しない</translation>
+        </message>
+        <message>
+            <source>Nothing here yet.</source>
+            <translation>まだ何もない</translation>
         </message>
     </context>
     <context>
@@ -4407,12 +4499,12 @@
             <translation>解鎖する</translation>
         </message>
         <message>
-            <source>%1 of %2</source>
-            <translation>%1 のうち%2</translation>
-        </message>
-        <message>
             <source>Previous</source>
             <translation>前記</translation>
+        </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation>%1 のうち%2</translation>
         </message>
         <message>
             <source>Next</source>
@@ -4500,6 +4592,48 @@
         <message>
             <source>Storage</source>
             <translation>貯蔵</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewZoom</name>
+        <message>
+            <source>Zoom out</source>
+            <translation>Zoom out</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Reset zoom</source>
+            <translation>Reset zoom</translation>
+        </message>
+        <message>
+            <source>Zoom in</source>
+            <translation>拡大する</translation>
+        </message>
+    </context>
+    <context>
+        <name>ProfileCleanupDialog</name>
+        <message>
+            <source>Clean up saved profile</source>
+            <translation>保存済みプロファイルを整理</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>継続する</translation>
+        </message>
+        <message>
+            <source>Delete encrypted offline copies</source>
+            <translation>暗号化したオフラインコピーを削除</translation>
+        </message>
+        <message>
+            <source>Remove %1 from this phone?</source>
+            <translation>この端末から %1 を削除しますか？</translation>
+        </message>
+        <message>
+            <source>Removing the offline key makes any remaining copies unreadable.</source>
+            <translation>オフラインキーを削除すると、残りのコピーは読み取れなくなります。</translation>
         </message>
     </context>
     <context>
@@ -4647,12 +4781,20 @@
             <translation>ダウンロードの進捗を排除する</translation>
         </message>
         <message>
+            <source>Check cloud destination</source>
+            <translation>クラウドの保存先を確認</translation>
+        </message>
+        <message>
             <source>Retry now</source>
             <translation>もう一度やってみよう</translation>
         </message>
         <message>
             <source>Run this transfer next</source>
             <translation>次はこの転送を実行</translation>
+        </message>
+        <message>
+            <source>Allow upload retry</source>
+            <translation>アップロードの再試行を許可</translation>
         </message>
         <message>
             <source>Move to front</source>
@@ -4665,14 +4807,6 @@
         <message>
             <source>Remove from queue</source>
             <translation>列から削除</translation>
-        </message>
-        <message>
-            <source>Allow upload retry</source>
-            <translation>アップロードの再試行を許可</translation>
-        </message>
-        <message>
-            <source>Check cloud destination</source>
-            <translation>クラウドの保存先を確認</translation>
         </message>
     </context>
     <context>
@@ -4698,6 +4832,10 @@
             <translation>選択されたアカウントは,回収を待っている間に安全なストレージ操作が可能です.</translation>
         </message>
         <message>
+            <source>Secure storage did not confirm the change. Restart the phone before recovery.</source>
+            <translation>安全な貯蔵庫では変更を確認できませんでした</translation>
+        </message>
+        <message>
             <source>The saved account needs recovery.</source>
             <translation>保存されたアカウントは復元が必要.</translation>
         </message>
@@ -4714,16 +4852,16 @@
             <translation>保存されたログインを再確認してください</translation>
         </message>
         <message>
-            <source>Secure storage did not confirm the change. Restart the phone before recovery.</source>
-            <translation>安全な貯蔵庫では変更を確認できませんでした</translation>
-        </message>
-        <message>
             <source>Secure storage request refused.</source>
             <translation>安全な保管の要請が拒否されました</translation>
         </message>
         <message>
             <source>Secure storage outcome uncertain (service code %1). Restart the phone before recovery. Revoke uncertain remote sessions in the official client.</source>
             <translation>セキュリティストレージ結果は不確実 (サービスコード%1). リリカバリー前に電話を再起動.公式クライアントで不確定のリモートセッションをキャンセル.</translation>
+        </message>
+        <message>
+            <source>This saved sign-in has no offline storage key.</source>
+            <translation>この保存されたログインにはオフラインストレージキーがありません.</translation>
         </message>
         <message>
             <source>Retry the saved sign-in to authenticate.</source>
@@ -4782,10 +4920,6 @@
             <translation>画面をロックすることで解鎖が断たれた.</translation>
         </message>
         <message>
-            <source>This saved sign-in has no offline storage key.</source>
-            <translation>この保存されたログインにはオフラインストレージキーがありません.</translation>
-        </message>
-        <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
             <translation>保存されたMEGAセッションは無効です.パスワードでログインを選択してください.</translation>
         </message>
@@ -4805,9 +4939,25 @@
             <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
             <translation>解鎖中断された メガフィッシュを開いて画面を解鎖してもう一度試してみてください</translation>
         </message>
+        <message>
+            <source>This saved profile belongs to a different app identity.</source>
+            <translation>この保存済みプロファイルは別のアプリ ID に属しています。</translation>
+        </message>
+        <message>
+            <source>Sailfish Secrets denied profile removal.</source>
+            <translation>Sailfish Secrets がプロファイルの削除を拒否しました。</translation>
+        </message>
+        <message>
+            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
+            <translation>サインインを削除しました。オフラインコピーも削除するには、もう一度整理を実行してください。</translation>
+        </message>
     </context>
     <context>
         <name>RememberedSignInPage</name>
+        <message>
+            <source>Unlock offline storage</source>
+            <translation>オフラインストレージを解除</translation>
+        </message>
         <message>
             <source>Remember sign-in</source>
             <translation>サインインを覚えておきましょう</translation>
@@ -4821,24 +4971,12 @@
             <translation>MEGAにサインインして ここに戻る</translation>
         </message>
         <message>
-            <source>Wait for the current operation to finish.</source>
-            <translation>作業が終わるまで待って</translation>
-        </message>
-        <message>
-            <source>Save a protected session and enable encrypted offline storage.</source>
-            <translation>保護されたセッションを保存し,暗号化されたオフラインストレージを有効にします.</translation>
-        </message>
-        <message>
             <source>Update saved sign-in</source>
             <translation>保存されたログインを更新する</translation>
         </message>
         <message>
             <source>Save this sign-in</source>
             <translation>このサインインを保存</translation>
-        </message>
-        <message>
-            <source>Unlock offline storage</source>
-            <translation>オフラインストレージを解除</translation>
         </message>
         <message>
             <source>Open Offline files</source>
@@ -4882,10 +5020,6 @@
         <message>
             <source>Keep download progress</source>
             <translation>ダウンロードの進行を継続する</translation>
-        </message>
-        <message>
-            <source>Keep a private partial file in the destination so this download can continue after an interruption.</source>
-            <translation>目的地で部分ファイルを保存して,中断後もダウンロードが継続できます.</translation>
         </message>
         <message>
             <source>Choose destination</source>
@@ -5144,12 +5278,12 @@
             <translation>オフラインで利用可能</translation>
         </message>
         <message>
-            <source>Remove from favourites</source>
-            <translation>好きなものから削除</translation>
-        </message>
-        <message>
             <source>Add to favourites</source>
             <translation>好きなものに追加</translation>
+        </message>
+        <message>
+            <source>Remove from favourites</source>
+            <translation>好きなものから削除</translation>
         </message>
         <message>
             <source>Move to Rubbish Bin</source>
@@ -5170,6 +5304,25 @@
         <message>
             <source>Items</source>
             <translation>商品</translation>
+        </message>
+    </context>
+    <context>
+        <name>SelectionControls</name>
+        <message>
+            <source>Exit selection</source>
+            <translation>出口選択</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <translation>どれも</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Clear</translation>
+        </message>
+        <message>
+            <source>Actions</source>
+            <translation>行動</translation>
         </message>
     </context>
     <context>
@@ -5195,24 +5348,24 @@
             <translation>確認する</translation>
         </message>
         <message>
-            <source>Save this MEGA session with the existing offline encryption key.</source>
-            <translation>このMEGAセッションを既存のオフライン暗号化キーで保存します.</translation>
-        </message>
-        <message>
-            <source>Sailfish protects your saved sign-in and offline encryption key. DriveFish M will try to resume automatically when your phone is unlocked.</source>
-            <translation>サイルフィッシュは保存されたログイン・インとオフライン暗号キーを保護します. メガフィッシュは,携帯電話がロック解除されると自動的に再開しようとします.</translation>
-        </message>
-        <message>
-            <source>End the current MEGA session.</source>
-            <translation>終了する</translation>
-        </message>
-        <message>
             <source>Remove the saved credential and offline key from this phone. The remote MEGA session stays active.</source>
             <translation>この電話から保存された認証とオフラインキーを削除します. リモートMEGAセッションは有効になります.</translation>
         </message>
     </context>
     <context>
         <name>SettingsPage</name>
+        <message>
+            <source>About</source>
+            <translation>について</translation>
+        </message>
+        <message>
+            <source>DriveFish M %1</source>
+            <translation>DriveFish M %1</translation>
+        </message>
+        <message>
+            <source>Copy diagnostic report</source>
+            <translation>診断報告のコピー</translation>
+        </message>
         <message>
             <source>Settings</source>
             <translation>設定</translation>
@@ -5226,12 +5379,24 @@
             <translation>顔</translation>
         </message>
         <message>
-            <source>Ambience, file layout and text size</source>
-            <translation>環境,ファイルレイアウトとテキストサイズ</translation>
+            <source>Storage</source>
+            <translation>貯蔵</translation>
+        </message>
+        <message>
+            <source>Account</source>
+            <translation>アカウント</translation>
+        </message>
+        <message>
+            <source>MEGA account</source>
+            <translation>メガ口座</translation>
         </message>
         <message>
             <source>Language</source>
             <translation>言語</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>移転</translation>
         </message>
         <message>
             <source>Privacy and security</source>
@@ -5268,46 +5433,6 @@
         <message>
             <source>Not saved</source>
             <translation>保存されていない</translation>
-        </message>
-        <message>
-            <source>Device authentication protects remembered credentials. The worker is cleared on screen-off or touch lock; with automatic background sync off, ordinary app switching retains the worker for up to five minutes.</source>
-            <translation>デバイス認証は記憶された認証情報を保護します.作業員はスクリーンオフまたはタッチロックでクリアされます.自動的な背景同期をオフにすると,通常のアプリの切り替えにより作業員が最大5分まで保持されます.</translation>
-        </message>
-        <message>
-            <source>About</source>
-            <translation>について</translation>
-        </message>
-        <message>
-            <source>DriveFish M %1</source>
-            <translation>DriveFish M %1</translation>
-        </message>
-        <message>
-            <source>Copy diagnostic report</source>
-            <translation>診断報告のコピー</translation>
-        </message>
-        <message>
-            <source>MEGA account</source>
-            <translation>メガ口座</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>移転</translation>
-        </message>
-        <message>
-            <source>Account</source>
-            <translation>アカウント</translation>
-        </message>
-        <message>
-            <source>Cloud storage</source>
-            <translation>クラウドストレージ</translation>
-        </message>
-        <message>
-            <source>Storage</source>
-            <translation>貯蔵</translation>
-        </message>
-        <message>
-            <source>Download and sync folders</source>
-            <translation>Download and sync folders</translation>
         </message>
     </context>
     <context>
@@ -5404,6 +5529,41 @@ Close and reopen the app.</source>
         </message>
     </context>
     <context>
+        <name>StorageSettingsPage</name>
+        <message>
+            <source>Storage</source>
+            <translation>貯蔵</translation>
+        </message>
+        <message>
+            <source>Default download folder</source>
+            <translation>Default download folder</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>ダウンロード</translation>
+        </message>
+        <message>
+            <source>Default sync folder</source>
+            <translation>Default sync folder</translation>
+        </message>
+        <message>
+            <source>Documents/DriveFish M</source>
+            <translation>Documents/DriveFish M</translation>
+        </message>
+        <message>
+            <source>Reset default folders</source>
+            <translation>Reset default folders</translation>
+        </message>
+        <message>
+            <source>Offline storage</source>
+            <translation>オフライン貯蔵</translation>
+        </message>
+        <message>
+            <source>Unlock offline storage</source>
+            <translation>オフラインストレージを解除</translation>
+        </message>
+    </context>
+    <context>
         <name>SyncComparisonPage</name>
         <message>
             <source>Compare copies</source>
@@ -5453,6 +5613,10 @@ Close and reopen the app.</source>
             <translation>ダウンロードのみの同期</translation>
         </message>
         <message>
+            <source>Choose device or memory card folder</source>
+            <translation>Choose device or memory card folder</translation>
+        </message>
+        <message>
             <source>Camera roll</source>
             <translation>カメラロール</translation>
         </message>
@@ -5479,10 +5643,6 @@ Close and reopen the app.</source>
         <message>
             <source>Sync changes in both directions. The local folder is readable by other apps. Use Offline files for an encrypted local copy.</source>
             <translation>ローカルフォルダは他のアプリで読み取れる.暗号化されたローカルコピーのためにオフラインファイルを使用します.</translation>
-        </message>
-        <message>
-            <source>Choose device or memory card folder</source>
-            <translation>Choose device or memory card folder</translation>
         </message>
     </context>
     <context>
@@ -5706,30 +5866,37 @@ Close and reopen the app.</source>
         </message>
     </context>
     <context>
-        <name>SyncsPage</name>
-        <message>
-            <source>Camera backup</source>
-            <translation>カメラバックアップ</translation>
-        </message>
+        <name>SyncSettingsPage</name>
         <message>
             <source>Sync and backup</source>
             <translation>シンクロ化とバックアップ</translation>
         </message>
         <message>
-            <source>Unlock remembered sign-in to manage sync.</source>
-            <translation>シンクロを管理するために記憶されたログインを解除します</translation>
+            <source>Automatic sync</source>
+            <translation>自動同期</translation>
         </message>
         <message>
-            <source>Choose where to back up photos and videos from your camera roll.</source>
-            <translation>カメラのロールから写真やビデオをバックアップする場所を選択してください.</translation>
+            <source>Sync while minimised</source>
+            <translation>シンクロ化が最小限に</translation>
         </message>
         <message>
-            <source>Open a folder in Drive and choose Folder actions to set up sync.</source>
-            <translation>ドライブでフォルダを開いて,シグネージ設定するフォルダーアクションを選択します.</translation>
+            <source>Automatic sync on Wi-Fi only</source>
+            <translation>自動同期 Wi-Fiのみ</translation>
         </message>
+        <message>
+            <source>Sync while locked or closed</source>
+            <translation>鍵を閉じて/閉じている間に同期する</translation>
+        </message>
+    </context>
+    <context>
+        <name>SyncsPage</name>
         <message>
             <source>Add camera backup</source>
             <translation>カメラバックアップを追加</translation>
+        </message>
+        <message>
+            <source>Set up sync</source>
+            <translation>シンクロを設定</translation>
         </message>
         <message>
             <source>Automatic sync settings</source>
@@ -5740,16 +5907,28 @@ Close and reopen the app.</source>
             <translation>動力同期を停止する</translation>
         </message>
         <message>
+            <source>Camera backup</source>
+            <translation>カメラバックアップ</translation>
+        </message>
+        <message>
+            <source>Sync and backup</source>
+            <translation>シンクロ化とバックアップ</translation>
+        </message>
+        <message>
+            <source>Browse Drive from Files</source>
+            <translation>「ファイル」からドライブを閲覧</translation>
+        </message>
+        <message>
+            <source>Download-only sync</source>
+            <translation>ダウンロードのみの同期</translation>
+        </message>
+        <message>
             <source>%1 conflicts to review</source>
             <translation>%1 検討すべき紛争</translation>
         </message>
         <message>
             <source>Paused</source>
             <translation>休憩</translation>
-        </message>
-        <message>
-            <source>Download-only sync</source>
-            <translation>ダウンロードのみの同期</translation>
         </message>
         <message>
             <source>Upload-only backup</source>
@@ -5815,14 +5994,6 @@ Close and reopen the app.</source>
             <source>Resolve conflict</source>
             <translation>紛争を解決する</translation>
         </message>
-        <message>
-            <source>Browse Drive from Files</source>
-            <translation>「ファイル」からドライブを閲覧</translation>
-        </message>
-        <message>
-            <source>Set up sync</source>
-            <translation>シンクロを設定</translation>
-        </message>
     </context>
     <context>
         <name>TransferDetailsPage</name>
@@ -5867,10 +6038,76 @@ Close and reopen the app.</source>
         </message>
     </context>
     <context>
+        <name>TransferSettingsPage</name>
+        <message>
+            <source>Transfers</source>
+            <translation>移転</translation>
+        </message>
+        <message>
+            <source>Download location</source>
+            <translation>ダウンロード場所</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>ダウンロード</translation>
+        </message>
+        <message>
+            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep DriveFish M open during transfers.</source>
+            <translation>移動中にDriveFishを開いておく.</translation>
+        </message>
+        <message>
+            <source>Transfer speed limits</source>
+            <translation>転送速度制限</translation>
+        </message>
+        <message>
+            <source>Manual transfers on Wi-Fi only</source>
+            <translation>ワイ・ファイでの手動転送のみ</translation>
+        </message>
+        <message>
+            <source>Continue queue after a failed transfer</source>
+            <translation>転送失敗後,並列を継続する</translation>
+        </message>
+        <message>
+            <source>Parallel queue transfers</source>
+            <translation>並行列の移転</translation>
+        </message>
+        <message>
+            <source>Keep download progress</source>
+            <translation>ダウンロードの進行を継続する</translation>
+        </message>
+        <message>
+            <source>Keep upload progress</source>
+            <translation>アップロードの進捗を保存</translation>
+        </message>
+    </context>
+    <context>
+        <name>TransferSummary</name>
+        <message>
+            <source>Downloading</source>
+            <translation>ダウンロード</translation>
+        </message>
+        <message>
+            <source>Uploading</source>
+            <translation>ダウンロード</translation>
+        </message>
+    </context>
+    <context>
         <name>TransfersPage</name>
+        <message>
+            <source>Remove interrupted folder copy</source>
+            <translation>中断したフォルダーのコピーを取り消す</translation>
+        </message>
         <message>
             <source>Stop waiting for a connection</source>
             <translation>連絡を待つのをやめろ</translation>
+        </message>
+        <message>
+            <source>Pause after active files</source>
+            <translation>活性ファイル終了後,停止</translation>
+        </message>
+        <message>
+            <source>Run queue</source>
+            <translation>列を実行する</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
@@ -5879,10 +6116,6 @@ Close and reopen the app.</source>
         <message>
             <source>Clearing transfer history</source>
             <translation>清算転送履歴</translation>
-        </message>
-        <message>
-            <source>Pause after active files</source>
-            <translation>活性ファイル終了後,停止</translation>
         </message>
         <message>
             <source>Transfers</source>
@@ -5895,70 +6128,6 @@ Close and reopen the app.</source>
         <message>
             <source>History</source>
             <translation>歴史</translation>
-        </message>
-        <message>
-            <source>Resume file</source>
-            <translation>履歴ファイル</translation>
-        </message>
-        <message>
-            <source>Pause file</source>
-            <translation>パウズファイル</translation>
-        </message>
-        <message>
-            <source>Cancel transfer</source>
-            <translation>移転をキャンセル</translation>
-        </message>
-        <message>
-            <source>The download will continue when the connection returns.</source>
-            <translation>接続が戻るとダウンロードは続きます</translation>
-        </message>
-        <message>
-            <source>Queue · %1</source>
-            <translation>排列 · %1</translation>
-        </message>
-        <message>
-            <source>Run queue</source>
-            <translation>列を実行する</translation>
-        </message>
-        <message>
-            <source>No files in the queue.</source>
-            <translation>列にファイルはない</translation>
-        </message>
-        <message>
-            <source>Unlock offline storage to use the transfer queue.</source>
-            <translation>転送列を使用するためにオフラインストレージをロックします</translation>
-        </message>
-        <message>
-            <source>Current transfer</source>
-            <translation>流動転送</translation>
-        </message>
-        <message>
-            <source>Queued</source>
-            <translation>排列</translation>
-        </message>
-        <message>
-            <source>Recent transfers</source>
-            <translation>最近の移転</translation>
-        </message>
-        <message>
-            <source>Finished transfers appear here.</source>
-            <translation>完成した移転はここにあります</translation>
-        </message>
-        <message>
-            <source>Allow upload retry</source>
-            <translation>アップロードの再試行を許可</translation>
-        </message>
-        <message>
-            <source>Check cloud destination</source>
-            <translation>クラウドの保存先を確認</translation>
-        </message>
-        <message>
-            <source>Remove interrupted folder copy</source>
-            <translation>中断したフォルダーのコピーを取り消す</translation>
-        </message>
-        <message>
-            <source>Resume folder copy</source>
-            <translation>フォルダーのコピーを再開</translation>
         </message>
         <message>
             <source>Transfer type</source>
@@ -5981,8 +6150,64 @@ Close and reopen the app.</source>
             <translation>Filter by filename</translation>
         </message>
         <message>
+            <source>Current transfer</source>
+            <translation>流動転送</translation>
+        </message>
+        <message>
+            <source>Resume file</source>
+            <translation>履歴ファイル</translation>
+        </message>
+        <message>
+            <source>Pause file</source>
+            <translation>パウズファイル</translation>
+        </message>
+        <message>
+            <source>Cancel transfer</source>
+            <translation>移転をキャンセル</translation>
+        </message>
+        <message>
+            <source>The download will continue when the connection returns.</source>
+            <translation>接続が戻るとダウンロードは続きます</translation>
+        </message>
+        <message>
+            <source>Resume folder copy</source>
+            <translation>フォルダーのコピーを再開</translation>
+        </message>
+        <message>
+            <source>Allow upload retry</source>
+            <translation>アップロードの再試行を許可</translation>
+        </message>
+        <message>
+            <source>Check cloud destination</source>
+            <translation>クラウドの保存先を確認</translation>
+        </message>
+        <message>
+            <source>Recent transfers</source>
+            <translation>最近の移転</translation>
+        </message>
+        <message>
+            <source>Queue · %1</source>
+            <translation>排列 · %1</translation>
+        </message>
+        <message>
+            <source>Queued</source>
+            <translation>排列</translation>
+        </message>
+        <message>
             <source>No matching transfers.</source>
             <translation>No matching transfers.</translation>
+        </message>
+        <message>
+            <source>Finished transfers appear here.</source>
+            <translation>完成した移転はここにあります</translation>
+        </message>
+        <message>
+            <source>No files in the queue.</source>
+            <translation>列にファイルはない</translation>
+        </message>
+        <message>
+            <source>Unlock offline storage to use the transfer queue.</source>
+            <translation>転送列を使用するためにオフラインストレージをロックします</translation>
         </message>
     </context>
     <context>
@@ -6024,22 +6249,6 @@ Close and reopen the app.</source>
             <translation>1つのフォルダをアップ</translation>
         </message>
         <message>
-            <source>Files and folders</source>
-            <translation>ファイルとフォルダ</translation>
-        </message>
-        <message>
-            <source>No eligible files here.</source>
-            <translation>ファイルは入らない</translation>
-        </message>
-        <message>
-            <source>Clear %1 selected</source>
-            <translation>クリア %1 選択</translation>
-        </message>
-        <message>
-            <source>Selected</source>
-            <translation>選択した</translation>
-        </message>
-        <message>
             <source>Deselect this folder</source>
             <translation>Deselect this folder</translation>
         </message>
@@ -6048,12 +6257,28 @@ Close and reopen the app.</source>
             <translation>Select this folder</translation>
         </message>
         <message>
+            <source>Files and folders</source>
+            <translation>ファイルとフォルダ</translation>
+        </message>
+        <message>
+            <source>No eligible files here.</source>
+            <translation>ファイルは入らない</translation>
+        </message>
+        <message>
             <source>Select a file up to 8 GiB.</source>
             <translation>Select a file up to 8 GiB.</translation>
         </message>
         <message>
             <source>Open a folder to browse it, or tap its selection icon.</source>
             <translation>Open a folder to browse it, or tap its selection icon.</translation>
+        </message>
+        <message>
+            <source>Clear %1 selected</source>
+            <translation>クリア %1 選択</translation>
+        </message>
+        <message>
+            <source>Selected</source>
+            <translation>選択した</translation>
         </message>
         <message>
             <source>Deselect folder</source>
@@ -6104,304 +6329,10 @@ Close and reopen the app.</source>
         </message>
     </context>
     <context>
-        <name>DriveFilesPage</name>
-        <message>
-            <source>Browse Drive from Files</source>
-            <translation>「ファイル」からドライブを閲覧</translation>
-        </message>
-        <message>
-            <source>Copy folder path</source>
-            <translation>フォルダーのパスをコピー</translation>
-        </message>
-        <message>
-            <source>Download-only sync</source>
-            <translation>ダウンロードのみの同期</translation>
-        </message>
-        <message>
-            <source>Live MEGA Drive</source>
-            <translation>MEGA ドライブに直接アクセス</translation>
-        </message>
-        <message>
-            <source>Local folder</source>
-            <translation>ローカルフォルダー</translation>
-        </message>
-        <message>
-            <source>Open local folder</source>
-            <translation>ローカルフォルダを開く</translation>
-        </message>
-        <message>
-            <source>Sync now</source>
-            <translation>シンkronise</translation>
-        </message>
-        <message>
-            <source>Choose cloud folder</source>
-            <translation>クラウドのフォルダーを選択</translation>
-        </message>
-    </context>
-    <context>
-        <name>SyncSettingsPage</name>
-        <message>
-            <source>Sync and backup</source>
-            <translation>シンクロ化とバックアップ</translation>
-        </message>
-        <message>
-            <source>Automatic sync</source>
-            <translation>自動同期</translation>
-        </message>
-        <message>
-            <source>Watch local sync folders and check for cloud changes on each pair’s schedule. Offline copies refresh every 15 minutes.</source>
-            <translation>ローカルシシンクロンフォルダーを見て,各ペアのスケジュールにクラウド変更を確認します.オフラインコピーが15分ごとに更新されます.</translation>
-        </message>
-        <message>
-            <source>Sync while minimized</source>
-            <translation>シンクロ化が最小限に</translation>
-        </message>
-        <message>
-            <source>Runs while DriveFish M is open and the screen is unlocked. Pauses when the screen turns off.</source>
-            <translation>メガフィッシュが開いている間でも動作し 画面がロックされていない時も止まります</translation>
-        </message>
-        <message>
-            <source>Automatic sync on Wi-Fi only</source>
-            <translation>自動同期 Wi-Fiのみ</translation>
-        </message>
-        <message>
-            <source>Sync while locked or closed</source>
-            <translation>鍵を閉じて/閉じている間に同期する</translation>
-        </message>
-        <message>
-            <source>Allows the background service to use this account’s saved MEGA session and sync folders while the phone is awake. Sailfish must make the saved credential available without a prompt.</source>
-            <translation>フォンが覚醒している間に,このアカウントの保存されたMEGAセッションを使用し,電話を同期する背景サービスが許可されます.Sailfishは,保存された認証を提示なしに利用する必要があります.</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSettingsPage</name>
-        <message>
-            <source>Transfers</source>
-            <translation>移転</translation>
-        </message>
-        <message>
-            <source>Download location</source>
-            <translation>ダウンロード場所</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>ダウンロード</translation>
-        </message>
-        <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep DriveFish M open during transfers.</source>
-            <translation>移動中にDriveFishを開いておく.</translation>
-        </message>
-        <message>
-            <source>Transfer speed limits</source>
-            <translation>転送速度制限</translation>
-        </message>
-        <message>
-            <source>Manual transfers on Wi-Fi only</source>
-            <translation>ワイ・ファイでの手動転送のみ</translation>
-        </message>
-        <message>
-            <source>Applies to uploads, downloads and the transfer queue.</source>
-            <translation>アップアップ,ダウンロード,転送列に適用されます.</translation>
-        </message>
-        <message>
-            <source>Continue queue after a failed transfer</source>
-            <translation>転送失敗後,並列を継続する</translation>
-        </message>
-        <message>
-            <source>Keep failed files in the queue for review.</source>
-            <translation>失敗したファイルはレビューのために並べて下さい.</translation>
-        </message>
-        <message>
-            <source>Parallel queue transfers</source>
-            <translation>並行列の移転</translation>
-        </message>
-        <message>
-            <source>Start up to three consecutive uploads or downloads together.</source>
-            <translation>連続で3回のアップロードまたはダウンロードを開始します</translation>
-        </message>
-        <message>
-            <source>Keep download progress</source>
-            <translation>ダウンロードの進行を継続する</translation>
-        </message>
-        <message>
-            <source>Keep a private partial file in the destination so this download can continue after an interruption.</source>
-            <translation>目的地で部分ファイルを保存して,中断後もダウンロードが継続できます.</translation>
-        </message>
-        <message>
-            <source>Keep upload progress</source>
-            <translation>アップロードの進捗を保存</translation>
-        </message>
-        <message>
-            <source>Resume uploads while MEGA still accepts the upload session.</source>
-            <translation>MEGA がアップロードセッションを受け付けている間はアップロードを再開できます。</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSummary</name>
-        <message>
-            <source>Downloading</source>
-            <translation>ダウンロード</translation>
-        </message>
-        <message>
-            <source>Uploading</source>
-            <translation>ダウンロード</translation>
-        </message>
-    </context>
-    <context>
-        <name>CloudBrowserPage</name>
-        <message>
-            <source>Cloud drive</source>
-            <translation>クラウドドライブ</translation>
-        </message>
-    </context>
-    <context>
-        <name>DriveShortcuts</name>
-        <message>
-            <source>Favourites</source>
-            <translation>好きなもの</translation>
-        </message>
-        <message>
-            <source>Recent files</source>
-            <translation>最近のファイル</translation>
-        </message>
-        <message>
-            <source>Shared</source>
-            <translation>共有</translation>
-        </message>
-        <message>
-            <source>Rubbish Bin</source>
-            <translation>ごみ箱</translation>
-        </message>
-        <message>
-            <source>Photos</source>
-            <translation>写真は</translation>
-        </message>
-        <message>
-            <source>Settings</source>
-            <translation>設定</translation>
-        </message>
-    </context>
-    <context>
-        <name>SelectionControls</name>
-        <message>
-            <source>Exit selection</source>
-            <translation>出口選択</translation>
-        </message>
-        <message>
-            <source>Actions</source>
-            <translation>行動</translation>
-        </message>
-        <message>
-            <source>All</source>
-            <translation>どれも</translation>
-        </message>
-        <message>
-            <source>Clear</source>
-            <translation>Clear</translation>
-        </message>
-    </context>
-    <context>
         <name>WorkspaceHeading</name>
         <message>
             <source>Back</source>
             <translation>戻る</translation>
-        </message>
-    </context>
-    <context>
-        <name>DeviceLocations</name>
-        <message>
-            <source>Location</source>
-            <translation>場所</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>ダウンロード</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>文書</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>画像</translation>
-        </message>
-        <message>
-            <source>Videos</source>
-            <translation>ビデオ</translation>
-        </message>
-        <message>
-            <source>Music</source>
-            <translation>音楽</translation>
-        </message>
-        <message>
-            <source>Memory card</source>
-            <translation>Memory card</translation>
-        </message>
-        <message>
-            <source>Internal storage</source>
-            <translation>Internal storage</translation>
-        </message>
-        <message>
-            <source>Public</source>
-            <translation>Public</translation>
-        </message>
-    </context>
-    <context>
-        <name>PreviewZoom</name>
-        <message>
-            <source>Zoom out</source>
-            <translation>Zoom out</translation>
-        </message>
-        <message>
-            <source>%1%</source>
-            <translation>%1%</translation>
-        </message>
-        <message>
-            <source>Reset zoom</source>
-            <translation>Reset zoom</translation>
-        </message>
-        <message>
-            <source>Zoom in</source>
-            <translation>拡大する</translation>
-        </message>
-    </context>
-    <context>
-        <name>StorageSettingsPage</name>
-        <message>
-            <source>Storage</source>
-            <translation>貯蔵</translation>
-        </message>
-        <message>
-            <source>Default download folder</source>
-            <translation>Default download folder</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>ダウンロード</translation>
-        </message>
-        <message>
-            <source>Default sync folder</source>
-            <translation>Default sync folder</translation>
-        </message>
-        <message>
-            <source>Documents/DriveFish M</source>
-            <translation>Documents/DriveFish M</translation>
-        </message>
-        <message>
-            <source>DriveFish M creates a subfolder here for each new sync pair unless you choose a folder when setting it up.</source>
-            <translation>DriveFish M creates a subfolder here for each new sync pair unless you choose a folder when setting it up.</translation>
-        </message>
-        <message>
-            <source>Reset default folders</source>
-            <translation>Reset default folders</translation>
-        </message>
-        <message>
-            <source>Offline storage</source>
-            <translation>オフライン貯蔵</translation>
-        </message>
-        <message>
-            <source>Unlock offline storage</source>
-            <translation>オフラインストレージを解除</translation>
         </message>
     </context>
 </TS>

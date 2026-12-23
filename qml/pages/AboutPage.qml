@@ -43,7 +43,7 @@ Page {
                 }
                 Label {
                     width: parent.width
-                    text: "An unofficial Sailfish OS client for MEGA cloud storage."
+                    text: qsTr("An unofficial Sailfish OS client for MEGA cloud storage.")
                     font.pixelSize: app.fileMetaSize
                     color: app.muted
                     wrapMode: Text.Wrap
@@ -54,13 +54,6 @@ Page {
                     font.pixelSize: app.fileMetaSize
                     color: app.muted
                     textFormat: Text.PlainText
-                    wrapMode: Text.Wrap
-                }
-                Label {
-                    width: parent.width
-                    text: "Developed independently, without endorsement by MEGA. Use of MEGA is subject to its Terms of Service."
-                    font.pixelSize: app.fileMetaSize
-                    color: app.muted
                     wrapMode: Text.Wrap
                 }
             }
@@ -75,7 +68,7 @@ Page {
             }
             HubRow {
                 kind: "link"
-                title: "MEGA Terms of Service"
+                title: qsTr("MEGA Terms of Service")
                 onClicked: Qt.openUrlExternally("https://mega.io/terms")
             }
             HubRow {

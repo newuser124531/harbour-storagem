@@ -7,6 +7,14 @@
             <source>Diagnostic report copied</source>
             <translation>Tanılama raporu kopyalandı</translation>
         </message>
+        <message>
+            <source>An unofficial Sailfish OS client for MEGA cloud storage.</source>
+            <translation>MEGA bulut depolama için resmî olmayan bir Sailfish OS istemcisi.</translation>
+        </message>
+        <message>
+            <source>MEGA Terms of Service</source>
+            <translation>MEGA Hizmet Şartları</translation>
+        </message>
     </context>
     <context>
         <name>AccountAccessPage</name>
@@ -406,20 +414,28 @@
             <translation>Görevi</translation>
         </message>
         <message>
-            <source>Background</source>
-            <translation>Arka plan</translation>
+            <source>Preview</source>
+            <translation>Önceden gösterim</translation>
         </message>
         <message>
-            <source>Plain</source>
-            <translation>- Düzgün</translation>
+            <source>Documents</source>
+            <translation>Belgeler</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Dizi</translation>
+        </message>
+        <message>
+            <source>Background</source>
+            <translation>Arka plan</translation>
         </message>
         <message>
             <source>Sailfish Ambience</source>
             <translation>Çekimbalığı ortamı</translation>
         </message>
         <message>
-            <source>Files</source>
-            <translation>dosyalar</translation>
+            <source>Plain</source>
+            <translation>- Düzgün</translation>
         </message>
         <message>
             <source>List density</source>
@@ -436,22 +452,6 @@
         <message>
             <source>Comfortable</source>
             <translation>Rahat</translation>
-        </message>
-        <message>
-            <source>Grid view in Drive</source>
-            <translation>Şebekede Çubuğu görüntüleme</translation>
-        </message>
-        <message>
-            <source>Preview</source>
-            <translation>Önceden gösterim</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>Belgeler</translation>
-        </message>
-        <message>
-            <source>Folder</source>
-            <translation>Dizi</translation>
         </message>
         <message>
             <source>Text size</source>
@@ -484,6 +484,14 @@
         <message>
             <source>Reset size and spacing</source>
             <translation>Boyut ve aralıkları sıfırla</translation>
+        </message>
+        <message>
+            <source>Files</source>
+            <translation>dosyalar</translation>
+        </message>
+        <message>
+            <source>Grid view in Drive</source>
+            <translation>Şebekede Çubuğu görüntüleme</translation>
         </message>
     </context>
     <context>
@@ -589,7 +597,22 @@
         </message>
     </context>
     <context>
+        <name>CloudBrowserPage</name>
+        <message>
+            <source>Cloud drive</source>
+            <translation>Kımıldayan bulut</translation>
+        </message>
+    </context>
+    <context>
         <name>CloudFileRow</name>
+        <message>
+            <source>Selected</source>
+            <translation>Seçilir</translation>
+        </message>
+        <message>
+            <source>Select items</source>
+            <translation>Eşyaları seç</translation>
+        </message>
         <message>
             <source>Folder access</source>
             <translation>klasör erişim</translation>
@@ -627,14 +650,6 @@
             <translation>%1 · Çevrimdışı</translation>
         </message>
         <message>
-            <source>Selected</source>
-            <translation>Seçilir</translation>
-        </message>
-        <message>
-            <source>Select items</source>
-            <translation>Eşyaları seç</translation>
-        </message>
-        <message>
             <source>Actions for %1</source>
             <translation>%1 için yapılan eylemler</translation>
         </message>
@@ -642,8 +657,12 @@
     <context>
         <name>CloudGridTile</name>
         <message>
-            <source>Available offline</source>
-            <translation>Çevrimiçi olarak kullanılabilir</translation>
+            <source>Selected</source>
+            <translation>Seçilir</translation>
+        </message>
+        <message>
+            <source>Select items</source>
+            <translation>Eşyaları seç</translation>
         </message>
         <message>
             <source>Details</source>
@@ -662,20 +681,44 @@
             <translation>Ekler</translation>
         </message>
         <message>
-            <source>Selected</source>
-            <translation>Seçilir</translation>
-        </message>
-        <message>
-            <source>Select items</source>
-            <translation>Eşyaları seç</translation>
-        </message>
-        <message>
             <source>Actions for %1</source>
             <translation>%1 için yapılan eylemler</translation>
+        </message>
+        <message>
+            <source>Available offline</source>
+            <translation>Çevrimiçi olarak kullanılabilir</translation>
         </message>
     </context>
     <context>
         <name>CloudWorkspace</name>
+        <message>
+            <source>Select up to %1 items</source>
+            <translation>%1 maddeye kadar seçin</translation>
+        </message>
+        <message>
+            <source>Select all</source>
+            <translation>Hepsini seç</translation>
+        </message>
+        <message>
+            <source>Favourites</source>
+            <translation>Favori</translation>
+        </message>
+        <message>
+            <source>Recent files</source>
+            <translation>Son dosyalar</translation>
+        </message>
+        <message>
+            <source>Shared</source>
+            <translation>paylaşılan</translation>
+        </message>
+        <message>
+            <source>Rubbish Bin</source>
+            <translation>Çöp Kutusu</translation>
+        </message>
+        <message>
+            <source>Photos</source>
+            <translation>Resimler</translation>
+        </message>
         <message>
             <source>Search</source>
             <translation>Arama</translation>
@@ -701,10 +744,6 @@
             <translation>%1 seçili</translation>
         </message>
         <message>
-            <source>Select up to %1 items</source>
-            <translation>%1 maddeye kadar seçin</translation>
-        </message>
-        <message>
             <source>Use this folder</source>
             <translation>Bu klasörü kullan</translation>
         </message>
@@ -717,8 +756,12 @@
             <translation>Yükle</translation>
         </message>
         <message>
-            <source>Select all</source>
-            <translation>Hepsini seç</translation>
+            <source>Offline</source>
+            <translation>İletişimden uzak</translation>
+        </message>
+        <message>
+            <source>Select items</source>
+            <translation>Eşyaları seç</translation>
         </message>
         <message>
             <source>Search cloud drive</source>
@@ -737,8 +780,8 @@
             <translation>Düzenleyici</translation>
         </message>
         <message>
-            <source>Photos</source>
-            <translation>Resimler</translation>
+            <source>Filters</source>
+            <translation>Filters</translation>
         </message>
         <message>
             <source>Videos</source>
@@ -755,6 +798,10 @@
         <message>
             <source>Links</source>
             <translation>İletişim</translation>
+        </message>
+        <message>
+            <source>File Requests</source>
+            <translation>dosya talepleri</translation>
         </message>
         <message>
             <source>Open a different destination folder.</source>
@@ -816,38 +863,6 @@
             <source>Load more</source>
             <translation>- Yükle</translation>
         </message>
-        <message>
-            <source>Favourites</source>
-            <translation>Favori</translation>
-        </message>
-        <message>
-            <source>Recent files</source>
-            <translation>Son dosyalar</translation>
-        </message>
-        <message>
-            <source>Shared</source>
-            <translation>paylaşılan</translation>
-        </message>
-        <message>
-            <source>Rubbish Bin</source>
-            <translation>Çöp Kutusu</translation>
-        </message>
-        <message>
-            <source>Select items</source>
-            <translation>Eşyaları seç</translation>
-        </message>
-        <message>
-            <source>File Requests</source>
-            <translation>dosya talepleri</translation>
-        </message>
-        <message>
-            <source>Offline</source>
-            <translation>İletişimden uzak</translation>
-        </message>
-        <message>
-            <source>Filters</source>
-            <translation>Filters</translation>
-        </message>
     </context>
     <context>
         <name>ContactSecurityPage</name>
@@ -875,10 +890,6 @@
     <context>
         <name>CoverPage</name>
         <message>
-            <source>Cloud drive</source>
-            <translation>Kımıldayan bulut</translation>
-        </message>
-        <message>
             <source>Sync and backup</source>
             <translation>Senkronize ve yedekleme</translation>
         </message>
@@ -889,6 +900,10 @@
         <message>
             <source>Uploading</source>
             <translation>Yükleme</translation>
+        </message>
+        <message>
+            <source>Cloud drive</source>
+            <translation>Kımıldayan bulut</translation>
         </message>
     </context>
     <context>
@@ -984,6 +999,10 @@
     <context>
         <name>DeviceFolderPage</name>
         <message>
+            <source>Choose folder</source>
+            <translation>Choose folder</translation>
+        </message>
+        <message>
             <source>Use this folder</source>
             <translation>Bu klasörü kullan</translation>
         </message>
@@ -991,48 +1010,110 @@
             <source>Up one folder</source>
             <translation>Bir dizin aç</translation>
         </message>
+    </context>
+    <context>
+        <name>DeviceLocations</name>
         <message>
-            <source>Choose folder</source>
-            <translation>Choose folder</translation>
+            <source>Location</source>
+            <translation>Konum</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>İndirme</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Belgeler</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Resimler</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Videos</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Müzik</translation>
+        </message>
+        <message>
+            <source>Memory card</source>
+            <translation>Memory card</translation>
+        </message>
+        <message>
+            <source>Internal storage</source>
+            <translation>Internal storage</translation>
+        </message>
+        <message>
+            <source>Public</source>
+            <translation>Public</translation>
+        </message>
+    </context>
+    <context>
+        <name>DriveFilesPage</name>
+        <message>
+            <source>Browse Drive from Files</source>
+            <translation>Dosyalar uygulamasından Sürücüye göz at</translation>
+        </message>
+        <message>
+            <source>Live MEGA Drive</source>
+            <translation>MEGA Sürücüsüne doğrudan erişim</translation>
+        </message>
+        <message>
+            <source>Copy folder path</source>
+            <translation>Klasör yolunu kopyala</translation>
+        </message>
+        <message>
+            <source>Local folder</source>
+            <translation>Yerel klasör</translation>
+        </message>
+        <message>
+            <source>Open local folder</source>
+            <translation>Yerel klasörü aç</translation>
+        </message>
+        <message>
+            <source>Sync now</source>
+            <translation>Senkronize şimdi</translation>
+        </message>
+        <message>
+            <source>Download-only sync</source>
+            <translation>- İndirme için sadece senkronize</translation>
+        </message>
+        <message>
+            <source>Choose cloud folder</source>
+            <translation>Buluttaki klasörü seç</translation>
         </message>
     </context>
     <context>
         <name>DrivePullDownMenu</name>
         <message>
-            <source>Search shared files</source>
-            <translation>paylaşılan dosyaları aramak</translation>
+            <source>Select items</source>
+            <translation>Eşyaları seç</translation>
         </message>
         <message>
             <source>New folder</source>
             <translation>yeni klasör</translation>
         </message>
         <message>
-            <source>Clear selection</source>
-            <translation>Açık seçim</translation>
-        </message>
-        <message>
-            <source>Select items</source>
-            <translation>Eşyaları seç</translation>
-        </message>
-        <message>
-            <source>Empty Rubbish Bin</source>
-            <translation>Boş Çöp Kutusu</translation>
+            <source>Sort and view</source>
+            <translation>Sort ve görüntü</translation>
         </message>
         <message>
             <source>Folder actions</source>
             <translation>klasör eylemleri</translation>
         </message>
         <message>
-            <source>Refresh</source>
-            <translation>Fırtına</translation>
-        </message>
-        <message>
-            <source>Sort and view</source>
-            <translation>Sort ve görüntü</translation>
+            <source>Search shared files</source>
+            <translation>paylaşılan dosyaları aramak</translation>
         </message>
         <message>
             <source>Upload to shared folder</source>
             <translation>paylaşılan klasöre yükle</translation>
+        </message>
+        <message>
+            <source>Empty Rubbish Bin</source>
+            <translation>Boş Çöp Kutusu</translation>
         </message>
         <message>
             <source>Albums</source>
@@ -1043,12 +1124,47 @@
             <translation>İletişim ve bildirimler</translation>
         </message>
         <message>
+            <source>Refresh</source>
+            <translation>Fırtına</translation>
+        </message>
+        <message>
+            <source>Clear selection</source>
+            <translation>Açık seçim</translation>
+        </message>
+        <message>
             <source>Actions</source>
             <translation>Eylemler</translation>
         </message>
         <message>
             <source>Exit selection</source>
             <translation>Çıkış seçimi</translation>
+        </message>
+    </context>
+    <context>
+        <name>DriveShortcuts</name>
+        <message>
+            <source>Favourites</source>
+            <translation>Favori</translation>
+        </message>
+        <message>
+            <source>Recent files</source>
+            <translation>Son dosyalar</translation>
+        </message>
+        <message>
+            <source>Shared</source>
+            <translation>paylaşılan</translation>
+        </message>
+        <message>
+            <source>Rubbish Bin</source>
+            <translation>Çöp Kutusu</translation>
+        </message>
+        <message>
+            <source>Photos</source>
+            <translation>Resimler</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>Ayarlar</translation>
         </message>
     </context>
     <context>
@@ -1088,10 +1204,6 @@
         <message>
             <source>Accept files only</source>
             <translation>- Bilgiler kabul edilir.</translation>
-        </message>
-        <message>
-            <source>Contributors can upload files individually.</source>
-            <translation>Katılımcılar dosyaları bireysel olarak yükleyebilir.</translation>
         </message>
     </context>
     <context>
@@ -1436,6 +1548,18 @@
             <translation>klasör eylemleri</translation>
         </message>
         <message>
+            <source>New folder</source>
+            <translation>yeni klasör</translation>
+        </message>
+        <message>
+            <source>Sort and view</source>
+            <translation>Sort ve görüntü</translation>
+        </message>
+        <message>
+            <source>Refresh folder</source>
+            <translation>Yazıtağı yenilenti</translation>
+        </message>
+        <message>
             <source>Make folder available offline</source>
             <translation>klasörün çevrimdışı olarak kullanılabilir olmasını sağlayın</translation>
         </message>
@@ -1458,18 +1582,6 @@
         <message>
             <source>Import MEGA link</source>
             <translation>MEGA bağlantısı ithal</translation>
-        </message>
-        <message>
-            <source>Refresh folder</source>
-            <translation>Yazıtağı yenilenti</translation>
-        </message>
-        <message>
-            <source>New folder</source>
-            <translation>yeni klasör</translation>
-        </message>
-        <message>
-            <source>Sort and view</source>
-            <translation>Sort ve görüntü</translation>
         </message>
     </context>
     <context>
@@ -1853,8 +1965,20 @@
             <translation>İşçi süresi geçti.</translation>
         </message>
         <message>
+            <source>Moved.</source>
+            <translation>Hareket ettim.</translation>
+        </message>
+        <message>
+            <source>Could not move the offline vault.</source>
+            <translation>Çevrimdışı kasa taşınamadı.</translation>
+        </message>
+        <message>
             <source>Could not apply transfer speed settings.</source>
             <translation>Değişiklik hız ayarlarını uygulayamadım.</translation>
+        </message>
+        <message>
+            <source>Open DriveFish M</source>
+            <translation>Açık mega balık</translation>
         </message>
         <message>
             <source>Cannot disable core dumps (errno %1). No login attempted.</source>
@@ -1913,10 +2037,6 @@
             <translation>Korunmuş transfer kuyruklarını kurtaramadım.</translation>
         </message>
         <message>
-            <source>Could not prepare this download. Check the file, destination and available space.</source>
-            <translation>Bu indirimi hazırlayamadım.</translation>
-        </message>
-        <message>
             <source>A file with that name already exists in the destination folder.</source>
             <translation>Bu isimli bir dosya, hedef klasörde zaten var.</translation>
         </message>
@@ -1967,10 +2087,6 @@
         <message>
             <source>Preparing large upload…</source>
             <translation>-Küçük yükleme hazırlıyorum...</translation>
-        </message>
-        <message>
-            <source>Could not stage the selected file. Check its name, size, permissions and available RAM.</source>
-            <translation>Seçilmiş dosyayı düzenleyemedim. Adını, boyutunu, izinlerini ve mevcut REM'ini kontrol et.</translation>
         </message>
         <message>
             <source>Could not clear private upload staging.</source>
@@ -2041,16 +2157,16 @@
             <translation>İndirilmiş dosyayı doğruluyorum...</translation>
         </message>
         <message>
+            <source>Pausing…</source>
+            <translation>Bir ara...</translation>
+        </message>
+        <message>
             <source>Paused</source>
             <translation>Duruşturuldu</translation>
         </message>
         <message>
             <source>Resuming…</source>
             <translation>- Devam ediyorum.</translation>
-        </message>
-        <message>
-            <source>Pausing…</source>
-            <translation>Bir ara...</translation>
         </message>
         <message>
             <source>Copying %1 / %2 MiB</source>
@@ -2185,12 +2301,12 @@
             <translation>Reddedildi</translation>
         </message>
         <message>
-            <source>Download refused: file changed, limit reached or insufficient storage.</source>
-            <translation>İndirme reddedildi: dosya değiştirilmiş, sınırın ulaştığı veya yeterli depolama olmaması.</translation>
-        </message>
-        <message>
             <source>The file was saved. The private download progress folder could not be removed.</source>
             <translation>dosya kaydedildi. özel indirme ilerleme klasörü kaldırılamadı.</translation>
+        </message>
+        <message>
+            <source>Could not clear private download staging.</source>
+            <translation>- İçeri indirme aşamasını temizleyemedim.</translation>
         </message>
         <message>
             <source>Saved in Downloads.</source>
@@ -2275,10 +2391,6 @@
             <translation>- Taklit edilmiş.</translation>
         </message>
         <message>
-            <source>Moved.</source>
-            <translation>Hareket ettim.</translation>
-        </message>
-        <message>
             <source>Favourites updated.</source>
             <translation>Favori güncelleştirilmiş.</translation>
         </message>
@@ -2289,10 +2401,6 @@
         <message>
             <source>Moved to Rubbish Bin.</source>
             <translation>Çöp kutusuna taşındı.</translation>
-        </message>
-        <message>
-            <source>Cloud change refused: name collision, changed item or unavailable destination.</source>
-            <translation>Kölde değişimi reddedildi: isim çarpması, değiştirilmiş öğe veya bulunmayan bir hedef.</translation>
         </message>
         <message>
             <source>Signed out of MEGA.</source>
@@ -2459,6 +2567,14 @@
             <translation>Kaydedilen girişleri açmadan önce belleği koruyamam.</translation>
         </message>
         <message>
+            <source>Moving encrypted offline storage…</source>
+            <translation>Şifrelenmiş çevrimdışı depolama taşınıyor…</translation>
+        </message>
+        <message>
+            <source>Reconnect the memory card or restore the offline storage folder.</source>
+            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
+        </message>
+        <message>
             <source>Encrypted copies are stored on this device.</source>
             <translation>Şifreli kopyalar bu cihaza saklanır.</translation>
         </message>
@@ -2619,10 +2735,6 @@
             <translation>Yerel dosya eksik veya kurulmuş bir görüntüleyici açamadı.</translation>
         </message>
         <message>
-            <source>Check the account details, MEGA email link or recovery key and try again.</source>
-            <translation>Hesaba detaylarını, MEGA e-postası bağlantısını veya kurtarma anahtarını kontrol et ve tekrar dene.</translation>
-        </message>
-        <message>
             <source>Contacting MEGA…</source>
             <translation>MEGA ile iletişime geçmek...</translation>
         </message>
@@ -2651,12 +2763,16 @@
             <translation>%1 kullanıldı · %2 mevcut</translation>
         </message>
         <message>
-            <source>Offline storage limit updated.</source>
-            <translation>- Oturum sınırları güncellenmiş.</translation>
+            <source>Phone</source>
+            <translation>Telefon</translation>
         </message>
         <message>
             <source>Could not change the limit. Make sure it is above the space currently used.</source>
             <translation>Sınırını değiştiremedim. Şu anda kullanılan alanın üzerinde olduğundan emin ol.</translation>
+        </message>
+        <message>
+            <source>Offline storage limit updated.</source>
+            <translation>- Oturum sınırları güncellenmiş.</translation>
         </message>
         <message>
             <source>Offline copy removed.</source>
@@ -2823,10 +2939,6 @@
             <translation>Bir dosya değiştirilmiş veya indirilebilmemiş.</translation>
         </message>
         <message>
-            <source>Could not clear private download staging.</source>
-            <translation>- İçeri indirme aşamasını temizleyemedim.</translation>
-        </message>
-        <message>
             <source>Could not encrypt the offline file.</source>
             <translation>Ofen dosyayı şifreleyemedi.</translation>
         </message>
@@ -2861,6 +2973,22 @@
         <message>
             <source>Finish or discard the pending upload before adding more files.</source>
             <translation>Ek dosya eklemeden önce bekleyen yüklemeyi bitirin veya atın.</translation>
+        </message>
+        <message>
+            <source>Choose readable files or folders with distinct names.</source>
+            <translation>Choose readable files or folders with distinct names.</translation>
+        </message>
+        <message>
+            <source>Resume or remove the interrupted folder copy in Transfers.</source>
+            <translation>Aktarımlar bölümünde kesintiye uğrayan klasör kopyalama işlemini sürdürün veya kaldırın.</translation>
+        </message>
+        <message>
+            <source>Upload selection complete.</source>
+            <translation>Upload selection complete.</translation>
+        </message>
+        <message>
+            <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
+            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
         </message>
         <message>
             <source>Sailfish Share opened DriveFish M without delivering a file. Try sharing from Documents or Downloads.</source>
@@ -2955,12 +3083,16 @@
             <translation>- Karşılaştırma ön görüşünü temizleyemedim.</translation>
         </message>
         <message>
-            <source>Use Export and open to view this file in another app.</source>
-            <translation>Bu dosyayı başka bir uygulamada görüntülemek için Export ve aç kullanın.</translation>
+            <source>Not enough private preview space.</source>
+            <translation>Önizleme için yeterli özel alan yok.</translation>
         </message>
         <message>
             <source>Could not authenticate the offline copy.</source>
             <translation>- Ofenalı kopyayı doğrulayamadım.</translation>
+        </message>
+        <message>
+            <source>Use Export and open to view this file in another app.</source>
+            <translation>Bu dosyayı başka bir uygulamada görüntülemek için Export ve aç kullanın.</translation>
         </message>
         <message>
             <source>Could not clear private preview staging.</source>
@@ -2989,6 +3121,10 @@
         <message>
             <source>Preview unavailable. Use Open in Sailfish from the file's actions.</source>
             <translation>Ön görüntü kullanılamıyor. dosyanın eylemlerinden SailFish'te Açık kullanın.</translation>
+        </message>
+        <message>
+            <source>Cloud Drive</source>
+            <translation>Bulut Sürücüsü</translation>
         </message>
         <message>
             <source>That folder already has a sync pair.</source>
@@ -3043,6 +3179,14 @@
             <translation>Bu klasörü kopyalamaya başlamak için Wi-Fi'ye bağlan.</translation>
         </message>
         <message>
+            <source>Queued upload could not be confirmed. Inspect its cloud destination before retrying.</source>
+            <translation>Çeviri yüklenmesi doğrulanamadı.</translation>
+        </message>
+        <message>
+            <source>The local sync folder or checkpoint is unavailable.</source>
+            <translation>Yerel senkronize klasörü veya kontrol noktası bulunamıyor.</translation>
+        </message>
+        <message>
             <source>Creating the destination folder…</source>
             <translation>- Hedef klasörünü oluşturmak...</translation>
         </message>
@@ -3081,10 +3225,6 @@
         <message>
             <source>Connect the charger to start this camera backup.</source>
             <translation>Şarj cihazını bağla kamera yedekini başlatmak için.</translation>
-        </message>
-        <message>
-            <source>The local sync folder or checkpoint is unavailable.</source>
-            <translation>Yerel senkronize klasörü veya kontrol noktası bulunamıyor.</translation>
         </message>
         <message>
             <source>Checking the camera roll…</source>
@@ -3157,6 +3297,10 @@
         <message>
             <source>Could not clear private sync upload staging.</source>
             <translation>- Sinefrenleme yüklemesini temizleyemedim.</translation>
+        </message>
+        <message>
+            <source>Unexpected queued upload reply.</source>
+            <translation>- beklenmedik bir kuyruk yükleme cevabı.</translation>
         </message>
         <message>
             <source>Unexpected sync reply.</source>
@@ -3315,10 +3459,6 @@
             <translation>Hesaba etkinliği mevcut değil.</translation>
         </message>
         <message>
-            <source>The public link or folder could not be opened. Check the key, password and link expiry.</source>
-            <translation>İctimaiyyeti bağlantı ya da klasör açılamadı. Anahtar, şifreleri ve bağlantının geçerliliği sona erdiğini kontrol edin.</translation>
-        </message>
-        <message>
             <source>Albums are unavailable.</source>
             <translation>Albomlar mevcut değil.</translation>
         </message>
@@ -3333,10 +3473,6 @@
         <message>
             <source>File details are unavailable.</source>
             <translation>- Kayıt detayları mevcut değil.</translation>
-        </message>
-        <message>
-            <source>MEGA refused the operation. Check the item, permissions and destination.</source>
-            <translation>MEGA operasyonu reddetti.</translation>
         </message>
         <message>
             <source>Invalid MEGA plans reply.</source>
@@ -3445,6 +3581,10 @@
             <translation>3000 UTF-8 bayt'a kadar bir tanım kullanın.</translation>
         </message>
         <message>
+            <source>The default download folder is unavailable.</source>
+            <translation>The default download folder is unavailable.</translation>
+        </message>
+        <message>
             <source>The protected queue holds up to %1 items. Reduce the selection or run the queue.</source>
             <translation>Korunmuş kuyruk %1 maddeye kadar kalabilir.</translation>
         </message>
@@ -3515,6 +3655,10 @@
             <translation>Çevre kaynakı bulunamıyor. Bu öğeyi kaldır ve dosyayı tekrar ekle.</translation>
         </message>
         <message>
+            <source>The queued file changed or could not be prepared. Remove it and add the current copy.</source>
+            <translation>Çizgi dosyası değiştirilmiş veya hazırlanamıyordu.</translation>
+        </message>
+        <message>
             <source>Could not prepare resumable upload. Check the original file and space in Downloads.</source>
             <translation>Düzeltme yüklemeyi hazırlayamadım.</translation>
         </message>
@@ -3527,12 +3671,16 @@
             <translation>Çeviri yüklemeyi yapamazsınız. Kaynak dosyasını ve mevcut belleği kontrol edin.</translation>
         </message>
         <message>
-            <source>The queued file changed or could not be prepared. Remove it and add the current copy.</source>
-            <translation>Çizgi dosyası değiştirilmiş veya hazırlanamıyordu.</translation>
-        </message>
-        <message>
             <source>The queued download is unavailable.</source>
             <translation>Çeviri indirimi mevcut değil.</translation>
+        </message>
+        <message>
+            <source>The queued download folder is unavailable.</source>
+            <translation>The queued download folder is unavailable.</translation>
+        </message>
+        <message>
+            <source>Could not prepare the queued download in its destination folder.</source>
+            <translation>Could not prepare the queued download in its destination folder.</translation>
         </message>
         <message>
             <source>Could not prepare the queued download.</source>
@@ -3575,6 +3723,10 @@
             <translation>Değil sıra transfer sonuçları.</translation>
         </message>
         <message>
+            <source>Saved in the destination folder</source>
+            <translation>Saved in the destination folder</translation>
+        </message>
+        <message>
             <source>The transfer stopped or could not be saved.</source>
             <translation>Değişiklik durduruldu veya kurtarılamadı.</translation>
         </message>
@@ -3587,20 +3739,16 @@
             <translation>-Bazı transferler kaydedilemez.</translation>
         </message>
         <message>
-            <source>Unexpected queued upload reply.</source>
-            <translation>- beklenmedik bir kuyruk yükleme cevabı.</translation>
-        </message>
-        <message>
-            <source>Queued upload could not be confirmed. Inspect its cloud destination before retrying.</source>
-            <translation>Çeviri yüklenmesi doğrulanamadı.</translation>
+            <source>Protected transfer queue unavailable.</source>
+            <translation>Korunmuş transfer kuyrusu mevcut değil.</translation>
         </message>
         <message>
             <source>Upload refused. Check the cloud destination for a name collision.</source>
             <translation>İsim çarpışması için bulut hedefini kontrol edin.</translation>
         </message>
         <message>
-            <source>Protected transfer queue unavailable.</source>
-            <translation>Korunmuş transfer kuyrusu mevcut değil.</translation>
+            <source>Could not save the file in the destination folder.</source>
+            <translation>Could not save the file in the destination folder.</translation>
         </message>
         <message>
             <source>Could not clear private transfer staging.</source>
@@ -3715,10 +3863,6 @@
             <translation>dosya istek sonuçları doğrulanamadı. yeniden denemeden önce MEGA'da dosya isteklerini kontrol edin.</translation>
         </message>
         <message>
-            <source>MEGA declined the request. Check whether the folder already has a request, share or public link.</source>
-            <translation>MEGA istekten vazgeçti. klasörde zaten bir talep, paylaşım veya kamu bağlantısı olup olmadığını kontrol edin.</translation>
-        </message>
-        <message>
             <source>This File Request is unavailable. Check its current status on MEGA.</source>
             <translation>Bu dosya talebi mevcut değil. MEGA'da mevcut durumunu kontrol edin.</translation>
         </message>
@@ -3775,72 +3919,72 @@
             <translation>-DriveFish M kilitli.</translation>
         </message>
         <message>
-            <source>Cloud Drive</source>
-            <translation>Bulut Sürücüsü</translation>
+            <source>Profile cleanup interrupted.</source>
+            <translation>Profil temizliği kesintiye uğradı.</translation>
         </message>
         <message>
-            <source>Resume or remove the interrupted folder copy in Transfers.</source>
-            <translation>Aktarımlar bölümünde kesintiye uğrayan klasör kopyalama işlemini sürdürün veya kaldırın.</translation>
+            <source>Could not prepare this download. Check the file, destination, and available space.</source>
+            <translation>Bu indirimi hazırlayamadım.</translation>
         </message>
         <message>
-            <source>Not enough private preview space.</source>
-            <translation>Önizleme için yeterli özel alan yok.</translation>
+            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
+            <translation>Seçilmiş dosyayı düzenleyemedim. Adını, boyutunu, izinlerini ve mevcut REM'ini kontrol et.</translation>
         </message>
         <message>
-            <source>Moving encrypted offline storage…</source>
-            <translation>Şifrelenmiş çevrimdışı depolama taşınıyor…</translation>
+            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
+            <translation>İndirme reddedildi: dosya değiştirilmiş, sınırın ulaştığı veya yeterli depolama olmaması.</translation>
         </message>
         <message>
-            <source>Phone</source>
-            <translation>Telefon</translation>
+            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
+            <translation>Kölde değişimi reddedildi: isim çarpması, değiştirilmiş öğe veya bulunmayan bir hedef.</translation>
         </message>
         <message>
-            <source>Could not move the offline vault.</source>
-            <translation>Çevrimdışı kasa taşınamadı.</translation>
+            <source>Device security code was not verified.</source>
+            <translation>Cihazın güvenlik kodu doğrulanmadı.</translation>
         </message>
         <message>
-            <source>Open DriveFish M</source>
-            <translation>Açık mega balık</translation>
+            <source>Remove saved sign-in</source>
+            <translation>Kaydedilen girişleri kaldır</translation>
         </message>
         <message>
-            <source>Choose readable files or folders with distinct names.</source>
-            <translation>Choose readable files or folders with distinct names.</translation>
+            <source>Could not save this sign-in.</source>
+            <translation>Bu oturum açma bilgisi kaydedilemedi.</translation>
         </message>
         <message>
-            <source>Upload selection complete.</source>
-            <translation>Upload selection complete.</translation>
+            <source>Finish the shared upload before saving this sign-in.</source>
+            <translation>Bu oturum açma bilgisini kaydetmeden önce paylaşılan dosyaların yüklenmesini tamamlayın.</translation>
         </message>
         <message>
-            <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
-            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
+            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
+            <translation>Hesaba detaylarını, MEGA e-postası bağlantısını veya kurtarma anahtarını kontrol et ve tekrar dene.</translation>
         </message>
         <message>
-            <source>The default download folder is unavailable.</source>
-            <translation>The default download folder is unavailable.</translation>
+            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
+            <translation>İctimaiyyeti bağlantı ya da klasör açılamadı. Anahtar, şifreleri ve bağlantının geçerliliği sona erdiğini kontrol edin.</translation>
         </message>
         <message>
-            <source>The queued download folder is unavailable.</source>
-            <translation>The queued download folder is unavailable.</translation>
+            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
+            <translation>MEGA operasyonu reddetti.</translation>
         </message>
         <message>
-            <source>Could not prepare the queued download in its destination folder.</source>
-            <translation>Could not prepare the queued download in its destination folder.</translation>
-        </message>
-        <message>
-            <source>Saved in the destination folder</source>
-            <translation>Saved in the destination folder</translation>
-        </message>
-        <message>
-            <source>Could not save the file in the destination folder.</source>
-            <translation>Could not save the file in the destination folder.</translation>
-        </message>
-        <message>
-            <source>Reconnect the memory card or restore the offline storage folder.</source>
-            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
+            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
+            <translation>MEGA istekten vazgeçti. klasörde zaten bir talep, paylaşım veya kamu bağlantısı olup olmadığını kontrol edin.</translation>
         </message>
     </context>
     <context>
         <name>LiveAccountPage</name>
+        <message>
+            <source>Cloud drive</source>
+            <translation>Kımıldayan bulut</translation>
+        </message>
+        <message>
+            <source>Create MEGA account</source>
+            <translation>MEGA hesabı oluştur</translation>
+        </message>
+        <message>
+            <source>Recover MEGA account</source>
+            <translation>MEGA hesabını kurtar</translation>
+        </message>
         <message>
             <source>Two-step verification</source>
             <translation>2 aşamalı doğrulama</translation>
@@ -3878,18 +4022,6 @@
             <translation>Şifre ile giriş yap</translation>
         </message>
         <message>
-            <source>Offline files</source>
-            <translation>Çevrimiçi dosyalar</translation>
-        </message>
-        <message>
-            <source>Remove saved sign-in</source>
-            <translation>Kaydedilen girişleri kaldır</translation>
-        </message>
-        <message>
-            <source>MEGA accounts</source>
-            <translation>MEGA hesapları</translation>
-        </message>
-        <message>
             <source>Email address</source>
             <translation>E- posta adresi</translation>
         </message>
@@ -3898,16 +4030,12 @@
             <translation>Şifre</translation>
         </message>
         <message>
+            <source>Remember sign-in</source>
+            <translation>Kayıt etmeyi unutma .</translation>
+        </message>
+        <message>
             <source>Sign in</source>
             <translation>Kayıt edin .</translation>
-        </message>
-        <message>
-            <source>Create MEGA account</source>
-            <translation>MEGA hesabı oluştur</translation>
-        </message>
-        <message>
-            <source>Recover MEGA account</source>
-            <translation>MEGA hesabını kurtar</translation>
         </message>
         <message>
             <source>Authentication code</source>
@@ -3922,6 +4050,22 @@
             <translation>Kayıt iptal edilmeli</translation>
         </message>
         <message>
+            <source>Clean up saved profile</source>
+            <translation>Kayıtlı profili temizle</translation>
+        </message>
+        <message>
+            <source>Start a fresh sign-in</source>
+            <translation>Yeni oturum aç</translation>
+        </message>
+        <message>
+            <source>Offline files</source>
+            <translation>Çevrimiçi dosyalar</translation>
+        </message>
+        <message>
+            <source>MEGA accounts</source>
+            <translation>MEGA hesapları</translation>
+        </message>
+        <message>
             <source>The cloud drive could not load.</source>
             <translation>- Bölüm sürücüsü yüklenemedi.</translation>
         </message>
@@ -3929,16 +4073,16 @@
             <source>Sign out</source>
             <translation>İmzalayın .</translation>
         </message>
-        <message>
-            <source>Cloud drive</source>
-            <translation>Kımıldayan bulut</translation>
-        </message>
     </context>
     <context>
         <name>MediaViewport</name>
         <message>
             <source>%1 / %2</source>
             <translation>%1 / %2</translation>
+        </message>
+        <message>
+            <source>Loading media…</source>
+            <translation>Medya yükleniyor…</translation>
         </message>
         <message>
             <source>Back 15 seconds</source>
@@ -3955,10 +4099,6 @@
         <message>
             <source>Forward 15 seconds</source>
             <translation>15 saniye ileriye</translation>
-        </message>
-        <message>
-            <source>Loading media…</source>
-            <translation>Medya yükleniyor…</translation>
         </message>
     </context>
     <context>
@@ -3988,16 +4128,16 @@
             <translation>Bu pdf ön görünümü Sail fish belgelerinin pdf görüntüleyicisini kullanır.</translation>
         </message>
         <message>
+            <source>This video could not be played here. Try opening it in Sailfish.</source>
+            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
+        </message>
+        <message>
             <source>This file could not be opened in DriveFish M.</source>
             <translation>Bu dosya, DriveFish M'te açılamadı.</translation>
         </message>
         <message>
             <source>Open in Sailfish</source>
             <translation>SailFish'te Açık</translation>
-        </message>
-        <message>
-            <source>This video could not be played here. Try opening it in Sailfish.</source>
-            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
     </context>
     <context>
@@ -4045,6 +4185,14 @@
     <context>
         <name>OfflineFilePage</name>
         <message>
+            <source>Details</source>
+            <translation>Detaylar</translation>
+        </message>
+        <message>
+            <source>Actions</source>
+            <translation>Eylemler</translation>
+        </message>
+        <message>
             <source>Preview in DriveFish M</source>
             <translation>"DriveFish M" için ön izleme</translation>
         </message>
@@ -4063,14 +4211,6 @@
         <message>
             <source>Upload edit as a new cloud version</source>
             <translation>Yükle düzenleme yeni bir bulut sürümü olarak</translation>
-        </message>
-        <message>
-            <source>Details</source>
-            <translation>Detaylar</translation>
-        </message>
-        <message>
-            <source>Actions</source>
-            <translation>Eylemler</translation>
         </message>
         <message>
             <source>Sync now</source>
@@ -4104,36 +4244,12 @@
             <translation>Kaydet</translation>
         </message>
         <message>
-            <source>Maximum saved data</source>
-            <translation>En fazla kaydedilen veriler</translation>
-        </message>
-        <message>
-            <source>Saved offline</source>
-            <translation>Çevrimdışı kaydedildi</translation>
-        </message>
-        <message>
-            <source>Available on %1</source>
-            <translation>%1 üzerinde boş alan</translation>
-        </message>
-        <message>
             <source>Move</source>
             <translation>Taşı</translation>
         </message>
         <message>
             <source>Storage</source>
             <translation>Depolama</translation>
-        </message>
-        <message>
-            <source>%1 kept free</source>
-            <translation>%1 boş bırakılır</translation>
-        </message>
-        <message>
-            <source>Move encrypted files locally.</source>
-            <translation>Şifrelenmiş dosyaları yerel olarak taşıyın.</translation>
-        </message>
-        <message>
-            <source>Not enough free space.</source>
-            <translation>Yeterli boş alan yok.</translation>
         </message>
         <message>
             <source>Choose a storage folder</source>
@@ -4143,125 +4259,29 @@
             <source>Internal storage</source>
             <translation>Internal storage</translation>
         </message>
+        <message>
+            <source>Maximum saved data</source>
+            <translation>En fazla kaydedilen veriler</translation>
+        </message>
+        <message>
+            <source>%1 kept free</source>
+            <translation>%1 boş bırakılır</translation>
+        </message>
+        <message>
+            <source>Not enough free space.</source>
+            <translation>Yeterli boş alan yok.</translation>
+        </message>
+        <message>
+            <source>Saved offline</source>
+            <translation>Çevrimdışı kaydedildi</translation>
+        </message>
+        <message>
+            <source>Available on %1</source>
+            <translation>%1 üzerinde boş alan</translation>
+        </message>
     </context>
     <context>
         <name>OfflinePage</name>
-        <message>
-            <source>Copy diagnostic report</source>
-            <translation>Tıbbi rapor kopyası</translation>
-        </message>
-        <message>
-            <source>Unlock offline storage</source>
-            <translation>OFFLINE depolama kilidini aç</translation>
-        </message>
-        <message>
-            <source>Remember sign-in</source>
-            <translation>Kayıt etmeyi unutma .</translation>
-        </message>
-        <message>
-            <source>In Drive, use an item's actions to save it for offline access. Tap Sync now here to refresh a copy.</source>
-            <translation>sürücüsünde, bir öğenin eylemlerini kullanıp, offline erişim için kaydetin.</translation>
-        </message>
-        <message>
-            <source>Search offline files</source>
-            <translation>Çevrimdışı dosyaları aramak</translation>
-        </message>
-        <message>
-            <source>Local edit</source>
-            <translation>Yerel düzenleme</translation>
-        </message>
-        <message>
-            <source>%1 files · %2</source>
-            <translation>%1 dosya · %2</translation>
-        </message>
-        <message>
-            <source>Sync now</source>
-            <translation>Senkronize şimdi</translation>
-        </message>
-        <message>
-            <source>Export folder to Downloads</source>
-            <translation>İndirme klasörünü aktar</translation>
-        </message>
-        <message>
-            <source>Exporting offline folder</source>
-            <translation>Çevrimdışı klasör ihraç</translation>
-        </message>
-        <message>
-            <source>Remove offline copy</source>
-            <translation>Çevirilmiş kopyayı kaldır</translation>
-        </message>
-        <message>
-            <source>Removing offline copy</source>
-            <translation>Çevirilmiş kopyanın kaldırılması</translation>
-        </message>
-        <message>
-            <source>No matching offline files.</source>
-            <translation>- Ofen bağlantı dosyaları yok.</translation>
-        </message>
-        <message>
-            <source>Nothing here yet.</source>
-            <translation>- Hâlâ bir şey yok.</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>Depolamalar</translation>
-        </message>
-        <message>
-            <source>Queue · %1</source>
-            <translation>Çeviri · %1</translation>
-        </message>
-        <message>
-            <source>Sync and backup</source>
-            <translation>Senkronize ve yedekleme</translation>
-        </message>
-        <message>
-            <source>The download will continue when the connection returns.</source>
-            <translation>İletişim döndüğünde indirmeye devam edeceğiz.</translation>
-        </message>
-        <message>
-            <source>The queue will retry when the connection returns.</source>
-            <translation>İlişki döndüğünde sıra tekrar çalışacak.</translation>
-        </message>
-        <message>
-            <source>Clear search</source>
-            <translation>Aramayı temizle</translation>
-        </message>
-        <message>
-            <source>Offline</source>
-            <translation>İletişimden uzak</translation>
-        </message>
-        <message>
-            <source>Queue and history</source>
-            <translation>Kuyruk ve geçmiş</translation>
-        </message>
-        <message>
-            <source>%1 conflicts to review</source>
-            <translation>%1 inceleme yapılması gereken çatışmalar</translation>
-        </message>
-        <message>
-            <source>Two-way sync</source>
-            <translation>İkisiyle sinkronleştirme</translation>
-        </message>
-        <message>
-            <source>Camera backup</source>
-            <translation>Kameranın yedekliği</translation>
-        </message>
-        <message>
-            <source>Saved on this phone</source>
-            <translation>Bu telefona kaydedildi</translation>
-        </message>
-        <message>
-            <source>Storage</source>
-            <translation>Depolama</translation>
-        </message>
-        <message>
-            <source>Offline storage</source>
-            <translation>Çevrimiçi depolama</translation>
-        </message>
-        <message>
-            <source>Available offline</source>
-            <translation>Çevrimiçi olarak kullanılabilir</translation>
-        </message>
         <message>
             <source>All files</source>
             <translation>All files</translation>
@@ -4287,8 +4307,80 @@
             <translation>Arşivler</translation>
         </message>
         <message>
+            <source>Local edit</source>
+            <translation>Yerel düzenleme</translation>
+        </message>
+        <message>
+            <source>%1 files · %2</source>
+            <translation>%1 dosya · %2</translation>
+        </message>
+        <message>
+            <source>Search offline files</source>
+            <translation>Çevrimdışı dosyaları aramak</translation>
+        </message>
+        <message>
+            <source>Clear search</source>
+            <translation>Aramayı temizle</translation>
+        </message>
+        <message>
+            <source>Sync now</source>
+            <translation>Senkronize şimdi</translation>
+        </message>
+        <message>
+            <source>Export folder to Downloads</source>
+            <translation>İndirme klasörünü aktar</translation>
+        </message>
+        <message>
+            <source>Exporting offline folder</source>
+            <translation>Çevrimdışı klasör ihraç</translation>
+        </message>
+        <message>
+            <source>Remove offline copy</source>
+            <translation>Çevirilmiş kopyayı kaldır</translation>
+        </message>
+        <message>
+            <source>Removing offline copy</source>
+            <translation>Çevirilmiş kopyanın kaldırılması</translation>
+        </message>
+        <message>
+            <source>Copy diagnostic report</source>
+            <translation>Tıbbi rapor kopyası</translation>
+        </message>
+        <message>
+            <source>Offline</source>
+            <translation>İletişimden uzak</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>Depolamalar</translation>
+        </message>
+        <message>
+            <source>Sync and backup</source>
+            <translation>Senkronize ve yedekleme</translation>
+        </message>
+        <message>
+            <source>Offline storage</source>
+            <translation>Çevrimiçi depolama</translation>
+        </message>
+        <message>
+            <source>Unlock offline storage</source>
+            <translation>OFFLINE depolama kilidini aç</translation>
+        </message>
+        <message>
+            <source>Remember sign-in</source>
+            <translation>Kayıt etmeyi unutma .</translation>
+        </message>
+        <message>
             <source>File type</source>
             <translation>dosya tipi</translation>
+        </message>
+        <message>
+            <source>No matching offline files.</source>
+            <translation>- Ofen bağlantı dosyaları yok.</translation>
+        </message>
+        <message>
+            <source>Nothing here yet.</source>
+            <translation>- Hâlâ bir şey yok.</translation>
         </message>
     </context>
     <context>
@@ -4407,12 +4499,12 @@
             <translation>Kapatma</translation>
         </message>
         <message>
-            <source>%1 of %2</source>
-            <translation>%1'den %2</translation>
-        </message>
-        <message>
             <source>Previous</source>
             <translation>Önceki</translation>
+        </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation>%1'den %2</translation>
         </message>
         <message>
             <source>Next</source>
@@ -4500,6 +4592,48 @@
         <message>
             <source>Storage</source>
             <translation>Depolama</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewZoom</name>
+        <message>
+            <source>Zoom out</source>
+            <translation>Zoom out</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Reset zoom</source>
+            <translation>Reset zoom</translation>
+        </message>
+        <message>
+            <source>Zoom in</source>
+            <translation>Zoom in</translation>
+        </message>
+    </context>
+    <context>
+        <name>ProfileCleanupDialog</name>
+        <message>
+            <source>Clean up saved profile</source>
+            <translation>Kayıtlı profili temizle</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Devam et .</translation>
+        </message>
+        <message>
+            <source>Delete encrypted offline copies</source>
+            <translation>Şifrelenmiş çevrimdışı kopyaları sil</translation>
+        </message>
+        <message>
+            <source>Remove %1 from this phone?</source>
+            <translation>%1 bu telefondan kaldırılsın mı?</translation>
+        </message>
+        <message>
+            <source>Removing the offline key makes any remaining copies unreadable.</source>
+            <translation>Çevrimdışı anahtarı kaldırmak, kalan kopyaları okunamaz hâle getirir.</translation>
         </message>
     </context>
     <context>
@@ -4647,12 +4781,20 @@
             <translation>İndirme ilerlemesini reddetmek</translation>
         </message>
         <message>
+            <source>Check cloud destination</source>
+            <translation>Buluttaki hedefi kontrol et</translation>
+        </message>
+        <message>
             <source>Retry now</source>
             <translation>- Bir daha dene.</translation>
         </message>
         <message>
             <source>Run this transfer next</source>
             <translation>Bu transferini bir sonraki</translation>
+        </message>
+        <message>
+            <source>Allow upload retry</source>
+            <translation>Yüklemenin yeniden denenmesine izin ver</translation>
         </message>
         <message>
             <source>Move to front</source>
@@ -4665,14 +4807,6 @@
         <message>
             <source>Remove from queue</source>
             <translation>Çizgiden çıkar</translation>
-        </message>
-        <message>
-            <source>Allow upload retry</source>
-            <translation>Yüklemenin yeniden denenmesine izin ver</translation>
-        </message>
-        <message>
-            <source>Check cloud destination</source>
-            <translation>Buluttaki hedefi kontrol et</translation>
         </message>
     </context>
     <context>
@@ -4698,6 +4832,10 @@
             <translation>Seçilmiş hesabın kurtarılmayı bekleyen güvenli bir depolama işlevi vardır.</translation>
         </message>
         <message>
+            <source>Secure storage did not confirm the change. Restart the phone before recovery.</source>
+            <translation>Değişimi güvenli depolama tesdiq etmedi.</translation>
+        </message>
+        <message>
             <source>The saved account needs recovery.</source>
             <translation>Kaydedilen hesap kurtarılmalıdır.</translation>
         </message>
@@ -4714,16 +4852,16 @@
             <translation>Korunmuş depolama yanıt vermedi.</translation>
         </message>
         <message>
-            <source>Secure storage did not confirm the change. Restart the phone before recovery.</source>
-            <translation>Değişimi güvenli depolama tesdiq etmedi.</translation>
-        </message>
-        <message>
             <source>Secure storage request refused.</source>
             <translation>Güvende depolama talebi reddedildi.</translation>
         </message>
         <message>
             <source>Secure storage outcome uncertain (service code %1). Restart the phone before recovery. Revoke uncertain remote sessions in the official client.</source>
             <translation>Bilinmeyen depolama sonucu (servis kodu %1).</translation>
+        </message>
+        <message>
+            <source>This saved sign-in has no offline storage key.</source>
+            <translation>Bu kaydedilen girişte offline depolama anahtarı yok.</translation>
         </message>
         <message>
             <source>Retry the saved sign-in to authenticate.</source>
@@ -4782,10 +4920,6 @@
             <translation>Ekranı kilitleyerek kesilen kilitlemeyi aç.</translation>
         </message>
         <message>
-            <source>This saved sign-in has no offline storage key.</source>
-            <translation>Bu kaydedilen girişte offline depolama anahtarı yok.</translation>
-        </message>
-        <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
             <translation>Kaydedilen MEGA oturum geçersizdir.</translation>
         </message>
@@ -4805,9 +4939,25 @@
             <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
             <translation>Açma kesildi.DriveFish M'in açılışı ve ekranın kilitlenmesiyle tekrar dene.</translation>
         </message>
+        <message>
+            <source>This saved profile belongs to a different app identity.</source>
+            <translation>Bu kayıtlı profil başka bir uygulama kimliğine ait.</translation>
+        </message>
+        <message>
+            <source>Sailfish Secrets denied profile removal.</source>
+            <translation>Sailfish Secrets profilin kaldırılmasına izin vermedi.</translation>
+        </message>
+        <message>
+            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
+            <translation>Oturum açma bilgisi kaldırıldı. Çevrimdışı kopyaları kaldırmak için temizliği yeniden çalıştırın.</translation>
+        </message>
     </context>
     <context>
         <name>RememberedSignInPage</name>
+        <message>
+            <source>Unlock offline storage</source>
+            <translation>OFFLINE depolama kilidini aç</translation>
+        </message>
         <message>
             <source>Remember sign-in</source>
             <translation>Kayıt etmeyi unutma .</translation>
@@ -4821,24 +4971,12 @@
             <translation>MEGA'ya ilk giriş yap, sonra buraya dön.</translation>
         </message>
         <message>
-            <source>Wait for the current operation to finish.</source>
-            <translation>Şu anki operasyonun bitmesini bekle.</translation>
-        </message>
-        <message>
-            <source>Save a protected session and enable encrypted offline storage.</source>
-            <translation>Korunmuş bir oturum kaydet ve şifreli çevrimdışı depolama etkinleştir.</translation>
-        </message>
-        <message>
             <source>Update saved sign-in</source>
             <translation>Kaydedilen giriş güncelle</translation>
         </message>
         <message>
             <source>Save this sign-in</source>
             <translation>Bu girişini sakla.</translation>
-        </message>
-        <message>
-            <source>Unlock offline storage</source>
-            <translation>OFFLINE depolama kilidini aç</translation>
         </message>
         <message>
             <source>Open Offline files</source>
@@ -4882,10 +5020,6 @@
         <message>
             <source>Keep download progress</source>
             <translation>İndirme ilerlemesini sürdür</translation>
-        </message>
-        <message>
-            <source>Keep a private partial file in the destination so this download can continue after an interruption.</source>
-            <translation>Bu indirimin bir kesintisizlik sonrasında devam edebilmesi için hedef yerinizde özel bir kısmi dosya tutun.</translation>
         </message>
         <message>
             <source>Choose destination</source>
@@ -5144,12 +5278,12 @@
             <translation>Çevrimiçi olarak kullanılabilir hale getirin</translation>
         </message>
         <message>
-            <source>Remove from favourites</source>
-            <translation>Favorilerden kaldır</translation>
-        </message>
-        <message>
             <source>Add to favourites</source>
             <translation>Favoriye ekle</translation>
+        </message>
+        <message>
+            <source>Remove from favourites</source>
+            <translation>Favorilerden kaldır</translation>
         </message>
         <message>
             <source>Move to Rubbish Bin</source>
@@ -5170,6 +5304,25 @@
         <message>
             <source>Items</source>
             <translation>Eşyalar</translation>
+        </message>
+    </context>
+    <context>
+        <name>SelectionControls</name>
+        <message>
+            <source>Exit selection</source>
+            <translation>Çıkış seçimi</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <translation>Hepsi</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Clear</translation>
+        </message>
+        <message>
+            <source>Actions</source>
+            <translation>Eylemler</translation>
         </message>
     </context>
     <context>
@@ -5195,24 +5348,24 @@
             <translation>- Bildirme.</translation>
         </message>
         <message>
-            <source>Save this MEGA session with the existing offline encryption key.</source>
-            <translation>Bu MEGA oturumunu mevcut çevrimdışı şifreleme anahtarıyla kaydet.</translation>
-        </message>
-        <message>
-            <source>Sailfish protects your saved sign-in and offline encryption key. DriveFish M will try to resume automatically when your phone is unlocked.</source>
-            <translation>Sail fish, kaydedilen giriş ve çevrimdışı şifreleme anahtarınızı korur.</translation>
-        </message>
-        <message>
-            <source>End the current MEGA session.</source>
-            <translation>Mevcut MEGA seansını bitirelim.</translation>
-        </message>
-        <message>
             <source>Remove the saved credential and offline key from this phone. The remote MEGA session stays active.</source>
             <translation>Kaydedilen kimlik ve çevrimdışı anahtarı bu telefondan çıkarın. Uzak MEGA oturum etkin kalır.</translation>
         </message>
     </context>
     <context>
         <name>SettingsPage</name>
+        <message>
+            <source>About</source>
+            <translation>- Bu konuda</translation>
+        </message>
+        <message>
+            <source>DriveFish M %1</source>
+            <translation>DriveFish M %1</translation>
+        </message>
+        <message>
+            <source>Copy diagnostic report</source>
+            <translation>Tıbbi rapor kopyası</translation>
+        </message>
         <message>
             <source>Settings</source>
             <translation>Ayarlar</translation>
@@ -5226,12 +5379,24 @@
             <translation>Görevi</translation>
         </message>
         <message>
-            <source>Ambience, file layout and text size</source>
-            <translation>Çevre, dosya düzenleri ve metin boyutu</translation>
+            <source>Storage</source>
+            <translation>Depolama</translation>
+        </message>
+        <message>
+            <source>Account</source>
+            <translation>Hesap</translation>
+        </message>
+        <message>
+            <source>MEGA account</source>
+            <translation>MEGA hesabı</translation>
         </message>
         <message>
             <source>Language</source>
             <translation>Dil</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>Depolamalar</translation>
         </message>
         <message>
             <source>Privacy and security</source>
@@ -5268,46 +5433,6 @@
         <message>
             <source>Not saved</source>
             <translation>Kaydetilmedi</translation>
-        </message>
-        <message>
-            <source>Device authentication protects remembered credentials. The worker is cleared on screen-off or touch lock; with automatic background sync off, ordinary app switching retains the worker for up to five minutes.</source>
-            <translation>Cihaz kimlik doğrulama hatırlanan kimlik bilgileri korur. İşçi ekran kapatılması veya dokunma kilitliğinde temizlenir; otomatik arka plan senkronizasyonu kapalı olduğunda, sıradan uygulama anahtarlaması işçini beş dakikaya kadar tutar.</translation>
-        </message>
-        <message>
-            <source>About</source>
-            <translation>- Bu konuda</translation>
-        </message>
-        <message>
-            <source>DriveFish M %1</source>
-            <translation>DriveFish M %1</translation>
-        </message>
-        <message>
-            <source>Copy diagnostic report</source>
-            <translation>Tıbbi rapor kopyası</translation>
-        </message>
-        <message>
-            <source>MEGA account</source>
-            <translation>MEGA hesabı</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>Depolamalar</translation>
-        </message>
-        <message>
-            <source>Account</source>
-            <translation>Hesap</translation>
-        </message>
-        <message>
-            <source>Cloud storage</source>
-            <translation>Bulut depolama</translation>
-        </message>
-        <message>
-            <source>Storage</source>
-            <translation>Depolama</translation>
-        </message>
-        <message>
-            <source>Download and sync folders</source>
-            <translation>Download and sync folders</translation>
         </message>
     </context>
     <context>
@@ -5404,6 +5529,41 @@ Uygulamayı kapatıp yeniden açın.</translation>
         </message>
     </context>
     <context>
+        <name>StorageSettingsPage</name>
+        <message>
+            <source>Storage</source>
+            <translation>Depolama</translation>
+        </message>
+        <message>
+            <source>Default download folder</source>
+            <translation>Default download folder</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>İndirme</translation>
+        </message>
+        <message>
+            <source>Default sync folder</source>
+            <translation>Default sync folder</translation>
+        </message>
+        <message>
+            <source>Documents/DriveFish M</source>
+            <translation>Documents/DriveFish M</translation>
+        </message>
+        <message>
+            <source>Reset default folders</source>
+            <translation>Reset default folders</translation>
+        </message>
+        <message>
+            <source>Offline storage</source>
+            <translation>Çevrimiçi depolama</translation>
+        </message>
+        <message>
+            <source>Unlock offline storage</source>
+            <translation>OFFLINE depolama kilidini aç</translation>
+        </message>
+    </context>
+    <context>
         <name>SyncComparisonPage</name>
         <message>
             <source>Compare copies</source>
@@ -5453,6 +5613,10 @@ Uygulamayı kapatıp yeniden açın.</translation>
             <translation>- İndirme için sadece senkronize</translation>
         </message>
         <message>
+            <source>Choose device or memory card folder</source>
+            <translation>Choose device or memory card folder</translation>
+        </message>
+        <message>
             <source>Camera roll</source>
             <translation>Kameranın rolu</translation>
         </message>
@@ -5479,10 +5643,6 @@ Uygulamayı kapatıp yeniden açın.</translation>
         <message>
             <source>Sync changes in both directions. The local folder is readable by other apps. Use Offline files for an encrypted local copy.</source>
             <translation>Yerel klasör diğer uygulamaların okuyabileceği. Şifreli bir yerel kopyayı oluşturmak için çevrimdışı dosyalar kullanın.</translation>
-        </message>
-        <message>
-            <source>Choose device or memory card folder</source>
-            <translation>Choose device or memory card folder</translation>
         </message>
     </context>
     <context>
@@ -5706,30 +5866,37 @@ Uygulamayı kapatıp yeniden açın.</translation>
         </message>
     </context>
     <context>
-        <name>SyncsPage</name>
-        <message>
-            <source>Camera backup</source>
-            <translation>Kameranın yedekliği</translation>
-        </message>
+        <name>SyncSettingsPage</name>
         <message>
             <source>Sync and backup</source>
             <translation>Senkronize ve yedekleme</translation>
         </message>
         <message>
-            <source>Unlock remembered sign-in to manage sync.</source>
-            <translation>Senkronizasyonu yönetmek için hatırlanan girişini aç.</translation>
+            <source>Automatic sync</source>
+            <translation>Otomatik senkronizasyon</translation>
         </message>
         <message>
-            <source>Choose where to back up photos and videos from your camera roll.</source>
-            <translation>Kameranızdaki fotoğraf ve videoları yedekleyeceğiniz yeri seçin.</translation>
+            <source>Sync while minimised</source>
+            <translation>Sinkronlaştırma en az olarak</translation>
         </message>
         <message>
-            <source>Open a folder in Drive and choose Folder actions to set up sync.</source>
-            <translation>sürücüsünde bir klasör açın ve senkronize kurmak için klasör eylemlerini seçin.</translation>
+            <source>Automatic sync on Wi-Fi only</source>
+            <translation>Otomatik senkronize sadece Wi-Fi</translation>
         </message>
+        <message>
+            <source>Sync while locked or closed</source>
+            <translation>Kilitli veya kapalıyken senkronize</translation>
+        </message>
+    </context>
+    <context>
+        <name>SyncsPage</name>
         <message>
             <source>Add camera backup</source>
             <translation>Kameranın yedekini ekle</translation>
+        </message>
+        <message>
+            <source>Set up sync</source>
+            <translation>Senkronize ayarlayın</translation>
         </message>
         <message>
             <source>Automatic sync settings</source>
@@ -5740,16 +5907,28 @@ Uygulamayı kapatıp yeniden açın.</translation>
             <translation>Akım senkronizasyonu durdur</translation>
         </message>
         <message>
+            <source>Camera backup</source>
+            <translation>Kameranın yedekliği</translation>
+        </message>
+        <message>
+            <source>Sync and backup</source>
+            <translation>Senkronize ve yedekleme</translation>
+        </message>
+        <message>
+            <source>Browse Drive from Files</source>
+            <translation>Dosyalar uygulamasından Sürücüye göz at</translation>
+        </message>
+        <message>
+            <source>Download-only sync</source>
+            <translation>- İndirme için sadece senkronize</translation>
+        </message>
+        <message>
             <source>%1 conflicts to review</source>
             <translation>%1 inceleme yapılması gereken çatışmalar</translation>
         </message>
         <message>
             <source>Paused</source>
             <translation>Duruşturuldu</translation>
-        </message>
-        <message>
-            <source>Download-only sync</source>
-            <translation>- İndirme için sadece senkronize</translation>
         </message>
         <message>
             <source>Upload-only backup</source>
@@ -5815,14 +5994,6 @@ Uygulamayı kapatıp yeniden açın.</translation>
             <source>Resolve conflict</source>
             <translation>Çelişkiyi çözmek</translation>
         </message>
-        <message>
-            <source>Browse Drive from Files</source>
-            <translation>Dosyalar uygulamasından Sürücüye göz at</translation>
-        </message>
-        <message>
-            <source>Set up sync</source>
-            <translation>Senkronize ayarlayın</translation>
-        </message>
     </context>
     <context>
         <name>TransferDetailsPage</name>
@@ -5867,10 +6038,76 @@ Uygulamayı kapatıp yeniden açın.</translation>
         </message>
     </context>
     <context>
+        <name>TransferSettingsPage</name>
+        <message>
+            <source>Transfers</source>
+            <translation>Depolamalar</translation>
+        </message>
+        <message>
+            <source>Download location</source>
+            <translation>İndirme yeri</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>İndirme</translation>
+        </message>
+        <message>
+            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep DriveFish M open during transfers.</source>
+            <translation>Bireysel yüklemeler ve kaydedilen indirmeler 8 GiB'ye kadar dosyaları destekler.</translation>
+        </message>
+        <message>
+            <source>Transfer speed limits</source>
+            <translation>Değişken hız sınırı</translation>
+        </message>
+        <message>
+            <source>Manual transfers on Wi-Fi only</source>
+            <translation>- Yönlü transferler sadece Wi-Fi üzerinden</translation>
+        </message>
+        <message>
+            <source>Continue queue after a failed transfer</source>
+            <translation>Uyarı başarısız olduktan sonra sıraya devam edin .</translation>
+        </message>
+        <message>
+            <source>Parallel queue transfers</source>
+            <translation>Dönüştürme sırası</translation>
+        </message>
+        <message>
+            <source>Keep download progress</source>
+            <translation>İndirme ilerlemesini sürdür</translation>
+        </message>
+        <message>
+            <source>Keep upload progress</source>
+            <translation>Yükleme ilerlemesini kaydet</translation>
+        </message>
+    </context>
+    <context>
+        <name>TransferSummary</name>
+        <message>
+            <source>Downloading</source>
+            <translation>İndirme</translation>
+        </message>
+        <message>
+            <source>Uploading</source>
+            <translation>Yükleme</translation>
+        </message>
+    </context>
+    <context>
         <name>TransfersPage</name>
+        <message>
+            <source>Remove interrupted folder copy</source>
+            <translation>Kesintiye uğrayan klasör kopyalama işlemini kaldır</translation>
+        </message>
         <message>
             <source>Stop waiting for a connection</source>
             <translation>Bir bağlantı beklemeyi bırak .</translation>
+        </message>
+        <message>
+            <source>Pause after active files</source>
+            <translation>Etkin dosyalardan sonra dur</translation>
+        </message>
+        <message>
+            <source>Run queue</source>
+            <translation>Çekil sırası</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
@@ -5879,10 +6116,6 @@ Uygulamayı kapatıp yeniden açın.</translation>
         <message>
             <source>Clearing transfer history</source>
             <translation>Depolama geçmişi</translation>
-        </message>
-        <message>
-            <source>Pause after active files</source>
-            <translation>Etkin dosyalardan sonra dur</translation>
         </message>
         <message>
             <source>Transfers</source>
@@ -5895,70 +6128,6 @@ Uygulamayı kapatıp yeniden açın.</translation>
         <message>
             <source>History</source>
             <translation>Öykü</translation>
-        </message>
-        <message>
-            <source>Resume file</source>
-            <translation>Özetleme dosyası</translation>
-        </message>
-        <message>
-            <source>Pause file</source>
-            <translation>Aravalı dosya</translation>
-        </message>
-        <message>
-            <source>Cancel transfer</source>
-            <translation>Değişimi iptal et</translation>
-        </message>
-        <message>
-            <source>The download will continue when the connection returns.</source>
-            <translation>İletişim döndüğünde indirmeye devam edeceğiz.</translation>
-        </message>
-        <message>
-            <source>Queue · %1</source>
-            <translation>Çeviri · %1</translation>
-        </message>
-        <message>
-            <source>Run queue</source>
-            <translation>Çekil sırası</translation>
-        </message>
-        <message>
-            <source>No files in the queue.</source>
-            <translation>- Silahda dosya yok.</translation>
-        </message>
-        <message>
-            <source>Unlock offline storage to use the transfer queue.</source>
-            <translation>Değişiklik sırasını kullanmak için çevrimdışı depolama kilidini aç.</translation>
-        </message>
-        <message>
-            <source>Current transfer</source>
-            <translation>Aktarım</translation>
-        </message>
-        <message>
-            <source>Queued</source>
-            <translation>Çizgi</translation>
-        </message>
-        <message>
-            <source>Recent transfers</source>
-            <translation>Son transferler</translation>
-        </message>
-        <message>
-            <source>Finished transfers appear here.</source>
-            <translation>İş bitirilmiş transferler burada.</translation>
-        </message>
-        <message>
-            <source>Allow upload retry</source>
-            <translation>Yüklemenin yeniden denenmesine izin ver</translation>
-        </message>
-        <message>
-            <source>Check cloud destination</source>
-            <translation>Buluttaki hedefi kontrol et</translation>
-        </message>
-        <message>
-            <source>Remove interrupted folder copy</source>
-            <translation>Kesintiye uğrayan klasör kopyalama işlemini kaldır</translation>
-        </message>
-        <message>
-            <source>Resume folder copy</source>
-            <translation>Klasörü kopyalamaya devam et</translation>
         </message>
         <message>
             <source>Transfer type</source>
@@ -5981,8 +6150,64 @@ Uygulamayı kapatıp yeniden açın.</translation>
             <translation>Filter by filename</translation>
         </message>
         <message>
+            <source>Current transfer</source>
+            <translation>Aktarım</translation>
+        </message>
+        <message>
+            <source>Resume file</source>
+            <translation>Özetleme dosyası</translation>
+        </message>
+        <message>
+            <source>Pause file</source>
+            <translation>Aravalı dosya</translation>
+        </message>
+        <message>
+            <source>Cancel transfer</source>
+            <translation>Değişimi iptal et</translation>
+        </message>
+        <message>
+            <source>The download will continue when the connection returns.</source>
+            <translation>İletişim döndüğünde indirmeye devam edeceğiz.</translation>
+        </message>
+        <message>
+            <source>Resume folder copy</source>
+            <translation>Klasörü kopyalamaya devam et</translation>
+        </message>
+        <message>
+            <source>Allow upload retry</source>
+            <translation>Yüklemenin yeniden denenmesine izin ver</translation>
+        </message>
+        <message>
+            <source>Check cloud destination</source>
+            <translation>Buluttaki hedefi kontrol et</translation>
+        </message>
+        <message>
+            <source>Recent transfers</source>
+            <translation>Son transferler</translation>
+        </message>
+        <message>
+            <source>Queue · %1</source>
+            <translation>Çeviri · %1</translation>
+        </message>
+        <message>
+            <source>Queued</source>
+            <translation>Çizgi</translation>
+        </message>
+        <message>
             <source>No matching transfers.</source>
             <translation>No matching transfers.</translation>
+        </message>
+        <message>
+            <source>Finished transfers appear here.</source>
+            <translation>İş bitirilmiş transferler burada.</translation>
+        </message>
+        <message>
+            <source>No files in the queue.</source>
+            <translation>- Silahda dosya yok.</translation>
+        </message>
+        <message>
+            <source>Unlock offline storage to use the transfer queue.</source>
+            <translation>Değişiklik sırasını kullanmak için çevrimdışı depolama kilidini aç.</translation>
         </message>
     </context>
     <context>
@@ -6024,22 +6249,6 @@ Uygulamayı kapatıp yeniden açın.</translation>
             <translation>Bir dizin aç</translation>
         </message>
         <message>
-            <source>Files and folders</source>
-            <translation>dosyalar ve klasörler</translation>
-        </message>
-        <message>
-            <source>No eligible files here.</source>
-            <translation>- Bu kayıtlara uygun bir dosya yok.</translation>
-        </message>
-        <message>
-            <source>Clear %1 selected</source>
-            <translation>Açık %1 seçili</translation>
-        </message>
-        <message>
-            <source>Selected</source>
-            <translation>Seçilir</translation>
-        </message>
-        <message>
             <source>Deselect this folder</source>
             <translation>Deselect this folder</translation>
         </message>
@@ -6048,12 +6257,28 @@ Uygulamayı kapatıp yeniden açın.</translation>
             <translation>Select this folder</translation>
         </message>
         <message>
+            <source>Files and folders</source>
+            <translation>dosyalar ve klasörler</translation>
+        </message>
+        <message>
+            <source>No eligible files here.</source>
+            <translation>- Bu kayıtlara uygun bir dosya yok.</translation>
+        </message>
+        <message>
             <source>Select a file up to 8 GiB.</source>
             <translation>Select a file up to 8 GiB.</translation>
         </message>
         <message>
             <source>Open a folder to browse it, or tap its selection icon.</source>
             <translation>Open a folder to browse it, or tap its selection icon.</translation>
+        </message>
+        <message>
+            <source>Clear %1 selected</source>
+            <translation>Açık %1 seçili</translation>
+        </message>
+        <message>
+            <source>Selected</source>
+            <translation>Seçilir</translation>
         </message>
         <message>
             <source>Deselect folder</source>
@@ -6104,304 +6329,10 @@ Uygulamayı kapatıp yeniden açın.</translation>
         </message>
     </context>
     <context>
-        <name>DriveFilesPage</name>
-        <message>
-            <source>Browse Drive from Files</source>
-            <translation>Dosyalar uygulamasından Sürücüye göz at</translation>
-        </message>
-        <message>
-            <source>Copy folder path</source>
-            <translation>Klasör yolunu kopyala</translation>
-        </message>
-        <message>
-            <source>Download-only sync</source>
-            <translation>- İndirme için sadece senkronize</translation>
-        </message>
-        <message>
-            <source>Live MEGA Drive</source>
-            <translation>MEGA Sürücüsüne doğrudan erişim</translation>
-        </message>
-        <message>
-            <source>Local folder</source>
-            <translation>Yerel klasör</translation>
-        </message>
-        <message>
-            <source>Open local folder</source>
-            <translation>Yerel klasörü aç</translation>
-        </message>
-        <message>
-            <source>Sync now</source>
-            <translation>Senkronize şimdi</translation>
-        </message>
-        <message>
-            <source>Choose cloud folder</source>
-            <translation>Buluttaki klasörü seç</translation>
-        </message>
-    </context>
-    <context>
-        <name>SyncSettingsPage</name>
-        <message>
-            <source>Sync and backup</source>
-            <translation>Senkronize ve yedekleme</translation>
-        </message>
-        <message>
-            <source>Automatic sync</source>
-            <translation>Otomatik senkronizasyon</translation>
-        </message>
-        <message>
-            <source>Watch local sync folders and check for cloud changes on each pair’s schedule. Offline copies refresh every 15 minutes.</source>
-            <translation>Yerel senkronize klasörlerini izle ve her çiftin programında bulut değişiklikleri için kontrol edin.</translation>
-        </message>
-        <message>
-            <source>Sync while minimized</source>
-            <translation>Sinkronlaştırma en az olarak</translation>
-        </message>
-        <message>
-            <source>Runs while DriveFish M is open and the screen is unlocked. Pauses when the screen turns off.</source>
-            <translation>-DriveFish M açıkken ve ekran kilitlenmeden çalışır.</translation>
-        </message>
-        <message>
-            <source>Automatic sync on Wi-Fi only</source>
-            <translation>Otomatik senkronize sadece Wi-Fi</translation>
-        </message>
-        <message>
-            <source>Sync while locked or closed</source>
-            <translation>Kilitli veya kapalıyken senkronize</translation>
-        </message>
-        <message>
-            <source>Allows the background service to use this account’s saved MEGA session and sync folders while the phone is awake. Sailfish must make the saved credential available without a prompt.</source>
-            <translation>Arkaplan hizmetinin, telefon uyanıkken bu hesaptan kaydedilen MEGA seansını kullanmasına ve klasörleri senkronize etmesine izin verir.Sail fish kaydedilen tanıtım bilgileri bir istek olmadan kullanılabilir hale getirmelidir.</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSettingsPage</name>
-        <message>
-            <source>Transfers</source>
-            <translation>Depolamalar</translation>
-        </message>
-        <message>
-            <source>Download location</source>
-            <translation>İndirme yeri</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>İndirme</translation>
-        </message>
-        <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep DriveFish M open during transfers.</source>
-            <translation>Bireysel yüklemeler ve kaydedilen indirmeler 8 GiB'ye kadar dosyaları destekler.</translation>
-        </message>
-        <message>
-            <source>Transfer speed limits</source>
-            <translation>Değişken hız sınırı</translation>
-        </message>
-        <message>
-            <source>Manual transfers on Wi-Fi only</source>
-            <translation>- Yönlü transferler sadece Wi-Fi üzerinden</translation>
-        </message>
-        <message>
-            <source>Applies to uploads, downloads and the transfer queue.</source>
-            <translation>Yükleme, indirme ve transfer sırasına uygulanır.</translation>
-        </message>
-        <message>
-            <source>Continue queue after a failed transfer</source>
-            <translation>Uyarı başarısız olduktan sonra sıraya devam edin .</translation>
-        </message>
-        <message>
-            <source>Keep failed files in the queue for review.</source>
-            <translation>Kayıp dosyaları inceleme sırasına koyun.</translation>
-        </message>
-        <message>
-            <source>Parallel queue transfers</source>
-            <translation>Dönüştürme sırası</translation>
-        </message>
-        <message>
-            <source>Start up to three consecutive uploads or downloads together.</source>
-            <translation>Birlikte üç tane üst üste yükleme veya indirme başlatın.</translation>
-        </message>
-        <message>
-            <source>Keep download progress</source>
-            <translation>İndirme ilerlemesini sürdür</translation>
-        </message>
-        <message>
-            <source>Keep a private partial file in the destination so this download can continue after an interruption.</source>
-            <translation>Bu indirimin bir kesintisizlik sonrasında devam edebilmesi için hedef yerinizde özel bir kısmi dosya tutun.</translation>
-        </message>
-        <message>
-            <source>Keep upload progress</source>
-            <translation>Yükleme ilerlemesini kaydet</translation>
-        </message>
-        <message>
-            <source>Resume uploads while MEGA still accepts the upload session.</source>
-            <translation>MEGA yükleme oturumunu kabul ettiği sürece yüklemelere devam edin.</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSummary</name>
-        <message>
-            <source>Downloading</source>
-            <translation>İndirme</translation>
-        </message>
-        <message>
-            <source>Uploading</source>
-            <translation>Yükleme</translation>
-        </message>
-    </context>
-    <context>
-        <name>CloudBrowserPage</name>
-        <message>
-            <source>Cloud drive</source>
-            <translation>Kımıldayan bulut</translation>
-        </message>
-    </context>
-    <context>
-        <name>DriveShortcuts</name>
-        <message>
-            <source>Favourites</source>
-            <translation>Favori</translation>
-        </message>
-        <message>
-            <source>Recent files</source>
-            <translation>Son dosyalar</translation>
-        </message>
-        <message>
-            <source>Shared</source>
-            <translation>paylaşılan</translation>
-        </message>
-        <message>
-            <source>Rubbish Bin</source>
-            <translation>Çöp Kutusu</translation>
-        </message>
-        <message>
-            <source>Photos</source>
-            <translation>Resimler</translation>
-        </message>
-        <message>
-            <source>Settings</source>
-            <translation>Ayarlar</translation>
-        </message>
-    </context>
-    <context>
-        <name>SelectionControls</name>
-        <message>
-            <source>Exit selection</source>
-            <translation>Çıkış seçimi</translation>
-        </message>
-        <message>
-            <source>Actions</source>
-            <translation>Eylemler</translation>
-        </message>
-        <message>
-            <source>All</source>
-            <translation>Hepsi</translation>
-        </message>
-        <message>
-            <source>Clear</source>
-            <translation>Clear</translation>
-        </message>
-    </context>
-    <context>
         <name>WorkspaceHeading</name>
         <message>
             <source>Back</source>
             <translation>Geri</translation>
-        </message>
-    </context>
-    <context>
-        <name>DeviceLocations</name>
-        <message>
-            <source>Location</source>
-            <translation>Konum</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>İndirme</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>Belgeler</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>Resimler</translation>
-        </message>
-        <message>
-            <source>Videos</source>
-            <translation>Videos</translation>
-        </message>
-        <message>
-            <source>Music</source>
-            <translation>Müzik</translation>
-        </message>
-        <message>
-            <source>Memory card</source>
-            <translation>Memory card</translation>
-        </message>
-        <message>
-            <source>Internal storage</source>
-            <translation>Internal storage</translation>
-        </message>
-        <message>
-            <source>Public</source>
-            <translation>Public</translation>
-        </message>
-    </context>
-    <context>
-        <name>PreviewZoom</name>
-        <message>
-            <source>Zoom out</source>
-            <translation>Zoom out</translation>
-        </message>
-        <message>
-            <source>%1%</source>
-            <translation>%1%</translation>
-        </message>
-        <message>
-            <source>Reset zoom</source>
-            <translation>Reset zoom</translation>
-        </message>
-        <message>
-            <source>Zoom in</source>
-            <translation>Zoom in</translation>
-        </message>
-    </context>
-    <context>
-        <name>StorageSettingsPage</name>
-        <message>
-            <source>Storage</source>
-            <translation>Depolama</translation>
-        </message>
-        <message>
-            <source>Default download folder</source>
-            <translation>Default download folder</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>İndirme</translation>
-        </message>
-        <message>
-            <source>Default sync folder</source>
-            <translation>Default sync folder</translation>
-        </message>
-        <message>
-            <source>Documents/DriveFish M</source>
-            <translation>Documents/DriveFish M</translation>
-        </message>
-        <message>
-            <source>DriveFish M creates a subfolder here for each new sync pair unless you choose a folder when setting it up.</source>
-            <translation>DriveFish M creates a subfolder here for each new sync pair unless you choose a folder when setting it up.</translation>
-        </message>
-        <message>
-            <source>Reset default folders</source>
-            <translation>Reset default folders</translation>
-        </message>
-        <message>
-            <source>Offline storage</source>
-            <translation>Çevrimiçi depolama</translation>
-        </message>
-        <message>
-            <source>Unlock offline storage</source>
-            <translation>OFFLINE depolama kilidini aç</translation>
         </message>
     </context>
 </TS>

@@ -38,12 +38,9 @@ Page {
             name: copy.name, directory: copy.folder, previewable: copy.previewable,
             path: [], root: true, detail: copy.localEdit ? qsTr("Local edit") :
                 copy.folder ? qsTr("%1 files · %2").arg(copy.count).arg(liveAccount.transferSize(copy.bytes)) :
-                liveAccount.transferSize(copy.bytes) + " · " + qsTr("Available offline")
+                liveAccount.transferSize(copy.bytes)
         }
     }))
-    readonly property int syncConflicts: liveAccount.syncPairs.reduce(function(total, pair) {
-        return total + pair.conflicts
-    }, 0)
     readonly property bool folderCopy: {
         for (var i = 0; i < copies.length; ++i) {
             if (copies[i].id === copyId) return copies[i].folder
@@ -123,7 +120,13 @@ Page {
 
     Connections {
         target: liveAccount
-        onChanged: if (!liveAccount.offlineReady) { page.query = ""; page.folderPath = []; page.searchOpen = false; page.fileType = "all" }
+        onChanged: if (!liveAccount.offlineReady) {
+            page.query = ""
+            page.folderPath = []
+            page.searchOpen = false
+            fileTypePicker.currentIndex = 0
+            page.fileType = "all"
+        }
     }
 
     RemorsePopup { id: actionRemorse }
@@ -147,11 +150,12 @@ Page {
             }
             MenuItem {
                 text: qsTr("Clear search")
-                visible: page.searchOpen
+                visible: page.searchOpen || page.filtering
                 onClicked: {
                     offlineSearch.focus = false
                     page.query = ""
                     page.searchOpen = false
+                    fileTypePicker.currentIndex = 0
                 }
             }
             MenuItem {
@@ -178,12 +182,6 @@ Page {
                 })
             }
             MenuItem {
-                text: qsTr("Offline storage")
-                visible: liveAccount.offlineReady && page.copyId === ""
-                enabled: !liveAccount.busy
-                onClicked: pageStack.push(Qt.resolvedUrl("OfflineLimitDialog.qml"))
-            }
-            MenuItem {
                 text: qsTr("Copy diagnostic report")
                 visible: page.copyId === ""
                 onClicked: liveAccount.copyReport()
@@ -201,35 +199,49 @@ Page {
                        page.copyRoot ? page.copyName : page.folderPath[page.folderPath.length - 1]
                 description: page.folderPath.length > 0 ? page.copyName : ""
             }
-            Column {
-                width: parent.width
+            Row {
+                id: offlineControls
+                x: app.workspaceMargin
+                width: parent.width - 2 * x
+                spacing: app.units(6)
                 visible: page.offlineHome
-                HubRow {
+                readonly property real buttonWidth: (width - 2 * spacing) / 3
+                readonly property real buttonHeight: Math.max(transfersAction.preferredHeight,
+                    syncAction.preferredHeight, storageAction.preferredHeight)
+
+                ActionControl {
+                    id: transfersAction
+                    width: offlineControls.buttonWidth
+                    height: offlineControls.buttonHeight
+                    horizontalPadding: app.units(5)
                     kind: "transfers"
-                    title: qsTr("Transfers")
-                    detail: liveAccount.queueWaitingForNetwork ? qsTr("The queue will retry when the connection returns.") :
-                            liveAccount.downloadWaitingForNetwork ? qsTr("The download will continue when the connection returns.") :
-                            liveAccount.transferring ? liveAccount.transferDetail :
-                            liveAccount.transferQueue.length > 0 ? qsTr("Queue · %1").arg(liveAccount.transferQueue.length) :
-                            qsTr("Queue and history")
+                    text: qsTr("Transfers")
+                    primary: liveAccount.transferring || liveAccount.queueWaitingForNetwork ||
+                             liveAccount.downloadWaitingForNetwork
                     onClicked: pageStack.push(Qt.resolvedUrl("TransfersPage.qml"))
                 }
-                Rectangle {
-                    x: app.workspaceMargin
-                    width: parent.width - 2 * x
-                    height: Math.max(1, app.units(1))
-                    color: app.lineColor
-                }
-                HubRow {
+                ActionControl {
+                    id: syncAction
+                    width: offlineControls.buttonWidth
+                    height: offlineControls.buttonHeight
+                    horizontalPadding: app.units(5)
                     kind: "sync"
-                    title: qsTr("Sync and backup")
-                    detail: liveAccount.syncing ? liveAccount.status :
-                            page.syncConflicts > 0 ? qsTr("%1 conflicts to review").arg(page.syncConflicts) :
-                            qsTr("Two-way sync") + " · " + qsTr("Camera backup")
+                    text: qsTr("Sync and backup")
+                    primary: liveAccount.syncing
                     onClicked: pageStack.push(Qt.resolvedUrl("SyncsPage.qml"))
                 }
+                ActionControl {
+                    id: storageAction
+                    width: offlineControls.buttonWidth
+                    height: offlineControls.buttonHeight
+                    horizontalPadding: app.units(5)
+                    kind: "storage"
+                    text: qsTr("Offline storage")
+                    enabled: liveAccount.offlineReady && !liveAccount.busy
+                    onClicked: pageStack.push(Qt.resolvedUrl("OfflineLimitDialog.qml"))
+                }
             }
-            Item { width: 1; height: app.units(17); visible: page.offlineHome }
+            Item { width: 1; height: app.units(12); visible: page.offlineHome }
             Label {
                 x: app.workspaceMargin
                 width: parent.width - 2 * x
@@ -275,8 +287,10 @@ Page {
                 EnterKey.onClicked: focus = false
             }
             ComboBox {
+                id: fileTypePicker
                 width: parent.width
-                visible: liveAccount.offlineReady && page.copies.length > 0
+                visible: liveAccount.offlineReady && page.copies.length > 0 &&
+                         (page.searchOpen || page.filtering)
                 label: qsTr("File type")
                 currentIndex: 0
                 onCurrentIndexChanged: if (currentIndex >= 0) page.fileType = page.fileTypes[currentIndex].key
@@ -286,10 +300,6 @@ Page {
                         MenuItem { text: modelData.title }
                     }
                 }
-            }
-            WorkspaceSection {
-                visible: page.showCopies && items.count > 0
-                text: qsTr("Saved on this phone")
             }
         }
 
@@ -305,26 +315,12 @@ Page {
                 x: app.workspaceMargin
                 width: parent.width - 2 * x
                 visible: liveAccount.offlineReady && items.count === 0
-                text: (page.query.trim() !== "" || page.filtering) ? qsTr("No matching offline files.") :
-                      page.showCopies ? qsTr("In Drive, use an item's actions to save it for offline access. Tap Sync now here to refresh a copy.") :
-                      qsTr("Nothing here yet.")
+                text: (page.query.trim() !== "" || page.filtering) ?
+                      qsTr("No matching offline files.") : qsTr("Nothing here yet.")
                 textFormat: Text.PlainText
                 color: app.muted
                 font.pixelSize: app.fileTitleSize
                 wrapMode: Text.Wrap
-            }
-            Item { width: 1; height: app.units(12); visible: page.showCopies && liveAccount.offlineReady }
-            WorkspaceSection {
-                visible: page.showCopies && liveAccount.offlineReady
-                text: qsTr("Storage")
-            }
-            HubRow {
-                visible: page.showCopies && liveAccount.offlineReady
-                kind: "storage"
-                title: qsTr("Offline storage")
-                detail: liveAccount.offlineUsageText
-                enabled: !liveAccount.busy
-                onClicked: pageStack.push(Qt.resolvedUrl("OfflineLimitDialog.qml"))
             }
             Item { width: 1; height: app.units(16) }
         }

@@ -7,6 +7,14 @@
             <source>Diagnostic report copied</source>
             <translation>Diagnoserapporten er kopieret</translation>
         </message>
+        <message>
+            <source>An unofficial Sailfish OS client for MEGA cloud storage.</source>
+            <translation>En uofficiel Sailfish OS-klient til MEGAs skylager.</translation>
+        </message>
+        <message>
+            <source>MEGA Terms of Service</source>
+            <translation>MEGAs tjenestevilkår</translation>
+        </message>
     </context>
     <context>
         <name>AccountAccessPage</name>
@@ -406,20 +414,28 @@
             <translation>Udseende</translation>
         </message>
         <message>
-            <source>Background</source>
-            <translation>Hintergrund</translation>
+            <source>Preview</source>
+            <translation>Forhåndsvisning</translation>
         </message>
         <message>
-            <source>Plain</source>
-            <translation>Fuld</translation>
+            <source>Documents</source>
+            <translation>Dæk</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Indlæg</translation>
+        </message>
+        <message>
+            <source>Background</source>
+            <translation>Hintergrund</translation>
         </message>
         <message>
             <source>Sailfish Ambience</source>
             <translation>Ølfiskens miljø</translation>
         </message>
         <message>
-            <source>Files</source>
-            <translation>Filer</translation>
+            <source>Plain</source>
+            <translation>Fuld</translation>
         </message>
         <message>
             <source>List density</source>
@@ -436,22 +452,6 @@
         <message>
             <source>Comfortable</source>
             <translation>Komfort</translation>
-        </message>
-        <message>
-            <source>Grid view in Drive</source>
-            <translation>Gittervisning i drive</translation>
-        </message>
-        <message>
-            <source>Preview</source>
-            <translation>Forhåndsvisning</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>Dæk</translation>
-        </message>
-        <message>
-            <source>Folder</source>
-            <translation>Indlæg</translation>
         </message>
         <message>
             <source>Text size</source>
@@ -484,6 +484,14 @@
         <message>
             <source>Reset size and spacing</source>
             <translation>Nulstil størrelse og afstand</translation>
+        </message>
+        <message>
+            <source>Files</source>
+            <translation>Filer</translation>
+        </message>
+        <message>
+            <source>Grid view in Drive</source>
+            <translation>Gittervisning i drive</translation>
         </message>
     </context>
     <context>
@@ -589,7 +597,22 @@
         </message>
     </context>
     <context>
+        <name>CloudBrowserPage</name>
+        <message>
+            <source>Cloud drive</source>
+            <translation>Skyen drive</translation>
+        </message>
+    </context>
+    <context>
         <name>CloudFileRow</name>
+        <message>
+            <source>Selected</source>
+            <translation>Udvalgt</translation>
+        </message>
+        <message>
+            <source>Select items</source>
+            <translation>Vælg elementer</translation>
+        </message>
         <message>
             <source>Folder access</source>
             <translation>Adgang til mapper</translation>
@@ -627,14 +650,6 @@
             <translation>%1 · Utilpasset</translation>
         </message>
         <message>
-            <source>Selected</source>
-            <translation>Udvalgt</translation>
-        </message>
-        <message>
-            <source>Select items</source>
-            <translation>Vælg elementer</translation>
-        </message>
-        <message>
             <source>Actions for %1</source>
             <translation>Aktioner for %1</translation>
         </message>
@@ -642,8 +657,12 @@
     <context>
         <name>CloudGridTile</name>
         <message>
-            <source>Available offline</source>
-            <translation>Aftales offline</translation>
+            <source>Selected</source>
+            <translation>Udvalgt</translation>
+        </message>
+        <message>
+            <source>Select items</source>
+            <translation>Vælg elementer</translation>
         </message>
         <message>
             <source>Details</source>
@@ -662,20 +681,44 @@
             <translation>Yderligere aktioner</translation>
         </message>
         <message>
-            <source>Selected</source>
-            <translation>Udvalgt</translation>
-        </message>
-        <message>
-            <source>Select items</source>
-            <translation>Vælg elementer</translation>
-        </message>
-        <message>
             <source>Actions for %1</source>
             <translation>Aktioner for %1</translation>
+        </message>
+        <message>
+            <source>Available offline</source>
+            <translation>Aftales offline</translation>
         </message>
     </context>
     <context>
         <name>CloudWorkspace</name>
+        <message>
+            <source>Select up to %1 items</source>
+            <translation>Vælg op til %1 poster</translation>
+        </message>
+        <message>
+            <source>Select all</source>
+            <translation>Vælg alle</translation>
+        </message>
+        <message>
+            <source>Favourites</source>
+            <translation>- Jeg er glad for det.</translation>
+        </message>
+        <message>
+            <source>Recent files</source>
+            <translation>Seneste filer</translation>
+        </message>
+        <message>
+            <source>Shared</source>
+            <translation>Delade</translation>
+        </message>
+        <message>
+            <source>Rubbish Bin</source>
+            <translation>Papirkurv</translation>
+        </message>
+        <message>
+            <source>Photos</source>
+            <translation>Bilder</translation>
+        </message>
         <message>
             <source>Search</source>
             <translation>Søg</translation>
@@ -701,10 +744,6 @@
             <translation>%1 udvalgt</translation>
         </message>
         <message>
-            <source>Select up to %1 items</source>
-            <translation>Vælg op til %1 poster</translation>
-        </message>
-        <message>
             <source>Use this folder</source>
             <translation>Bruger denne mappe</translation>
         </message>
@@ -717,8 +756,12 @@
             <translation>Upload</translation>
         </message>
         <message>
-            <source>Select all</source>
-            <translation>Vælg alle</translation>
+            <source>Offline</source>
+            <translation>Afsluttet</translation>
+        </message>
+        <message>
+            <source>Select items</source>
+            <translation>Vælg elementer</translation>
         </message>
         <message>
             <source>Search cloud drive</source>
@@ -737,8 +780,8 @@
             <translation>Filer</translation>
         </message>
         <message>
-            <source>Photos</source>
-            <translation>Bilder</translation>
+            <source>Filters</source>
+            <translation>Filters</translation>
         </message>
         <message>
             <source>Videos</source>
@@ -755,6 +798,10 @@
         <message>
             <source>Links</source>
             <translation>Forretninger</translation>
+        </message>
+        <message>
+            <source>File Requests</source>
+            <translation>Fileranmodninger</translation>
         </message>
         <message>
             <source>Open a different destination folder.</source>
@@ -816,38 +863,6 @@
             <source>Load more</source>
             <translation>Lade mere</translation>
         </message>
-        <message>
-            <source>Favourites</source>
-            <translation>- Jeg er glad for det.</translation>
-        </message>
-        <message>
-            <source>Recent files</source>
-            <translation>Seneste filer</translation>
-        </message>
-        <message>
-            <source>Shared</source>
-            <translation>Delade</translation>
-        </message>
-        <message>
-            <source>Rubbish Bin</source>
-            <translation>Papirkurv</translation>
-        </message>
-        <message>
-            <source>Select items</source>
-            <translation>Vælg elementer</translation>
-        </message>
-        <message>
-            <source>File Requests</source>
-            <translation>Fileranmodninger</translation>
-        </message>
-        <message>
-            <source>Offline</source>
-            <translation>Afsluttet</translation>
-        </message>
-        <message>
-            <source>Filters</source>
-            <translation>Filters</translation>
-        </message>
     </context>
     <context>
         <name>ContactSecurityPage</name>
@@ -875,10 +890,6 @@
     <context>
         <name>CoverPage</name>
         <message>
-            <source>Cloud drive</source>
-            <translation>Skyen drive</translation>
-        </message>
-        <message>
             <source>Sync and backup</source>
             <translation>Samarbejde og backup</translation>
         </message>
@@ -889,6 +900,10 @@
         <message>
             <source>Uploading</source>
             <translation>Opladning</translation>
+        </message>
+        <message>
+            <source>Cloud drive</source>
+            <translation>Skyen drive</translation>
         </message>
     </context>
     <context>
@@ -984,6 +999,10 @@
     <context>
         <name>DeviceFolderPage</name>
         <message>
+            <source>Choose folder</source>
+            <translation>Choose folder</translation>
+        </message>
+        <message>
             <source>Use this folder</source>
             <translation>Bruger denne mappe</translation>
         </message>
@@ -991,48 +1010,110 @@
             <source>Up one folder</source>
             <translation>Op med en mappe</translation>
         </message>
+    </context>
+    <context>
+        <name>DeviceLocations</name>
         <message>
-            <source>Choose folder</source>
-            <translation>Choose folder</translation>
+            <source>Location</source>
+            <translation>Stedet</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Afsendelser</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Dæk</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Bilder</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Filmer</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Musikk</translation>
+        </message>
+        <message>
+            <source>Memory card</source>
+            <translation>Memory card</translation>
+        </message>
+        <message>
+            <source>Internal storage</source>
+            <translation>Internal storage</translation>
+        </message>
+        <message>
+            <source>Public</source>
+            <translation>Public</translation>
+        </message>
+    </context>
+    <context>
+        <name>DriveFilesPage</name>
+        <message>
+            <source>Browse Drive from Files</source>
+            <translation>Gennemse Drev fra Filer</translation>
+        </message>
+        <message>
+            <source>Live MEGA Drive</source>
+            <translation>Direkte adgang til MEGA Drev</translation>
+        </message>
+        <message>
+            <source>Copy folder path</source>
+            <translation>Kopiér mappesti</translation>
+        </message>
+        <message>
+            <source>Local folder</source>
+            <translation>Lokal mappe</translation>
+        </message>
+        <message>
+            <source>Open local folder</source>
+            <translation>Åbn lokal mappe</translation>
+        </message>
+        <message>
+            <source>Sync now</source>
+            <translation>- Synkronisering nu.</translation>
+        </message>
+        <message>
+            <source>Download-only sync</source>
+            <translation>Synkronisering til download</translation>
+        </message>
+        <message>
+            <source>Choose cloud folder</source>
+            <translation>Vælg mappe i skyen</translation>
         </message>
     </context>
     <context>
         <name>DrivePullDownMenu</name>
         <message>
-            <source>Search shared files</source>
-            <translation>Søg de delte filer</translation>
+            <source>Select items</source>
+            <translation>Vælg elementer</translation>
         </message>
         <message>
             <source>New folder</source>
             <translation>Ny mappe</translation>
         </message>
         <message>
-            <source>Clear selection</source>
-            <translation>Tydligt valg</translation>
-        </message>
-        <message>
-            <source>Select items</source>
-            <translation>Vælg elementer</translation>
-        </message>
-        <message>
-            <source>Empty Rubbish Bin</source>
-            <translation>Tømme søppel</translation>
+            <source>Sort and view</source>
+            <translation>Sort og udsigt</translation>
         </message>
         <message>
             <source>Folder actions</source>
             <translation>Aktioner i mappe</translation>
         </message>
         <message>
-            <source>Refresh</source>
-            <translation>Opfriskning</translation>
-        </message>
-        <message>
-            <source>Sort and view</source>
-            <translation>Sort og udsigt</translation>
+            <source>Search shared files</source>
+            <translation>Søg de delte filer</translation>
         </message>
         <message>
             <source>Upload to shared folder</source>
             <translation>Oplæse til delt mappe</translation>
+        </message>
+        <message>
+            <source>Empty Rubbish Bin</source>
+            <translation>Tømme søppel</translation>
         </message>
         <message>
             <source>Albums</source>
@@ -1043,12 +1124,47 @@
             <translation>Kontakter og meddelelser</translation>
         </message>
         <message>
+            <source>Refresh</source>
+            <translation>Opfriskning</translation>
+        </message>
+        <message>
+            <source>Clear selection</source>
+            <translation>Tydligt valg</translation>
+        </message>
+        <message>
             <source>Actions</source>
             <translation>Aktioner</translation>
         </message>
         <message>
             <source>Exit selection</source>
             <translation>Udvælgelse af udgang</translation>
+        </message>
+    </context>
+    <context>
+        <name>DriveShortcuts</name>
+        <message>
+            <source>Favourites</source>
+            <translation>- Jeg er glad for det.</translation>
+        </message>
+        <message>
+            <source>Recent files</source>
+            <translation>Seneste filer</translation>
+        </message>
+        <message>
+            <source>Shared</source>
+            <translation>Delade</translation>
+        </message>
+        <message>
+            <source>Rubbish Bin</source>
+            <translation>Papirkurv</translation>
+        </message>
+        <message>
+            <source>Photos</source>
+            <translation>Bilder</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>Indstillinger</translation>
         </message>
     </context>
     <context>
@@ -1088,10 +1204,6 @@
         <message>
             <source>Accept files only</source>
             <translation>Kun acceptere filer</translation>
-        </message>
-        <message>
-            <source>Contributors can upload files individually.</source>
-            <translation>Medvirkende kan uploade filer individuelt.</translation>
         </message>
     </context>
     <context>
@@ -1436,6 +1548,18 @@
             <translation>Aktioner i mappe</translation>
         </message>
         <message>
+            <source>New folder</source>
+            <translation>Ny mappe</translation>
+        </message>
+        <message>
+            <source>Sort and view</source>
+            <translation>Sort og udsigt</translation>
+        </message>
+        <message>
+            <source>Refresh folder</source>
+            <translation>Opdatere mappe</translation>
+        </message>
+        <message>
             <source>Make folder available offline</source>
             <translation>Få mappe til rådighed offline</translation>
         </message>
@@ -1458,18 +1582,6 @@
         <message>
             <source>Import MEGA link</source>
             <translation>Importering af MEGA-forbund</translation>
-        </message>
-        <message>
-            <source>Refresh folder</source>
-            <translation>Opdatere mappe</translation>
-        </message>
-        <message>
-            <source>New folder</source>
-            <translation>Ny mappe</translation>
-        </message>
-        <message>
-            <source>Sort and view</source>
-            <translation>Sort og udsigt</translation>
         </message>
     </context>
     <context>
@@ -1853,8 +1965,20 @@
             <translation>- Det er overskridt.</translation>
         </message>
         <message>
+            <source>Moved.</source>
+            <translation>- Jeg er flyttet.</translation>
+        </message>
+        <message>
+            <source>Could not move the offline vault.</source>
+            <translation>Kunne ikke flytte offlineboksen.</translation>
+        </message>
+        <message>
             <source>Could not apply transfer speed settings.</source>
             <translation>Kan ikke anvende overførselshastighedsindstillinger.</translation>
+        </message>
+        <message>
+            <source>Open DriveFish M</source>
+            <translation>Åben megafisk</translation>
         </message>
         <message>
             <source>Cannot disable core dumps (errno %1). No login attempted.</source>
@@ -1913,10 +2037,6 @@
             <translation>Kan ikke gemme den beskyttede overførsel kø.</translation>
         </message>
         <message>
-            <source>Could not prepare this download. Check the file, destination and available space.</source>
-            <translation>Jeg kunne ikke forberede downloadet.</translation>
-        </message>
-        <message>
             <source>A file with that name already exists in the destination folder.</source>
             <translation>En fil med det navn findes allerede i destinationsmappen.</translation>
         </message>
@@ -1967,10 +2087,6 @@
         <message>
             <source>Preparing large upload…</source>
             <translation>- Jeg forbereder en stor upload.</translation>
-        </message>
-        <message>
-            <source>Could not stage the selected file. Check its name, size, permissions and available RAM.</source>
-            <translation>Kan ikke indstille den valgte fil. Tjek navn, størrelse, tilladelser og tilgængelig ram.</translation>
         </message>
         <message>
             <source>Could not clear private upload staging.</source>
@@ -2041,16 +2157,16 @@
             <translation>- Jeg kontrollerer downloaded filen.</translation>
         </message>
         <message>
+            <source>Pausing…</source>
+            <translation>Pauser...</translation>
+        </message>
+        <message>
             <source>Paused</source>
             <translation>Pauser</translation>
         </message>
         <message>
             <source>Resuming…</source>
             <translation>- Jeg fortsætter.</translation>
-        </message>
-        <message>
-            <source>Pausing…</source>
-            <translation>Pauser...</translation>
         </message>
         <message>
             <source>Copying %1 / %2 MiB</source>
@@ -2185,12 +2301,12 @@
             <translation>Afvist</translation>
         </message>
         <message>
-            <source>Download refused: file changed, limit reached or insufficient storage.</source>
-            <translation>Afslutning af den pågældende data: fil ændret, grænse nået eller utilstrækkelig opbevaring.</translation>
-        </message>
-        <message>
             <source>The file was saved. The private download progress folder could not be removed.</source>
             <translation>Filen blev gemt. Den private download-forløbsmappe kunne ikke fjernes.</translation>
+        </message>
+        <message>
+            <source>Could not clear private download staging.</source>
+            <translation>Jeg kunne ikke fjerne den private download-scenering.</translation>
         </message>
         <message>
             <source>Saved in Downloads.</source>
@@ -2276,10 +2392,6 @@
             <translation>- Kopieret.</translation>
         </message>
         <message>
-            <source>Moved.</source>
-            <translation>- Jeg er flyttet.</translation>
-        </message>
-        <message>
             <source>Favourites updated.</source>
             <translation>- Jeg har opdateret favoriterne.</translation>
         </message>
@@ -2290,10 +2402,6 @@
         <message>
             <source>Moved to Rubbish Bin.</source>
             <translation>- Vi er flyttet til skraldespanden.</translation>
-        </message>
-        <message>
-            <source>Cloud change refused: name collision, changed item or unavailable destination.</source>
-            <translation>Skyenændring afvist: navne-kollision, ændret element eller ikke tilgængelig destination.</translation>
         </message>
         <message>
             <source>Signed out of MEGA.</source>
@@ -2462,6 +2570,14 @@
             <translation>Kan ikke beskytte hukommelsen før du låser op.</translation>
         </message>
         <message>
+            <source>Moving encrypted offline storage…</source>
+            <translation>Flytter krypteret offlinelager…</translation>
+        </message>
+        <message>
+            <source>Reconnect the memory card or restore the offline storage folder.</source>
+            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
+        </message>
+        <message>
             <source>Encrypted copies are stored on this device.</source>
             <translation>Koderede kopier gemmes på denne enhed.</translation>
         </message>
@@ -2622,10 +2738,6 @@
             <translation>Den lokale fil mangler eller ingen installeret seere kunne åbne den.</translation>
         </message>
         <message>
-            <source>Check the account details, MEGA email link or recovery key and try again.</source>
-            <translation>Tjek kontooplysningerne, MEGA- e-mails link eller genoprettelseskødet og prøv igen.</translation>
-        </message>
-        <message>
             <source>Contacting MEGA…</source>
             <translation>Jeg kontakter MEGA.</translation>
         </message>
@@ -2654,12 +2766,16 @@
             <translation>%1 anvendt · %2 til rådighed</translation>
         </message>
         <message>
-            <source>Offline storage limit updated.</source>
-            <translation>Opstillet offline-lagring.</translation>
+            <source>Phone</source>
+            <translation>Telefon</translation>
         </message>
         <message>
             <source>Could not change the limit. Make sure it is above the space currently used.</source>
             <translation>- Det er ikke muligt at ændre grænsen.</translation>
+        </message>
+        <message>
+            <source>Offline storage limit updated.</source>
+            <translation>Opstillet offline-lagring.</translation>
         </message>
         <message>
             <source>Offline copy removed.</source>
@@ -2826,10 +2942,6 @@
             <translation>En fil er ændret eller ikke kunne downloades.</translation>
         </message>
         <message>
-            <source>Could not clear private download staging.</source>
-            <translation>Jeg kunne ikke fjerne den private download-scenering.</translation>
-        </message>
-        <message>
             <source>Could not encrypt the offline file.</source>
             <translation>Kan ikke kryptere offline-filen.</translation>
         </message>
@@ -2864,6 +2976,22 @@
         <message>
             <source>Finish or discard the pending upload before adding more files.</source>
             <translation>Afslut eller afskaff den ventende upload, før du tilføjer flere filer.</translation>
+        </message>
+        <message>
+            <source>Choose readable files or folders with distinct names.</source>
+            <translation>Choose readable files or folders with distinct names.</translation>
+        </message>
+        <message>
+            <source>Resume or remove the interrupted folder copy in Transfers.</source>
+            <translation>Genoptag eller fjern den afbrudte mappekopiering under Overførsler.</translation>
+        </message>
+        <message>
+            <source>Upload selection complete.</source>
+            <translation>Upload selection complete.</translation>
+        </message>
+        <message>
+            <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
+            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
         </message>
         <message>
             <source>Sailfish Share opened DriveFish M without delivering a file. Try sharing from Documents or Downloads.</source>
@@ -2958,12 +3086,16 @@
             <translation>Jeg kunne ikke tjekke den private sammenligning.</translation>
         </message>
         <message>
-            <source>Use Export and open to view this file in another app.</source>
-            <translation>Bruger Export og åbner for at se denne fil i en anden app.</translation>
+            <source>Not enough private preview space.</source>
+            <translation>Ikke nok plads til privat forhåndsvisning.</translation>
         </message>
         <message>
             <source>Could not authenticate the offline copy.</source>
             <translation>Kan ikke bekræfte kopien offline.</translation>
+        </message>
+        <message>
+            <source>Use Export and open to view this file in another app.</source>
+            <translation>Bruger Export og åbner for at se denne fil i en anden app.</translation>
         </message>
         <message>
             <source>Could not clear private preview staging.</source>
@@ -2992,6 +3124,10 @@
         <message>
             <source>Preview unavailable. Use Open in Sailfish from the file's actions.</source>
             <translation>- Gennemfør "Åbn i Sailfisk" fra filens handlinger.</translation>
+        </message>
+        <message>
+            <source>Cloud Drive</source>
+            <translation>Drev i skyen</translation>
         </message>
         <message>
             <source>That folder already has a sync pair.</source>
@@ -3046,6 +3182,14 @@
             <translation>Forbund med Wi-Fi for at begynde at kopiere denne mappe.</translation>
         </message>
         <message>
+            <source>Queued upload could not be confirmed. Inspect its cloud destination before retrying.</source>
+            <translation>- Det er ikke muligt at bekræfte, men prøv igen.</translation>
+        </message>
+        <message>
+            <source>The local sync folder or checkpoint is unavailable.</source>
+            <translation>Den lokale synkronisering folder eller kontrolpunkt er ikke tilgængelig.</translation>
+        </message>
+        <message>
             <source>Creating the destination folder…</source>
             <translation>- Jeg laver målmappen.</translation>
         </message>
@@ -3084,10 +3228,6 @@
         <message>
             <source>Connect the charger to start this camera backup.</source>
             <translation>Læg opladeren til at starte kameraet.</translation>
-        </message>
-        <message>
-            <source>The local sync folder or checkpoint is unavailable.</source>
-            <translation>Den lokale synkronisering folder eller kontrolpunkt er ikke tilgængelig.</translation>
         </message>
         <message>
             <source>Checking the camera roll…</source>
@@ -3160,6 +3300,10 @@
         <message>
             <source>Could not clear private sync upload staging.</source>
             <translation>Jeg kunne ikke fjerne private synkronisering upload-scening.</translation>
+        </message>
+        <message>
+            <source>Unexpected queued upload reply.</source>
+            <translation>Uventet upload svar i kø.</translation>
         </message>
         <message>
             <source>Unexpected sync reply.</source>
@@ -3318,10 +3462,6 @@
             <translation>Kontoaktivitet er ikke tilgængelig.</translation>
         </message>
         <message>
-            <source>The public link or folder could not be opened. Check the key, password and link expiry.</source>
-            <translation>Det offentlige link eller mappe kunne ikke åbnes.</translation>
-        </message>
-        <message>
             <source>Albums are unavailable.</source>
             <translation>- Albume er ikke tilgængelige.</translation>
         </message>
@@ -3336,10 +3476,6 @@
         <message>
             <source>File details are unavailable.</source>
             <translation>- Datofiler er ikke tilgængelige.</translation>
-        </message>
-        <message>
-            <source>MEGA refused the operation. Check the item, permissions and destination.</source>
-            <translation>MEGA nægtede operationen.</translation>
         </message>
         <message>
             <source>Invalid MEGA plans reply.</source>
@@ -3449,6 +3585,10 @@
             <translation>Anvend en beskrivelse af op til 3.000 UTF-8 byte.</translation>
         </message>
         <message>
+            <source>The default download folder is unavailable.</source>
+            <translation>The default download folder is unavailable.</translation>
+        </message>
+        <message>
             <source>The protected queue holds up to %1 items. Reduce the selection or run the queue.</source>
             <translation>Den beskyttede kø har op til %1 elementer.</translation>
         </message>
@@ -3520,6 +3660,10 @@
             <translation>Den køede kilde er ikke tilgængelig. Fjern dette element og tilføj filen igen.</translation>
         </message>
         <message>
+            <source>The queued file changed or could not be prepared. Remove it and add the current copy.</source>
+            <translation>Den køede fil er ændret eller ikke kunne blive forberedt.</translation>
+        </message>
+        <message>
             <source>Could not prepare resumable upload. Check the original file and space in Downloads.</source>
             <translation>Kan ikke forberede genoptagne upload. Tjek den oprindelige fil og plads i downloads.</translation>
         </message>
@@ -3532,12 +3676,16 @@
             <translation>- Du kan ikke oplade kø.</translation>
         </message>
         <message>
-            <source>The queued file changed or could not be prepared. Remove it and add the current copy.</source>
-            <translation>Den køede fil er ændret eller ikke kunne blive forberedt.</translation>
-        </message>
-        <message>
             <source>The queued download is unavailable.</source>
             <translation>- Afslutningen er ikke tilgængelig.</translation>
+        </message>
+        <message>
+            <source>The queued download folder is unavailable.</source>
+            <translation>The queued download folder is unavailable.</translation>
+        </message>
+        <message>
+            <source>Could not prepare the queued download in its destination folder.</source>
+            <translation>Could not prepare the queued download in its destination folder.</translation>
         </message>
         <message>
             <source>Could not prepare the queued download.</source>
@@ -3582,6 +3730,10 @@
             <translation>Ugyldige køoverførselsresultater.</translation>
         </message>
         <message>
+            <source>Saved in the destination folder</source>
+            <translation>Saved in the destination folder</translation>
+        </message>
+        <message>
             <source>The transfer stopped or could not be saved.</source>
             <translation>Omsendelsen blev stoppet eller ikke kunne gemmes.</translation>
         </message>
@@ -3594,20 +3746,16 @@
             <translation>- Der er stadig kø.</translation>
         </message>
         <message>
-            <source>Unexpected queued upload reply.</source>
-            <translation>Uventet upload svar i kø.</translation>
-        </message>
-        <message>
-            <source>Queued upload could not be confirmed. Inspect its cloud destination before retrying.</source>
-            <translation>- Det er ikke muligt at bekræfte, men prøv igen.</translation>
+            <source>Protected transfer queue unavailable.</source>
+            <translation>- Den beskyttede overførselslinje er ikke tilgængelig.</translation>
         </message>
         <message>
             <source>Upload refused. Check the cloud destination for a name collision.</source>
             <translation>- Se, om der er et navn.</translation>
         </message>
         <message>
-            <source>Protected transfer queue unavailable.</source>
-            <translation>- Den beskyttede overførselslinje er ikke tilgængelig.</translation>
+            <source>Could not save the file in the destination folder.</source>
+            <translation>Could not save the file in the destination folder.</translation>
         </message>
         <message>
             <source>Could not clear private transfer staging.</source>
@@ -3722,10 +3870,6 @@
             <translation>Det er ikke muligt at bekræfte resultatet af filforespørgslen.</translation>
         </message>
         <message>
-            <source>MEGA declined the request. Check whether the folder already has a request, share or public link.</source>
-            <translation>MEGA nægter anmodningen. Tjek, om mappen allerede har en anmodning, del eller offentlig link.</translation>
-        </message>
-        <message>
             <source>This File Request is unavailable. Check its current status on MEGA.</source>
             <translation>Dette filforespørgsel er ikke tilgængeligt. Tjek dens aktuelle status på MEGA.</translation>
         </message>
@@ -3782,72 +3926,72 @@
             <translation>-DriveFish M er låst.</translation>
         </message>
         <message>
-            <source>Cloud Drive</source>
-            <translation>Drev i skyen</translation>
+            <source>Profile cleanup interrupted.</source>
+            <translation>Oprydningen i profilen blev afbrudt.</translation>
         </message>
         <message>
-            <source>Resume or remove the interrupted folder copy in Transfers.</source>
-            <translation>Genoptag eller fjern den afbrudte mappekopiering under Overførsler.</translation>
+            <source>Could not prepare this download. Check the file, destination, and available space.</source>
+            <translation>Jeg kunne ikke forberede downloadet.</translation>
         </message>
         <message>
-            <source>Not enough private preview space.</source>
-            <translation>Ikke nok plads til privat forhåndsvisning.</translation>
+            <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
+            <translation>Kan ikke indstille den valgte fil. Tjek navn, størrelse, tilladelser og tilgængelig ram.</translation>
         </message>
         <message>
-            <source>Moving encrypted offline storage…</source>
-            <translation>Flytter krypteret offlinelager…</translation>
+            <source>Download refused: file changed, limit reached, or insufficient storage.</source>
+            <translation>Afslutning af den pågældende data: fil ændret, grænse nået eller utilstrækkelig opbevaring.</translation>
         </message>
         <message>
-            <source>Phone</source>
-            <translation>Telefon</translation>
+            <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
+            <translation>Skyenændring afvist: navne-kollision, ændret element eller ikke tilgængelig destination.</translation>
         </message>
         <message>
-            <source>Could not move the offline vault.</source>
-            <translation>Kunne ikke flytte offlineboksen.</translation>
+            <source>Device security code was not verified.</source>
+            <translation>Enhedens sikkerhedskode blev ikke verificeret.</translation>
         </message>
         <message>
-            <source>Open DriveFish M</source>
-            <translation>Åben megafisk</translation>
+            <source>Remove saved sign-in</source>
+            <translation>Fjern lagret login</translation>
         </message>
         <message>
-            <source>Choose readable files or folders with distinct names.</source>
-            <translation>Choose readable files or folders with distinct names.</translation>
+            <source>Could not save this sign-in.</source>
+            <translation>Dette login kunne ikke gemmes.</translation>
         </message>
         <message>
-            <source>Upload selection complete.</source>
-            <translation>Upload selection complete.</translation>
+            <source>Finish the shared upload before saving this sign-in.</source>
+            <translation>Afslut overførslen af de delte filer, før du gemmer dette login.</translation>
         </message>
         <message>
-            <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
-            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
+            <source>Check the account details, MEGA email link, or recovery key and try again.</source>
+            <translation>Tjek kontooplysningerne, MEGA- e-mails link eller genoprettelseskødet og prøv igen.</translation>
         </message>
         <message>
-            <source>The default download folder is unavailable.</source>
-            <translation>The default download folder is unavailable.</translation>
+            <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
+            <translation>Det offentlige link eller mappe kunne ikke åbnes.</translation>
         </message>
         <message>
-            <source>The queued download folder is unavailable.</source>
-            <translation>The queued download folder is unavailable.</translation>
+            <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
+            <translation>MEGA nægtede operationen.</translation>
         </message>
         <message>
-            <source>Could not prepare the queued download in its destination folder.</source>
-            <translation>Could not prepare the queued download in its destination folder.</translation>
-        </message>
-        <message>
-            <source>Saved in the destination folder</source>
-            <translation>Saved in the destination folder</translation>
-        </message>
-        <message>
-            <source>Could not save the file in the destination folder.</source>
-            <translation>Could not save the file in the destination folder.</translation>
-        </message>
-        <message>
-            <source>Reconnect the memory card or restore the offline storage folder.</source>
-            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
+            <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
+            <translation>MEGA nægter anmodningen. Tjek, om mappen allerede har en anmodning, del eller offentlig link.</translation>
         </message>
     </context>
     <context>
         <name>LiveAccountPage</name>
+        <message>
+            <source>Cloud drive</source>
+            <translation>Skyen drive</translation>
+        </message>
+        <message>
+            <source>Create MEGA account</source>
+            <translation>oprette en MEGA-konto</translation>
+        </message>
+        <message>
+            <source>Recover MEGA account</source>
+            <translation>Inddriv MEGA-konto</translation>
+        </message>
         <message>
             <source>Two-step verification</source>
             <translation>Tværfaset verifikation</translation>
@@ -3885,18 +4029,6 @@
             <translation>Tænd ind med adgangskode</translation>
         </message>
         <message>
-            <source>Offline files</source>
-            <translation>Afslutte filer</translation>
-        </message>
-        <message>
-            <source>Remove saved sign-in</source>
-            <translation>Fjern lagret login</translation>
-        </message>
-        <message>
-            <source>MEGA accounts</source>
-            <translation>MEGA-konti</translation>
-        </message>
-        <message>
             <source>Email address</source>
             <translation>E-mailadresse</translation>
         </message>
@@ -3905,16 +4037,12 @@
             <translation>Lederord</translation>
         </message>
         <message>
+            <source>Remember sign-in</source>
+            <translation>- Du skal huske at logge ind.</translation>
+        </message>
+        <message>
             <source>Sign in</source>
             <translation>Indmeld dig</translation>
-        </message>
-        <message>
-            <source>Create MEGA account</source>
-            <translation>oprette en MEGA-konto</translation>
-        </message>
-        <message>
-            <source>Recover MEGA account</source>
-            <translation>Inddriv MEGA-konto</translation>
         </message>
         <message>
             <source>Authentication code</source>
@@ -3929,6 +4057,22 @@
             <translation>Afbryde indmeldingen</translation>
         </message>
         <message>
+            <source>Clean up saved profile</source>
+            <translation>Ryd op i gemt profil</translation>
+        </message>
+        <message>
+            <source>Start a fresh sign-in</source>
+            <translation>Start et nyt login</translation>
+        </message>
+        <message>
+            <source>Offline files</source>
+            <translation>Afslutte filer</translation>
+        </message>
+        <message>
+            <source>MEGA accounts</source>
+            <translation>MEGA-konti</translation>
+        </message>
+        <message>
             <source>The cloud drive could not load.</source>
             <translation>- Det var ikke muligt.</translation>
         </message>
@@ -3936,16 +4080,16 @@
             <source>Sign out</source>
             <translation>- Skriv ud.</translation>
         </message>
-        <message>
-            <source>Cloud drive</source>
-            <translation>Skyen drive</translation>
-        </message>
     </context>
     <context>
         <name>MediaViewport</name>
         <message>
             <source>%1 / %2</source>
             <translation>%1 / %2</translation>
+        </message>
+        <message>
+            <source>Loading media…</source>
+            <translation>Indlæser medie…</translation>
         </message>
         <message>
             <source>Back 15 seconds</source>
@@ -3962,10 +4106,6 @@
         <message>
             <source>Forward 15 seconds</source>
             <translation>Fortsæt 15 sekunder</translation>
-        </message>
-        <message>
-            <source>Loading media…</source>
-            <translation>Indlæser medie…</translation>
         </message>
     </context>
     <context>
@@ -3995,16 +4135,16 @@
             <translation>Dette pdf-forsøgning bruger Sail fish dokumenter pdf-viseren.</translation>
         </message>
         <message>
+            <source>This video could not be played here. Try opening it in Sailfish.</source>
+            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
+        </message>
+        <message>
             <source>This file could not be opened in DriveFish M.</source>
             <translation>Den her fil kunne ikke åbnes i DriveFish M.</translation>
         </message>
         <message>
             <source>Open in Sailfish</source>
             <translation>Åben i sailfisk</translation>
-        </message>
-        <message>
-            <source>This video could not be played here. Try opening it in Sailfish.</source>
-            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
     </context>
     <context>
@@ -4052,6 +4192,14 @@
     <context>
         <name>OfflineFilePage</name>
         <message>
+            <source>Details</source>
+            <translation>Detaljer</translation>
+        </message>
+        <message>
+            <source>Actions</source>
+            <translation>Aktioner</translation>
+        </message>
+        <message>
             <source>Preview in DriveFish M</source>
             <translation>Forhåndsvisning i DriveFish M</translation>
         </message>
@@ -4070,14 +4218,6 @@
         <message>
             <source>Upload edit as a new cloud version</source>
             <translation>Uploade redigering som en ny cloud-version</translation>
-        </message>
-        <message>
-            <source>Details</source>
-            <translation>Detaljer</translation>
-        </message>
-        <message>
-            <source>Actions</source>
-            <translation>Aktioner</translation>
         </message>
         <message>
             <source>Sync now</source>
@@ -4111,36 +4251,12 @@
             <translation>Spare</translation>
         </message>
         <message>
-            <source>Maximum saved data</source>
-            <translation>Største lagrede data</translation>
-        </message>
-        <message>
-            <source>Saved offline</source>
-            <translation>Gemt offline</translation>
-        </message>
-        <message>
-            <source>Available on %1</source>
-            <translation>Ledigt på %1</translation>
-        </message>
-        <message>
             <source>Move</source>
             <translation>Flyt</translation>
         </message>
         <message>
             <source>Storage</source>
             <translation>Opbevaring</translation>
-        </message>
-        <message>
-            <source>%1 kept free</source>
-            <translation>%1 holdes ledig</translation>
-        </message>
-        <message>
-            <source>Move encrypted files locally.</source>
-            <translation>Flyt krypterede filer lokalt.</translation>
-        </message>
-        <message>
-            <source>Not enough free space.</source>
-            <translation>Der er ikke nok ledig plads.</translation>
         </message>
         <message>
             <source>Choose a storage folder</source>
@@ -4150,125 +4266,29 @@
             <source>Internal storage</source>
             <translation>Internal storage</translation>
         </message>
+        <message>
+            <source>Maximum saved data</source>
+            <translation>Største lagrede data</translation>
+        </message>
+        <message>
+            <source>%1 kept free</source>
+            <translation>%1 holdes ledig</translation>
+        </message>
+        <message>
+            <source>Not enough free space.</source>
+            <translation>Der er ikke nok ledig plads.</translation>
+        </message>
+        <message>
+            <source>Saved offline</source>
+            <translation>Gemt offline</translation>
+        </message>
+        <message>
+            <source>Available on %1</source>
+            <translation>Ledigt på %1</translation>
+        </message>
     </context>
     <context>
         <name>OfflinePage</name>
-        <message>
-            <source>Copy diagnostic report</source>
-            <translation>Afskrift af diagnostikken</translation>
-        </message>
-        <message>
-            <source>Unlock offline storage</source>
-            <translation>Uslå offline lagring</translation>
-        </message>
-        <message>
-            <source>Remember sign-in</source>
-            <translation>- Du skal huske at logge ind.</translation>
-        </message>
-        <message>
-            <source>In Drive, use an item's actions to save it for offline access. Tap Sync now here to refresh a copy.</source>
-            <translation>I Drev bruger du en artikels handlinger til at gemme den til offline adgang.</translation>
-        </message>
-        <message>
-            <source>Search offline files</source>
-            <translation>Søg offline filer</translation>
-        </message>
-        <message>
-            <source>Local edit</source>
-            <translation>Ligefindiggørelse</translation>
-        </message>
-        <message>
-            <source>%1 files · %2</source>
-            <translation>%1 filer · %2</translation>
-        </message>
-        <message>
-            <source>Sync now</source>
-            <translation>- Synkronisering nu.</translation>
-        </message>
-        <message>
-            <source>Export folder to Downloads</source>
-            <translation>Export mappe til download</translation>
-        </message>
-        <message>
-            <source>Exporting offline folder</source>
-            <translation>Exportering offline mappe</translation>
-        </message>
-        <message>
-            <source>Remove offline copy</source>
-            <translation>Fjern offline kopi</translation>
-        </message>
-        <message>
-            <source>Removing offline copy</source>
-            <translation>Fjernelse af offline-kopie</translation>
-        </message>
-        <message>
-            <source>No matching offline files.</source>
-            <translation>- Der er ingen matchende filer.</translation>
-        </message>
-        <message>
-            <source>Nothing here yet.</source>
-            <translation>- Der er ikke noget endnu.</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>Overskud</translation>
-        </message>
-        <message>
-            <source>Queue · %1</source>
-            <translation>Lås · %1</translation>
-        </message>
-        <message>
-            <source>Sync and backup</source>
-            <translation>Samarbejde og backup</translation>
-        </message>
-        <message>
-            <source>The download will continue when the connection returns.</source>
-            <translation>- Afsendingen fortsætter, når forbindelsen vender tilbage.</translation>
-        </message>
-        <message>
-            <source>The queue will retry when the connection returns.</source>
-            <translation>- Lækningen vil blive genindstillet.</translation>
-        </message>
-        <message>
-            <source>Clear search</source>
-            <translation>Ryd søgning</translation>
-        </message>
-        <message>
-            <source>Offline</source>
-            <translation>Afsluttet</translation>
-        </message>
-        <message>
-            <source>Queue and history</source>
-            <translation>Kø og historik</translation>
-        </message>
-        <message>
-            <source>%1 conflicts to review</source>
-            <translation>%1 konflikter, der skal gennemgås</translation>
-        </message>
-        <message>
-            <source>Two-way sync</source>
-            <translation>Tværvejssynkronisering</translation>
-        </message>
-        <message>
-            <source>Camera backup</source>
-            <translation>- Bygge kamera.</translation>
-        </message>
-        <message>
-            <source>Saved on this phone</source>
-            <translation>Gemt på denne telefon</translation>
-        </message>
-        <message>
-            <source>Storage</source>
-            <translation>Opbevaring</translation>
-        </message>
-        <message>
-            <source>Offline storage</source>
-            <translation>Afslutningsfri opbevaring</translation>
-        </message>
-        <message>
-            <source>Available offline</source>
-            <translation>Aftales offline</translation>
-        </message>
         <message>
             <source>All files</source>
             <translation>All files</translation>
@@ -4294,8 +4314,80 @@
             <translation>Arkiver</translation>
         </message>
         <message>
+            <source>Local edit</source>
+            <translation>Ligefindiggørelse</translation>
+        </message>
+        <message>
+            <source>%1 files · %2</source>
+            <translation>%1 filer · %2</translation>
+        </message>
+        <message>
+            <source>Search offline files</source>
+            <translation>Søg offline filer</translation>
+        </message>
+        <message>
+            <source>Clear search</source>
+            <translation>Ryd søgning</translation>
+        </message>
+        <message>
+            <source>Sync now</source>
+            <translation>- Synkronisering nu.</translation>
+        </message>
+        <message>
+            <source>Export folder to Downloads</source>
+            <translation>Export mappe til download</translation>
+        </message>
+        <message>
+            <source>Exporting offline folder</source>
+            <translation>Exportering offline mappe</translation>
+        </message>
+        <message>
+            <source>Remove offline copy</source>
+            <translation>Fjern offline kopi</translation>
+        </message>
+        <message>
+            <source>Removing offline copy</source>
+            <translation>Fjernelse af offline-kopie</translation>
+        </message>
+        <message>
+            <source>Copy diagnostic report</source>
+            <translation>Afskrift af diagnostikken</translation>
+        </message>
+        <message>
+            <source>Offline</source>
+            <translation>Afsluttet</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>Overskud</translation>
+        </message>
+        <message>
+            <source>Sync and backup</source>
+            <translation>Samarbejde og backup</translation>
+        </message>
+        <message>
+            <source>Offline storage</source>
+            <translation>Afslutningsfri opbevaring</translation>
+        </message>
+        <message>
+            <source>Unlock offline storage</source>
+            <translation>Uslå offline lagring</translation>
+        </message>
+        <message>
+            <source>Remember sign-in</source>
+            <translation>- Du skal huske at logge ind.</translation>
+        </message>
+        <message>
             <source>File type</source>
             <translation>Filtype</translation>
+        </message>
+        <message>
+            <source>No matching offline files.</source>
+            <translation>- Der er ingen matchende filer.</translation>
+        </message>
+        <message>
+            <source>Nothing here yet.</source>
+            <translation>- Der er ikke noget endnu.</translation>
         </message>
     </context>
     <context>
@@ -4414,12 +4506,12 @@
             <translation>Uslå pdf</translation>
         </message>
         <message>
-            <source>%1 of %2</source>
-            <translation>%1 af %2</translation>
-        </message>
-        <message>
             <source>Previous</source>
             <translation>Forrige</translation>
+        </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation>%1 af %2</translation>
         </message>
         <message>
             <source>Next</source>
@@ -4507,6 +4599,48 @@
         <message>
             <source>Storage</source>
             <translation>Opbevaring</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewZoom</name>
+        <message>
+            <source>Zoom out</source>
+            <translation>Zoom out</translation>
+        </message>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Reset zoom</source>
+            <translation>Reset zoom</translation>
+        </message>
+        <message>
+            <source>Zoom in</source>
+            <translation>Zoom ind</translation>
+        </message>
+    </context>
+    <context>
+        <name>ProfileCleanupDialog</name>
+        <message>
+            <source>Clean up saved profile</source>
+            <translation>Ryd op i gemt profil</translation>
+        </message>
+        <message>
+            <source>Continue</source>
+            <translation>Fortsæt</translation>
+        </message>
+        <message>
+            <source>Delete encrypted offline copies</source>
+            <translation>Slet krypterede offlinekopier</translation>
+        </message>
+        <message>
+            <source>Remove %1 from this phone?</source>
+            <translation>Fjern %1 fra denne telefon?</translation>
+        </message>
+        <message>
+            <source>Removing the offline key makes any remaining copies unreadable.</source>
+            <translation>Hvis offlinenøglen fjernes, kan de resterende kopier ikke læses.</translation>
         </message>
     </context>
     <context>
@@ -4654,12 +4788,20 @@
             <translation>Afvisning af download-udvikling</translation>
         </message>
         <message>
+            <source>Check cloud destination</source>
+            <translation>Kontrollér destinationen i skyen</translation>
+        </message>
+        <message>
             <source>Retry now</source>
             <translation>Gør det igen.</translation>
         </message>
         <message>
             <source>Run this transfer next</source>
             <translation>- Gør denne overførsel næste gang.</translation>
+        </message>
+        <message>
+            <source>Allow upload retry</source>
+            <translation>Tillad nyt uploadforsøg</translation>
         </message>
         <message>
             <source>Move to front</source>
@@ -4672,14 +4814,6 @@
         <message>
             <source>Remove from queue</source>
             <translation>Fjern fra kø</translation>
-        </message>
-        <message>
-            <source>Allow upload retry</source>
-            <translation>Tillad nyt uploadforsøg</translation>
-        </message>
-        <message>
-            <source>Check cloud destination</source>
-            <translation>Kontrollér destinationen i skyen</translation>
         </message>
     </context>
     <context>
@@ -4705,6 +4839,10 @@
             <translation>Den valgte konto har en sikker opbevaring i afventning.</translation>
         </message>
         <message>
+            <source>Secure storage did not confirm the change. Restart the phone before recovery.</source>
+            <translation>- Den er ikke blevet ændret.</translation>
+        </message>
+        <message>
             <source>The saved account needs recovery.</source>
             <translation>Den gemte konto skal genoprettes.</translation>
         </message>
@@ -4721,16 +4859,16 @@
             <translation>- Den gemte log-in prøv igen.</translation>
         </message>
         <message>
-            <source>Secure storage did not confirm the change. Restart the phone before recovery.</source>
-            <translation>- Den er ikke blevet ændret.</translation>
-        </message>
-        <message>
             <source>Secure storage request refused.</source>
             <translation>Anmodning om sikker opbevaring afvist.</translation>
         </message>
         <message>
             <source>Secure storage outcome uncertain (service code %1). Restart the phone before recovery. Revoke uncertain remote sessions in the official client.</source>
             <translation>sikre opbevaringsløsning usikret (tjenestekode %1). genstart telefonen før opsving. Aflyse usikre fjernsammenslutninger i den officielle klient.</translation>
+        </message>
+        <message>
+            <source>This saved sign-in has no offline storage key.</source>
+            <translation>Den gemte log-in har ingen offline lagringsknøgle.</translation>
         </message>
         <message>
             <source>Retry the saved sign-in to authenticate.</source>
@@ -4789,10 +4927,6 @@
             <translation>Ulås afbrudt ved at låse skærmen.</translation>
         </message>
         <message>
-            <source>This saved sign-in has no offline storage key.</source>
-            <translation>Den gemte log-in har ingen offline lagringsknøgle.</translation>
-        </message>
-        <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
             <translation>Den gemte MEGA- session er ugyldig. Vælg Inlogg med adgangskode.</translation>
         </message>
@@ -4812,9 +4946,25 @@
             <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
             <translation>- Slå låsen af.</translation>
         </message>
+        <message>
+            <source>This saved profile belongs to a different app identity.</source>
+            <translation>Denne gemte profil tilhører en anden appidentitet.</translation>
+        </message>
+        <message>
+            <source>Sailfish Secrets denied profile removal.</source>
+            <translation>Sailfish Secrets afviste at fjerne profilen.</translation>
+        </message>
+        <message>
+            <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
+            <translation>Login fjernet. Kør oprydningen igen for at fjerne offlinekopierne.</translation>
+        </message>
     </context>
     <context>
         <name>RememberedSignInPage</name>
+        <message>
+            <source>Unlock offline storage</source>
+            <translation>Uslå offline lagring</translation>
+        </message>
         <message>
             <source>Remember sign-in</source>
             <translation>- Du skal huske at logge ind.</translation>
@@ -4828,24 +4978,12 @@
             <translation>- Skriv ind på MEGA først.</translation>
         </message>
         <message>
-            <source>Wait for the current operation to finish.</source>
-            <translation>Vente til den nuværende operation er færdig.</translation>
-        </message>
-        <message>
-            <source>Save a protected session and enable encrypted offline storage.</source>
-            <translation>Spare en beskyttet session og aktivere krypteret offline lagring.</translation>
-        </message>
-        <message>
             <source>Update saved sign-in</source>
             <translation>Opdatere gemt login</translation>
         </message>
         <message>
             <source>Save this sign-in</source>
             <translation>Spær denne indmelding</translation>
-        </message>
-        <message>
-            <source>Unlock offline storage</source>
-            <translation>Uslå offline lagring</translation>
         </message>
         <message>
             <source>Open Offline files</source>
@@ -4889,10 +5027,6 @@
         <message>
             <source>Keep download progress</source>
             <translation>Fortsæt downloadet</translation>
-        </message>
-        <message>
-            <source>Keep a private partial file in the destination so this download can continue after an interruption.</source>
-            <translation>Du skal opbevare en privat delfil i destinationen, så downloaden kan fortsætte efter en afbrydelse.</translation>
         </message>
         <message>
             <source>Choose destination</source>
@@ -5151,12 +5285,12 @@
             <translation>Få tilgængelig offline</translation>
         </message>
         <message>
-            <source>Remove from favourites</source>
-            <translation>Fjern fra favoritter</translation>
-        </message>
-        <message>
             <source>Add to favourites</source>
             <translation>Læg til favoritter</translation>
+        </message>
+        <message>
+            <source>Remove from favourites</source>
+            <translation>Fjern fra favoritter</translation>
         </message>
         <message>
             <source>Move to Rubbish Bin</source>
@@ -5177,6 +5311,25 @@
         <message>
             <source>Items</source>
             <translation>Stykker</translation>
+        </message>
+    </context>
+    <context>
+        <name>SelectionControls</name>
+        <message>
+            <source>Exit selection</source>
+            <translation>Udvælgelse af udgang</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <translation>- Det er alle.</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Clear</translation>
+        </message>
+        <message>
+            <source>Actions</source>
+            <translation>Aktioner</translation>
         </message>
     </context>
     <context>
@@ -5202,24 +5355,24 @@
             <translation>- Det bekræfter jeg.</translation>
         </message>
         <message>
-            <source>Save this MEGA session with the existing offline encryption key.</source>
-            <translation>Spare denne MEGA- session med den eksisterende offline krypteringskode.</translation>
-        </message>
-        <message>
-            <source>Sailfish protects your saved sign-in and offline encryption key. DriveFish M will try to resume automatically when your phone is unlocked.</source>
-            <translation>Sail fish beskytter din gemte login- og offline krypteringskilt.</translation>
-        </message>
-        <message>
-            <source>End the current MEGA session.</source>
-            <translation>Slutter den nuværende mega session.</translation>
-        </message>
-        <message>
             <source>Remove the saved credential and offline key from this phone. The remote MEGA session stays active.</source>
             <translation>Fjern den gemte legitimationsopgørelse og offline-nøglen fra denne telefon. Den fjerntiltagende MEGA session forbliver aktiv.</translation>
         </message>
     </context>
     <context>
         <name>SettingsPage</name>
+        <message>
+            <source>About</source>
+            <translation>Om</translation>
+        </message>
+        <message>
+            <source>DriveFish M %1</source>
+            <translation>DriveFish M %1</translation>
+        </message>
+        <message>
+            <source>Copy diagnostic report</source>
+            <translation>Afskrift af diagnostikken</translation>
+        </message>
         <message>
             <source>Settings</source>
             <translation>Indstillinger</translation>
@@ -5233,12 +5386,24 @@
             <translation>Udseende</translation>
         </message>
         <message>
-            <source>Ambience, file layout and text size</source>
-            <translation>Området, filens layout og tekststørrelse</translation>
+            <source>Storage</source>
+            <translation>Opbevaring</translation>
+        </message>
+        <message>
+            <source>Account</source>
+            <translation>Konto</translation>
+        </message>
+        <message>
+            <source>MEGA account</source>
+            <translation>MEGA-konto</translation>
         </message>
         <message>
             <source>Language</source>
             <translation>Sprog</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>Overskud</translation>
         </message>
         <message>
             <source>Privacy and security</source>
@@ -5275,46 +5440,6 @@
         <message>
             <source>Not saved</source>
             <translation>- Det er ikke gemt.</translation>
-        </message>
-        <message>
-            <source>Device authentication protects remembered credentials. The worker is cleared on screen-off or touch lock; with automatic background sync off, ordinary app switching retains the worker for up to five minutes.</source>
-            <translation>Med automatisk baggrundssynkronisering af enheden opbevares den almindelige app-skifting med op til fem minutter.</translation>
-        </message>
-        <message>
-            <source>About</source>
-            <translation>Om</translation>
-        </message>
-        <message>
-            <source>DriveFish M %1</source>
-            <translation>DriveFish M %1</translation>
-        </message>
-        <message>
-            <source>Copy diagnostic report</source>
-            <translation>Afskrift af diagnostikken</translation>
-        </message>
-        <message>
-            <source>MEGA account</source>
-            <translation>MEGA-konto</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>Overskud</translation>
-        </message>
-        <message>
-            <source>Account</source>
-            <translation>Konto</translation>
-        </message>
-        <message>
-            <source>Cloud storage</source>
-            <translation>Cloudlager</translation>
-        </message>
-        <message>
-            <source>Storage</source>
-            <translation>Opbevaring</translation>
-        </message>
-        <message>
-            <source>Download and sync folders</source>
-            <translation>Download and sync folders</translation>
         </message>
     </context>
     <context>
@@ -5411,6 +5536,41 @@ Luk appen, og åbn den igen.</translation>
         </message>
     </context>
     <context>
+        <name>StorageSettingsPage</name>
+        <message>
+            <source>Storage</source>
+            <translation>Opbevaring</translation>
+        </message>
+        <message>
+            <source>Default download folder</source>
+            <translation>Default download folder</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Afsendelser</translation>
+        </message>
+        <message>
+            <source>Default sync folder</source>
+            <translation>Default sync folder</translation>
+        </message>
+        <message>
+            <source>Documents/DriveFish M</source>
+            <translation>Documents/DriveFish M</translation>
+        </message>
+        <message>
+            <source>Reset default folders</source>
+            <translation>Reset default folders</translation>
+        </message>
+        <message>
+            <source>Offline storage</source>
+            <translation>Afslutningsfri opbevaring</translation>
+        </message>
+        <message>
+            <source>Unlock offline storage</source>
+            <translation>Uslå offline lagring</translation>
+        </message>
+    </context>
+    <context>
         <name>SyncComparisonPage</name>
         <message>
             <source>Compare copies</source>
@@ -5460,6 +5620,10 @@ Luk appen, og åbn den igen.</translation>
             <translation>Synkronisering til download</translation>
         </message>
         <message>
+            <source>Choose device or memory card folder</source>
+            <translation>Choose device or memory card folder</translation>
+        </message>
+        <message>
             <source>Camera roll</source>
             <translation>Kamera ruller</translation>
         </message>
@@ -5486,10 +5650,6 @@ Luk appen, og åbn den igen.</translation>
         <message>
             <source>Sync changes in both directions. The local folder is readable by other apps. Use Offline files for an encrypted local copy.</source>
             <translation>Synkronisere ændringer i begge retninger. Den lokale mappe er læsbar af andre apps. Bruger offline filer til en krypteret lokal kopi.</translation>
-        </message>
-        <message>
-            <source>Choose device or memory card folder</source>
-            <translation>Choose device or memory card folder</translation>
         </message>
     </context>
     <context>
@@ -5713,30 +5873,37 @@ Luk appen, og åbn den igen.</translation>
         </message>
     </context>
     <context>
-        <name>SyncsPage</name>
-        <message>
-            <source>Camera backup</source>
-            <translation>- Bygge kamera.</translation>
-        </message>
+        <name>SyncSettingsPage</name>
         <message>
             <source>Sync and backup</source>
             <translation>Samarbejde og backup</translation>
         </message>
         <message>
-            <source>Unlock remembered sign-in to manage sync.</source>
-            <translation>Lås op, logger du ind til synkronisering.</translation>
+            <source>Automatic sync</source>
+            <translation>Sammenslutning</translation>
         </message>
         <message>
-            <source>Choose where to back up photos and videos from your camera roll.</source>
-            <translation>Vælg hvor du skal sikkerhedskopiere billeder og videoer fra kameraet.</translation>
+            <source>Sync while minimised</source>
+            <translation>Sammenslutning, mens minimeret</translation>
         </message>
         <message>
-            <source>Open a folder in Drive and choose Folder actions to set up sync.</source>
-            <translation>Åbn en mappe i Drev og vælg mappeaktiviteter til at konfigurere synkronisering.</translation>
+            <source>Automatic sync on Wi-Fi only</source>
+            <translation>automatisk synkronisering på Wi-Fi</translation>
         </message>
+        <message>
+            <source>Sync while locked or closed</source>
+            <translation>Sammenslutning under låsning eller lukning</translation>
+        </message>
+    </context>
+    <context>
+        <name>SyncsPage</name>
         <message>
             <source>Add camera backup</source>
             <translation>Læg kamera backup</translation>
+        </message>
+        <message>
+            <source>Set up sync</source>
+            <translation>Indstil synkronisering</translation>
         </message>
         <message>
             <source>Automatic sync settings</source>
@@ -5747,16 +5914,28 @@ Luk appen, og åbn den igen.</translation>
             <translation>Sluk strøm synkronisering</translation>
         </message>
         <message>
+            <source>Camera backup</source>
+            <translation>- Bygge kamera.</translation>
+        </message>
+        <message>
+            <source>Sync and backup</source>
+            <translation>Samarbejde og backup</translation>
+        </message>
+        <message>
+            <source>Browse Drive from Files</source>
+            <translation>Gennemse Drev fra Filer</translation>
+        </message>
+        <message>
+            <source>Download-only sync</source>
+            <translation>Synkronisering til download</translation>
+        </message>
+        <message>
             <source>%1 conflicts to review</source>
             <translation>%1 konflikter, der skal gennemgås</translation>
         </message>
         <message>
             <source>Paused</source>
             <translation>Pauser</translation>
-        </message>
-        <message>
-            <source>Download-only sync</source>
-            <translation>Synkronisering til download</translation>
         </message>
         <message>
             <source>Upload-only backup</source>
@@ -5822,14 +6001,6 @@ Luk appen, og åbn den igen.</translation>
             <source>Resolve conflict</source>
             <translation>Løsning af konflikter</translation>
         </message>
-        <message>
-            <source>Browse Drive from Files</source>
-            <translation>Gennemse Drev fra Filer</translation>
-        </message>
-        <message>
-            <source>Set up sync</source>
-            <translation>Indstil synkronisering</translation>
-        </message>
     </context>
     <context>
         <name>TransferDetailsPage</name>
@@ -5874,10 +6045,76 @@ Luk appen, og åbn den igen.</translation>
         </message>
     </context>
     <context>
+        <name>TransferSettingsPage</name>
+        <message>
+            <source>Transfers</source>
+            <translation>Overskud</translation>
+        </message>
+        <message>
+            <source>Download location</source>
+            <translation>Lederne</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Afsendelser</translation>
+        </message>
+        <message>
+            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep DriveFish M open during transfers.</source>
+            <translation>Indenstående uploader og gemte downloader understøtter filer op til 8 GiB.</translation>
+        </message>
+        <message>
+            <source>Transfer speed limits</source>
+            <translation>Omlægningshastighedsgrænser</translation>
+        </message>
+        <message>
+            <source>Manual transfers on Wi-Fi only</source>
+            <translation>Kun manuelle overførsler via Wi-Fi</translation>
+        </message>
+        <message>
+            <source>Continue queue after a failed transfer</source>
+            <translation>Fortsæt køen efter en mislykkede overførsel</translation>
+        </message>
+        <message>
+            <source>Parallel queue transfers</source>
+            <translation>Parallellækkende køoverførsler</translation>
+        </message>
+        <message>
+            <source>Keep download progress</source>
+            <translation>Fortsæt downloadet</translation>
+        </message>
+        <message>
+            <source>Keep upload progress</source>
+            <translation>Gem status for uploads</translation>
+        </message>
+    </context>
+    <context>
+        <name>TransferSummary</name>
+        <message>
+            <source>Downloading</source>
+            <translation>Afslutning</translation>
+        </message>
+        <message>
+            <source>Uploading</source>
+            <translation>Opladning</translation>
+        </message>
+    </context>
+    <context>
         <name>TransfersPage</name>
+        <message>
+            <source>Remove interrupted folder copy</source>
+            <translation>Fjern afbrudt mappekopiering</translation>
+        </message>
         <message>
             <source>Stop waiting for a connection</source>
             <translation>- Du må ikke vente på en forbindelse.</translation>
+        </message>
+        <message>
+            <source>Pause after active files</source>
+            <translation>Pause efter aktive filer</translation>
+        </message>
+        <message>
+            <source>Run queue</source>
+            <translation>Kør kø</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
@@ -5886,10 +6123,6 @@ Luk appen, og åbn den igen.</translation>
         <message>
             <source>Clearing transfer history</source>
             <translation>Afklaring af overførselshistorie</translation>
-        </message>
-        <message>
-            <source>Pause after active files</source>
-            <translation>Pause efter aktive filer</translation>
         </message>
         <message>
             <source>Transfers</source>
@@ -5902,70 +6135,6 @@ Luk appen, og åbn den igen.</translation>
         <message>
             <source>History</source>
             <translation>- Det er en historie.</translation>
-        </message>
-        <message>
-            <source>Resume file</source>
-            <translation>Resuméfil</translation>
-        </message>
-        <message>
-            <source>Pause file</source>
-            <translation>Pause fil</translation>
-        </message>
-        <message>
-            <source>Cancel transfer</source>
-            <translation>Afbestilling af overførsel</translation>
-        </message>
-        <message>
-            <source>The download will continue when the connection returns.</source>
-            <translation>- Afsendingen fortsætter, når forbindelsen vender tilbage.</translation>
-        </message>
-        <message>
-            <source>Queue · %1</source>
-            <translation>Lås · %1</translation>
-        </message>
-        <message>
-            <source>Run queue</source>
-            <translation>Kør kø</translation>
-        </message>
-        <message>
-            <source>No files in the queue.</source>
-            <translation>Der er ingen filer i køen.</translation>
-        </message>
-        <message>
-            <source>Unlock offline storage to use the transfer queue.</source>
-            <translation>Lås offline lagring af for at bruge overførselslisten.</translation>
-        </message>
-        <message>
-            <source>Current transfer</source>
-            <translation>Gennemførslen af</translation>
-        </message>
-        <message>
-            <source>Queued</source>
-            <translation>I kø</translation>
-        </message>
-        <message>
-            <source>Recent transfers</source>
-            <translation>Nylige overførsler</translation>
-        </message>
-        <message>
-            <source>Finished transfers appear here.</source>
-            <translation>- De færdige overførsler vises her.</translation>
-        </message>
-        <message>
-            <source>Allow upload retry</source>
-            <translation>Tillad nyt uploadforsøg</translation>
-        </message>
-        <message>
-            <source>Check cloud destination</source>
-            <translation>Kontrollér destinationen i skyen</translation>
-        </message>
-        <message>
-            <source>Remove interrupted folder copy</source>
-            <translation>Fjern afbrudt mappekopiering</translation>
-        </message>
-        <message>
-            <source>Resume folder copy</source>
-            <translation>Genoptag mappekopiering</translation>
         </message>
         <message>
             <source>Transfer type</source>
@@ -5988,8 +6157,64 @@ Luk appen, og åbn den igen.</translation>
             <translation>Filter by filename</translation>
         </message>
         <message>
+            <source>Current transfer</source>
+            <translation>Gennemførslen af</translation>
+        </message>
+        <message>
+            <source>Resume file</source>
+            <translation>Resuméfil</translation>
+        </message>
+        <message>
+            <source>Pause file</source>
+            <translation>Pause fil</translation>
+        </message>
+        <message>
+            <source>Cancel transfer</source>
+            <translation>Afbestilling af overførsel</translation>
+        </message>
+        <message>
+            <source>The download will continue when the connection returns.</source>
+            <translation>- Afsendingen fortsætter, når forbindelsen vender tilbage.</translation>
+        </message>
+        <message>
+            <source>Resume folder copy</source>
+            <translation>Genoptag mappekopiering</translation>
+        </message>
+        <message>
+            <source>Allow upload retry</source>
+            <translation>Tillad nyt uploadforsøg</translation>
+        </message>
+        <message>
+            <source>Check cloud destination</source>
+            <translation>Kontrollér destinationen i skyen</translation>
+        </message>
+        <message>
+            <source>Recent transfers</source>
+            <translation>Nylige overførsler</translation>
+        </message>
+        <message>
+            <source>Queue · %1</source>
+            <translation>Lås · %1</translation>
+        </message>
+        <message>
+            <source>Queued</source>
+            <translation>I kø</translation>
+        </message>
+        <message>
             <source>No matching transfers.</source>
             <translation>No matching transfers.</translation>
+        </message>
+        <message>
+            <source>Finished transfers appear here.</source>
+            <translation>- De færdige overførsler vises her.</translation>
+        </message>
+        <message>
+            <source>No files in the queue.</source>
+            <translation>Der er ingen filer i køen.</translation>
+        </message>
+        <message>
+            <source>Unlock offline storage to use the transfer queue.</source>
+            <translation>Lås offline lagring af for at bruge overførselslisten.</translation>
         </message>
     </context>
     <context>
@@ -6031,22 +6256,6 @@ Luk appen, og åbn den igen.</translation>
             <translation>Op med en mappe</translation>
         </message>
         <message>
-            <source>Files and folders</source>
-            <translation>Datoer og mapper</translation>
-        </message>
-        <message>
-            <source>No eligible files here.</source>
-            <translation>Der er ingen relevante filer her.</translation>
-        </message>
-        <message>
-            <source>Clear %1 selected</source>
-            <translation>Fravælg %1 valgte elementer</translation>
-        </message>
-        <message>
-            <source>Selected</source>
-            <translation>Udvalgt</translation>
-        </message>
-        <message>
             <source>Deselect this folder</source>
             <translation>Deselect this folder</translation>
         </message>
@@ -6055,12 +6264,28 @@ Luk appen, og åbn den igen.</translation>
             <translation>Select this folder</translation>
         </message>
         <message>
+            <source>Files and folders</source>
+            <translation>Datoer og mapper</translation>
+        </message>
+        <message>
+            <source>No eligible files here.</source>
+            <translation>Der er ingen relevante filer her.</translation>
+        </message>
+        <message>
             <source>Select a file up to 8 GiB.</source>
             <translation>Select a file up to 8 GiB.</translation>
         </message>
         <message>
             <source>Open a folder to browse it, or tap its selection icon.</source>
             <translation>Open a folder to browse it, or tap its selection icon.</translation>
+        </message>
+        <message>
+            <source>Clear %1 selected</source>
+            <translation>Fravælg %1 valgte elementer</translation>
+        </message>
+        <message>
+            <source>Selected</source>
+            <translation>Udvalgt</translation>
         </message>
         <message>
             <source>Deselect folder</source>
@@ -6111,304 +6336,10 @@ Luk appen, og åbn den igen.</translation>
         </message>
     </context>
     <context>
-        <name>DriveFilesPage</name>
-        <message>
-            <source>Browse Drive from Files</source>
-            <translation>Gennemse Drev fra Filer</translation>
-        </message>
-        <message>
-            <source>Copy folder path</source>
-            <translation>Kopiér mappesti</translation>
-        </message>
-        <message>
-            <source>Download-only sync</source>
-            <translation>Synkronisering til download</translation>
-        </message>
-        <message>
-            <source>Live MEGA Drive</source>
-            <translation>Direkte adgang til MEGA Drev</translation>
-        </message>
-        <message>
-            <source>Local folder</source>
-            <translation>Lokal mappe</translation>
-        </message>
-        <message>
-            <source>Open local folder</source>
-            <translation>Åbn lokal mappe</translation>
-        </message>
-        <message>
-            <source>Sync now</source>
-            <translation>- Synkronisering nu.</translation>
-        </message>
-        <message>
-            <source>Choose cloud folder</source>
-            <translation>Vælg mappe i skyen</translation>
-        </message>
-    </context>
-    <context>
-        <name>SyncSettingsPage</name>
-        <message>
-            <source>Sync and backup</source>
-            <translation>Samarbejde og backup</translation>
-        </message>
-        <message>
-            <source>Automatic sync</source>
-            <translation>Sammenslutning</translation>
-        </message>
-        <message>
-            <source>Watch local sync folders and check for cloud changes on each pair’s schedule. Offline copies refresh every 15 minutes.</source>
-            <translation>Se lokale synkroniseringsskibe og tjek om der er ændringer i skyen på hver par tidsplan.</translation>
-        </message>
-        <message>
-            <source>Sync while minimized</source>
-            <translation>Sammenslutning, mens minimeret</translation>
-        </message>
-        <message>
-            <source>Runs while DriveFish M is open and the screen is unlocked. Pauses when the screen turns off.</source>
-            <translation>Den kører, mens DriveFish M er åben og skærmen låst.</translation>
-        </message>
-        <message>
-            <source>Automatic sync on Wi-Fi only</source>
-            <translation>automatisk synkronisering på Wi-Fi</translation>
-        </message>
-        <message>
-            <source>Sync while locked or closed</source>
-            <translation>Sammenslutning under låsning eller lukning</translation>
-        </message>
-        <message>
-            <source>Allows the background service to use this account’s saved MEGA session and sync folders while the phone is awake. Sailfish must make the saved credential available without a prompt.</source>
-            <translation>Det giver baggrundsservice mulighed for at bruge denne konto's gemte MEGA session og synkronisere mapper, mens telefonen er vågen. Sail fish skal gøre den gemte legitimation tilgængelig uden en påskønnelse.</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSettingsPage</name>
-        <message>
-            <source>Transfers</source>
-            <translation>Overskud</translation>
-        </message>
-        <message>
-            <source>Download location</source>
-            <translation>Lederne</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Afsendelser</translation>
-        </message>
-        <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep DriveFish M open during transfers.</source>
-            <translation>Indenstående uploader og gemte downloader understøtter filer op til 8 GiB.</translation>
-        </message>
-        <message>
-            <source>Transfer speed limits</source>
-            <translation>Omlægningshastighedsgrænser</translation>
-        </message>
-        <message>
-            <source>Manual transfers on Wi-Fi only</source>
-            <translation>Kun manuelle overførsler via Wi-Fi</translation>
-        </message>
-        <message>
-            <source>Applies to uploads, downloads and the transfer queue.</source>
-            <translation>Gælder for uploads, downloads og overførselslisten.</translation>
-        </message>
-        <message>
-            <source>Continue queue after a failed transfer</source>
-            <translation>Fortsæt køen efter en mislykkede overførsel</translation>
-        </message>
-        <message>
-            <source>Keep failed files in the queue for review.</source>
-            <translation>Håll de mislykkede filer i køen til gennemgang.</translation>
-        </message>
-        <message>
-            <source>Parallel queue transfers</source>
-            <translation>Parallellækkende køoverførsler</translation>
-        </message>
-        <message>
-            <source>Start up to three consecutive uploads or downloads together.</source>
-            <translation>Op med op til tre på hinanden følgende uploader eller downloader sammen.</translation>
-        </message>
-        <message>
-            <source>Keep download progress</source>
-            <translation>Fortsæt downloadet</translation>
-        </message>
-        <message>
-            <source>Keep a private partial file in the destination so this download can continue after an interruption.</source>
-            <translation>Du skal opbevare en privat delfil i destinationen, så downloaden kan fortsætte efter en afbrydelse.</translation>
-        </message>
-        <message>
-            <source>Keep upload progress</source>
-            <translation>Gem status for uploads</translation>
-        </message>
-        <message>
-            <source>Resume uploads while MEGA still accepts the upload session.</source>
-            <translation>Genoptag uploads, så længe MEGA stadig accepterer uploadsessionen.</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSummary</name>
-        <message>
-            <source>Downloading</source>
-            <translation>Afslutning</translation>
-        </message>
-        <message>
-            <source>Uploading</source>
-            <translation>Opladning</translation>
-        </message>
-    </context>
-    <context>
-        <name>CloudBrowserPage</name>
-        <message>
-            <source>Cloud drive</source>
-            <translation>Skyen drive</translation>
-        </message>
-    </context>
-    <context>
-        <name>DriveShortcuts</name>
-        <message>
-            <source>Favourites</source>
-            <translation>- Jeg er glad for det.</translation>
-        </message>
-        <message>
-            <source>Recent files</source>
-            <translation>Seneste filer</translation>
-        </message>
-        <message>
-            <source>Shared</source>
-            <translation>Delade</translation>
-        </message>
-        <message>
-            <source>Rubbish Bin</source>
-            <translation>Papirkurv</translation>
-        </message>
-        <message>
-            <source>Photos</source>
-            <translation>Bilder</translation>
-        </message>
-        <message>
-            <source>Settings</source>
-            <translation>Indstillinger</translation>
-        </message>
-    </context>
-    <context>
-        <name>SelectionControls</name>
-        <message>
-            <source>Exit selection</source>
-            <translation>Udvælgelse af udgang</translation>
-        </message>
-        <message>
-            <source>Actions</source>
-            <translation>Aktioner</translation>
-        </message>
-        <message>
-            <source>All</source>
-            <translation>- Det er alle.</translation>
-        </message>
-        <message>
-            <source>Clear</source>
-            <translation>Clear</translation>
-        </message>
-    </context>
-    <context>
         <name>WorkspaceHeading</name>
         <message>
             <source>Back</source>
             <translation>Tilbage</translation>
-        </message>
-    </context>
-    <context>
-        <name>DeviceLocations</name>
-        <message>
-            <source>Location</source>
-            <translation>Stedet</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Afsendelser</translation>
-        </message>
-        <message>
-            <source>Documents</source>
-            <translation>Dæk</translation>
-        </message>
-        <message>
-            <source>Pictures</source>
-            <translation>Bilder</translation>
-        </message>
-        <message>
-            <source>Videos</source>
-            <translation>Filmer</translation>
-        </message>
-        <message>
-            <source>Music</source>
-            <translation>Musikk</translation>
-        </message>
-        <message>
-            <source>Memory card</source>
-            <translation>Memory card</translation>
-        </message>
-        <message>
-            <source>Internal storage</source>
-            <translation>Internal storage</translation>
-        </message>
-        <message>
-            <source>Public</source>
-            <translation>Public</translation>
-        </message>
-    </context>
-    <context>
-        <name>PreviewZoom</name>
-        <message>
-            <source>Zoom out</source>
-            <translation>Zoom out</translation>
-        </message>
-        <message>
-            <source>%1%</source>
-            <translation>%1%</translation>
-        </message>
-        <message>
-            <source>Reset zoom</source>
-            <translation>Reset zoom</translation>
-        </message>
-        <message>
-            <source>Zoom in</source>
-            <translation>Zoom ind</translation>
-        </message>
-    </context>
-    <context>
-        <name>StorageSettingsPage</name>
-        <message>
-            <source>Storage</source>
-            <translation>Opbevaring</translation>
-        </message>
-        <message>
-            <source>Default download folder</source>
-            <translation>Default download folder</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Afsendelser</translation>
-        </message>
-        <message>
-            <source>Default sync folder</source>
-            <translation>Default sync folder</translation>
-        </message>
-        <message>
-            <source>Documents/DriveFish M</source>
-            <translation>Documents/DriveFish M</translation>
-        </message>
-        <message>
-            <source>DriveFish M creates a subfolder here for each new sync pair unless you choose a folder when setting it up.</source>
-            <translation>DriveFish M creates a subfolder here for each new sync pair unless you choose a folder when setting it up.</translation>
-        </message>
-        <message>
-            <source>Reset default folders</source>
-            <translation>Reset default folders</translation>
-        </message>
-        <message>
-            <source>Offline storage</source>
-            <translation>Afslutningsfri opbevaring</translation>
-        </message>
-        <message>
-            <source>Unlock offline storage</source>
-            <translation>Uslå offline lagring</translation>
         </message>
     </context>
 </TS>

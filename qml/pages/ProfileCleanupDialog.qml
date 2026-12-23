@@ -24,7 +24,7 @@ Dialog {
             Label {
                 x: Theme.horizontalPageMargin
                 width: parent.width - 2*x
-                text: qsTr("Remove %1 from this phone. Sailfish will ask for your device security code. Your files in MEGA stay in your account.").arg(dialog.profileLabel)
+                text: qsTr("Remove %1 from this phone?").arg(dialog.profileLabel)
                 textFormat: Text.PlainText
                 wrapMode: Text.Wrap
             }
@@ -33,7 +33,7 @@ Dialog {
                 width: parent.width
                 checked: false
                 text: qsTr("Delete encrypted offline copies")
-                description: qsTr("Leave unticked to keep the encrypted files on disk. They will be unreadable without the offline key removed with this profile.")
+                description: qsTr("Removing the offline key makes any remaining copies unreadable.")
             }
         }
     }
