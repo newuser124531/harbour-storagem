@@ -1,8 +1,8 @@
 # DriveFish M feature tracker
 
-Release version `0.39.14`
+Release version `0.39.15`
 
-Reviewed on **23 December 2026** against the **DriveFish M 0.39.14** source. Feature numbers follow the original 0.13.0 list. Streaming (#40) is optional. Chat and calls (#89) remain excluded. [Changelog](../CHANGELOG.md) · [Jolla release checks](RELEASE-CHECKLIST.md)
+Reviewed on **23 December 2026** against the **DriveFish M 0.39.15** source. Feature numbers follow the original 0.13.0 list. Streaming (#40) is optional. Chat and calls (#89) remain excluded. [Changelog](../CHANGELOG.md) · [Jolla release checks](RELEASE-CHECKLIST.md)
 
 DriveFish M’s platform integration covers native Sailfish link handling and sharing. Confirm both paths with the app closed and running on the Jolla before the public release.
 
@@ -13,7 +13,7 @@ DriveFish M’s platform integration covers native Sailfish link handling and sh
 
 **Implemented** means this version contains a user-facing workflow. **Partial** means a substantive part of the target remains open. **Missing** means the requested workflow is absent. Excluded #89 and release gate #90 are outside the totals.
 
-**Verification.** Earlier versions passed two-way sync on the Jolla and host checks for isolated MP4 decoding, native share payloads, and 20-item upload batches. The 0.39.4 ARM64 RPM and release checks passed on the Mac. For 0.39.5, the patched LibRaw built on the host, reproduced the existing DNG preview, and extracted a preview from a Fujifilm X-T20 RAF. The 0.39.14 ARM64 build and on-device checks for the embedded viewers and chooser remain pending. [Release checklist](RELEASE-CHECKLIST.md)
+**Verification.** Earlier versions passed two-way sync on the Jolla and host checks for isolated MP4 decoding, native share payloads, and 20-item upload batches. The 0.39.4 ARM64 RPM and release checks passed on the Mac. For 0.39.5, the patched LibRaw built on the host, reproduced the existing DNG preview, and extracted a preview from a Fujifilm X-T20 RAF. A host regression check reproduces the 0.39.14 QML signal error and verifies the corrected 0.39.15 dispatch to embedded and fallback viewers. The 0.39.15 ARM64 build and on-device viewer checks remain pending. [Release checklist](RELEASE-CHECKLIST.md)
 
 ## Necessary features
 
@@ -156,7 +156,7 @@ Source evidence [Image preview](../src/sharing.inc) · [Bundled image decoder](.
 
 ## Excluded features and release gate
 
-| # | Target | Scope | 0.39.14 status |
+| # | Target | Scope | 0.39.15 status |
 | ---: | --- | --- | --- |
 | 89 | Chat, voice calls, and video calls | Excluded | **Removed in 0.21.0 and still excluded.** The app, worker, and packaging omit chat, calling, and meeting-link handling. |
 | 90 | Qualify for everyday use on a primary account | Release gate | **Pending.** Confirm native installation and live account isolation, recovery, offline edits, interruption handling, permissions, and unattended sync on the Jolla. |
@@ -237,6 +237,7 @@ The selected account's journal reported `removing`, pending on the same boot. Th
 | 23 December 2026 | 0.39.12 | Shortened interface copy, moved offline management into compact shortcuts above the files, and refreshed all 47 languages. |
 | 23 December 2026 | 0.39.13 | Switched to Sailfish file handlers for standard documents and media, rebuilt the Offline shortcuts, and removed zoom buttons from fallback previews. |
 | 23 December 2026 | 0.39.14 | Embedded installed Sailfish Documents and Gallery viewers, and routed **Open with…** directly to Sailfish. |
+| 23 December 2026 | 0.39.15 | Fixed the shared signal that opens in-app document and media previews. |
 | 23 December 2026 | 0.39.11 | Recovered from explicit Secrets permission denials without repeated reboot requests and fixed the reconnect pulley indicator. |
 | 23 December 2026 | 0.39.10 | Fixed device-code callback dispatch and recorded authentication outcomes in diagnostics. |
 | 23 December 2026 | 0.39.9 | Added device-code-protected profile cleanup with opt-in offline vault deletion. Sailfish device verification remains pending. |

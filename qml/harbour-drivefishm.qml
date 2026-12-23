@@ -210,7 +210,7 @@ ApplicationWindow {
                                {imageUrl: image, fileText: text, fileName: name, copyId: copyId, itemId: itemId, previewTicket: ticket})
             }
         }
-        onNativePreviewReady: app.showNativePreview(source, kind, name, copyId, itemId, previewTicket)
+        onNativePreviewReady: app.showNativePreview(source, kind, name, copyId, itemId, ticket)
         onPreviewCleared: app.closeEmbeddedDocument()
     }
     Connections {

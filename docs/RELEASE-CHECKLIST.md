@@ -1,6 +1,6 @@
 # Release checklist
 
-Use this checklist for the **0.39.14** ARM64 release. Record the exact RPM filename and SHA-256, Sailfish OS version, and device results in the feature tracker.
+Use this checklist for the **0.39.15** ARM64 release. Record the exact RPM filename and SHA-256, Sailfish OS version, and device results in the feature tracker.
 
 | Check | Acceptance |
 | --- | --- |

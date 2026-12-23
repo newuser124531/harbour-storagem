@@ -1,4 +1,5 @@
 import pathlib
+import re
 import shutil
 import subprocess
 import unittest
@@ -78,6 +79,11 @@ class WorkspaceTests(unittest.TestCase):
     @unittest.skipUnless(shutil.which('node'), 'JavaScript runtime required')
     def test_embedded_document_page_and_fallback(self):
         shell = (ROOT / 'qml/harbour-drivefishm.qml').read_text()
+        header = (ROOT / 'src/liveaccount.h').read_text()
+        signature = re.search(r'void nativePreviewReady\(([^)]+)\);', header).group(1)
+        parameters = [parameter.split()[-1] for parameter in signature.split(',')]
+        handler = re.search(r'^\s*onNativePreviewReady: (.+)$', shell, re.MULTILINE).group(1)
+        dispatch = 'function nativePreviewReady(' + ', '.join(parameters) + ') { ' + handler + ' }\n'
         methods = shell[shell.index('    function showNativePreview('):shell.index('    LayoutMirroring.enabled:')]
         script = r'''
 const assert = require('node:assert/strict');
@@ -107,8 +113,9 @@ const pageStack = {
     find(predicate) { return this.stack.find(predicate); },
     pop(target, action) { this.currentPage = target; this.stack = [target]; }
 };
-''' + methods + r'''
-showNativePreview(preview.source, 'office', '<routes>.odt', 'copy', 'node', 19);
+const app = {showNativePreview};
+''' + methods + dispatch + r'''
+nativePreviewReady(preview.source, 'office', '<routes>.odt', 'copy', 'node', 19);
 assert.equal(embeddedDocument, preview);
 assert.equal(embeddedDocumentReturnPage, home);
 assert.deepEqual(destroyed, [preview, 19]);
@@ -119,11 +126,11 @@ assert.equal(pageStack.currentPage, home);
 assert.equal(preview.source, '');
 assert.equal(preview.visible, false);
 loadable = false;
-showNativePreview('file:///ram/preview.pdf', 'pdf', 'walk.pdf', '', 'pdf', 20);
+nativePreviewReady('file:///ram/preview.pdf', 'pdf', 'walk.pdf', '', 'pdf', 20);
 assert.equal(pageStack.pushed[1][0], 'pages/NativePreviewPage.qml');
 assert.equal(pageStack.pushed[1][1].previewTicket, 20);
 available = false;
-showNativePreview('file:///ram/preview.mp4', 'video', 'walk.mp4', '', 'video', 21);
+nativePreviewReady('file:///ram/preview.mp4', 'video', 'walk.mp4', '', 'video', 21);
 assert.equal(pageStack.pushed[2][0], 'pages/NativePreviewPage.qml');
 '''
         subprocess.run(['node', '-e', script], check=True, timeout=10)

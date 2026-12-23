@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.39.15
+
+- Fix the preview signal for PDFs, Office files, audio, and video, so previews can open from Drive and Offline.
+
 ## 0.39.14
 
 - Preview PDFs, formatted Office files, and photos inside DriveFish M using the installed Sailfish Documents and Gallery components. Keep built-in previews available when the components are missing.
