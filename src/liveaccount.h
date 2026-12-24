@@ -418,6 +418,11 @@ public:
     Q_INVOKABLE QUrl sailfishPdfViewer(const QUrl& source) const;
     Q_INVOKABLE QVariantMap readOfficePreview(const QUrl& source) const;
     Q_INVOKABLE void openStagedPreview(int ticket, const QString& name);
+    Q_INVOKABLE QVariantMap previewEditInfo(int ticket) const;
+    Q_INVOKABLE QUrl preparePreviewEdit(int ticket);
+    Q_INVOKABLE bool previewEditReady(int ticket) const;
+    Q_INVOKABLE void discardPreviewEdit(int ticket);
+    Q_INVOKABLE bool savePreviewEdit(int ticket, bool newVersion, const QString& folder, const QString& name);
     Q_INVOKABLE void openTransfer(const QString& id);
     Q_INVOKABLE void revisitFolder(const QString& id);
     Q_INVOKABLE void pinOffline(const QString& id);
@@ -502,6 +507,7 @@ signals:
     void nativePreviewReady(const QUrl& source,const QString& kind,const QString& name,
                             const QString& copyId,const QString& itemId,int ticket);
     void previewCleared();
+    void previewEditSaved(int ticket);
     void thumbnailsChanged();
     void accountSelectionChanged();
     void versionRestored();
@@ -621,6 +627,8 @@ private:
     void fetchNextThumbnail();
     void clearPreviews();
     void clearFilePreview();
+    void setPreviewEdit(const QUrl& photo, const QString& name, const QString& node, const QString& account);
+    bool hasPreviewEdit(int ticket) const;
     bool openOfflinePreview(const QString& id, const QString& file, bool openWith);
     void previewCloudFor(const QString& id, int owner, bool openWith);
     bool openSystemPreview(const QString& source, const QString& name, quint64 bytes);
@@ -811,6 +819,14 @@ private:
     QString comparisonName_;
     bool comparisonPending_=false;
     QUrl nativePreviewSource_;
+    struct PreviewEdit {
+        QUrl photo;
+        QString name, node, account, output;
+        bool exportingPdf = false;
+    };
+    PreviewEdit previewEdit_;
+    int previewEditUpload_ = 0;
+    std::unique_ptr<QTemporaryDir> galleryScratch_;
     QString previewNode_;
     int previewTicket_ = 0, previewCounter_ = 0, previewOwner_ = 0;
     bool previewAfterDownload_ = false, openWithAfterDownload_ = false;

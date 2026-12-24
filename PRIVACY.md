@@ -6,7 +6,7 @@ Passwords and two-factor codes pass through memory during sign-in. If you choose
 
 Exports and local mirrors are ordinary files governed by Sailfish permissions. A public link can grant access to the recipient. The app uses the selected settings when transfers, backups, or unattended sync are enabled.
 
-In-app previews use a private RAM copy. Closing the preview or locking the phone releases that file. Any changes in the viewer apply only to the preview copy.
+In-app previews and native edits use private RAM copies. DriveFish M sends an edited file to MEGA only after you choose **Upload version** or **Save a copy**. Leaving the edit workflow or locking the phone releases its temporary files.
 
 **Open with…** normally passes a temporary decrypted copy to a Sailfish handler from a hidden, owner-only folder. The receiving app can read it and may keep its own copy. DriveFish M clears its temporary copy on return, when the display locks or switches off, when the app closes normally, or after five minutes. A later launch can clear stale temporary copies. Files above the temporary preview limit open from an export in Downloads.
 

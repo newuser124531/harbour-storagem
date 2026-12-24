@@ -659,6 +659,33 @@ QUrl stageNativePreview(const QString& source, const QString& suffix, quint64 by
     return QFile::rename(source,path) ? QUrl::fromLocalFile(path) : QUrl();
 }
 
+QByteArray editablePhotoFormat(const QString& suffix)
+{
+    if (suffix == "jpg" || suffix == "jpeg") return "jpeg";
+    if (suffix == "tif" || suffix == "tiff") return "tiff";
+    if (suffix == "png" || suffix == "bmp" || suffix == "webp") return suffix.toLatin1();
+    return {};
+}
+
+bool editablePhoto(const QString& path, const QString& suffix)
+{
+    const auto format = editablePhotoFormat(suffix);
+    if (format.isEmpty() || !QImageWriter::supportedImageFormats().contains(format) ||
+        QFileInfo(path).size() > 48 * 1024 * 1024) return false;
+    QImageReader reader(path);
+    const auto size = reader.size();
+    const auto actual = reader.format().toLower();
+    return size.isValid() && qint64(size.width()) * size.height() <= 50000000 &&
+        (actual == format || (actual == "tif" && format == "tiff")) && reader.imageCount() <= 1;
+}
+
+QUrl stagePhotoOriginal(const QString& source, const QString& suffix, const QDir& directory)
+{
+    if (!editablePhoto(source, suffix)) return {};
+    const auto path = directory.filePath(QStringLiteral("original.") + suffix);
+    return QFile::rename(source, path) ? QUrl::fromLocalFile(path) : QUrl();
+}
+
 bool readFilePreview(const QString& source, const QString& name, quint64 bytes,
                      const QDir& directory, QUrl& url, QString& text)
 {
@@ -936,6 +963,7 @@ void LiveAccount::clearFilePreview()
 {
     previewTicket_ = 0;
     nativePreviewSource_ = QUrl();
+    previewEdit_ = {};
     mediaTimer_.stop();
     mediaStream_.reset();
     previewRam_.reset();
@@ -949,7 +977,124 @@ void LiveAccount::releasePreview(int ticket)
 void LiveAccount::releasePreviewWhenDestroyed(QObject* viewer, int ticket)
 {
     if (viewer && ticket && ticket == previewTicket_)
-        connect(viewer, &QObject::destroyed, this, [this, ticket] { releasePreview(ticket); });
+        connect(viewer, &QObject::destroyed, this, [this, ticket] {
+            if (!previewEdit_.exportingPdf) releasePreview(ticket);
+        });
+}
+
+void LiveAccount::setPreviewEdit(const QUrl& photo, const QString& name, const QString& node, const QString& account)
+{
+    if (!safeName(name) || (photo.isEmpty() && QFileInfo(nativePreviewSource_.toLocalFile()).suffix() != "pdf"))
+        return;
+    previewEdit_.photo = photo;
+    previewEdit_.name = name;
+    previewEdit_.node = node;
+    previewEdit_.account = account;
+}
+
+bool LiveAccount::hasPreviewEdit(int ticket) const
+{
+    return previewRam_ && ticket && ticket == previewTicket_ && !previewEdit_.name.isEmpty() &&
+        foreground() && !screenOff_ && !touchLocked_;
+}
+
+QVariantMap LiveAccount::previewEditInfo(int ticket) const
+{
+    if (!hasPreviewEdit(ticket)) return {};
+    return {{"name", previewEdit_.name}, {"photo", previewEdit_.photo},
+        {"canVersion", mf::drive::id(previewEdit_.node.toStdString())}};
+}
+
+QUrl LiveAccount::preparePreviewEdit(int ticket)
+{
+    if (!hasPreviewEdit(ticket) || !previewEdit_.output.isEmpty() || busy()) return {};
+    const auto source = previewEdit_.photo.isEmpty() ? nativePreviewSource_ : previewEdit_.photo;
+    const QFileInfo file(source.toLocalFile());
+    if (!file.isFile() || file.isSymLink() || file.size() <= 0) return {};
+    const QDir dir(previewRam_->path());
+    if (QStorageInfo(dir.path()).bytesAvailable() < file.size() + 8 * 1024 * 1024) {
+        append(tr("Not enough private preview space."));
+        return {};
+    }
+    if (!previewEdit_.photo.isEmpty() && !galleryScratch_) {
+        // Gallery uses QDir::tempPath for intermediates before writing its target.
+        auto scratch = privateRamDirectory();
+        if (!scratch || !qputenv("TMPDIR", QFile::encodeName(scratch->path()))) {
+            append(tr("Private RAM storage is unavailable."));
+            return {};
+        }
+        galleryScratch_ = std::move(scratch);
+    }
+    previewEdit_.output = dir.filePath(QStringLiteral("edited.") + file.suffix());
+    previewEdit_.exportingPdf = previewEdit_.photo.isEmpty();
+    return QUrl::fromLocalFile(previewEdit_.output);
+}
+
+bool LiveAccount::previewEditReady(int ticket) const
+{
+    if (!hasPreviewEdit(ticket) || previewEdit_.output.isEmpty()) return false;
+    const QFileInfo result(previewEdit_.output);
+    if (!result.isFile() || result.isSymLink() || result.size() <= 0 ||
+        quint64(result.size()) > mf::download::maxBytes) return false;
+    if (previewEdit_.exportingPdf) {
+        // Documents commits the annotated file atomically when its renderer exits.
+        QFile saved(result.filePath());
+        return saved.open(QIODevice::ReadOnly) && saved.read(5) == QByteArrayLiteral("%PDF-");
+    }
+    return editablePhoto(result.filePath(), result.suffix());
+}
+
+void LiveAccount::discardPreviewEdit(int ticket)
+{
+    if (!ticket || ticket != previewTicket_) return;
+    if (previewEdit_.exportingPdf) {
+        releasePreview(ticket);
+    } else {
+        if (!previewEdit_.output.isEmpty() && QFileInfo::exists(previewEdit_.output) &&
+            !QFile::remove(previewEdit_.output)) {
+            releasePreview(ticket);
+            return;
+        }
+        previewEdit_.output.clear();
+    }
+}
+
+bool LiveAccount::savePreviewEdit(int ticket, bool newVersion, const QString& folder, const QString& name)
+{
+    if (!active() || busy() || !cache_ || queueRunning_ || sharedUpload_ || !previewEditReady(ticket) ||
+        previewEdit_.account.isEmpty() || previewEdit_.account != accountIdentity_) return false;
+    if (prefs_.wifiTransfers() && !wifiAvailable()) {
+        append(tr("Connect to Wi-Fi to upload this edit."));
+        return false;
+    }
+    const auto key = newVersion ? previewEdit_.node : folder;
+    const auto filename = newVersion ? previewEdit_.name : name;
+    if (!mf::drive::id(key.toStdString()) || (!newVersion && (!canMutate() || key != id_)) ||
+        !safeName(filename) || QFileInfo(filename).suffix().toLower() != QFileInfo(previewEdit_.output).suffix()) {
+        append(tr("Could not prepare the edited file."));
+        return false;
+    }
+    std::uint64_t bytes = 0;
+    if (!mf::upload::stage(QFile::encodeName(previewRam_->path()).toStdString(),
+                           QFile::encodeName(QFileInfo(previewEdit_.output).fileName()).toStdString(),
+                           QFile::encodeName(cache_->path()).toStdString(), bytes)) {
+        append(tr("Could not prepare the edited file."));
+        return false;
+    }
+    if (!prepareProgress(bytes)) {
+        if (!clearUploadSnapshot()) stop(tr("Could not clear private edit staging."));
+        else append(tr("Cannot prepare transfer progress storage."));
+        return false;
+    }
+    QByteArray frame = newVersion ? "EDIT-PUT " + key.toLatin1() + ' ' + key.toLatin1() :
+        "UPLOAD " + key.toLatin1();
+    frame += ' ' + filename.toUtf8().toHex() + ' ' + QByteArray::number(qulonglong(bytes)) + '\n';
+    previewEditUpload_ = ticket;
+    transferName_ = filename;
+    transferSource_.clear();
+    status_ = newVersion ? tr("Uploading the edited version…") : tr("Uploading…");
+    send(frame, UploadReply, 630000);
+    return expected_ == UploadReply;
 }
 
 QUrl LiveAccount::sailfishPdfViewer(const QUrl& source) const
@@ -1053,7 +1198,8 @@ bool LiveAccount::openOfflinePreview(const QString& id, const QString& file, boo
         append(tr("Preview unavailable"));
         return false;
     }
-    if (document.isEmpty() && !QFile::remove(source)) {
+    const auto photo = !url.isEmpty() ? stagePhotoOriginal(source, suffix, directory) : QUrl();
+    if (document.isEmpty() && photo.isEmpty() && !QFile::remove(source)) {
         append(tr("Could not clear private preview staging."));
         return false;
     }
@@ -1061,6 +1207,7 @@ bool LiveAccount::openOfflinePreview(const QString& id, const QString& file, boo
     const int ticket = nextPreviewTicket();
     nativePreviewSource_=document;
     if (!document.isEmpty() || !url.isEmpty()) previewRam_ = std::move(ram);
+    setPreviewEdit(photo, name, copy.localEdit ? QString() : entry->id, offline_.account());
     if (document.isEmpty()) emit filePreviewReady(url, text, name, id, file, ticket);
     else emit nativePreviewReady(document,kind,name,id,file,ticket);
     return true;
@@ -1171,7 +1318,8 @@ void LiveAccount::finishCloudPreview(bool complete, bool cancelled)
     const auto kind=nativePreviewKind(suffix);
     const auto document=ram && !kind.isEmpty()?stageNativePreview(source,suffix,bytes,QDir(ram->path())):QUrl();
     const bool ready = !document.isEmpty() || (ram && readFilePreview(source, name, bytes, QDir(ram->path()), url, text));
-    if (document.isEmpty() && !QFile::remove(source)) {
+    const auto photo = !url.isEmpty() ? stagePhotoOriginal(source, suffix, QDir(ram->path())) : QUrl();
+    if (document.isEmpty() && photo.isEmpty() && !QFile::remove(source)) {
         stop(tr("Could not remove the private preview staging file."));
         return;
     }
@@ -1183,6 +1331,7 @@ void LiveAccount::finishCloudPreview(bool complete, bool cancelled)
     const int ticket = nextPreviewTicket();
     nativePreviewSource_=document;
     if (!document.isEmpty() || !url.isEmpty()) previewRam_ = std::move(ram);
+    setPreviewEdit(photo, name, displayed(id) ? id : QString(), accountIdentity_);
     status_.clear();
     emit changed();
     if (active() && !screenOff_ && !touchLocked_) {

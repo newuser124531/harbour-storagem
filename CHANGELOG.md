@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.39.17
+
+- Edit supported photos in the native Sailfish Gallery editor and annotate PDFs in Sailfish Documents inside DriveFish M.
+- Upload an edit as a new MEGA version or save it as a separate file in a chosen Drive folder.
+
 ## 0.39.16
 
 - Keep Office previews inside DriveFish M with extracted document text and spreadsheet cells. **Open with…** in the preview hands the original to Sailfish for full layout.

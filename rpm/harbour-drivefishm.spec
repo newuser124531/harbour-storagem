@@ -4,7 +4,7 @@ Name: harbour-drivefishm
 %global __provides_exclude_from ^/usr/libexec/harbour-drivefishm/image-codecs/.*$
 # LibRaw ships beside the preview executable.
 %global __requires_exclude ^libraw_r[.]so[.][0-9]+([(]|$)
-Version: 0.39.16
+Version: 0.39.17
 Release: 1
 Summary: An unofficial Sailfish OS client for MEGA cloud storage
 Group: Qt/Qt
@@ -124,6 +124,9 @@ install -m 0644 COPYRIGHT %{buildroot}%{_datadir}/%{app_identity}/COPYRIGHT
 %{_datadir}/icons/hicolor/*/apps/%{app_identity}.png
 
 %changelog
+* Thu Dec 24 2026 DriveFish M maintainers - 0.39.17-1
+- Embed the Sailfish photo editor and save photo edits or PDF annotations to MEGA.
+
 * Wed Dec 23 2026 DriveFish M maintainers - 0.39.16-1
 - Use the built-in viewer for Office files and pass the staged original to external viewers.
 

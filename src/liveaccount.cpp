@@ -46,6 +46,7 @@
 #include <QCoreApplication>
 #include <QClipboard>
 #include <QImageReader>
+#include <QImageWriter>
 #include <QBuffer>
 #include <QTextCodec>
 #include <QJsonArray>
@@ -780,6 +781,7 @@ void LiveAccount::cancel()
 }
 void LiveAccount::stop(const QString& reason,bool revoked,bool retained){
     rememberAfterLogin_ = false;
+    previewEditUpload_ = 0;
     if(!revoked)keepUploadProgress();
     uploadProgressId_.clear();
     const bool mutationUncertain=mutating();

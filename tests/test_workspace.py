@@ -87,10 +87,12 @@ class WorkspaceTests(unittest.TestCase):
         methods = shell[shell.index('    function showNativePreview('):shell.index('    LayoutMirroring.enabled:')]
         script = r'''
 const assert = require('node:assert/strict');
-const home = {}, installed = 'file:///system/PDFDocumentPage.qml', preview = {source: 'file:///ram/preview.pdf'};
+const home = {}, installed = 'file:///system/PDFDocumentPage.qml';
+const preview = {source: 'file:///ram/preview.pdf', document: {modified: false, autoSavePath: 'initial'}};
 const Component = {Ready: 1, Error: 2};
 const PageStackAction = {Immediate: 0};
 let embeddedDocument, embeddedDocumentReturnPage, available = true, loadable = true, destroyed;
+let embeddedDocumentTicket, annotatedPdf;
 let nativeViewerLookups = 0;
 const Qt = {
     createComponent: url => ({status: loadable ? Component.Ready : Component.Error}),
@@ -98,7 +100,8 @@ const Qt = {
 };
 const liveAccount = {
     sailfishPdfViewer: () => { ++nativeViewerLookups; return available ? installed : ''; },
-    releasePreviewWhenDestroyed: (page, ticket) => { destroyed = [page, ticket] }
+    releasePreviewWhenDestroyed: (page, ticket) => { destroyed = [page, ticket] },
+    preparePreviewEdit: ticket => { assert.equal(ticket, 19); return 'file:///ram/edited.pdf'; }
 };
 const pageStack = {
     currentPage: home,
@@ -129,13 +132,18 @@ nativePreviewReady(preview.source, 'pdf', '<routes>.pdf', 'copy', 'node', 19);
 assert.equal(embeddedDocument, preview);
 assert.equal(embeddedDocumentReturnPage, home);
 assert.deepEqual(destroyed, [preview, 19]);
+assert.equal(preview.document.autoSavePath, '');
 assert.equal(pageStack.pushed.at(-1)[1].title, '‹routes›.pdf');
 assert.equal(pageStack.pushed.at(-1)[1].mimeType, 'application/pdf');
-pageStack.stack.push({});
-closeEmbeddedDocument();
-assert.equal(pageStack.currentPage, home);
-assert.equal(preview.source, '');
+preview.document.modified = true;
+saveAnnotatedPdf();
+assert.equal(preview.document.autoSavePath, 'file:///ram/edited.pdf');
+assert.equal(preview.source, 'file:///ram/preview.pdf');
 assert.equal(preview.visible, false);
+assert.equal(pageStack.pushed.at(-1)[0], 'pages/PreviewEditPage.qml');
+assert.equal(pageStack.pushed.at(-1)[1].previewTicket, 19);
+assert.equal(pageStack.pushed.at(-1)[1].awaitingPdf, true);
+assert.equal(pageStack.pushed.at(-1)[1].returnPage, home);
 loadable = false;
 nativePreviewReady('file:///ram/preview.pdf', 'pdf', 'walk.pdf', '', 'pdf', 20);
 assert.equal(pageStack.pushed.at(-1)[0], 'pages/NativePreviewPage.qml');
@@ -145,6 +153,27 @@ nativePreviewReady('file:///ram/preview.mp4', 'video', 'walk.mp4', '', 'video', 
 assert.equal(pageStack.pushed.at(-1)[0], 'pages/NativePreviewPage.qml');
 '''
         subprocess.run(['node', '-e', script], check=True, timeout=10)
+
+    def test_preview_edits_use_native_gallery_and_existing_upload_guards(self):
+        photo = (ROOT / 'qml/pages/OfflinePreviewPage.qml').read_text()
+        shell = (ROOT / 'qml/harbour-drivefishm.qml').read_text()
+        native = (ROOT / 'qml/viewers/GalleryPhotoEditor.qml').read_text()
+        self.assertIn('ImageEditDialog {}', native)
+        self.assertIn('app.editPhoto(page, page.previewTicket)', photo)
+        self.assertIn('photoEditor.original = edit.photo', shell)
+        self.assertIn('item.source = original', shell)
+        self.assertIn('item.target = output', shell)
+        self.assertIn('!photoEditor.item.editInProgress', shell)
+        code = (ROOT / 'src/sharing.inc').read_text()
+        self.assertIn('qputenv("TMPDIR", QFile::encodeName(scratch->path()))', code)
+        self.assertIn('stagePhotoOriginal(source, suffix', code)
+        self.assertIn('if (!previewEdit_.exportingPdf) releasePreview(ticket);', code)
+        save = code.split('bool LiveAccount::savePreviewEdit', 1)[1].split('\n}', 1)[0]
+        self.assertIn('previewEdit_.account != accountIdentity_', save)
+        self.assertIn('!canMutate() || key != id_', save)
+        self.assertLess(save.index('mf::upload::stage'), save.index('send(frame, UploadReply'))
+        self.assertIn('"EDIT-PUT "', save)
+        self.assertIn('"UPLOAD "', save)
 
     def test_office_open_with_uses_the_currently_staged_original(self):
         source = (ROOT / 'src/sharing.inc').read_text()

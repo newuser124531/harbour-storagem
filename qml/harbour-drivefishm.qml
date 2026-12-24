@@ -1,12 +1,83 @@
 import QtQuick 2.0
 import Sailfish.Silica 1.0
 import "pages"
+import "components" as Components
 import "layout.js" as Layout
 
 ApplicationWindow {
     id: app
     property Item embeddedDocument
     property Item embeddedDocumentReturnPage
+    property int embeddedDocumentTicket
+    property bool annotatedPdf
+
+    function editPhoto(origin, ticket) {
+        if (photoEditor.active || pageStack.busy) return false
+        var edit = liveAccount.previewEditInfo(ticket)
+        if (!edit.photo || edit.photo.toString() === "") return false
+        var target = liveAccount.preparePreviewEdit(ticket)
+        if (target.toString() === "") return false
+        photoEditor.origin = origin
+        photoEditor.ticket = ticket
+        photoEditor.original = edit.photo
+        photoEditor.output = target
+        photoEditor.cancelled = false
+        photoEditor.active = true
+        return true
+    }
+
+    function cancelPhotoEdit() {
+        if (!photoEditor.active) return
+        photoEditor.cancelled = true
+        if (photoEditor.origin && photoEditor.item && pageStack.currentPage === photoEditor.item)
+            pageStack.pop(photoEditor.origin, PageStackAction.Immediate)
+        // The native editor finishes its worker before the loader is destroyed.
+        if (!photoEditor.item || !photoEditor.item.editInProgress) photoEditFinished.start()
+    }
+
+    Loader {
+        id: photoEditor
+        active: false
+        property Item origin
+        property int ticket
+        property url original
+        property url output
+        property bool cancelled
+        source: Qt.resolvedUrl("viewers/GalleryPhotoEditor.qml")
+        onLoaded: {
+            item.source = original
+            item.target = output
+            item.finished.connect(function() { photoEditFinished.start() })
+            pageStack.push(item)
+        }
+        onStatusChanged: if (status === Loader.Error) photoEditFinished.start()
+    }
+    Timer {
+        id: photoEditFinished
+        interval: 0
+        onTriggered: {
+            var origin = photoEditor.origin
+            var ticket = photoEditor.ticket
+            var cancelled = photoEditor.cancelled
+            var completed = photoEditor.item && photoEditor.item.editSuccessful
+            var failed = photoEditor.status === Loader.Error
+            if (origin && photoEditor.item && pageStack.currentPage === photoEditor.item)
+                pageStack.pop(origin, PageStackAction.Immediate)
+            photoEditor.active = false
+            photoEditor.origin = null
+            photoEditor.original = ""
+            photoEditor.output = ""
+            if (!cancelled && completed && origin && pageStack.currentPage === origin &&
+                    liveAccount.previewEditReady(ticket)) {
+                pageStack.push(Qt.resolvedUrl("pages/PreviewEditPage.qml"), {
+                    previewTicket: ticket, returnPage: origin, savedReturnPage: pageStack.previousPage(origin)
+                })
+            } else {
+                if (!cancelled && origin && (failed || completed)) origin.editFailed = true
+                liveAccount.discardPreviewEdit(ticket)
+            }
+        }
+    }
 
     // The installed PDF page sends its Delete action to the Documents window.
     QtObject {
@@ -31,8 +102,12 @@ ApplicationWindow {
                     source: source, title: name.replace(/</g, "‹").replace(/>/g, "›"), mimeType: "application/pdf"
                 })
                 if (document) {
+                    if (document.document && document.document.autoSavePath !== undefined)
+                        document.document.autoSavePath = ""
                     embeddedDocumentReturnPage = returnPage
                     embeddedDocument = document
+                    embeddedDocumentTicket = ticket
+                    annotatedPdf = false
                     liveAccount.releasePreviewWhenDestroyed(document, ticket)
                     return
                 }
@@ -48,13 +123,29 @@ ApplicationWindow {
         var returnPage = embeddedDocumentReturnPage
         embeddedDocument = null
         embeddedDocumentReturnPage = null
+        embeddedDocumentTicket = 0
+        annotatedPdf = false
         if (!document) return
         document.visible = false
-        document.source = ""
         if (returnPage && pageStack.find(function(page) { return page === document })) {
             pageStack.completeAnimation()
             pageStack.pop(returnPage, PageStackAction.Immediate)
         }
+    }
+    function saveAnnotatedPdf() {
+        var page = embeddedDocument
+        var pdf = page ? page.document : null
+        var returnPage = embeddedDocumentReturnPage
+        var ticket = embeddedDocumentTicket
+        if (!pdf || !pdf.modified || !returnPage || pageStack.busy || pageStack.currentPage !== page) return
+        var target = liveAccount.preparePreviewEdit(ticket)
+        if (target.toString() === "") return
+        pdf.autoSavePath = target.toString()
+        // The installed viewer writes its annotations when its PDF renderer closes.
+        closeEmbeddedDocument()
+        pageStack.push(Qt.resolvedUrl("pages/PreviewEditPage.qml"), {
+            previewTicket: ticket, awaitingPdf: true, returnPage: returnPage, savedReturnPage: returnPage
+        }, PageStackAction.Immediate)
     }
     LayoutMirroring.enabled: Qt.application.layoutDirection === Qt.RightToLeft
     LayoutMirroring.childrenInherit: true
@@ -211,7 +302,25 @@ ApplicationWindow {
             }
         }
         onNativePreviewReady: app.showNativePreview(source, kind, name, copyId, itemId, ticket)
-        onPreviewCleared: app.closeEmbeddedDocument()
+        onPreviewCleared: {
+            app.cancelPhotoEdit()
+            app.closeEmbeddedDocument()
+        }
+    }
+    Connections {
+        target: app.embeddedDocument ? app.embeddedDocument.document : null
+        ignoreUnknownSignals: true
+        onPageModified: app.annotatedPdf = true
+    }
+    Components.HeaderAction {
+        anchors { left: parent.left; top: parent.top; leftMargin: Theme.paddingMedium
+                  topMargin: app.topSafeInset + Theme.paddingMedium }
+        z: 20
+        kind: "upload"
+        description: qsTranslate("SaveEditDialog", "Save edited copy")
+        visible: app.annotatedPdf && !!app.embeddedDocument && pageStack.currentPage === app.embeddedDocument
+        enabled: !liveAccount.busy && !pageStack.busy
+        onClicked: app.saveAnnotatedPdf()
     }
     Connections {
         target: liveAccount

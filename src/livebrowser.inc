@@ -234,6 +234,8 @@ void LiveAccount::receive(QProcess* p,bool exited){
         downloadName_.clear();downloadFolder_.clear();downloadBytes_=0;openAfterDownload_=false;shareAfterDownload_=false;
     }
     else if(kind==UploadReply||kind==FolderReply){
+        const int editedPreview = kind == UploadReply ? previewEditUpload_ : 0;
+        if (kind == UploadReply) previewEditUpload_ = 0;
         if(kind==UploadReply)finishUploadProgress(output_=="UPLOAD-OK\n");
         if(kind==UploadReply&&!clearUploadSnapshot()){
             stop(tr("Could not remove private upload staging file; inspect the cloud destination before retrying."));return;
@@ -262,8 +264,13 @@ void LiveAccount::receive(QProcess* p,bool exited){
             }
             // Request the folder before notifying the UI so it cannot start a competing browse.
             wipe(output_);
-            if(viewMode_=="SHARED")refresh();else list(folder,0);
+            if(editedPreview) {
+                // A preview can have been opened from Offline or from a virtual view.
+                id_ = folder;
+                refresh();
+            } else if(viewMode_=="SHARED")refresh();else list(folder,0);
             append(kind==UploadReply?tr("Upload complete."):tr("Folder created."));
+            if (editedPreview) emit previewEditSaved(editedPreview);
             return;
         }
         if (kind == UploadReply && sharedUpload_) {

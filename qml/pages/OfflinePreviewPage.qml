@@ -13,6 +13,8 @@ Page {
     property string itemId
     property int previewTicket
     property string requestedPhoto
+    property var photoEdit: ({})
+    property bool editFailed
     readonly property bool offline: copyId !== ""
     readonly property bool animated: /\.gif$/i.test(imageUrl.toString())
     readonly property var photos: photo ? (offline ? liveAccount.offlineFiles(copyId) : liveAccount.browserEntries)
@@ -25,9 +27,11 @@ Page {
         fileName = name
         itemId = id
         requestedPhoto = ""
+        editFailed = false
         zoom = 1
         viewer.contentX = 0
         viewer.contentY = 0
+        photoEdit = liveAccount.previewEditInfo(ticket)
     }
 
     function stepPhoto(step) {
@@ -55,6 +59,7 @@ Page {
     function closePreview() {
         var ticket = previewTicket
         previewTicket = 0
+        photoEdit = ({})
         imageUrl = ""
         fileText = ""
         fileName = ""
@@ -62,7 +67,8 @@ Page {
         liveAccount.releasePreview(ticket)
     }
 
-    onStatusChanged: if (status === PageStatus.Deactivating) closePreview()
+    Component.onCompleted: if (photo) photoEdit = liveAccount.previewEditInfo(previewTicket)
+    onStatusChanged: if (status === PageStatus.Deactivating && !photo) closePreview()
     Component.onDestruction: if (previewTicket) closePreview()
     Connections {
         target: liveAccount
@@ -71,6 +77,7 @@ Page {
     }
 
     Rectangle { anchors.fill: parent; color: app.canvasColor; z: -1 }
+
     Item {
         anchors { fill: parent; topMargin: app.topSafeInset; bottomMargin: app.bottomSafeInset }
         visible: page.photo
@@ -89,6 +96,23 @@ Page {
                 elide: Text.ElideRight
                 font.pixelSize: app.fileTitleSize
             }
+            Label {
+                x: Theme.horizontalPageMargin
+                width: parent.width - 2 * x
+                visible: page.editFailed
+                text: qsTranslate("LiveAccount", "Could not prepare the edited file.")
+                wrapMode: Text.Wrap
+                color: Theme.secondaryColor
+            }
+        }
+        HeaderAction {
+            anchors { left: parent.left; top: parent.top; margins: Theme.paddingMedium }
+            kind: "edit"
+            description: qsTranslate("SaveEditDialog", "Save edited copy")
+            visible: gallery.status === Loader.Ready && !!page.photoEdit.photo &&
+                     page.photoEdit.photo.toString() !== ""
+            enabled: !liveAccount.busy && !pageStack.busy
+            onClicked: page.editFailed = !app.editPhoto(page, page.previewTicket)
         }
         Item {
             id: photoArea
