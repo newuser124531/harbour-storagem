@@ -58,7 +58,8 @@ const assert=require('node:assert/strict');
 const colors={keyword:'#0000ff', string:'#008800', number:'#aa8800', comment:'#999999'};
 assert.equal(languageFor('test.PY'),'python');
 assert.equal(languageFor('paper.tex'),'latex');
-assert.equal(languageFor('README.md'),'markup');
+assert.equal(languageFor('README.MD'),'markdown');
+assert.equal(languageFor('README.rst'),'markup');
 assert.equal(languageFor('report.txt'),'');
 const html=highlight('def demo():\n    return "<img src=data:bad>&"', 'python', colors);
 assert.ok(html.includes('>def</span>') && html.includes('&lt;img') && html.includes('&amp;'));
@@ -70,6 +71,39 @@ assert.equal(invalidJson('configuration.json','{"enabled":}'),true);
 assert.equal(invalidJson('configuration.jsonl','{"first":1}\n{"second":2}\n'),false);
 '''
         subprocess.run(['node','-e',js],check=True,timeout=10)
+    @unittest.skipUnless(shutil.which('node'), 'JavaScript runtime required')
+    def test_markdown_preview_formats_and_escapes(self):
+        js = (ROOT / 'qml/SourcePreview.js').read_text().split('\n', 1)[1]
+        js += r'''
+const assert = require('node:assert/strict');
+const markup = renderMarkdown([
+    '# Coast notes ###',
+    'A **bold** and _italic_ note with `code`.',
+    '- First',
+    '- Second',
+    '1. Third',
+    '',
+    'Survey',
+    '------',
+    '> Quote',
+    '```html',
+    '  <img src="local">',
+    '```',
+    '',
+    '![Photo](https://extra.invalid/) and [note](file:///private.txt)',
+    '<img src="https://extra.invalid/"><a href="unsafe">Link</a>'
+].join('\r\n'));
+assert.match(markup, /<h1>Coast notes<\/h1>/);
+assert.match(markup, /<p>A <b>bold<\/b> and <i>italic<\/i> note with <code>code<\/code>\.<\/p>/);
+assert.match(markup, /<ul><li>First<\/li><li>Second<\/li><\/ul><ol><li>Third<\/li><\/ol>/);
+assert.match(markup, /<h2>Survey<\/h2><blockquote>Quote<\/blockquote>/);
+assert.match(markup, /<pre>&nbsp; &lt;img src="local"&gt;\n<\/pre>/);
+assert.match(markup, /Photo and note/);
+assert.doesNotMatch(markup, /<img|<a|file:\/\/\//);
+assert.match(renderMarkdown('~~~py\n  **literal**'), /<pre>&nbsp; \*\*literal\*\*\n<\/pre>/);
+'''
+        subprocess.run(['node', '-e', js], check=True, timeout=10)
+
     @unittest.skipUnless(shutil.which('node'),'JavaScript runtime required')
     def test_press_and_hold_toggles_selection(self):
         browser=(ROOT/'qml/pages/CloudWorkspace.qml').read_text()

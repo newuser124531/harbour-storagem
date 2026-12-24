@@ -14,8 +14,8 @@ Page {
     readonly property bool failed: viewer.status === Loader.Error || (viewer.item ? viewer.item.failed : false)
 
     function openWith() {
-        if (kind === "office") liveAccount.openStagedPreview(previewTicket, fileName)
-        else if (copyId) liveAccount.openWithOffline(copyId, itemId)
+        if (kind === "office") return liveAccount.openStagedPreview(previewTicket, fileName)
+        if (copyId) liveAccount.openWithOffline(copyId, itemId)
         else liveAccount.openWithCloud(itemId)
     }
 
@@ -32,7 +32,9 @@ Page {
     Component.onCompleted: {
         if (kind === "office") {
             viewer.setSource(Qt.resolvedUrl("../viewers/OfficeTextViewport.qml"), {
-                preview: liveAccount.readOfficePreview(documentUrl)
+                preview: liveAccount.readOfficePreview(documentUrl),
+                fileName: page.fileName,
+                offline: page.copyId !== ""
             })
             return
         }
@@ -49,13 +51,14 @@ Page {
     }
     Connections {
         target: page.kind === "office" ? viewer.item : null
-        onOpenWithRequested: page.openWith()
+        onOpenWithRequested: viewer.item.handoffFailed = !page.openWith()
     }
     Rectangle { anchors.fill: parent; color: app.canvasColor; z: -1 }
     Column {
         id: heading
         width: parent.width
         y: app.topSafeInset
+        visible: page.kind !== "office" || !viewer.visible
         PageHeader {
             title: page.kind === "pdf" || page.kind === "office" ? qsTr("Document") :
                    page.kind === "video" ? qsTr("Video") : qsTr("Audio")
@@ -72,8 +75,14 @@ Page {
     }
     Loader {
         id: viewer
-        anchors { top: heading.bottom; bottom: parent.bottom; bottomMargin: app.bottomSafeInset
-                  left: parent.left; right: parent.right; topMargin: Theme.paddingMedium }
+        anchors {
+            top: page.kind === "office" ? parent.top : heading.bottom
+            topMargin: page.kind === "office" ? app.topSafeInset : Theme.paddingMedium
+            bottom: parent.bottom
+            bottomMargin: app.bottomSafeInset
+            left: parent.left
+            right: parent.right
+        }
         visible: page.available && !page.failed
     }
     Column {

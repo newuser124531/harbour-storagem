@@ -177,12 +177,19 @@ assert.equal(pageStack.pushed.at(-1)[0], 'pages/NativePreviewPage.qml');
 
     def test_office_open_with_uses_the_currently_staged_original(self):
         source = (ROOT / 'src/sharing.inc').read_text()
-        handoff = source.split('void LiveAccount::openStagedPreview', 1)[1].split('int LiveAccount::nextPreviewTicket', 1)[0]
+        handoff = source.split('bool LiveAccount::openStagedPreview', 1)[1].split('int LiveAccount::nextPreviewTicket', 1)[0]
         self.assertIn('ticket != previewTicket_', handoff)
         self.assertIn('!foreground() || screenOff_ || touchLocked_', handoff)
         self.assertIn('openSystemPreview(source.filePath(), name, quint64(source.size()))', handoff)
         page = (ROOT / 'qml/pages/NativePreviewPage.qml').read_text()
-        self.assertIn('if (kind === "office") liveAccount.openStagedPreview(previewTicket, fileName)', page)
+        self.assertIn('if (kind === "office") return liveAccount.openStagedPreview(previewTicket, fileName)', page)
+        self.assertIn('top: page.kind === "office" ? parent.top : heading.bottom', page)
+        self.assertIn('onOpenWithRequested: viewer.item.handoffFailed = !page.openWith()', page)
+        viewport = (ROOT / 'qml/viewers/OfficeTextViewport.qml').read_text()
+        self.assertIn('\nSilicaFlickable {', viewport)
+        self.assertIn('boundsBehavior: Flickable.DragOverBounds', viewport)
+        self.assertIn('\n    PullDownMenu {', viewport)
+        self.assertIn('onClicked: surface.openWithRequested()', viewport)
 
     @unittest.skipUnless(shutil.which('node'), 'JavaScript runtime required')
     def test_spreadsheet_fallback_escapes_cells_and_separates_sheets(self):

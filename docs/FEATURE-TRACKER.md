@@ -1,8 +1,8 @@
 # DriveFish M feature tracker
 
-Release version `0.39.17`
+Release version `0.39.18`
 
-Reviewed on **24 December 2026** against the **DriveFish M 0.39.17** source. Feature numbers follow the original 0.13.0 list. Streaming (#40) is optional. Chat and calls (#89) remain excluded. [Changelog](../CHANGELOG.md) · [Jolla release checks](RELEASE-CHECKLIST.md)
+Reviewed on **24 December 2026** against the **DriveFish M 0.39.18** source. Feature numbers follow the original 0.13.0 list. Streaming (#40) is optional. Chat and calls (#89) remain excluded. [Changelog](../CHANGELOG.md) · [Jolla release checks](RELEASE-CHECKLIST.md)
 
 DriveFish M’s platform integration covers native Sailfish link handling and sharing. Confirm both paths with the app closed and running on the Jolla before the public release.
 
@@ -13,7 +13,7 @@ DriveFish M’s platform integration covers native Sailfish link handling and sh
 
 **Implemented** means this version contains a user-facing workflow. **Partial** means a substantive part of the target remains open. **Missing** means the requested workflow is absent. Excluded #89 and release gate #90 are outside the totals.
 
-**Verification.** Earlier versions passed two-way sync on the Jolla and host checks for isolated MP4 decoding, native share payloads, and 20-item upload batches. The 0.39.4 ARM64 RPM and release checks passed on the Mac. For 0.39.5, the patched LibRaw built on the host, reproduced the existing DNG preview, and extracted a preview from a Fujifilm X-T20 RAF. Host checks cover the native editor integration and upload dispatch. The ARM64 build and on-device editing checks for 0.39.17 remain pending. [Release checklist](RELEASE-CHECKLIST.md)
+**Verification.** Earlier versions passed two-way sync on the Jolla and host checks for isolated MP4 decoding, native share payloads, and 20-item upload batches. The 0.39.4 ARM64 RPM and release checks passed on the Mac. For 0.39.5, the patched LibRaw built on the host, reproduced the existing DNG preview, and extracted a preview from a Fujifilm X-T20 RAF. The photo editor button, Office previews, and lack of Markdown formatting were reported on the Jolla in 0.39.17. Host checks cover Markdown rendering, native editor wiring, and upload dispatch. The 0.39.18 ARM64 build and on-device checks remain pending. [Release checklist](RELEASE-CHECKLIST.md)
 
 ## Necessary features
 
@@ -84,7 +84,7 @@ Source evidence [Transfer queue](../src/transferqueue.inc) · [Upload picker](..
 | 50 | Browse the original offline folder tree | Implemented | Saved folders and files appear below full-width management rows. Folders open as a nested hierarchy and files follow the same viewer routing as Drive. |
 | 51 | Save offline edits to the original cloud file | Implemented | Save photo edits and PDF annotations from the app, or choose an edit in Downloads. A new version requires an owned file, versioning enabled, and the saved revision still current. Save a copy lets you pick a separate filename and folder. Refresh the offline copy after write-back. |
 
-**Document viewing.** The installed Sailfish PDF reader remains available in-app. The built-in reader shows extracted text or spreadsheet cells for supported Office files up to 64 MiB. Use **Open with…** from the preview or file actions for full Office formatting in a compatible viewer. Markdown, Python, LaTeX, and other supported UTF-8 or BOM-marked UTF-16 files have built-in previews up to 256 KiB, with syntax colouring and horizontal scrolling for source files. [Preview code](../src/sharing.inc) · [Preview privacy](../PRIVACY.md)
+**Document viewing.** The installed Sailfish PDF reader remains available in-app. The built-in reader shows extracted text or spreadsheet cells for supported Office files up to 64 MiB. Use **Open with…** from the preview’s pull-down menu or file actions for full Office formatting, figures, and charts in a compatible viewer. Markdown, Python, LaTeX, and other supported UTF-8 or BOM-marked UTF-16 files have built-in previews up to 256 KiB, with basic Markdown formatting or syntax colouring and horizontal scrolling for source files. [Preview code](../src/sharing.inc) · [Preview privacy](../PRIVACY.md)
 
 ### Sync and camera backup
 
@@ -156,7 +156,7 @@ Source evidence [Image preview](../src/sharing.inc) · [Bundled image decoder](.
 
 ## Excluded features and release gate
 
-| # | Target | Scope | 0.39.17 status |
+| # | Target | Scope | 0.39.18 status |
 | ---: | --- | --- | --- |
 | 89 | Chat, voice calls, and video calls | Excluded | **Removed in 0.21.0 and still excluded.** The app, worker, and packaging omit chat, calling, and meeting-link handling. |
 | 90 | Qualify for everyday use on a primary account | Release gate | **Pending.** Confirm native installation and live account isolation, recovery, offline edits, interruption handling, permissions, and unattended sync on the Jolla. |
@@ -240,6 +240,7 @@ The selected account's journal reported `removing`, pending on the same boot. Th
 | 23 December 2026 | 0.39.15 | Fixed the shared signal that opens in-app document and media previews. |
 | 23 December 2026 | 0.39.16 | Switched Office files to the built-in preview with a hand-off for full formatting. |
 | 24 December 2026 | 0.39.17 | Added native photo editing and PDF annotation uploads as a MEGA version or copy. |
+| 24 December 2026 | 0.39.18 | Moved the photo pencil, fixed the Office preview pulley, and added formatted Markdown previews. |
 | 23 December 2026 | 0.39.11 | Recovered from explicit Secrets permission denials without repeated reboot requests and fixed the reconnect pulley indicator. |
 | 23 December 2026 | 0.39.10 | Fixed device-code callback dispatch and recorded authentication outcomes in diagnostics. |
 | 23 December 2026 | 0.39.9 | Added device-code-protected profile cleanup with opt-in offline vault deletion. Sailfish device verification remains pending. |

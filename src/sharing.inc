@@ -1106,15 +1106,17 @@ QUrl LiveAccount::sailfishPdfViewer(const QUrl& source) const
     return QFileInfo(path).isReadable() ? QUrl::fromLocalFile(path) : QUrl();
 }
 
-void LiveAccount::openStagedPreview(int ticket, const QString& name)
+bool LiveAccount::openStagedPreview(int ticket, const QString& name)
 {
     if (!previewRam_ || !ticket || ticket != previewTicket_ || !nativePreviewSource_.isLocalFile() ||
-        !foreground() || screenOff_ || touchLocked_) return;
+        !foreground() || screenOff_ || touchLocked_) return false;
     const QFileInfo source(nativePreviewSource_.toLocalFile());
     if (!source.isFile() || source.suffix() != QFileInfo(name).suffix().toLower() ||
         !openSystemPreview(source.filePath(), name, quint64(source.size()))) {
         append(tr("Could not prepare a private preview."));
+        return false;
     }
+    return true;
 }
 
 int LiveAccount::nextPreviewTicket()

@@ -417,7 +417,7 @@ public:
     Q_INVOKABLE void previewNextPhoto(const QString& id, int ticket);
     Q_INVOKABLE QUrl sailfishPdfViewer(const QUrl& source) const;
     Q_INVOKABLE QVariantMap readOfficePreview(const QUrl& source) const;
-    Q_INVOKABLE void openStagedPreview(int ticket, const QString& name);
+    Q_INVOKABLE bool openStagedPreview(int ticket, const QString& name);
     Q_INVOKABLE QVariantMap previewEditInfo(int ticket) const;
     Q_INVOKABLE QUrl preparePreviewEdit(int ticket);
     Q_INVOKABLE bool previewEditReady(int ticket) const;

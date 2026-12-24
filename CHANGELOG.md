@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.39.18
+
+- Move the photo editor button to the bottom right of the preview.
+- Make the Office preview pulley usable from the top of the page, with a thin indicator above the heading.
+- Render Markdown headings, lists, and common inline formatting in the built-in preview.
+
 ## 0.39.17
 
 - Edit supported photos in the native Sailfish Gallery editor and annotate PDFs in Sailfish Documents inside DriveFish M.

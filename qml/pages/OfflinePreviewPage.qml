@@ -44,7 +44,10 @@ Page {
         } else liveAccount.previewNextPhoto(requestedPhoto, previewTicket)
     }
     readonly property bool photo: imageUrl.toString() !== ""
+    readonly property bool canEditPhoto: gallery.status === Loader.Ready && !!photoEdit.photo &&
+                                         photoEdit.photo.toString() !== ""
     readonly property string sourceLanguage: photo ? "" : SourcePreview.languageFor(fileName)
+    readonly property bool sourceCode: sourceLanguage !== "" && sourceLanguage !== "markdown"
     readonly property bool invalidJson: !photo && fileText !== "" && SourcePreview.invalidJson(fileName, fileText)
     property real zoom: 1
 
@@ -104,15 +107,6 @@ Page {
                 wrapMode: Text.Wrap
                 color: Theme.secondaryColor
             }
-        }
-        HeaderAction {
-            anchors { left: parent.left; top: parent.top; margins: Theme.paddingMedium }
-            kind: "edit"
-            description: qsTranslate("SaveEditDialog", "Save edited copy")
-            visible: gallery.status === Loader.Ready && !!page.photoEdit.photo &&
-                     page.photoEdit.photo.toString() !== ""
-            enabled: !liveAccount.busy && !pageStack.busy
-            onClicked: page.editFailed = !app.editPhoto(page, page.previewTicket)
         }
         Item {
             id: photoArea
@@ -190,24 +184,37 @@ Page {
                 }
             }
         }
-        Row {
+        Item {
             id: photoTools
-            anchors { horizontalCenter: parent.horizontalCenter; bottom: parent.bottom }
-            spacing: Theme.paddingLarge
-            visible: page.photos.length > 1
-            HeaderAction {
-                kind: "back"
-                description: qsTr("Previous")
-                enabled: !liveAccount.busy && page.photoIndex > 0
-                opacity: enabled ? 1 : 0.4
-                onClicked: page.stepPhoto(-1)
+            anchors { left: parent.left; right: parent.right; bottom: parent.bottom }
+            height: app.controlSize
+            visible: page.photos.length > 1 || page.canEditPhoto
+            Row {
+                anchors.centerIn: parent
+                spacing: Theme.paddingLarge
+                visible: page.photos.length > 1
+                HeaderAction {
+                    kind: "back"
+                    description: qsTr("Previous")
+                    enabled: !liveAccount.busy && page.photoIndex > 0
+                    opacity: enabled ? 1 : 0.4
+                    onClicked: page.stepPhoto(-1)
+                }
+                HeaderAction {
+                    kind: "next"
+                    description: qsTr("Next")
+                    enabled: !liveAccount.busy && page.photoIndex >= 0 && page.photoIndex + 1 < page.photos.length
+                    opacity: enabled ? 1 : 0.4
+                    onClicked: page.stepPhoto(1)
+                }
             }
             HeaderAction {
-                kind: "next"
-                description: qsTr("Next")
-                enabled: !liveAccount.busy && page.photoIndex >= 0 && page.photoIndex + 1 < page.photos.length
-                opacity: enabled ? 1 : 0.4
-                onClicked: page.stepPhoto(1)
+                anchors { right: parent.right; rightMargin: Theme.horizontalPageMargin; verticalCenter: parent.verticalCenter }
+                kind: "edit"
+                description: qsTranslate("SaveEditDialog", "Save edited copy")
+                visible: page.canEditPhoto
+                enabled: !liveAccount.busy && !pageStack.busy
+                onClicked: page.editFailed = !app.editPhoto(page, page.previewTicket)
             }
         }
     }
@@ -236,8 +243,7 @@ Page {
                 clip: true
                 contentHeight: content.height + Theme.paddingLarge
                 contentWidth: Math.max(width, editor.contentWidth + 2 * Theme.horizontalPageMargin)
-                flickableDirection: page.sourceLanguage === "" ? Flickable.VerticalFlick :
-                                                                    Flickable.HorizontalAndVerticalFlick
+                flickableDirection: page.sourceCode ? Flickable.HorizontalAndVerticalFlick : Flickable.AutoFlickDirection
                 Column {
                     id: content
                     width: textView.width
@@ -267,7 +273,8 @@ Page {
                         width: parent.width - 2*x
                         height: Math.ceil(contentHeight)
                         readOnly: true
-                        text: page.sourceLanguage === "" ? page.fileText : SourcePreview.highlight(page.fileText,
+                        text: page.sourceLanguage === "markdown" ? SourcePreview.renderMarkdown(page.fileText) :
+                              !page.sourceCode ? page.fileText : SourcePreview.highlight(page.fileText,
                             page.sourceLanguage, {
                                 keyword: app.dark ? "#8bc5ec" : "#155890",
                                 string: app.dark ? "#b9db9e" : "#35612e",
@@ -276,10 +283,10 @@ Page {
                             })
                         textFormat: page.sourceLanguage === "" ? TextEdit.PlainText : TextEdit.RichText
                         color: app.ink
-                        font.family: page.sourceLanguage === "" ? Theme.fontFamily : "monospace"
-                        font.pixelSize: Math.round((page.sourceLanguage === "" ? app.fileTitleSize :
-                                                   app.fileMetaSize) * textPane.textZoom)
-                        wrapMode: page.sourceLanguage === "" ? TextEdit.Wrap : TextEdit.NoWrap
+                        font.family: page.sourceCode ? "monospace" : Theme.fontFamily
+                        font.pixelSize: Math.round((page.sourceCode ? app.fileMetaSize : app.fileTitleSize) *
+                                                   textPane.textZoom)
+                        wrapMode: page.sourceCode ? TextEdit.NoWrap : TextEdit.Wrap
                     }
                 }
                 VerticalScrollDecorator {}
