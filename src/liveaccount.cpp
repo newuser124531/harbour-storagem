@@ -23,7 +23,6 @@
 #include "../sdk/worker/account_access.h"
 #include <QLocale>
 #include <QLibraryInfo>
-#include <QMimeDatabase>
 #include <QDBusConnection>
 #include <QDBusMessage>
 #include <QDBusPendingCallWatcher>

@@ -13,6 +13,12 @@ Page {
     readonly property bool available: documentUrl.toString() !== ""
     readonly property bool failed: viewer.status === Loader.Error || (viewer.item ? viewer.item.failed : false)
 
+    function openWith() {
+        if (kind === "office") liveAccount.openStagedPreview(previewTicket, fileName)
+        else if (copyId) liveAccount.openWithOffline(copyId, itemId)
+        else liveAccount.openWithCloud(itemId)
+    }
+
     function closeDocument() {
         var ticket = previewTicket
         previewTicket = 0
@@ -40,6 +46,10 @@ Page {
     Connections {
         target: liveAccount
         onPreviewCleared: if (page.available) page.closeDocument()
+    }
+    Connections {
+        target: page.kind === "office" ? viewer.item : null
+        onOpenWithRequested: page.openWith()
     }
     Rectangle { anchors.fill: parent; color: app.canvasColor; z: -1 }
     Column {
@@ -85,12 +95,9 @@ Page {
         ActionControl {
             text: qsTr("Open with…")
             kind: "document"
-            visible: page.failed && page.itemId !== ""
+            visible: page.available && page.failed && (page.kind === "office" || page.itemId !== "")
             enabled: page.copyId ? liveAccount.offlineReady : liveAccount.active && !liveAccount.busy
-            onClicked: {
-                if (page.copyId) liveAccount.openWithOffline(page.copyId, page.itemId)
-                else liveAccount.openWithCloud(page.itemId)
-            }
+            onClicked: page.openWith()
         }
         Label {
             width: parent.width

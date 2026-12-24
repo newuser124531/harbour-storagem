@@ -87,16 +87,17 @@ class WorkspaceTests(unittest.TestCase):
         methods = shell[shell.index('    function showNativePreview('):shell.index('    LayoutMirroring.enabled:')]
         script = r'''
 const assert = require('node:assert/strict');
-const home = {}, installed = {}, preview = {source: 'file:///ram/preview.odt'};
+const home = {}, installed = 'file:///system/PDFDocumentPage.qml', preview = {source: 'file:///ram/preview.pdf'};
 const Component = {Ready: 1, Error: 2};
 const PageStackAction = {Immediate: 0};
 let embeddedDocument, embeddedDocumentReturnPage, available = true, loadable = true, destroyed;
+let nativeViewerLookups = 0;
 const Qt = {
     createComponent: url => ({status: loadable ? Component.Ready : Component.Error}),
     resolvedUrl: path => path
 };
 const liveAccount = {
-    sailfishDocumentViewer: () => available ? {page: installed, mimeType: 'application/vnd.oasis.opendocument.text'} : {},
+    sailfishPdfViewer: () => { ++nativeViewerLookups; return available ? installed : ''; },
     releasePreviewWhenDestroyed: (page, ticket) => { destroyed = [page, ticket] }
 };
 const pageStack = {
@@ -115,11 +116,21 @@ const pageStack = {
 };
 const app = {showNativePreview};
 ''' + methods + dispatch + r'''
-nativePreviewReady(preview.source, 'office', '<routes>.odt', 'copy', 'node', 19);
+for (const [extension, copy, ticket] of [['odt', '', 17], ['ods', 'copy', 18]]) {
+    nativePreviewReady('file:///ram/preview.' + extension, 'office', 'routes.' + extension, copy, 'node', ticket);
+    const [page, properties] = pageStack.pushed.at(-1);
+    assert.equal(page, 'pages/NativePreviewPage.qml');
+    assert.equal(properties.copyId, copy);
+    assert.equal(properties.previewTicket, ticket);
+}
+assert.equal(nativeViewerLookups, 0);
+pageStack.pop(home, PageStackAction.Immediate);
+nativePreviewReady(preview.source, 'pdf', '<routes>.pdf', 'copy', 'node', 19);
 assert.equal(embeddedDocument, preview);
 assert.equal(embeddedDocumentReturnPage, home);
 assert.deepEqual(destroyed, [preview, 19]);
-assert.equal(pageStack.pushed[0][1].title, '‹routes›.odt');
+assert.equal(pageStack.pushed.at(-1)[1].title, '‹routes›.pdf');
+assert.equal(pageStack.pushed.at(-1)[1].mimeType, 'application/pdf');
 pageStack.stack.push({});
 closeEmbeddedDocument();
 assert.equal(pageStack.currentPage, home);
@@ -127,13 +138,22 @@ assert.equal(preview.source, '');
 assert.equal(preview.visible, false);
 loadable = false;
 nativePreviewReady('file:///ram/preview.pdf', 'pdf', 'walk.pdf', '', 'pdf', 20);
-assert.equal(pageStack.pushed[1][0], 'pages/NativePreviewPage.qml');
-assert.equal(pageStack.pushed[1][1].previewTicket, 20);
+assert.equal(pageStack.pushed.at(-1)[0], 'pages/NativePreviewPage.qml');
+assert.equal(pageStack.pushed.at(-1)[1].previewTicket, 20);
 available = false;
 nativePreviewReady('file:///ram/preview.mp4', 'video', 'walk.mp4', '', 'video', 21);
-assert.equal(pageStack.pushed[2][0], 'pages/NativePreviewPage.qml');
+assert.equal(pageStack.pushed.at(-1)[0], 'pages/NativePreviewPage.qml');
 '''
         subprocess.run(['node', '-e', script], check=True, timeout=10)
+
+    def test_office_open_with_uses_the_currently_staged_original(self):
+        source = (ROOT / 'src/sharing.inc').read_text()
+        handoff = source.split('void LiveAccount::openStagedPreview', 1)[1].split('int LiveAccount::nextPreviewTicket', 1)[0]
+        self.assertIn('ticket != previewTicket_', handoff)
+        self.assertIn('!foreground() || screenOff_ || touchLocked_', handoff)
+        self.assertIn('openSystemPreview(source.filePath(), name, quint64(source.size()))', handoff)
+        page = (ROOT / 'qml/pages/NativePreviewPage.qml').read_text()
+        self.assertIn('if (kind === "office") liveAccount.openStagedPreview(previewTicket, fileName)', page)
 
     @unittest.skipUnless(shutil.which('node'), 'JavaScript runtime required')
     def test_spreadsheet_fallback_escapes_cells_and_separates_sheets(self):

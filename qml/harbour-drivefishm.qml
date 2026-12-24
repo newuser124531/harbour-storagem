@@ -20,15 +20,15 @@ ApplicationWindow {
     }
 
     function showNativePreview(source, kind, name, copyId, itemId, ticket) {
-        var viewer = liveAccount.sailfishDocumentViewer(source)
-        if (viewer.page) {
-            var component = Qt.createComponent(viewer.page)
+        var pdfPage = kind === "pdf" ? liveAccount.sailfishPdfViewer(source) : ""
+        if (pdfPage.toString() !== "") {
+            var component = Qt.createComponent(pdfPage)
             if (component.status === Component.Ready) {
                 pageStack.completeAnimation()
                 var returnPage = pageStack.currentPage
                 // Documents needs the real page status for its reader, gestures, and attached pages.
                 var document = pageStack.push(component, {
-                    source: source, title: name.replace(/</g, "‹").replace(/>/g, "›"), mimeType: viewer.mimeType
+                    source: source, title: name.replace(/</g, "‹").replace(/>/g, "›"), mimeType: "application/pdf"
                 })
                 if (document) {
                     embeddedDocumentReturnPage = returnPage

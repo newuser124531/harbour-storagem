@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.39.16
+
+- Keep Office previews inside DriveFish M with extracted document text and spreadsheet cells. **Open with…** in the preview hands the original to Sailfish for full layout.
+
 ## 0.39.15
 
 - Fix the preview signal for PDFs, Office files, audio, and video, so previews can open from Drive and Offline.

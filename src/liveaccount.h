@@ -415,8 +415,9 @@ public:
     Q_INVOKABLE void releasePreview(int ticket);
     Q_INVOKABLE void releasePreviewWhenDestroyed(QObject* viewer, int ticket);
     Q_INVOKABLE void previewNextPhoto(const QString& id, int ticket);
-    Q_INVOKABLE QVariantMap sailfishDocumentViewer(const QUrl& source) const;
+    Q_INVOKABLE QUrl sailfishPdfViewer(const QUrl& source) const;
     Q_INVOKABLE QVariantMap readOfficePreview(const QUrl& source) const;
+    Q_INVOKABLE void openStagedPreview(int ticket, const QString& name);
     Q_INVOKABLE void openTransfer(const QString& id);
     Q_INVOKABLE void revisitFolder(const QString& id);
     Q_INVOKABLE void pinOffline(const QString& id);

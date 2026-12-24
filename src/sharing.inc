@@ -608,22 +608,11 @@ bool previewText(const QString& suffix)
     return text.contains(suffix);
 }
 
-QString sailfishDocumentPage(const QString& suffix)
-{
-    static const QStringList word = {"doc","docx","odt","rtf"};
-    static const QStringList sheets = {"xls","xlsx","ods","csv"};
-    static const QStringList slides = {"ppt","pptx","odp"};
-    if (suffix == "pdf") return QStringLiteral("PDFDocumentPage.qml");
-    if (word.contains(suffix)) return QStringLiteral("TextDocumentPage.qml");
-    if (sheets.contains(suffix)) return QStringLiteral("SpreadsheetPage.qml");
-    if (slides.contains(suffix)) return QStringLiteral("PresentationPage.qml");
-    return {};
-}
-
 QString nativePreviewKind(const QString& suffix)
 {
     if (suffix=="pdf") return QStringLiteral("pdf");
-    if (!sailfishDocumentPage(suffix).isEmpty()) return QStringLiteral("office");
+    if (mf::supportsOfficePreview(suffix) || suffix=="csv" ||
+        suffix=="doc" || suffix=="rtf" || suffix=="xls" || suffix=="ppt") return QStringLiteral("office");
     if (suffix=="mp4" || suffix=="m4v" || suffix=="webm" || suffix=="mkv" || suffix=="mov" ||
         suffix=="hevc" || suffix=="h265")
         return QStringLiteral("video");
@@ -963,18 +952,24 @@ void LiveAccount::releasePreviewWhenDestroyed(QObject* viewer, int ticket)
         connect(viewer, &QObject::destroyed, this, [this, ticket] { releasePreview(ticket); });
 }
 
-QVariantMap LiveAccount::sailfishDocumentViewer(const QUrl& source) const
+QUrl LiveAccount::sailfishPdfViewer(const QUrl& source) const
 {
     if (!previewRam_ || !source.isLocalFile() || source != nativePreviewSource_ ||
-        screenOff_ || touchLocked_ || !foreground()) return {};
-    const QString file = source.toLocalFile();
-    const auto page = sailfishDocumentPage(QFileInfo(file).suffix().toLower());
-    if (page.isEmpty()) return {};
+        QFileInfo(source.toLocalFile()).suffix() != "pdf" || screenOff_ || touchLocked_ || !foreground()) return {};
     const QDir imports(QLibraryInfo::location(QLibraryInfo::Qml2ImportsPath));
-    const auto path = imports.filePath(QStringLiteral("Sailfish/Office/") + page);
-    if (!QFileInfo(path).isReadable()) return {};
-    return {{QStringLiteral("page"), QUrl::fromLocalFile(path)},
-        {QStringLiteral("mimeType"), QMimeDatabase().mimeTypeForFile(file, QMimeDatabase::MatchExtension).name()}};
+    const auto path = imports.filePath(QStringLiteral("Sailfish/Office/PDFDocumentPage.qml"));
+    return QFileInfo(path).isReadable() ? QUrl::fromLocalFile(path) : QUrl();
+}
+
+void LiveAccount::openStagedPreview(int ticket, const QString& name)
+{
+    if (!previewRam_ || !ticket || ticket != previewTicket_ || !nativePreviewSource_.isLocalFile() ||
+        !foreground() || screenOff_ || touchLocked_) return;
+    const QFileInfo source(nativePreviewSource_.toLocalFile());
+    if (!source.isFile() || source.suffix() != QFileInfo(name).suffix().toLower() ||
+        !openSystemPreview(source.filePath(), name, quint64(source.size()))) {
+        append(tr("Could not prepare a private preview."));
+    }
 }
 
 int LiveAccount::nextPreviewTicket()

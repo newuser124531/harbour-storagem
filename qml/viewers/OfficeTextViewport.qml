@@ -8,6 +8,7 @@ Item {
     property real zoom: 1
     readonly property string bodyText: preview.table ? cellsMarkup(preview.text || "") : preview.text || ""
     readonly property bool failed: !preview.text
+    signal openWithRequested()
 
     // The Office reader separates sheets with titles and cells with tabs.
     function cellsMarkup(text) {
@@ -73,6 +74,12 @@ Item {
             contentHeight: body.height + 2 * Theme.paddingMedium
             boundsBehavior: Flickable.StopAtBounds
             flickableDirection: surface.preview.table ? Flickable.HorizontalAndVerticalFlick : Flickable.VerticalFlick
+            PullDownMenu {
+                MenuItem {
+                    text: qsTranslate("NativePreviewPage", "Open with…")
+                    onClicked: surface.openWithRequested()
+                }
+            }
             Text {
                 id: body
                 x: Theme.horizontalPageMargin
