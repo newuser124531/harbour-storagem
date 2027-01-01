@@ -158,7 +158,10 @@ LiveAccount::LiveAccount(UiPreferences& prefs, Mode mode, QObject* parent)
     connect(&mediaTimer_,&QTimer::timeout,this,&LiveAccount::pumpMedia);
     progressTimer_.setInterval(400);
     connect(&progressTimer_, &QTimer::timeout, this, [this]{ pollProgress(); });
-    connect(&deadline_,&QTimer::timeout,this,[this]{stop(tr("Worker deadline exceeded."));});
+    connect(&deadline_, &QTimer::timeout, this, [this] {
+        if (savedTreeLoading_) stop(tr("Loading your MEGA file tree timed out. Try again."), false, true);
+        else stop(tr("Worker deadline exceeded."));
+    });
     connect(&remembered_,&RememberedSession::changed,this,&LiveAccount::changed);
     connect(&remembered_,&RememberedSession::diagnostic,this,&LiveAccount::storageDiagnostic);
     connect(&remembered_,&RememberedSession::restored,this,&LiveAccount::resumeRemembered,Qt::DirectConnection);
@@ -263,11 +266,14 @@ bool LiveAccount::prepareCache(){
     cache_=privateRamDirectory();
     QElapsedTimer timer;
     if (reconnectClock_.isValid()) timer.start();
+    const char* cacheReason = bypassNodeCache_ ? "BYPASSED" :
+        cache_ ? "CONTEXT_UNAVAILABLE" : "WORKER_RAM_UNAVAILABLE";
     if (cache_ && !bypassNodeCache_ && !nodeCacheContext_.isEmpty())
-        nodeCacheRestored_ = offline_.restoreNodeCache(cache_->path(), nodeCacheContext_);
+        nodeCacheRestored_ = offline_.restoreNodeCache(cache_->path(), nodeCacheContext_, &cacheReason);
     if (timer.isValid())
-        traceReconnect(QStringLiteral("DRIVEFISH_NODE_CACHE_RESTORE_MS %1 STAGED %2")
-            .arg(timer.elapsed()).arg(nodeCacheRestored_ ? 1 : 0));
+        traceReconnect(QStringLiteral("DRIVEFISH_NODE_CACHE_RESTORE_MS %1 STAGED %2 %3")
+            .arg(timer.elapsed()).arg(nodeCacheRestored_ ? 1 : 0)
+            .arg(QString::fromLatin1(nodeCacheRestored_ ? "RESTORED" : cacheReason)));
     if (reconnectClock_.isValid()) reconnectWorkerAt_ = reconnectClock_.elapsed();
     writeTransferLimits();
     return bool(cache_);
@@ -796,6 +802,7 @@ void LiveAccount::cancel()
 }
 void LiveAccount::stop(const QString& reason,bool revoked,bool retained){
     finishReconnect(false);
+    savedTreeLoading_ = false;
     const auto watched = reconnectWatcher_.directories();
     if (!watched.isEmpty()) reconnectWatcher_.removePaths(watched);
     reconnectRefreshPending_ = false;

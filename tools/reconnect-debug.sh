@@ -32,7 +32,7 @@ mv "$trace/request.tmp" "$trace/request"
 printf 'Ready for a %s run. Fully close and reopen Storage M now.\n' "$1"
 printf '%s\n' 'Keep the app open and the phone unlocked. If needed, tap Retry saved sign-in.'
 
-remaining=150
+remaining=230
 while ! grep -qx 'DRIVEFISH_RECONNECT_TRACE_DONE' "$trace/report"; do
     [ "$remaining" -gt 0 ] || break
     sleep 1

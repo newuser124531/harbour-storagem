@@ -357,7 +357,8 @@ void LiveAccount::resumeRemembered(const QByteArray& token)
         nodeCacheContext_ = context.result();
     }
     QByteArray hex=token.toHex();
-    pendingLogin_=reconnectClock_.isValid() ? "RESUME-TIMED " : "RESUME ";
+    pendingLogin_ = backgroundSyncMode() ? "RESUME " :
+        reconnectClock_.isValid() ? mf::account::timedResumeCommand : mf::account::foregroundResume;
     pendingLogin_.append(hex).append('\n');
     wipe(hex);
     emit clearInput();

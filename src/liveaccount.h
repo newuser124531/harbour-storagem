@@ -580,6 +580,7 @@ private:
     void startReconnectTrace();
     void traceReconnect(const QString& marker);
     void finishReconnectTrace();
+    bool readReconnectProgress();
     bool readReconnectTiming();
     void finishReconnect(bool ready);
     void watchReconnectCatchUp();
@@ -592,6 +593,7 @@ private:
     qint64 reconnectAccountAt_ = -1;
     qint64 reconnectFolderAt_ = -1;
     bool reconnectTimingReceived_ = false;
+    bool savedTreeLoading_ = false;
     bool reconnectRootPending_ = false;
     bool reconnectRefreshPending_ = false;
     bool bypassNodeCache_ = false;

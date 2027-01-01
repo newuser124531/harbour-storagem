@@ -1,11 +1,12 @@
     const std::string resume="RESUME "+mf::drive::hex("synthetic_123");
     const std::string timedResume="RESUME-TIMED "+mf::drive::hex("synthetic_123");
+    const std::string foregroundResume=std::string(mf::account::foregroundResume)+mf::drive::hex("synthetic_123");
     {
         Mock b;
         IO io{{timedResume,"REVOKE"},{},0};
         assert(mf::live::serve(b,io)==0);
-        assert(b.fetchedForResume);
-        assert(io.output.find("READY\nRESUME-TIMING ")==0);
+        assert(b.treeTimeoutSeconds==mf::account::foregroundTreeTimeoutSeconds);
+        assert(io.output.find("READY\nRESUME-AUTHENTICATED\nRESUME-TIMING ")==0);
         assert(io.output.find("\nACTIVE\nREVOKED\n")!=std::string::npos);
         assert(io.output.find("synthetic")==std::string::npos);
     }
@@ -13,9 +14,16 @@
         Mock b;b.fetchOk=false;
         IO io{{timedResume},{},0};
         assert(mf::live::serve(b,io)==5 && !b.logged && b.revokeCalls==0);
-        assert(b.fetchedForResume);
-        assert(io.output.find("READY\nRESUME-TIMING ")==0);
-        assert(io.output.find("\nRESUME-UNAVAILABLE\n")!=std::string::npos);
+        assert(b.treeTimeoutSeconds==mf::account::foregroundTreeTimeoutSeconds);
+        assert(io.output.find("READY\nRESUME-AUTHENTICATED\nRESUME-TIMING ")==0);
+        assert(io.output.find("\nRESUME-TREE-UNAVAILABLE\n")!=std::string::npos);
+    }
+    {
+        Mock b;
+        IO io{{foregroundResume,"REVOKE"},{},0};
+        assert(mf::live::serve(b,io)==0);
+        assert(b.treeTimeoutSeconds==mf::account::foregroundTreeTimeoutSeconds);
+        assert(io.output=="READY\nRESUME-AUTHENTICATED\nACTIVE\nREVOKED\n");
     }
     {
         Mock b;b.resumeOk=false;
@@ -35,6 +43,7 @@
         b.fetchOk=false;
         IO io{{resume},{},0};
         assert(mf::live::serve(b,io)==5&&!b.logged&&b.revokeCalls==0);
+        assert(b.treeTimeoutSeconds==60);
         assert(io.output=="READY\nRESUME-UNAVAILABLE\n");
     }
     {

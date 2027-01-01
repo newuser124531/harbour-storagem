@@ -7,7 +7,7 @@ void LiveAccount::receive(QProcess* p,bool exited){
     if(!foreground()&&!backgroundCommand(expected_)&&!(syncing()&&canRunBackgroundSync())&&
        !(exited&&(expected_==LogoutReply||expected_==SessionReply||expected_==SwitchReply)))return;
     output_.append(p->readAllStandardOutput());
-    if (readReconnectTiming()) return;
+    if (readReconnectProgress() || readReconnectTiming()) return;
     if(handleUploadAdmission(exited)||handleAccountAccessReply(exited)||handleAccountReply(exited)||handleSharingReply(exited)||handleSyncReply(exited)||
        handleFileRequestReply(exited)||handleFileRequestCatalogReply(exited)||handleMediaReply(exited)||
        handleVaultReply(exited)||handleCloudReply(exited)||handleQueuedUploadReply(exited)||
@@ -87,10 +87,17 @@ void LiveAccount::receive(QProcess* p,bool exited){
     else if(expected_==LoginReply){
         const QByteArray active("ACTIVE\n"),mfa("MFA\n"),failed("LOGIN-FAILED\n");
         const QByteArray expired("RESUME-EXPIRED\n"),unavailable("RESUME-UNAVAILABLE\n");
+        const QByteArray treeUnavailable("RESUME-TREE-UNAVAILABLE\n");
         if (active.startsWith(output_)) expect=active.toStdString();
         else if (!restoringSaved_ && mfa.startsWith(output_)) expect=mfa.toStdString();
         else if (!restoringSaved_ && failed.startsWith(output_)) {
             if (output_==failed) stop(tr("Login or node fetch not confirmed."));
+            return;
+        } else if (savedTreeLoading_ && treeUnavailable.startsWith(output_)) {
+            if (output_ == treeUnavailable) {
+                traceReconnect(QStringLiteral("DRIVEFISH_RECONNECT_TREE_UNAVAILABLE"));
+                stop(tr("Signed in to MEGA, but the file tree could not be loaded. Try again."), false, true);
+            }
             return;
         } else if (restoringSaved_ && (expired.startsWith(output_) || unavailable.startsWith(output_))) {
             if (output_==expired) {
@@ -119,6 +126,7 @@ void LiveAccount::receive(QProcess* p,bool exited){
         }else{
             const bool restored = restoringSaved_;
             restoringSaved_ = false;
+            savedTreeLoading_ = false;
             usingSavedSession_ = restored;
             phase_=Active;
             wipe(output_);

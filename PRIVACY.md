@@ -6,7 +6,7 @@ Passwords and two-factor codes pass through memory during sign-in. If you choose
 
 Exports and local mirrors are ordinary files governed by Sailfish permissions. A public link can grant access to the recipient. The app uses the selected settings when transfers, backups, or unattended sync are enabled.
 
-After a successful saved reconnect, the app can retain an authenticated, encrypted copy of the MEGA SDK file-tree database in its private data directory. The cache is limited to 16 MiB of database data per saved profile, and is tied to that saved session. Snapshots older than seven days are discarded on the next read. The app opens the decrypted database only in private RAM, with the vault key obtained through Sailfish Secrets. It still verifies the session with MEGA before opening the drive.
+After a successful saved reconnect, the app can retain an authenticated, encrypted copy of the MEGA SDK file-tree database in its private data directory. The cache is limited to 64 MiB of database data per saved profile, and is tied to that saved session. Snapshots older than seven days are discarded on the next read. The app opens the decrypted database only in private RAM, with the vault key obtained through Sailfish Secrets. It still verifies the session with MEGA before opening the drive.
 
 In-app previews and native edits use private RAM copies. Newuser Storage M sends an edited file to MEGA only after you choose **Upload version** or **Save a copy**. Leaving the edit workflow or locking the phone releases its temporary files.
 

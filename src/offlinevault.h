@@ -11,6 +11,12 @@
 
 class OfflineVault {
 public:
+    struct NodeCacheReport {
+        const char* reason = nullptr;
+        qint64 bytes = 0;
+        int sqliteCode = 0;
+    };
+
     struct File {
         QString id;
         QStringList path;
@@ -61,8 +67,8 @@ public:
     bool commit(const QString& account, const Copy& copy);
     bool remove(const QString& id);
     static bool purgeProfileCopies(const QString& slot, bool checkOnly=false);
-    bool restoreNodeCache(const QString& ram, const QByteArray& context) const;
-    bool saveNodeCache(const QString& ram, const QByteArray& context) const;
+    bool restoreNodeCache(const QString& ram, const QByteArray& context, const char** reason = nullptr) const;
+    bool saveNodeCache(const QString& ram, const QByteArray& context, NodeCacheReport& report) const;
     static void discardNodeCache(const QString& slot);
     bool decrypt(const QString& copyId, const QString& objectId, const QString& destination,
                  QString& name, quint64& bytes) const;

@@ -81,6 +81,24 @@ void LiveAccount::finishReconnectTrace()
     reconnectTrace_.close();
 }
 
+bool LiveAccount::readReconnectProgress()
+{
+    if (backgroundSyncMode() || !restoringSaved_ || savedTreeLoading_ || expected_ != LoginReply)
+        return false;
+    const QByteArray frame(mf::account::resumeAuthenticated);
+    if (output_.size() < frame.size()) return frame.startsWith(output_);
+    if (!output_.startsWith(frame)) return false;
+    output_.remove(0, frame.size());
+    savedTreeLoading_ = true;
+    deadline_.start(mf::account::foregroundTreeDeadlineMs);
+    status_.clear();
+    storageStatus_ = tr("Signed in to MEGA. Loading your file tree…");
+    if (reconnectClock_.isValid())
+        traceReconnect(QStringLiteral("DRIVEFISH_RECONNECT_AUTHENTICATED_MS %1").arg(reconnectClock_.elapsed()));
+    else emit changed();
+    return output_.isEmpty();
+}
+
 // The worker emits this frame only on a traced reconnect. It contains elapsed
 // milliseconds and is parsed separately from the authentication result.
 bool LiveAccount::readReconnectTiming()
@@ -104,7 +122,8 @@ bool LiveAccount::readReconnectTiming()
     bool loginOk = false, treeOk = false;
     const auto loginMs = fields.at(0).toInt(&loginOk);
     const auto treeMs = fields.at(1).toInt(&treeOk);
-    if (!loginOk || !treeOk || loginMs < 0 || treeMs < 0 || loginMs > 85000 || treeMs > 85000 ||
+    if (!loginOk || !treeOk || loginMs < 0 || treeMs < 0 || loginMs > 35000 ||
+        treeMs > mf::account::foregroundTreeDeadlineMs ||
         fields.at(0) != QByteArray::number(loginMs) || fields.at(1) != QByteArray::number(treeMs)) {
         stop(tr("Unexpected login reply."));
         return true;
@@ -127,7 +146,7 @@ void LiveAccount::finishReconnect(bool ready)
             : QStringLiteral("DRIVEFISH_RECONNECT_STOPPED_MS %1").arg(total));
     }
     if (!ready || nodeCacheContext_.isEmpty() || !cache_) {
-        if (ready) traceReconnect(QStringLiteral("DRIVEFISH_NODE_CACHE_SAVE_SKIPPED"));
+        if (ready) traceReconnect(QStringLiteral("DRIVEFISH_NODE_CACHE_SAVE_SKIPPED CONTEXT_UNAVAILABLE"));
         finishReconnectTrace();
         return;
     }
@@ -136,19 +155,26 @@ void LiveAccount::finishReconnect(bool ready)
     const auto ram = cache_->path();
     QTimer::singleShot(1000, this, [this, ram] {
         if (!cache_ || cache_->path() != ram) return;
-        if (!foreground() || screenOff_ || touchLocked_ || !active() || nodeCacheContext_.isEmpty() ||
-            !offline_.ready() || offline_.slot_ != remembered_.profile() ||
+        if (!active() || screenOff_ || touchLocked_) {
+            traceReconnect(QStringLiteral("DRIVEFISH_NODE_CACHE_SAVE_SKIPPED NOT_FOREGROUND"));
+            finishReconnectTrace();
+            return;
+        }
+        if (nodeCacheContext_.isEmpty() || !offline_.ready() || offline_.slot_ != remembered_.profile() ||
             accountIdentity_.isEmpty() || offline_.account() != accountIdentity_) {
-            traceReconnect(QStringLiteral("DRIVEFISH_NODE_CACHE_SAVE_SKIPPED"));
+            traceReconnect(QStringLiteral("DRIVEFISH_NODE_CACHE_SAVE_SKIPPED VAULT_OR_ACCOUNT_UNAVAILABLE"));
             finishReconnectTrace();
             return;
         }
         QElapsedTimer timer;
         if (reconnectTrace_.isOpen()) timer.start();
-        const bool saved = offline_.saveNodeCache(ram, nodeCacheContext_);
+        OfflineVault::NodeCacheReport report;
+        const bool saved = offline_.saveNodeCache(ram, nodeCacheContext_, report);
         if (timer.isValid())
-            traceReconnect(saved ? QStringLiteral("DRIVEFISH_NODE_CACHE_SAVED_MS %1").arg(timer.elapsed())
-                                 : QStringLiteral("DRIVEFISH_NODE_CACHE_SAVE_SKIPPED"));
+            traceReconnect(saved ? QStringLiteral("DRIVEFISH_NODE_CACHE_SAVED_MS %1 BYTES %2")
+                                     .arg(timer.elapsed()).arg(report.bytes)
+                                 : QStringLiteral("DRIVEFISH_NODE_CACHE_SAVE_SKIPPED %1 BYTES %2 SQLITE_CODE %3")
+                                     .arg(QString::fromLatin1(report.reason)).arg(report.bytes).arg(report.sqliteCode));
         finishReconnectTrace();
     });
 }

@@ -344,11 +344,9 @@ public:
             }
         });
     }
-    bool fetch(bool resuming){
+    bool fetch(std::chrono::seconds timeout){
         if(!loggedIn())return false;
         mf::drive::MegaDrive drive(*api_);
-        // A saved session without a usable snapshot may have to fetch the whole tree.
-        const auto timeout = std::chrono::seconds(resuming ? 60 : 25);
         return mf::session::success(call([&](mf::Request* listener){
             if(!drive.requestFetch(*listener))throw std::runtime_error("fetch");
         }, timeout));

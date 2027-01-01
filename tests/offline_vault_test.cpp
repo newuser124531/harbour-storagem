@@ -129,12 +129,16 @@ int main(int argc,char** argv){
     assert(sqlite3_exec(statusDatabase,"CREATE TABLE statecache(id INTEGER PRIMARY KEY, content BLOB);",
                         nullptr,nullptr,nullptr)==SQLITE_OK);
     assert(sqlite3_close(statusDatabase)==SQLITE_OK);
+    OfflineVault::NodeCacheReport nodeReport;
+    assert(!vault.saveNodeCache(nodeRam.path(),nodeContext,nodeReport));
+    assert(nodeReport.reason && QByteArray(nodeReport.reason)=="TREE_DATABASE_MISSING");
     sqlite3* liveDatabase=nullptr;
     assert(sqlite3_open(QFile::encodeName(QDir(sdk).filePath(nodeFile)).constData(),&liveDatabase)==SQLITE_OK);
     assert(sqlite3_exec(liveDatabase,"PRAGMA journal_mode=WAL; PRAGMA wal_autocheckpoint=0;"
                       "CREATE TABLE nodes(name TEXT); INSERT INTO nodes VALUES('private-node-fixture');",
                       nullptr,nullptr,nullptr)==SQLITE_OK);
-    assert(vault.saveNodeCache(nodeRam.path(),nodeContext));
+    assert(vault.saveNodeCache(nodeRam.path(),nodeContext,nodeReport));
+    assert(!nodeReport.reason && nodeReport.bytes > 0 && nodeReport.sqliteCode == SQLITE_OK);
     assert(sqlite3_close(liveDatabase)==SQLITE_OK);
     const auto nodePath=QDir(QStandardPaths::writableLocation(QStandardPaths::AppDataLocation))
         .filePath(QStringLiteral("node-cache-v1/")+slot+QStringLiteral(".mfv"));

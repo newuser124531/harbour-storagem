@@ -122,6 +122,7 @@ template<class B,class IO> int serve(B& sdk,IO& io,session::SettleTime settle=st
         const char* cmd=line.get();
         bool resuming = false;
         bool timedResume = false;
+        bool foregroundResume = false;
         using Clock = std::chrono::steady_clock;
         const auto milliseconds = [](Clock::time_point since) {
             return std::chrono::duration_cast<std::chrono::milliseconds>(Clock::now()-since).count();
@@ -145,9 +146,14 @@ template<class B,class IO> int serve(B& sdk,IO& io,session::SettleTime settle=st
             if(r.completed&&r.code==mfaRequired&&!sdk.loggedIn()){state=Mfa;if(!io.reply("MFA\n"))return 3;continue;}
             email.clear();password.clear();
             if(!session::success(r)||!session::awaitState(sdk,true,settle)){io.reply("LOGIN-FAILED\n");return 5;}
-        }else if(state==New&&(!std::strncmp(cmd,"RESUME ",7)||!std::strncmp(cmd,"RESUME-TIMED ",13))){
-            timedResume = !std::strncmp(cmd,"RESUME-TIMED ",13);
-            const auto* payload = cmd + (timedResume ? 13 : 7);
+        }else if(state==New&&(!std::strncmp(cmd,"RESUME ",7) ||
+                  !std::strncmp(cmd,account::foregroundResume,sizeof(account::foregroundResume)-1) ||
+                  !std::strncmp(cmd,account::timedResumeCommand,sizeof(account::timedResumeCommand)-1))){
+            timedResume = !std::strncmp(cmd,account::timedResumeCommand,sizeof(account::timedResumeCommand)-1);
+            foregroundResume = timedResume ||
+                !std::strncmp(cmd,account::foregroundResume,sizeof(account::foregroundResume)-1);
+            const auto* payload = cmd + (timedResume ? sizeof(account::timedResumeCommand)-1 :
+                                         foregroundResume ? sizeof(account::foregroundResume)-1 : 7);
             session::Input<account::maxToken> token;
             if(!credential(payload,std::strlen(payload),token.data(),token.capacity())||!account::token(token.get(),std::strlen(token.get())))return 4;
             const auto started = timedResume ? Clock::now() : Clock::time_point{};
@@ -160,6 +166,7 @@ template<class B,class IO> int serve(B& sdk,IO& io,session::SettleTime settle=st
                 return 5;
             }
             resuming = true;
+            if (foregroundResume && !io.reply(account::resumeAuthenticated)) return 3;
         }else if(state==Mfa&&!std::strncmp(cmd,"MFA ",4)){
             if(!credential(cmd+4,std::strlen(cmd+4),code.data(),code.capacity()))return 4;
             line.clear();auto r=sdk.perform(Operation::Mfa,email.get(),password.get(),code.get());email.clear();password.clear();code.clear();
@@ -1052,14 +1059,17 @@ template<class B,class IO> int serve(B& sdk,IO& io,session::SettleTime settle=st
             else {current=drive::Page{};if(!io.reply("DRIVE-ERROR\n"))return 3;}
             continue;
         }else return 4;
-        // Only confirm sign-in after an authenticated node fetch. On failure
-        // attempt remote revocation before returning the generic failure.
+        // A verified saved session can report progress before its tree is ready.
+        // Cloud commands are only accepted after a successful fetch.
         const auto fetchStarted = timedResume ? Clock::now() : Clock::time_point{};
-        const bool fetched = sdk.fetch(resuming);
+        const auto treeTimeout = std::chrono::seconds(
+            foregroundResume ? account::foregroundTreeTimeoutSeconds : resuming ? 60 : 25);
+        const bool fetched = sdk.fetch(treeTimeout);
         if (timedResume && !reportResume(milliseconds(fetchStarted))) return 3;
         if(!fetched){
             if(sdk.loggedIn())sdk.perform(resuming ? Operation::Suspend : Operation::Revoke);
-            io.reply(resuming ? "RESUME-UNAVAILABLE\n" : "LOGIN-FAILED\n");
+            io.reply(foregroundResume ? "RESUME-TREE-UNAVAILABLE\n" :
+                     resuming ? "RESUME-UNAVAILABLE\n" : "LOGIN-FAILED\n");
             return 5;
         }
         state=Active;if(!io.reply("ACTIVE\n"))return 3;

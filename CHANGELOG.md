@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.39.27
+
+- On a saved sign-in, report when MEGA verifies the session and allow the foreground file tree up to two minutes to load.
+- Support encrypted file-tree snapshots up to 64 MiB and report save failure reasons in opt-in reconnect traces.
+
 ## 0.39.26
 
 - Identify the MEGA file-tree database by its schema so separate SDK status data no longer prevents caching.
