@@ -8,7 +8,8 @@ contains(CONFIG, storagem_store) {
     !exists($$PDF_READER/libmupdf.a): error("Missing verified PDF reader build inputs")
     INCLUDEPATH += $$PDF_READER/include
     LIBS += $$PDF_READER/libmupdf.a $$PDF_READER/libmupdf-third.a -lm -pthread
-    QMAKE_LFLAGS += -Wl,--gc-sections
+    # Qt must resolve its image and font symbols from the Sailfish libraries.
+    QMAKE_LFLAGS += -Wl,--gc-sections -Wl,--exclude-libs,libmupdf.a:libmupdf-third.a
     SOURCES += src/pdfpreview.cpp
     HEADERS += src/pdfpreview.h
     QMAKE_LFLAGS += -Wl,--disable-new-dtags -Wl,--export-dynamic-symbol=main

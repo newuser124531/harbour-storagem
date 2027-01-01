@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2
+
+- Keep the bundled PDF libraries private so Qt uses the Sailfish font and image libraries. Check JPEG decoding before and after PDF rendering in the ARM64 build.
+
 ## 1.0.1
 
 - Open PDFs directly in the Harbour build with a PDF-only renderer, page navigation, pinch zoom, and password entry.

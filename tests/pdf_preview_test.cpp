@@ -1,14 +1,34 @@
 #include "../src/pdfpreview.h"
+#include <QCoreApplication>
 #include <QDir>
 #include <QFile>
+#include <QImageReader>
 #include <QTemporaryDir>
 #include <cassert>
 
-int main()
+static void checkJpegPreview(const QDir& fixtures)
 {
+    const auto path = fixtures.filePath(QStringLiteral("photo.jpg"));
+    QImage original(64, 32, QImage::Format_RGB32);
+    original.fill(qRgb(32, 96, 192));
+    assert(original.save(path, "JPEG"));
+    QImageReader reader(path);
+    reader.setDecideFormatFromContent(true);
+    assert(reader.format() == "jpeg" && reader.size() == original.size());
+    reader.setAutoTransform(true);
+    reader.setScaledSize(QSize(32, 16));
+    const auto preview = reader.read();
+    assert(preview.size() == QSize(32, 16));
+    assert(preview.save(fixtures.filePath(QStringLiteral("preview.png")), "PNG"));
+}
+
+int main(int argc, char** argv)
+{
+    QCoreApplication app(argc, argv);
     QTemporaryDir directory;
     assert(directory.isValid());
     const QDir fixtures(directory.path());
+    checkJpegPreview(fixtures);
     QFile pdf(fixtures.filePath(QStringLiteral("page.pdf")));
     assert(pdf.open(QIODevice::WriteOnly));
     QByteArray contents("%PDF-1.4\n");
@@ -37,4 +57,5 @@ int main()
     assert(qRed(first.image.pixel(first.image.width() / 3, first.image.height() * 5 / 6)) == 0);
     assert(mf::renderPdfPage(pdf.fileName(), 2, {}).image.isNull());
     assert(mf::renderPdfPage(fixtures.filePath(QStringLiteral("missing.pdf")), 0, {}).image.isNull());
+    checkJpegPreview(fixtures);
 }

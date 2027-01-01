@@ -7,7 +7,7 @@ Name: harbour-storagem
 %global __provides_exclude_from ^/usr/share/harbour-storagem/lib/.*$
 # LibRaw ships beside the preview executable.
 %global __requires_exclude ^libraw_r[.]so[.][0-9]+([(]|$)
-Version: 1.0.1
+Version: 1.0.2
 Release: 1%{?store_suffix}
 Summary: An unofficial Sailfish OS client for MEGA cloud storage
 Group: Qt/Qt
@@ -22,6 +22,8 @@ Requires: sailfishsilica-qt5
 Requires: sailfishsecretsdaemon-secretsplugins-default
 %if 0%{?storagem_store}
 Requires: qt5-qtdeclarative-import-multimedia
+Requires: qt5-plugin-imageformat-jpeg
+BuildRequires: qt5-plugin-imageformat-jpeg
 %else
 Requires: declarative-transferengine-qt5
 Requires: qt5-qtmultimedia-plugin-mediaservice-gstmediaplayer
@@ -100,11 +102,18 @@ c++ -std=c++11 -fPIC -O2 -Wall -Wextra -Werror $qt_cflags \
     tests/office_reader_test.cpp src/officereader.cpp $(pkg-config --libs Qt5Core zlib) -o drivefish-office-test
 ./drivefish-office-test
 %if 0%{?storagem_store}
+# Reject collisions with Qt codec and font plugins in the installed executable.
+symbols="$(nm -D --defined-only --format=just-symbols %{buildroot}%{_bindir}/%{name})"
+if printf '%s\n' "$symbols" | grep -Eq '^(fz_|pdf_|jpeg_|jinit_|jsimd_|FT_|hb_|cms[A-Z]|opj_|jbig2_|inflate|deflate|crc32|adler32|zlibVersion)'; then
+    echo 'The application exports private PDF, image or font symbols.' >&2
+    exit 1
+fi
 "$qt_host_bins/moc" src/pdfpreview.h -o moc_pdfpreview_test.cpp
 c++ -std=c++11 -fPIC -O2 -Isdk-artifacts/pdf-reader/include \
     $(pkg-config --cflags Qt5Quick Qt5Concurrent) \
     tests/pdf_preview_test.cpp src/pdfpreview.cpp moc_pdfpreview_test.cpp \
     sdk-artifacts/pdf-reader/libmupdf.a sdk-artifacts/pdf-reader/libmupdf-third.a \
+    -Wl,--gc-sections -Wl,--exclude-libs,libmupdf.a:libmupdf-third.a \
     $(pkg-config --libs Qt5Quick Qt5Concurrent) -lm -pthread -o drivefish-pdf-test
 ./drivefish-pdf-test
 rm -f drivefish-pdf-test moc_pdfpreview_test.cpp
@@ -169,6 +178,9 @@ install -m 0644 LICENSE %{buildroot}%{_datadir}/%{app_identity}/LICENSE
 %{_datadir}/icons/hicolor/*/apps/%{name}.png
 
 %changelog
+* Fri Jan 01 2027 Newuser Storage M maintainers - 1.0.2-1
+- Isolate the PDF renderer from Qt image and font libraries and check JPEG decoding.
+
 * Fri Jan 01 2027 Newuser Storage M maintainers - 1.0.1-1
 - Add in-app PDF rendering for Harbour, formatted Office previews, and a media seek bar.
 
