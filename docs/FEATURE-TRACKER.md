@@ -1,8 +1,8 @@
 # Newuser Storage M feature tracker
 
-Release version `1.0.2`
+Release version `1.0.3`
 
-Reviewed on **1 January 2027** against the **Newuser Storage M 1.0.2** candidate. Feature numbers follow the original 0.13.0 list. Streaming (#40) is optional. Chat and calls (#89) remain excluded. [Changelog](../CHANGELOG.md) · [Jolla release checks](RELEASE-CHECKLIST.md)
+Reviewed on **1 January 2027** against the **Newuser Storage M 1.0.3** candidate. Feature numbers follow the original 0.13.0 list. Streaming (#40) is optional. Chat and calls (#89) remain excluded. [Changelog](../CHANGELOG.md) · [Jolla release checks](RELEASE-CHECKLIST.md)
 
 Newuser Storage M’s platform integration covers native Sailfish link handling and sharing. Confirm both paths with the app closed and running on the Jolla before the public release.
 
@@ -13,7 +13,7 @@ Newuser Storage M’s platform integration covers native Sailfish link handling 
 
 **Implemented** means this version contains a user-facing workflow. **Partial** means a substantive part of the target remains open. **Missing** means the requested workflow is absent. Excluded #89 and release gate #90 are outside the totals.
 
-**Verification.** Earlier versions passed two-way sync on the Jolla and host checks for isolated MP4 decoding, native share payloads, and 20-item upload batches. The 0.39.4 ARM64 RPM and release checks passed on the Mac. For 0.39.5, the patched LibRaw built on the host, reproduced the existing DNG preview, and extracted a preview from a Fujifilm X-T20 RAF. Host checks cover folder commands, selection after navigation, cancellation, partial completion across pages, and public link metadata. Encrypted cache save and reuse passed on the Jolla with 0.39.28. The 1.0.2 candidate requires ARM64 and Jolla qualification. Before release, verify that Drive and Offline can open the same JPEG with the PDF renderer loaded. Users upgrading from Storage M 1.0.0 keep the same profile. The launcher, Sailjail, Secrets, offline vault, and sync identities are distinct from the DriveFish-era prereleases. [Release checklist](RELEASE-CHECKLIST.md)
+**Verification.** Earlier versions passed two-way sync on the Jolla and host checks for isolated MP4 decoding, native share payloads, and 20-item upload batches. The 0.39.4 ARM64 RPM and release checks passed on the Mac. For 0.39.5, the patched LibRaw built on the host, reproduced the existing DNG preview, and extracted a preview from a Fujifilm X-T20 RAF. Host checks cover folder commands, selection after navigation, cancellation, partial completion across pages, and public link metadata. Encrypted cache save and reuse passed on the Jolla with 0.39.28. The 1.0.3 candidate requires ARM64 and Jolla qualification. Before release, verify that Drive and Offline can open the same JPEG with the PDF renderer loaded. Users upgrading from Storage M 1.0.0 keep the same profile. The launcher, Sailjail, Secrets, offline vault, and sync identities are distinct from the DriveFish-era prereleases. [Release checklist](RELEASE-CHECKLIST.md)
 
 The table describes the full Harpoon build. The Harbour candidate retains the core Drive, transfer, sharing, and offline workflows, and uses Qt Multimedia and a portable photo editor. The candidate opens PDFs with a privately bundled PDF-only renderer, uses an existing Storage M passcode for verified cleanup, and omits the packaged sync timer and optional FUSE mount. The Store-specific restrictions and validation are tracked in [Build and release](CI-RELEASES.md#jolla-store).
 
@@ -141,7 +141,7 @@ Source evidence [Link handling](../src/linkactivation.h) · [Cloud and share act
 | 85 | Set a separate Newuser Storage M app passcode | Implemented | Settings offers an optional 8–32 digit local app lock. The foreground session and previews close when it locks. |
 | 86 | View and revoke other MEGA sessions | Implemented | Lists active sessions and allows individual sign-out. New sessions use the Newuser Storage M client name. On a normal close the app attempts to end its idle, unsaved password session. Verify on the Jolla. Older sessions may require individual sign-out. |
 | 87 | Manage plans, subscriptions, and billing | Implemented | Shows SDK prices, the current plan and expiry, and reported subscription status, billing cycle, renewal date, and provider. Purchases and subscription changes open through MEGA, Google Play, or Apple. |
-| 88 | Use a translated interface | Implemented | Includes all 47 DeejayFish language choices. Each catalogue covers 1,507 Qt messages. Use Preferences in the Settings pulley to select a language or follow Sailfish. Native-speaker review and device checks remain. |
+| 88 | Use a translated interface | Implemented | Includes all 47 DeejayFish language choices. Each catalogue covers 1,507 Qt messages. Use **Settings → Preferences → Language** to select a language or follow Sailfish. Native-speaker review and device checks remain. |
 
 Source evidence [Saved accounts](../qml/pages/SavedAccountsPage.qml) · [Registration and recovery entry points](../qml/pages/LiveAccountPage.qml) · [Account security](../qml/pages/AccountSecurityPage.qml) · [Local passcode](../src/apppasscode.inc) · [Cloud account](../qml/pages/CloudAccountPage.qml) · [Plans and billing](../qml/pages/PlansPage.qml) · [Language settings](../qml/pages/LanguagePage.qml)
 

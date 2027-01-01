@@ -7,7 +7,7 @@ Name: harbour-storagem
 %global __provides_exclude_from ^/usr/share/harbour-storagem/lib/.*$
 # LibRaw ships beside the preview executable.
 %global __requires_exclude ^libraw_r[.]so[.][0-9]+([(]|$)
-Version: 1.0.2
+Version: 1.0.3
 Release: 1%{?store_suffix}
 Summary: An unofficial Sailfish OS client for MEGA cloud storage
 Group: Qt/Qt
@@ -178,6 +178,9 @@ install -m 0644 LICENSE %{buildroot}%{_datadir}/%{app_identity}/LICENSE
 %{_datadir}/icons/hicolor/*/apps/%{name}.png
 
 %changelog
+* Fri Jan 01 2027 Newuser Storage M maintainers - 1.0.3-1
+- Put Preferences in Settings and leave the diagnostic action in its pulley menu.
+
 * Fri Jan 01 2027 Newuser Storage M maintainers - 1.0.2-1
 - Isolate the PDF renderer from Qt image and font libraries and check JPEG decoding.
 

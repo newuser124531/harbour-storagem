@@ -18,10 +18,6 @@ Page {
             backgroundColor: app.dockColor
             visible: !page.preferences
             MenuItem {
-                text: qsTr("Preferences")
-                onClicked: pageStack.push(Qt.resolvedUrl("SettingsPage.qml"), {preferences: true})
-            }
-            MenuItem {
                 text: qsTr("Copy diagnostic report")
                 onClicked: liveAccount.copySupportReport()
             }
@@ -41,6 +37,11 @@ Page {
                 width: parent.width
                 visible: !page.preferences
 
+                HubRow {
+                    kind: "settings"
+                    title: qsTr("Preferences")
+                    onClicked: pageStack.push(Qt.resolvedUrl("SettingsPage.qml"), {preferences: true})
+                }
                 WorkspaceSection { text: qsTr("Appearance") }
                 HubRow {
                     kind: "appearance"

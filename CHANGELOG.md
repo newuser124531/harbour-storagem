@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.3
+
+- Put Preferences directly in Settings. The Settings pulley now offers **Copy diagnostic report**.
+
 ## 1.0.2
 
 - Keep the bundled PDF libraries private so Qt uses the Sailfish font and image libraries. Check JPEG decoding before and after PDF rendering in the ARM64 build.
