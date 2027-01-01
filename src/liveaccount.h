@@ -586,8 +586,10 @@ private:
     void watchReconnectCatchUp();
     void reconnectTreeCurrent(const QString& path);
     QFile reconnectTrace_;
+    QTimer nodeCacheTimer_;
     QFileSystemWatcher reconnectWatcher_;
     QElapsedTimer reconnectClock_;
+    QElapsedTimer nodeCacheClock_;
     qint64 reconnectSecretsMs_ = 0;
     qint64 reconnectWorkerAt_ = 0;
     qint64 reconnectAccountAt_ = -1;
@@ -597,6 +599,7 @@ private:
     bool reconnectRootPending_ = false;
     bool reconnectRefreshPending_ = false;
     bool bypassNodeCache_ = false;
+    bool nodeCacheRestoring_ = false;
     QByteArray nodeCacheContext_;
     bool nodeCacheRestored_ = false;
     bool protectSavedMemory();
@@ -604,6 +607,8 @@ private:
     bool openDownload(const QString& name);
     void restoreSaved(bool interactive);
     bool prepareCache();
+    void launchWorker();
+    void pollNodeCache();
     void writeTransferLimits();
     void setupLifecycle();
     void expireBackground(const QString& reason);
@@ -674,7 +679,7 @@ private:
     int nextPreviewTicket();
     bool downloadItem(const QVariantMap& item,bool openAfter,const QString& folder=QString(),
                       const QString& name=QString(),bool resume=false);
-    std::unique_ptr<QTemporaryDir> privateRamDirectory() const;
+    std::unique_ptr<QTemporaryDir> privateRamDirectory(qint64 minimumBytes = 0) const;
     struct OfflineJob {
         struct Folder { QString id; QStringList path; };
         OfflineVault::Copy copy;

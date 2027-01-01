@@ -67,8 +67,12 @@ public:
     bool commit(const QString& account, const Copy& copy);
     bool remove(const QString& id);
     static bool purgeProfileCopies(const QString& slot, bool checkOnly=false);
-    bool restoreNodeCache(const QString& ram, const QByteArray& context, const char** reason = nullptr) const;
-    bool saveNodeCache(const QString& ram, const QByteArray& context, NodeCacheReport& report) const;
+    enum class NodeCacheTask { Restore, Save };
+    enum class NodeCacheResult { Pending, Complete, Failed };
+    qint64 nodeCacheRestoreSpace() const;
+    bool startNodeCache(NodeCacheTask task, const QString& ram, const QByteArray& context);
+    NodeCacheResult finishNodeCache(NodeCacheReport& report);
+    void cancelNodeCache();
     static void discardNodeCache(const QString& slot);
     bool decrypt(const QString& copyId, const QString& objectId, const QString& destination,
                  QString& name, quint64& bytes) const;
@@ -116,12 +120,14 @@ private:
     QString filePath(const QByteArray& object) const;
     QString checkpointPath(const QByteArray& id)const;
     struct Move;
+    struct NodeCacheJob;
     bool storagePresent() const;
     void cancelMove();
     QString directory_, slot_, volume_, storageFolder_;
     quint64 device_ = 0, inode_ = 0;
     bool missingStorage_ = false;
     std::unique_ptr<Move> move_;
+    std::unique_ptr<NodeCacheJob> nodeCacheJob_;
     QString account_;
     QByteArray key_;
     const quint64 freeSpaceReserve_;

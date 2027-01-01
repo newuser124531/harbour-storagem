@@ -1,7 +1,10 @@
 // Optional SDK node database, stored under the app's private data directory.
 namespace {
 constexpr std::size_t nodeCacheHeaderSize = 128;
-constexpr qint64 nodeCacheLimit = 64 * 1024 * 1024;
+constexpr qint64 nodeCacheLimit = 512 * 1024 * 1024;
+constexpr qint64 nodeCacheRamReserve = 32 * 1024 * 1024;
+constexpr qint64 nodeCacheDiskReserve = 128 * 1024 * 1024;
+constexpr qint64 nodeCacheCipherLimit = nodeCacheLimit + 256 * 1024;
 const auto nodeCacheStage = QStringLiteral("resume-node-cache");
 
 QString nodeCachePath(const QString& slot, bool create)
@@ -12,13 +15,6 @@ QString nodeCachePath(const QString& slot, bool create)
     const auto dir = QDir(root).filePath(QStringLiteral("node-cache-v1"));
     if (create && mkdir(QFile::encodeName(dir).constData(), 0700) && errno != EEXIST) return {};
     return safePrivateDirectory(dir) ? QDir(dir).filePath(slot + QStringLiteral(".mfv")) : QString();
-}
-
-bool nodeCacheInRam(const QString& path)
-{
-    struct statfs fs{};
-    return safePrivateDirectory(path) &&
-        !statfs(QFile::encodeName(path).constData(), &fs) && fs.f_type == TMPFS_MAGIC;
 }
 
 bool nodeCacheName(const QString& name)
@@ -54,7 +50,8 @@ int nodeDatabaseInt(sqlite3* db, const char* query, int& result)
 
 // SQLite uses WAL. Copy only an online backup so the main database and its
 // concurrently updated journal never have to be copied as separate files.
-bool snapshotNodes(const QString& source, const QString& destination, OfflineVault::NodeCacheReport& report)
+bool snapshotNodes(const QString& source, const QString& ram, std::unique_ptr<QTemporaryDir>& temporary,
+                   OfflineVault::NodeCacheReport& report, const std::atomic<bool>& cancelled)
 {
     auto& code = report.sqliteCode;
     report.reason = "SQLITE_SOURCE_OPEN";
@@ -70,6 +67,10 @@ bool snapshotNodes(const QString& source, const QString& destination, OfflineVau
         report.reason = "SIZE_LIMIT";
         return false;
     }
+    report.reason = "SNAPSHOT_RAM_LOW";
+    temporary = mf::ram::workspace(QStringLiteral("node-snapshot"), report.bytes + nodeCacheRamReserve, ram);
+    if (!temporary) return false;
+    const auto destination = QDir(temporary->path()).filePath(QStringLiteral("snapshot.db"));
     report.reason = "SQLITE_SNAPSHOT_OPEN";
     auto to = openNodeDatabase(destination, SQLITE_OPEN_READWRITE | SQLITE_OPEN_CREATE, code);
     if (!to) return false;
@@ -85,17 +86,23 @@ bool snapshotNodes(const QString& source, const QString& destination, OfflineVau
     timer.start();
     int result;
     do {
-        result = sqlite3_backup_step(backup, 128);
-    } while (result == SQLITE_OK && timer.elapsed() < 300 &&
+        result = sqlite3_backup_step(backup, 256);
+        if (result == SQLITE_BUSY || result == SQLITE_LOCKED) sqlite3_sleep(20);
+    } while (!cancelled.load() && (result == SQLITE_OK || result == SQLITE_BUSY || result == SQLITE_LOCKED) &&
+             timer.elapsed() < 15000 &&
              qint64(sqlite3_backup_pagecount(backup)) * pageSize <= nodeCacheLimit);
     report.bytes = qMax(report.bytes, qint64(sqlite3_backup_pagecount(backup)) * pageSize);
     const int finalResult = sqlite3_backup_finish(backup);
+    if (cancelled.load()) {
+        report.reason = "CANCELLED";
+        return false;
+    }
     if (report.bytes > nodeCacheLimit) {
         report.reason = "SIZE_LIMIT";
         return false;
     }
     if (result != SQLITE_DONE || finalResult != SQLITE_OK) {
-        if (result == SQLITE_OK && finalResult == SQLITE_OK) report.reason = "SNAPSHOT_DEADLINE";
+        if (timer.elapsed() >= 15000) report.reason = "SNAPSHOT_DEADLINE";
         code = finalResult != SQLITE_OK ? finalResult : result;
         return false;
     }
@@ -106,10 +113,11 @@ bool snapshotNodes(const QString& source, const QString& destination, OfflineVau
 
 class NodeCacheSink final : public mf::vault::Sink {
 public:
-    explicit NodeCacheSink(const QString& path) : path_(path) {}
+    NodeCacheSink(const QString& path, const std::atomic<bool>& cancelled) : path_(path), cancelled_(cancelled) {}
 
     bool write(const unsigned char* data, std::size_t size) override
     {
+        if (cancelled_.load()) return false;
         if (!file_) {
             if (size <= nodeCacheHeaderSize) return false;
             const QByteArray header(reinterpret_cast<const char*>(data), int(nodeCacheHeaderSize));
@@ -125,44 +133,42 @@ public:
         return file_->write(data, size);
     }
 
-    bool commit() override { return file_ && file_->commit(); }
+    bool commit() override { return !cancelled_.load() && file_ && file_->commit(); }
     void abort() noexcept override { if (file_) file_->abort(); }
 
 private:
     const QString path_;
+    const std::atomic<bool>& cancelled_;
     std::unique_ptr<FileSink> file_;
 };
-}
 
-bool OfflineVault::restoreNodeCache(const QString& ram, const QByteArray& context, const char** reason) const
+bool restoreNodeCache(const QString& ram, const QString& path, const Key& key, const Id& context,
+                      OfflineVault::NodeCacheReport& report, const std::atomic<bool>& cancelled)
 {
-    const auto skip = [reason](const char* value) { if (reason) *reason = value; return false; };
-    if (!ready() || account_.isEmpty() || context.size() != int(Id{}.size()))
-        return skip("VAULT_UNAVAILABLE");
-    if (!nodeCacheInRam(ram)) return skip("WORKER_RAM_UNAVAILABLE");
-    const auto path = nodeCachePath(slot_, false);
+    const auto skip = [&report](const char* reason) { report.reason = reason; return false; };
+    if (!mf::ram::isPrivate(ram)) return skip("WORKER_RAM_UNAVAILABLE");
     const QFileInfo info(path);
     if (!info.exists()) return skip("SNAPSHOT_ABSENT");
     if (path.isEmpty() || info.isSymLink() || !info.isFile() ||
         info.ownerId() != geteuid() || (info.permissions() & (QFile::ReadGroup | QFile::WriteGroup |
         QFile::ExeGroup | QFile::ReadOther | QFile::WriteOther | QFile::ExeOther)) ||
-        info.size() > nodeCacheLimit + 65536) return skip("INVALID_SNAPSHOT_FILE");
+        info.size() > nodeCacheCipherLimit) return skip("INVALID_SNAPSHOT_FILE");
     const auto age = info.lastModified().secsTo(QDateTime::currentDateTime());
     if (age < 0 || age > 7 * 24 * 60 * 60) {
         QFile::remove(path);
         return skip("SNAPSHOT_EXPIRED");
     }
+    report.bytes = info.size();
+    if (QStorageInfo(ram).bytesAvailable() < info.size() + nodeCacheRamReserve) return skip("RESTORE_RAM_LOW");
     std::ifstream input(QFile::encodeName(path).constData(), std::ios::binary);
     if (!input) return skip("SNAPSHOT_UNREADABLE");
     const auto stage = QDir(ram).filePath(nodeCacheStage);
     if (mkdir(QFile::encodeName(stage).constData(), 0700)) return skip("STAGING_DIRECTORY");
-    NodeCacheSink sink(stage);
-    auto key = keyBytes(key_);
-    const auto result = mf::vault::open(input, sink, key, objectBytes(context),
-                                        nodeCacheLimit + nodeCacheHeaderSize);
-    sodium_memzero(key.data(), key.size());
+    NodeCacheSink sink(stage, cancelled);
+    const auto result = mf::vault::open(input, sink, key, context, nodeCacheLimit + nodeCacheHeaderSize);
     if (result == Result::Complete) return true;
     QDir(stage).removeRecursively();
+    if (cancelled.load()) return skip("CANCELLED");
     if (result == Result::AuthenticationError || result == Result::LimitExceeded) {
         QFile::remove(path);
         return skip("INVALID_SNAPSHOT_CONTENT");
@@ -170,15 +176,14 @@ bool OfflineVault::restoreNodeCache(const QString& ram, const QByteArray& contex
     return skip("STAGING_FAILED");
 }
 
-bool OfflineVault::saveNodeCache(const QString& ram, const QByteArray& context, NodeCacheReport& report) const
+bool saveNodeCache(const QString& ram, const QString& path, const Key& key, const Id& context,
+                   OfflineVault::NodeCacheReport& report, const std::atomic<bool>& cancelled)
 {
-    report = NodeCacheReport{};
     const auto skip = [&report](const char* reason) { report.reason = reason; return false; };
-    if (!ready() || account_.isEmpty() || context.size() != int(Id{}.size()))
-        return skip("VAULT_UNAVAILABLE");
-    if (!nodeCacheInRam(ram)) return skip("WORKER_RAM_UNAVAILABLE");
+    if (path.isEmpty()) return skip("PRIVATE_CACHE_PATH");
+    if (!mf::ram::isPrivate(ram)) return skip("WORKER_RAM_UNAVAILABLE");
     const QDir sdk(QDir(ram).filePath(QStringLiteral("sdk-1")));
-    if (!nodeCacheInRam(sdk.path())) return skip("SDK_RAM_UNAVAILABLE");
+    if (!mf::ram::isPrivate(sdk.path())) return skip("SDK_RAM_UNAVAILABLE");
     QFileInfo source;
     int rejectedCode = SQLITE_OK;
     for (const auto& entry : sdk.entryInfoList(QDir::Files | QDir::NoSymLinks)) {
@@ -200,40 +205,105 @@ bool OfflineVault::saveNodeCache(const QString& ram, const QByteArray& context, 
         return skip(rejectedCode == SQLITE_OK ? "TREE_DATABASE_MISSING" : "SQLITE_SCHEMA_READ");
     }
     report.bytes = source.size();
-    const auto path = nodeCachePath(slot_, true);
-    if (path.isEmpty()) return skip("PRIVATE_CACHE_PATH");
-    if (QStorageInfo(QFileInfo(path).absolutePath()).bytesAvailable() < 128 * 1024 * 1024)
-        return skip("APP_STORAGE_LOW");
-    QTemporaryDir temporary(QDir(ram).filePath(QStringLiteral("node-snapshot-XXXXXX")));
-    if (!temporary.isValid() || !nodeCacheInRam(temporary.path())) return skip("SNAPSHOT_RAM_UNAVAILABLE");
-    const auto snapshot = QDir(temporary.path()).filePath(QStringLiteral("snapshot.db"));
-    if (!snapshotNodes(source.filePath(), snapshot, report)) return false;
+    std::unique_ptr<QTemporaryDir> temporary;
+    if (!snapshotNodes(source.filePath(), ram, temporary, report, cancelled)) return false;
+    const auto snapshot = QDir(temporary->path()).filePath(QStringLiteral("snapshot.db"));
     QFile database(snapshot);
     if (!database.open(QIODevice::ReadOnly) || database.size() < 512)
         return skip("SNAPSHOT_READ");
     report.bytes = database.size();
     if (report.bytes > nodeCacheLimit) return skip("SIZE_LIMIT");
+    if (QStorageInfo(QFileInfo(path).absolutePath()).bytesAvailable() <
+        report.bytes + nodeCacheDiskReserve + 256 * 1024) return skip("APP_STORAGE_LOW");
     const auto permissions = QFile::ReadOwner | QFile::WriteOwner;
     if (!database.setPermissions(permissions)) return skip("SNAPSHOT_PERMISSIONS");
 
     FileSink sink(path);
-    auto key = keyBytes(key_);
-    mf::vault::Sealer seal(sink, key, objectBytes(context), nodeCacheLimit + nodeCacheHeaderSize);
-    sodium_memzero(key.data(), key.size());
+    mf::vault::Sealer seal(sink, key, context, nodeCacheLimit + nodeCacheHeaderSize);
     const auto name = source.fileName().toLatin1().leftJustified(int(nodeCacheHeaderSize), '\0');
     if (seal.append(reinterpret_cast<const unsigned char*>(name.constData()), std::size_t(name.size())) != Result::Complete)
         return skip("ENVELOPE_WRITE");
     std::array<char, mf::vault::chunk> buffer{};
     while (!database.atEnd()) {
+        if (cancelled.load()) return skip("CANCELLED");
         const auto bytes = database.read(buffer.data(), qint64(buffer.size()));
         const auto result = bytes > 0 ? seal.append(reinterpret_cast<const unsigned char*>(buffer.data()),
                                                     std::size_t(bytes)) : Result::InputError;
         sodium_memzero(buffer.data(), buffer.size());
         if (result != Result::Complete) return skip(bytes <= 0 ? "SNAPSHOT_READ" : "ENVELOPE_WRITE");
     }
+    if (cancelled.load()) return skip("CANCELLED");
     if (seal.finish() != Result::Complete) return skip("ENVELOPE_WRITE");
     report.reason = nullptr;
     return true;
+}
+
+struct NodeCacheKey {
+    explicit NodeCacheKey(const QByteArray& key) {
+        std::memcpy(bytes.data(), key.constData(), bytes.size());
+    }
+    ~NodeCacheKey() { sodium_memzero(bytes.data(), bytes.size()); }
+    Key bytes{};
+};
+}
+
+struct OfflineVault::NodeCacheJob {
+    std::atomic<bool> cancelled{false};
+    std::future<NodeCacheReport> result;
+};
+
+qint64 OfflineVault::nodeCacheRestoreSpace() const
+{
+    const QFileInfo info(nodeCachePath(slot_, false));
+    return info.isFile() && !info.isSymLink() && info.size() > 0 && info.size() <= nodeCacheCipherLimit
+        ? info.size() + nodeCacheRamReserve : 0;
+}
+
+bool OfflineVault::startNodeCache(NodeCacheTask task, const QString& ram, const QByteArray& context)
+{
+    if (nodeCacheJob_ || !ready() || account_.isEmpty() || context.size() != int(Id{}.size())) return false;
+    const auto path = nodeCachePath(slot_, task == NodeCacheTask::Save);
+    const auto id = objectBytes(context);
+    std::unique_ptr<NodeCacheJob> job(new NodeCacheJob);
+    auto* cancelled = &job->cancelled;
+    try {
+        const auto key = std::make_shared<NodeCacheKey>(key_);
+        job->result = std::async(std::launch::async, [task, ram, path, id, key, cancelled] {
+            NodeCacheReport report;
+            if (task == NodeCacheTask::Restore) restoreNodeCache(ram, path, key->bytes, id, report, *cancelled);
+            else saveNodeCache(ram, path, key->bytes, id, report, *cancelled);
+            return report;
+        });
+    } catch (const std::exception&) {
+        return false;
+    }
+    nodeCacheJob_ = std::move(job);
+    return true;
+}
+
+OfflineVault::NodeCacheResult OfflineVault::finishNodeCache(NodeCacheReport& report)
+{
+    if (!nodeCacheJob_) {
+        report.reason = "TASK_CANCELLED";
+        return NodeCacheResult::Failed;
+    }
+    if (nodeCacheJob_->result.wait_for(std::chrono::seconds(0)) != std::future_status::ready)
+        return NodeCacheResult::Pending;
+    auto job = std::move(nodeCacheJob_);
+    try {
+        report = job->result.get();
+    } catch (const std::exception&) {
+        report.reason = "TASK_FAILED";
+    }
+    return report.reason ? NodeCacheResult::Failed : NodeCacheResult::Complete;
+}
+
+void OfflineVault::cancelNodeCache()
+{
+    if (!nodeCacheJob_) return;
+    nodeCacheJob_->cancelled.store(true);
+    // Join before removing a staging directory or forgetting the profile.
+    nodeCacheJob_.reset();
 }
 
 void OfflineVault::discardNodeCache(const QString& slot)

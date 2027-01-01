@@ -166,15 +166,35 @@ void LiveAccount::finishReconnect(bool ready)
             finishReconnectTrace();
             return;
         }
-        QElapsedTimer timer;
-        if (reconnectTrace_.isOpen()) timer.start();
-        OfflineVault::NodeCacheReport report;
-        const bool saved = offline_.saveNodeCache(ram, nodeCacheContext_, report);
-        if (timer.isValid())
-            traceReconnect(saved ? QStringLiteral("DRIVEFISH_NODE_CACHE_SAVED_MS %1 BYTES %2")
-                                     .arg(timer.elapsed()).arg(report.bytes)
-                                 : QStringLiteral("DRIVEFISH_NODE_CACHE_SAVE_SKIPPED %1 BYTES %2 SQLITE_CODE %3")
-                                     .arg(QString::fromLatin1(report.reason)).arg(report.bytes).arg(report.sqliteCode));
-        finishReconnectTrace();
+        if (!offline_.startNodeCache(OfflineVault::NodeCacheTask::Save, ram, nodeCacheContext_)) {
+            traceReconnect(QStringLiteral("DRIVEFISH_NODE_CACHE_SAVE_SKIPPED TASK_UNAVAILABLE"));
+            finishReconnectTrace();
+            return;
+        }
+        nodeCacheClock_.start();
+        nodeCacheTimer_.start();
     });
+}
+
+void LiveAccount::pollNodeCache()
+{
+    OfflineVault::NodeCacheReport report;
+    const auto result = offline_.finishNodeCache(report);
+    if (result == OfflineVault::NodeCacheResult::Pending) return;
+    const bool success = result == OfflineVault::NodeCacheResult::Complete;
+    const auto elapsed = nodeCacheClock_.elapsed();
+    nodeCacheTimer_.stop();
+    if (nodeCacheRestoring_) {
+        nodeCacheRestoring_ = false;
+        nodeCacheRestored_ = success;
+        traceReconnect(QStringLiteral("DRIVEFISH_NODE_CACHE_RESTORE_MS %1 STAGED %2 %3")
+            .arg(elapsed).arg(success ? 1 : 0).arg(QString::fromLatin1(success ? "RESTORED" : report.reason)));
+        launchWorker();
+        return;
+    }
+    traceReconnect(success ? QStringLiteral("DRIVEFISH_NODE_CACHE_SAVED_MS %1 BYTES %2")
+                               .arg(elapsed).arg(report.bytes)
+                           : QStringLiteral("DRIVEFISH_NODE_CACHE_SAVE_SKIPPED %1 BYTES %2 SQLITE_CODE %3")
+                               .arg(QString::fromLatin1(report.reason)).arg(report.bytes).arg(report.sqliteCode));
+    finishReconnectTrace();
 }

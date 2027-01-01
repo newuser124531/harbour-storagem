@@ -1,8 +1,8 @@
 # Newuser Storage M feature tracker
 
-Release version `0.39.27`
+Release version `0.39.28`
 
-Reviewed on **1 January 2027** against the **Newuser Storage M 0.39.27** source. Feature numbers follow the original 0.13.0 list. Streaming (#40) is optional. Chat and calls (#89) remain excluded. [Changelog](../CHANGELOG.md) · [Jolla release checks](RELEASE-CHECKLIST.md)
+Reviewed on **1 January 2027** against the **Newuser Storage M 0.39.28** source. Feature numbers follow the original 0.13.0 list. Streaming (#40) is optional. Chat and calls (#89) remain excluded. [Changelog](../CHANGELOG.md) · [Jolla release checks](RELEASE-CHECKLIST.md)
 
 Newuser Storage M’s platform integration covers native Sailfish link handling and sharing. Confirm both paths with the app closed and running on the Jolla before the public release.
 
@@ -13,7 +13,7 @@ Newuser Storage M’s platform integration covers native Sailfish link handling 
 
 **Implemented** means this version contains a user-facing workflow. **Partial** means a substantive part of the target remains open. **Missing** means the requested workflow is absent. Excluded #89 and release gate #90 are outside the totals.
 
-**Verification.** Earlier versions passed two-way sync on the Jolla and host checks for isolated MP4 decoding, native share payloads, and 20-item upload batches. The 0.39.4 ARM64 RPM and release checks passed on the Mac. For 0.39.5, the patched LibRaw built on the host, reproduced the existing DNG preview, and extracted a preview from a Fujifilm X-T20 RAF. Host checks cover folder commands, selection after navigation, cancellation, partial completion across pages, and public link metadata. The ARM64 build and on-device timing checks for 0.39.27 remain pending. The renamed RPM retains the original launcher ID, executable path, sandbox, sign-in, vault, and sync identities. Verify the in-place upgrade and Harpoon behaviour on the Jolla. [Release checklist](RELEASE-CHECKLIST.md)
+**Verification.** Earlier versions passed two-way sync on the Jolla and host checks for isolated MP4 decoding, native share payloads, and 20-item upload batches. The 0.39.4 ARM64 RPM and release checks passed on the Mac. For 0.39.5, the patched LibRaw built on the host, reproduced the existing DNG preview, and extracted a preview from a Fujifilm X-T20 RAF. Host checks cover folder commands, selection after navigation, cancellation, partial completion across pages, and public link metadata. The ARM64 build and on-device timing checks for 0.39.28 remain pending. The renamed RPM retains the original launcher ID, executable path, sandbox, sign-in, vault, and sync identities. Verify the in-place upgrade and Harpoon behaviour on the Jolla. [Release checklist](RELEASE-CHECKLIST.md)
 
 ## Necessary features
 
@@ -156,7 +156,7 @@ Source evidence [Image preview](../src/sharing.inc) · [Bundled image decoder](.
 
 ## Excluded features and release gate
 
-| # | Target | Scope | 0.39.27 status |
+| # | Target | Scope | 0.39.28 status |
 | ---: | --- | --- | --- |
 | 89 | Chat, voice calls, and video calls | Excluded | **Removed in 0.21.0 and still excluded.** The app, worker, and packaging omit chat, calling, and meeting-link handling. |
 | 90 | Qualify for everyday use on a primary account | Release gate | **Pending.** Confirm native installation and live account isolation, recovery, offline edits, interruption handling, permissions, and unattended sync on the Jolla. |
@@ -177,7 +177,7 @@ All 84 necessary targets now have an implementation path in source. Three remain
 
 ## Saved reconnect cache and diagnostics
 
-On a Jolla running 0.39.26, one uncached load finished in 58.4 seconds and declined to save a snapshot. The next attempt stopped at the 60-second file-tree deadline. The phone reported ample disk space. In 0.39.27, a foreground saved sign-in reports successful session verification before allowing up to two minutes for the file tree. After the first folder appears the app can save up to 64 MiB of encrypted tree data. Reconnect diagnostics report the snapshot size, save or restore result, and any SQLite error code. The ARM64 build and warm Jolla launch remain to be verified.
+Two 0.39.27 Jolla traces found a 249,192,448-byte MEGA file tree that exceeded the 64 MiB snapshot limit. Both loaded the tree from MEGA. In 0.39.28 the per-profile encrypted snapshot limit is 512 MiB, with free-space checks for private RAM and app storage. The app saves after the first folder and restores before starting the MEGA worker, using a background task for both. If the app stops the session or locks the vault, it cancels the task before cleaning up. The ARM64 build and the time to reopen this account with a warm cache remain to be verified.
 
 ## Next version
 

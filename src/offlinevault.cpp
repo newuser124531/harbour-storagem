@@ -1,5 +1,6 @@
 #include "devicefolders.h"
 #include "offlinevault.h"
+#include "ramworkspace.h"
 #include "../sdk/drive/download.h"
 #include "../sdk/worker/file_requests.h"
 #include "../sdk/worker/upload_checkpoint.h"
@@ -199,6 +200,7 @@ QByteArray OfflineVault::newKey()
 }
 
 #include "vaultstorage.inc"
+#include "nodecache.inc"
 
 OfflineVault::OfflineVault(quint64 freeSpaceReserve) : freeSpaceReserve_(freeSpaceReserve) {}
 
@@ -302,6 +304,7 @@ bool OfflineVault::unlock(const QString& slot, const QByteArray& key)
 
 void OfflineVault::lock()
 {
+    cancelNodeCache();
     cancelMove();
     missingStorage_ = false;
     sodium_memzero(key_.data(), std::size_t(key_.size()));
@@ -663,4 +666,3 @@ void OfflineVault::clearOrphans()
     }
 }
 
-#include "nodecache.inc"

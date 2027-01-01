@@ -8,6 +8,8 @@
 #include <QTemporaryDir>
 #include <cassert>
 #include <sqlite3.h>
+#include <chrono>
+#include <thread>
 #include <sys/stat.h>
 
 namespace {
@@ -123,6 +125,15 @@ int main(int argc,char** argv){
     assert(nodeRam.isValid());
     const auto sdk=QDir(nodeRam.path()).filePath("sdk-1");
     assert(mkdir(QFile::encodeName(sdk).constData(),0700)==0);
+    const auto awaitCache = [&vault](OfflineVault::NodeCacheReport& report) {
+        for (int attempt=0; attempt<1000; ++attempt) {
+            const auto result=vault.finishNodeCache(report);
+            if (result!=OfflineVault::NodeCacheResult::Pending) return result;
+            std::this_thread::sleep_for(std::chrono::milliseconds(10));
+        }
+        assert(false && "Cache task timed out");
+        return OfflineVault::NodeCacheResult::Failed;
+    };
     const auto statusFile=QStringLiteral("megaclient_statecache17_status_test-session.db");
     sqlite3* statusDatabase=nullptr;
     assert(sqlite3_open(QFile::encodeName(QDir(sdk).filePath(statusFile)).constData(),&statusDatabase)==SQLITE_OK);
@@ -130,14 +141,16 @@ int main(int argc,char** argv){
                         nullptr,nullptr,nullptr)==SQLITE_OK);
     assert(sqlite3_close(statusDatabase)==SQLITE_OK);
     OfflineVault::NodeCacheReport nodeReport;
-    assert(!vault.saveNodeCache(nodeRam.path(),nodeContext,nodeReport));
+    assert(vault.startNodeCache(OfflineVault::NodeCacheTask::Save,nodeRam.path(),nodeContext));
+    assert(awaitCache(nodeReport)==OfflineVault::NodeCacheResult::Failed);
     assert(nodeReport.reason && QByteArray(nodeReport.reason)=="TREE_DATABASE_MISSING");
     sqlite3* liveDatabase=nullptr;
     assert(sqlite3_open(QFile::encodeName(QDir(sdk).filePath(nodeFile)).constData(),&liveDatabase)==SQLITE_OK);
     assert(sqlite3_exec(liveDatabase,"PRAGMA journal_mode=WAL; PRAGMA wal_autocheckpoint=0;"
                       "CREATE TABLE nodes(name TEXT); INSERT INTO nodes VALUES('private-node-fixture');",
                       nullptr,nullptr,nullptr)==SQLITE_OK);
-    assert(vault.saveNodeCache(nodeRam.path(),nodeContext,nodeReport));
+    assert(vault.startNodeCache(OfflineVault::NodeCacheTask::Save,nodeRam.path(),nodeContext));
+    assert(awaitCache(nodeReport)==OfflineVault::NodeCacheResult::Complete);
     assert(!nodeReport.reason && nodeReport.bytes > 0 && nodeReport.sqliteCode == SQLITE_OK);
     assert(sqlite3_close(liveDatabase)==SQLITE_OK);
     const auto nodePath=QDir(QStandardPaths::writableLocation(QStandardPaths::AppDataLocation))
@@ -145,7 +158,9 @@ int main(int argc,char** argv){
     const auto ciphertext=read(nodePath);
     assert(!ciphertext.contains("private-node-fixture")&&!ciphertext.contains(nodeFile.toUtf8()));
     QTemporaryDir warmRam(QStringLiteral("/dev/shm/storagem-cache-warm-XXXXXX"));
-    assert(warmRam.isValid() && vault.restoreNodeCache(warmRam.path(),nodeContext));
+    assert(warmRam.isValid() && vault.nodeCacheRestoreSpace()>0);
+    assert(vault.startNodeCache(OfflineVault::NodeCacheTask::Restore,warmRam.path(),nodeContext));
+    assert(awaitCache(nodeReport)==OfflineVault::NodeCacheResult::Complete);
     assert(!QFile::exists(QDir(warmRam.path()).filePath("resume-node-cache/"+statusFile)));
     sqlite3* restoredDatabase=nullptr;
     const auto restoredFile=QDir(warmRam.path()).filePath("resume-node-cache/"+nodeFile);
@@ -157,7 +172,10 @@ int main(int argc,char** argv){
     assert(QByteArray(reinterpret_cast<const char*>(sqlite3_column_text(row,0)))=="private-node-fixture");
     assert(sqlite3_finalize(row)==SQLITE_OK && sqlite3_close(restoredDatabase)==SQLITE_OK);
     QTemporaryDir differentSession(QStringLiteral("/dev/shm/storagem-cache-wrong-XXXXXX"));
-    assert(differentSession.isValid() && !vault.restoreNodeCache(differentSession.path(),QByteArray(32,'x')));
+    assert(differentSession.isValid());
+    assert(vault.startNodeCache(OfflineVault::NodeCacheTask::Restore,differentSession.path(),QByteArray(32,'x')));
+    assert(awaitCache(nodeReport)==OfflineVault::NodeCacheResult::Failed);
+    assert(nodeReport.reason && QByteArray(nodeReport.reason)=="INVALID_SNAPSHOT_CONTENT");
     assert(!QDir(differentSession.path()).exists("resume-node-cache")&&!QFile::exists(nodePath));
     write(nodePath,ciphertext);
     OfflineVault::discardNodeCache(slot);

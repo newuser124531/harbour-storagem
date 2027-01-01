@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.39.28
+
+- Support encrypted file-tree snapshots up to 512 MiB, subject to free space in private RAM and in app storage.
+- Save and restore snapshots in a background task. Cancel work before closing the vault or removing its staging directory.
+
 ## 0.39.27
 
 - On a saved sign-in, report when MEGA verifies the session and allow the foreground file tree up to two minutes to load.

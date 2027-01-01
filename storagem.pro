@@ -40,7 +40,7 @@ DISTFILES += qml/StartupError.qml tests/qml_syntax.cpp tools/check-qml.sh src/li
 
 DISTFILES += src/vaultstorage.inc src/reconnect.inc src/nodecache.inc src/offlinesync.inc sdk/vault/envelope.h qml/pages/OfflinePage.qml qml/pages/CloudBrowserPage.qml src/accountgui.inc qml/layout.js qml/components/MFIcon.qml qml/components/HubRow.qml qml/components/HeaderAction.qml qml/components/AccountCard.qml qml/pages/CloudGridTile.qml qml/pages/ItemActionsPage.qml qml/pages/CreatePage.qml qml/pages/TransfersPage.qml qml/pages/SessionDialog.qml
 
-HEADERS += src/foldersync.h sdk/worker/sync_decision.h sdk/worker/mirror_wire.h sdk/worker/sharing.h
+HEADERS += src/foldersync.h src/ramworkspace.h sdk/worker/sync_decision.h sdk/worker/mirror_wire.h sdk/worker/sharing.h
 DISTFILES += src/foldersync.inc src/sharing.inc sdk/backend/live_sharing.inc
 DISTFILES += qml/components/NativeSharing.qml qml/pages/RememberedSignInPage.qml qml/pages/LinkDialog.qml \
              qml/pages/ShareLinkPage.qml qml/pages/SharedUploadPage.qml qml/pages/OfflineFilePage.qml \

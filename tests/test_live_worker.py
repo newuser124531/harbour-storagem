@@ -14,8 +14,14 @@ class LiveTests(unittest.TestCase):
             self.assertIn(b'LIVE PROTOCOL TESTS PASS',subprocess.check_output([str(exe)],timeout=10))
     def test_gui_separation(self):
         cpp=(ROOT/'src/liveaccount.cpp').read_text()+(ROOT/'src/livebrowser.inc').read_text()+(ROOT/'src/lifecycle.inc').read_text();qml=(ROOT/'qml/pages/LiveAccountPage.qml').read_text();worker=(ROOT/'sdk/worker/main.cpp').read_text();spec=(ROOT/'rpm/harbour-storagem.spec').read_text()
-        for needle in ('QProcess','PR_SET_DUMPABLE','RLIMIT_CORE','TMPFS_MAGIC','applicationStateChanged','p->kill()','entries_.clear()'):
+        for needle in ('QProcess','PR_SET_DUMPABLE','RLIMIT_CORE','applicationStateChanged','p->kill()','entries_.clear()'):
             self.assertIn(needle,cpp)
+        workspace=(ROOT/'src/ramworkspace.h').read_text()
+        self.assertIn('mf::ram::workspace',cpp)
+        self.assertIn('fs.f_type == TMPFS_MAGIC',workspace)
+        self.assertIn('(info.st_mode & 0777) == 0700',workspace)
+        stop=cpp.split('void LiveAccount::stop(',1)[1]
+        self.assertLess(stop.index('offline_.cancelNodeCache();'),stop.index('cache_.reset();'))
         for needle in ('QSettings','StoreSecretRequest','dumpSession','qDebug'):
             self.assertNotIn(needle,cpp)
         self.assertIn('TextInput.Password',qml);self.assertIn('onClearInput',qml)

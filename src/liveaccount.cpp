@@ -1,5 +1,6 @@
 #include "devicefolders.h"
 #include "liveaccount.h"
+#include "ramworkspace.h"
 #include <QtEndian>
 #include "mediastream.h"
 #include "officereader.h"
@@ -149,6 +150,8 @@ LiveAccount::LiveAccount(UiPreferences& prefs, Mode mode, QObject* parent)
     connect(&remoteSyncTimer_,&QTimer::timeout,this,&LiveAccount::noteRemoteSyncChange);
     connect(&reconnectWatcher_, &QFileSystemWatcher::directoryChanged,
             this, &LiveAccount::reconnectTreeCurrent);
+    nodeCacheTimer_.setInterval(25);
+    connect(&nodeCacheTimer_, &QTimer::timeout, this, &LiveAccount::pollNodeCache);
     connect(&syncWatcher_,&QFileSystemWatcher::directoryChanged,this,&LiveAccount::noteLocalSyncChange);
     connect(&syncWatcher_,&QFileSystemWatcher::fileChanged,this,&LiveAccount::noteLocalSyncChange);
     deadline_.setSingleShot(true);
@@ -224,6 +227,8 @@ LiveAccount::LiveAccount(UiPreferences& prefs, Mode mode, QObject* parent)
     setupLifecycle();
 }
 LiveAccount::~LiveAccount(){
+    nodeCacheTimer_.stop();
+    offline_.cancelNodeCache();
     const bool closeUnsavedSession = !backgroundSyncMode() && sessionActive() && !busy() &&
         !usingSavedSession_ && !restoringSaved_;
     if(folderSync_){
@@ -250,31 +255,13 @@ LiveAccount::~LiveAccount(){
 bool LiveAccount::foreground()const{return !backgroundSyncMode()&&!appLocked_&&getuid()!=0&&getuid()==geteuid()&&getgid()==getegid()&&QGuiApplication::applicationState()==Qt::ApplicationActive;}
 void LiveAccount::append(const QString& s,bool show){if(show)status_=s;log_.append(QDateTime::currentDateTimeUtc().toString(QStringLiteral("HH:mm:ss'Z' "))+s);while(log_.size()>50)log_.removeFirst();emit changed();}
 void LiveAccount::notify(const QString& report,const QString& notice){status_=notice;append(report,false);}
-std::unique_ptr<QTemporaryDir> LiveAccount::privateRamDirectory() const{
-    QStringList parents;parents<<QStringLiteral("/run/user/%1").arg(qulonglong(geteuid()))<<QStringLiteral("/dev/shm")<<QStringLiteral("/tmp");
-    for(const auto& parent:parents){struct statfs fs{};struct stat st{};const auto name=parent.toLocal8Bit();
-        if(statfs(name.constData(),&fs)||fs.f_type!=TMPFS_MAGIC||lstat(name.constData(),&st)||!S_ISDIR(st.st_mode)||(st.st_uid!=geteuid()&&!(st.st_uid==0&&(st.st_mode&S_ISVTX))))continue;
-        std::unique_ptr<QTemporaryDir> candidate(new QTemporaryDir(parent+QStringLiteral("/drivefish-live-XXXXXX")));
-        if(!candidate->isValid())continue;
-        const auto path=candidate->path().toLocal8Bit();
-        if(lstat(path.constData(),&st)||!S_ISDIR(st.st_mode)||st.st_uid!=geteuid()||(st.st_mode&0777)!=0700||statfs(path.constData(),&fs)||fs.f_type!=TMPFS_MAGIC)continue;
-        return candidate;
-    }
-    return std::unique_ptr<QTemporaryDir>();
+std::unique_ptr<QTemporaryDir> LiveAccount::privateRamDirectory(qint64 minimumBytes) const{
+    return mf::ram::workspace(QStringLiteral("drivefish-live"), minimumBytes);
 }
 bool LiveAccount::prepareCache(){
-    cache_=privateRamDirectory();
-    QElapsedTimer timer;
-    if (reconnectClock_.isValid()) timer.start();
-    const char* cacheReason = bypassNodeCache_ ? "BYPASSED" :
-        cache_ ? "CONTEXT_UNAVAILABLE" : "WORKER_RAM_UNAVAILABLE";
-    if (cache_ && !bypassNodeCache_ && !nodeCacheContext_.isEmpty())
-        nodeCacheRestored_ = offline_.restoreNodeCache(cache_->path(), nodeCacheContext_, &cacheReason);
-    if (timer.isValid())
-        traceReconnect(QStringLiteral("DRIVEFISH_NODE_CACHE_RESTORE_MS %1 STAGED %2 %3")
-            .arg(timer.elapsed()).arg(nodeCacheRestored_ ? 1 : 0)
-            .arg(QString::fromLatin1(nodeCacheRestored_ ? "RESTORED" : cacheReason)));
-    if (reconnectClock_.isValid()) reconnectWorkerAt_ = reconnectClock_.elapsed();
+    const auto restoreSpace = bypassNodeCache_ || nodeCacheContext_.isEmpty() ? 0 : offline_.nodeCacheRestoreSpace();
+    cache_ = privateRamDirectory(restoreSpace);
+    if (!cache_ && restoreSpace > 0) cache_ = privateRamDirectory();
     writeTransferLimits();
     return bool(cache_);
 }
@@ -315,10 +302,30 @@ void LiveAccount::arm(){
         if (process_ == p)
             stop(tr("Worker exited (code %1, status %2).").arg(code).arg(int(exitStatus)));
     });
+    if (!bypassNodeCache_ && !nodeCacheContext_.isEmpty() &&
+        offline_.startNodeCache(OfflineVault::NodeCacheTask::Restore, cache_->path(), nodeCacheContext_)) {
+        nodeCacheRestoring_ = true;
+        nodeCacheClock_.start();
+        nodeCacheTimer_.start();
+        append(tr("Opening the cached file tree…"));
+        return;
+    }
+    if (reconnectClock_.isValid())
+        traceReconnect(QStringLiteral("DRIVEFISH_NODE_CACHE_RESTORE_MS 0 STAGED 0 %1").arg(
+            QString::fromLatin1(bypassNodeCache_ ? "BYPASSED" :
+                                nodeCacheContext_.isEmpty() ? "CONTEXT_UNAVAILABLE" : "TASK_UNAVAILABLE")));
+    launchWorker();
+}
+void LiveAccount::launchWorker()
+{
+    if (!process_ || !cache_) return;
+    auto* process = process_;
+    if (reconnectClock_.isValid()) reconnectWorkerAt_ = reconnectClock_.elapsed();
     append(tr("Preparing secure connection…"));
+    if (process_ != process) return;
     deadline_.start(15000);
-    p->start(QStringLiteral("/usr/libexec/harbour-drivefishm/drivefish-live-worker"),
-             {QStringLiteral("--session"), cache_->path()}, QIODevice::ReadWrite);
+    process->start(QStringLiteral("/usr/libexec/harbour-drivefishm/drivefish-live-worker"),
+                   {QStringLiteral("--session"), cache_->path()}, QIODevice::ReadWrite);
 }
 void LiveAccount::send(QByteArray& data,Expected expected,int timeout){
     if(!process_||(!foreground()&&!backgroundCommand(expected)&&!(syncing()&&canRunBackgroundSync()))||!started_||expected_!=None||process_->state()!=QProcess::Running){wipe(data);stop(tr("Worker not ready."));return;}
@@ -801,6 +808,9 @@ void LiveAccount::cancel()
     if(process_)stop(tr("Session ended."));
 }
 void LiveAccount::stop(const QString& reason,bool revoked,bool retained){
+    nodeCacheTimer_.stop();
+    offline_.cancelNodeCache();
+    nodeCacheRestoring_ = false;
     finishReconnect(false);
     savedTreeLoading_ = false;
     const auto watched = reconnectWatcher_.directories();

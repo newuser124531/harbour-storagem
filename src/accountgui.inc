@@ -265,8 +265,8 @@ void LiveAccount::openSavedVault(const QString& slot,const QByteArray& key)
 }
 void LiveAccount::forgetSaved(){
     if(!canForgetSaved())return;
-    OfflineVault::discardNodeCache(remembered_.profile());
     offline_.lock();
+    OfflineVault::discardNodeCache(remembered_.profile());
     storageStatus_.clear();
     remembered_.erase();
 }
