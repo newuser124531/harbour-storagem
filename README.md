@@ -4,13 +4,17 @@
 
 An unofficial Sailfish OS client for MEGA cloud storage. Browse your drive, manage transfers, and keep encrypted copies of files on your phone or memory card.
 
-*New screenshots are pending.*
+<p>
+  <img src="docs/screenshots/01-drive.png" width="190" alt="Browsing Coastal Field Notes in Drive">
+  <img src="docs/screenshots/02-pdf-preview.png" width="190" alt="Reading Project overview.pdf">
+  <img src="docs/screenshots/03-offline.png" width="190" alt="Viewing the saved Fieldwork folder offline">
+</p>
 
 ## Features
 
 - Browse and search your drive, favourites, recent files, photos, and shared folders. Restore items from the Rubbish Bin.
 - Upload, download, and organise files. Open MEGA links and receive files through Sailfish sharing.
-- Preview supported images, documents, and media.
+- Preview PDFs, photos, supported Office documents, and media. Use the Sailfish cover to upload or search.
 - Keep encrypted offline copies and set up two-way folder sync or camera backup.
 - Switch between saved MEGA accounts, use two-factor authentication, and manage public links and File Requests.
 
@@ -19,30 +23,22 @@ An unofficial Sailfish OS client for MEGA cloud storage. Browse your drive, mana
 ### Harpoon
 
 1. Download the Harpoon RPM for your device from [Harpoon releases](https://github.com/JuhaniLehtimaeki/Harpoon/releases), then open it in Sailfish OS to install Harpoon.
-2. Open Harpoon, pull down the app list, choose **Add app** and enter `https://github.com/newuser124531/harbour-storagem`. You need access to the private repository and must configure that access in Harpoon.
-3. Select Newuser Storage M and choose **Install** or **Update**. For test builds, enable **Include prereleases** for the entry and refresh it.
+2. Open Harpoon, pull down the app list, choose **Add app** and enter `https://github.com/newuser124531/harbour-storagem`.
+3. Select Newuser Storage M and choose **Install** or **Update**.
 
 ### GitHub directly
 
-Open [GitHub Releases](https://github.com/newuser124531/harbour-storagem/releases), choose the release or prerelease you want and download the `harbour-storagem` RPM for your device. Verify it against the checksum supplied with that release and open it in Sailfish OS to install it. Sign in to GitHub with repository access to see the releases.
+Download the ARM64 RPM and its checksum from the [latest stable release](https://github.com/newuser124531/harbour-storagem/releases/latest). Verify the checksum, then open the RPM in Sailfish OS to install it.
 
 [Installation and updates](docs/INSTALLATION.md)
 
-## Getting Started
+## Getting started
 
 Sign in to MEGA, open **Drive** to browse your files, and use **Offline** to manage local copies and sync. [User guide](docs/USER-GUIDE.md)
 
 [App screenshots](docs/USER-GUIDE.md#screenshots)
 
 ## Development and maintenance
-
-I want to be transparent about my work on this app:
-
-- I developed my contributions with AI assistance.
-- I'm not a software developer by profession.
-- I will maintain and update Newuser Storage M.
-
-That disclosure applies to my contributions.
 
 Newuser Storage M is provided as is, without warranty, to the extent permitted by applicable law. The [licence](LICENSE) sets out the warranty and liability terms.
 

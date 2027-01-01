@@ -8,7 +8,11 @@
 
 ## Screenshots
 
-Screenshots are pending.
+<p>
+  <img src="screenshots/01-drive.png" width="220" alt="Browsing Coastal Field Notes in Drive">
+  <img src="screenshots/02-pdf-preview.png" width="220" alt="Reading Project overview.pdf">
+  <img src="screenshots/03-offline.png" width="220" alt="Viewing the saved Fieldwork folder offline">
+</p>
 
 ## Using the app
 
@@ -29,7 +33,7 @@ Screenshots are pending.
 - **Offline storage** can move the encrypted vault into a folder on the phone or memory card, while keeping 20 GB free. The move copies the local ciphertext without contacting MEGA.
 - **Sync** can change both the phone and the cloud. Review the linked folders, direction, and conflict settings before enabling it. Keep an independent backup of important files.
 - Open **Settings → MEGA Account and Security** to switch saved accounts, manage remembered sign-in, or set an app passcode. **Remember sign-in** stores the session and offline key through Sailfish Secrets. Signing out of MEGA keeps the offline key. **Remember sign-in → Remove saved sign-in** removes that profile’s saved credential and offline key, which can leave existing encrypted offline copies inaccessible.
-- On the reconnect screen, **Clean up saved profile** asks for the phone’s Sailfish security code. **Delete encrypted offline copies** is unticked by default. A profile removal deletes the offline key even when the encrypted files are left on disk. Reconnect any card used by the profile before ticking the deletion option. If Sailfish Secrets denies permission to remove the credential, use **Start a fresh sign-in** to leave the old profile in place and use your MEGA account in a new local profile.
+- On the reconnect screen, **Clean up saved profile** requires the app passcode in the Harbour edition, or the Sailfish security code in the full build. **Delete encrypted offline copies** is unticked by default. A profile removal deletes the offline key even when the encrypted files are left on disk. Reconnect any card used by the profile before ticking the deletion option. If Sailfish Secrets denies permission to remove the credential, use **Start a fresh sign-in** to leave the old profile in place and use your MEGA account in a new local profile.
 - **Automatic sync** follows the schedule for each folder pair. Offline copies refresh every 15 minutes. **Sync while locked or closed** uses the account’s saved session while the phone is awake and Sailfish can unlock secure storage without prompting.
 - **Public links** let others access the linked files. Sharing or exporting local copies can make them available to other apps via Sailfish permissions.
 - **Settings → About** shows the installed build and can copy a report for troubleshooting. The [feature tracker](FEATURE-TRACKER.md) records compatibility and known limits.

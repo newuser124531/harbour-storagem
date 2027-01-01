@@ -8,15 +8,13 @@ Newuser Storage M targets Sailfish OS 5.2 on ARM64. Look for **Storage M** in th
 2. Open Harpoon and pull down to choose **Add app**. Enter `https://github.com/newuser124531/harbour-storagem`.
 3. Open the entry and choose **Install** or **Update**. Enable prereleases in the entry’s settings to see test builds.
 
-For private releases, add a fine-grained GitHub token under Harpoon’s **Settings → Access tokens**. Restrict it to this repository with **Contents → Read-only** access. If your Harpoon entry still uses the old repository address, use `newuser124531/harbour-storagem` for future updates. [Fine-grained tokens](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens#creating-a-fine-grained-personal-access-token)
-
 ## From GitHub
 
-1. Download the `harbour-storagem-…aarch64.rpm` and the companion file ending in `.rpm.sha256`. [Newuser Storage M Releases](https://github.com/newuser124531/harbour-storagem/releases)
+1. Download the `harbour-storagem-…aarch64.rpm` and the companion file ending in `.rpm.sha256`. [Newuser Storage M Releases](https://github.com/newuser124531/harbour-storagem/releases/latest)
 2. Verify the RPM checksum using the companion file. On a Mac, open Terminal in the download folder and run `shasum -a 256 -c 'downloaded-file.rpm.sha256'`, substituting the actual checksum filename.
 3. Open the verified RPM from Sailfish downloads to install it. With Developer Mode, you can also run `devel-su rpm -Uvh <path-to-rpm>` on the phone.
 
-The first 1.0.0 installation uses a fresh app identity. If upgrading from a private prerelease, export any offline-only changes you want to keep and remove the prerelease before installing. Sign in again and select your folders and offline storage. [Release checklist](RELEASE-CHECKLIST.md)
+Use a normal package upgrade if your installed RPM is already named `harbour-storagem`. If you still use a pre-1.0 DriveFish build, export offline-only changes before switching to Storage M. Sign in and set up offline storage after installing the new package.
 
 ## After installation
 
