@@ -98,10 +98,7 @@ void LiveAccount::receive(QProcess* p,bool exited){
                 append(QStringLiteral("DRIVEFISH_SAVED_SESSION_EXPIRED"),false);
                 stop(tr("The saved MEGA session has expired. Choose Sign in with password to reconnect."),false,true);
             } else if (output_==unavailable) {
-                if (nodeCacheRestored_) {
-                    OfflineVault::discardNodeCache(remembered_.profile());
-                    traceReconnect(QStringLiteral("DRIVEFISH_NODE_CACHE_DISCARDED_AFTER_FAILURE"));
-                }
+                // A remote error or timeout does not establish that the local snapshot is invalid.
                 append(QStringLiteral("DRIVEFISH_SAVED_SESSION_UNAVAILABLE"),false);
                 stop(tr("Could not reconnect to MEGA. Check your connection and retry."),false,true);
             }

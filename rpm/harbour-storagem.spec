@@ -5,7 +5,7 @@ Name: harbour-storagem
 %global __provides_exclude_from ^/usr/libexec/harbour-drivefishm/image-codecs/.*$
 # LibRaw ships beside the preview executable.
 %global __requires_exclude ^libraw_r[.]so[.][0-9]+([(]|$)
-Version: 0.39.25
+Version: 0.39.26
 Release: 1
 Summary: An unofficial Sailfish OS client for MEGA cloud storage
 Group: Qt/Qt
@@ -128,6 +128,9 @@ install -m 0644 COPYRIGHT %{buildroot}%{_datadir}/%{app_identity}/COPYRIGHT
 %{_datadir}/icons/hicolor/*/apps/%{name}.png
 
 %changelog
+* Fri Jan 01 2027 Newuser Storage M maintainers - 0.39.26-1
+- Save the MEGA node cache alongside SDK status data and allow slow tree loads to complete.
+
 * Fri Jan 01 2027 Newuser Storage M maintainers - 0.39.25-1
 - Refresh the open folder when MEGA has caught up after a cached reconnect.
 

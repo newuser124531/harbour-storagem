@@ -4,6 +4,7 @@
         Mock b;
         IO io{{timedResume,"REVOKE"},{},0};
         assert(mf::live::serve(b,io)==0);
+        assert(b.fetchedForResume);
         assert(io.output.find("READY\nRESUME-TIMING ")==0);
         assert(io.output.find("\nACTIVE\nREVOKED\n")!=std::string::npos);
         assert(io.output.find("synthetic")==std::string::npos);
@@ -12,6 +13,7 @@
         Mock b;b.fetchOk=false;
         IO io{{timedResume},{},0};
         assert(mf::live::serve(b,io)==5 && !b.logged && b.revokeCalls==0);
+        assert(b.fetchedForResume);
         assert(io.output.find("READY\nRESUME-TIMING ")==0);
         assert(io.output.find("\nRESUME-UNAVAILABLE\n")!=std::string::npos);
     }

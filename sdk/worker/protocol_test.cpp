@@ -7,6 +7,7 @@
 #include <vector>
 struct Mock:mf::session::BackendWithCache {
     bool logged=false,needMfa=false,fetchOk=true,revokeOk=true,resumeOk=true,suspendOk=true,accountDetailsOk=true;
+    bool fetchedForResume=false;
     bool extraDestination=false, canCreateLink=true, longListing=false;
     unsigned refusePasteAt=0, accessCalls=0, permissionChanges=0, purgeCalls=0, emptyCalls=0, restoreCalls=0;
     unsigned refuseRestoreAt=0, albumCalls=0, refuseAlbumAt=0;
@@ -107,7 +108,7 @@ struct Mock:mf::session::BackendWithCache {
         assert(!logged&&mf::accountAccess::link(link,true)&&mf::accountAccess::recoveryKey(key)&&std::string(password)=="fixture123");
         return mf::download::Result::Complete;
     }
-    bool fetch(){return logged&&fetchOk;}
+    bool fetch(bool resuming){fetchedForResume=resuming;return logged&&fetchOk;}
     mf::Result perform(mf::Operation op,const char* a=nullptr,const char* b=nullptr,const char* c=nullptr)override{
         if(op==mf::Operation::Login){++loginCalls;assert(std::string(a)=="user"&&std::string(b)=="secret");if(needMfa)return {true,mf::mfaRequired};logged=true;return {true,mf::ok};}
         if(op==mf::Operation::Mfa){++mfaCalls;assert(std::string(a)=="user"&&std::string(b)=="secret"&&std::string(c)=="123456");logged=true;return {true,mf::ok};}

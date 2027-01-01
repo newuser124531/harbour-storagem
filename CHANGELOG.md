@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.39.26
+
+- Identify the MEGA file-tree database by its schema so separate SDK status data no longer prevents caching.
+- Keep valid cached trees after transient reconnect failures and allow up to 60 seconds for the saved session to load the tree.
+
 ## 0.39.25
 
 - Show the first folder from the cached tree as soon as it is available, then refresh the open folder once MEGA has delivered the outstanding changes.

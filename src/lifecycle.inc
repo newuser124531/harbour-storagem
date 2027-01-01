@@ -182,5 +182,6 @@ void LiveAccount::submitPendingLogin(){
     if (reconnectClock_.isValid() && restoringSaved_)
         traceReconnect(QStringLiteral("DRIVEFISH_RECONNECT_WORKER_START_MS %1")
             .arg(reconnectClock_.elapsed()-reconnectWorkerAt_));
-    submitted_=true;emit clearInput();send(pendingLogin_,LoginReply,85000);
+    // The saved session may need 25 seconds for sign-in, 5 to settle, and 60 for the tree.
+    submitted_=true;emit clearInput();send(pendingLogin_,LoginReply,restoringSaved_?100000:85000);
 }

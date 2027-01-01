@@ -123,6 +123,12 @@ int main(int argc,char** argv){
     assert(nodeRam.isValid());
     const auto sdk=QDir(nodeRam.path()).filePath("sdk-1");
     assert(mkdir(QFile::encodeName(sdk).constData(),0700)==0);
+    const auto statusFile=QStringLiteral("megaclient_statecache17_status_test-session.db");
+    sqlite3* statusDatabase=nullptr;
+    assert(sqlite3_open(QFile::encodeName(QDir(sdk).filePath(statusFile)).constData(),&statusDatabase)==SQLITE_OK);
+    assert(sqlite3_exec(statusDatabase,"CREATE TABLE statecache(id INTEGER PRIMARY KEY, content BLOB);",
+                        nullptr,nullptr,nullptr)==SQLITE_OK);
+    assert(sqlite3_close(statusDatabase)==SQLITE_OK);
     sqlite3* liveDatabase=nullptr;
     assert(sqlite3_open(QFile::encodeName(QDir(sdk).filePath(nodeFile)).constData(),&liveDatabase)==SQLITE_OK);
     assert(sqlite3_exec(liveDatabase,"PRAGMA journal_mode=WAL; PRAGMA wal_autocheckpoint=0;"
@@ -136,6 +142,7 @@ int main(int argc,char** argv){
     assert(!ciphertext.contains("private-node-fixture")&&!ciphertext.contains(nodeFile.toUtf8()));
     QTemporaryDir warmRam(QStringLiteral("/dev/shm/storagem-cache-warm-XXXXXX"));
     assert(warmRam.isValid() && vault.restoreNodeCache(warmRam.path(),nodeContext));
+    assert(!QFile::exists(QDir(warmRam.path()).filePath("resume-node-cache/"+statusFile)));
     sqlite3* restoredDatabase=nullptr;
     const auto restoredFile=QDir(warmRam.path()).filePath("resume-node-cache/"+nodeFile);
     assert(sqlite3_open_v2(QFile::encodeName(restoredFile).constData(),&restoredDatabase,

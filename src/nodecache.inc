@@ -39,7 +39,7 @@ std::unique_ptr<sqlite3, decltype(&sqlite3_close)> openNodeDatabase(const QStrin
     return {db, &sqlite3_close};
 }
 
-int nodeDatabasePragma(sqlite3* db, const char* query)
+int nodeDatabaseInt(sqlite3* db, const char* query)
 {
     sqlite3_stmt* statement = nullptr;
     if (sqlite3_prepare_v2(db, query, -1, &statement, nullptr) != SQLITE_OK) return 0;
@@ -55,8 +55,8 @@ bool snapshotNodes(const QString& source, const QString& destination)
     auto from = openNodeDatabase(source, SQLITE_OPEN_READONLY);
     auto to = openNodeDatabase(destination, SQLITE_OPEN_READWRITE | SQLITE_OPEN_CREATE);
     if (!from || !to) return false;
-    const int pageSize = nodeDatabasePragma(from.get(), "PRAGMA page_size");
-    const int pageCount = nodeDatabasePragma(from.get(), "PRAGMA page_count");
+    const int pageSize = nodeDatabaseInt(from.get(), "PRAGMA page_size");
+    const int pageCount = nodeDatabaseInt(from.get(), "PRAGMA page_count");
     if (pageSize <= 0 || pageCount <= 0 || qint64(pageSize) * pageCount > nodeCacheLimit ||
         sqlite3_exec(to.get(), "PRAGMA temp_store=MEMORY", nullptr, nullptr, nullptr) != SQLITE_OK)
         return false;
@@ -141,6 +141,11 @@ bool OfflineVault::saveNodeCache(const QString& ram, const QByteArray& context) 
     QFileInfo source;
     for (const auto& entry : sdk.entryInfoList(QDir::Files | QDir::NoSymLinks)) {
         if (!nodeCacheName(entry.fileName())) continue;
+        // The SDK gives its status and transfer databases the same filename prefix.
+        // Only the file-tree database has a nodes table.
+        auto database = openNodeDatabase(entry.filePath(), SQLITE_OPEN_READONLY);
+        if (!database || !nodeDatabaseInt(database.get(),
+            "SELECT EXISTS(SELECT 1 FROM sqlite_master WHERE type='table' AND name='nodes')")) continue;
         if (source.exists()) return false;
         source = entry;
     }

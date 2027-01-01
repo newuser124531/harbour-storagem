@@ -16,9 +16,9 @@ public:
         result_ = {true, error ? error->getErrorCode() : unknown};
         changed_.notify_one();
     }
-    Result wait() {
+    Result wait(std::chrono::seconds timeout = std::chrono::seconds(25)) {
         std::unique_lock<std::mutex> lock(mutex_);
-        changed_.wait_for(lock, std::chrono::seconds(25), [this]{return result_.completed;});
+        changed_.wait_for(lock, timeout, [this]{return result_.completed;});
         return result_;
     }
 };

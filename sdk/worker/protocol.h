@@ -1055,7 +1055,7 @@ template<class B,class IO> int serve(B& sdk,IO& io,session::SettleTime settle=st
         // Only confirm sign-in after an authenticated node fetch. On failure
         // attempt remote revocation before returning the generic failure.
         const auto fetchStarted = timedResume ? Clock::now() : Clock::time_point{};
-        const bool fetched = sdk.fetch();
+        const bool fetched = sdk.fetch(resuming);
         if (timedResume && !reportResume(milliseconds(fetchStarted))) return 3;
         if(!fetched){
             if(sdk.loggedIn())sdk.perform(resuming ? Operation::Suspend : Operation::Revoke);

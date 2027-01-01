@@ -280,12 +280,12 @@ class Live final:public mf::session::BackendWithCache, public mf::drive::Backend
         }while(std::chrono::steady_clock::now()<until);
         return false;
     }
-    template<class Start> mf::Result call(Start start){
+    template<class Start> mf::Result call(Start start, std::chrono::seconds timeout = std::chrono::seconds(25)){
         if(!api_||poisoned_||listeners_.size()>=128)return {false,mf::unknown};
         try{
             listeners_.push_back(std::make_unique<mf::Request>());
             start(listeners_.back().get());
-            auto result=listeners_.back()->wait();
+            auto result=listeners_.back()->wait(timeout);
             if(!result.completed)poisoned_=true;
             return result;
         }catch(...){poisoned_=true;return {false,mf::unknown};}
@@ -344,10 +344,14 @@ public:
             }
         });
     }
-    bool fetch(){
+    bool fetch(bool resuming){
         if(!loggedIn())return false;
         mf::drive::MegaDrive drive(*api_);
-        return mf::session::success(call([&](mf::Request* listener){if(!drive.requestFetch(*listener))throw std::runtime_error("fetch");}));
+        // A saved session without a usable snapshot may have to fetch the whole tree.
+        const auto timeout = std::chrono::seconds(resuming ? 60 : 25);
+        return mf::session::success(call([&](mf::Request* listener){
+            if(!drive.requestFetch(*listener))throw std::runtime_error("fetch");
+        }, timeout));
     }
     bool list(const std::string& folder,std::size_t offset,mf::drive::Page& page)override{
         if(!loggedIn())return false;
