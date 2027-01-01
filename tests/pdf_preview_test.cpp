@@ -1,4 +1,5 @@
 #include "../src/pdfpreview.h"
+#include <QDir>
 #include <QFile>
 #include <QTemporaryDir>
 #include <cassert>
@@ -7,7 +8,8 @@ int main()
 {
     QTemporaryDir directory;
     assert(directory.isValid());
-    QFile pdf(directory.filePath(QStringLiteral("page.pdf")));
+    const QDir fixtures(directory.path());
+    QFile pdf(fixtures.filePath(QStringLiteral("page.pdf")));
     assert(pdf.open(QIODevice::WriteOnly));
     QByteArray contents("%PDF-1.4\n");
     const QList<QByteArray> objects = {
@@ -34,5 +36,5 @@ int main()
     assert(qBlue(first.image.pixel(first.image.width() / 3, first.image.height() * 5 / 6)) == 255);
     assert(qRed(first.image.pixel(first.image.width() / 3, first.image.height() * 5 / 6)) == 0);
     assert(mf::renderPdfPage(pdf.fileName(), 2, {}).image.isNull());
-    assert(mf::renderPdfPage(directory.filePath(QStringLiteral("missing.pdf")), 0, {}).image.isNull());
+    assert(mf::renderPdfPage(fixtures.filePath(QStringLiteral("missing.pdf")), 0, {}).image.isNull());
 }
