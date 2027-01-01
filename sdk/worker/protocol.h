@@ -121,6 +121,16 @@ template<class B,class IO> int serve(B& sdk,IO& io,session::SettleTime settle=st
         line.clear();if(!io.read(line.data(),line.capacity()))return 3;
         const char* cmd=line.get();
         bool resuming = false;
+        bool timedResume = false;
+        using Clock = std::chrono::steady_clock;
+        const auto milliseconds = [](Clock::time_point since) {
+            return std::chrono::duration_cast<std::chrono::milliseconds>(Clock::now()-since).count();
+        };
+        long long resumeMs = 0;
+        const auto reportResume = [&](long long treeMs) {
+            return !timedResume || io.reply("RESUME-TIMING " + std::to_string(resumeMs) +
+                                            ' ' + std::to_string(treeMs) + '\n');
+        };
         if (state == New) {
             const auto access = handleAccountAccess(sdk, io, line);
             if (access) {
@@ -135,11 +145,17 @@ template<class B,class IO> int serve(B& sdk,IO& io,session::SettleTime settle=st
             if(r.completed&&r.code==mfaRequired&&!sdk.loggedIn()){state=Mfa;if(!io.reply("MFA\n"))return 3;continue;}
             email.clear();password.clear();
             if(!session::success(r)||!session::awaitState(sdk,true,settle)){io.reply("LOGIN-FAILED\n");return 5;}
-        }else if(state==New&&!std::strncmp(cmd,"RESUME ",7)){
+        }else if(state==New&&(!std::strncmp(cmd,"RESUME ",7)||!std::strncmp(cmd,"RESUME-TIMED ",13))){
+            timedResume = !std::strncmp(cmd,"RESUME-TIMED ",13);
+            const auto* payload = cmd + (timedResume ? 13 : 7);
             session::Input<account::maxToken> token;
-            if(!credential(cmd+7,std::strlen(cmd+7),token.data(),token.capacity())||!account::token(token.get(),std::strlen(token.get())))return 4;
+            if(!credential(payload,std::strlen(payload),token.data(),token.capacity())||!account::token(token.get(),std::strlen(token.get())))return 4;
+            const auto started = timedResume ? Clock::now() : Clock::time_point{};
             line.clear();auto r=sdk.perform(Operation::Restore,token.get());token.clear();
-            if(!session::success(r)||!session::awaitState(sdk,true,settle)){
+            const bool accepted = session::success(r) && session::awaitState(sdk,true,settle);
+            if (timedResume) resumeMs = milliseconds(started);
+            if(!accepted){
+                if (!reportResume(0)) return 3;
                 io.reply(r.completed && r.code == invalidSession ? "RESUME-EXPIRED\n" : "RESUME-UNAVAILABLE\n");
                 return 5;
             }
@@ -1038,7 +1054,10 @@ template<class B,class IO> int serve(B& sdk,IO& io,session::SettleTime settle=st
         }else return 4;
         // Only confirm sign-in after an authenticated node fetch. On failure
         // attempt remote revocation before returning the generic failure.
-        if(!sdk.fetch()){
+        const auto fetchStarted = timedResume ? Clock::now() : Clock::time_point{};
+        const bool fetched = sdk.fetch();
+        if (timedResume && !reportResume(milliseconds(fetchStarted))) return 3;
+        if(!fetched){
             if(sdk.loggedIn())sdk.perform(resuming ? Operation::Suspend : Operation::Revoke);
             io.reply(resuming ? "RESUME-UNAVAILABLE\n" : "LOGIN-FAILED\n");
             return 5;

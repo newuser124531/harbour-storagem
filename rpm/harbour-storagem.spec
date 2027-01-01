@@ -5,7 +5,7 @@ Name: harbour-storagem
 %global __provides_exclude_from ^/usr/libexec/harbour-drivefishm/image-codecs/.*$
 # LibRaw ships beside the preview executable.
 %global __requires_exclude ^libraw_r[.]so[.][0-9]+([(]|$)
-Version: 0.39.22
+Version: 0.39.24
 Release: 1
 Summary: An unofficial Sailfish OS client for MEGA cloud storage
 Group: Qt/Qt
@@ -26,6 +26,7 @@ BuildRequires: pkgconfig(gstreamer-app-1.0)
 BuildRequires: pkgconfig(gstreamer-video-1.0)
 BuildRequires: pkgconfig(Qt5Core)
 BuildRequires: pkgconfig(zlib)
+BuildRequires: pkgconfig(sqlite3)
 BuildRequires: pkgconfig(Qt5Gui)
 BuildRequires: pkgconfig(Qt5Quick)
 BuildRequires: pkgconfig(Qt5Qml)
@@ -77,7 +78,7 @@ qt_cflags="$(pkg-config --cflags Qt5Core)"
 qt_cflags="$(printf '%s\n' "$qt_cflags" | sed -E 's/(^|[[:space:]])-I/\1-isystem /g')"
 c++ -std=c++11 -fPIC -O2 -Wall -Wextra -Werror $qt_cflags -Isdk-artifacts/vault-crypto/include \
     tests/offline_vault_test.cpp src/offlinevault.cpp sdk-artifacts/vault-crypto/libsodium.a \
-    $(pkg-config --libs Qt5Core) -pthread -o drivefish-offline-test
+    $(pkg-config --libs Qt5Core sqlite3) -pthread -o drivefish-offline-test
 ./drivefish-offline-test
 c++ -std=c++11 -fPIC -O2 -Wall -Wextra -Werror $qt_cflags \
     tests/office_reader_test.cpp src/officereader.cpp $(pkg-config --libs Qt5Core zlib) -o drivefish-office-test
@@ -127,6 +128,12 @@ install -m 0644 COPYRIGHT %{buildroot}%{_datadir}/%{app_identity}/COPYRIGHT
 %{_datadir}/icons/hicolor/*/apps/%{name}.png
 
 %changelog
+* Fri Jan 01 2027 Newuser Storage M maintainers - 0.39.24-1
+- Cache the file tree by default and make reconnect timing opt-in.
+
+* Fri Jan 01 2027 Newuser Storage M maintainers - 0.39.23-1
+- Measure saved reconnect stages and protect an optional per-account MEGA node cache.
+
 * Thu Dec 31 2026 Newuser Storage M maintainers - 0.39.21-1
 - Rename the app and RPM, refresh the launcher icon, and keep existing account and offline data identities.
 

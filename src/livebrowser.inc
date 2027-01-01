@@ -7,6 +7,7 @@ void LiveAccount::receive(QProcess* p,bool exited){
     if(!foreground()&&!backgroundCommand(expected_)&&!(syncing()&&canRunBackgroundSync())&&
        !(exited&&(expected_==LogoutReply||expected_==SessionReply||expected_==SwitchReply)))return;
     output_.append(p->readAllStandardOutput());
+    if (readReconnectTiming()) return;
     if(handleUploadAdmission(exited)||handleAccountAccessReply(exited)||handleAccountReply(exited)||handleSharingReply(exited)||handleSyncReply(exited)||
        handleFileRequestReply(exited)||handleFileRequestCatalogReply(exited)||handleMediaReply(exited)||
        handleVaultReply(exited)||handleCloudReply(exited)||handleQueuedUploadReply(exited)||
@@ -93,9 +94,14 @@ void LiveAccount::receive(QProcess* p,bool exited){
             return;
         } else if (restoringSaved_ && (expired.startsWith(output_) || unavailable.startsWith(output_))) {
             if (output_==expired) {
+                OfflineVault::discardNodeCache(remembered_.profile());
                 append(QStringLiteral("DRIVEFISH_SAVED_SESSION_EXPIRED"),false);
                 stop(tr("The saved MEGA session has expired. Choose Sign in with password to reconnect."),false,true);
             } else if (output_==unavailable) {
+                if (nodeCacheRestored_) {
+                    OfflineVault::discardNodeCache(remembered_.profile());
+                    traceReconnect(QStringLiteral("DRIVEFISH_NODE_CACHE_DISCARDED_AFTER_FAILURE"));
+                }
                 append(QStringLiteral("DRIVEFISH_SAVED_SESSION_UNAVAILABLE"),false);
                 stop(tr("Could not reconnect to MEGA. Check your connection and retry."),false,true);
             }
@@ -122,6 +128,7 @@ void LiveAccount::receive(QProcess* p,bool exited){
             status_.clear();
             if (restored) storageStatus_ = offline_.ready() ? tr("Saved sign-in and encrypted offline storage unlocked.") :
                                                            tr("Signed in. Encrypted offline storage could not be opened.");
+            if (reconnectClock_.isValid()) reconnectAccountAt_ = reconnectClock_.elapsed();
             requestAccount(true);
             append(restored ? QStringLiteral("DRIVEFISH_SAVED_SESSION_CONNECTED") :
                                QStringLiteral("DRIVEFISH_LOGIN_CONNECTED"),false);
@@ -137,6 +144,7 @@ void LiveAccount::receive(QProcess* p,bool exited){
     }
     else if(kind==PageReply){
         const bool unavailable = output_ == "DRIVE-ERROR\n";
+        const bool firstReconnectFolder = reconnectRootPending_ && requested_ == "ROOT";
         if (unavailable) {
             entries_.clear(); browserEntries_.clear(); browserRows_.clear(); browserSelection_.clear(); browserPages_=browserStart_=0;
             title_.clear(); id_.clear(); parent_.clear(); offset_=total_=0;
@@ -153,6 +161,7 @@ void LiveAccount::receive(QProcess* p,bool exited){
         }
         else if (unavailable) append(tr("View unavailable; reopen the cloud drive."));
         else append(QStringLiteral("DRIVEFISH_DIRECTORY_LOADED"),false);
+        if (firstReconnectFolder) finishReconnect(!unavailable);
         return;
     }
     else if ((kind == DownloadReply || kind == UploadReply) && queuedTransfer_) {
@@ -347,7 +356,10 @@ void LiveAccount::receive(QProcess* p,bool exited){
     else if(kind==LogoutReply){
         const bool revokeSaved = usingSavedSession_;
         stop(tr("Signed out of MEGA."),true);
-        if (revokeSaved) remembered_.markRevoked();
+        if (revokeSaved) {
+            OfflineVault::discardNodeCache(remembered_.profile());
+            remembered_.markRevoked();
+        }
         qInfo("DRIVEFISH_REMOTE_LOGOUT_COMPLETE");
         return;
     }

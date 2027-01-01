@@ -61,6 +61,9 @@ public:
     bool commit(const QString& account, const Copy& copy);
     bool remove(const QString& id);
     static bool purgeProfileCopies(const QString& slot, bool checkOnly=false);
+    bool restoreNodeCache(const QString& ram, const QByteArray& context) const;
+    bool saveNodeCache(const QString& ram, const QByteArray& context) const;
+    static void discardNodeCache(const QString& slot);
     bool decrypt(const QString& copyId, const QString& objectId, const QString& destination,
                  QString& name, quint64& bytes) const;
     QJsonObject fileRequests() const{return fileRequests_;}

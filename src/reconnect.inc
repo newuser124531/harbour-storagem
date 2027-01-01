@@ -1,0 +1,121 @@
+// The SSH helper requests one foreground trace through the app's config directory.
+void LiveAccount::startReconnectTrace()
+{
+    finishReconnectTrace();
+    const QDir directory(QStandardPaths::writableLocation(QStandardPaths::AppConfigLocation)
+                         + QStringLiteral("/reconnect-debug"));
+    struct stat info{};
+    const auto path = QFile::encodeName(directory.path());
+    if (lstat(path.constData(), &info) || !S_ISDIR(info.st_mode) ||
+        info.st_uid != geteuid() || (info.st_mode & 0777) != 0700) return;
+    QFile request(directory.filePath(QStringLiteral("request")));
+    const QFileInfo requestInfo(request);
+    if (!requestInfo.isFile() || requestInfo.isSymLink() || requestInfo.ownerId() != geteuid() ||
+        requestInfo.size() != 5 || !request.open(QIODevice::ReadOnly)) return;
+    const auto mode = request.read(5);
+    request.close();
+    if ((mode != "cold\n" && mode != "warm\n") || !request.remove()) return;
+
+    const auto report = QFile::encodeName(directory.filePath(QStringLiteral("report")));
+    const int fd = open(report.constData(), O_WRONLY | O_APPEND | O_CLOEXEC | O_NOFOLLOW | O_NONBLOCK);
+    if (fd < 0) return;
+    if (fstat(fd, &info) || !S_ISREG(info.st_mode) || info.st_uid != geteuid() ||
+        (info.st_mode & 0777) != 0600 || info.st_nlink != 1 || info.st_size != 0 ||
+        !reconnectTrace_.open(fd, QIODevice::WriteOnly, QFileDevice::AutoCloseHandle)) {
+        close(fd);
+        return;
+    }
+    bypassNodeCache_ = mode == "cold\n";
+    reconnectSecretsMs_ = reconnectWorkerAt_ = 0;
+    reconnectAccountAt_ = reconnectFolderAt_ = -1;
+    reconnectTimingReceived_ = false;
+    reconnectClock_.start();
+    traceReconnect(QStringLiteral("DRIVEFISH_RECONNECT_TRACE_START %1").arg(QString::fromLatin1(mode.trimmed())));
+}
+
+void LiveAccount::traceReconnect(const QString& marker)
+{
+    if (!reconnectTrace_.isOpen()) return;
+    reconnectTrace_.write(marker.toLatin1() + '\n');
+    reconnectTrace_.flush();
+    storageDiagnostic(marker);
+}
+
+void LiveAccount::finishReconnectTrace()
+{
+    if (!reconnectTrace_.isOpen()) return;
+    traceReconnect(QStringLiteral("DRIVEFISH_RECONNECT_TRACE_DONE"));
+    reconnectTrace_.close();
+}
+
+// The worker emits this frame only on a traced reconnect. It contains elapsed
+// milliseconds and is parsed separately from the authentication result.
+bool LiveAccount::readReconnectTiming()
+{
+    if (!reconnectClock_.isValid() || !restoringSaved_ || expected_ != LoginReply) return false;
+    const QByteArray prefix("RESUME-TIMING ");
+    if (prefix.startsWith(output_)) return true;
+    if (!output_.startsWith(prefix)) return false;
+    const auto newline = output_.indexOf('\n');
+    if (newline < 0 && output_.size() <= 32) return true;
+
+    if (newline < 0 || newline > 31 || reconnectTimingReceived_) {
+        stop(tr("Unexpected login reply."));
+        return true;
+    }
+    const auto fields = output_.mid(prefix.size(), newline - prefix.size()).split(' ');
+    if (fields.size() != 2) {
+        stop(tr("Unexpected login reply."));
+        return true;
+    }
+    bool loginOk = false, treeOk = false;
+    const auto loginMs = fields.at(0).toInt(&loginOk);
+    const auto treeMs = fields.at(1).toInt(&treeOk);
+    if (!loginOk || !treeOk || loginMs < 0 || treeMs < 0 || loginMs > 85000 || treeMs > 85000 ||
+        fields.at(0) != QByteArray::number(loginMs) || fields.at(1) != QByteArray::number(treeMs)) {
+        stop(tr("Unexpected login reply."));
+        return true;
+    }
+    reconnectTimingReceived_ = true;
+    output_.remove(0, newline + 1);
+    traceReconnect(QStringLiteral("DRIVEFISH_RECONNECT_MEGA_SESSION_MS %1 TREE_MS %2").arg(loginMs).arg(treeMs));
+    return output_.isEmpty();
+}
+
+void LiveAccount::finishReconnect(bool ready)
+{
+    reconnectRootPending_ = false;
+    bypassNodeCache_ = false;
+    if (reconnectClock_.isValid()) {
+        const auto total = reconnectClock_.elapsed();
+        reconnectClock_.invalidate();
+        traceReconnect(ready ? QStringLiteral("DRIVEFISH_RECONNECT_FIRST_FOLDER_MS %1 TOTAL_MS %2")
+            .arg(total - reconnectFolderAt_).arg(total)
+            : QStringLiteral("DRIVEFISH_RECONNECT_STOPPED_MS %1").arg(total));
+    }
+    if (!ready || nodeCacheContext_.isEmpty() || !cache_) {
+        if (ready) traceReconnect(QStringLiteral("DRIVEFISH_NODE_CACHE_SAVE_SKIPPED"));
+        finishReconnectTrace();
+        return;
+    }
+
+    // Save after the first listing. Benchmarking never controls cache eligibility.
+    const auto ram = cache_->path();
+    QTimer::singleShot(1000, this, [this, ram] {
+        if (!cache_ || cache_->path() != ram) return;
+        if (!foreground() || screenOff_ || touchLocked_ || !active() || nodeCacheContext_.isEmpty() ||
+            !offline_.ready() || offline_.slot_ != remembered_.profile() ||
+            accountIdentity_.isEmpty() || offline_.account() != accountIdentity_) {
+            traceReconnect(QStringLiteral("DRIVEFISH_NODE_CACHE_SAVE_SKIPPED"));
+            finishReconnectTrace();
+            return;
+        }
+        QElapsedTimer timer;
+        if (reconnectTrace_.isOpen()) timer.start();
+        const bool saved = offline_.saveNodeCache(ram, nodeCacheContext_);
+        if (timer.isValid())
+            traceReconnect(saved ? QStringLiteral("DRIVEFISH_NODE_CACHE_SAVED_MS %1").arg(timer.elapsed())
+                                 : QStringLiteral("DRIVEFISH_NODE_CACHE_SAVE_SKIPPED"));
+        finishReconnectTrace();
+    });
+}

@@ -9,3 +9,9 @@
 ## Reporting problems
 
 Include the Newuser Storage M version, Sailfish OS version, phone model, steps to reproduce, and what you expected. Open **Settings → About → Copy diagnostic report** immediately after the issue if it is relevant. If saved sign-in is blocked, pull down **Settings** on the sign-in screen to reach About. Review the report before posting. Use private reporting for suspected security problems. [GitHub Issues](https://github.com/newuser124531/harbour-storagem/issues) · [Security reporting](../SECURITY.md)
+
+### Diagnose a slow saved reconnect
+
+From the source checkout, run `bash tools/reconnect-debug.sh defaultuser@JOLLA cold`. When the script is ready, fully close and reopen Storage M, and keep the phone unlocked. Wait for the report, then repeat with `warm`, using the same account and network. The cold run skips reading the snapshot and can still refresh it after the first folder loads. The warm run uses normal cache behaviour. Both runs use the normal saved sign-in.
+
+Compare `TREE_MS` and `TOTAL_MS`. `STAGED 1` confirms the encrypted snapshot was decrypted into the SDK's RAM directory for that run. The other timings show time spent in Sailfish Secrets, on local setup, restoring the session with MEGA, verifying the account, and opening the first folder. Run one trace at a time.

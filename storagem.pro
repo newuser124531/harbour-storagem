@@ -8,7 +8,7 @@ DEFINES += DRIVEFISH_VERSION=$$DRIVEFISH_VERSION
 DISTFILES += VERSION qml/pages/ProfileCleanupDialog.qml rpm/DriveFishSecurityCode.permission
 SOURCES += src/devicecoderequest.cpp
 HEADERS += src/devicecoderequest.h
-PKGCONFIG += sailfishapp sailfishsecrets zlib
+PKGCONFIG += sailfishapp sailfishsecrets zlib sqlite3
 INCLUDEPATH += /usr/include/Sailfish
 VAULT_CRYPTO = $$PWD/sdk-artifacts/vault-crypto
 !exists($$VAULT_CRYPTO/libsodium.a): error("Missing verified vault crypto build inputs")
@@ -38,7 +38,7 @@ icon172.path = /usr/share/icons/hicolor/172x172/apps
 INSTALLS += icon172
 DISTFILES += qml/StartupError.qml tests/qml_syntax.cpp tools/check-qml.sh src/lifecycle.inc src/livebrowser.inc qml/pages/CloudWorkspace.qml qml/pages/CloudFileRow.qml qml/pages/FileActionDialog.qml qml/pages/UploadDialog.qml qml/pages/SettingsPage.qml qml/pages/LiveAccountPage.qml qml/harbour-drivefishm.qml qml/cover/CoverPage.qml harbour-storagem.desktop rpm/harbour-storagem.spec
 
-DISTFILES += src/vaultstorage.inc src/offlinesync.inc sdk/vault/envelope.h qml/pages/OfflinePage.qml qml/pages/CloudBrowserPage.qml src/accountgui.inc qml/layout.js qml/components/MFIcon.qml qml/components/HubRow.qml qml/components/HeaderAction.qml qml/components/AccountCard.qml qml/pages/CloudGridTile.qml qml/pages/ItemActionsPage.qml qml/pages/CreatePage.qml qml/pages/TransfersPage.qml qml/pages/SessionDialog.qml
+DISTFILES += src/vaultstorage.inc src/reconnect.inc src/nodecache.inc src/offlinesync.inc sdk/vault/envelope.h qml/pages/OfflinePage.qml qml/pages/CloudBrowserPage.qml src/accountgui.inc qml/layout.js qml/components/MFIcon.qml qml/components/HubRow.qml qml/components/HeaderAction.qml qml/components/AccountCard.qml qml/pages/CloudGridTile.qml qml/pages/ItemActionsPage.qml qml/pages/CreatePage.qml qml/pages/TransfersPage.qml qml/pages/SessionDialog.qml
 
 HEADERS += src/foldersync.h sdk/worker/sync_decision.h sdk/worker/mirror_wire.h sdk/worker/sharing.h
 DISTFILES += src/foldersync.inc src/sharing.inc sdk/backend/live_sharing.inc

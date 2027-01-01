@@ -1,11 +1,51 @@
+import os
 import pathlib
 import subprocess
 import tempfile
+import time
 import unittest
 import shutil
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 
 class LifecycleTests(unittest.TestCase):
+    def test_reconnect_trace_collects_one_attempt_and_only_cleans_its_files(self):
+        with tempfile.TemporaryDirectory() as td:
+            home = pathlib.Path(td)
+            config = home / '.config/org.drivefish/DriveFishForMega'
+            config.mkdir(parents=True)
+            journal = config / 'remembered-session-v1.ini'
+            journal.write_text('untouched')
+            ssh = home / 'ssh'
+            ssh.write_text('#!/bin/sh\n[ "$1" = -T ] && [ "$2" = -- ] && [ "$3" = jolla ] || exit 99\nexec sh -c "$4"\n')
+            ssh.chmod(0o700)
+            env = dict(os.environ, HOME=str(home), XDG_CONFIG_HOME=str(home / '.config'),
+                       PATH=str(home) + os.pathsep + os.environ['PATH'])
+            command = ['bash', ROOT / 'tools/reconnect-debug.sh', 'jolla', 'cold']
+            with subprocess.Popen(command, env=env, text=True, stdout=subprocess.PIPE,
+                                  stderr=subprocess.PIPE) as collector:
+                trace = config / 'reconnect-debug'
+                request = trace / 'request'
+                deadline = time.monotonic() + 5
+                try:
+                    while not request.is_file() and time.monotonic() < deadline:
+                        time.sleep(0.02)
+                    self.assertEqual(request.read_text(), 'cold\n')
+                    self.assertEqual(trace.stat().st_mode & 0o777, 0o700)
+                    request.unlink()
+                    report = trace / 'report'
+                    self.assertEqual(report.stat().st_mode & 0o777, 0o600)
+                    report.write_text('DRIVEFISH_RECONNECT_TRACE_START cold\n'
+                                      'DRIVEFISH_RECONNECT_MEGA_SESSION_MS 15 TREE_MS 200\n'
+                                      'DRIVEFISH_RECONNECT_TRACE_DONE\n')
+                    stdout, stderr = collector.communicate(timeout=5)
+                    self.assertEqual(collector.returncode, 0, stderr)
+                    self.assertIn('DRIVEFISH_RECONNECT_MEGA_SESSION_MS 15 TREE_MS 200', stdout)
+                    self.assertFalse(trace.exists())
+                    self.assertEqual(journal.read_text(), 'untouched')
+                finally:
+                    if collector.poll() is None:
+                        collector.terminate()
+
     @unittest.skipUnless(shutil.which('c++'),'C++ compiler required')
     def test_lifecycle_boundaries(self):
         source=r'''

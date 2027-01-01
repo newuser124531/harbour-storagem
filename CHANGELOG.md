@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.39.24
+
+- Create and reuse the encrypted MEGA file-tree cache by default for eligible saved sign-ins.
+- Collect saved reconnect timings on demand with a one-shot cold or warm diagnostic over SSH.
+
+## 0.39.23
+
+- Add saved reconnect timings for Sailfish Secrets, MEGA session restoration, file-tree loading, account verification, and the first folder.
+- Reuse an encrypted account-specific MEGA node cache when measurements show that file-tree loading dominated a cold reconnect.
+
 ## 0.39.22
 
 - Refresh the repository documentation and Newuser artwork.

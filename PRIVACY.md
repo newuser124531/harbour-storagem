@@ -6,8 +6,10 @@ Passwords and two-factor codes pass through memory during sign-in. If you choose
 
 Exports and local mirrors are ordinary files governed by Sailfish permissions. A public link can grant access to the recipient. The app uses the selected settings when transfers, backups, or unattended sync are enabled.
 
+After a successful saved reconnect, the app can retain an authenticated, encrypted copy of the MEGA SDK file-tree database in its private data directory. The cache is limited to 16 MiB of database data per saved profile, and is tied to that saved session. Snapshots older than seven days are discarded on the next read. The app opens the decrypted database only in private RAM, with the vault key obtained through Sailfish Secrets. It still verifies the session with MEGA before opening the drive.
+
 In-app previews and native edits use private RAM copies. Newuser Storage M sends an edited file to MEGA only after you choose **Upload version** or **Save a copy**. Leaving the edit workflow or locking the phone releases its temporary files.
 
 **Open with…** normally passes a temporary decrypted copy to a Sailfish handler from a hidden, owner-only folder. The receiving app can read it and may keep its own copy. Newuser Storage M clears its temporary copy on return, when the display locks or switches off, when the app closes normally, or after five minutes. A later launch can clear stale temporary copies. Files above the temporary preview limit open from an export in Downloads.
 
-**Copy diagnostic report** puts build and device information, the secure-storage journal phase, and operation results on the clipboard. It excludes credentials, account identifiers, file names, and raw system logs. Review diagnostic information before sharing it.
+**Copy diagnostic report** puts build and device information, the secure-storage journal phase, and operation results on the clipboard. The optional SSH reconnect diagnostic collects elapsed times and cache results for one attempt. Both exclude credentials, account identifiers, file names, and raw system logs. Review diagnostic information before sharing it.

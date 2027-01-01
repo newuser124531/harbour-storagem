@@ -5,6 +5,7 @@
 #include <QProcess>
 #include <QTimer>
 #include <QElapsedTimer>
+#include <QFile>
 #include <QFileSystemWatcher>
 #include <QTemporaryDir>
 #include <QStringList>
@@ -570,6 +571,22 @@ private:
     void resumeRemembered(const QByteArray& token);
     void openSavedVault(const QString& slot,const QByteArray& key);
     void storageDiagnostic(const QString& marker);
+    void startReconnectTrace();
+    void traceReconnect(const QString& marker);
+    void finishReconnectTrace();
+    bool readReconnectTiming();
+    void finishReconnect(bool ready);
+    QFile reconnectTrace_;
+    QElapsedTimer reconnectClock_;
+    qint64 reconnectSecretsMs_ = 0;
+    qint64 reconnectWorkerAt_ = 0;
+    qint64 reconnectAccountAt_ = -1;
+    qint64 reconnectFolderAt_ = -1;
+    bool reconnectTimingReceived_ = false;
+    bool reconnectRootPending_ = false;
+    bool bypassNodeCache_ = false;
+    QByteArray nodeCacheContext_;
+    bool nodeCacheRestored_ = false;
     bool protectSavedMemory();
     bool recordTransfer(bool download,bool success,const QString& result,const QJsonArray* jobs=nullptr);
     bool openDownload(const QString& name);

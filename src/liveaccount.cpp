@@ -17,6 +17,7 @@
 #include <QRegularExpression>
 #include <QSaveFile>
 #include <cerrno>
+#include <fcntl.h>
 #include "workerreply.h"
 #include "session_lifecycle.h"
 #include "../sdk/worker/account_wire.h"
@@ -258,6 +259,14 @@ std::unique_ptr<QTemporaryDir> LiveAccount::privateRamDirectory() const{
 }
 bool LiveAccount::prepareCache(){
     cache_=privateRamDirectory();
+    QElapsedTimer timer;
+    if (reconnectClock_.isValid()) timer.start();
+    if (cache_ && !bypassNodeCache_ && !nodeCacheContext_.isEmpty())
+        nodeCacheRestored_ = offline_.restoreNodeCache(cache_->path(), nodeCacheContext_);
+    if (timer.isValid())
+        traceReconnect(QStringLiteral("DRIVEFISH_NODE_CACHE_RESTORE_MS %1 STAGED %2")
+            .arg(timer.elapsed()).arg(nodeCacheRestored_ ? 1 : 0));
+    if (reconnectClock_.isValid()) reconnectWorkerAt_ = reconnectClock_.elapsed();
     writeTransferLimits();
     return bool(cache_);
 }
@@ -784,6 +793,9 @@ void LiveAccount::cancel()
     if(process_)stop(tr("Session ended."));
 }
 void LiveAccount::stop(const QString& reason,bool revoked,bool retained){
+    finishReconnect(false);
+    wipe(nodeCacheContext_);
+    nodeCacheRestored_ = false;
     rememberAfterLogin_ = false;
     previewEditUpload_ = 0;
     if(!revoked)keepUploadProgress();
@@ -968,6 +980,7 @@ void LiveAccount::clearProgress()
     emit progressChanged();
 }
 
+#include "reconnect.inc"
 #include "livebrowser.inc"
 #include "lifecycle.inc"
 #include "accountgui.inc"

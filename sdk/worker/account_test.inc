@@ -1,4 +1,27 @@
     const std::string resume="RESUME "+mf::drive::hex("synthetic_123");
+    const std::string timedResume="RESUME-TIMED "+mf::drive::hex("synthetic_123");
+    {
+        Mock b;
+        IO io{{timedResume,"REVOKE"},{},0};
+        assert(mf::live::serve(b,io)==0);
+        assert(io.output.find("READY\nRESUME-TIMING ")==0);
+        assert(io.output.find("\nACTIVE\nREVOKED\n")!=std::string::npos);
+        assert(io.output.find("synthetic")==std::string::npos);
+    }
+    {
+        Mock b;b.fetchOk=false;
+        IO io{{timedResume},{},0};
+        assert(mf::live::serve(b,io)==5 && !b.logged && b.revokeCalls==0);
+        assert(io.output.find("READY\nRESUME-TIMING ")==0);
+        assert(io.output.find("\nRESUME-UNAVAILABLE\n")!=std::string::npos);
+    }
+    {
+        Mock b;b.resumeOk=false;
+        IO io{{timedResume},{},0};
+        assert(mf::live::serve(b,io)==5 && !b.logged);
+        assert(io.output.find("READY\nRESUME-TIMING ")==0);
+        assert(io.output.find(" 0\nRESUME-EXPIRED\n")!=std::string::npos);
+    }
     {Mock b;IO io{{resume,"ACCOUNT","SESSION"},{},0};assert(mf::live::serve(b,io)==0&&!b.logged);
      auto a=io.output.find("ACCOUNT|"),end=io.output.find('\n',a);mf::account::Details info;assert(a!=std::string::npos&&mf::account::decode(io.output.substr(a,end-a+1),info)&&info.used==123&&info.capacity==456&&info.plan==1);
      a=io.output.find("SESSION ");end=io.output.find('\n',a);std::string token;assert(a!=std::string::npos&&mf::account::tokenFrame(io.output.substr(a,end-a+1),token)&&token=="synthetic_123");}

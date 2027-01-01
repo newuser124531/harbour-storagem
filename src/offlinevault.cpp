@@ -6,6 +6,11 @@
 #include "../sdk/vault/envelope.h"
 
 #include <QDateTime>
+#include <QElapsedTimer>
+#include <QTemporaryDir>
+#include <sqlite3.h>
+#include <linux/magic.h>
+#include <sys/vfs.h>
 #include <QDir>
 #include <QFile>
 #include <QFileInfo>
@@ -657,3 +662,5 @@ void OfflineVault::clearOrphans()
             QFile::remove(dir.filePath(name));
     }
 }
+
+#include "nodecache.inc"

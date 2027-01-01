@@ -7,6 +7,8 @@
 #include <QStandardPaths>
 #include <QTemporaryDir>
 #include <cassert>
+#include <sqlite3.h>
+#include <sys/stat.h>
 
 namespace {
 void write(const QString& path,const QByteArray& data){
@@ -112,6 +114,43 @@ int main(int argc,char** argv){
     assert(!read(catalog).contains("private-completed-file")&&!read(catalog).contains("abcdefghijk"));
     const auto protectedUpload=stored.filePath("upload-"+QString::fromLatin1(resumeId.toHex())+".checkpoint");
     assert(!read(protectedUpload).contains("private-sdk-upload-state"));
+
+    // The first snapshot must capture rows still in the source WAL. Only the
+    // authenticated envelope may leave the temporary RAM directory.
+    const auto nodeContext=QByteArray(32,'n');
+    const auto nodeFile=QStringLiteral("megaclient_statecache17_test-session.db");
+    QTemporaryDir nodeRam(QStringLiteral("/dev/shm/storagem-cache-test-XXXXXX"));
+    assert(nodeRam.isValid());
+    const auto sdk=QDir(nodeRam.path()).filePath("sdk-1");
+    assert(mkdir(QFile::encodeName(sdk).constData(),0700)==0);
+    sqlite3* liveDatabase=nullptr;
+    assert(sqlite3_open(QFile::encodeName(QDir(sdk).filePath(nodeFile)).constData(),&liveDatabase)==SQLITE_OK);
+    assert(sqlite3_exec(liveDatabase,"PRAGMA journal_mode=WAL; PRAGMA wal_autocheckpoint=0;"
+                      "CREATE TABLE nodes(name TEXT); INSERT INTO nodes VALUES('private-node-fixture');",
+                      nullptr,nullptr,nullptr)==SQLITE_OK);
+    assert(vault.saveNodeCache(nodeRam.path(),nodeContext));
+    assert(sqlite3_close(liveDatabase)==SQLITE_OK);
+    const auto nodePath=QDir(QStandardPaths::writableLocation(QStandardPaths::AppDataLocation))
+        .filePath(QStringLiteral("node-cache-v1/")+slot+QStringLiteral(".mfv"));
+    const auto ciphertext=read(nodePath);
+    assert(!ciphertext.contains("private-node-fixture")&&!ciphertext.contains(nodeFile.toUtf8()));
+    QTemporaryDir warmRam(QStringLiteral("/dev/shm/storagem-cache-warm-XXXXXX"));
+    assert(warmRam.isValid() && vault.restoreNodeCache(warmRam.path(),nodeContext));
+    sqlite3* restoredDatabase=nullptr;
+    const auto restoredFile=QDir(warmRam.path()).filePath("resume-node-cache/"+nodeFile);
+    assert(sqlite3_open_v2(QFile::encodeName(restoredFile).constData(),&restoredDatabase,
+                           SQLITE_OPEN_READONLY,nullptr)==SQLITE_OK);
+    sqlite3_stmt* row=nullptr;
+    assert(sqlite3_prepare_v2(restoredDatabase,"SELECT name FROM nodes",-1,&row,nullptr)==SQLITE_OK);
+    assert(sqlite3_step(row)==SQLITE_ROW);
+    assert(QByteArray(reinterpret_cast<const char*>(sqlite3_column_text(row,0)))=="private-node-fixture");
+    assert(sqlite3_finalize(row)==SQLITE_OK && sqlite3_close(restoredDatabase)==SQLITE_OK);
+    QTemporaryDir differentSession(QStringLiteral("/dev/shm/storagem-cache-wrong-XXXXXX"));
+    assert(differentSession.isValid() && !vault.restoreNodeCache(differentSession.path(),QByteArray(32,'x')));
+    assert(!QDir(differentSession.path()).exists("resume-node-cache")&&!QFile::exists(nodePath));
+    write(nodePath,ciphertext);
+    OfflineVault::discardNodeCache(slot);
+    assert(!QFile::exists(nodePath) && QFile::exists(catalog));
 
     vault.lock();
     assert(!vault.transferReconnect()&&vault.copies().isEmpty()&&vault.syncRules().isEmpty()&&vault.transferQueue().isEmpty()&&

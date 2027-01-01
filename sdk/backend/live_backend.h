@@ -29,6 +29,7 @@
 #include <functional>
 #include <thread>
 #include <ctime>
+#include <cstdio>
 #include <sys/statvfs.h>
 #include <sys/resource.h>
 #include <sys/stat.h>
@@ -287,7 +288,13 @@ public:
         api_.reset();accounts_.clear();listeners_.clear();transfers_.clear();folders_.clear();versionRequests_.clear();cancellations_.clear();exports_.clear();
         try{
             const auto path=root_+"/sdk-"+std::to_string(++generation_);
-            if(mkdir(path.c_str(),0700))return false;
+            const auto seed=root_+"/resume-node-cache";
+            struct stat staged{};
+            // The launcher authenticates and stages the cache inside this private RAM directory.
+            const bool restored=generation_==1 && !lstat(seed.c_str(),&staged) &&
+                S_ISDIR(staged.st_mode) && staged.st_uid==geteuid() && (staged.st_mode&0777)==0700 &&
+                !std::rename(seed.c_str(),path.c_str());
+            if(!restored && mkdir(path.c_str(),0700))return false;
             mega::MegaApi::setLogToConsole(false);
             mega::MegaApi::setLogLevel(mega::MegaApi::LOG_LEVEL_FATAL);
             api_=std::make_unique<LiveMegaApi>("",path.c_str(),"Newuser Storage M");

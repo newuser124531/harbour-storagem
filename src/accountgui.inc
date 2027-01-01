@@ -107,6 +107,7 @@ void LiveAccount::cancelSavedUnlock()
         stop(tr("Reconnect cancelled. You can retry or sign in with your password."), false, true);
     } else {
         remembered_.invalidate();
+        finishReconnect(false);
     }
 }
 void LiveAccount::restoreSaved(bool interactive){
@@ -118,7 +119,11 @@ void LiveAccount::restoreSaved(bool interactive){
     if (!canRestoreSaved() || (!interactive && silentRestoreAttempted_)) return;
     silentRestoreAttempted_=true;
     storageStatus_.clear();
-    if (protectSavedMemory()) remembered_.restore(interactive);
+    if (!protectSavedMemory()) return;
+    nodeCacheRestored_ = false;
+    wipe(nodeCacheContext_);
+    startReconnectTrace();
+    remembered_.restore(interactive);
 }
 
 bool LiveAccount::protectSavedMemory()
@@ -180,7 +185,16 @@ void LiveAccount::storageDiagnostic(const QString& marker)
         qWarning("Newuser Storage M %s",qPrintable(marker));
         const auto timestamp = QDateTime::currentDateTimeUtc().toString(Qt::ISODate);
         storageLog_.append(timestamp + QLatin1Char(' ') + marker);
-        if (storageLog_.size() > 30) storageLog_.removeFirst();
+        if (reconnectClock_.isValid() && marker == QStringLiteral("DRIVEFISH_SECRETS_READ_OK")) {
+            reconnectSecretsMs_ = reconnectClock_.elapsed();
+            traceReconnect(QStringLiteral("DRIVEFISH_RECONNECT_SECRETS_MS %1").arg(reconnectSecretsMs_));
+        }
+        if (reconnectClock_.isValid() && (marker.startsWith(QStringLiteral("DRIVEFISH_SECRETS_READ_FAILED")) ||
+                                         marker == QStringLiteral("DRIVEFISH_SECRETS_READ_TIMEOUT"))) {
+            traceReconnect(QStringLiteral("DRIVEFISH_RECONNECT_SECRETS_FAILED_MS %1").arg(reconnectClock_.elapsed()));
+            finishReconnect(false);
+        }
+        while (storageLog_.size() > 30) storageLog_.removeFirst();
     }
     append(marker,false);
 }
@@ -251,6 +265,7 @@ void LiveAccount::openSavedVault(const QString& slot,const QByteArray& key)
 }
 void LiveAccount::forgetSaved(){
     if(!canForgetSaved())return;
+    OfflineVault::discardNodeCache(remembered_.profile());
     offline_.lock();
     storageStatus_.clear();
     remembered_.erase();
@@ -309,6 +324,7 @@ void LiveAccount::finishProfileCleanup()
     }
     offline_.lock();
     storageStatus_.clear();
+    OfflineVault::discardNodeCache(profile);
     std::function<bool()> removeCopies;
     if (deleteCopies) removeCopies = [profile] { return OfflineVault::purgeProfileCopies(profile); };
     remembered_.erase(true, removeCopies);
@@ -327,8 +343,21 @@ void LiveAccount::resumeRemembered(const QByteArray& token)
     rememberAfterLogin_ = false;
     restoringSaved_ = true;
     storageStatus_ = tr("Connecting to MEGA with the saved sign-in…");
+    if (reconnectClock_.isValid())
+        traceReconnect(QStringLiteral("DRIVEFISH_RECONNECT_VAULT_AND_CONTINUATION_MS %1")
+            .arg(reconnectClock_.elapsed()-reconnectSecretsMs_));
+    if (!backgroundSyncMode() && offline_.ready() && offline_.slot_ == remembered_.profile() &&
+        !offline_.account().isEmpty()) {
+        // Bind the encrypted snapshot to the profile, account, and saved session.
+        QCryptographicHash context(QCryptographicHash::Sha256);
+        context.addData(QByteArrayLiteral("storagem-node-cache-v1:"));
+        context.addData(offline_.slot_.toLatin1());
+        context.addData(offline_.account().toLatin1());
+        context.addData(token);
+        nodeCacheContext_ = context.result();
+    }
     QByteArray hex=token.toHex();
-    pendingLogin_="RESUME ";
+    pendingLogin_=reconnectClock_.isValid() ? "RESUME-TIMED " : "RESUME ";
     pendingLogin_.append(hex).append('\n');
     wipe(hex);
     emit clearInput();
@@ -336,6 +365,9 @@ void LiveAccount::resumeRemembered(const QByteArray& token)
     if (!process_) {
         wipe(pendingLogin_);
         restoringSaved_ = false;
+        finishReconnect(false);
+        wipe(nodeCacheContext_);
+        nodeCacheRestored_ = false;
         storageStatus_ = status_;
         emit changed();
     }
@@ -419,6 +451,12 @@ bool LiveAccount::handleAccountReply(bool exited){
         if (!backgroundSyncMode()&&prefs_.automaticSync()&&!accountIdentity_.isEmpty())remoteSyncTimer_.start();
         if (offline_.ready() && !accountIdentity_.isEmpty() && !offline_.accepts(accountIdentity_))
             storageStatus_ = tr("Encrypted offline files belong to a different MEGA account.");
+        reconnectRootPending_ = initial && usingSavedSession_ && !backgroundSyncMode();
+        if (reconnectRootPending_ && reconnectClock_.isValid() && reconnectAccountAt_ >= 0) {
+            reconnectFolderAt_ = reconnectClock_.elapsed();
+            traceReconnect(QStringLiteral("DRIVEFISH_RECONNECT_ACCOUNT_CHECK_MS %1")
+                .arg(reconnectFolderAt_-reconnectAccountAt_));
+        }
         if(backgroundSyncMode()){
             unattendedReady_=!accountIdentity_.isEmpty()&&offline_.account()==accountIdentity_;
             if(unattendedReady_)advanceUnattended();
