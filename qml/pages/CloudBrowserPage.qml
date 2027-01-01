@@ -16,6 +16,7 @@ Page {
     property string searchLocation: ""
     property string searchLocationName: ""
     property string initialSearchScope: "ROOT"
+    property bool focusSearchOnOpen: false
     property string cameraRule: ""
     property var ancestorTrail: []
     property var uploadDialog: null
@@ -25,7 +26,12 @@ Page {
         (title || qsTr("Cloud drive")) : ""
 
     onStatusChanged: {
-        if (status !== PageStatus.Active || !browserState || ancestorTrail.length > 0 || !parentTitle) return
+        if (status !== PageStatus.Active) return
+        if (focusSearchOnOpen) {
+            focusSearchOnOpen = false
+            browser.focusSearch()
+        }
+        if (!browserState || ancestorTrail.length > 0 || !parentTitle) return
         var trail = []
         var ancestor = pageStack.previousPage(page)
         while (ancestor && ancestor.workspaceFolderName) {

@@ -5,6 +5,7 @@ import "../layout.js" as Layout
 
 Dialog {
     id: dialog
+    property string initialFolder: ""
     property string targetFolder: ""
     property string targetName: ""
     property var directories: []
@@ -69,9 +70,11 @@ Dialog {
             liveAccount.revisitFolder(targetFolder)
     }
     Component.onCompleted: {
-        sharedDestination = liveAccount.viewMode === "SHARED"
-        targetFolder = sharedDestination ? liveAccount.viewTerm : liveAccount.folderId
-        targetName = liveAccount.driveTitle
+        sharedDestination = initialFolder === "" && liveAccount.viewMode === "SHARED"
+        targetFolder = initialFolder || (sharedDestination ? liveAccount.viewTerm : liveAccount.folderId)
+        targetName = initialFolder ? qsTranslate("CloudWorkspace", "Cloud drive") : liveAccount.driveTitle
+        restoringDestination = initialFolder !== ""
+        restoreDestination()
         initialized = true
         refresh()
         systemPicker = Qt.createComponent(Qt.resolvedUrl("../components/SystemFilePicker.qml"))

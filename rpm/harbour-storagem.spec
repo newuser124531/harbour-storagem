@@ -7,7 +7,7 @@ Name: harbour-storagem
 %global __provides_exclude_from ^/usr/share/harbour-storagem/lib/.*$
 # LibRaw ships beside the preview executable.
 %global __requires_exclude ^libraw_r[.]so[.][0-9]+([(]|$)
-Version: 1.0.4
+Version: 1.0.5
 Release: 1%{?store_suffix}
 Summary: An unofficial Sailfish OS client for MEGA cloud storage
 Group: Qt/Qt
@@ -178,6 +178,9 @@ install -m 0644 LICENSE %{buildroot}%{_datadir}/%{app_identity}/LICENSE
 %{_datadir}/icons/hicolor/*/apps/%{name}.png
 
 %changelog
+* Fri Jan 01 2027 Newuser Storage M maintainers - 1.0.5-1
+- Add native cover actions for upload and cloud search.
+
 * Fri Jan 01 2027 Newuser Storage M maintainers - 1.0.4-1
 - Combine storage and transfer preferences and bring account and security controls together.
 

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.5
+
+- Open the upload picker or cloud search using native Sailfish cover actions. Both wait for normal sign-in or unlock.
+
 ## 1.0.4
 
 - Put Appearance, Language, Storage, MEGA Account and Security, and About directly in Settings.

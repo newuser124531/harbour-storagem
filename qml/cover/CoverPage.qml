@@ -9,6 +9,7 @@ CoverBackground {
 
     Column {
         anchors.centerIn: parent
+        anchors.verticalCenterOffset: -Theme.iconSizeSmall / 2
         width: parent.width - 2 * Theme.paddingMedium
         spacing: Theme.paddingSmall
 
@@ -40,6 +41,17 @@ CoverBackground {
             visible: cover.transferring && liveAccount.transferPercent >= 0
             maximumValue: 100
             value: visible ? liveAccount.transferPercent : 0
+        }
+    }
+
+    CoverActionList {
+        CoverAction {
+            iconSource: "image://theme/icon-cover-new"
+            onTriggered: app.openCoverAction("upload")
+        }
+        CoverAction {
+            iconSource: "image://theme/icon-cover-search"
+            onTriggered: app.openCoverAction("search")
         }
     }
 }

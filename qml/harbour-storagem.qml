@@ -192,6 +192,33 @@ ApplicationWindow {
     readonly property real topSafeInset: safeInsets.top
     readonly property real bottomSafeInset: safeInsets.bottom
     FontLoader { id: workspaceIcons; source: "assets/lucide.ttf" }
+
+    property string pendingCoverAction: ""
+    function openCoverAction(action) {
+        pendingCoverAction = action
+        app.activate()
+    }
+    Timer {
+        interval: 0
+        // Cover taps arrive before the app becomes active or the session is unlocked.
+        running: app.pendingCoverAction !== "" && liveAccount.active && !liveAccount.busy &&
+                 !pageStack.busy && !!pageStack.currentPage &&
+                 (app.pendingCoverAction !== "upload" ||
+                  (liveAccount.cloudDriveRoot !== "" && liveAccount.sharedFileCount === 0))
+        onTriggered: {
+            var action = app.pendingCoverAction
+            app.pendingCoverAction = ""
+            if (action === "upload") {
+                pageStack.push(Qt.resolvedUrl("pages/UploadDialog.qml"),
+                               {initialFolder: liveAccount.cloudDriveRoot})
+            } else {
+                pageStack.push(Qt.resolvedUrl("pages/CloudBrowserPage.qml"), {
+                    view: "SEARCH", title: qsTranslate("CloudWorkspace", "Search"), focusSearchOnOpen: true
+                })
+            }
+        }
+    }
+
     function offlineRoot() {
         return pageStack.find(function(page) { return page.objectName === "offlineRoot" })
     }

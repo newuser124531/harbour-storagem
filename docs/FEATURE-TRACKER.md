@@ -1,8 +1,8 @@
 # Newuser Storage M feature tracker
 
-Release version `1.0.4`
+Release version `1.0.5`
 
-Reviewed on **1 January 2027** against the **Newuser Storage M 1.0.4** candidate. Feature numbers follow the original 0.13.0 list. Streaming (#40) is optional. Chat and calls (#89) remain excluded. [Changelog](../CHANGELOG.md) · [Jolla release checks](RELEASE-CHECKLIST.md)
+Reviewed on **1 January 2027** against the **Newuser Storage M 1.0.5** candidate. Feature numbers follow the original 0.13.0 list. Streaming (#40) is optional. Chat and calls (#89) remain excluded. [Changelog](../CHANGELOG.md) · [Jolla release checks](RELEASE-CHECKLIST.md)
 
 Newuser Storage M’s platform integration covers native Sailfish link handling and sharing. Confirm both paths with the app closed and running on the Jolla before the public release.
 
@@ -13,7 +13,7 @@ Newuser Storage M’s platform integration covers native Sailfish link handling 
 
 **Implemented** means this version contains a user-facing workflow. **Partial** means a substantive part of the target remains open. **Missing** means the requested workflow is absent. Excluded #89 and release gate #90 are outside the totals.
 
-**Verification.** Earlier versions passed two-way sync on the Jolla and host checks for isolated MP4 decoding, native share payloads, and 20-item upload batches. The 0.39.4 ARM64 RPM and release checks passed on the Mac. For 0.39.5, the patched LibRaw built on the host, reproduced the existing DNG preview, and extracted a preview from a Fujifilm X-T20 RAF. Host checks cover folder commands, selection after navigation, cancellation, partial completion across pages, and public link metadata. Encrypted cache save and reuse passed on the Jolla with 0.39.28. The 1.0.4 candidate requires ARM64 and Jolla qualification. Before release, verify that Drive and Offline can open the same JPEG with the PDF renderer loaded. Users upgrading from Storage M 1.0.0 keep the same profile. The launcher, Sailjail, Secrets, offline vault, and sync identities are distinct from the DriveFish-era prereleases. [Release checklist](RELEASE-CHECKLIST.md)
+**Verification.** Earlier versions passed two-way sync on the Jolla and host checks for isolated MP4 decoding, native share payloads, and 20-item upload batches. The 0.39.4 ARM64 RPM and release checks passed on the Mac. For 0.39.5, the patched LibRaw built on the host, reproduced the existing DNG preview, and extracted a preview from a Fujifilm X-T20 RAF. Host checks cover folder commands, selection after navigation, cancellation, partial completion across pages, and public link metadata. Encrypted cache save and reuse passed on the Jolla with 0.39.28. The 1.0.5 candidate requires ARM64 and Jolla qualification. Before release, verify that Drive and Offline can open the same JPEG with the PDF renderer loaded. Users upgrading from Storage M 1.0.0 keep the same profile. The launcher, Sailjail, Secrets, offline vault, and sync identities are distinct from the DriveFish-era prereleases. [Release checklist](RELEASE-CHECKLIST.md)
 
 The table describes the full Harpoon build. The Harbour candidate retains the core Drive, transfer, sharing, and offline workflows, and uses Qt Multimedia and a portable photo editor. The candidate opens PDFs with a privately bundled PDF-only renderer, uses an existing Storage M passcode for verified cleanup, and omits the packaged sync timer and optional FUSE mount. The Store-specific restrictions and validation are tracked in [Build and release](CI-RELEASES.md#jolla-store).
 
@@ -176,6 +176,10 @@ Source evidence [Release device checks](RELEASE-CHECKLIST.md)
 | #87 | Native plan information is available through the pinned SDK. Subscription changes depend on MEGA and the payment channel. Subscriptions billed by a store can require management through that store. [Pinned MEGA SDK API](https://github.com/meganz/sdk/blob/8576e539c973fb718951ce7e0f36025b3f39833b/include/megaapi.h) · [MEGA recovery white paper](https://megalink.nz/SecurityWhitepaper.pdf#page=21) · [MEGA Google Play subscription information](https://play.google.com/store/apps/details?id=mega.privacy.android.app) |
 
 All 84 necessary targets now have an implementation path in source. Three remain partial. MP4 stability and codec compatibility need Jolla verification. Retry after an inconclusive cloud write and live integration with arbitrary pickers depend on capabilities outside Newuser Storage M. Immediate sync during hardware suspend still depends on platform support. Platform, account and payment limits constrain the guarantees described above.
+
+## Sailfish cover actions
+
+The plus opens the upload picker with Cloud drive selected. The magnifier opens cloud search with the search field focused. Both shortcuts wait for an active, unlocked MEGA session. Verify them on the Jolla.
 
 ## Saved reconnect cache and diagnostics
 

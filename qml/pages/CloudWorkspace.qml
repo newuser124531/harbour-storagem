@@ -263,6 +263,18 @@ Item {
                        initialSearchScope: scope})
     }
 
+    property bool searchFocusPending: false
+    function focusSearch() { searchFocusPending = true }
+
+    Timer {
+        interval: 0
+        running: workspace.searchFocusPending && workspace.current && !!list.headerItem
+        onTriggered: {
+            workspace.searchFocusPending = false
+            list.headerItem.focusSearch()
+        }
+    }
+
     function runSearch() {
         if (liveAccount.busy) return
         var query = liveAccount.searchParameters(searchDraft, searchScope, searchNodes, searchCategory,
@@ -437,6 +449,7 @@ Item {
         Component {
             id: workspaceHeader
             Column {
+                function focusSearch() { driveSearch.forceActiveFocus() }
                 width: workspace.width
                 spacing: 0
                 WorkspaceHeading {
