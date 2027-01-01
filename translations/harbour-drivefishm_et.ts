@@ -368,8 +368,8 @@
             <translation>rakenduse salasõna</translation>
         </message>
         <message>
-            <source>Use 8 to 32 digits. DriveFish M locks when you leave it or lock your phone.</source>
-            <translation>Kasuta 8–32 numbrit. DriveFish M lukustub rakendusest lahkumisel või telefoni lukustamisel.</translation>
+            <source>Use 8 to 32 digits. Newuser Storage M locks when you leave it or lock your phone.</source>
+            <translation>Kasuta 8–32 numbrit. Newuser Storage M lukustub rakendusest lahkumisel või telefoni lukustamisel.</translation>
         </message>
         <message>
             <source>Current app passcode</source>
@@ -395,8 +395,8 @@
     <context>
         <name>AppUnlock</name>
         <message>
-            <source>Unlock DriveFish M</source>
-            <translation>DriveFish M lukust lahti</translation>
+            <source>Unlock Newuser Storage M</source>
+            <translation>Newuser Storage M lukust lahti</translation>
         </message>
         <message>
             <source>App passcode</source>
@@ -1548,18 +1548,6 @@
             <translation>Pildiri toimingud</translation>
         </message>
         <message>
-            <source>New folder</source>
-            <translation>Uus juhend</translation>
-        </message>
-        <message>
-            <source>Sort and view</source>
-            <translation>Sorting ja nägemine</translation>
-        </message>
-        <message>
-            <source>Refresh folder</source>
-            <translation>Uusendage oma juhendi</translation>
-        </message>
-        <message>
             <source>Make folder available offline</source>
             <translation>Tehke lahenduslik juhendi offline</translation>
         </message>
@@ -1623,8 +1611,8 @@
             <translation>Lase alla</translation>
         </message>
         <message>
-            <source>DriveFish M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
-            <translation>DriveFish M loob eraldi kausta ning kopeerib failid ja alamkaustad sinna. Iga fail võib olla kuni 8 GiB.</translation>
+            <source>Newuser Storage M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
+            <translation>Newuser Storage M loob eraldi kausta ning kopeerib failid ja alamkaustad sinna. Iga fail võib olla kuni 8 GiB.</translation>
         </message>
     </context>
     <context>
@@ -1664,10 +1652,6 @@
         <message>
             <source>Open with…</source>
             <translation>Ava rakendusega…</translation>
-        </message>
-        <message>
-            <source>Save a copy…</source>
-            <translation>Hoia koopia...</translation>
         </message>
         <message>
             <source>Add to transfer queue</source>
@@ -1718,8 +1702,8 @@
             <translation>Pildire juurdepääs</translation>
         </message>
         <message>
-            <source>Send a copy</source>
-            <translation>Saada koopia.</translation>
+            <source>Share file…</source>
+            <translation>Jaga faili…</translation>
         </message>
         <message>
             <source>Open public link</source>
@@ -1880,8 +1864,8 @@
             <translation>Keel</translation>
         </message>
         <message>
-            <source>Close and reopen DriveFish M to apply a new language.</source>
-            <translation>Sulge ja avage uuesti DriveFish M, et rakendada uut keelt.</translation>
+            <source>Close and reopen Newuser Storage M to apply a new language.</source>
+            <translation>Sulge ja avage uuesti Newuser Storage M, et rakendada uut keelt.</translation>
         </message>
         <message>
             <source>Follow Sailfish language</source>
@@ -1981,8 +1965,8 @@
             <translation>- Ei saanud ülekande kiirusesseadmeid rakendada.</translation>
         </message>
         <message>
-            <source>Open DriveFish M</source>
-            <translation>Avatud DriveFish M</translation>
+            <source>Open Newuser Storage M</source>
+            <translation>Avatud Newuser Storage M</translation>
         </message>
         <message>
             <source>Cannot disable core dumps (errno %1). No login attempted.</source>
@@ -2049,7 +2033,7 @@
             <translation>Selle nimega faili on sihtkohti kajas juba olemas.</translation>
         </message>
         <message>
-            <source>Downloading selected file. Keep DriveFish M open.</source>
+            <source>Downloading selected file. Keep Newuser Storage M open.</source>
             <translation>Ma laadin valitud faili.</translation>
         </message>
         <message>
@@ -2109,7 +2093,7 @@
             <translation>Transfereerumisprotsessi säilitamist ei saa ette valmistada.</translation>
         </message>
         <message>
-            <source>Uploading selected file to the displayed folder. Keep DriveFish M open.</source>
+            <source>Uploading selected file to the displayed folder. Keep Newuser Storage M open.</source>
             <translation>Võtame valitud faili üles näitavale paberisse.</translation>
         </message>
         <message>
@@ -2121,12 +2105,12 @@
             <translation>Sisestage uus valik nimi.</translation>
         </message>
         <message>
-            <source>Creating folder. Keep DriveFish M open.</source>
+            <source>Creating folder. Keep Newuser Storage M open.</source>
             <translation>Ma loodan kaupu.</translation>
         </message>
         <message>
-            <source>Updating cloud item. Keep DriveFish M open.</source>
-            <translation>Pange DriveFish M lahti.</translation>
+            <source>Updating cloud item. Keep Newuser Storage M open.</source>
+            <translation>Pange Newuser Storage M lahti.</translation>
         </message>
         <message>
             <source>Enter a valid new name.</source>
@@ -2472,8 +2456,8 @@
             <translation>Ainult lugemine</translation>
         </message>
         <message>
-            <source>Updating selected cloud item(s). Keep DriveFish M open.</source>
-            <translation>Pange DriveFish M avatud.</translation>
+            <source>Updating selected cloud item(s). Keep Newuser Storage M open.</source>
+            <translation>Pange Newuser Storage M avatud.</translation>
         </message>
         <message>
             <source>Name Z-A</source>
@@ -2626,8 +2610,8 @@
             <translation>Lööd lahti salvestatud valvur Sailfish seadme autentimisega.</translation>
         </message>
         <message>
-            <source>Unlock interrupted. Keep DriveFish M open and the display unlocked.</source>
-            <translation>Pea DriveFish M lahti ja pane ekraan lahti.</translation>
+            <source>Unlock interrupted. Keep Newuser Storage M open and the display unlocked.</source>
+            <translation>Pea Newuser Storage M lahti ja pane ekraan lahti.</translation>
         </message>
         <message>
             <source>The saved key could not open the offline vault. Your encrypted files were preserved.</source>
@@ -2934,8 +2918,8 @@
             <translation>Sinkroniseerimine lõpetati.</translation>
         </message>
         <message>
-            <source>Sync paused. Reopen DriveFish M to retry.</source>
-            <translation>Sinkroniseerimine katkestati, avage DriveFish M uuesti.</translation>
+            <source>Sync paused. Reopen Newuser Storage M to retry.</source>
+            <translation>Sinkroniseerimine katkestati, avage Newuser Storage M uuesti.</translation>
         </message>
         <message>
             <source>Could not prepare the encrypted file.</source>
@@ -3034,8 +3018,8 @@
             <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
         </message>
         <message>
-            <source>Sailfish Share opened DriveFish M without delivering a file. Try sharing from Documents or Downloads.</source>
-            <translation>Sailfish-i jagamine avas DriveFish M'i ilma faili edastamata. Proovi jagamist dokumendist või alla laadimisest.</translation>
+            <source>Sailfish Share opened Newuser Storage M without delivering a file. Try sharing from Documents or Downloads.</source>
+            <translation>Sailfish-i jagamine avas Newuser Storage M'i ilma faili edastamata. Proovi jagamist dokumendist või alla laadimisest.</translation>
         </message>
         <message>
             <source>Share a MEGA file or folder link.</source>
@@ -3046,8 +3030,8 @@
             <translation>Lõpetage või jäta ära oodatav jagatud üleslaadimine enne täiendavate failide lisamist.</translation>
         </message>
         <message>
-            <source>DriveFish M could not read the shared items. Share a file from Documents or Downloads, or send plain text.</source>
-            <translation>DriveFish M ei saanud jagatud esemeid lugeda.</translation>
+            <source>Newuser Storage M could not read the shared items. Share a file from Documents or Downloads, or send plain text.</source>
+            <translation>Newuser Storage M ei saanud jagatud esemeid lugeda.</translation>
         </message>
         <message>
             <source>Some items could not be read. Review the files below before uploading.</source>
@@ -3274,8 +3258,8 @@
             <translation>Võrreldes kohalikke ja pilve lisaaid...</translation>
         </message>
         <message>
-            <source>Sync paused. Reopen DriveFish M to try again.</source>
-            <translation>Sinkroniseerimine katkestati, avage DriveFish M uuesti.</translation>
+            <source>Sync paused. Reopen Newuser Storage M to try again.</source>
+            <translation>Sinkroniseerimine katkestati, avage Newuser Storage M uuesti.</translation>
         </message>
         <message>
             <source>Folder copy finished. %1 file(s) transferred, %2 item(s) need review.</source>
@@ -3970,8 +3954,8 @@
             <translation>Ei suutnud salvestada rakenduse salasõna seadet.</translation>
         </message>
         <message>
-            <source>DriveFish M is locked.</source>
-            <translation>DriveFish M on lukus.</translation>
+            <source>Newuser Storage M is locked.</source>
+            <translation>Newuser Storage M on lukus.</translation>
         </message>
     </context>
     <context>
@@ -4001,7 +3985,7 @@
             <translation>Saegne sisse MEGA-sse</translation>
         </message>
         <message>
-            <source>DriveFish M</source>
+            <source>Newuser Storage M</source>
             <translation>Mekahalad</translation>
         </message>
         <message>
@@ -4135,7 +4119,7 @@
             <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
         <message>
-            <source>This file could not be opened in DriveFish M.</source>
+            <source>This file could not be opened in Newuser Storage M.</source>
             <translation>Seda faili ei saanud DriveFishis avada.</translation>
         </message>
         <message>
@@ -4196,7 +4180,7 @@
             <translation>Meetmed</translation>
         </message>
         <message>
-            <source>Preview in DriveFish M</source>
+            <source>Preview in Newuser Storage M</source>
             <translation>Eesitus DriveFishis</translation>
         </message>
         <message>
@@ -4773,8 +4757,8 @@
             <translation>Turvaline istungivärk ei ole saadaval.</translation>
         </message>
         <message>
-            <source>Another DriveFish M window is using the saved accounts.</source>
-            <translation>Teine DriveFish M-i akend kasutab salvestatud kontod.</translation>
+            <source>Another Newuser Storage M window is using the saved accounts.</source>
+            <translation>Teine Newuser Storage M-i akend kasutab salvestatud kontod.</translation>
         </message>
         <message>
             <source>Waiting for unattended sync to finish its current operation.</source>
@@ -4889,7 +4873,7 @@
             <translation>Salvestatud MEGA istung on kehtetu. Valige sisse logida parooliga.</translation>
         </message>
         <message>
-            <source>Return to DriveFish M to finish unlocking.</source>
+            <source>Return to Newuser Storage M to finish unlocking.</source>
             <translation>Mine tagasi DriveFishisse, et lõpetada lukkumine.</translation>
         </message>
         <message>
@@ -4901,12 +4885,12 @@
             <translation>Saavutatud sisselogimine eemaldati sellest seadmest.</translation>
         </message>
         <message>
-            <source>Secure storage continuation expired. Reopen DriveFish M to retry or recover.</source>
+            <source>Secure storage continuation expired. Reopen Newuser Storage M to retry or recover.</source>
             <translation>Turvaline säilitamise kestus on möödas.</translation>
         </message>
         <message>
-            <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
-            <translation>Püüa uuesti, kui DriveFish M on avatud ja ekraan lahti.</translation>
+            <source>Unlock interrupted. Try again with Newuser Storage M open and the screen unlocked.</source>
+            <translation>Püüa uuesti, kui Newuser Storage M on avatud ja ekraan lahti.</translation>
         </message>
     </context>
     <context>
@@ -5316,8 +5300,8 @@
             <translation>Üle</translation>
         </message>
         <message>
-            <source>DriveFish M %1</source>
-            <translation>DriveFish M %1</translation>
+            <source>Newuser Storage M %1</source>
+            <translation>Newuser Storage M %1</translation>
         </message>
         <message>
             <source>Copy diagnostic report</source>
@@ -5442,8 +5426,8 @@
     <context>
         <name>SharedUploadPage</name>
         <message>
-            <source>Upload to DriveFish M</source>
-            <translation>Laadige üles DriveFish M</translation>
+            <source>Upload to Newuser Storage M</source>
+            <translation>Laadige üles Newuser Storage M</translation>
         </message>
         <message>
             <source>Destination</source>
@@ -5477,7 +5461,7 @@
     <context>
         <name>StartupError</name>
         <message>
-            <source>DriveFish M could not start.
+            <source>Newuser Storage M could not start.
 
 Close and reopen the app.</source>
             <translation>DriveFishi ei õnnestunud käivitada.
@@ -5504,8 +5488,8 @@ Sulgege rakendus ja avage see uuesti.</translation>
             <translation>Default sync folder</translation>
         </message>
         <message>
-            <source>Documents/DriveFish M</source>
-            <translation>Documents/DriveFish M</translation>
+            <source>Documents/Newuser Storage M</source>
+            <translation>Documents/Newuser Storage M</translation>
         </message>
         <message>
             <source>Reset default folders</source>
@@ -5578,8 +5562,8 @@ Sulgege rakendus ja avage see uuesti.</translation>
             <translation>Kamera rullid</translation>
         </message>
         <message>
-            <source>New folder in Documents/DriveFish M</source>
-            <translation>Uus juhend Dokumendid/DriveFish Mis</translation>
+            <source>New folder in Documents/Newuser Storage M</source>
+            <translation>Uus juhend Dokumendid/Newuser Storage Mis</translation>
         </message>
         <message>
             <source>Use default folder</source>
@@ -6009,8 +5993,8 @@ Sulgege rakendus ja avage see uuesti.</translation>
             <translation>Lase alla</translation>
         </message>
         <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep DriveFish M open during transfers.</source>
-            <translation>Üksik üles laadimine ja salvestamine toetavad failid kuni 8 GiB. Hoia DriveFish M üleandmise ajal avatud.</translation>
+            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.</source>
+            <translation>Üksik üles laadimine ja salvestamine toetavad failid kuni 8 GiB. Hoia Newuser Storage M üleandmise ajal avatud.</translation>
         </message>
         <message>
             <source>Transfer speed limits</source>

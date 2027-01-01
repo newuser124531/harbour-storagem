@@ -27,7 +27,7 @@ namespace {
 void setAppIdentity(QCoreApplication& app)
 {
     app.setOrganizationName(QStringLiteral("org.drivefish"));
-    // Keep the established settings, vault and Sailfish Secrets ownership.
+    // Keep this Qt identity stable for the settings, credential journal, and vault.
     app.setApplicationName(QStringLiteral("DriveFishForMega"));
     app.setApplicationVersion(QStringLiteral(QT_STRINGIFY(DRIVEFISH_VERSION)));
 }
@@ -48,7 +48,7 @@ int main(int argc, char **argv)
     }
     std::unique_ptr<QGuiApplication> app(SailfishApp::application(argc, argv));
     setAppIdentity(*app);
-    app->setApplicationDisplayName(QStringLiteral("DriveFish M"));
+    app->setApplicationDisplayName(QStringLiteral("Newuser Storage M"));
 
     const auto arguments=app->arguments();
     const bool incoming=arguments.size()==2&&!arguments.last().startsWith(QLatin1Char('-'));
@@ -88,11 +88,11 @@ int main(int argc, char **argv)
     view->rootContext()->setContextProperty(QStringLiteral("uiPrefs"), &uiPrefs);
     view->setSource(SailfishApp::pathTo(QStringLiteral("qml/harbour-drivefishm.qml")));
     if(view->status()!=QQuickView::Ready||!view->rootObject()){
-        for(const auto& error:view->errors())qWarning("DriveFish M QML startup: %s",qPrintable(error.toString()));
+        for(const auto& error:view->errors())qWarning("Newuser Storage M QML startup: %s",qPrintable(error.toString()));
         view->setResizeMode(QQuickView::SizeRootObjectToView);
         view->setSource(SailfishApp::pathTo(QStringLiteral("qml/StartupError.qml")));
         if(view->status()!=QQuickView::Ready||!view->rootObject()){
-            qCritical("DriveFish M QML startup fallback unavailable.");
+            qCritical("Newuser Storage M QML startup fallback unavailable.");
             return 2;
         }
     }

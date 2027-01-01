@@ -10,7 +10,7 @@ case "$mode" in
     --check-public|--publish-public) visibility=false ;;
     *) fail "$usage" ;;
 esac
-repo=newuser124531/drivefishm
+repo=newuser124531/harbour-storagem
 head="$(git rev-parse HEAD)"
 tag="v$VERSION"
 directory=dist/ci-release
@@ -71,7 +71,7 @@ if [ -z "$release" ]; then
     test -n "$(tr -d '[:space:]' < "$notes")" || fail "Add changelog notes for $tag."
     verify_visibility
     gh release create "$tag" --repo "$repo" --target "$head" --draft --prerelease \
-        --title "DriveFish M $VERSION" --notes-file "$notes" "$directory"/*
+        --title "Newuser Storage M $VERSION" --notes-file "$notes" "$directory"/*
 else
     if [ "$mode" = --prerelease ]; then
         test "$(gh release view "$tag" --repo "$repo" --json isDraft,isPrerelease --jq '.isDraft or .isPrerelease')" = true ||

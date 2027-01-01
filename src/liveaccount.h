@@ -78,6 +78,7 @@ class LiveAccount : public QObject {
     Q_PROPERTY(QString transferDetail READ transferDetail NOTIFY progressChanged)
     Q_PROPERTY(bool mutating READ mutating NOTIFY changed)
     Q_PROPERTY(bool canMutate READ canMutate NOTIFY changed)
+    Q_PROPERTY(bool canTrash READ canTrash NOTIFY changed)
     Q_PROPERTY(QString cloudDriveRoot READ cloudDriveRoot NOTIFY changed)
     Q_PROPERTY(QString driveFilesRule READ driveFilesRule NOTIFY changed)
     Q_PROPERTY(QString driveFilesPath READ driveFilesPath NOTIFY changed)
@@ -173,6 +174,7 @@ public:
     bool canWriteShared() const{return active()&&!busy()&&(incomingAccess()=="WRITE"||incomingAccess()=="FULL");}
     bool canRenameShared() const{return canWriteShared()&&incomingAccess()=="FULL";}
     bool canMutate()const{return active()&&!busy()&&!id_.isEmpty()&&viewMode_.isEmpty();}
+    bool canTrash() const;
     QString cloudDriveRoot()const{return active()?rootFolderId_:QString();}
     QString driveFilesRule()const;
     QString driveFilesPath()const;
@@ -328,6 +330,7 @@ public:
     Q_INVOKABLE void fetchAlbums(int offset=0);
     Q_INVOKABLE void shareAlbum(const QString& id, bool remove);
     Q_INVOKABLE void changeAlbum(const QString& operation,const QString& id,const QString& value);
+    Q_INVOKABLE void changeAlbumItems(const QString& operation,const QString& id,const QStringList& items);
     Q_INVOKABLE void fetchFileVersions(const QString& id, int page=0);
     int versionPage() const{return versionPage_;}
     bool moreVersions() const{return moreVersions_;}
@@ -463,6 +466,8 @@ public:
     Q_INVOKABLE void changeRubbish(const QStringList& ids,const QString& action);
     Q_INVOKABLE void emptyRubbish();
     Q_INVOKABLE void trashMany(const QStringList& ids);
+    Q_INVOKABLE void renameCurrentFolder(const QString& folder,const QString& name);
+    Q_INVOKABLE void trashCurrentFolder(const QString& folder);
     Q_INVOKABLE void refresh();
     Q_INVOKABLE void cycleSort();
     Q_INVOKABLE void pick(const QString& id,bool copy);
@@ -493,6 +498,9 @@ public:
     Q_INVOKABLE bool changeAppPasscode(const QString& previous,const QString& replacement);
     Q_INVOKABLE bool unlockApp(const QString& passcode);
 signals:
+    void batchItemsCompleted(const QString& folderId,const QString& mode,const QString& term,
+                             const QStringList& completed,const QString& message);
+    void currentFolderTrashed(const QString& folderId,const QString& parentId);
     void fileRequestSettingsReady(const QVariantMap& settings);
     void protectedContentClosed();
     void changed();
@@ -679,7 +687,7 @@ private:
     void list(const QString& id,int offset);
     void requestView(const QString& kind,const QString& term,int offset,const QStringList* selected=nullptr);
     void sendBrowserPage(QByteArray frame,int timeout,const QStringList* selected);
-    void extraManagement(QByteArray command,const QString& action,int deadline);
+    void extraManagement(QByteArray command,const QString& action,int deadline,const QStringList& items={});
     bool displayed(const QString& id)const;
     bool acceptPage();
     const Mode mode_;
@@ -810,6 +818,7 @@ private:
     std::unique_ptr<QTemporaryDir> sharedTextRam_;
     QString thumbnailId_;
     QString linkItem_;
+    bool albumLinkChange_=false;
     QHash<QString,QUrl> thumbnails_;
     QSet<QString> thumbnailAttempts_;
     std::unique_ptr<QTemporaryDir> previewRam_;
@@ -842,7 +851,7 @@ private:
     Expected expected_=None;
     bool started_=false,submitted_=false;
     QString status_,title_,id_,parent_,requested_,downloadName_,downloadFolder_,managementAction_;
-    int managementBatchCount_=0;
+    QStringList managementBatchItems_;
     QString viewMode_,viewTerm_,requestedView_,requestedTerm_,sort_=QStringLiteral("NAME");
     QString rootFolderId_;
     QString folderPreferenceKey(const QString& folder) const;

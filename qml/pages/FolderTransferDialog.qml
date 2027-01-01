@@ -38,7 +38,7 @@ Dialog {
             Label {
                 x: Theme.horizontalPageMargin
                 width: parent.width - 2*x
-                text: qsTr("DriveFish M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.")
+                text: qsTr("Newuser Storage M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.")
                 color: app.muted
                 wrapMode: Text.Wrap
             }

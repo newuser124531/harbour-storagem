@@ -24,19 +24,19 @@ appqml.path = /usr/share/harbour-drivefishm
 desktop.files = harbour-drivefishm.desktop
 desktop.path = /usr/share/applications
 INSTALLS += target appqml desktop
-icon86.files = icons/86x86/harbour-drivefishm.png
+icon86.files = icons/86x86/harbour-storagem.png
 icon86.path = /usr/share/icons/hicolor/86x86/apps
 INSTALLS += icon86
-icon108.files = icons/108x108/harbour-drivefishm.png
+icon108.files = icons/108x108/harbour-storagem.png
 icon108.path = /usr/share/icons/hicolor/108x108/apps
 INSTALLS += icon108
-icon128.files = icons/128x128/harbour-drivefishm.png
+icon128.files = icons/128x128/harbour-storagem.png
 icon128.path = /usr/share/icons/hicolor/128x128/apps
 INSTALLS += icon128
-icon172.files = icons/172x172/harbour-drivefishm.png
+icon172.files = icons/172x172/harbour-storagem.png
 icon172.path = /usr/share/icons/hicolor/172x172/apps
 INSTALLS += icon172
-DISTFILES += qml/StartupError.qml tests/qml_syntax.cpp tools/check-qml.sh src/lifecycle.inc src/livebrowser.inc qml/pages/CloudWorkspace.qml qml/pages/CloudFileRow.qml qml/pages/FileActionDialog.qml qml/pages/UploadDialog.qml qml/pages/SettingsPage.qml qml/pages/LiveAccountPage.qml qml/harbour-drivefishm.qml qml/cover/CoverPage.qml harbour-drivefishm.desktop rpm/harbour-drivefishm.spec
+DISTFILES += qml/StartupError.qml tests/qml_syntax.cpp tools/check-qml.sh src/lifecycle.inc src/livebrowser.inc qml/pages/CloudWorkspace.qml qml/pages/CloudFileRow.qml qml/pages/FileActionDialog.qml qml/pages/UploadDialog.qml qml/pages/SettingsPage.qml qml/pages/LiveAccountPage.qml qml/harbour-drivefishm.qml qml/cover/CoverPage.qml harbour-storagem.desktop rpm/harbour-storagem.spec
 
 DISTFILES += src/vaultstorage.inc src/offlinesync.inc sdk/vault/envelope.h qml/pages/OfflinePage.qml qml/pages/CloudBrowserPage.qml src/accountgui.inc qml/layout.js qml/components/MFIcon.qml qml/components/HubRow.qml qml/components/HeaderAction.qml qml/components/AccountCard.qml qml/pages/CloudGridTile.qml qml/pages/ItemActionsPage.qml qml/pages/CreatePage.qml qml/pages/TransfersPage.qml qml/pages/SessionDialog.qml
 

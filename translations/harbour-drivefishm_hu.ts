@@ -368,8 +368,8 @@
             <translation>A felhasználói kód</translation>
         </message>
         <message>
-            <source>Use 8 to 32 digits. DriveFish M locks when you leave it or lock your phone.</source>
-            <translation>8–32 számjegyet használjon. A DriveFish M zárolódik, amikor kilép az alkalmazásból vagy lezárja a telefont.</translation>
+            <source>Use 8 to 32 digits. Newuser Storage M locks when you leave it or lock your phone.</source>
+            <translation>8–32 számjegyet használjon. A Newuser Storage M zárolódik, amikor kilép az alkalmazásból vagy lezárja a telefont.</translation>
         </message>
         <message>
             <source>Current app passcode</source>
@@ -395,8 +395,8 @@
     <context>
         <name>AppUnlock</name>
         <message>
-            <source>Unlock DriveFish M</source>
-            <translation>Nyissa ki a DriveFish M-t</translation>
+            <source>Unlock Newuser Storage M</source>
+            <translation>Nyissa ki a Newuser Storage M-t</translation>
         </message>
         <message>
             <source>App passcode</source>
@@ -1548,18 +1548,6 @@
             <translation>Részletek</translation>
         </message>
         <message>
-            <source>New folder</source>
-            <translation>Új tároló</translation>
-        </message>
-        <message>
-            <source>Sort and view</source>
-            <translation>Szort és nézőpont</translation>
-        </message>
-        <message>
-            <source>Refresh folder</source>
-            <translation>Frissítés</translation>
-        </message>
-        <message>
             <source>Make folder available offline</source>
             <translation>Készítsen a lepedőt offline</translation>
         </message>
@@ -1623,8 +1611,8 @@
             <translation>Letöltések</translation>
         </message>
         <message>
-            <source>DriveFish M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
-            <translation>A DriveFish M külön mappát hoz létre, majd oda másolja a fájlokat és az almappákat. Egy fájl mérete legfeljebb 8 GiB lehet.</translation>
+            <source>Newuser Storage M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
+            <translation>A Newuser Storage M külön mappát hoz létre, majd oda másolja a fájlokat és az almappákat. Egy fájl mérete legfeljebb 8 GiB lehet.</translation>
         </message>
     </context>
     <context>
@@ -1664,10 +1652,6 @@
         <message>
             <source>Open with…</source>
             <translation>Megnyitás ezzel…</translation>
-        </message>
-        <message>
-            <source>Save a copy…</source>
-            <translation>- Takarítsd meg egy példányt...</translation>
         </message>
         <message>
             <source>Add to transfer queue</source>
@@ -1718,8 +1702,8 @@
             <translation>Hordathoz való hozzáférés</translation>
         </message>
         <message>
-            <source>Send a copy</source>
-            <translation>Küldj egy másolatot.</translation>
+            <source>Share file…</source>
+            <translation>Fájl megosztása…</translation>
         </message>
         <message>
             <source>Open public link</source>
@@ -1880,7 +1864,7 @@
             <translation>Nyelv</translation>
         </message>
         <message>
-            <source>Close and reopen DriveFish M to apply a new language.</source>
+            <source>Close and reopen Newuser Storage M to apply a new language.</source>
             <translation>Zárja és nyitja meg újra a DriveFishot, hogy új nyelvet alkalmazjon.</translation>
         </message>
         <message>
@@ -1981,7 +1965,7 @@
             <translation>Nem alkalmazhattuk a transzfer sebesség beállításait.</translation>
         </message>
         <message>
-            <source>Open DriveFish M</source>
+            <source>Open Newuser Storage M</source>
             <translation>Nyissa meg a megahalot</translation>
         </message>
         <message>
@@ -2049,8 +2033,8 @@
             <translation>A céllapban már létezik egy olyan fájl, amelyben ez a név szerepel.</translation>
         </message>
         <message>
-            <source>Downloading selected file. Keep DriveFish M open.</source>
-            <translation>Letöltött fájlt, megtartsa a DriveFish M-t nyitva.</translation>
+            <source>Downloading selected file. Keep Newuser Storage M open.</source>
+            <translation>Letöltött fájlt, megtartsa a Newuser Storage M-t nyitva.</translation>
         </message>
         <message>
             <source>Downloading…</source>
@@ -2109,7 +2093,7 @@
             <translation>Nem készíthetem a szállítási folyamat tárolását.</translation>
         </message>
         <message>
-            <source>Uploading selected file to the displayed folder. Keep DriveFish M open.</source>
+            <source>Uploading selected file to the displayed folder. Keep Newuser Storage M open.</source>
             <translation>A kiválasztott fájlt feltöltjük a megjelenített tárolóba.</translation>
         </message>
         <message>
@@ -2121,11 +2105,11 @@
             <translation>Adjon be egy érvényes új tároló nevét.</translation>
         </message>
         <message>
-            <source>Creating folder. Keep DriveFish M open.</source>
-            <translation>Felvessük a DriveFish M-t.</translation>
+            <source>Creating folder. Keep Newuser Storage M open.</source>
+            <translation>Felvessük a Newuser Storage M-t.</translation>
         </message>
         <message>
-            <source>Updating cloud item. Keep DriveFish M open.</source>
+            <source>Updating cloud item. Keep Newuser Storage M open.</source>
             <translation>A felhőre vonatkozó elemeket frissítjük.</translation>
         </message>
         <message>
@@ -2471,7 +2455,7 @@
             <translation>Olvasás</translation>
         </message>
         <message>
-            <source>Updating selected cloud item(s). Keep DriveFish M open.</source>
+            <source>Updating selected cloud item(s). Keep Newuser Storage M open.</source>
             <translation>A kiválasztott felhőponttágyak frissítése.</translation>
         </message>
         <message>
@@ -2623,8 +2607,8 @@
             <translation>Nyissa ki a mentett széfét a SailFish készülék hitelesítésével.</translation>
         </message>
         <message>
-            <source>Unlock interrupted. Keep DriveFish M open and the display unlocked.</source>
-            <translation>Nyitva tartja a DriveFish M-t és a kijelzőt.</translation>
+            <source>Unlock interrupted. Keep Newuser Storage M open and the display unlocked.</source>
+            <translation>Nyitva tartja a Newuser Storage M-t és a kijelzőt.</translation>
         </message>
         <message>
             <source>The saved key could not open the offline vault. Your encrypted files were preserved.</source>
@@ -2931,8 +2915,8 @@
             <translation>A szinkronizáció leállt, a korábbi offline másolat megmarad.</translation>
         </message>
         <message>
-            <source>Sync paused. Reopen DriveFish M to retry.</source>
-            <translation>Szinkronizáció leállt, újra megnyitjuk a DriveFish M-et.</translation>
+            <source>Sync paused. Reopen Newuser Storage M to retry.</source>
+            <translation>Szinkronizáció leállt, újra megnyitjuk a Newuser Storage M-et.</translation>
         </message>
         <message>
             <source>Could not prepare the encrypted file.</source>
@@ -3031,8 +3015,8 @@
             <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
         </message>
         <message>
-            <source>Sailfish Share opened DriveFish M without delivering a file. Try sharing from Documents or Downloads.</source>
-            <translation>SailFish megosztás megnyílt a DriveFish M anélkül, hogy egy fájlt küldene.</translation>
+            <source>Sailfish Share opened Newuser Storage M without delivering a file. Try sharing from Documents or Downloads.</source>
+            <translation>SailFish megosztás megnyílt a Newuser Storage M anélkül, hogy egy fájlt küldene.</translation>
         </message>
         <message>
             <source>Share a MEGA file or folder link.</source>
@@ -3043,8 +3027,8 @@
             <translation>A további fájlok hozzáadásával befejezze vagy dobja el a várható megosztott feltöltést.</translation>
         </message>
         <message>
-            <source>DriveFish M could not read the shared items. Share a file from Documents or Downloads, or send plain text.</source>
-            <translation>A DriveFish M nem olvasta a megosztott elemeket. Oszd meg egy fájlt dokumentumokból vagy letöltésekből, vagy küldj egyszerű szöveget.</translation>
+            <source>Newuser Storage M could not read the shared items. Share a file from Documents or Downloads, or send plain text.</source>
+            <translation>A Newuser Storage M nem olvasta a megosztott elemeket. Oszd meg egy fájlt dokumentumokból vagy letöltésekből, vagy küldj egyszerű szöveget.</translation>
         </message>
         <message>
             <source>Some items could not be read. Review the files below before uploading.</source>
@@ -3271,8 +3255,8 @@
             <translation>A helyi és a felhő tárolókat összehasonlítva...</translation>
         </message>
         <message>
-            <source>Sync paused. Reopen DriveFish M to try again.</source>
-            <translation>Szinkronizáció állt, újra megnyitjuk a DriveFish M-t.</translation>
+            <source>Sync paused. Reopen Newuser Storage M to try again.</source>
+            <translation>Szinkronizáció állt, újra megnyitjuk a Newuser Storage M-t.</translation>
         </message>
         <message>
             <source>Folder copy finished. %1 file(s) transferred, %2 item(s) need review.</source>
@@ -3963,8 +3947,8 @@
             <translation>Nem menthettem meg az app jelszó beállítást.</translation>
         </message>
         <message>
-            <source>DriveFish M is locked.</source>
-            <translation>A DriveFish M bezárva van.</translation>
+            <source>Newuser Storage M is locked.</source>
+            <translation>A Newuser Storage M bezárva van.</translation>
         </message>
     </context>
     <context>
@@ -3994,7 +3978,7 @@
             <translation>Bejelentkezzen a MEGA-ra</translation>
         </message>
         <message>
-            <source>DriveFish M</source>
+            <source>Newuser Storage M</source>
             <translation>A nagyhal</translation>
         </message>
         <message>
@@ -4128,8 +4112,8 @@
             <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
         <message>
-            <source>This file could not be opened in DriveFish M.</source>
-            <translation>Ez a fájl nem nyílhatott meg a DriveFish M-ben.</translation>
+            <source>This file could not be opened in Newuser Storage M.</source>
+            <translation>Ez a fájl nem nyílhatott meg a Newuser Storage M-ben.</translation>
         </message>
         <message>
             <source>Open with…</source>
@@ -4189,8 +4173,8 @@
             <translation>A cselekmények</translation>
         </message>
         <message>
-            <source>Preview in DriveFish M</source>
-            <translation>A megtisztított DriveFish M</translation>
+            <source>Preview in Newuser Storage M</source>
+            <translation>A megtisztított Newuser Storage M</translation>
         </message>
         <message>
             <source>Open with…</source>
@@ -4766,8 +4750,8 @@
             <translation>A biztonsági ütem tárolása nem áll rendelkezésre.</translation>
         </message>
         <message>
-            <source>Another DriveFish M window is using the saved accounts.</source>
-            <translation>Egy másik DriveFish M ablak a mentett fiókokat használja.</translation>
+            <source>Another Newuser Storage M window is using the saved accounts.</source>
+            <translation>Egy másik Newuser Storage M ablak a mentett fiókokat használja.</translation>
         </message>
         <message>
             <source>Waiting for unattended sync to finish its current operation.</source>
@@ -4882,8 +4866,8 @@
             <translation>A mentett MEGA- ülés nem érvényes. Válassza be a jelszóval.</translation>
         </message>
         <message>
-            <source>Return to DriveFish M to finish unlocking.</source>
-            <translation>Menj vissza a DriveFish M-hez, hogy befejezd a bezárást.</translation>
+            <source>Return to Newuser Storage M to finish unlocking.</source>
+            <translation>Menj vissza a Newuser Storage M-hez, hogy befejezd a bezárást.</translation>
         </message>
         <message>
             <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
@@ -4894,12 +4878,12 @@
             <translation>A mentett bejelentkezés eltávolítása a készülékről.</translation>
         </message>
         <message>
-            <source>Secure storage continuation expired. Reopen DriveFish M to retry or recover.</source>
+            <source>Secure storage continuation expired. Reopen Newuser Storage M to retry or recover.</source>
             <translation>A biztonságos tárolás ideje lejárt, újra nyisd meg a DriveFishot, hogy újra próbáld ki vagy helyreállíts.</translation>
         </message>
         <message>
-            <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
-            <translation>Kiszűnt a zár, próbáld meg újra, ha megnyílt a DriveFish M és kinyitott a képernyő.</translation>
+            <source>Unlock interrupted. Try again with Newuser Storage M open and the screen unlocked.</source>
+            <translation>Kiszűnt a zár, próbáld meg újra, ha megnyílt a Newuser Storage M és kinyitott a képernyő.</translation>
         </message>
     </context>
     <context>
@@ -5309,8 +5293,8 @@
             <translation>A következők</translation>
         </message>
         <message>
-            <source>DriveFish M %1</source>
-            <translation>DriveFish M %1</translation>
+            <source>Newuser Storage M %1</source>
+            <translation>Newuser Storage M %1</translation>
         </message>
         <message>
             <source>Copy diagnostic report</source>
@@ -5435,8 +5419,8 @@
     <context>
         <name>SharedUploadPage</name>
         <message>
-            <source>Upload to DriveFish M</source>
-            <translation>Felvessük a DriveFish M-re</translation>
+            <source>Upload to Newuser Storage M</source>
+            <translation>Felvessük a Newuser Storage M-re</translation>
         </message>
         <message>
             <source>Destination</source>
@@ -5470,10 +5454,10 @@
     <context>
         <name>StartupError</name>
         <message>
-            <source>DriveFish M could not start.
+            <source>Newuser Storage M could not start.
 
 Close and reopen the app.</source>
-            <translation>A DriveFish M nem indult el.
+            <translation>A Newuser Storage M nem indult el.
 
 Zárja be az alkalmazást, majd nyissa meg újra.</translation>
         </message>
@@ -5497,8 +5481,8 @@ Zárja be az alkalmazást, majd nyissa meg újra.</translation>
             <translation>Default sync folder</translation>
         </message>
         <message>
-            <source>Documents/DriveFish M</source>
-            <translation>Documents/DriveFish M</translation>
+            <source>Documents/Newuser Storage M</source>
+            <translation>Documents/Newuser Storage M</translation>
         </message>
         <message>
             <source>Reset default folders</source>
@@ -5571,8 +5555,8 @@ Zárja be az alkalmazást, majd nyissa meg újra.</translation>
             <translation>A kamerát</translation>
         </message>
         <message>
-            <source>New folder in Documents/DriveFish M</source>
-            <translation>Új tároló a dokumentumok/DriveFish M-ben</translation>
+            <source>New folder in Documents/Newuser Storage M</source>
+            <translation>Új tároló a dokumentumok/Newuser Storage M-ben</translation>
         </message>
         <message>
             <source>Use default folder</source>
@@ -6002,7 +5986,7 @@ Zárja be az alkalmazást, majd nyissa meg újra.</translation>
             <translation>Letöltések</translation>
         </message>
         <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep DriveFish M open during transfers.</source>
+            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.</source>
             <translation>Az egyes feltöltések és mentések támogatják a 8 GiB-es fájlokat.</translation>
         </message>
         <message>

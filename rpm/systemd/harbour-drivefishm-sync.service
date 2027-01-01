@@ -1,5 +1,5 @@
 [Unit]
-Description=DriveFish M unattended sync
+Description=Newuser Storage M unattended sync
 
 [Service]
 Type=oneshot

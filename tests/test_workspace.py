@@ -20,6 +20,10 @@ class WorkspaceTests(unittest.TestCase):
         self.assertIn('viewMode_!=QStringLiteral("RUBBISH")',controller)
         self.assertIn('else if(mf::views::virtualPage(page))return false',controller)
         self.assertIn('requestView(viewMode_,viewTerm_,0)',controller)
+        # Qt 5.6 returns QList<QString> from mid(), while both refresh helpers take QStringList pointers.
+        self.assertIn('const QStringList remaining(items.mid(count));',controller)
+        self.assertIn('requestFolder(id_,0,&remaining)',controller)
+        self.assertIn('requestView(viewMode_,viewTerm_,0,&remaining)',controller)
         for term in ('SEARCH','FAVOURITES','RECENT','PHOTOS','RUBBISH'):
             self.assertIn('"'+term+'"',workspace)
         self.assertIn('liveAccount.openView(targetView, searchTerm)',workspace)
@@ -51,6 +55,48 @@ class WorkspaceTests(unittest.TestCase):
         self.assertRegex(activate,r'if \(liveAccount.canPreview\(entry\)\)\s*\{\s*liveAccount.previewCloud\(entry.id\)')
         self.assertIn('showActions(entry)',activate)
         self.assertNotIn('liveAccount.openFile',activate)
+
+    def test_rubbish_and_album_controls_submit_before_leaving(self):
+        pages = ROOT / 'qml/pages'
+        actions = (pages / 'ItemActionsPage.qml').read_text()
+        trash = actions.split('title: qsTr("Move to Rubbish Bin")', 1)[1].split('HubRow', 1)[0]
+        self.assertIn('enabled: liveAccount.canTrash', trash)
+        self.assertLess(trash.index('liveAccount.trashNode(page.itemId)'), trash.index('pageStack.pop()'))
+        self.assertNotIn('discard.execute', trash)
+        self.assertIn('visible: !rubbish && !shared && !!entry.linked', actions)
+        grid = (pages / 'CloudGridTile.qml').read_text()
+        self.assertIn('liveAccount.changeAlbum("REMOVE", liveAccount.viewTerm, tile.entry.id)', grid)
+        self.assertIn('liveAccount.trashNode(tile.entry.id)', grid)
+        picker = (pages / 'AlbumsPage.qml').read_text()
+        self.assertIn('liveAccount.changeAlbumItems("ADD", modelData.id, page.itemIds)', picker)
+        backend = (ROOT / 'sdk/backend/live_management.inc').read_text()
+        trash = backend.split('if(command.action==Action::Trash){', 1)[1].split('const bool rename', 1)[0]
+        self.assertIn('api_->moveNode(node.get(),rubbish.get(),folders_.back().get())', trash)
+        self.assertIn('confirmNode(handle,rubbish->getHandle()', trash)
+        self.assertNotIn('noCollision', trash)
+
+    @unittest.skipUnless(shutil.which('node'), 'JavaScript runtime required')
+    def test_batch_selection_survives_cancelled_actions(self):
+        source = (ROOT / 'qml/pages/SelectionActionsPage.qml').read_text()
+        methods = source[source.index('    function confirm('):source.index('    Connections {')]
+        script = r'''
+const assert = require('node:assert/strict');
+const ids = ['one', 'two'];
+const ready = false, mediaReady = true, albumEligible = true;
+const viewMode = 'ALBUM', viewTerm = 'album';
+const browser = {clearFields() { throw new Error('Selection was cleared before submission'); }};
+const Qt = {resolvedUrl: name => name};
+const pushed = [];
+const pageStack = {replace(url, options) { pushed.push({url, options}); }};
+''' + methods + r'''
+confirm('albumRemove');
+chooseAlbum();
+assert.deepEqual(ids, ['one', 'two']);
+assert.deepEqual(pushed[0].options.selectedIds, ids);
+assert.deepEqual(pushed[1].options.itemIds, ids);
+assert.notEqual(pushed[1].options.itemIds, ids);
+'''
+        subprocess.run(['node', '-e', script], check=True, timeout=10)
 
     def test_sailfish_preview_stages_original_before_opening(self):
         source = (ROOT / 'src/sharing.inc').read_text()

@@ -11,6 +11,6 @@ inline void enrich(mega::MegaApi& api,mega::MegaNode* node,Entry& entry){
         if(dirs<0||files<0||std::size_t(dirs)>maxCount||std::size_t(files)>maxCount)return;
         entry.folders=std::uint64_t(dirs);entry.files=std::uint64_t(files);
     }
-    entry.favourite=node->isFavourite();entry.metadata=true;
+    entry.favourite=node->isFavourite();entry.linked=node->isExported();entry.metadata=true;
 }
 }}

@@ -368,8 +368,8 @@
             <translation>Kod laluan aplikasi</translation>
         </message>
         <message>
-            <source>Use 8 to 32 digits. DriveFish M locks when you leave it or lock your phone.</source>
-            <translation>Gunakan 8 hingga 32 digit. DriveFish M dikunci apabila anda meninggalkan aplikasi atau mengunci telefon.</translation>
+            <source>Use 8 to 32 digits. Newuser Storage M locks when you leave it or lock your phone.</source>
+            <translation>Gunakan 8 hingga 32 digit. Newuser Storage M dikunci apabila anda meninggalkan aplikasi atau mengunci telefon.</translation>
         </message>
         <message>
             <source>Current app passcode</source>
@@ -395,8 +395,8 @@
     <context>
         <name>AppUnlock</name>
         <message>
-            <source>Unlock DriveFish M</source>
-            <translation>Membuka DriveFish M</translation>
+            <source>Unlock Newuser Storage M</source>
+            <translation>Membuka Newuser Storage M</translation>
         </message>
         <message>
             <source>App passcode</source>
@@ -1548,18 +1548,6 @@
             <translation>Aksi folder</translation>
         </message>
         <message>
-            <source>New folder</source>
-            <translation>folder baru</translation>
-        </message>
-        <message>
-            <source>Sort and view</source>
-            <translation>Sort dan pandangan</translation>
-        </message>
-        <message>
-            <source>Refresh folder</source>
-            <translation>Mempunyai folder</translation>
-        </message>
-        <message>
             <source>Make folder available offline</source>
             <translation>Mempunyai folder offline</translation>
         </message>
@@ -1623,8 +1611,8 @@
             <translation>Muat turun</translation>
         </message>
         <message>
-            <source>DriveFish M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
-            <translation>DriveFish M mencipta folder berasingan dan menyalin fail serta subfolder ke dalamnya. Saiz setiap fail boleh mencapai 8 GiB.</translation>
+            <source>Newuser Storage M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
+            <translation>Newuser Storage M mencipta folder berasingan dan menyalin fail serta subfolder ke dalamnya. Saiz setiap fail boleh mencapai 8 GiB.</translation>
         </message>
     </context>
     <context>
@@ -1664,10 +1652,6 @@
         <message>
             <source>Open with…</source>
             <translation>Buka dengan…</translation>
-        </message>
-        <message>
-            <source>Save a copy…</source>
-            <translation>Simpan salinan...</translation>
         </message>
         <message>
             <source>Add to transfer queue</source>
@@ -1718,8 +1702,8 @@
             <translation>Peluang akses folder</translation>
         </message>
         <message>
-            <source>Send a copy</source>
-            <translation>Kirim salinan</translation>
+            <source>Share file…</source>
+            <translation>Kongsi fail…</translation>
         </message>
         <message>
             <source>Open public link</source>
@@ -1880,8 +1864,8 @@
             <translation>Bahasa</translation>
         </message>
         <message>
-            <source>Close and reopen DriveFish M to apply a new language.</source>
-            <translation>Matikan dan buka semula DriveFish M untuk menggunakan bahasa baru.</translation>
+            <source>Close and reopen Newuser Storage M to apply a new language.</source>
+            <translation>Matikan dan buka semula Newuser Storage M untuk menggunakan bahasa baru.</translation>
         </message>
         <message>
             <source>Follow Sailfish language</source>
@@ -1981,8 +1965,8 @@
             <translation>Tak boleh menggunakan tetapan kelajuan pemindahan.</translation>
         </message>
         <message>
-            <source>Open DriveFish M</source>
-            <translation>Terbuka DriveFish M</translation>
+            <source>Open Newuser Storage M</source>
+            <translation>Terbuka Newuser Storage M</translation>
         </message>
         <message>
             <source>Cannot disable core dumps (errno %1). No login attempted.</source>
@@ -2049,7 +2033,7 @@
             <translation>Fail dengan nama itu sudah wujud dalam folder destinasi.</translation>
         </message>
         <message>
-            <source>Downloading selected file. Keep DriveFish M open.</source>
+            <source>Downloading selected file. Keep Newuser Storage M open.</source>
             <translation>Muat turun fail yang dipilih.</translation>
         </message>
         <message>
@@ -2109,7 +2093,7 @@
             <translation>Tak boleh siapkan penyimpanan kemajuan pemindahan.</translation>
         </message>
         <message>
-            <source>Uploading selected file to the displayed folder. Keep DriveFish M open.</source>
+            <source>Uploading selected file to the displayed folder. Keep Newuser Storage M open.</source>
             <translation>Uploading fail yang dipilih ke folder yang dipaparkan.</translation>
         </message>
         <message>
@@ -2121,11 +2105,11 @@
             <translation>Masukkan nama folder baru yang sah.</translation>
         </message>
         <message>
-            <source>Creating folder. Keep DriveFish M open.</source>
+            <source>Creating folder. Keep Newuser Storage M open.</source>
             <translation>Mempunyai folder.</translation>
         </message>
         <message>
-            <source>Updating cloud item. Keep DriveFish M open.</source>
+            <source>Updating cloud item. Keep Newuser Storage M open.</source>
             <translation>Pemasaran item awan.</translation>
         </message>
         <message>
@@ -2471,8 +2455,8 @@
             <translation>Berbaca sahaja</translation>
         </message>
         <message>
-            <source>Updating selected cloud item(s). Keep DriveFish M open.</source>
-            <translation>Meningkatkan item awan yang dipilih. Jauhkan DriveFish M terbuka.</translation>
+            <source>Updating selected cloud item(s). Keep Newuser Storage M open.</source>
+            <translation>Meningkatkan item awan yang dipilih. Jauhkan Newuser Storage M terbuka.</translation>
         </message>
         <message>
             <source>Name Z-A</source>
@@ -2623,7 +2607,7 @@
             <translation>Membuka peti ais yang disimpan dengan pengesahan peranti SailFish.</translation>
         </message>
         <message>
-            <source>Unlock interrupted. Keep DriveFish M open and the display unlocked.</source>
+            <source>Unlock interrupted. Keep Newuser Storage M open and the display unlocked.</source>
             <translation>Membuka, bukalah skrin.</translation>
         </message>
         <message>
@@ -2931,8 +2915,8 @@
             <translation>Simkronisasi berhenti. Salinan sebelumnya disimpan di luar talian.</translation>
         </message>
         <message>
-            <source>Sync paused. Reopen DriveFish M to retry.</source>
-            <translation>Simpan berhenti, buka semula DriveFish M untuk mencuba lagi.</translation>
+            <source>Sync paused. Reopen Newuser Storage M to retry.</source>
+            <translation>Simpan berhenti, buka semula Newuser Storage M untuk mencuba lagi.</translation>
         </message>
         <message>
             <source>Could not prepare the encrypted file.</source>
@@ -3031,8 +3015,8 @@
             <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
         </message>
         <message>
-            <source>Sailfish Share opened DriveFish M without delivering a file. Try sharing from Documents or Downloads.</source>
-            <translation>SailFish share membuka DriveFish M tanpa menghantar fail. cuba berkongsi dari dokumen atau muat turun.</translation>
+            <source>Sailfish Share opened Newuser Storage M without delivering a file. Try sharing from Documents or Downloads.</source>
+            <translation>SailFish share membuka Newuser Storage M tanpa menghantar fail. cuba berkongsi dari dokumen atau muat turun.</translation>
         </message>
         <message>
             <source>Share a MEGA file or folder link.</source>
@@ -3043,8 +3027,8 @@
             <translation>Hentikan atau membuang memuat naik bersama yang sedang menunggu sebelum menambah fail lain.</translation>
         </message>
         <message>
-            <source>DriveFish M could not read the shared items. Share a file from Documents or Downloads, or send plain text.</source>
-            <translation>DriveFish M tidak dapat membaca item yang dikongsi. berkongsi fail dari dokumen atau muat turun, atau menghantar teks biasa.</translation>
+            <source>Newuser Storage M could not read the shared items. Share a file from Documents or Downloads, or send plain text.</source>
+            <translation>Newuser Storage M tidak dapat membaca item yang dikongsi. berkongsi fail dari dokumen atau muat turun, atau menghantar teks biasa.</translation>
         </message>
         <message>
             <source>Some items could not be read. Review the files below before uploading.</source>
@@ -3271,8 +3255,8 @@
             <translation>Membandingkan folder tempatan dan awan...</translation>
         </message>
         <message>
-            <source>Sync paused. Reopen DriveFish M to try again.</source>
-            <translation>Simkres berhenti, buka semula DriveFish M untuk cuba lagi.</translation>
+            <source>Sync paused. Reopen Newuser Storage M to try again.</source>
+            <translation>Simkres berhenti, buka semula Newuser Storage M untuk cuba lagi.</translation>
         </message>
         <message>
             <source>Folder copy finished. %1 file(s) transferred, %2 item(s) need review.</source>
@@ -3963,8 +3947,8 @@
             <translation>Tak dapat menyimpan tetapan kod laluan aplikasi.</translation>
         </message>
         <message>
-            <source>DriveFish M is locked.</source>
-            <translation>DriveFish M telah dikunci.</translation>
+            <source>Newuser Storage M is locked.</source>
+            <translation>Newuser Storage M telah dikunci.</translation>
         </message>
     </context>
     <context>
@@ -3994,7 +3978,7 @@
             <translation>Masuk dalam MEGA</translation>
         </message>
         <message>
-            <source>DriveFish M</source>
+            <source>Newuser Storage M</source>
             <translation>Ikan mega</translation>
         </message>
         <message>
@@ -4128,8 +4112,8 @@
             <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
         <message>
-            <source>This file could not be opened in DriveFish M.</source>
-            <translation>Fail ini tidak dapat dibuka di dalam DriveFish M.</translation>
+            <source>This file could not be opened in Newuser Storage M.</source>
+            <translation>Fail ini tidak dapat dibuka di dalam Newuser Storage M.</translation>
         </message>
         <message>
             <source>Open with…</source>
@@ -4189,8 +4173,8 @@
             <translation>Aksi</translation>
         </message>
         <message>
-            <source>Preview in DriveFish M</source>
-            <translation>Pratinjau dalam DriveFish M</translation>
+            <source>Preview in Newuser Storage M</source>
+            <translation>Pratinjau dalam Newuser Storage M</translation>
         </message>
         <message>
             <source>Open with…</source>
@@ -4766,7 +4750,7 @@
             <translation>Simpanan sesi yang selamat tidak tersedia.</translation>
         </message>
         <message>
-            <source>Another DriveFish M window is using the saved accounts.</source>
+            <source>Another Newuser Storage M window is using the saved accounts.</source>
             <translation>Penyiaran lain menggunakan akaun yang disimpan.</translation>
         </message>
         <message>
@@ -4882,8 +4866,8 @@
             <translation>Sesi MEGA yang disimpan tidak sah. pilih Masuk dengan kata laluan.</translation>
         </message>
         <message>
-            <source>Return to DriveFish M to finish unlocking.</source>
-            <translation>Kulang ke DriveFish M untuk menyelesaikan pembukaan.</translation>
+            <source>Return to Newuser Storage M to finish unlocking.</source>
+            <translation>Kulang ke Newuser Storage M untuk menyelesaikan pembukaan.</translation>
         </message>
         <message>
             <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
@@ -4894,12 +4878,12 @@
             <translation>Pendaptaran yang disimpan dikeluarkan dari peranti ini.</translation>
         </message>
         <message>
-            <source>Secure storage continuation expired. Reopen DriveFish M to retry or recover.</source>
+            <source>Secure storage continuation expired. Reopen Newuser Storage M to retry or recover.</source>
             <translation>Perkembangan penyimpanan selamat telah tamat.</translation>
         </message>
         <message>
-            <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
-            <translation>Unlock terganggu, cuba lagi dengan DriveFish M terbuka dan skrin dibuka.</translation>
+            <source>Unlock interrupted. Try again with Newuser Storage M open and the screen unlocked.</source>
+            <translation>Unlock terganggu, cuba lagi dengan Newuser Storage M terbuka dan skrin dibuka.</translation>
         </message>
     </context>
     <context>
@@ -5309,8 +5293,8 @@
             <translation>mengenai</translation>
         </message>
         <message>
-            <source>DriveFish M %1</source>
-            <translation>DriveFish M %1</translation>
+            <source>Newuser Storage M %1</source>
+            <translation>Newuser Storage M %1</translation>
         </message>
         <message>
             <source>Copy diagnostic report</source>
@@ -5435,8 +5419,8 @@
     <context>
         <name>SharedUploadPage</name>
         <message>
-            <source>Upload to DriveFish M</source>
-            <translation>Upload ke DriveFish M</translation>
+            <source>Upload to Newuser Storage M</source>
+            <translation>Upload ke Newuser Storage M</translation>
         </message>
         <message>
             <source>Destination</source>
@@ -5470,10 +5454,10 @@
     <context>
         <name>StartupError</name>
         <message>
-            <source>DriveFish M could not start.
+            <source>Newuser Storage M could not start.
 
 Close and reopen the app.</source>
-            <translation>DriveFish M tidak dapat dimulakan.
+            <translation>Newuser Storage M tidak dapat dimulakan.
 
 Tutup dan buka semula aplikasi.</translation>
         </message>
@@ -5497,8 +5481,8 @@ Tutup dan buka semula aplikasi.</translation>
             <translation>Default sync folder</translation>
         </message>
         <message>
-            <source>Documents/DriveFish M</source>
-            <translation>Documents/DriveFish M</translation>
+            <source>Documents/Newuser Storage M</source>
+            <translation>Documents/Newuser Storage M</translation>
         </message>
         <message>
             <source>Reset default folders</source>
@@ -5571,8 +5555,8 @@ Tutup dan buka semula aplikasi.</translation>
             <translation>Rol kamera</translation>
         </message>
         <message>
-            <source>New folder in Documents/DriveFish M</source>
-            <translation>P folder baru dalam dokumen/DriveFish M</translation>
+            <source>New folder in Documents/Newuser Storage M</source>
+            <translation>P folder baru dalam dokumen/Newuser Storage M</translation>
         </message>
         <message>
             <source>Use default folder</source>
@@ -6002,8 +5986,8 @@ Tutup dan buka semula aplikasi.</translation>
             <translation>Muat turun</translation>
         </message>
         <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep DriveFish M open during transfers.</source>
-            <translation>Uploader dan muat turun individu menyokong fail sehingga 8 GiB. Jauhkan DriveFish M terbuka semasa pemindahan.</translation>
+            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.</source>
+            <translation>Uploader dan muat turun individu menyokong fail sehingga 8 GiB. Jauhkan Newuser Storage M terbuka semasa pemindahan.</translation>
         </message>
         <message>
             <source>Transfer speed limits</source>

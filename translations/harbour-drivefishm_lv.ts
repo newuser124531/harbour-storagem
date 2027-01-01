@@ -368,8 +368,8 @@
             <translation>Aplikācijas salas kods</translation>
         </message>
         <message>
-            <source>Use 8 to 32 digits. DriveFish M locks when you leave it or lock your phone.</source>
-            <translation>Izmantojiet 8–32 ciparus. DriveFish M tiek bloķēts, kad aizverat lietotni vai bloķējat tālruni.</translation>
+            <source>Use 8 to 32 digits. Newuser Storage M locks when you leave it or lock your phone.</source>
+            <translation>Izmantojiet 8–32 ciparus. Newuser Storage M tiek bloķēts, kad aizverat lietotni vai bloķējat tālruni.</translation>
         </message>
         <message>
             <source>Current app passcode</source>
@@ -395,8 +395,8 @@
     <context>
         <name>AppUnlock</name>
         <message>
-            <source>Unlock DriveFish M</source>
-            <translation>Atklājiet "DriveFish M"</translation>
+            <source>Unlock Newuser Storage M</source>
+            <translation>Atklājiet "Newuser Storage M"</translation>
         </message>
         <message>
             <source>App passcode</source>
@@ -1548,18 +1548,6 @@
             <translation>Sīkdatņu darbības</translation>
         </message>
         <message>
-            <source>New folder</source>
-            <translation>Jauno mapju</translation>
-        </message>
-        <message>
-            <source>Sort and view</source>
-            <translation>Sortēšana un izskats</translation>
-        </message>
-        <message>
-            <source>Refresh folder</source>
-            <translation>Atkārtojiet mapes</translation>
-        </message>
-        <message>
             <source>Make folder available offline</source>
             <translation>Jautājiet mapes bez interneta</translation>
         </message>
@@ -1623,8 +1611,8 @@
             <translation>Izņemšanas</translation>
         </message>
         <message>
-            <source>DriveFish M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
-            <translation>DriveFish M izveido atsevišķu mapi un tajā kopē failus un apakšmapes. Katra faila lielums var būt līdz 8 GiB.</translation>
+            <source>Newuser Storage M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
+            <translation>Newuser Storage M izveido atsevišķu mapi un tajā kopē failus un apakšmapes. Katra faila lielums var būt līdz 8 GiB.</translation>
         </message>
     </context>
     <context>
@@ -1664,10 +1652,6 @@
         <message>
             <source>Open with…</source>
             <translation>Atvērt ar…</translation>
-        </message>
-        <message>
-            <source>Save a copy…</source>
-            <translation>Savājiet kopiju...</translation>
         </message>
         <message>
             <source>Add to transfer queue</source>
@@ -1718,8 +1702,8 @@
             <translation>Sīkdatnes piekļuve</translation>
         </message>
         <message>
-            <source>Send a copy</source>
-            <translation>Sūti kopiju</translation>
+            <source>Share file…</source>
+            <translation>Kopīgot failu…</translation>
         </message>
         <message>
             <source>Open public link</source>
@@ -1880,8 +1864,8 @@
             <translation>Valoda</translation>
         </message>
         <message>
-            <source>Close and reopen DriveFish M to apply a new language.</source>
-            <translation>Atvērt un slēgt "DriveFish M" lai izmantotu jaunu valodu.</translation>
+            <source>Close and reopen Newuser Storage M to apply a new language.</source>
+            <translation>Atvērt un slēgt "Newuser Storage M" lai izmantotu jaunu valodu.</translation>
         </message>
         <message>
             <source>Follow Sailfish language</source>
@@ -1981,7 +1965,7 @@
             <translation>Nevarēja piemērot pārvešanas ātruma iestatījumus.</translation>
         </message>
         <message>
-            <source>Open DriveFish M</source>
+            <source>Open Newuser Storage M</source>
             <translation>Atvērtas megapismas</translation>
         </message>
         <message>
@@ -2049,7 +2033,7 @@
             <translation>Tas ir pirmais, kas ir bijis publicēts.</translation>
         </message>
         <message>
-            <source>Downloading selected file. Keep DriveFish M open.</source>
+            <source>Downloading selected file. Keep Newuser Storage M open.</source>
             <translation>Izlase ir izņemta.</translation>
         </message>
         <message>
@@ -2109,7 +2093,7 @@
             <translation>Neatbalsta pārvešanas progress uzglabāšanu.</translation>
         </message>
         <message>
-            <source>Uploading selected file to the displayed folder. Keep DriveFish M open.</source>
+            <source>Uploading selected file to the displayed folder. Keep Newuser Storage M open.</source>
             <translation>Izvēlotais fails ir aplūkojams galda.</translation>
         </message>
         <message>
@@ -2121,11 +2105,11 @@
             <translation>Iekļaut jaunu galda nosaukumu.</translation>
         </message>
         <message>
-            <source>Creating folder. Keep DriveFish M open.</source>
+            <source>Creating folder. Keep Newuser Storage M open.</source>
             <translation>Sīkāk ir izveidota pasta.</translation>
         </message>
         <message>
-            <source>Updating cloud item. Keep DriveFish M open.</source>
+            <source>Updating cloud item. Keep Newuser Storage M open.</source>
             <translation>Uzdatēju debesis elementus.</translation>
         </message>
         <message>
@@ -2473,7 +2457,7 @@
             <translation>Lūk, tikai lasīt</translation>
         </message>
         <message>
-            <source>Updating selected cloud item(s). Keep DriveFish M open.</source>
+            <source>Updating selected cloud item(s). Keep Newuser Storage M open.</source>
             <translation>Atbalsta atlasīto debesis elementu (s).</translation>
         </message>
         <message>
@@ -2629,7 +2613,7 @@
             <translation>Atkluj saglabāto telpu ar SailFish ierīču autentifikāciju.</translation>
         </message>
         <message>
-            <source>Unlock interrupted. Keep DriveFish M open and the display unlocked.</source>
+            <source>Unlock interrupted. Keep Newuser Storage M open and the display unlocked.</source>
             <translation>Atbalsta pārtraukts.</translation>
         </message>
         <message>
@@ -2937,8 +2921,8 @@
             <translation>Sinhronizācija pārtraukta.</translation>
         </message>
         <message>
-            <source>Sync paused. Reopen DriveFish M to retry.</source>
-            <translation>Sinkronēšana pārtraukta, atvērt "DriveFish M" un mēģināt vēlreiz.</translation>
+            <source>Sync paused. Reopen Newuser Storage M to retry.</source>
+            <translation>Sinkronēšana pārtraukta, atvērt "Newuser Storage M" un mēģināt vēlreiz.</translation>
         </message>
         <message>
             <source>Could not prepare the encrypted file.</source>
@@ -3037,7 +3021,7 @@
             <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
         </message>
         <message>
-            <source>Sailfish Share opened DriveFish M without delivering a file. Try sharing from Documents or Downloads.</source>
+            <source>Sailfish Share opened Newuser Storage M without delivering a file. Try sharing from Documents or Downloads.</source>
             <translation>SailFishShare ir atvērts, neapmaksājot datumu.</translation>
         </message>
         <message>
@@ -3049,8 +3033,8 @@
             <translation>pabeigt vai noņemt gaidīto kopīgo iekļaušanu pirms pievienošanas vēl failus.</translation>
         </message>
         <message>
-            <source>DriveFish M could not read the shared items. Share a file from Documents or Downloads, or send plain text.</source>
-            <translation>"DriveFish M" nevarēja lasīt kopīgus objektus.</translation>
+            <source>Newuser Storage M could not read the shared items. Share a file from Documents or Downloads, or send plain text.</source>
+            <translation>"Newuser Storage M" nevarēja lasīt kopīgus objektus.</translation>
         </message>
         <message>
             <source>Some items could not be read. Review the files below before uploading.</source>
@@ -3277,8 +3261,8 @@
             <translation>Apkavējot vietējo un pilnu mapes...</translation>
         </message>
         <message>
-            <source>Sync paused. Reopen DriveFish M to try again.</source>
-            <translation>Sinkronēšana pārtraukta, atvērt "DriveFish M" un mēģināt vēlreiz.</translation>
+            <source>Sync paused. Reopen Newuser Storage M to try again.</source>
+            <translation>Sinkronēšana pārtraukta, atvērt "Newuser Storage M" un mēģināt vēlreiz.</translation>
         </message>
         <message>
             <source>Folder copy finished. %1 file(s) transferred, %2 item(s) need review.</source>
@@ -3977,8 +3961,8 @@
             <translation>Neatkarēju aplikācijas salas kodu iestatījumu.</translation>
         </message>
         <message>
-            <source>DriveFish M is locked.</source>
-            <translation>"DriveFish M" ir aizturēts.</translation>
+            <source>Newuser Storage M is locked.</source>
+            <translation>"Newuser Storage M" ir aizturēts.</translation>
         </message>
     </context>
     <context>
@@ -4008,7 +3992,7 @@
             <translation>Atsaucējiet uz MEGA</translation>
         </message>
         <message>
-            <source>DriveFish M</source>
+            <source>Newuser Storage M</source>
             <translation>MEGARĪGA</translation>
         </message>
         <message>
@@ -4142,8 +4126,8 @@
             <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
         <message>
-            <source>This file could not be opened in DriveFish M.</source>
-            <translation>Šī faila nevarēja atvērt "DriveFish M"</translation>
+            <source>This file could not be opened in Newuser Storage M.</source>
+            <translation>Šī faila nevarēja atvērt "Newuser Storage M"</translation>
         </message>
         <message>
             <source>Open with…</source>
@@ -4203,8 +4187,8 @@
             <translation>Iestādes</translation>
         </message>
         <message>
-            <source>Preview in DriveFish M</source>
-            <translation>Prejūras video "DriveFish M"</translation>
+            <source>Preview in Newuser Storage M</source>
+            <translation>Prejūras video "Newuser Storage M"</translation>
         </message>
         <message>
             <source>Open with…</source>
@@ -4780,8 +4764,8 @@
             <translation>Neatbalsta drošības sesijas uzglabāšana.</translation>
         </message>
         <message>
-            <source>Another DriveFish M window is using the saved accounts.</source>
-            <translation>Citas "DriveFish M" akmens izmanto saglabātās kontu.</translation>
+            <source>Another Newuser Storage M window is using the saved accounts.</source>
+            <translation>Citas "Newuser Storage M" akmens izmanto saglabātās kontu.</translation>
         </message>
         <message>
             <source>Waiting for unattended sync to finish its current operation.</source>
@@ -4896,8 +4880,8 @@
             <translation>Savēta MEGA sesija nav spēkā.</translation>
         </message>
         <message>
-            <source>Return to DriveFish M to finish unlocking.</source>
-            <translation>Atgriezieties uz "DriveFish M" lai pabeigtu atslokšanu.</translation>
+            <source>Return to Newuser Storage M to finish unlocking.</source>
+            <translation>Atgriezieties uz "Newuser Storage M" lai pabeigtu atslokšanu.</translation>
         </message>
         <message>
             <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
@@ -4908,12 +4892,12 @@
             <translation>Izņemts no ierīces reģistrācijas numurs.</translation>
         </message>
         <message>
-            <source>Secure storage continuation expired. Reopen DriveFish M to retry or recover.</source>
-            <translation>Atvērt "DriveFish M" lai atkārtoti mēģinātu vai atgūtu.</translation>
+            <source>Secure storage continuation expired. Reopen Newuser Storage M to retry or recover.</source>
+            <translation>Atvērt "Newuser Storage M" lai atkārtoti mēģinātu vai atgūtu.</translation>
         </message>
         <message>
-            <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
-            <translation>Izdzīvojiet ar "DriveFish M" atvērtu un ekrānu atslokotu.</translation>
+            <source>Unlock interrupted. Try again with Newuser Storage M open and the screen unlocked.</source>
+            <translation>Izdzīvojiet ar "Newuser Storage M" atvērtu un ekrānu atslokotu.</translation>
         </message>
     </context>
     <context>
@@ -5323,8 +5307,8 @@
             <translation>Par</translation>
         </message>
         <message>
-            <source>DriveFish M %1</source>
-            <translation>DriveFish M %1</translation>
+            <source>Newuser Storage M %1</source>
+            <translation>Newuser Storage M %1</translation>
         </message>
         <message>
             <source>Copy diagnostic report</source>
@@ -5449,8 +5433,8 @@
     <context>
         <name>SharedUploadPage</name>
         <message>
-            <source>Upload to DriveFish M</source>
-            <translation>Uzlabojot uz "DriveFish M"</translation>
+            <source>Upload to Newuser Storage M</source>
+            <translation>Uzlabojot uz "Newuser Storage M"</translation>
         </message>
         <message>
             <source>Destination</source>
@@ -5484,10 +5468,10 @@
     <context>
         <name>StartupError</name>
         <message>
-            <source>DriveFish M could not start.
+            <source>Newuser Storage M could not start.
 
 Close and reopen the app.</source>
-            <translation>Neizdevās palaist DriveFish M.
+            <translation>Neizdevās palaist Newuser Storage M.
 
 Aizveriet lietotni un atveriet to vēlreiz.</translation>
         </message>
@@ -5511,8 +5495,8 @@ Aizveriet lietotni un atveriet to vēlreiz.</translation>
             <translation>Default sync folder</translation>
         </message>
         <message>
-            <source>Documents/DriveFish M</source>
-            <translation>Documents/DriveFish M</translation>
+            <source>Documents/Newuser Storage M</source>
+            <translation>Documents/Newuser Storage M</translation>
         </message>
         <message>
             <source>Reset default folders</source>
@@ -5585,8 +5569,8 @@ Aizveriet lietotni un atveriet to vēlreiz.</translation>
             <translation>Kameras rulls</translation>
         </message>
         <message>
-            <source>New folder in Documents/DriveFish M</source>
-            <translation>Jauns galda dokumentos/DriveFish M</translation>
+            <source>New folder in Documents/Newuser Storage M</source>
+            <translation>Jauns galda dokumentos/Newuser Storage M</translation>
         </message>
         <message>
             <source>Use default folder</source>
@@ -6016,7 +6000,7 @@ Aizveriet lietotni un atveriet to vēlreiz.</translation>
             <translation>Izņemšanas</translation>
         </message>
         <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep DriveFish M open during transfers.</source>
+            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.</source>
             <translation>Atsevišķi uzlabojumi un saglabātie uzlabojumi atbalsta datumus līdz 8 GiB.</translation>
         </message>
         <message>

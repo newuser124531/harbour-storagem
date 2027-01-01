@@ -36,7 +36,7 @@ void LiveAccount::receive(QProcess* p,bool exited){
             deadline_.stop();expected_=None;managementAction_.clear();wipe(output_);status_.clear();
             emit sharedMoveReady(QString::fromLatin1(root));emit changed();return;
         }
-        else if(expected_==ManageReply&&(managementAction_=="PASTE"||managementBatchCount_>1)){
+        else if(expected_==ManageReply&&(managementAction_=="PASTE"||managementBatchItems_.size()>1)){
             const QByteArray skipped("MANAGE-SKIPPED ");
             if(managementAction_=="PASTE"&&(skipped.startsWith(output_)||output_.startsWith(skipped))){
                 if(output_.size()>skipped.size()+7){stop(tr("Invalid paste counts."));return;}
@@ -64,13 +64,21 @@ void LiveAccount::receive(QProcess* p,bool exited){
             const auto digits=output_.mid(partial.size(),output_.size()-partial.size()-1);
             const int count=digits.toInt(&valid);
             const bool pasted=managementAction_=="PASTE";
-            const int total=pasted?pickIds_.size():managementBatchCount_;
+            const auto items=managementBatchItems_;
+            const int total=pasted?pickIds_.size():items.size();
             if(!valid||digits!=QByteArray::number(count)||count<1||count>=total){stop(tr("Invalid completed item count."));return;}
             expected_=None;deadline_.stop();managementAction_.clear();wipe(output_);
-            managementBatchCount_=0;
+            managementBatchItems_.clear();
+            const auto message=tr("%1 of %2 items updated. Review the remaining items before retrying.").arg(count).arg(total);
             if(pasted){pickLabel_.clear();pickIds_.clear();pickFolder_.clear();}
-            refresh();
-            append(tr("%1 of %2 items updated. Review the remaining items before retrying.").arg(count).arg(total));
+            if(items.isEmpty())refresh();
+            else {
+                emit batchItemsCompleted(id_,viewMode_,viewTerm_,items.mid(0,count),message);
+                const QStringList remaining(items.mid(count));
+                if(viewMode_.isEmpty())requestFolder(id_,0,&remaining);
+                else requestView(viewMode_,viewTerm_,0,&remaining);
+            }
+            append(message);
             return;
         }
         else{stop(tr("Unexpected cloud mutation reply."));return;}
@@ -293,7 +301,8 @@ void LiveAccount::receive(QProcess* p,bool exited){
     }
     else if(kind==ManageReply){
         const QString action=managementAction_;
-        managementBatchCount_=0;
+        const auto batch=managementBatchItems_;
+        managementBatchItems_.clear();
         if(action=="SHARE-PICK"){
             sharedMoveId_.clear();sharedMoveFolder_.clear();managementAction_.clear();wipe(output_);
             append(tr("Could not locate a writable root for this share."));return;
@@ -306,6 +315,16 @@ void LiveAccount::receive(QProcess* p,bool exited){
             nextPickLabel_.clear();nextPickIds_.clear();nextPickFolder_.clear();nextPickSingle_.clear();managementAction_.clear();wipe(output_);emit changed();return;
         }
         if(output_=="MANAGE-OK\n"){
+            if(action=="TRASH-FOLDER"){
+                const auto folder=id_, parent=parent_;
+                managementAction_.clear();
+                wipe(output_);
+                requestFolder(parent,0);
+                emit currentFolderTrashed(folder,parent);
+                append(tr("Moved to Rubbish Bin."));
+                return;
+            }
+            if(!batch.isEmpty())emit batchItemsCompleted(id_,viewMode_,viewTerm_,batch,QString());
             if(action=="SHARE-PASTE"){sharedMoveId_.clear();sharedMoveFolder_.clear();}
             const int pasted=action=="PASTE"?pickIds_.size():0;
             if(action=="PASTE"){pickLabel_.clear();pickIds_.clear();pickFolder_.clear();}
@@ -314,11 +333,16 @@ void LiveAccount::receive(QProcess* p,bool exited){
                 const auto message=action=="RUBBISH-EMPTY"?tr("Rubbish Bin emptied."):
                     action=="RUBBISH-PURGE"?tr("Selected items permanently deleted."):tr("Selected items restored.");
                 append(message);
-            }else append(action=="PASTE"?tr("%n item(s) placed in this folder.",nullptr,pasted):action=="RENAME"?tr("Renamed."):action=="COPY"?tr("Copied."):action=="MOVE"||action=="SHARE-PASTE"?tr("Moved."):action=="FAVOURITE"?tr("Favourites updated."):action=="RESTORE"?tr("Restored."):tr("Moved to Rubbish Bin."));
+            }else if(action=="ALBUM-ADD")append(tr("Item added to album."));
+            else if(action=="ALBUM-REMOVE")append(tr("Item removed from album."));
+            else append(action=="PASTE"?tr("%n item(s) placed in this folder.",nullptr,pasted):action=="RENAME"||action=="RENAME-FOLDER"?tr("Renamed."):action=="COPY"?tr("Copied."):action=="MOVE"||action=="SHARE-PASTE"?tr("Moved."):action=="FAVOURITE"?tr("Favourites updated."):action=="RESTORE"?tr("Restored."):tr("Moved to Rubbish Bin."));
             managementAction_.clear();wipe(output_);
             if(!viewMode_.isEmpty())requestView(viewMode_,viewTerm_,0);else list(folder,0);return;
         }
-        managementAction_.clear();append(tr("Cloud change refused: name collision, changed item, or unavailable destination."));
+        managementAction_.clear();
+        append(action=="BATCH"||action.startsWith("ALBUM-")?
+            tr("MEGA refused the operation. Check the item, permissions, and destination."):
+            tr("Cloud change refused: name collision, changed item, or unavailable destination."));
     }
     else if(kind==LogoutReply){
         const bool revokeSaved = usingSavedSession_;
@@ -360,6 +384,7 @@ bool LiveAccount::acceptPage(){
         QString detail=e.directory?tr("Folder"):(e.size>=1024*1024?tr("%1 MiB").arg(double(e.size)/(1024*1024),0,'f',1):e.size>=1024?tr("%1 KiB").arg(double(e.size)/1024,0,'f',1):tr("%1 bytes").arg(qulonglong(e.size)));
         if(e.metadata){
             row.insert(QStringLiteral("favourite"),e.favourite);
+            row.insert(QStringLiteral("linked"),e.linked);
             if(e.directory){
                 detail=tr("%1 folders · %2 files").arg(qulonglong(e.folders)).arg(qulonglong(e.files));
                 row.insert(QStringLiteral("folderSummary"), true);
@@ -382,8 +407,11 @@ bool LiveAccount::acceptPage(){
     const bool earlier=at+pageSize==browserStart_;
     const bool continuous=requestedScroll_&&!offlineJob_&&!browserRows_.isEmpty()&&same&&
         (earlier||at==browserStart_+browserPages_*pageSize);
+    if(!continuous) {
+        browserRows_.clear();
+        if(!requestedScroll_||!same)browserSelection_.clear();
+    }
     requestedScroll_=false;
-    if(!continuous){browserRows_.clear();browserSelection_.clear();}
     browserRows_.insert(at,rows);
     if(browserRows_.size()>int(mf::views::browseWindowPages)){
         if(earlier)browserRows_.erase(--browserRows_.end());else browserRows_.erase(browserRows_.begin());
@@ -464,10 +492,14 @@ QVariantList LiveAccount::selectedBrowserEntries(const QStringList& ids) const
     }
     return rows;
 }
-void LiveAccount::extraManagement(QByteArray command,const QString& action,int timeout){
+void LiveAccount::extraManagement(QByteArray command,const QString& action,int timeout,const QStringList& items){
     if(!active()||busy()||id_.isEmpty())return;
+    managementBatchItems_=items;
     managementAction_=action;command+='\n';localFiles_.clear();emit clearInput();send(command,ManageReply,timeout);
-    if(expected_==ManageReply)append(tr("Updating selected cloud item(s). Keep DriveFish M open."));
+    if(expected_!=ManageReply)return;
+    if(action=="BATCH")append(QCoreApplication::translate("ItemActionsPage","Moving to Rubbish Bin"));
+    else if(action=="ALBUM-REMOVE")append(QCoreApplication::translate("ItemActionsPage","Removing from album"));
+    else append(LiveAccount::tr("Updating selected cloud item(s). Keep Newuser Storage M open."));
 }
 void LiveAccount::favourite(const QString& id,bool value){
     if(!displayed(id)||viewMode_==QStringLiteral("RUBBISH"))return;
@@ -483,8 +515,7 @@ void LiveAccount::favouriteMany(const QStringList& ids,bool value)
         seen.insert(id);
         command.append(' ').append(id.toLatin1());
     }
-    managementBatchCount_=ids.size();
-    extraManagement(command,QStringLiteral("FAVOURITE"),35000*ids.size());
+    extraManagement(command,QStringLiteral("FAVOURITE"),35000*ids.size(),ids);
 }
 void LiveAccount::restore(const QString& id,bool toRoot){
     if(!displayed(id)||viewMode_!=QStringLiteral("RUBBISH"))return;
@@ -502,20 +533,34 @@ void LiveAccount::changeRubbish(const QStringList& ids,const QString& action)
         seen.insert(id);
         command.append(' ').append(id.toLatin1());
     }
-    managementBatchCount_=ids.size();
-    extraManagement(command,purge?QStringLiteral("RUBBISH-PURGE"):QStringLiteral("RUBBISH-RESTORE"),35000*ids.size());
+    extraManagement(command,purge?QStringLiteral("RUBBISH-PURGE"):QStringLiteral("RUBBISH-RESTORE"),35000*ids.size(),ids);
 }
 void LiveAccount::emptyRubbish()
 {
     if(viewMode_!="RUBBISH"||total_<=0)return;
     extraManagement(QByteArray("RUBBISH-EMPTY"),QStringLiteral("RUBBISH-EMPTY"),35000);
 }
+bool LiveAccount::canTrash() const
+{
+    return active()&&!busy()&&!id_.isEmpty()&&
+        (viewMode_.isEmpty()||mf::views::mediaCollection(viewMode_.toStdString()));
+}
 void LiveAccount::trashMany(const QStringList& ids){
-    if(!canMutate()||ids.isEmpty()||ids.size()>selectionLimit())return;
+    if(!canTrash()||ids.isEmpty()||ids.size()>selectionLimit())return;
     QByteArray command("TRASHMANY");for(const auto& id:ids){if(!displayed(id))return;command+=' ';command+=id.toLatin1();}
     std::vector<std::string> parsed;if(!mf::views::batch(command.toStdString(),parsed))return;
-    managementBatchCount_=ids.size();
-    extraManagement(command,QStringLiteral("BATCH"),35000*ids.size());
+    extraManagement(command,QStringLiteral("BATCH"),35000*ids.size(),ids);
+}
+void LiveAccount::renameCurrentFolder(const QString& folder,const QString& name)
+{
+    if(!canMutate()||folder!=id_||!hasParent()||!safeName(name)||name==title_)return;
+    extraManagement(QByteArray("FOLDER-SELF RENAME ")+folder.toLatin1()+' '+name.toUtf8().toHex(),
+                    QStringLiteral("RENAME-FOLDER"),35000);
+}
+void LiveAccount::trashCurrentFolder(const QString& folder)
+{
+    if(!canMutate()||folder!=id_||!hasParent())return;
+    extraManagement(QByteArray("FOLDER-SELF TRASH ")+folder.toLatin1(),QStringLiteral("TRASH-FOLDER"),35000);
 }
 QString LiveAccount::sortLabel()const{
     if(sort_=="DESC")return tr("Name Z-A");

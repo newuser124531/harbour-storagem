@@ -368,8 +368,8 @@
             <translation>Код пароля приложения</translation>
         </message>
         <message>
-            <source>Use 8 to 32 digits. DriveFish M locks when you leave it or lock your phone.</source>
-            <translation>Используйте от 8 до 32 цифр. DriveFish M блокируется при выходе из приложения или блокировке телефона.</translation>
+            <source>Use 8 to 32 digits. Newuser Storage M locks when you leave it or lock your phone.</source>
+            <translation>Используйте от 8 до 32 цифр. Newuser Storage M блокируется при выходе из приложения или блокировке телефона.</translation>
         </message>
         <message>
             <source>Current app passcode</source>
@@ -395,7 +395,7 @@
     <context>
         <name>AppUnlock</name>
         <message>
-            <source>Unlock DriveFish M</source>
+            <source>Unlock Newuser Storage M</source>
             <translation>Открыть " Мегафиш "</translation>
         </message>
         <message>
@@ -1548,18 +1548,6 @@
             <translation>Действия папки</translation>
         </message>
         <message>
-            <source>New folder</source>
-            <translation>Новая папка</translation>
-        </message>
-        <message>
-            <source>Sort and view</source>
-            <translation>Сортировка и просмотр</translation>
-        </message>
-        <message>
-            <source>Refresh folder</source>
-            <translation>Обновить папку</translation>
-        </message>
-        <message>
             <source>Make folder available offline</source>
             <translation>Сделать папку доступной в офлайн режиме</translation>
         </message>
@@ -1623,8 +1611,8 @@
             <translation>Скачивания</translation>
         </message>
         <message>
-            <source>DriveFish M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
-            <translation>DriveFish M создаёт отдельную папку и копирует в неё файлы и вложенные папки. Размер каждого файла может достигать 8 ГиБ.</translation>
+            <source>Newuser Storage M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
+            <translation>Newuser Storage M создаёт отдельную папку и копирует в неё файлы и вложенные папки. Размер каждого файла может достигать 8 ГиБ.</translation>
         </message>
     </context>
     <context>
@@ -1664,10 +1652,6 @@
         <message>
             <source>Open with…</source>
             <translation>Откройте с...</translation>
-        </message>
-        <message>
-            <source>Save a copy…</source>
-            <translation>Сохрани копию...</translation>
         </message>
         <message>
             <source>Add to transfer queue</source>
@@ -1718,8 +1702,8 @@
             <translation>Доступ к папке</translation>
         </message>
         <message>
-            <source>Send a copy</source>
-            <translation>Пошлите копию</translation>
+            <source>Share file…</source>
+            <translation>Поделиться файлом…</translation>
         </message>
         <message>
             <source>Open public link</source>
@@ -1880,7 +1864,7 @@
             <translation>Язык</translation>
         </message>
         <message>
-            <source>Close and reopen DriveFish M to apply a new language.</source>
+            <source>Close and reopen Newuser Storage M to apply a new language.</source>
             <translation>Закройте и открывайте "Мегафиш" для применения нового языка.</translation>
         </message>
         <message>
@@ -1981,7 +1965,7 @@
             <translation>Не удалось установить скорость передачи.</translation>
         </message>
         <message>
-            <source>Open DriveFish M</source>
+            <source>Open Newuser Storage M</source>
             <translation>Открыть Мегафиш</translation>
         </message>
         <message>
@@ -2049,7 +2033,7 @@
             <translation>Файл с этим именем уже существует в папке назначения.</translation>
         </message>
         <message>
-            <source>Downloading selected file. Keep DriveFish M open.</source>
+            <source>Downloading selected file. Keep Newuser Storage M open.</source>
             <translation>Загружаю выбранный файл.</translation>
         </message>
         <message>
@@ -2109,7 +2093,7 @@
             <translation>Не может подготовить хранение перемещения.</translation>
         </message>
         <message>
-            <source>Uploading selected file to the displayed folder. Keep DriveFish M open.</source>
+            <source>Uploading selected file to the displayed folder. Keep Newuser Storage M open.</source>
             <translation>Загружаю выбранный файл в отображаемую папку.</translation>
         </message>
         <message>
@@ -2121,11 +2105,11 @@
             <translation>Введите новое имя папки.</translation>
         </message>
         <message>
-            <source>Creating folder. Keep DriveFish M open.</source>
+            <source>Creating folder. Keep Newuser Storage M open.</source>
             <translation>Создаю папку.</translation>
         </message>
         <message>
-            <source>Updating cloud item. Keep DriveFish M open.</source>
+            <source>Updating cloud item. Keep Newuser Storage M open.</source>
             <translation>Облачный элемент обновляется.</translation>
         </message>
         <message>
@@ -2473,7 +2457,7 @@
             <translation>Только для чтения</translation>
         </message>
         <message>
-            <source>Updating selected cloud item(s). Keep DriveFish M open.</source>
+            <source>Updating selected cloud item(s). Keep Newuser Storage M open.</source>
             <translation>Обновление выбранных облачных элементов.</translation>
         </message>
         <message>
@@ -2629,7 +2613,7 @@
             <translation>Отключите сохраненный трейлер с аутентификацией устройства SailFish.</translation>
         </message>
         <message>
-            <source>Unlock interrupted. Keep DriveFish M open and the display unlocked.</source>
+            <source>Unlock interrupted. Keep Newuser Storage M open and the display unlocked.</source>
             <translation>Отключаем, оставим открытым Мегафиш и дисплей.</translation>
         </message>
         <message>
@@ -2937,7 +2921,7 @@
             <translation>Прошедшая копия остается в автономном режиме.</translation>
         </message>
         <message>
-            <source>Sync paused. Reopen DriveFish M to retry.</source>
+            <source>Sync paused. Reopen Newuser Storage M to retry.</source>
             <translation>Сигнала остановлена, откройте Мегафиш для повторной попытки.</translation>
         </message>
         <message>
@@ -3037,7 +3021,7 @@
             <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
         </message>
         <message>
-            <source>Sailfish Share opened DriveFish M without delivering a file. Try sharing from Documents or Downloads.</source>
+            <source>Sailfish Share opened Newuser Storage M without delivering a file. Try sharing from Documents or Downloads.</source>
             <translation>SailFishShare открыл МегаФиш без доставки файла.</translation>
         </message>
         <message>
@@ -3049,7 +3033,7 @@
             <translation>Добавить дополнительные файлы, добавив или удалить ожидаемую совместную загрузку.</translation>
         </message>
         <message>
-            <source>DriveFish M could not read the shared items. Share a file from Documents or Downloads, or send plain text.</source>
+            <source>Newuser Storage M could not read the shared items. Share a file from Documents or Downloads, or send plain text.</source>
             <translation>МегаФиш не смог прочитать разделенные статьи.</translation>
         </message>
         <message>
@@ -3277,7 +3261,7 @@
             <translation>Сравнение локальных и облачных папок...</translation>
         </message>
         <message>
-            <source>Sync paused. Reopen DriveFish M to try again.</source>
+            <source>Sync paused. Reopen Newuser Storage M to try again.</source>
             <translation>Сигнала остановлена, откройте Мегафиш и попробуйте снова.</translation>
         </message>
         <message>
@@ -3977,7 +3961,7 @@
             <translation>Не удалось сохранить настройку пароля приложения.</translation>
         </message>
         <message>
-            <source>DriveFish M is locked.</source>
+            <source>Newuser Storage M is locked.</source>
             <translation>Мегафиш заперт.</translation>
         </message>
     </context>
@@ -4008,7 +3992,7 @@
             <translation>Зарегистрироваться в MEGA</translation>
         </message>
         <message>
-            <source>DriveFish M</source>
+            <source>Newuser Storage M</source>
             <translation>Мегафиш</translation>
         </message>
         <message>
@@ -4142,7 +4126,7 @@
             <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
         <message>
-            <source>This file could not be opened in DriveFish M.</source>
+            <source>This file could not be opened in Newuser Storage M.</source>
             <translation>В "Мегафиш" этот файл не открывался.</translation>
         </message>
         <message>
@@ -4203,7 +4187,7 @@
             <translation>Действия</translation>
         </message>
         <message>
-            <source>Preview in DriveFish M</source>
+            <source>Preview in Newuser Storage M</source>
             <translation>Премьера в Мегафиш</translation>
         </message>
         <message>
@@ -4780,7 +4764,7 @@
             <translation>Недоступно безопасное хранилище сеансов.</translation>
         </message>
         <message>
-            <source>Another DriveFish M window is using the saved accounts.</source>
+            <source>Another Newuser Storage M window is using the saved accounts.</source>
             <translation>Еще одно окно "Мегафиша" использует сохраненные счета.</translation>
         </message>
         <message>
@@ -4896,7 +4880,7 @@
             <translation>Запасная сеанс MEGA недействительна. Выберите "Войдите" паролем.</translation>
         </message>
         <message>
-            <source>Return to DriveFish M to finish unlocking.</source>
+            <source>Return to Newuser Storage M to finish unlocking.</source>
             <translation>Возвращайся в Мегафиш, чтобы закончить разблокирование.</translation>
         </message>
         <message>
@@ -4908,11 +4892,11 @@
             <translation>Зафиксированная регистрация удалена с этого устройства.</translation>
         </message>
         <message>
-            <source>Secure storage continuation expired. Reopen DriveFish M to retry or recover.</source>
+            <source>Secure storage continuation expired. Reopen Newuser Storage M to retry or recover.</source>
             <translation>Продолжение безопасного хранения истекло.</translation>
         </message>
         <message>
-            <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
+            <source>Unlock interrupted. Try again with Newuser Storage M open and the screen unlocked.</source>
             <translation>Отключаем перерыв, попробуйте снова с открытым экраном.</translation>
         </message>
     </context>
@@ -5323,8 +5307,8 @@
             <translation>О</translation>
         </message>
         <message>
-            <source>DriveFish M %1</source>
-            <translation>DriveFish M %1</translation>
+            <source>Newuser Storage M %1</source>
+            <translation>Newuser Storage M %1</translation>
         </message>
         <message>
             <source>Copy diagnostic report</source>
@@ -5449,7 +5433,7 @@
     <context>
         <name>SharedUploadPage</name>
         <message>
-            <source>Upload to DriveFish M</source>
+            <source>Upload to Newuser Storage M</source>
             <translation>Загрузка на Мегафиш</translation>
         </message>
         <message>
@@ -5484,10 +5468,10 @@
     <context>
         <name>StartupError</name>
         <message>
-            <source>DriveFish M could not start.
+            <source>Newuser Storage M could not start.
 
 Close and reopen the app.</source>
-            <translation>Не удалось запустить DriveFish M.
+            <translation>Не удалось запустить Newuser Storage M.
 
 Закройте приложение и откройте его снова.</translation>
         </message>
@@ -5511,8 +5495,8 @@ Close and reopen the app.</source>
             <translation>Default sync folder</translation>
         </message>
         <message>
-            <source>Documents/DriveFish M</source>
-            <translation>Documents/DriveFish M</translation>
+            <source>Documents/Newuser Storage M</source>
+            <translation>Documents/Newuser Storage M</translation>
         </message>
         <message>
             <source>Reset default folders</source>
@@ -5585,7 +5569,7 @@ Close and reopen the app.</source>
             <translation>Смотреть видеокамера</translation>
         </message>
         <message>
-            <source>New folder in Documents/DriveFish M</source>
+            <source>New folder in Documents/Newuser Storage M</source>
             <translation>Новая папка в Документах/Мегафиш</translation>
         </message>
         <message>
@@ -6016,7 +6000,7 @@ Close and reopen the app.</source>
             <translation>Скачивания</translation>
         </message>
         <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep DriveFish M open during transfers.</source>
+            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.</source>
             <translation>По отдельным загрузкам и сохранению загрузок поддерживаются файлы до 8 ГБ.</translation>
         </message>
         <message>

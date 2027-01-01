@@ -368,8 +368,8 @@
             <translation>應用程式密碼</translation>
         </message>
         <message>
-            <source>Use 8 to 32 digits. DriveFish M locks when you leave it or lock your phone.</source>
-            <translation>用 8 至 32 個數字。離開程式或者鎖住部電話嗰陣，DriveFish M 就會鎖定。</translation>
+            <source>Use 8 to 32 digits. Newuser Storage M locks when you leave it or lock your phone.</source>
+            <translation>用 8 至 32 個數字。離開程式或者鎖住部電話嗰陣，Newuser Storage M 就會鎖定。</translation>
         </message>
         <message>
             <source>Current app passcode</source>
@@ -395,7 +395,7 @@
     <context>
         <name>AppUnlock</name>
         <message>
-            <source>Unlock DriveFish M</source>
+            <source>Unlock Newuser Storage M</source>
             <translation>開啟DriveFish</translation>
         </message>
         <message>
@@ -1548,18 +1548,6 @@
             <translation>文件 ⁇ 操作</translation>
         </message>
         <message>
-            <source>New folder</source>
-            <translation>新文件 ⁇</translation>
-        </message>
-        <message>
-            <source>Sort and view</source>
-            <translation>排序和查看</translation>
-        </message>
-        <message>
-            <source>Refresh folder</source>
-            <translation>更新文件 ⁇</translation>
-        </message>
-        <message>
             <source>Make folder available offline</source>
             <translation>打開下載文件 ⁇</translation>
         </message>
@@ -1623,8 +1611,8 @@
             <translation>下載</translation>
         </message>
         <message>
-            <source>DriveFish M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
-            <translation>DriveFish M 會另開一個資料夾，將檔案同子資料夾複製入去。每個檔案最多 8 GiB。</translation>
+            <source>Newuser Storage M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
+            <translation>Newuser Storage M 會另開一個資料夾，將檔案同子資料夾複製入去。每個檔案最多 8 GiB。</translation>
         </message>
     </context>
     <context>
@@ -1664,10 +1652,6 @@
         <message>
             <source>Open with…</source>
             <translation>用其他程式開啟…</translation>
-        </message>
-        <message>
-            <source>Save a copy…</source>
-            <translation>保存一份...</translation>
         </message>
         <message>
             <source>Add to transfer queue</source>
@@ -1718,8 +1702,8 @@
             <translation>文件 ⁇ 入口</translation>
         </message>
         <message>
-            <source>Send a copy</source>
-            <translation>寄一張</translation>
+            <source>Share file…</source>
+            <translation>分享檔案…</translation>
         </message>
         <message>
             <source>Open public link</source>
@@ -1880,7 +1864,7 @@
             <translation>語言</translation>
         </message>
         <message>
-            <source>Close and reopen DriveFish M to apply a new language.</source>
+            <source>Close and reopen Newuser Storage M to apply a new language.</source>
             <translation>封鎖同重新打開DriveFish 用新語言</translation>
         </message>
         <message>
@@ -1981,7 +1965,7 @@
             <translation>冇辦法應用轉速設定</translation>
         </message>
         <message>
-            <source>Open DriveFish M</source>
+            <source>Open Newuser Storage M</source>
             <translation>開放大魚</translation>
         </message>
         <message>
@@ -2049,7 +2033,7 @@
             <translation>有個文件有呢個名字已經存在於目的地文件 ⁇</translation>
         </message>
         <message>
-            <source>Downloading selected file. Keep DriveFish M open.</source>
+            <source>Downloading selected file. Keep Newuser Storage M open.</source>
             <translation>下載選項檔案.保持DriveFish開放</translation>
         </message>
         <message>
@@ -2109,7 +2093,7 @@
             <translation>冇辦法準備儲存轉移進度</translation>
         </message>
         <message>
-            <source>Uploading selected file to the displayed folder. Keep DriveFish M open.</source>
+            <source>Uploading selected file to the displayed folder. Keep Newuser Storage M open.</source>
             <translation>放入顯示文件 ⁇ 上傳選取檔案.</translation>
         </message>
         <message>
@@ -2121,11 +2105,11 @@
             <translation>輸入一個有效的新文件 ⁇ 名</translation>
         </message>
         <message>
-            <source>Creating folder. Keep DriveFish M open.</source>
+            <source>Creating folder. Keep Newuser Storage M open.</source>
             <translation>建立文件 ⁇ ,保持DriveFish開放</translation>
         </message>
         <message>
-            <source>Updating cloud item. Keep DriveFish M open.</source>
+            <source>Updating cloud item. Keep Newuser Storage M open.</source>
             <translation>我會更新雲端項目 保持DriveFish開放</translation>
         </message>
         <message>
@@ -2471,7 +2455,7 @@
             <translation>只讀</translation>
         </message>
         <message>
-            <source>Updating selected cloud item(s). Keep DriveFish M open.</source>
+            <source>Updating selected cloud item(s). Keep Newuser Storage M open.</source>
             <translation>更新選定的雲端項目 ( ⁇ ) 保持DriveFish開放</translation>
         </message>
         <message>
@@ -2623,7 +2607,7 @@
             <translation>用 Sailfish 裝置認證開啟儲存嘅機櫃</translation>
         </message>
         <message>
-            <source>Unlock interrupted. Keep DriveFish M open and the display unlocked.</source>
+            <source>Unlock interrupted. Keep Newuser Storage M open and the display unlocked.</source>
             <translation>解鎖打斷,請將DriveFish開放,顯示器開封</translation>
         </message>
         <message>
@@ -2931,7 +2915,7 @@
             <translation>同步停止,之前嘅非線版保留</translation>
         </message>
         <message>
-            <source>Sync paused. Reopen DriveFish M to retry.</source>
+            <source>Sync paused. Reopen Newuser Storage M to retry.</source>
             <translation>同步停止,重新打開DriveFish</translation>
         </message>
         <message>
@@ -3031,7 +3015,7 @@
             <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
         </message>
         <message>
-            <source>Sailfish Share opened DriveFish M without delivering a file. Try sharing from Documents or Downloads.</source>
+            <source>Sailfish Share opened Newuser Storage M without delivering a file. Try sharing from Documents or Downloads.</source>
             <translation>Sailfish 分享打開了DriveFish 冇交付文件.嘗試從文件或下載中分享.</translation>
         </message>
         <message>
@@ -3043,8 +3027,8 @@
             <translation>加入更多文件之前,完成或丢弃未完成的共享上传.</translation>
         </message>
         <message>
-            <source>DriveFish M could not read the shared items. Share a file from Documents or Downloads, or send plain text.</source>
-            <translation>DriveFish M 唔能夠讀取共享資料. 分享文件或者下載文件,或者發送直文.</translation>
+            <source>Newuser Storage M could not read the shared items. Share a file from Documents or Downloads, or send plain text.</source>
+            <translation>Newuser Storage M 唔能夠讀取共享資料. 分享文件或者下載文件,或者發送直文.</translation>
         </message>
         <message>
             <source>Some items could not be read. Review the files below before uploading.</source>
@@ -3271,7 +3255,7 @@
             <translation>比較地圖同雲端文件 ⁇ ...</translation>
         </message>
         <message>
-            <source>Sync paused. Reopen DriveFish M to try again.</source>
+            <source>Sync paused. Reopen Newuser Storage M to try again.</source>
             <translation>同步停咗,重新打開DriveFish</translation>
         </message>
         <message>
@@ -3963,7 +3947,7 @@
             <translation>冇辦法保存應用程式密碼設定</translation>
         </message>
         <message>
-            <source>DriveFish M is locked.</source>
+            <source>Newuser Storage M is locked.</source>
             <translation>⁇ 魚鎖定咗</translation>
         </message>
     </context>
@@ -3994,7 +3978,7 @@
             <translation>登入MEGA</translation>
         </message>
         <message>
-            <source>DriveFish M</source>
+            <source>Newuser Storage M</source>
             <translation>大魚</translation>
         </message>
         <message>
@@ -4128,7 +4112,7 @@
             <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
         <message>
-            <source>This file could not be opened in DriveFish M.</source>
+            <source>This file could not be opened in Newuser Storage M.</source>
             <translation>呢個檔案喺DriveFish裏面無法打開</translation>
         </message>
         <message>
@@ -4189,8 +4173,8 @@
             <translation>行動</translation>
         </message>
         <message>
-            <source>Preview in DriveFish M</source>
-            <translation>預覽:DriveFish M</translation>
+            <source>Preview in Newuser Storage M</source>
+            <translation>預覽:Newuser Storage M</translation>
         </message>
         <message>
             <source>Open with…</source>
@@ -4766,7 +4750,7 @@
             <translation>冇安全嘅儲存</translation>
         </message>
         <message>
-            <source>Another DriveFish M window is using the saved accounts.</source>
+            <source>Another Newuser Storage M window is using the saved accounts.</source>
             <translation>另一個DriveFish窗口用緊儲存嘅帳戶</translation>
         </message>
         <message>
@@ -4882,7 +4866,7 @@
             <translation>保存 MEGA 會議無效.請選擇用密碼登入</translation>
         </message>
         <message>
-            <source>Return to DriveFish M to finish unlocking.</source>
+            <source>Return to Newuser Storage M to finish unlocking.</source>
             <translation>返去DriveFish,完成解鎖</translation>
         </message>
         <message>
@@ -4894,11 +4878,11 @@
             <translation>預存登錄機從呢個裝置中移除</translation>
         </message>
         <message>
-            <source>Secure storage continuation expired. Reopen DriveFish M to retry or recover.</source>
+            <source>Secure storage continuation expired. Reopen Newuser Storage M to retry or recover.</source>
             <translation>存儲安全時間過咗,重新打開DriveFish</translation>
         </message>
         <message>
-            <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
+            <source>Unlock interrupted. Try again with Newuser Storage M open and the screen unlocked.</source>
             <translation>解鎖打斷,再試用開啟咗DriveFish 同埋開啟屏幕</translation>
         </message>
     </context>
@@ -5309,8 +5293,8 @@
             <translation>關於</translation>
         </message>
         <message>
-            <source>DriveFish M %1</source>
-            <translation>DriveFish M %1</translation>
+            <source>Newuser Storage M %1</source>
+            <translation>Newuser Storage M %1</translation>
         </message>
         <message>
             <source>Copy diagnostic report</source>
@@ -5435,8 +5419,8 @@
     <context>
         <name>SharedUploadPage</name>
         <message>
-            <source>Upload to DriveFish M</source>
-            <translation>上傳至DriveFish M</translation>
+            <source>Upload to Newuser Storage M</source>
+            <translation>上傳至Newuser Storage M</translation>
         </message>
         <message>
             <source>Destination</source>
@@ -5470,10 +5454,10 @@
     <context>
         <name>StartupError</name>
         <message>
-            <source>DriveFish M could not start.
+            <source>Newuser Storage M could not start.
 
 Close and reopen the app.</source>
-            <translation>DriveFish M 開唔到。
+            <translation>Newuser Storage M 開唔到。
 
 請關閉應用程式，再開過。</translation>
         </message>
@@ -5497,8 +5481,8 @@ Close and reopen the app.</source>
             <translation>Default sync folder</translation>
         </message>
         <message>
-            <source>Documents/DriveFish M</source>
-            <translation>Documents/DriveFish M</translation>
+            <source>Documents/Newuser Storage M</source>
+            <translation>Documents/Newuser Storage M</translation>
         </message>
         <message>
             <source>Reset default folders</source>
@@ -5571,8 +5555,8 @@ Close and reopen the app.</source>
             <translation>攝影機滾筒</translation>
         </message>
         <message>
-            <source>New folder in Documents/DriveFish M</source>
-            <translation>新文件 ⁇  在文档/DriveFish M 中</translation>
+            <source>New folder in Documents/Newuser Storage M</source>
+            <translation>新文件 ⁇  在文档/Newuser Storage M 中</translation>
         </message>
         <message>
             <source>Use default folder</source>
@@ -6002,7 +5986,7 @@ Close and reopen the app.</source>
             <translation>下載</translation>
         </message>
         <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep DriveFish M open during transfers.</source>
+            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.</source>
             <translation>個別上傳同儲存下載支持高達 8 GiB 檔案.</translation>
         </message>
         <message>

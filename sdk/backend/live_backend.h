@@ -290,7 +290,7 @@ public:
             if(mkdir(path.c_str(),0700))return false;
             mega::MegaApi::setLogToConsole(false);
             mega::MegaApi::setLogLevel(mega::MegaApi::LOG_LEVEL_FATAL);
-            api_=std::make_unique<LiveMegaApi>("",path.c_str(),"DriveFish M");
+            api_=std::make_unique<LiveMegaApi>("",path.c_str(),"Newuser Storage M");
             api_->addGlobalListener(&changes_);
             api_->setAutoResumeTransfers(false);
             api_->setPublicKeyPinning(true);api_->retrySSLerrors(false);

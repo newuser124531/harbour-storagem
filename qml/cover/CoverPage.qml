@@ -17,12 +17,13 @@ CoverBackground {
             width: Theme.iconSizeLarge
             height: width
             fillMode: Image.PreserveAspectFit
-            source: "file:///usr/share/icons/hicolor/128x128/apps/harbour-drivefishm.png"
+            source: "file:///usr/share/icons/hicolor/128x128/apps/harbour-storagem.png"
         }
         Label {
             width: parent.width
             horizontalAlignment: Text.AlignHCenter
-            text: "DriveFish M"
+            text: "Newuser Storage M"
+            wrapMode: Text.WordWrap
             font.pixelSize: Theme.fontSizeLarge
         }
         Label {

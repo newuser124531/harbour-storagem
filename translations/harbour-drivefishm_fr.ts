@@ -368,8 +368,8 @@
             <translation>Code de passe de l'application</translation>
         </message>
         <message>
-            <source>Use 8 to 32 digits. DriveFish M locks when you leave it or lock your phone.</source>
-            <translation>Utilisez de 8 à 32 chiffres. DriveFish M se verrouille lorsque vous quittez l’application ou verrouillez le téléphone.</translation>
+            <source>Use 8 to 32 digits. Newuser Storage M locks when you leave it or lock your phone.</source>
+            <translation>Utilisez de 8 à 32 chiffres. Newuser Storage M se verrouille lorsque vous quittez l’application ou verrouillez le téléphone.</translation>
         </message>
         <message>
             <source>Current app passcode</source>
@@ -395,8 +395,8 @@
     <context>
         <name>AppUnlock</name>
         <message>
-            <source>Unlock DriveFish M</source>
-            <translation>Débloquer le DriveFish M</translation>
+            <source>Unlock Newuser Storage M</source>
+            <translation>Débloquer le Newuser Storage M</translation>
         </message>
         <message>
             <source>App passcode</source>
@@ -1548,18 +1548,6 @@
             <translation>Actions de dossier</translation>
         </message>
         <message>
-            <source>New folder</source>
-            <translation>Nouveau dossier</translation>
-        </message>
-        <message>
-            <source>Sort and view</source>
-            <translation>Réglage et vue</translation>
-        </message>
-        <message>
-            <source>Refresh folder</source>
-            <translation>Remplissez le dossier</translation>
-        </message>
-        <message>
             <source>Make folder available offline</source>
             <translation>Faire le dossier disponible hors ligne</translation>
         </message>
@@ -1623,8 +1611,8 @@
             <translation>Des téléchargements</translation>
         </message>
         <message>
-            <source>DriveFish M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
-            <translation>DriveFish M crée un dossier distinct et y copie les fichiers et sous-dossiers. Chaque fichier peut atteindre 8 GiB.</translation>
+            <source>Newuser Storage M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
+            <translation>Newuser Storage M crée un dossier distinct et y copie les fichiers et sous-dossiers. Chaque fichier peut atteindre 8 GiB.</translation>
         </message>
     </context>
     <context>
@@ -1664,10 +1652,6 @@
         <message>
             <source>Open with…</source>
             <translation>Ouvrir avec…</translation>
-        </message>
-        <message>
-            <source>Save a copy…</source>
-            <translation>Gardez une copie...</translation>
         </message>
         <message>
             <source>Add to transfer queue</source>
@@ -1718,8 +1702,8 @@
             <translation>Accès aux dossiers</translation>
         </message>
         <message>
-            <source>Send a copy</source>
-            <translation>Envoyez une copie</translation>
+            <source>Share file…</source>
+            <translation>Partager le fichier…</translation>
         </message>
         <message>
             <source>Open public link</source>
@@ -1880,8 +1864,8 @@
             <translation>Langue</translation>
         </message>
         <message>
-            <source>Close and reopen DriveFish M to apply a new language.</source>
-            <translation>Fermez et rouvrez DriveFish M pour appliquer une nouvelle langue.</translation>
+            <source>Close and reopen Newuser Storage M to apply a new language.</source>
+            <translation>Fermez et rouvrez Newuser Storage M pour appliquer une nouvelle langue.</translation>
         </message>
         <message>
             <source>Follow Sailfish language</source>
@@ -1981,8 +1965,8 @@
             <translation>Pas pu appliquer les réglages de vitesse de transfert.</translation>
         </message>
         <message>
-            <source>Open DriveFish M</source>
-            <translation>Ouvrez le DriveFish M</translation>
+            <source>Open Newuser Storage M</source>
+            <translation>Ouvrez le Newuser Storage M</translation>
         </message>
         <message>
             <source>Cannot disable core dumps (errno %1). No login attempted.</source>
@@ -2049,8 +2033,8 @@
             <translation>Un fichier portant ce nom existe déjà dans le dossier de destination.</translation>
         </message>
         <message>
-            <source>Downloading selected file. Keep DriveFish M open.</source>
-            <translation>Téléchargement du fichier sélectionné. Restez ouvert le DriveFish M.</translation>
+            <source>Downloading selected file. Keep Newuser Storage M open.</source>
+            <translation>Téléchargement du fichier sélectionné. Restez ouvert le Newuser Storage M.</translation>
         </message>
         <message>
             <source>Downloading…</source>
@@ -2109,8 +2093,8 @@
             <translation>Je ne peux pas préparer le stockage des transferts.</translation>
         </message>
         <message>
-            <source>Uploading selected file to the displayed folder. Keep DriveFish M open.</source>
-            <translation>Le téléchargement du fichier sélectionné dans le dossier affiché. Restez ouvert le DriveFish M.</translation>
+            <source>Uploading selected file to the displayed folder. Keep Newuser Storage M open.</source>
+            <translation>Le téléchargement du fichier sélectionné dans le dossier affiché. Restez ouvert le Newuser Storage M.</translation>
         </message>
         <message>
             <source>Uploading…</source>
@@ -2121,12 +2105,12 @@
             <translation>Entrez un nouveau nom de dossier valide.</translation>
         </message>
         <message>
-            <source>Creating folder. Keep DriveFish M open.</source>
-            <translation>Je crée un dossier. Restez ouvert le DriveFish M.</translation>
+            <source>Creating folder. Keep Newuser Storage M open.</source>
+            <translation>Je crée un dossier. Restez ouvert le Newuser Storage M.</translation>
         </message>
         <message>
-            <source>Updating cloud item. Keep DriveFish M open.</source>
-            <translation>Je suis en train de mettre à jour l'élément cloud. Restez ouvert le DriveFish M.</translation>
+            <source>Updating cloud item. Keep Newuser Storage M open.</source>
+            <translation>Je suis en train de mettre à jour l'élément cloud. Restez ouvert le Newuser Storage M.</translation>
         </message>
         <message>
             <source>Enter a valid new name.</source>
@@ -2472,8 +2456,8 @@
             <translation>Je ne lis que</translation>
         </message>
         <message>
-            <source>Updating selected cloud item(s). Keep DriveFish M open.</source>
-            <translation>Mettre à jour les éléments de nuage sélectionnés (s). Restez ouvert le DriveFish M.</translation>
+            <source>Updating selected cloud item(s). Keep Newuser Storage M open.</source>
+            <translation>Mettre à jour les éléments de nuage sélectionnés (s). Restez ouvert le Newuser Storage M.</translation>
         </message>
         <message>
             <source>Name Z-A</source>
@@ -2626,7 +2610,7 @@
             <translation>Débloquez la caisse sauvegardée avec l'authentification de l'appareil Sailfish.</translation>
         </message>
         <message>
-            <source>Unlock interrupted. Keep DriveFish M open and the display unlocked.</source>
+            <source>Unlock interrupted. Keep Newuser Storage M open and the display unlocked.</source>
             <translation>La déverrouillage est interrompue.</translation>
         </message>
         <message>
@@ -2934,8 +2918,8 @@
             <translation>La synchronisation est arrêtée. La copie précédente est conservée hors ligne.</translation>
         </message>
         <message>
-            <source>Sync paused. Reopen DriveFish M to retry.</source>
-            <translation>La synchronisation est arrêtée. Retournez à DriveFish M pour réessayer.</translation>
+            <source>Sync paused. Reopen Newuser Storage M to retry.</source>
+            <translation>La synchronisation est arrêtée. Retournez à Newuser Storage M pour réessayer.</translation>
         </message>
         <message>
             <source>Could not prepare the encrypted file.</source>
@@ -3034,8 +3018,8 @@
             <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
         </message>
         <message>
-            <source>Sailfish Share opened DriveFish M without delivering a file. Try sharing from Documents or Downloads.</source>
-            <translation>Sailfish La part a ouvert DriveFish M sans fournir de fichier. Tentez de partager à partir de documents ou téléchargements.</translation>
+            <source>Sailfish Share opened Newuser Storage M without delivering a file. Try sharing from Documents or Downloads.</source>
+            <translation>Sailfish La part a ouvert Newuser Storage M sans fournir de fichier. Tentez de partager à partir de documents ou téléchargements.</translation>
         </message>
         <message>
             <source>Share a MEGA file or folder link.</source>
@@ -3046,8 +3030,8 @@
             <translation>Finissez ou rejetez le téléchargement partagé en attente avant d'ajouter d'autres fichiers.</translation>
         </message>
         <message>
-            <source>DriveFish M could not read the shared items. Share a file from Documents or Downloads, or send plain text.</source>
-            <translation>DriveFish M ne pouvait pas lire les éléments partagés. Partager un fichier à partir de documents ou téléchargements, ou envoyer du texte brut.</translation>
+            <source>Newuser Storage M could not read the shared items. Share a file from Documents or Downloads, or send plain text.</source>
+            <translation>Newuser Storage M ne pouvait pas lire les éléments partagés. Partager un fichier à partir de documents ou téléchargements, ou envoyer du texte brut.</translation>
         </message>
         <message>
             <source>Some items could not be read. Review the files below before uploading.</source>
@@ -3274,8 +3258,8 @@
             <translation>Comparer les dossiers locaux et cloud...</translation>
         </message>
         <message>
-            <source>Sync paused. Reopen DriveFish M to try again.</source>
-            <translation>La synchronisation est arrêtée. Retournez à DriveFish M pour recommencer.</translation>
+            <source>Sync paused. Reopen Newuser Storage M to try again.</source>
+            <translation>La synchronisation est arrêtée. Retournez à Newuser Storage M pour recommencer.</translation>
         </message>
         <message>
             <source>Folder copy finished. %1 file(s) transferred, %2 item(s) need review.</source>
@@ -3970,8 +3954,8 @@
             <translation>Je n'ai pas pu enregistrer le réglage du code de passe de l'application.</translation>
         </message>
         <message>
-            <source>DriveFish M is locked.</source>
-            <translation>DriveFish M est verrouillé.</translation>
+            <source>Newuser Storage M is locked.</source>
+            <translation>Newuser Storage M est verrouillé.</translation>
         </message>
     </context>
     <context>
@@ -4001,7 +3985,7 @@
             <translation>Connectez-vous à MEGA</translation>
         </message>
         <message>
-            <source>DriveFish M</source>
+            <source>Newuser Storage M</source>
             <translation>Poissons de mer</translation>
         </message>
         <message>
@@ -4135,8 +4119,8 @@
             <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
         <message>
-            <source>This file could not be opened in DriveFish M.</source>
-            <translation>Ce fichier n'a pas pu être ouvert dans DriveFish M.</translation>
+            <source>This file could not be opened in Newuser Storage M.</source>
+            <translation>Ce fichier n'a pas pu être ouvert dans Newuser Storage M.</translation>
         </message>
         <message>
             <source>Open with…</source>
@@ -4196,8 +4180,8 @@
             <translation>Les actions</translation>
         </message>
         <message>
-            <source>Preview in DriveFish M</source>
-            <translation>Vue d' avant dans DriveFish M</translation>
+            <source>Preview in Newuser Storage M</source>
+            <translation>Vue d' avant dans Newuser Storage M</translation>
         </message>
         <message>
             <source>Open with…</source>
@@ -4773,8 +4757,8 @@
             <translation>Le stockage sécurisé de la session est indisponible.</translation>
         </message>
         <message>
-            <source>Another DriveFish M window is using the saved accounts.</source>
-            <translation>Une autre fenêtre DriveFish M utilise les comptes enregistrés.</translation>
+            <source>Another Newuser Storage M window is using the saved accounts.</source>
+            <translation>Une autre fenêtre Newuser Storage M utilise les comptes enregistrés.</translation>
         </message>
         <message>
             <source>Waiting for unattended sync to finish its current operation.</source>
@@ -4889,8 +4873,8 @@
             <translation>La session MEGA enregistrée est invalide. Sélectionnez Renseignez-vous avec le mot de passe.</translation>
         </message>
         <message>
-            <source>Return to DriveFish M to finish unlocking.</source>
-            <translation>Retournez à DriveFish M pour terminer le déverrouillage.</translation>
+            <source>Return to Newuser Storage M to finish unlocking.</source>
+            <translation>Retournez à Newuser Storage M pour terminer le déverrouillage.</translation>
         </message>
         <message>
             <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
@@ -4901,12 +4885,12 @@
             <translation>L'enregistrement enregistré a été retiré de cet appareil.</translation>
         </message>
         <message>
-            <source>Secure storage continuation expired. Reopen DriveFish M to retry or recover.</source>
-            <translation>La durée de conservation sécurisée a expiré. Retournez à DriveFish M pour réessayer ou récupérer.</translation>
+            <source>Secure storage continuation expired. Reopen Newuser Storage M to retry or recover.</source>
+            <translation>La durée de conservation sécurisée a expiré. Retournez à Newuser Storage M pour réessayer ou récupérer.</translation>
         </message>
         <message>
-            <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
-            <translation>Déblocage interrompu. Reprenez avec DriveFish M ouvert et l'écran déverrouillé.</translation>
+            <source>Unlock interrupted. Try again with Newuser Storage M open and the screen unlocked.</source>
+            <translation>Déblocage interrompu. Reprenez avec Newuser Storage M ouvert et l'écran déverrouillé.</translation>
         </message>
     </context>
     <context>
@@ -5316,8 +5300,8 @@
             <translation>À propos de</translation>
         </message>
         <message>
-            <source>DriveFish M %1</source>
-            <translation>DriveFish M %1</translation>
+            <source>Newuser Storage M %1</source>
+            <translation>Newuser Storage M %1</translation>
         </message>
         <message>
             <source>Copy diagnostic report</source>
@@ -5442,8 +5426,8 @@
     <context>
         <name>SharedUploadPage</name>
         <message>
-            <source>Upload to DriveFish M</source>
-            <translation>Télécharger sur DriveFish M</translation>
+            <source>Upload to Newuser Storage M</source>
+            <translation>Télécharger sur Newuser Storage M</translation>
         </message>
         <message>
             <source>Destination</source>
@@ -5477,10 +5461,10 @@
     <context>
         <name>StartupError</name>
         <message>
-            <source>DriveFish M could not start.
+            <source>Newuser Storage M could not start.
 
 Close and reopen the app.</source>
-            <translation>DriveFish M n'a pas pu démarrer.
+            <translation>Newuser Storage M n'a pas pu démarrer.
 
 Fermez l'application et rouvrez-la.</translation>
         </message>
@@ -5504,8 +5488,8 @@ Fermez l'application et rouvrez-la.</translation>
             <translation>Default sync folder</translation>
         </message>
         <message>
-            <source>Documents/DriveFish M</source>
-            <translation>Documents/DriveFish M</translation>
+            <source>Documents/Newuser Storage M</source>
+            <translation>Documents/Newuser Storage M</translation>
         </message>
         <message>
             <source>Reset default folders</source>
@@ -5578,8 +5562,8 @@ Fermez l'application et rouvrez-la.</translation>
             <translation>Rouleau de caméra</translation>
         </message>
         <message>
-            <source>New folder in Documents/DriveFish M</source>
-            <translation>Nouveau dossier dans Documents/DriveFish M</translation>
+            <source>New folder in Documents/Newuser Storage M</source>
+            <translation>Nouveau dossier dans Documents/Newuser Storage M</translation>
         </message>
         <message>
             <source>Use default folder</source>
@@ -6009,8 +5993,8 @@ Fermez l'application et rouvrez-la.</translation>
             <translation>Des téléchargements</translation>
         </message>
         <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep DriveFish M open during transfers.</source>
-            <translation>Les téléchargements individuels et les téléchargements enregistrés prennent en charge des fichiers jusqu'à 8 GiB. Gardez DriveFish M ouvert pendant les transferts.</translation>
+            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.</source>
+            <translation>Les téléchargements individuels et les téléchargements enregistrés prennent en charge des fichiers jusqu'à 8 GiB. Gardez Newuser Storage M ouvert pendant les transferts.</translation>
         </message>
         <message>
             <source>Transfer speed limits</source>

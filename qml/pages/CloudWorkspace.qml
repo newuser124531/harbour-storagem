@@ -38,6 +38,9 @@ Item {
     property bool locating: false
     property bool selecting: false
     property var batchIds: []
+    property string selectionIdentity: ""
+    property string pendingSelectionId: ""
+    property string pendingSelectionIdentity: ""
     property string scrollAnchor: ""
     property int thumbnailStart: 0
     property string accountStatus: liveAccount.status
@@ -52,6 +55,8 @@ Item {
     readonly property bool driveHome: ownerPage !== null && ownerPage.objectName === "liveAccountPage"
     readonly property string targetView: media ? mediaView : sharing ? sharingView : viewRoute
     readonly property bool folderListing: targetView === ""
+    readonly property string currentFolderTitle: folderListing && routeReady && liveAccount.hasParent ?
+        liveAccount.driveTitle : pageTitle
     readonly property bool pickingFolder: destinationMode !== ""
     readonly property bool gridMode: media || targetView === "ALBUM" || (folderListing && !pickingFolder && liveAccount.folderGrid)
     readonly property bool routeReady: !liveAccount.syncing && !locating && locateRoute === "" &&
@@ -62,8 +67,10 @@ Item {
     readonly property bool writableShare: current && !pickingFolder && targetView === "SHARED" &&
         routeReady && liveAccount.canWriteShared
     readonly property bool writableFolder: current && !pickingFolder && folderListing && routeReady && liveAccount.canMutate
-    readonly property bool canSelect: writableFolder || (current && routeReady && targetView === "RUBBISH" &&
-                                                         liveAccount.active && !liveAccount.busy)
+    readonly property bool mediaCollection: media || targetView === "ALBUM"
+    readonly property bool supportsSelection: !pickingFolder && (folderListing || mediaCollection || targetView === "RUBBISH")
+    readonly property bool canSelect: current && routeReady && supportsSelection &&
+        (folderListing ? liveAccount.canMutate : liveAccount.active && !liveAccount.busy)
     readonly property var visibleEntries: !routeReady ? [] :
         pickingFolder ? liveAccount.entries.filter(function(entry) { return entry.directory }) :
         folderListing ? Layout.groupedEntries(liveAccount.browserEntries) : liveAccount.browserEntries
@@ -108,6 +115,8 @@ Item {
 
     function clearFields() {
         selecting = false
+        selectionIdentity = ""
+        pendingSelectionId = ""
         clearSelection()
     }
 
@@ -164,12 +173,16 @@ Item {
         onChanged: {
             workspace.loadRoute()
             if (workspace.scrollAnchor !== "" && !liveAccount.busy) restorePosition.restart()
-            if (workspace.current && workspace.selecting && workspace.routeReady && !liveAccount.busy &&
-                    workspace.batchIds.length > 0) {
+            if (workspace.current && workspace.selecting && workspace.routeReady && !liveAccount.busy) {
+                if (workspace.selectionIdentity !== workspace.viewIdentity) {
+                    workspace.clearFields()
+                    return
+                }
                 var ids = liveAccount.selectedBrowserEntries(workspace.batchIds).map(function(row) { return row.id })
                 if (ids.length !== workspace.batchIds.length) workspace.batchIds = ids
             }
         }
+        onBatchItemsCompleted: workspace.finishBatchSelection(folderId, mode, term, completed, message)
     }
 
     Timer {
@@ -249,6 +262,7 @@ Item {
 
     function changeCollection(view) {
         if (targetView === view || liveAccount.busy) return
+        clearFields()
         if (media) mediaView = view
         else if (sharing) sharingView = view
         routeRequested = false
@@ -258,8 +272,40 @@ Item {
 
     function beginSelection(entry) {
         if (!canSelect || (entry && !entry.id)) return
-        if (!selecting) selecting = true
+        if (!selecting) {
+            selectionIdentity = viewIdentity
+            selecting = true
+            statusNotice = ""
+        }
         if (entry) toggleItem(entry.id)
+    }
+
+    function selectAfterReturning(id) {
+        if (!supportsSelection || !routeReady || !id) return
+        pendingSelectionIdentity = viewIdentity
+        pendingSelectionId = id
+        applyPendingSelection()
+    }
+
+    function applyPendingSelection() {
+        if (!canSelect || pendingSelectionId === "") return
+        var id = pendingSelectionId
+        pendingSelectionId = ""
+        if (pendingSelectionIdentity !== viewIdentity || batchIds.indexOf(id) >= 0) return
+        var entries = liveAccount.selectedBrowserEntries([id])
+        if (entries.length === 1) beginSelection(entries[0])
+    }
+
+    onCanSelectChanged: applyPendingSelection()
+
+    function finishBatchSelection(folder, mode, term, completed, message) {
+        if (!selecting || selectionIdentity !== folder + "/" + mode + "/" + term) return
+        batchIds = batchIds.filter(function(id) { return completed.indexOf(id) < 0 })
+        if (batchIds.length === 0) clearFields()
+        if (message !== "") {
+            statusNotice = message
+            noticeTimer.restart()
+        }
     }
 
     function toggleItem(id) {
@@ -283,6 +329,7 @@ Item {
         }
         pageStack.push(Qt.resolvedUrl("SelectionActionsPage.qml"), {
             browser: workspace, folderId: liveAccount.folderId, rubbish: targetView === "RUBBISH",
+            mediaCollection: mediaCollection, viewMode: targetView, viewTerm: liveAccount.viewTerm,
             selectedEntries: selected
         })
     }
@@ -297,8 +344,8 @@ Item {
             var shared = sharedView
             pageStack.push(Qt.resolvedUrl("CloudBrowserPage.qml"),
                            {folder: entry.id, title: entry.name, view: shared ? "SHARED" : "", destinationMode: destinationMode,
-                            parentTitle: pageTitle || qsTr("Cloud drive"), cameraRule: cameraRule, uploadDialog: uploadDialog, moveReturn: moveReturn,
-                            ancestorTrail: ancestorTrail.concat([{ page: ownerPage, name: pageTitle || qsTr("Cloud drive") }])})
+                            parentTitle: currentFolderTitle || qsTr("Cloud drive"), cameraRule: cameraRule, uploadDialog: uploadDialog, moveReturn: moveReturn,
+                            ancestorTrail: ancestorTrail.concat([{ page: ownerPage, name: currentFolderTitle || qsTr("Cloud drive") }])})
         } else if (liveAccount.canPreview(entry)) {
             liveAccount.previewCloud(entry.id)
         } else {
@@ -332,7 +379,7 @@ Item {
         return liveAccount.offlineCopies.some(function(copy) { return copy.id === id && !copy.localEdit })
     }
 
-    onViewIdentityChanged: if (current) { clearFields(); resetScroll() }
+    onViewIdentityChanged: if (current && routeReady) resetScroll()
     onAccountStatusChanged: {
         if (!current || !routeReady || selecting || pickingFolder || liveAccount.busy) return
         statusNotice = accountStatus
@@ -384,7 +431,7 @@ Item {
                            workspace.destinationMode === "mirror" ? qsTr("Cloud drive") :
                            workspace.destinationMode === "camera" ? qsTr("Camera backup destination") :
                            workspace.selecting ? qsTr("%1 selected").arg(workspace.batchIds.length) :
-                           workspace.pageTitle || qsTr("Cloud drive")
+                           workspace.currentFolderTitle || qsTr("Cloud drive")
                     description: workspace.selecting && workspace.selectionNeedsLimit ? workspace.selectAllLabel :
                                  workspace.pickingFolder && workspace.routeReady ? liveAccount.driveTitle : ""
                 }
@@ -814,9 +861,9 @@ Item {
         }
 
         Rectangle {
-            anchors { left: parent.left; right: parent.right; bottom: parent.bottom
+            anchors { left: parent.left; right: parent.right; bottom: selectionControls.top
                       margins: app.workspaceMargin }
-            visible: workspace.current && !workspace.selecting && workspace.statusNotice !== ""
+            visible: workspace.current && workspace.statusNotice !== ""
             height: notice.height + app.units(16)
             radius: app.units(10)
             color: app.dockColor

@@ -368,8 +368,8 @@
             <translation>Uygulama şifreyi</translation>
         </message>
         <message>
-            <source>Use 8 to 32 digits. DriveFish M locks when you leave it or lock your phone.</source>
-            <translation>8 ila 32 rakam kullanın. Uygulamadan çıktığınızda veya telefonunuzu kilitlediğinizde DriveFish M kilitlenir.</translation>
+            <source>Use 8 to 32 digits. Newuser Storage M locks when you leave it or lock your phone.</source>
+            <translation>8 ila 32 rakam kullanın. Uygulamadan çıktığınızda veya telefonunuzu kilitlediğinizde Newuser Storage M kilitlenir.</translation>
         </message>
         <message>
             <source>Current app passcode</source>
@@ -395,8 +395,8 @@
     <context>
         <name>AppUnlock</name>
         <message>
-            <source>Unlock DriveFish M</source>
-            <translation>"DriveFish M"i Aç</translation>
+            <source>Unlock Newuser Storage M</source>
+            <translation>"Newuser Storage M"i Aç</translation>
         </message>
         <message>
             <source>App passcode</source>
@@ -1548,18 +1548,6 @@
             <translation>klasör eylemleri</translation>
         </message>
         <message>
-            <source>New folder</source>
-            <translation>yeni klasör</translation>
-        </message>
-        <message>
-            <source>Sort and view</source>
-            <translation>Sort ve görüntü</translation>
-        </message>
-        <message>
-            <source>Refresh folder</source>
-            <translation>Yazıtağı yenilenti</translation>
-        </message>
-        <message>
             <source>Make folder available offline</source>
             <translation>klasörün çevrimdışı olarak kullanılabilir olmasını sağlayın</translation>
         </message>
@@ -1623,8 +1611,8 @@
             <translation>İndirme</translation>
         </message>
         <message>
-            <source>DriveFish M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
-            <translation>DriveFish M ayrı bir klasör oluşturup dosya ve alt klasörleri oraya kopyalar. Her dosya en fazla 8 GiB olabilir.</translation>
+            <source>Newuser Storage M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
+            <translation>Newuser Storage M ayrı bir klasör oluşturup dosya ve alt klasörleri oraya kopyalar. Her dosya en fazla 8 GiB olabilir.</translation>
         </message>
     </context>
     <context>
@@ -1664,10 +1652,6 @@
         <message>
             <source>Open with…</source>
             <translation>Şununla aç…</translation>
-        </message>
-        <message>
-            <source>Save a copy…</source>
-            <translation>Bir kopyası sakla...</translation>
         </message>
         <message>
             <source>Add to transfer queue</source>
@@ -1718,8 +1702,8 @@
             <translation>klasör erişim</translation>
         </message>
         <message>
-            <source>Send a copy</source>
-            <translation>Bir kopyası gönder .</translation>
+            <source>Share file…</source>
+            <translation>Dosyayı paylaş…</translation>
         </message>
         <message>
             <source>Open public link</source>
@@ -1880,8 +1864,8 @@
             <translation>Dil</translation>
         </message>
         <message>
-            <source>Close and reopen DriveFish M to apply a new language.</source>
-            <translation>Bir yeni dil uygulamak için DriveFish M'i kapat ve yeniden aç.</translation>
+            <source>Close and reopen Newuser Storage M to apply a new language.</source>
+            <translation>Bir yeni dil uygulamak için Newuser Storage M'i kapat ve yeniden aç.</translation>
         </message>
         <message>
             <source>Follow Sailfish language</source>
@@ -1981,7 +1965,7 @@
             <translation>Değişiklik hız ayarlarını uygulayamadım.</translation>
         </message>
         <message>
-            <source>Open DriveFish M</source>
+            <source>Open Newuser Storage M</source>
             <translation>Açık mega balık</translation>
         </message>
         <message>
@@ -2049,7 +2033,7 @@
             <translation>Bu isimli bir dosya, hedef klasörde zaten var.</translation>
         </message>
         <message>
-            <source>Downloading selected file. Keep DriveFish M open.</source>
+            <source>Downloading selected file. Keep Newuser Storage M open.</source>
             <translation>Seçilirken dosyayı indirmek.</translation>
         </message>
         <message>
@@ -2109,7 +2093,7 @@
             <translation>Depolama süreci hazırlanamıyor.</translation>
         </message>
         <message>
-            <source>Uploading selected file to the displayed folder. Keep DriveFish M open.</source>
+            <source>Uploading selected file to the displayed folder. Keep Newuser Storage M open.</source>
             <translation>Seçilmiş dosyayı görüntülenen klasöre yükle.</translation>
         </message>
         <message>
@@ -2121,12 +2105,12 @@
             <translation>geçerli bir yeni klasör adı girin.</translation>
         </message>
         <message>
-            <source>Creating folder. Keep DriveFish M open.</source>
+            <source>Creating folder. Keep Newuser Storage M open.</source>
             <translation>- Bu dosyayı oluşturmak için.</translation>
         </message>
         <message>
-            <source>Updating cloud item. Keep DriveFish M open.</source>
-            <translation>- DriveFish M'i açık tut.</translation>
+            <source>Updating cloud item. Keep Newuser Storage M open.</source>
+            <translation>- Newuser Storage M'i açık tut.</translation>
         </message>
         <message>
             <source>Enter a valid new name.</source>
@@ -2471,7 +2455,7 @@
             <translation>- Okuyabilir</translation>
         </message>
         <message>
-            <source>Updating selected cloud item(s). Keep DriveFish M open.</source>
+            <source>Updating selected cloud item(s). Keep Newuser Storage M open.</source>
             <translation>Seçilim bulut öğelerini güncelleyelim.</translation>
         </message>
         <message>
@@ -2623,8 +2607,8 @@
             <translation>SailFish cihazı doğrulama ile kaydedilen kasayı aç.</translation>
         </message>
         <message>
-            <source>Unlock interrupted. Keep DriveFish M open and the display unlocked.</source>
-            <translation>Açma kesildi, DriveFish M açık kalsın ve ekran kilitlenmesin.</translation>
+            <source>Unlock interrupted. Keep Newuser Storage M open and the display unlocked.</source>
+            <translation>Açma kesildi, Newuser Storage M açık kalsın ve ekran kilitlenmesin.</translation>
         </message>
         <message>
             <source>The saved key could not open the offline vault. Your encrypted files were preserved.</source>
@@ -2931,7 +2915,7 @@
             <translation>Senkronizasyon durduruldu.</translation>
         </message>
         <message>
-            <source>Sync paused. Reopen DriveFish M to retry.</source>
+            <source>Sync paused. Reopen Newuser Storage M to retry.</source>
             <translation>Senkronizasyon durdu, tekrar denemek için megafiş'i yeniden aç.</translation>
         </message>
         <message>
@@ -3031,8 +3015,8 @@
             <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
         </message>
         <message>
-            <source>Sailfish Share opened DriveFish M without delivering a file. Try sharing from Documents or Downloads.</source>
-            <translation>SailFish paylaşımı, bir dosya göndermeden DriveFish M'i açtı.</translation>
+            <source>Sailfish Share opened Newuser Storage M without delivering a file. Try sharing from Documents or Downloads.</source>
+            <translation>SailFish paylaşımı, bir dosya göndermeden Newuser Storage M'i açtı.</translation>
         </message>
         <message>
             <source>Share a MEGA file or folder link.</source>
@@ -3043,8 +3027,8 @@
             <translation>Ek dosya eklemeden önce bekleyen paylaşılan yüklemeyi bitirin veya atın.</translation>
         </message>
         <message>
-            <source>DriveFish M could not read the shared items. Share a file from Documents or Downloads, or send plain text.</source>
-            <translation>DriveFish M paylaşılan öğeleri okuyamadı. belgelerden veya indirilerden bir dosya paylaşın veya düz metin gönderin.</translation>
+            <source>Newuser Storage M could not read the shared items. Share a file from Documents or Downloads, or send plain text.</source>
+            <translation>Newuser Storage M paylaşılan öğeleri okuyamadı. belgelerden veya indirilerden bir dosya paylaşın veya düz metin gönderin.</translation>
         </message>
         <message>
             <source>Some items could not be read. Review the files below before uploading.</source>
@@ -3271,8 +3255,8 @@
             <translation>Yerel ve bulut klasörlerini karşılaştırırken...</translation>
         </message>
         <message>
-            <source>Sync paused. Reopen DriveFish M to try again.</source>
-            <translation>Senkronizasyon durdu, tekrar denemek için DriveFish M'i yeniden aç.</translation>
+            <source>Sync paused. Reopen Newuser Storage M to try again.</source>
+            <translation>Senkronizasyon durdu, tekrar denemek için Newuser Storage M'i yeniden aç.</translation>
         </message>
         <message>
             <source>Folder copy finished. %1 file(s) transferred, %2 item(s) need review.</source>
@@ -3963,8 +3947,8 @@
             <translation>Uygulama şifresi ayarını kaydetemedim.</translation>
         </message>
         <message>
-            <source>DriveFish M is locked.</source>
-            <translation>-DriveFish M kilitli.</translation>
+            <source>Newuser Storage M is locked.</source>
+            <translation>-Newuser Storage M kilitli.</translation>
         </message>
     </context>
     <context>
@@ -3994,7 +3978,7 @@
             <translation>MEGA'ya giriş yap</translation>
         </message>
         <message>
-            <source>DriveFish M</source>
+            <source>Newuser Storage M</source>
             <translation>Megabalık</translation>
         </message>
         <message>
@@ -4128,8 +4112,8 @@
             <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
         <message>
-            <source>This file could not be opened in DriveFish M.</source>
-            <translation>Bu dosya, DriveFish M'te açılamadı.</translation>
+            <source>This file could not be opened in Newuser Storage M.</source>
+            <translation>Bu dosya, Newuser Storage M'te açılamadı.</translation>
         </message>
         <message>
             <source>Open with…</source>
@@ -4189,8 +4173,8 @@
             <translation>Eylemler</translation>
         </message>
         <message>
-            <source>Preview in DriveFish M</source>
-            <translation>"DriveFish M" için ön izleme</translation>
+            <source>Preview in Newuser Storage M</source>
+            <translation>"Newuser Storage M" için ön izleme</translation>
         </message>
         <message>
             <source>Open with…</source>
@@ -4766,8 +4750,8 @@
             <translation>Sessiyon güvenli depolama mevcut değil.</translation>
         </message>
         <message>
-            <source>Another DriveFish M window is using the saved accounts.</source>
-            <translation>Bir başka DriveFish M penceresi kaydedilen hesapları kullanıyor.</translation>
+            <source>Another Newuser Storage M window is using the saved accounts.</source>
+            <translation>Bir başka Newuser Storage M penceresi kaydedilen hesapları kullanıyor.</translation>
         </message>
         <message>
             <source>Waiting for unattended sync to finish its current operation.</source>
@@ -4882,8 +4866,8 @@
             <translation>Kaydedilen MEGA oturum geçersizdir.</translation>
         </message>
         <message>
-            <source>Return to DriveFish M to finish unlocking.</source>
-            <translation>Açmayı bitirmek için DriveFish M'e dön.</translation>
+            <source>Return to Newuser Storage M to finish unlocking.</source>
+            <translation>Açmayı bitirmek için Newuser Storage M'e dön.</translation>
         </message>
         <message>
             <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
@@ -4894,12 +4878,12 @@
             <translation>Bu cihazdan kaydedilen giriş çıkartıldı.</translation>
         </message>
         <message>
-            <source>Secure storage continuation expired. Reopen DriveFish M to retry or recover.</source>
+            <source>Secure storage continuation expired. Reopen Newuser Storage M to retry or recover.</source>
             <translation>- Devamlı depolama süresi sona erdi.</translation>
         </message>
         <message>
-            <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
-            <translation>Açma kesildi.DriveFish M'in açılışı ve ekranın kilitlenmesiyle tekrar dene.</translation>
+            <source>Unlock interrupted. Try again with Newuser Storage M open and the screen unlocked.</source>
+            <translation>Açma kesildi.Newuser Storage M'in açılışı ve ekranın kilitlenmesiyle tekrar dene.</translation>
         </message>
     </context>
     <context>
@@ -5309,8 +5293,8 @@
             <translation>- Bu konuda</translation>
         </message>
         <message>
-            <source>DriveFish M %1</source>
-            <translation>DriveFish M %1</translation>
+            <source>Newuser Storage M %1</source>
+            <translation>Newuser Storage M %1</translation>
         </message>
         <message>
             <source>Copy diagnostic report</source>
@@ -5435,8 +5419,8 @@
     <context>
         <name>SharedUploadPage</name>
         <message>
-            <source>Upload to DriveFish M</source>
-            <translation>DriveFish M'e yükle</translation>
+            <source>Upload to Newuser Storage M</source>
+            <translation>Newuser Storage M'e yükle</translation>
         </message>
         <message>
             <source>Destination</source>
@@ -5470,10 +5454,10 @@
     <context>
         <name>StartupError</name>
         <message>
-            <source>DriveFish M could not start.
+            <source>Newuser Storage M could not start.
 
 Close and reopen the app.</source>
-            <translation>DriveFish M başlatılamadı.
+            <translation>Newuser Storage M başlatılamadı.
 
 Uygulamayı kapatıp yeniden açın.</translation>
         </message>
@@ -5497,8 +5481,8 @@ Uygulamayı kapatıp yeniden açın.</translation>
             <translation>Default sync folder</translation>
         </message>
         <message>
-            <source>Documents/DriveFish M</source>
-            <translation>Documents/DriveFish M</translation>
+            <source>Documents/Newuser Storage M</source>
+            <translation>Documents/Newuser Storage M</translation>
         </message>
         <message>
             <source>Reset default folders</source>
@@ -5571,8 +5555,8 @@ Uygulamayı kapatıp yeniden açın.</translation>
             <translation>Kameranın rolu</translation>
         </message>
         <message>
-            <source>New folder in Documents/DriveFish M</source>
-            <translation>Belgeler/DriveFish M'teki yeni klasör</translation>
+            <source>New folder in Documents/Newuser Storage M</source>
+            <translation>Belgeler/Newuser Storage M'teki yeni klasör</translation>
         </message>
         <message>
             <source>Use default folder</source>
@@ -6002,7 +5986,7 @@ Uygulamayı kapatıp yeniden açın.</translation>
             <translation>İndirme</translation>
         </message>
         <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep DriveFish M open during transfers.</source>
+            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.</source>
             <translation>Bireysel yüklemeler ve kaydedilen indirmeler 8 GiB'ye kadar dosyaları destekler.</translation>
         </message>
         <message>

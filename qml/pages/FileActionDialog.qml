@@ -6,8 +6,10 @@ Dialog {
     property string operation
     property string itemId: ""
     property string itemName: ""
+    property string albumId: ""
+    property Item folderPage
     property var selectedIds: []
-    property bool nameAction: operation==="rename"||operation==="folder"
+    property bool nameAction: operation==="rename"||operation==="folderRename"||operation==="folder"
     property bool sortAction: operation==="sort"
     property bool detailsAction: operation==="details"
     property bool downloadAllowed: false
@@ -15,15 +17,21 @@ Dialog {
         return row.directory && row.id !== dialog.itemId
     }) : []
     readonly property bool sharedChange: operation === "sharedMove" || operation === "sharedDelete"
+    readonly property bool currentFolderChange: operation === "folderRename" || operation === "folderTrash"
     readonly property bool rubbishChange: operation==="emptyRubbish" || operation==="purgeRubbish" ||
         operation==="restoreBatch" || operation==="restoreBatchRoot"
     canAccept: liveAccount.active && (operation==="cancel"?liveAccount.canCancelTransfer:!liveAccount.busy) &&
         (!nameAction||nameField.text.trim().length>0) && (!detailsAction||downloadAllowed) &&
         (!rubbishChange || liveAccount.viewMode==="RUBBISH") && (!sharedChange || liveAccount.canRenameShared) &&
+        (!currentFolderChange || (liveAccount.canMutate && liveAccount.folderId===itemId && liveAccount.hasParent)) &&
+        (operation!=="folderRename" || nameField.text.trim()!==itemName) &&
+        (operation!=="batch" || liveAccount.canTrash) &&
+        (operation!=="albumRemove" || (liveAccount.canTrash && liveAccount.viewMode==="ALBUM" &&
+                                      liveAccount.viewTerm===albumId)) &&
         (operation !== "sharedMove" || (destination.currentIndex >= 0 && destination.currentIndex < moveTargets.length))
     function caption() {
         if(operation==="folder")return qsTr("New folder")
-        if(operation==="rename")return qsTr("Rename")
+        if(operation==="rename"||operation==="folderRename")return qsTr("Rename")
         if(operation==="sharedMove")return qsTr("Move within shared folder")
         if(operation==="sharedDelete")return qsTr("Delete from shared folder")
         if(operation==="sort")return qsTr("Sort and view")
@@ -33,11 +41,12 @@ Dialog {
         if(operation==="cancel")return qsTr("Cancel transfer")
         if(operation==="emptyRubbish")return qsTr("Empty Rubbish Bin")
         if(operation==="purgeRubbish")return qsTr("Delete permanently")
+        if(operation==="albumRemove")return qsTranslate("ItemActionsPage", "Remove from album")
         if(operation==="restoreBatch"||operation==="restoreBatchRoot")return qsTr("Restore selected items")
         return qsTr("Move to Rubbish Bin")
     }
     Component.onCompleted: {
-        if(operation==="rename")nameField.text=itemName
+        if(operation==="rename"||operation==="folderRename")nameField.text=itemName
         var rows=liveAccount.browserEntries
         for(var i=0;i<rows.length;i++)if(rows[i].id===itemId)downloadAllowed=rows[i].canDownload&&liveAccount.viewMode!=="RUBBISH"
     }
@@ -45,9 +54,12 @@ Dialog {
     onAccepted: {
         if(operation==="folder")liveAccount.makeFolder(nameField.text)
         else if(operation==="rename")liveAccount.renameNode(itemId,nameField.text)
+        else if(operation==="folderRename")liveAccount.renameCurrentFolder(itemId,nameField.text.trim())
+        else if(operation==="folderTrash")liveAccount.trashCurrentFolder(itemId)
         else if(operation==="trash"||operation==="sharedDelete")liveAccount.trashNode(itemId)
         else if(operation==="sharedMove")liveAccount.moveNode(itemId, moveTargets[destination.currentIndex].id)
         else if(operation==="batch")liveAccount.trashMany(selectedIds)
+        else if(operation==="albumRemove")liveAccount.changeAlbumItems("REMOVE",albumId,selectedIds)
         else if(operation==="restore")liveAccount.restore(itemId,false)
         else if(operation==="restoreRoot")liveAccount.restore(itemId,true)
         else if(operation==="emptyRubbish")liveAccount.emptyRubbish()
@@ -63,7 +75,7 @@ Dialog {
         }
     }
     SilicaFlickable {
-        anchors { fill: parent; bottomMargin: app.bottomSafeInset }
+        anchors { fill: parent; topMargin: app.topSafeInset; bottomMargin: app.bottomSafeInset }
         contentHeight: content.height + Theme.paddingLarge
         Column {
             id: content; width: parent.width; spacing: Theme.paddingLarge
@@ -110,9 +122,9 @@ Dialog {
             }
             Label {
                 x: Theme.horizontalPageMargin; width: parent.width-2*x
-                visible: !dialog.nameAction&&!dialog.sortAction&&operation!=="sharedMove"
+                visible: !dialog.nameAction&&!dialog.sortAction&&operation!=="sharedMove"&&operation!=="albumRemove"
                 text: operation==="batch"?qsTr("Move %1 items to Rubbish Bin?").arg(selectedIds.length):
-                      operation==="trash"?qsTr("You can restore this item from Rubbish Bin."):
+                      (operation==="trash"||operation==="folderTrash")?qsTr("You can restore this item from Rubbish Bin."):
                       operation==="sharedDelete"?qsTr("Permanently delete this item for everyone with access to the share?"):
                       operation==="restore"?qsTr("Restore this item to its original folder?"):
                       operation==="restoreRoot"?qsTr("Restore this item to the top level of your cloud drive?"):

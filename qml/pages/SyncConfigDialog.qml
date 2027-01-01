@@ -35,7 +35,7 @@ Dialog {
             }
             HubRow {
                 kind: "folder"; title: qsTr("Choose device or memory card folder")
-                detail: dialog.localFolder || (modes.currentIndex === 1 ? qsTr("Camera roll") : (uiPrefs.syncFolder || qsTr("New folder in Documents/DriveFish M")))
+                detail: dialog.localFolder || (modes.currentIndex === 1 ? qsTr("Camera roll") : (uiPrefs.syncFolder || qsTr("New folder in Documents/Newuser Storage M")))
                 onClicked: pageStack.push(Qt.resolvedUrl("DeviceFolderPage.qml"), {ownerDialog: dialog})
             }
             HubRow {

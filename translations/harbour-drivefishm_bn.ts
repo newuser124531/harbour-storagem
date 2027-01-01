@@ -368,8 +368,8 @@
             <translation>অ্যাপ্লিকেশন পাসকোড</translation>
         </message>
         <message>
-            <source>Use 8 to 32 digits. DriveFish M locks when you leave it or lock your phone.</source>
-            <translation>8 থেকে 32টি অঙ্ক ব্যবহার করুন। অ্যাপ থেকে বের হলে বা ফোন লক করলে DriveFish M লক হয়ে যায়।</translation>
+            <source>Use 8 to 32 digits. Newuser Storage M locks when you leave it or lock your phone.</source>
+            <translation>8 থেকে 32টি অঙ্ক ব্যবহার করুন। অ্যাপ থেকে বের হলে বা ফোন লক করলে Newuser Storage M লক হয়ে যায়।</translation>
         </message>
         <message>
             <source>Current app passcode</source>
@@ -395,7 +395,7 @@
     <context>
         <name>AppUnlock</name>
         <message>
-            <source>Unlock DriveFish M</source>
+            <source>Unlock Newuser Storage M</source>
             <translation>মেগাফিশের আনলক</translation>
         </message>
         <message>
@@ -1548,18 +1548,6 @@
             <translation>ফোল্ডার ক্রিয়াকলাপ</translation>
         </message>
         <message>
-            <source>New folder</source>
-            <translation>নতুন ফোল্ডার</translation>
-        </message>
-        <message>
-            <source>Sort and view</source>
-            <translation>সোর্টিং এবং ভিউ</translation>
-        </message>
-        <message>
-            <source>Refresh folder</source>
-            <translation>ফোল্ডার রিফ্রেশ করুন</translation>
-        </message>
-        <message>
             <source>Make folder available offline</source>
             <translation>ফোল্ডার অফলাইনে উপলব্ধ করুন</translation>
         </message>
@@ -1623,8 +1611,8 @@
             <translation>ডাউনলোড</translation>
         </message>
         <message>
-            <source>DriveFish M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
-            <translation>DriveFish M একটি আলাদা ফোল্ডার তৈরি করে এবং তাতে ফাইল ও সাবফোল্ডার কপি করে। প্রতিটি ফাইলের আকার সর্বোচ্চ 8 GiB হতে পারে।</translation>
+            <source>Newuser Storage M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
+            <translation>Newuser Storage M একটি আলাদা ফোল্ডার তৈরি করে এবং তাতে ফাইল ও সাবফোল্ডার কপি করে। প্রতিটি ফাইলের আকার সর্বোচ্চ 8 GiB হতে পারে।</translation>
         </message>
     </context>
     <context>
@@ -1664,10 +1652,6 @@
         <message>
             <source>Open with…</source>
             <translation>যে অ্যাপ দিয়ে খুলবেন…</translation>
-        </message>
-        <message>
-            <source>Save a copy…</source>
-            <translation>একটা কপি সংরক্ষণ করো...</translation>
         </message>
         <message>
             <source>Add to transfer queue</source>
@@ -1718,8 +1702,8 @@
             <translation>ফোল্ডার অ্যাক্সেস</translation>
         </message>
         <message>
-            <source>Send a copy</source>
-            <translation>একটি অনুলিপি পাঠান</translation>
+            <source>Share file…</source>
+            <translation>ফাইল শেয়ার করুন…</translation>
         </message>
         <message>
             <source>Open public link</source>
@@ -1880,7 +1864,7 @@
             <translation>ভাষা</translation>
         </message>
         <message>
-            <source>Close and reopen DriveFish M to apply a new language.</source>
+            <source>Close and reopen Newuser Storage M to apply a new language.</source>
             <translation>মেগাফিশকে নতুন ভাষা ব্যবহারের জন্য বন্ধ করুন এবং পুনরায় খুলুন।</translation>
         </message>
         <message>
@@ -1981,7 +1965,7 @@
             <translation>ট্রান্সফার স্পিড সেটিং প্রয়োগ করা যায়নি।</translation>
         </message>
         <message>
-            <source>Open DriveFish M</source>
+            <source>Open Newuser Storage M</source>
             <translation>মেগাফিশ ওপেন</translation>
         </message>
         <message>
@@ -2049,7 +2033,7 @@
             <translation>এই নামের একটি ফাইল ইতিমধ্যে গন্তব্য ফোল্ডারে বিদ্যমান।</translation>
         </message>
         <message>
-            <source>Downloading selected file. Keep DriveFish M open.</source>
+            <source>Downloading selected file. Keep Newuser Storage M open.</source>
             <translation>নির্বাচিত ফাইল ডাউনলোড করা হচ্ছে। মেগাফিশ খোলা রাখুন।</translation>
         </message>
         <message>
@@ -2109,7 +2093,7 @@
             <translation>ট্রান্সফার অগ্রগতি স্টোরেজ প্রস্তুত করতে পারছি না।</translation>
         </message>
         <message>
-            <source>Uploading selected file to the displayed folder. Keep DriveFish M open.</source>
+            <source>Uploading selected file to the displayed folder. Keep Newuser Storage M open.</source>
             <translation>নির্বাচিত ফাইলটি প্রদর্শিত ফোল্ডারে আপলোড করা। মেগা ফিশ খোলা রাখুন.</translation>
         </message>
         <message>
@@ -2121,11 +2105,11 @@
             <translation>একটি বৈধ নতুন ফোল্ডার নাম লিখুন।</translation>
         </message>
         <message>
-            <source>Creating folder. Keep DriveFish M open.</source>
+            <source>Creating folder. Keep Newuser Storage M open.</source>
             <translation>মেগাফিশ খোলা রাখুন।</translation>
         </message>
         <message>
-            <source>Updating cloud item. Keep DriveFish M open.</source>
+            <source>Updating cloud item. Keep Newuser Storage M open.</source>
             <translation>মেগাফিশ খোলা রাখুন।</translation>
         </message>
         <message>
@@ -2472,7 +2456,7 @@
             <translation>শুধু পড়ুন</translation>
         </message>
         <message>
-            <source>Updating selected cloud item(s). Keep DriveFish M open.</source>
+            <source>Updating selected cloud item(s). Keep Newuser Storage M open.</source>
             <translation>নির্বাচিত ক্লাউড আইটেমগুলি আপডেট করা হচ্ছে। মেগাফিশ খোলা রাখুন।</translation>
         </message>
         <message>
@@ -2626,7 +2610,7 @@
             <translation>Sailfish ডিভাইস প্রমাণীকরণ দিয়ে সঞ্চিত কভোডটি আনলক করুন।</translation>
         </message>
         <message>
-            <source>Unlock interrupted. Keep DriveFish M open and the display unlocked.</source>
+            <source>Unlock interrupted. Keep Newuser Storage M open and the display unlocked.</source>
             <translation>মেগাফিশ খোলা রাখুন এবং ডিসপ্লে আনলক করুন।</translation>
         </message>
         <message>
@@ -2934,7 +2918,7 @@
             <translation>সিঙ্ক বন্ধ হয়ে গেছে, আগের অনলাইনে থাকা কপি রাখা হয়েছে।</translation>
         </message>
         <message>
-            <source>Sync paused. Reopen DriveFish M to retry.</source>
+            <source>Sync paused. Reopen Newuser Storage M to retry.</source>
             <translation>সিঙ্ক বন্ধ, মেগাফিশ আবার চেষ্টা করুন।</translation>
         </message>
         <message>
@@ -3034,7 +3018,7 @@
             <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
         </message>
         <message>
-            <source>Sailfish Share opened DriveFish M without delivering a file. Try sharing from Documents or Downloads.</source>
+            <source>Sailfish Share opened Newuser Storage M without delivering a file. Try sharing from Documents or Downloads.</source>
             <translation>Sailfish শেয়ার মেগাফিশ খুলল ফাইল প্রদান না করে। ডকুমেন্টস বা ডাউনলোড থেকে শেয়ার করার চেষ্টা করুন।</translation>
         </message>
         <message>
@@ -3046,7 +3030,7 @@
             <translation>আরো ফাইল যোগ করার আগে, অপেনড শেয়ার করা আপলোডটি শেষ করুন বা ফেলে দিন।</translation>
         </message>
         <message>
-            <source>DriveFish M could not read the shared items. Share a file from Documents or Downloads, or send plain text.</source>
+            <source>Newuser Storage M could not read the shared items. Share a file from Documents or Downloads, or send plain text.</source>
             <translation>মেগাফিশ শেয়ার করা আইটেমগুলি পড়তে পারেনি। ডকুমেন্টস বা ডাউনলোড থেকে একটি ফাইল ভাগ করুন, অথবা সাধারণ পাঠ্য প্রেরণ করুন।</translation>
         </message>
         <message>
@@ -3274,7 +3258,7 @@
             <translation>স্থানীয় এবং মেঘ ফোল্ডার তুলনা করা...</translation>
         </message>
         <message>
-            <source>Sync paused. Reopen DriveFish M to try again.</source>
+            <source>Sync paused. Reopen Newuser Storage M to try again.</source>
             <translation>সিঙ্ক বন্ধ, মেগাফিশ আবার চেষ্টা করতে খুলুন।</translation>
         </message>
         <message>
@@ -3970,7 +3954,7 @@
             <translation>অ্যাপ্লিকেশন পাসকোড সেটিং সংরক্ষণ করতে পারিনি.</translation>
         </message>
         <message>
-            <source>DriveFish M is locked.</source>
+            <source>Newuser Storage M is locked.</source>
             <translation>মেগাফিশ লকড।</translation>
         </message>
     </context>
@@ -4001,7 +3985,7 @@
             <translation>মেগাতে সাইন ইন করুন</translation>
         </message>
         <message>
-            <source>DriveFish M</source>
+            <source>Newuser Storage M</source>
             <translation>মেগাফিশ</translation>
         </message>
         <message>
@@ -4135,7 +4119,7 @@
             <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
         <message>
-            <source>This file could not be opened in DriveFish M.</source>
+            <source>This file could not be opened in Newuser Storage M.</source>
             <translation>এই ফাইলটি মেগাফিশে খোলা যায়নি।</translation>
         </message>
         <message>
@@ -4196,7 +4180,7 @@
             <translation>কর্মকাণ্ড</translation>
         </message>
         <message>
-            <source>Preview in DriveFish M</source>
+            <source>Preview in Newuser Storage M</source>
             <translation>মেগাফিশের প্রিভিউ</translation>
         </message>
         <message>
@@ -4773,7 +4757,7 @@
             <translation>সেশন সঞ্চয় নিরাপদ নেই।</translation>
         </message>
         <message>
-            <source>Another DriveFish M window is using the saved accounts.</source>
+            <source>Another Newuser Storage M window is using the saved accounts.</source>
             <translation>আরেকটি মেগাফিশ উইন্ডো সঞ্চিত অ্যাকাউন্ট ব্যবহার করছে।</translation>
         </message>
         <message>
@@ -4889,7 +4873,7 @@
             <translation>সংরক্ষিত মেগা সেশনটি অবৈধ। পাসওয়ার্ড দিয়ে লগইন করুন নির্বাচন করুন।</translation>
         </message>
         <message>
-            <source>Return to DriveFish M to finish unlocking.</source>
+            <source>Return to Newuser Storage M to finish unlocking.</source>
             <translation>মেগাফিশে ফিরে আসুন, লকিং শেষ করতে।</translation>
         </message>
         <message>
@@ -4901,11 +4885,11 @@
             <translation>এই ডিভাইস থেকে সঞ্চিত লগইন সরানো হয়েছে।</translation>
         </message>
         <message>
-            <source>Secure storage continuation expired. Reopen DriveFish M to retry or recover.</source>
+            <source>Secure storage continuation expired. Reopen Newuser Storage M to retry or recover.</source>
             <translation>নিরাপদ স্টোরেজ মেয়াদ শেষ হয়েছে, আবার চেষ্টা করুন অথবা পুনরুদ্ধার করতে মেগাফিশকে পুনরায় খুলুন।</translation>
         </message>
         <message>
-            <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
+            <source>Unlock interrupted. Try again with Newuser Storage M open and the screen unlocked.</source>
             <translation>মেগাফিশ খোলা এবং স্ক্রিন আনলক করে আবার চেষ্টা করুন।</translation>
         </message>
     </context>
@@ -5316,8 +5300,8 @@
             <translation>সম্পর্কে</translation>
         </message>
         <message>
-            <source>DriveFish M %1</source>
-            <translation>DriveFish M %1</translation>
+            <source>Newuser Storage M %1</source>
+            <translation>Newuser Storage M %1</translation>
         </message>
         <message>
             <source>Copy diagnostic report</source>
@@ -5442,7 +5426,7 @@
     <context>
         <name>SharedUploadPage</name>
         <message>
-            <source>Upload to DriveFish M</source>
+            <source>Upload to Newuser Storage M</source>
             <translation>মেগাফিশে আপলোড</translation>
         </message>
         <message>
@@ -5477,10 +5461,10 @@
     <context>
         <name>StartupError</name>
         <message>
-            <source>DriveFish M could not start.
+            <source>Newuser Storage M could not start.
 
 Close and reopen the app.</source>
-            <translation>DriveFish M চালু করা যায়নি।
+            <translation>Newuser Storage M চালু করা যায়নি।
 
 অ্যাপটি বন্ধ করে আবার খুলুন।</translation>
         </message>
@@ -5504,8 +5488,8 @@ Close and reopen the app.</source>
             <translation>Default sync folder</translation>
         </message>
         <message>
-            <source>Documents/DriveFish M</source>
-            <translation>Documents/DriveFish M</translation>
+            <source>Documents/Newuser Storage M</source>
+            <translation>Documents/Newuser Storage M</translation>
         </message>
         <message>
             <source>Reset default folders</source>
@@ -5578,7 +5562,7 @@ Close and reopen the app.</source>
             <translation>ক্যামেরা রোল</translation>
         </message>
         <message>
-            <source>New folder in Documents/DriveFish M</source>
+            <source>New folder in Documents/Newuser Storage M</source>
             <translation>ডকুমেন্টস/মেগাফিশের নতুন ফোল্ডার</translation>
         </message>
         <message>
@@ -6009,7 +5993,7 @@ Close and reopen the app.</source>
             <translation>ডাউনলোড</translation>
         </message>
         <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep DriveFish M open during transfers.</source>
+            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.</source>
             <translation>ব্যক্তিগত আপলোড এবং সংরক্ষিত ডাউনলোডগুলি 8 গিগাবাইট পর্যন্ত ফাইল সমর্থন করে। স্থানান্তরের সময় মেগাফিশ খোলা রাখুন।</translation>
         </message>
         <message>

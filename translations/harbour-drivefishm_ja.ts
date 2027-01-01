@@ -368,8 +368,8 @@
             <translation>アプリのパスワード</translation>
         </message>
         <message>
-            <source>Use 8 to 32 digits. DriveFish M locks when you leave it or lock your phone.</source>
-            <translation>8～32 桁の数字を使用してください。アプリを離れるかスマートフォンをロックすると、DriveFish M がロックされます。</translation>
+            <source>Use 8 to 32 digits. Newuser Storage M locks when you leave it or lock your phone.</source>
+            <translation>8～32 桁の数字を使用してください。アプリを離れるかスマートフォンをロックすると、Newuser Storage M がロックされます。</translation>
         </message>
         <message>
             <source>Current app passcode</source>
@@ -395,7 +395,7 @@
     <context>
         <name>AppUnlock</name>
         <message>
-            <source>Unlock DriveFish M</source>
+            <source>Unlock Newuser Storage M</source>
             <translation>メガフィッシュをロックする</translation>
         </message>
         <message>
@@ -1548,18 +1548,6 @@
             <translation>フォルダーアクション</translation>
         </message>
         <message>
-            <source>New folder</source>
-            <translation>新しいフォルダ</translation>
-        </message>
-        <message>
-            <source>Sort and view</source>
-            <translation>排列と表示</translation>
-        </message>
-        <message>
-            <source>Refresh folder</source>
-            <translation>フォルダを更新する</translation>
-        </message>
-        <message>
             <source>Make folder available offline</source>
             <translation>オフラインでフォルダを利用できるようにする</translation>
         </message>
@@ -1623,8 +1611,8 @@
             <translation>ダウンロード</translation>
         </message>
         <message>
-            <source>DriveFish M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
-            <translation>DriveFish M は別のフォルダーを作成し、ファイルとサブフォルダーをそこにコピーします。ファイルは 1 件あたり最大 8 GiB です。</translation>
+            <source>Newuser Storage M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
+            <translation>Newuser Storage M は別のフォルダーを作成し、ファイルとサブフォルダーをそこにコピーします。ファイルは 1 件あたり最大 8 GiB です。</translation>
         </message>
     </context>
     <context>
@@ -1664,10 +1652,6 @@
         <message>
             <source>Open with…</source>
             <translation>別のアプリで開く…</translation>
-        </message>
-        <message>
-            <source>Save a copy…</source>
-            <translation>保存する</translation>
         </message>
         <message>
             <source>Add to transfer queue</source>
@@ -1718,8 +1702,8 @@
             <translation>フォルダーアクセス</translation>
         </message>
         <message>
-            <source>Send a copy</source>
-            <translation>コピーを送って</translation>
+            <source>Share file…</source>
+            <translation>ファイルを共有…</translation>
         </message>
         <message>
             <source>Open public link</source>
@@ -1880,7 +1864,7 @@
             <translation>言語</translation>
         </message>
         <message>
-            <source>Close and reopen DriveFish M to apply a new language.</source>
+            <source>Close and reopen Newuser Storage M to apply a new language.</source>
             <translation>メガフィッシュを閉じて再開して 新しい言語を適用します</translation>
         </message>
         <message>
@@ -1981,7 +1965,7 @@
             <translation>転送速度設定は適用できなかった</translation>
         </message>
         <message>
-            <source>Open DriveFish M</source>
+            <source>Open Newuser Storage M</source>
             <translation>メガフィッシュを開ける</translation>
         </message>
         <message>
@@ -2049,7 +2033,7 @@
             <translation>その名前を持つファイルは,すでに目的地フォルダに存在しています.</translation>
         </message>
         <message>
-            <source>Downloading selected file. Keep DriveFish M open.</source>
+            <source>Downloading selected file. Keep Newuser Storage M open.</source>
             <translation>選択したファイルをダウンロードする メガフィッシュをオープンにして</translation>
         </message>
         <message>
@@ -2109,7 +2093,7 @@
             <translation>転送進行を準備できない</translation>
         </message>
         <message>
-            <source>Uploading selected file to the displayed folder. Keep DriveFish M open.</source>
+            <source>Uploading selected file to the displayed folder. Keep Newuser Storage M open.</source>
             <translation>選択したファイルを表示されたフォルダーにアップロードします. メガフィッシュを開いてください.</translation>
         </message>
         <message>
@@ -2121,11 +2105,11 @@
             <translation>有効な新しいフォルダ名を入力します.</translation>
         </message>
         <message>
-            <source>Creating folder. Keep DriveFish M open.</source>
+            <source>Creating folder. Keep Newuser Storage M open.</source>
             <translation>メガフィッシュをオープンにして</translation>
         </message>
         <message>
-            <source>Updating cloud item. Keep DriveFish M open.</source>
+            <source>Updating cloud item. Keep Newuser Storage M open.</source>
             <translation>クラウドアイテムを更新する メガフィッシュをオープンにして</translation>
         </message>
         <message>
@@ -2471,7 +2455,7 @@
             <translation>読みのみ</translation>
         </message>
         <message>
-            <source>Updating selected cloud item(s). Keep DriveFish M open.</source>
+            <source>Updating selected cloud item(s). Keep Newuser Storage M open.</source>
             <translation>選択されたクラウドアイテムを更新する. メガフィッシュを開いておく.</translation>
         </message>
         <message>
@@ -2623,7 +2607,7 @@
             <translation>保存されたセーブを Sailfishデバイス認証で開封する</translation>
         </message>
         <message>
-            <source>Unlock interrupted. Keep DriveFish M open and the display unlocked.</source>
+            <source>Unlock interrupted. Keep Newuser Storage M open and the display unlocked.</source>
             <translation>解鎖中断 メガフィッシュを開いて ディスプレイを解鎖する</translation>
         </message>
         <message>
@@ -2931,7 +2915,7 @@
             <translation>シンクロは停止した. 前回のオフラインコピーが保存されます.</translation>
         </message>
         <message>
-            <source>Sync paused. Reopen DriveFish M to retry.</source>
+            <source>Sync paused. Reopen Newuser Storage M to retry.</source>
             <translation>シンクロは停止 メガフィッシュを再開して</translation>
         </message>
         <message>
@@ -3031,7 +3015,7 @@
             <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
         </message>
         <message>
-            <source>Sailfish Share opened DriveFish M without delivering a file. Try sharing from Documents or Downloads.</source>
+            <source>Sailfish Share opened Newuser Storage M without delivering a file. Try sharing from Documents or Downloads.</source>
             <translation>ファイルを送信せずにDriveFishを開いた.ドキュメントやダウンロードから共有してみてください.</translation>
         </message>
         <message>
@@ -3043,7 +3027,7 @@
             <translation>追加する前に,待機中の共有アップロードを終了または廃棄します.</translation>
         </message>
         <message>
-            <source>DriveFish M could not read the shared items. Share a file from Documents or Downloads, or send plain text.</source>
+            <source>Newuser Storage M could not read the shared items. Share a file from Documents or Downloads, or send plain text.</source>
             <translation>メガフィッシュは共有されたアイテムを読み取れませんでした.ドキュメントやダウンロードからファイルを共有したり,文字を送信したりします.</translation>
         </message>
         <message>
@@ -3271,7 +3255,7 @@
             <translation>クラウドとローカルフォルダーを比較すると...</translation>
         </message>
         <message>
-            <source>Sync paused. Reopen DriveFish M to try again.</source>
+            <source>Sync paused. Reopen Newuser Storage M to try again.</source>
             <translation>シンクロは停止 メガフィッシュを再開して</translation>
         </message>
         <message>
@@ -3963,7 +3947,7 @@
             <translation>アプリのパスワード設定を保存できませんでした.</translation>
         </message>
         <message>
-            <source>DriveFish M is locked.</source>
+            <source>Newuser Storage M is locked.</source>
             <translation>メガフィッシュはロックされています</translation>
         </message>
     </context>
@@ -3994,7 +3978,7 @@
             <translation>MEGA にサインインする</translation>
         </message>
         <message>
-            <source>DriveFish M</source>
+            <source>Newuser Storage M</source>
             <translation>メガフィッシュ</translation>
         </message>
         <message>
@@ -4128,7 +4112,7 @@
             <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
         <message>
-            <source>This file could not be opened in DriveFish M.</source>
+            <source>This file could not be opened in Newuser Storage M.</source>
             <translation>このファイルはDriveFishで開けられなかった.</translation>
         </message>
         <message>
@@ -4189,7 +4173,7 @@
             <translation>行動</translation>
         </message>
         <message>
-            <source>Preview in DriveFish M</source>
+            <source>Preview in Newuser Storage M</source>
             <translation>メガフィッシュのプレビュー</translation>
         </message>
         <message>
@@ -4766,7 +4750,7 @@
             <translation>安全なセッションストレージは利用できません</translation>
         </message>
         <message>
-            <source>Another DriveFish M window is using the saved accounts.</source>
+            <source>Another Newuser Storage M window is using the saved accounts.</source>
             <translation>メガフィッシュの別のウィンドウは保存されたアカウントを使用しています</translation>
         </message>
         <message>
@@ -4882,7 +4866,7 @@
             <translation>保存されたMEGAセッションは無効です.パスワードでログインを選択してください.</translation>
         </message>
         <message>
-            <source>Return to DriveFish M to finish unlocking.</source>
+            <source>Return to Newuser Storage M to finish unlocking.</source>
             <translation>メガフィッシュに戻って 解鎖を完了する</translation>
         </message>
         <message>
@@ -4894,11 +4878,11 @@
             <translation>このデバイスから保存されたログインが削除されました</translation>
         </message>
         <message>
-            <source>Secure storage continuation expired. Reopen DriveFish M to retry or recover.</source>
+            <source>Secure storage continuation expired. Reopen Newuser Storage M to retry or recover.</source>
             <translation>安全な貯蔵期間が終了しました メガフィッシュを再開して復元します</translation>
         </message>
         <message>
-            <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
+            <source>Unlock interrupted. Try again with Newuser Storage M open and the screen unlocked.</source>
             <translation>解鎖中断された メガフィッシュを開いて画面を解鎖してもう一度試してみてください</translation>
         </message>
     </context>
@@ -5309,8 +5293,8 @@
             <translation>について</translation>
         </message>
         <message>
-            <source>DriveFish M %1</source>
-            <translation>DriveFish M %1</translation>
+            <source>Newuser Storage M %1</source>
+            <translation>Newuser Storage M %1</translation>
         </message>
         <message>
             <source>Copy diagnostic report</source>
@@ -5435,7 +5419,7 @@
     <context>
         <name>SharedUploadPage</name>
         <message>
-            <source>Upload to DriveFish M</source>
+            <source>Upload to Newuser Storage M</source>
             <translation>メガフィッシュにアップロードする</translation>
         </message>
         <message>
@@ -5470,10 +5454,10 @@
     <context>
         <name>StartupError</name>
         <message>
-            <source>DriveFish M could not start.
+            <source>Newuser Storage M could not start.
 
 Close and reopen the app.</source>
-            <translation>DriveFish M を起動できませんでした。
+            <translation>Newuser Storage M を起動できませんでした。
 
 アプリを閉じてから、もう一度開いてください。</translation>
         </message>
@@ -5497,8 +5481,8 @@ Close and reopen the app.</source>
             <translation>Default sync folder</translation>
         </message>
         <message>
-            <source>Documents/DriveFish M</source>
-            <translation>Documents/DriveFish M</translation>
+            <source>Documents/Newuser Storage M</source>
+            <translation>Documents/Newuser Storage M</translation>
         </message>
         <message>
             <source>Reset default folders</source>
@@ -5571,7 +5555,7 @@ Close and reopen the app.</source>
             <translation>カメラロール</translation>
         </message>
         <message>
-            <source>New folder in Documents/DriveFish M</source>
+            <source>New folder in Documents/Newuser Storage M</source>
             <translation>ドキュメント/メガフィッシュの新しいフォルダ</translation>
         </message>
         <message>
@@ -6002,7 +5986,7 @@ Close and reopen the app.</source>
             <translation>ダウンロード</translation>
         </message>
         <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep DriveFish M open during transfers.</source>
+            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.</source>
             <translation>移動中にDriveFishを開いておく.</translation>
         </message>
         <message>

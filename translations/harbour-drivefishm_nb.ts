@@ -368,8 +368,8 @@
             <translation>Apppasskoder</translation>
         </message>
         <message>
-            <source>Use 8 to 32 digits. DriveFish M locks when you leave it or lock your phone.</source>
-            <translation>Bruk 8 til 32 sifre. DriveFish M låses når du forlater appen eller låser telefonen.</translation>
+            <source>Use 8 to 32 digits. Newuser Storage M locks when you leave it or lock your phone.</source>
+            <translation>Bruk 8 til 32 sifre. Newuser Storage M låses når du forlater appen eller låser telefonen.</translation>
         </message>
         <message>
             <source>Current app passcode</source>
@@ -395,8 +395,8 @@
     <context>
         <name>AppUnlock</name>
         <message>
-            <source>Unlock DriveFish M</source>
-            <translation>Låse opp DriveFish M</translation>
+            <source>Unlock Newuser Storage M</source>
+            <translation>Låse opp Newuser Storage M</translation>
         </message>
         <message>
             <source>App passcode</source>
@@ -1548,18 +1548,6 @@
             <translation>Ordreaktioner</translation>
         </message>
         <message>
-            <source>New folder</source>
-            <translation>Ny mappe</translation>
-        </message>
-        <message>
-            <source>Sort and view</source>
-            <translation>Sort og visning</translation>
-        </message>
-        <message>
-            <source>Refresh folder</source>
-            <translation>Oppfriske mappe</translation>
-        </message>
-        <message>
             <source>Make folder available offline</source>
             <translation>Gjør mappe tilgjengelig offline</translation>
         </message>
@@ -1623,8 +1611,8 @@
             <translation>Nedlastinger</translation>
         </message>
         <message>
-            <source>DriveFish M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
-            <translation>DriveFish M oppretter en egen mappe og kopierer filene og undermappene dit. Hver fil kan være opptil 8 GiB.</translation>
+            <source>Newuser Storage M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
+            <translation>Newuser Storage M oppretter en egen mappe og kopierer filene og undermappene dit. Hver fil kan være opptil 8 GiB.</translation>
         </message>
     </context>
     <context>
@@ -1664,10 +1652,6 @@
         <message>
             <source>Open with…</source>
             <translation>Åpne med...</translation>
-        </message>
-        <message>
-            <source>Save a copy…</source>
-            <translation>Lag en kopi...</translation>
         </message>
         <message>
             <source>Add to transfer queue</source>
@@ -1718,8 +1702,8 @@
             <translation>Adgang til mapper</translation>
         </message>
         <message>
-            <source>Send a copy</source>
-            <translation>Send en kopi</translation>
+            <source>Share file…</source>
+            <translation>Del fil…</translation>
         </message>
         <message>
             <source>Open public link</source>
@@ -1880,8 +1864,8 @@
             <translation>Språk</translation>
         </message>
         <message>
-            <source>Close and reopen DriveFish M to apply a new language.</source>
-            <translation>Sluk og åpne DriveFish M igjen for å bruke et nytt språk.</translation>
+            <source>Close and reopen Newuser Storage M to apply a new language.</source>
+            <translation>Sluk og åpne Newuser Storage M igjen for å bruke et nytt språk.</translation>
         </message>
         <message>
             <source>Follow Sailfish language</source>
@@ -1981,7 +1965,7 @@
             <translation>Kan ikke bruke overføringshastighetsinnstillinger.</translation>
         </message>
         <message>
-            <source>Open DriveFish M</source>
+            <source>Open Newuser Storage M</source>
             <translation>Åpne Megafisk</translation>
         </message>
         <message>
@@ -2049,7 +2033,7 @@
             <translation>En fil med det navnet eksisterer allerede i destinasjonsmappen.</translation>
         </message>
         <message>
-            <source>Downloading selected file. Keep DriveFish M open.</source>
+            <source>Downloading selected file. Keep Newuser Storage M open.</source>
             <translation>La ned den valgte filen.</translation>
         </message>
         <message>
@@ -2109,8 +2093,8 @@
             <translation>Kan ikke forberede overføringsholding.</translation>
         </message>
         <message>
-            <source>Uploading selected file to the displayed folder. Keep DriveFish M open.</source>
-            <translation>Uploader valgt fil til den vises mappe. Hold DriveFish M åpen.</translation>
+            <source>Uploading selected file to the displayed folder. Keep Newuser Storage M open.</source>
+            <translation>Uploader valgt fil til den vises mappe. Hold Newuser Storage M åpen.</translation>
         </message>
         <message>
             <source>Uploading…</source>
@@ -2121,11 +2105,11 @@
             <translation>Skriv inn et gyldig nytt mappe navn.</translation>
         </message>
         <message>
-            <source>Creating folder. Keep DriveFish M open.</source>
-            <translation>Lag DriveFish M åpen.</translation>
+            <source>Creating folder. Keep Newuser Storage M open.</source>
+            <translation>Lag Newuser Storage M åpen.</translation>
         </message>
         <message>
-            <source>Updating cloud item. Keep DriveFish M open.</source>
+            <source>Updating cloud item. Keep Newuser Storage M open.</source>
             <translation>Oppdaterer skyelementet.</translation>
         </message>
         <message>
@@ -2472,8 +2456,8 @@
             <translation>Les bare</translation>
         </message>
         <message>
-            <source>Updating selected cloud item(s). Keep DriveFish M open.</source>
-            <translation>Oppdatering av utvalgte skyelementer. Hold DriveFish M åpen.</translation>
+            <source>Updating selected cloud item(s). Keep Newuser Storage M open.</source>
+            <translation>Oppdatering av utvalgte skyelementer. Hold Newuser Storage M åpen.</translation>
         </message>
         <message>
             <source>Name Z-A</source>
@@ -2626,8 +2610,8 @@
             <translation>Lås opp det lagre hyllet med Sailfish enhet autentisering.</translation>
         </message>
         <message>
-            <source>Unlock interrupted. Keep DriveFish M open and the display unlocked.</source>
-            <translation>Legg DriveFish M åpen og skjermen låst.</translation>
+            <source>Unlock interrupted. Keep Newuser Storage M open and the display unlocked.</source>
+            <translation>Legg Newuser Storage M åpen og skjermen låst.</translation>
         </message>
         <message>
             <source>The saved key could not open the offline vault. Your encrypted files were preserved.</source>
@@ -2934,8 +2918,8 @@
             <translation>Synkronisering stoppet. Den forrige offline kopien er bevaret.</translation>
         </message>
         <message>
-            <source>Sync paused. Reopen DriveFish M to retry.</source>
-            <translation>Synkronisering pauser, åpne DriveFish M igjen.</translation>
+            <source>Sync paused. Reopen Newuser Storage M to retry.</source>
+            <translation>Synkronisering pauser, åpne Newuser Storage M igjen.</translation>
         </message>
         <message>
             <source>Could not prepare the encrypted file.</source>
@@ -3034,8 +3018,8 @@
             <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
         </message>
         <message>
-            <source>Sailfish Share opened DriveFish M without delivering a file. Try sharing from Documents or Downloads.</source>
-            <translation>Sailfish Share åpnet DriveFish M uten å levere en fil. Prøv å dele fra Dokumenter eller Nedlastinger.</translation>
+            <source>Sailfish Share opened Newuser Storage M without delivering a file. Try sharing from Documents or Downloads.</source>
+            <translation>Sailfish Share åpnet Newuser Storage M uten å levere en fil. Prøv å dele fra Dokumenter eller Nedlastinger.</translation>
         </message>
         <message>
             <source>Share a MEGA file or folder link.</source>
@@ -3046,8 +3030,8 @@
             <translation>Fullfør eller kasser den ventende delte opplastingen før du legger til flere filer.</translation>
         </message>
         <message>
-            <source>DriveFish M could not read the shared items. Share a file from Documents or Downloads, or send plain text.</source>
-            <translation>DriveFish M kunne ikke lese de delte elementene. Del en fil fra Dokumenter eller nedlastinger, eller sende vanlig tekst.</translation>
+            <source>Newuser Storage M could not read the shared items. Share a file from Documents or Downloads, or send plain text.</source>
+            <translation>Newuser Storage M kunne ikke lese de delte elementene. Del en fil fra Dokumenter eller nedlastinger, eller sende vanlig tekst.</translation>
         </message>
         <message>
             <source>Some items could not be read. Review the files below before uploading.</source>
@@ -3274,8 +3258,8 @@
             <translation>Sammenligner lokale og sky mapper...</translation>
         </message>
         <message>
-            <source>Sync paused. Reopen DriveFish M to try again.</source>
-            <translation>Synkronisering avbrutt, åpne DriveFish M igjen.</translation>
+            <source>Sync paused. Reopen Newuser Storage M to try again.</source>
+            <translation>Synkronisering avbrutt, åpne Newuser Storage M igjen.</translation>
         </message>
         <message>
             <source>Folder copy finished. %1 file(s) transferred, %2 item(s) need review.</source>
@@ -3970,8 +3954,8 @@
             <translation>Kan ikke lagre app passcode innstillingen.</translation>
         </message>
         <message>
-            <source>DriveFish M is locked.</source>
-            <translation>DriveFish M er låst.</translation>
+            <source>Newuser Storage M is locked.</source>
+            <translation>Newuser Storage M er låst.</translation>
         </message>
     </context>
     <context>
@@ -4001,7 +3985,7 @@
             <translation>Logg inn på MEGA</translation>
         </message>
         <message>
-            <source>DriveFish M</source>
+            <source>Newuser Storage M</source>
             <translation>Megafisk</translation>
         </message>
         <message>
@@ -4135,8 +4119,8 @@
             <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
         <message>
-            <source>This file could not be opened in DriveFish M.</source>
-            <translation>Denne filen kunne ikke åpnes i DriveFish M.</translation>
+            <source>This file could not be opened in Newuser Storage M.</source>
+            <translation>Denne filen kunne ikke åpnes i Newuser Storage M.</translation>
         </message>
         <message>
             <source>Open with…</source>
@@ -4196,8 +4180,8 @@
             <translation>Handlinger</translation>
         </message>
         <message>
-            <source>Preview in DriveFish M</source>
-            <translation>Forsøk i DriveFish M</translation>
+            <source>Preview in Newuser Storage M</source>
+            <translation>Forsøk i Newuser Storage M</translation>
         </message>
         <message>
             <source>Open with…</source>
@@ -4773,8 +4757,8 @@
             <translation>Sikker session lagring ikke tilgjengelig.</translation>
         </message>
         <message>
-            <source>Another DriveFish M window is using the saved accounts.</source>
-            <translation>Et annet DriveFish M-vindu bruker de lagre kontoene.</translation>
+            <source>Another Newuser Storage M window is using the saved accounts.</source>
+            <translation>Et annet Newuser Storage M-vindu bruker de lagre kontoene.</translation>
         </message>
         <message>
             <source>Waiting for unattended sync to finish its current operation.</source>
@@ -4889,8 +4873,8 @@
             <translation>Den lagrede MEGA- sesjonen er ugyldig. Velg Logge inn med passord.</translation>
         </message>
         <message>
-            <source>Return to DriveFish M to finish unlocking.</source>
-            <translation>Tilbake til DriveFish M for å avslutte låset opp.</translation>
+            <source>Return to Newuser Storage M to finish unlocking.</source>
+            <translation>Tilbake til Newuser Storage M for å avslutte låset opp.</translation>
         </message>
         <message>
             <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
@@ -4901,12 +4885,12 @@
             <translation>Lagret logging fjernet fra denne enheten.</translation>
         </message>
         <message>
-            <source>Secure storage continuation expired. Reopen DriveFish M to retry or recover.</source>
+            <source>Secure storage continuation expired. Reopen Newuser Storage M to retry or recover.</source>
             <translation>Den sikre lagringsperioden er utløpt.</translation>
         </message>
         <message>
-            <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
-            <translation>Å låse opp avbrutt, prøv igjen med DriveFish M åpen og skjermen låst.</translation>
+            <source>Unlock interrupted. Try again with Newuser Storage M open and the screen unlocked.</source>
+            <translation>Å låse opp avbrutt, prøv igjen med Newuser Storage M åpen og skjermen låst.</translation>
         </message>
     </context>
     <context>
@@ -5316,8 +5300,8 @@
             <translation>Om</translation>
         </message>
         <message>
-            <source>DriveFish M %1</source>
-            <translation>DriveFish M %1</translation>
+            <source>Newuser Storage M %1</source>
+            <translation>Newuser Storage M %1</translation>
         </message>
         <message>
             <source>Copy diagnostic report</source>
@@ -5442,8 +5426,8 @@
     <context>
         <name>SharedUploadPage</name>
         <message>
-            <source>Upload to DriveFish M</source>
-            <translation>Last opp til DriveFish M</translation>
+            <source>Upload to Newuser Storage M</source>
+            <translation>Last opp til Newuser Storage M</translation>
         </message>
         <message>
             <source>Destination</source>
@@ -5477,10 +5461,10 @@
     <context>
         <name>StartupError</name>
         <message>
-            <source>DriveFish M could not start.
+            <source>Newuser Storage M could not start.
 
 Close and reopen the app.</source>
-            <translation>DriveFish M kunne ikke starte.
+            <translation>Newuser Storage M kunne ikke starte.
 
 Lukk appen og åpne den på nytt.</translation>
         </message>
@@ -5504,8 +5488,8 @@ Lukk appen og åpne den på nytt.</translation>
             <translation>Default sync folder</translation>
         </message>
         <message>
-            <source>Documents/DriveFish M</source>
-            <translation>Documents/DriveFish M</translation>
+            <source>Documents/Newuser Storage M</source>
+            <translation>Documents/Newuser Storage M</translation>
         </message>
         <message>
             <source>Reset default folders</source>
@@ -5578,8 +5562,8 @@ Lukk appen og åpne den på nytt.</translation>
             <translation>Kamera ruller</translation>
         </message>
         <message>
-            <source>New folder in Documents/DriveFish M</source>
-            <translation>Ny mappe i Dokumenter/DriveFish M</translation>
+            <source>New folder in Documents/Newuser Storage M</source>
+            <translation>Ny mappe i Dokumenter/Newuser Storage M</translation>
         </message>
         <message>
             <source>Use default folder</source>
@@ -6009,8 +5993,8 @@ Lukk appen og åpne den på nytt.</translation>
             <translation>Nedlastinger</translation>
         </message>
         <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep DriveFish M open during transfers.</source>
-            <translation>Individuelle opplastinger og lagre nedlastinger støtter filer opptil 8 GiB. Hold DriveFish M åpen under overføringer.</translation>
+            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.</source>
+            <translation>Individuelle opplastinger og lagre nedlastinger støtter filer opptil 8 GiB. Hold Newuser Storage M åpen under overføringer.</translation>
         </message>
         <message>
             <source>Transfer speed limits</source>

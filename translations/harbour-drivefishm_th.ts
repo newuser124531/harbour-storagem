@@ -368,8 +368,8 @@
             <translation>รหัสผ่านแอพ</translation>
         </message>
         <message>
-            <source>Use 8 to 32 digits. DriveFish M locks when you leave it or lock your phone.</source>
-            <translation>ใช้ตัวเลข 8 ถึง 32 หลัก DriveFish M จะล็อกเมื่อคุณออกจากแอปหรือล็อกโทรศัพท์</translation>
+            <source>Use 8 to 32 digits. Newuser Storage M locks when you leave it or lock your phone.</source>
+            <translation>ใช้ตัวเลข 8 ถึง 32 หลัก Newuser Storage M จะล็อกเมื่อคุณออกจากแอปหรือล็อกโทรศัพท์</translation>
         </message>
         <message>
             <source>Current app passcode</source>
@@ -395,7 +395,7 @@
     <context>
         <name>AppUnlock</name>
         <message>
-            <source>Unlock DriveFish M</source>
+            <source>Unlock Newuser Storage M</source>
             <translation>เปิดล็อคเมกาฟิช</translation>
         </message>
         <message>
@@ -1548,18 +1548,6 @@
             <translation>การกระทําของโฟลเดอร์</translation>
         </message>
         <message>
-            <source>New folder</source>
-            <translation>แผ่นใหม่</translation>
-        </message>
-        <message>
-            <source>Sort and view</source>
-            <translation>การจัดเรียงและดู</translation>
-        </message>
-        <message>
-            <source>Refresh folder</source>
-            <translation>แผ่นอัพเดท</translation>
-        </message>
-        <message>
             <source>Make folder available offline</source>
             <translation>ทําให้โฟลเดอร์มีอยู่ภายนอกระบบ</translation>
         </message>
@@ -1623,8 +1611,8 @@
             <translation>การดาวน์โหลด</translation>
         </message>
         <message>
-            <source>DriveFish M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
-            <translation>DriveFish M จะสร้างโฟลเดอร์แยกและคัดลอกไฟล์กับโฟลเดอร์ย่อยไปไว้ในนั้น แต่ละไฟล์มีขนาดได้สูงสุด 8 GiB</translation>
+            <source>Newuser Storage M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
+            <translation>Newuser Storage M จะสร้างโฟลเดอร์แยกและคัดลอกไฟล์กับโฟลเดอร์ย่อยไปไว้ในนั้น แต่ละไฟล์มีขนาดได้สูงสุด 8 GiB</translation>
         </message>
     </context>
     <context>
@@ -1664,10 +1652,6 @@
         <message>
             <source>Open with…</source>
             <translation>เปิดด้วย…</translation>
-        </message>
-        <message>
-            <source>Save a copy…</source>
-            <translation>เก็บสําเนาไว้</translation>
         </message>
         <message>
             <source>Add to transfer queue</source>
@@ -1718,8 +1702,8 @@
             <translation>การเข้าถึงโฟลเดอร์</translation>
         </message>
         <message>
-            <source>Send a copy</source>
-            <translation>ส่งคopi</translation>
+            <source>Share file…</source>
+            <translation>แชร์ไฟล์…</translation>
         </message>
         <message>
             <source>Open public link</source>
@@ -1880,8 +1864,8 @@
             <translation>ภาษา</translation>
         </message>
         <message>
-            <source>Close and reopen DriveFish M to apply a new language.</source>
-            <translation>ปิดและเปิด DriveFish M ให้ใช้ภาษาใหม่</translation>
+            <source>Close and reopen Newuser Storage M to apply a new language.</source>
+            <translation>ปิดและเปิด Newuser Storage M ให้ใช้ภาษาใหม่</translation>
         </message>
         <message>
             <source>Follow Sailfish language</source>
@@ -1981,7 +1965,7 @@
             <translation>ไม่สามารถนําค่าความเร็วในการโอนไปใช้ได้</translation>
         </message>
         <message>
-            <source>Open DriveFish M</source>
+            <source>Open Newuser Storage M</source>
             <translation>เปิดเมกากล่อง</translation>
         </message>
         <message>
@@ -2049,8 +2033,8 @@
             <translation>ไฟล์ที่มีชื่อนั้นมีอยู่ในโฟลเดอร์ที่หมายปลายแล้ว</translation>
         </message>
         <message>
-            <source>Downloading selected file. Keep DriveFish M open.</source>
-            <translation>ดาวน์โหลดไฟล์ที่เลือกไว้ให้ DriveFish M เปิด</translation>
+            <source>Downloading selected file. Keep Newuser Storage M open.</source>
+            <translation>ดาวน์โหลดไฟล์ที่เลือกไว้ให้ Newuser Storage M เปิด</translation>
         </message>
         <message>
             <source>Downloading…</source>
@@ -2109,7 +2093,7 @@
             <translation>ไม่สามารถเตรียมการเก็บของขั้นตอนการโอน</translation>
         </message>
         <message>
-            <source>Uploading selected file to the displayed folder. Keep DriveFish M open.</source>
+            <source>Uploading selected file to the displayed folder. Keep Newuser Storage M open.</source>
             <translation>การอัพหลอดไฟล์ที่เลือกไปในโฟลเดอร์ที่แสดง</translation>
         </message>
         <message>
@@ -2121,11 +2105,11 @@
             <translation>กรอกชื่อโฟลเดอร์ใหม่ที่มีสิทธิ</translation>
         </message>
         <message>
-            <source>Creating folder. Keep DriveFish M open.</source>
+            <source>Creating folder. Keep Newuser Storage M open.</source>
             <translation>สร้างโฟลเดอร์ ทําให้เมกะฟิชเปิด</translation>
         </message>
         <message>
-            <source>Updating cloud item. Keep DriveFish M open.</source>
+            <source>Updating cloud item. Keep Newuser Storage M open.</source>
             <translation>ปรับปรุงรายการเมฆ ทําให้เมกาฟิชเปิด</translation>
         </message>
         <message>
@@ -2471,7 +2455,7 @@
             <translation>อ่านเท่านั้น</translation>
         </message>
         <message>
-            <source>Updating selected cloud item(s). Keep DriveFish M open.</source>
+            <source>Updating selected cloud item(s). Keep Newuser Storage M open.</source>
             <translation>ปรับปรุงรายการเมฆที่เลือก (s) เก็บDriveFish เปิด</translation>
         </message>
         <message>
@@ -2623,7 +2607,7 @@
             <translation>เปิดล็อคตู้ที่บันทึกไว้ด้วยการรับรองหน่วยงาน Sailfish</translation>
         </message>
         <message>
-            <source>Unlock interrupted. Keep DriveFish M open and the display unlocked.</source>
+            <source>Unlock interrupted. Keep Newuser Storage M open and the display unlocked.</source>
             <translation>เปิดปิด ปิดเปิดDriveFish และจอ</translation>
         </message>
         <message>
@@ -2931,7 +2915,7 @@
             <translation>การสอดคล้องหยุดแล้ว สําเนาก่อนหน้านี้ยังอยู่</translation>
         </message>
         <message>
-            <source>Sync paused. Reopen DriveFish M to retry.</source>
+            <source>Sync paused. Reopen Newuser Storage M to retry.</source>
             <translation>การสอดสัญลักษณ์หยุด เปิดDriveFishอีกครั้งเพื่อลอง</translation>
         </message>
         <message>
@@ -3031,8 +3015,8 @@
             <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
         </message>
         <message>
-            <source>Sailfish Share opened DriveFish M without delivering a file. Try sharing from Documents or Downloads.</source>
-            <translation>Sailfish แบ่งเปิด DriveFish M โดยไม่ส่งไฟล์ ลองแบ่งจากเอกสารหรือการดาวน์โหลด</translation>
+            <source>Sailfish Share opened Newuser Storage M without delivering a file. Try sharing from Documents or Downloads.</source>
+            <translation>Sailfish แบ่งเปิด Newuser Storage M โดยไม่ส่งไฟล์ ลองแบ่งจากเอกสารหรือการดาวน์โหลด</translation>
         </message>
         <message>
             <source>Share a MEGA file or folder link.</source>
@@ -3043,7 +3027,7 @@
             <translation>จบหรือทิ้งการอัพโหลดที่คาดหวังร่วมกัน ก่อนที่จะเพิ่มไฟล์เพิ่มเติม</translation>
         </message>
         <message>
-            <source>DriveFish M could not read the shared items. Share a file from Documents or Downloads, or send plain text.</source>
+            <source>Newuser Storage M could not read the shared items. Share a file from Documents or Downloads, or send plain text.</source>
             <translation>เมกาฟิชไม่สามารถอ่านรายการที่แบ่งปันได้ แบ่งปันไฟล์จากเอกสารหรือดาวน์โหลด หรือส่งข้อความเรียบ</translation>
         </message>
         <message>
@@ -3271,7 +3255,7 @@
             <translation>การเปรียบเทียบตารางส่วนตัวและเมฆ</translation>
         </message>
         <message>
-            <source>Sync paused. Reopen DriveFish M to try again.</source>
+            <source>Sync paused. Reopen Newuser Storage M to try again.</source>
             <translation>ซินคอนิกซ์หยุด เปิดDriveFishอีกครั้ง</translation>
         </message>
         <message>
@@ -3963,7 +3947,7 @@
             <translation>ไม่สามารถบันทึกการตั้งค่ารหัสผ่านแอพได้</translation>
         </message>
         <message>
-            <source>DriveFish M is locked.</source>
+            <source>Newuser Storage M is locked.</source>
             <translation>เมกาฟิชถูกล็อค</translation>
         </message>
     </context>
@@ -3994,7 +3978,7 @@
             <translation>สมัครเข้ากับ MEGA</translation>
         </message>
         <message>
-            <source>DriveFish M</source>
+            <source>Newuser Storage M</source>
             <translation>ปลาเมกากลาง</translation>
         </message>
         <message>
@@ -4128,7 +4112,7 @@
             <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
         <message>
-            <source>This file could not be opened in DriveFish M.</source>
+            <source>This file could not be opened in Newuser Storage M.</source>
             <translation>ไฟล์นี้ไม่สามารถเปิดได้ในเมกะฟิช</translation>
         </message>
         <message>
@@ -4189,7 +4173,7 @@
             <translation>การดําเนินการ</translation>
         </message>
         <message>
-            <source>Preview in DriveFish M</source>
+            <source>Preview in Newuser Storage M</source>
             <translation>ดูหน้าในเมกาฟิช</translation>
         </message>
         <message>
@@ -4766,7 +4750,7 @@
             <translation>การเก็บรักษาที่ปลอดภัยไม่ว่าง</translation>
         </message>
         <message>
-            <source>Another DriveFish M window is using the saved accounts.</source>
+            <source>Another Newuser Storage M window is using the saved accounts.</source>
             <translation>อีกหน้าต่างของเมกะฟิช ใช้บัญชีที่บันทึกไว้</translation>
         </message>
         <message>
@@ -4882,7 +4866,7 @@
             <translation>การประชุม MEGA ที่ถูกบันทึกไม่ใช่อื่น เลือกเข้าใช้คําว่า</translation>
         </message>
         <message>
-            <source>Return to DriveFish M to finish unlocking.</source>
+            <source>Return to Newuser Storage M to finish unlocking.</source>
             <translation>กลับไปที่เมกะฟิช เพื่อเสร็จการเปิดล็อค</translation>
         </message>
         <message>
@@ -4894,11 +4878,11 @@
             <translation>การส่งข้อมูลที่บันทึกไว้ถูกลบจากอุปกรณ์นี้</translation>
         </message>
         <message>
-            <source>Secure storage continuation expired. Reopen DriveFish M to retry or recover.</source>
+            <source>Secure storage continuation expired. Reopen Newuser Storage M to retry or recover.</source>
             <translation>ระยะเวลาเก็บรักษาปลอดภัยหมดแล้ว เปิดDriveFish ให้พยายามใหม่หรือฟื้นตัว</translation>
         </message>
         <message>
-            <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
+            <source>Unlock interrupted. Try again with Newuser Storage M open and the screen unlocked.</source>
             <translation>เปิดปิดตัด ลองอีกครั้งด้วยการเปิดเมกะฟิช และเปิดจอ</translation>
         </message>
     </context>
@@ -5309,8 +5293,8 @@
             <translation>เกี่ยวกับ</translation>
         </message>
         <message>
-            <source>DriveFish M %1</source>
-            <translation>DriveFish M %1</translation>
+            <source>Newuser Storage M %1</source>
+            <translation>Newuser Storage M %1</translation>
         </message>
         <message>
             <source>Copy diagnostic report</source>
@@ -5435,7 +5419,7 @@
     <context>
         <name>SharedUploadPage</name>
         <message>
-            <source>Upload to DriveFish M</source>
+            <source>Upload to Newuser Storage M</source>
             <translation>โหลดไปยังเมกาฟิช</translation>
         </message>
         <message>
@@ -5470,10 +5454,10 @@
     <context>
         <name>StartupError</name>
         <message>
-            <source>DriveFish M could not start.
+            <source>Newuser Storage M could not start.
 
 Close and reopen the app.</source>
-            <translation>ไม่สามารถเปิด DriveFish M ได้
+            <translation>ไม่สามารถเปิด Newuser Storage M ได้
 
 ปิดแอปแล้วเปิดใหม่</translation>
         </message>
@@ -5497,8 +5481,8 @@ Close and reopen the app.</source>
             <translation>Default sync folder</translation>
         </message>
         <message>
-            <source>Documents/DriveFish M</source>
-            <translation>Documents/DriveFish M</translation>
+            <source>Documents/Newuser Storage M</source>
+            <translation>Documents/Newuser Storage M</translation>
         </message>
         <message>
             <source>Reset default folders</source>
@@ -5571,7 +5555,7 @@ Close and reopen the app.</source>
             <translation>รูเลอร์กล้อง</translation>
         </message>
         <message>
-            <source>New folder in Documents/DriveFish M</source>
+            <source>New folder in Documents/Newuser Storage M</source>
             <translation>แฟลเดอร์ใหม่ในเอกสาร/เมกาฟิช</translation>
         </message>
         <message>
@@ -6002,7 +5986,7 @@ Close and reopen the app.</source>
             <translation>การดาวน์โหลด</translation>
         </message>
         <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep DriveFish M open during transfers.</source>
+            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.</source>
             <translation>การอัพหลอดและการดาวน์โหลดส่วนตัวสนับสนุนไฟล์สูงถึง 8 GiB</translation>
         </message>
         <message>

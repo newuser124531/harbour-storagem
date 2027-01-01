@@ -27,7 +27,7 @@ Page {
 
                 Label {
                     width: parent.width
-                    text: qsTranslate("SettingsPage", "DriveFish M %1").arg(Qt.application.version)
+                    text: qsTranslate("SettingsPage", "Newuser Storage M %1").arg(Qt.application.version)
                     font.pixelSize: app.fileTitleSize
                     color: app.ink
                     wrapMode: Text.Wrap

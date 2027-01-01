@@ -368,8 +368,8 @@
             <translation>Úhrn kód aplikace</translation>
         </message>
         <message>
-            <source>Use 8 to 32 digits. DriveFish M locks when you leave it or lock your phone.</source>
-            <translation>Použijte 8 až 32 číslic. DriveFish M se uzamkne po opuštění aplikace nebo uzamčení telefonu.</translation>
+            <source>Use 8 to 32 digits. Newuser Storage M locks when you leave it or lock your phone.</source>
+            <translation>Použijte 8 až 32 číslic. Newuser Storage M se uzamkne po opuštění aplikace nebo uzamčení telefonu.</translation>
         </message>
         <message>
             <source>Current app passcode</source>
@@ -395,8 +395,8 @@
     <context>
         <name>AppUnlock</name>
         <message>
-            <source>Unlock DriveFish M</source>
-            <translation>Odemkněte DriveFish M</translation>
+            <source>Unlock Newuser Storage M</source>
+            <translation>Odemkněte Newuser Storage M</translation>
         </message>
         <message>
             <source>App passcode</source>
@@ -1548,18 +1548,6 @@
             <translation>Akce složky</translation>
         </message>
         <message>
-            <source>New folder</source>
-            <translation>Nové složky</translation>
-        </message>
-        <message>
-            <source>Sort and view</source>
-            <translation>Sortování a zobrazení</translation>
-        </message>
-        <message>
-            <source>Refresh folder</source>
-            <translation>Zopětovné složky</translation>
-        </message>
-        <message>
             <source>Make folder available offline</source>
             <translation>Uvolnit složku offline</translation>
         </message>
@@ -1623,8 +1611,8 @@
             <translation>Snížení</translation>
         </message>
         <message>
-            <source>DriveFish M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
-            <translation>DriveFish M vytvoří samostatnou složku a zkopíruje do ní soubory a podsložky. Každý soubor může mít až 8 GiB.</translation>
+            <source>Newuser Storage M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
+            <translation>Newuser Storage M vytvoří samostatnou složku a zkopíruje do ní soubory a podsložky. Každý soubor může mít až 8 GiB.</translation>
         </message>
     </context>
     <context>
@@ -1664,10 +1652,6 @@
         <message>
             <source>Open with…</source>
             <translation>Otevřít v aplikaci…</translation>
-        </message>
-        <message>
-            <source>Save a copy…</source>
-            <translation>Ušetři kopii...</translation>
         </message>
         <message>
             <source>Add to transfer queue</source>
@@ -1718,8 +1702,8 @@
             <translation>Přihlášení do složek</translation>
         </message>
         <message>
-            <source>Send a copy</source>
-            <translation>Pošlete kopii.</translation>
+            <source>Share file…</source>
+            <translation>Sdílet soubor…</translation>
         </message>
         <message>
             <source>Open public link</source>
@@ -1880,8 +1864,8 @@
             <translation>Jazyk</translation>
         </message>
         <message>
-            <source>Close and reopen DriveFish M to apply a new language.</source>
-            <translation>Zaprvé a znovu otevřete DriveFish M, abyste použili nový jazyk.</translation>
+            <source>Close and reopen Newuser Storage M to apply a new language.</source>
+            <translation>Zaprvé a znovu otevřete Newuser Storage M, abyste použili nový jazyk.</translation>
         </message>
         <message>
             <source>Follow Sailfish language</source>
@@ -1981,8 +1965,8 @@
             <translation>Nebyla možné použít nastavení rychlosti přenosu.</translation>
         </message>
         <message>
-            <source>Open DriveFish M</source>
-            <translation>Otevřete DriveFish M</translation>
+            <source>Open Newuser Storage M</source>
+            <translation>Otevřete Newuser Storage M</translation>
         </message>
         <message>
             <source>Cannot disable core dumps (errno %1). No login attempted.</source>
@@ -2049,7 +2033,7 @@
             <translation>V adresárce už existuje soubor s tímto jménem.</translation>
         </message>
         <message>
-            <source>Downloading selected file. Keep DriveFish M open.</source>
+            <source>Downloading selected file. Keep Newuser Storage M open.</source>
             <translation>Stahujte vybraný soubor.</translation>
         </message>
         <message>
@@ -2109,7 +2093,7 @@
             <translation>- Ne, ne. - Ne, ne.</translation>
         </message>
         <message>
-            <source>Uploading selected file to the displayed folder. Keep DriveFish M open.</source>
+            <source>Uploading selected file to the displayed folder. Keep Newuser Storage M open.</source>
             <translation>Přenesení vybraného souboru do zobrazené složky.</translation>
         </message>
         <message>
@@ -2121,12 +2105,12 @@
             <translation>Vložte platné nové jméno složky.</translation>
         </message>
         <message>
-            <source>Creating folder. Keep DriveFish M open.</source>
+            <source>Creating folder. Keep Newuser Storage M open.</source>
             <translation>Vytvářejte složku, udržujte otevřenou.</translation>
         </message>
         <message>
-            <source>Updating cloud item. Keep DriveFish M open.</source>
-            <translation>Nechte DriveFish M otevřený.</translation>
+            <source>Updating cloud item. Keep Newuser Storage M open.</source>
+            <translation>Nechte Newuser Storage M otevřený.</translation>
         </message>
         <message>
             <source>Enter a valid new name.</source>
@@ -2473,7 +2457,7 @@
             <translation>Přečtěte si jen</translation>
         </message>
         <message>
-            <source>Updating selected cloud item(s). Keep DriveFish M open.</source>
+            <source>Updating selected cloud item(s). Keep Newuser Storage M open.</source>
             <translation>Zopracování vybraných položek cloudů.</translation>
         </message>
         <message>
@@ -2629,7 +2613,7 @@
             <translation>Odemkněte uloženou trezorku s ověřením zařízení SailFish.</translation>
         </message>
         <message>
-            <source>Unlock interrupted. Keep DriveFish M open and the display unlocked.</source>
+            <source>Unlock interrupted. Keep Newuser Storage M open and the display unlocked.</source>
             <translation>Zastavte otevřený displej a nechme otevřenou.</translation>
         </message>
         <message>
@@ -2937,8 +2921,8 @@
             <translation>Synchronizace přestala, předchozí kopie je ponechána offline.</translation>
         </message>
         <message>
-            <source>Sync paused. Reopen DriveFish M to retry.</source>
-            <translation>Zastavte synchronizaci, znovu otevřete DriveFish M.</translation>
+            <source>Sync paused. Reopen Newuser Storage M to retry.</source>
+            <translation>Zastavte synchronizaci, znovu otevřete Newuser Storage M.</translation>
         </message>
         <message>
             <source>Could not prepare the encrypted file.</source>
@@ -3037,8 +3021,8 @@
             <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
         </message>
         <message>
-            <source>Sailfish Share opened DriveFish M without delivering a file. Try sharing from Documents or Downloads.</source>
-            <translation>SailFishShare otevřel DriveFish M bez doručení souboru. Zkuste sdílet z dokumentů nebo stažení.</translation>
+            <source>Sailfish Share opened Newuser Storage M without delivering a file. Try sharing from Documents or Downloads.</source>
+            <translation>SailFishShare otevřel Newuser Storage M bez doručení souboru. Zkuste sdílet z dokumentů nebo stažení.</translation>
         </message>
         <message>
             <source>Share a MEGA file or folder link.</source>
@@ -3049,7 +3033,7 @@
             <translation>Do dokončení nebo odstranění přihlášení před přidáním dalších souborů.</translation>
         </message>
         <message>
-            <source>DriveFish M could not read the shared items. Share a file from Documents or Downloads, or send plain text.</source>
+            <source>Newuser Storage M could not read the shared items. Share a file from Documents or Downloads, or send plain text.</source>
             <translation>Nepočítali jsme sdílené položky. Sdílejte soubor z dokumentů nebo stažení nebo pošlete prostý text.</translation>
         </message>
         <message>
@@ -3277,8 +3261,8 @@
             <translation>Srovnávám místní a cloudové složky...</translation>
         </message>
         <message>
-            <source>Sync paused. Reopen DriveFish M to try again.</source>
-            <translation>Zastavte synchronizaci, znovu otevřete DriveFish M.</translation>
+            <source>Sync paused. Reopen Newuser Storage M to try again.</source>
+            <translation>Zastavte synchronizaci, znovu otevřete Newuser Storage M.</translation>
         </message>
         <message>
             <source>Folder copy finished. %1 file(s) transferred, %2 item(s) need review.</source>
@@ -3977,8 +3961,8 @@
             <translation>Neudělal jsem nastavení hesla aplikace.</translation>
         </message>
         <message>
-            <source>DriveFish M is locked.</source>
-            <translation>-DriveFish M je zamčený.</translation>
+            <source>Newuser Storage M is locked.</source>
+            <translation>-Newuser Storage M je zamčený.</translation>
         </message>
     </context>
     <context>
@@ -4008,7 +3992,7 @@
             <translation>Přihlásit se na MEGA</translation>
         </message>
         <message>
-            <source>DriveFish M</source>
+            <source>Newuser Storage M</source>
             <translation>Rybíky</translation>
         </message>
         <message>
@@ -4142,7 +4126,7 @@
             <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
         <message>
-            <source>This file could not be opened in DriveFish M.</source>
+            <source>This file could not be opened in Newuser Storage M.</source>
             <translation>Ten soubor nemohl být otevřen v DriveFishi.</translation>
         </message>
         <message>
@@ -4203,8 +4187,8 @@
             <translation>Akce</translation>
         </message>
         <message>
-            <source>Preview in DriveFish M</source>
-            <translation>Přehled v programu "DriveFish M"</translation>
+            <source>Preview in Newuser Storage M</source>
+            <translation>Přehled v programu "Newuser Storage M"</translation>
         </message>
         <message>
             <source>Open with…</source>
@@ -4780,7 +4764,7 @@
             <translation>Nejsou k dispozici bezpečné úložiště.</translation>
         </message>
         <message>
-            <source>Another DriveFish M window is using the saved accounts.</source>
+            <source>Another Newuser Storage M window is using the saved accounts.</source>
             <translation>V dalším okně se používají uložené účty.</translation>
         </message>
         <message>
@@ -4896,8 +4880,8 @@
             <translation>Záchraná seance MEGA je neplatná. Vyberte Vstupte heslem.</translation>
         </message>
         <message>
-            <source>Return to DriveFish M to finish unlocking.</source>
-            <translation>Vrátit se do DriveFish M, aby dokončil odemkání.</translation>
+            <source>Return to Newuser Storage M to finish unlocking.</source>
+            <translation>Vrátit se do Newuser Storage M, aby dokončil odemkání.</translation>
         </message>
         <message>
             <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
@@ -4908,11 +4892,11 @@
             <translation>Uložení je odstraněno z tohoto zařízení.</translation>
         </message>
         <message>
-            <source>Secure storage continuation expired. Reopen DriveFish M to retry or recover.</source>
-            <translation>Po skončení doby, kdy je bezpečný sklad ukončen, znovu otevřete DriveFish M a zkusíte se znovu obnovit.</translation>
+            <source>Secure storage continuation expired. Reopen Newuser Storage M to retry or recover.</source>
+            <translation>Po skončení doby, kdy je bezpečný sklad ukončen, znovu otevřete Newuser Storage M a zkusíte se znovu obnovit.</translation>
         </message>
         <message>
-            <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
+            <source>Unlock interrupted. Try again with Newuser Storage M open and the screen unlocked.</source>
             <translation>Odemkněte, zkus znovu s otevřeným megafichem a odemknutou obrazovkou.</translation>
         </message>
     </context>
@@ -5323,8 +5307,8 @@
             <translation>O</translation>
         </message>
         <message>
-            <source>DriveFish M %1</source>
-            <translation>DriveFish M %1</translation>
+            <source>Newuser Storage M %1</source>
+            <translation>Newuser Storage M %1</translation>
         </message>
         <message>
             <source>Copy diagnostic report</source>
@@ -5449,8 +5433,8 @@
     <context>
         <name>SharedUploadPage</name>
         <message>
-            <source>Upload to DriveFish M</source>
-            <translation>Přepínat na DriveFish M</translation>
+            <source>Upload to Newuser Storage M</source>
+            <translation>Přepínat na Newuser Storage M</translation>
         </message>
         <message>
             <source>Destination</source>
@@ -5484,10 +5468,10 @@
     <context>
         <name>StartupError</name>
         <message>
-            <source>DriveFish M could not start.
+            <source>Newuser Storage M could not start.
 
 Close and reopen the app.</source>
-            <translation>DriveFish M se nepodařilo spustit.
+            <translation>Newuser Storage M se nepodařilo spustit.
 
 Zavřete aplikaci a znovu ji otevřete.</translation>
         </message>
@@ -5511,8 +5495,8 @@ Zavřete aplikaci a znovu ji otevřete.</translation>
             <translation>Default sync folder</translation>
         </message>
         <message>
-            <source>Documents/DriveFish M</source>
-            <translation>Documents/DriveFish M</translation>
+            <source>Documents/Newuser Storage M</source>
+            <translation>Documents/Newuser Storage M</translation>
         </message>
         <message>
             <source>Reset default folders</source>
@@ -5585,8 +5569,8 @@ Zavřete aplikaci a znovu ji otevřete.</translation>
             <translation>Kamery</translation>
         </message>
         <message>
-            <source>New folder in Documents/DriveFish M</source>
-            <translation>Nové složky v dokumentuch/DriveFish M</translation>
+            <source>New folder in Documents/Newuser Storage M</source>
+            <translation>Nové složky v dokumentuch/Newuser Storage M</translation>
         </message>
         <message>
             <source>Use default folder</source>
@@ -6016,7 +6000,7 @@ Zavřete aplikaci a znovu ji otevřete.</translation>
             <translation>Snížení</translation>
         </message>
         <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep DriveFish M open during transfers.</source>
+            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.</source>
             <translation>Posádky a ukládky podporují soubory až do 8 GiB.</translation>
         </message>
         <message>

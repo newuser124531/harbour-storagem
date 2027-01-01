@@ -368,8 +368,8 @@
             <translation>Aplikazioaren pasahitza</translation>
         </message>
         <message>
-            <source>Use 8 to 32 digits. DriveFish M locks when you leave it or lock your phone.</source>
-            <translation>Erabili 8 eta 32 digitu artean. DriveFish M blokeatu egiten da aplikaziotik irtetean edo telefonoa blokeatzean.</translation>
+            <source>Use 8 to 32 digits. Newuser Storage M locks when you leave it or lock your phone.</source>
+            <translation>Erabili 8 eta 32 digitu artean. Newuser Storage M blokeatu egiten da aplikaziotik irtetean edo telefonoa blokeatzean.</translation>
         </message>
         <message>
             <source>Current app passcode</source>
@@ -395,8 +395,8 @@
     <context>
         <name>AppUnlock</name>
         <message>
-            <source>Unlock DriveFish M</source>
-            <translation>DriveFish M ireki</translation>
+            <source>Unlock Newuser Storage M</source>
+            <translation>Newuser Storage M ireki</translation>
         </message>
         <message>
             <source>App passcode</source>
@@ -1548,18 +1548,6 @@
             <translation>Karpetako ekintzak</translation>
         </message>
         <message>
-            <source>New folder</source>
-            <translation>Karpetak</translation>
-        </message>
-        <message>
-            <source>Sort and view</source>
-            <translation>Ordenazioa eta ikuspegia</translation>
-        </message>
-        <message>
-            <source>Refresh folder</source>
-            <translation>Karpetak berritzea</translation>
-        </message>
-        <message>
             <source>Make folder available offline</source>
             <translation>Karpeta desaktibatu</translation>
         </message>
@@ -1623,8 +1611,8 @@
             <translation>Deskargatu</translation>
         </message>
         <message>
-            <source>DriveFish M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
-            <translation>DriveFish M-ek karpeta bat sortu eta fitxategiak eta azpikarpetak bertara kopiatzen ditu. Fitxategi bakoitzak 8 GiB izan ditzake gehienez.</translation>
+            <source>Newuser Storage M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
+            <translation>Newuser Storage M-ek karpeta bat sortu eta fitxategiak eta azpikarpetak bertara kopiatzen ditu. Fitxategi bakoitzak 8 GiB izan ditzake gehienez.</translation>
         </message>
     </context>
     <context>
@@ -1664,10 +1652,6 @@
         <message>
             <source>Open with…</source>
             <translation>Honekin ireki…</translation>
-        </message>
-        <message>
-            <source>Save a copy…</source>
-            <translation>Gorde kopia bat.</translation>
         </message>
         <message>
             <source>Add to transfer queue</source>
@@ -1718,8 +1702,8 @@
             <translation>Karpetara sartzea</translation>
         </message>
         <message>
-            <source>Send a copy</source>
-            <translation>Bidali kopia bat.</translation>
+            <source>Share file…</source>
+            <translation>Partekatu fitxategia…</translation>
         </message>
         <message>
             <source>Open public link</source>
@@ -1880,8 +1864,8 @@
             <translation>Hizkuntza</translation>
         </message>
         <message>
-            <source>Close and reopen DriveFish M to apply a new language.</source>
-            <translation>Itxi eta DriveFish M berriro zabaldu hizkuntza berri bat aplikatzeko.</translation>
+            <source>Close and reopen Newuser Storage M to apply a new language.</source>
+            <translation>Itxi eta Newuser Storage M berriro zabaldu hizkuntza berri bat aplikatzeko.</translation>
         </message>
         <message>
             <source>Follow Sailfish language</source>
@@ -1981,7 +1965,7 @@
             <translation>Ezin izan ditut transferentzia abiadura-erradioa aplikatu.</translation>
         </message>
         <message>
-            <source>Open DriveFish M</source>
+            <source>Open Newuser Storage M</source>
             <translation>Megaarraina ireki</translation>
         </message>
         <message>
@@ -2049,7 +2033,7 @@
             <translation>Izen hori duen fitxategi bat dagoeneko helmuga karpetan.</translation>
         </message>
         <message>
-            <source>Downloading selected file. Keep DriveFish M open.</source>
+            <source>Downloading selected file. Keep Newuser Storage M open.</source>
             <translation>Aukeratutako fitxategia deskargatzen ari naiz.</translation>
         </message>
         <message>
@@ -2109,7 +2093,7 @@
             <translation>Ezin da transferentziaren aurrerapenak gordetzeko prestatu.</translation>
         </message>
         <message>
-            <source>Uploading selected file to the displayed folder. Keep DriveFish M open.</source>
+            <source>Uploading selected file to the displayed folder. Keep Newuser Storage M open.</source>
             <translation>Aukeratutako fitxategia kargatzen da agertzen den karpetara.</translation>
         </message>
         <message>
@@ -2121,12 +2105,12 @@
             <translation>Sartu karpetaren izen berria.</translation>
         </message>
         <message>
-            <source>Creating folder. Keep DriveFish M open.</source>
-            <translation>DriveFish M irekita mantendu.</translation>
+            <source>Creating folder. Keep Newuser Storage M open.</source>
+            <translation>Newuser Storage M irekita mantendu.</translation>
         </message>
         <message>
-            <source>Updating cloud item. Keep DriveFish M open.</source>
-            <translation>DriveFish M zabalik mantendu.</translation>
+            <source>Updating cloud item. Keep Newuser Storage M open.</source>
+            <translation>Newuser Storage M zabalik mantendu.</translation>
         </message>
         <message>
             <source>Enter a valid new name.</source>
@@ -2472,8 +2456,8 @@
             <translation>Irakurri bakarrik.</translation>
         </message>
         <message>
-            <source>Updating selected cloud item(s). Keep DriveFish M open.</source>
-            <translation>DriveFish M irekita mantendu.</translation>
+            <source>Updating selected cloud item(s). Keep Newuser Storage M open.</source>
+            <translation>Newuser Storage M irekita mantendu.</translation>
         </message>
         <message>
             <source>Name Z-A</source>
@@ -2626,8 +2610,8 @@
             <translation>Ireki gordetako kutxa gotorra Sailfish-en gailuaren egiaztapena erabiliz.</translation>
         </message>
         <message>
-            <source>Unlock interrupted. Keep DriveFish M open and the display unlocked.</source>
-            <translation>DriveFish M irekita eta pantaila irekita.</translation>
+            <source>Unlock interrupted. Keep Newuser Storage M open and the display unlocked.</source>
+            <translation>Newuser Storage M irekita eta pantaila irekita.</translation>
         </message>
         <message>
             <source>The saved key could not open the offline vault. Your encrypted files were preserved.</source>
@@ -2934,8 +2918,8 @@
             <translation>Sinkronizazioa gelditu da, eta aurreko kopia desaktibatuta dago.</translation>
         </message>
         <message>
-            <source>Sync paused. Reopen DriveFish M to retry.</source>
-            <translation>Sinkronizazioa eten da, DriveFish M berriro ireki.</translation>
+            <source>Sync paused. Reopen Newuser Storage M to retry.</source>
+            <translation>Sinkronizazioa eten da, Newuser Storage M berriro ireki.</translation>
         </message>
         <message>
             <source>Could not prepare the encrypted file.</source>
@@ -3034,8 +3018,8 @@
             <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
         </message>
         <message>
-            <source>Sailfish Share opened DriveFish M without delivering a file. Try sharing from Documents or Downloads.</source>
-            <translation>Sailfish Partekatu DriveFish M ireki du fitxategi bat entregatu gabe. Saiatu partekatzen Dokumentuetatik edo Deskargatuetatik.</translation>
+            <source>Sailfish Share opened Newuser Storage M without delivering a file. Try sharing from Documents or Downloads.</source>
+            <translation>Sailfish Partekatu Newuser Storage M ireki du fitxategi bat entregatu gabe. Saiatu partekatzen Dokumentuetatik edo Deskargatuetatik.</translation>
         </message>
         <message>
             <source>Share a MEGA file or folder link.</source>
@@ -3046,8 +3030,8 @@
             <translation>Amaitu edo baztertu partekatu itxaropenak gehitu aurretik.</translation>
         </message>
         <message>
-            <source>DriveFish M could not read the shared items. Share a file from Documents or Downloads, or send plain text.</source>
-            <translation>DriveFish M-ek ezin ditu partekatu diren elementuak irakurri. Partekatu dokumentu edo deskargatuetako fitxategi bat, edo bidali testu hutsa.</translation>
+            <source>Newuser Storage M could not read the shared items. Share a file from Documents or Downloads, or send plain text.</source>
+            <translation>Newuser Storage M-ek ezin ditu partekatu diren elementuak irakurri. Partekatu dokumentu edo deskargatuetako fitxategi bat, edo bidali testu hutsa.</translation>
         </message>
         <message>
             <source>Some items could not be read. Review the files below before uploading.</source>
@@ -3274,8 +3258,8 @@
             <translation>Toki eta hodeiko karpetak konparatzen baditut...</translation>
         </message>
         <message>
-            <source>Sync paused. Reopen DriveFish M to try again.</source>
-            <translation>Sinkronizazioa eten da, DriveFish M berriro ireki.</translation>
+            <source>Sync paused. Reopen Newuser Storage M to try again.</source>
+            <translation>Sinkronizazioa eten da, Newuser Storage M berriro ireki.</translation>
         </message>
         <message>
             <source>Folder copy finished. %1 file(s) transferred, %2 item(s) need review.</source>
@@ -3970,8 +3954,8 @@
             <translation>Ezin izan dut aplikazioaren pasahitza gorde.</translation>
         </message>
         <message>
-            <source>DriveFish M is locked.</source>
-            <translation>DriveFish M itxita dago.</translation>
+            <source>Newuser Storage M is locked.</source>
+            <translation>Newuser Storage M itxita dago.</translation>
         </message>
     </context>
     <context>
@@ -4001,7 +3985,7 @@
             <translation>Sarrera MEGA-n</translation>
         </message>
         <message>
-            <source>DriveFish M</source>
+            <source>Newuser Storage M</source>
             <translation>Megaarraina</translation>
         </message>
         <message>
@@ -4135,8 +4119,8 @@
             <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
         <message>
-            <source>This file could not be opened in DriveFish M.</source>
-            <translation>Ezin da espediente hau DriveFish M-en ireki.</translation>
+            <source>This file could not be opened in Newuser Storage M.</source>
+            <translation>Ezin da espediente hau Newuser Storage M-en ireki.</translation>
         </message>
         <message>
             <source>Open with…</source>
@@ -4196,8 +4180,8 @@
             <translation>Ekintzak</translation>
         </message>
         <message>
-            <source>Preview in DriveFish M</source>
-            <translation>DriveFish M-en aurrezpena</translation>
+            <source>Preview in Newuser Storage M</source>
+            <translation>Newuser Storage M-en aurrezpena</translation>
         </message>
         <message>
             <source>Open with…</source>
@@ -4773,8 +4757,8 @@
             <translation>Saio segurtasun gordea ez dago eskura.</translation>
         </message>
         <message>
-            <source>Another DriveFish M window is using the saved accounts.</source>
-            <translation>Bigarren DriveFish M leihoak gordetako kontuak erabiltzen ditu.</translation>
+            <source>Another Newuser Storage M window is using the saved accounts.</source>
+            <translation>Bigarren Newuser Storage M leihoak gordetako kontuak erabiltzen ditu.</translation>
         </message>
         <message>
             <source>Waiting for unattended sync to finish its current operation.</source>
@@ -4889,7 +4873,7 @@
             <translation>Gorde zen MEGA saioa ez dabil.</translation>
         </message>
         <message>
-            <source>Return to DriveFish M to finish unlocking.</source>
+            <source>Return to Newuser Storage M to finish unlocking.</source>
             <translation>Itzuli DriveFishera irekitzeko.</translation>
         </message>
         <message>
@@ -4901,12 +4885,12 @@
             <translation>Login gordea kendu dute gailu honetatik.</translation>
         </message>
         <message>
-            <source>Secure storage continuation expired. Reopen DriveFish M to retry or recover.</source>
+            <source>Secure storage continuation expired. Reopen Newuser Storage M to retry or recover.</source>
             <translation>Biltegiratze segurtasuna amaitu da.</translation>
         </message>
         <message>
-            <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
-            <translation>Probatu berriro DriveFish M irekita eta pantaila irekita.</translation>
+            <source>Unlock interrupted. Try again with Newuser Storage M open and the screen unlocked.</source>
+            <translation>Probatu berriro Newuser Storage M irekita eta pantaila irekita.</translation>
         </message>
     </context>
     <context>
@@ -5316,8 +5300,8 @@
             <translation>- Zer?</translation>
         </message>
         <message>
-            <source>DriveFish M %1</source>
-            <translation>DriveFish M %1</translation>
+            <source>Newuser Storage M %1</source>
+            <translation>Newuser Storage M %1</translation>
         </message>
         <message>
             <source>Copy diagnostic report</source>
@@ -5442,8 +5426,8 @@
     <context>
         <name>SharedUploadPage</name>
         <message>
-            <source>Upload to DriveFish M</source>
-            <translation>DriveFish M-en igo</translation>
+            <source>Upload to Newuser Storage M</source>
+            <translation>Newuser Storage M-en igo</translation>
         </message>
         <message>
             <source>Destination</source>
@@ -5477,10 +5461,10 @@
     <context>
         <name>StartupError</name>
         <message>
-            <source>DriveFish M could not start.
+            <source>Newuser Storage M could not start.
 
 Close and reopen the app.</source>
-            <translation>Ezin izan da DriveFish M abiarazi.
+            <translation>Ezin izan da Newuser Storage M abiarazi.
 
 Itxi aplikazioa eta ireki berriro.</translation>
         </message>
@@ -5504,8 +5488,8 @@ Itxi aplikazioa eta ireki berriro.</translation>
             <translation>Default sync folder</translation>
         </message>
         <message>
-            <source>Documents/DriveFish M</source>
-            <translation>Documents/DriveFish M</translation>
+            <source>Documents/Newuser Storage M</source>
+            <translation>Documents/Newuser Storage M</translation>
         </message>
         <message>
             <source>Reset default folders</source>
@@ -5578,8 +5562,8 @@ Itxi aplikazioa eta ireki berriro.</translation>
             <translation>Kamera-errolda</translation>
         </message>
         <message>
-            <source>New folder in Documents/DriveFish M</source>
-            <translation>Artxiboak/DriveFish M-eko karpeta berria</translation>
+            <source>New folder in Documents/Newuser Storage M</source>
+            <translation>Artxiboak/Newuser Storage M-eko karpeta berria</translation>
         </message>
         <message>
             <source>Use default folder</source>
@@ -6009,7 +5993,7 @@ Itxi aplikazioa eta ireki berriro.</translation>
             <translation>Deskargatu</translation>
         </message>
         <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep DriveFish M open during transfers.</source>
+            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.</source>
             <translation>Kargatu eta salbatu bakoitzak 8 GiBko artxiboak babesten ditu.</translation>
         </message>
         <message>

@@ -13,7 +13,7 @@ class LiveTests(unittest.TestCase):
             subprocess.run(['c++','-std=c++17','-Wall','-Wextra','-Werror',str(ROOT/'sdk/worker/protocol_test.cpp'),'-o',str(exe)],check=True)
             self.assertIn(b'LIVE PROTOCOL TESTS PASS',subprocess.check_output([str(exe)],timeout=10))
     def test_gui_separation(self):
-        cpp=(ROOT/'src/liveaccount.cpp').read_text()+(ROOT/'src/livebrowser.inc').read_text()+(ROOT/'src/lifecycle.inc').read_text();qml=(ROOT/'qml/pages/LiveAccountPage.qml').read_text();worker=(ROOT/'sdk/worker/main.cpp').read_text();spec=(ROOT/'rpm/harbour-drivefishm.spec').read_text()
+        cpp=(ROOT/'src/liveaccount.cpp').read_text()+(ROOT/'src/livebrowser.inc').read_text()+(ROOT/'src/lifecycle.inc').read_text();qml=(ROOT/'qml/pages/LiveAccountPage.qml').read_text();worker=(ROOT/'sdk/worker/main.cpp').read_text();spec=(ROOT/'rpm/harbour-storagem.spec').read_text()
         for needle in ('QProcess','PR_SET_DUMPABLE','RLIMIT_CORE','TMPFS_MAGIC','applicationStateChanged','p->kill()','entries_.clear()'):
             self.assertIn(needle,cpp)
         for needle in ('QSettings','StoreSecretRequest','dumpSession','qDebug'):

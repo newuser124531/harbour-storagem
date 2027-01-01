@@ -6,7 +6,7 @@ set -euo pipefail
 source_dir="$1"
 rpm_dir="$2"
 [ -d "$source_dir" ] && [ ! -L "$source_dir" ] && [ -d "$rpm_dir" ] && [ ! -L "$rpm_dir" ]
-spec="$rpm_dir/harbour-drivefishm.spec"
+spec="$rpm_dir/harbour-storagem.spec"
 [ -f "$spec" ] && [ ! -L "$spec" ]
 name="$(basename "$source_dir")"
 archive="$rpm_dir/$name.tar.bz2"

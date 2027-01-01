@@ -368,8 +368,8 @@
             <translation>Codice de accesare a aplicației</translation>
         </message>
         <message>
-            <source>Use 8 to 32 digits. DriveFish M locks when you leave it or lock your phone.</source>
-            <translation>Folosește între 8 și 32 de cifre. DriveFish M se blochează când părăsești aplicația sau blochezi telefonul.</translation>
+            <source>Use 8 to 32 digits. Newuser Storage M locks when you leave it or lock your phone.</source>
+            <translation>Folosește între 8 și 32 de cifre. Newuser Storage M se blochează când părăsești aplicația sau blochezi telefonul.</translation>
         </message>
         <message>
             <source>Current app passcode</source>
@@ -395,8 +395,8 @@
     <context>
         <name>AppUnlock</name>
         <message>
-            <source>Unlock DriveFish M</source>
-            <translation>Desblochează DriveFish M</translation>
+            <source>Unlock Newuser Storage M</source>
+            <translation>Desblochează Newuser Storage M</translation>
         </message>
         <message>
             <source>App passcode</source>
@@ -1548,18 +1548,6 @@
             <translation>Acțiuni cu dosarul</translation>
         </message>
         <message>
-            <source>New folder</source>
-            <translation>Nove dosare</translation>
-        </message>
-        <message>
-            <source>Sort and view</source>
-            <translation>Sortare și vizualizare</translation>
-        </message>
-        <message>
-            <source>Refresh folder</source>
-            <translation>Războiul de dosare</translation>
-        </message>
-        <message>
             <source>Make folder available offline</source>
             <translation>Fă dosarul disponibil offline</translation>
         </message>
@@ -1623,8 +1611,8 @@
             <translation>Descărcări</translation>
         </message>
         <message>
-            <source>DriveFish M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
-            <translation>DriveFish M creează un dosar separat și copiază în el fișierele și subdosarele. Fiecare fișier poate avea cel mult 8 GiB.</translation>
+            <source>Newuser Storage M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
+            <translation>Newuser Storage M creează un dosar separat și copiază în el fișierele și subdosarele. Fiecare fișier poate avea cel mult 8 GiB.</translation>
         </message>
     </context>
     <context>
@@ -1664,10 +1652,6 @@
         <message>
             <source>Open with…</source>
             <translation>Deschide cu…</translation>
-        </message>
-        <message>
-            <source>Save a copy…</source>
-            <translation>Păstrează o copie...</translation>
         </message>
         <message>
             <source>Add to transfer queue</source>
@@ -1718,8 +1702,8 @@
             <translation>Acces la dosare</translation>
         </message>
         <message>
-            <source>Send a copy</source>
-            <translation>Trimite o copie .</translation>
+            <source>Share file…</source>
+            <translation>Partajează fișierul…</translation>
         </message>
         <message>
             <source>Open public link</source>
@@ -1880,8 +1864,8 @@
             <translation>Limbă</translation>
         </message>
         <message>
-            <source>Close and reopen DriveFish M to apply a new language.</source>
-            <translation>Închideți și deschideți din nou DriveFish M pentru a aplica o nouă limbă.</translation>
+            <source>Close and reopen Newuser Storage M to apply a new language.</source>
+            <translation>Închideți și deschideți din nou Newuser Storage M pentru a aplica o nouă limbă.</translation>
         </message>
         <message>
             <source>Follow Sailfish language</source>
@@ -1981,7 +1965,7 @@
             <translation>Nu am putut aplica setările de viteză de transfer.</translation>
         </message>
         <message>
-            <source>Open DriveFish M</source>
+            <source>Open Newuser Storage M</source>
             <translation>Deschideţi megafiş</translation>
         </message>
         <message>
@@ -2049,7 +2033,7 @@
             <translation>Un fişier cu acest nume există deja în dosarul de destinaţie.</translation>
         </message>
         <message>
-            <source>Downloading selected file. Keep DriveFish M open.</source>
+            <source>Downloading selected file. Keep Newuser Storage M open.</source>
             <translation>Descărcarea fişierului selectat.</translation>
         </message>
         <message>
@@ -2109,7 +2093,7 @@
             <translation>Nu pot pregăti depozitarea progresului transferului.</translation>
         </message>
         <message>
-            <source>Uploading selected file to the displayed folder. Keep DriveFish M open.</source>
+            <source>Uploading selected file to the displayed folder. Keep Newuser Storage M open.</source>
             <translation>încărcarea fișierului selectat în dosarul afișat.</translation>
         </message>
         <message>
@@ -2121,12 +2105,12 @@
             <translation>introduceți un nou nume de dosar valabil.</translation>
         </message>
         <message>
-            <source>Creating folder. Keep DriveFish M open.</source>
-            <translation>- Să păstrez DriveFish M deschis.</translation>
+            <source>Creating folder. Keep Newuser Storage M open.</source>
+            <translation>- Să păstrez Newuser Storage M deschis.</translation>
         </message>
         <message>
-            <source>Updating cloud item. Keep DriveFish M open.</source>
-            <translation>Să păstrăm DriveFish M deschis.</translation>
+            <source>Updating cloud item. Keep Newuser Storage M open.</source>
+            <translation>Să păstrăm Newuser Storage M deschis.</translation>
         </message>
         <message>
             <source>Enter a valid new name.</source>
@@ -2473,7 +2457,7 @@
             <translation>Citeşte doar</translation>
         </message>
         <message>
-            <source>Updating selected cloud item(s). Keep DriveFish M open.</source>
+            <source>Updating selected cloud item(s). Keep Newuser Storage M open.</source>
             <translation>Așezarea elementelor selectate de cloud.</translation>
         </message>
         <message>
@@ -2629,8 +2613,8 @@
             <translation>Desblochează seiful salvat cu autentificarea dispozitivului SailFish.</translation>
         </message>
         <message>
-            <source>Unlock interrupted. Keep DriveFish M open and the display unlocked.</source>
-            <translation>Deschideţi intermitenţa, păstraţi-l deschis pe DriveFish M şi deschideţi displajul.</translation>
+            <source>Unlock interrupted. Keep Newuser Storage M open and the display unlocked.</source>
+            <translation>Deschideţi intermitenţa, păstraţi-l deschis pe Newuser Storage M şi deschideţi displajul.</translation>
         </message>
         <message>
             <source>The saved key could not open the offline vault. Your encrypted files were preserved.</source>
@@ -2937,7 +2921,7 @@
             <translation>S-a oprit sincronizarea, iar copia anterioară este păstrată.</translation>
         </message>
         <message>
-            <source>Sync paused. Reopen DriveFish M to retry.</source>
+            <source>Sync paused. Reopen Newuser Storage M to retry.</source>
             <translation>Simcronizarea a oprit, reaprindem megafişul pentru a mai încerca.</translation>
         </message>
         <message>
@@ -3037,8 +3021,8 @@
             <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
         </message>
         <message>
-            <source>Sailfish Share opened DriveFish M without delivering a file. Try sharing from Documents or Downloads.</source>
-            <translation>SailFishShare a deschis DriveFish M fără să livreze un fişier.</translation>
+            <source>Sailfish Share opened Newuser Storage M without delivering a file. Try sharing from Documents or Downloads.</source>
+            <translation>SailFishShare a deschis Newuser Storage M fără să livreze un fişier.</translation>
         </message>
         <message>
             <source>Share a MEGA file or folder link.</source>
@@ -3049,7 +3033,7 @@
             <translation>Încheie sau arunca încărcarea condiționată în curs de descărcare înainte de a adăuga alte fișiere.</translation>
         </message>
         <message>
-            <source>DriveFish M could not read the shared items. Share a file from Documents or Downloads, or send plain text.</source>
+            <source>Newuser Storage M could not read the shared items. Share a file from Documents or Downloads, or send plain text.</source>
             <translation>Nu a putut să citească elementele împărtășite.</translation>
         </message>
         <message>
@@ -3277,7 +3261,7 @@
             <translation>Comparând dosarele locale şi cele din cloud...</translation>
         </message>
         <message>
-            <source>Sync paused. Reopen DriveFish M to try again.</source>
+            <source>Sync paused. Reopen Newuser Storage M to try again.</source>
             <translation>Simcronizarea a oprit, reaprindem megafişul pentru a încerca din nou.</translation>
         </message>
         <message>
@@ -3977,8 +3961,8 @@
             <translation>Nu am putut salva setarea codului de acces al aplicației.</translation>
         </message>
         <message>
-            <source>DriveFish M is locked.</source>
-            <translation>- DriveFish M e încuiată.</translation>
+            <source>Newuser Storage M is locked.</source>
+            <translation>- Newuser Storage M e încuiată.</translation>
         </message>
     </context>
     <context>
@@ -4008,7 +3992,7 @@
             <translation>Inregistraţi-vă pe MEGA</translation>
         </message>
         <message>
-            <source>DriveFish M</source>
+            <source>Newuser Storage M</source>
             <translation>Pește mega</translation>
         </message>
         <message>
@@ -4142,8 +4126,8 @@
             <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
         <message>
-            <source>This file could not be opened in DriveFish M.</source>
-            <translation>Fișierul nu a putut fi deschis în DriveFish M.</translation>
+            <source>This file could not be opened in Newuser Storage M.</source>
+            <translation>Fișierul nu a putut fi deschis în Newuser Storage M.</translation>
         </message>
         <message>
             <source>Open with…</source>
@@ -4203,8 +4187,8 @@
             <translation>Acțiuni</translation>
         </message>
         <message>
-            <source>Preview in DriveFish M</source>
-            <translation>Previzualizare în DriveFish M</translation>
+            <source>Preview in Newuser Storage M</source>
+            <translation>Previzualizare în Newuser Storage M</translation>
         </message>
         <message>
             <source>Open with…</source>
@@ -4780,8 +4764,8 @@
             <translation>Depozita securizată a sesiunii nu este disponibilă.</translation>
         </message>
         <message>
-            <source>Another DriveFish M window is using the saved accounts.</source>
-            <translation>O altă fereastră a DriveFish M foloseşte conturile salvate.</translation>
+            <source>Another Newuser Storage M window is using the saved accounts.</source>
+            <translation>O altă fereastră a Newuser Storage M foloseşte conturile salvate.</translation>
         </message>
         <message>
             <source>Waiting for unattended sync to finish its current operation.</source>
@@ -4896,8 +4880,8 @@
             <translation>Sesiunea MEGA salvată este invalidă. Alegeți Înregistrați-vă cu parola.</translation>
         </message>
         <message>
-            <source>Return to DriveFish M to finish unlocking.</source>
-            <translation>Întoarce-te la DriveFish M pentru a termina descărcarea.</translation>
+            <source>Return to Newuser Storage M to finish unlocking.</source>
+            <translation>Întoarce-te la Newuser Storage M pentru a termina descărcarea.</translation>
         </message>
         <message>
             <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
@@ -4908,12 +4892,12 @@
             <translation>Înregistrarea înregistrată este eliminată din acest dispozitiv.</translation>
         </message>
         <message>
-            <source>Secure storage continuation expired. Reopen DriveFish M to retry or recover.</source>
-            <translation>A expirat durata de stocare securizată, reaprindem DriveFish M-ul pentru a încerca sau recupera.</translation>
+            <source>Secure storage continuation expired. Reopen Newuser Storage M to retry or recover.</source>
+            <translation>A expirat durata de stocare securizată, reaprindem Newuser Storage M-ul pentru a încerca sau recupera.</translation>
         </message>
         <message>
-            <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
-            <translation>Încearcă din nou cu DriveFish M deschis şi ecranul desblocat.</translation>
+            <source>Unlock interrupted. Try again with Newuser Storage M open and the screen unlocked.</source>
+            <translation>Încearcă din nou cu Newuser Storage M deschis şi ecranul desblocat.</translation>
         </message>
     </context>
     <context>
@@ -5323,8 +5307,8 @@
             <translation>Despre</translation>
         </message>
         <message>
-            <source>DriveFish M %1</source>
-            <translation>DriveFish M %1</translation>
+            <source>Newuser Storage M %1</source>
+            <translation>Newuser Storage M %1</translation>
         </message>
         <message>
             <source>Copy diagnostic report</source>
@@ -5449,8 +5433,8 @@
     <context>
         <name>SharedUploadPage</name>
         <message>
-            <source>Upload to DriveFish M</source>
-            <translation>Sararea pe DriveFish M</translation>
+            <source>Upload to Newuser Storage M</source>
+            <translation>Sararea pe Newuser Storage M</translation>
         </message>
         <message>
             <source>Destination</source>
@@ -5484,10 +5468,10 @@
     <context>
         <name>StartupError</name>
         <message>
-            <source>DriveFish M could not start.
+            <source>Newuser Storage M could not start.
 
 Close and reopen the app.</source>
-            <translation>DriveFish M nu a putut porni.
+            <translation>Newuser Storage M nu a putut porni.
 
 Închide și redeschide aplicația.</translation>
         </message>
@@ -5511,8 +5495,8 @@ Close and reopen the app.</source>
             <translation>Default sync folder</translation>
         </message>
         <message>
-            <source>Documents/DriveFish M</source>
-            <translation>Documents/DriveFish M</translation>
+            <source>Documents/Newuser Storage M</source>
+            <translation>Documents/Newuser Storage M</translation>
         </message>
         <message>
             <source>Reset default folders</source>
@@ -5585,8 +5569,8 @@ Close and reopen the app.</source>
             <translation>Ruloare de cameră</translation>
         </message>
         <message>
-            <source>New folder in Documents/DriveFish M</source>
-            <translation>Nul de dosar în documente/DriveFish M</translation>
+            <source>New folder in Documents/Newuser Storage M</source>
+            <translation>Nul de dosar în documente/Newuser Storage M</translation>
         </message>
         <message>
             <source>Use default folder</source>
@@ -6016,7 +6000,7 @@ Close and reopen the app.</source>
             <translation>Descărcări</translation>
         </message>
         <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep DriveFish M open during transfers.</source>
+            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.</source>
             <translation>Înregistrările individuale și înregistrările de descărcare suportă fișiere până la 8 GiB.</translation>
         </message>
         <message>

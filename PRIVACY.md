@@ -1,13 +1,13 @@
 # Privacy
 
-DriveFish M exchanges cloud data directly with MEGA through the official SDK. DriveFish M has no separate account server or application-added analytics. MEGA’s service and privacy terms apply to the remote account and transfers.
+Newuser Storage M exchanges cloud data directly with MEGA through the official SDK. Newuser Storage M has no separate account server or application-added analytics. MEGA’s service and privacy terms apply to the remote account and transfers.
 
-Passwords and two-factor codes pass through memory during sign-in. If you choose **Remember sign-in**, Sailfish Secrets stores the session credential and the key for that profile’s offline vault. DriveFish M stores settings, a recovery journal, and encrypted offline content on the phone. The vault can be placed on a microSD card. Keep access to your MEGA account and independent backups, particularly before removing a saved sign-in or changing storage.
+Passwords and two-factor codes pass through memory during sign-in. If you choose **Remember sign-in**, Sailfish Secrets stores the session credential and the key for that profile’s offline vault. Newuser Storage M stores settings, a recovery journal, and encrypted offline content on the phone. The vault can be placed on a microSD card. Keep access to your MEGA account and independent backups, particularly before removing a saved sign-in or changing storage.
 
 Exports and local mirrors are ordinary files governed by Sailfish permissions. A public link can grant access to the recipient. The app uses the selected settings when transfers, backups, or unattended sync are enabled.
 
-In-app previews and native edits use private RAM copies. DriveFish M sends an edited file to MEGA only after you choose **Upload version** or **Save a copy**. Leaving the edit workflow or locking the phone releases its temporary files.
+In-app previews and native edits use private RAM copies. Newuser Storage M sends an edited file to MEGA only after you choose **Upload version** or **Save a copy**. Leaving the edit workflow or locking the phone releases its temporary files.
 
-**Open with…** normally passes a temporary decrypted copy to a Sailfish handler from a hidden, owner-only folder. The receiving app can read it and may keep its own copy. DriveFish M clears its temporary copy on return, when the display locks or switches off, when the app closes normally, or after five minutes. A later launch can clear stale temporary copies. Files above the temporary preview limit open from an export in Downloads.
+**Open with…** normally passes a temporary decrypted copy to a Sailfish handler from a hidden, owner-only folder. The receiving app can read it and may keep its own copy. Newuser Storage M clears its temporary copy on return, when the display locks or switches off, when the app closes normally, or after five minutes. A later launch can clear stale temporary copies. Files above the temporary preview limit open from an export in Downloads.
 
 **Copy diagnostic report** puts build and device information, the secure-storage journal phase, and operation results on the clipboard. It excludes credentials, account identifiers, file names, and raw system logs. Review diagnostic information before sharing it.

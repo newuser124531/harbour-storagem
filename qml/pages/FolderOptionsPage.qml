@@ -7,6 +7,7 @@ Page {
     property string folderId
     property string folderName
     property bool rootFolder: false
+    property Item folderPage
     readonly property bool folderCurrent: liveAccount.folderId === folderId && liveAccount.viewMode === ""
 
     Rectangle { anchors.fill: parent; color: app.canvasColor; z: -1 }
@@ -16,25 +17,15 @@ Page {
         Column {
             id: contents
             width: parent.width
-            PageHeader { title: qsTr("Folder actions"); description: page.folderName }
+            WorkspaceHeading { title: qsTr("Folder actions"); description: page.folderName; backButton: true }
             HubRow {
-                kind: "plus"
-                title: qsTr("New folder")
+                visible: !page.rootFolder
+                kind: "edit"
+                title: qsTranslate("FileActionDialog", "Rename")
                 enabled: page.folderCurrent && liveAccount.canMutate
-                onClicked: pageStack.replace(Qt.resolvedUrl("FileActionDialog.qml"), {operation: "folder"})
-            }
-            HubRow {
-                kind: "sort"
-                title: qsTr("Sort and view")
-                detail: liveAccount.sortLabel
-                enabled: page.folderCurrent && liveAccount.canMutate
-                onClicked: pageStack.replace(Qt.resolvedUrl("FileActionDialog.qml"), {operation: "sort"})
-            }
-            HubRow {
-                kind: "sync"
-                title: qsTr("Refresh folder")
-                enabled: page.folderCurrent && !liveAccount.busy
-                onClicked: { liveAccount.refresh(); pageStack.pop() }
+                onClicked: pageStack.replace(Qt.resolvedUrl("FileActionDialog.qml"), {
+                    operation: "folderRename", itemId: page.folderId, itemName: page.folderName, folderPage: page.folderPage
+                })
             }
             HubRow {
                 visible: !page.rootFolder
@@ -79,6 +70,16 @@ Page {
                 enabled: page.folderCurrent && liveAccount.canMutate
                 onClicked: pageStack.replace(Qt.resolvedUrl("CloudActionDialog.qml"),
                                              {importing: true, targetName: page.folderName})
+            }
+            HubRow {
+                visible: !page.rootFolder
+                kind: "trash"
+                destructive: true
+                title: qsTranslate("ItemActionsPage", "Move to Rubbish Bin")
+                enabled: page.folderCurrent && liveAccount.canMutate
+                onClicked: pageStack.replace(Qt.resolvedUrl("FileActionDialog.qml"), {
+                    operation: "folderTrash", itemId: page.folderId, itemName: page.folderName, folderPage: page.folderPage
+                })
             }
         }
         VerticalScrollDecorator {}

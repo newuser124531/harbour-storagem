@@ -35,6 +35,24 @@ Page {
         ancestorTrail = trail
     }
 
+    Connections {
+        target: liveAccount
+        onCurrentFolderTrashed: {
+            if (browser.folderRoute !== folderId) return
+            var top = pageStack.currentPage
+            if (top !== page && (!top || top.folderPage !== page)) return
+            var previous = pageStack.previousPage(page)
+            if (previous && page.ancestorTrail.length > 0) {
+                pageStack.pop(previous, PageStackAction.Immediate)
+            } else {
+                page.folder = parentId
+                browser.folderRoute = parentId
+                page.title = ""
+                if (top !== page) pageStack.pop(page, PageStackAction.Immediate)
+            }
+        }
+    }
+
     CloudWorkspace {
         id: browser
         anchors.fill: parent

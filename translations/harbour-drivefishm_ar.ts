@@ -368,8 +368,8 @@
             <translation>رمز مرور التطبيق</translation>
         </message>
         <message>
-            <source>Use 8 to 32 digits. DriveFish M locks when you leave it or lock your phone.</source>
-            <translation>استخدم من 8 إلى 32 رقماً. يُقفل DriveFish M عند مغادرة التطبيق أو قفل الهاتف.</translation>
+            <source>Use 8 to 32 digits. Newuser Storage M locks when you leave it or lock your phone.</source>
+            <translation>استخدم من 8 إلى 32 رقماً. يُقفل Newuser Storage M عند مغادرة التطبيق أو قفل الهاتف.</translation>
         </message>
         <message>
             <source>Current app passcode</source>
@@ -395,7 +395,7 @@
     <context>
         <name>AppUnlock</name>
         <message>
-            <source>Unlock DriveFish M</source>
+            <source>Unlock Newuser Storage M</source>
             <translation>إفتح " ميغا فيش "</translation>
         </message>
         <message>
@@ -1548,18 +1548,6 @@
             <translation>أفعال المجلد</translation>
         </message>
         <message>
-            <source>New folder</source>
-            <translation>المجلد الجديد</translation>
-        </message>
-        <message>
-            <source>Sort and view</source>
-            <translation>التنظيم والنظر</translation>
-        </message>
-        <message>
-            <source>Refresh folder</source>
-            <translation>إعادة تنشيط المجلد</translation>
-        </message>
-        <message>
             <source>Make folder available offline</source>
             <translation>اجعل المجلد متاح خارج الاتصال</translation>
         </message>
@@ -1623,8 +1611,8 @@
             <translation>التنزيل</translation>
         </message>
         <message>
-            <source>DriveFish M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
-            <translation>ينشئ DriveFish M مجلداً منفصلاً وينسخ الملفات والمجلدات الفرعية إليه. الحد الأقصى لحجم كل ملف هو 8 GiB.</translation>
+            <source>Newuser Storage M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
+            <translation>ينشئ Newuser Storage M مجلداً منفصلاً وينسخ الملفات والمجلدات الفرعية إليه. الحد الأقصى لحجم كل ملف هو 8 GiB.</translation>
         </message>
     </context>
     <context>
@@ -1664,10 +1652,6 @@
         <message>
             <source>Open with…</source>
             <translation>فتح باستخدام…</translation>
-        </message>
-        <message>
-            <source>Save a copy…</source>
-            <translation>احتفظ بنسخة...</translation>
         </message>
         <message>
             <source>Add to transfer queue</source>
@@ -1718,8 +1702,8 @@
             <translation>الوصول إلى المجلد</translation>
         </message>
         <message>
-            <source>Send a copy</source>
-            <translation>أرسل نسخة</translation>
+            <source>Share file…</source>
+            <translation>مشاركة الملف…</translation>
         </message>
         <message>
             <source>Open public link</source>
@@ -1880,7 +1864,7 @@
             <translation>اللغة</translation>
         </message>
         <message>
-            <source>Close and reopen DriveFish M to apply a new language.</source>
+            <source>Close and reopen Newuser Storage M to apply a new language.</source>
             <translation>إغلاق وإعادة فتح "ميغافيش" لتطبيق لغة جديدة.</translation>
         </message>
         <message>
@@ -1981,7 +1965,7 @@
             <translation>لم يتم تطبيق إعدادات سرعة النقل</translation>
         </message>
         <message>
-            <source>Open DriveFish M</source>
+            <source>Open Newuser Storage M</source>
             <translation>فتح سمك ميغا</translation>
         </message>
         <message>
@@ -2049,7 +2033,7 @@
             <translation>ملف بهذا الاسم موجود بالفعل في مجلد الوجهة.</translation>
         </message>
         <message>
-            <source>Downloading selected file. Keep DriveFish M open.</source>
+            <source>Downloading selected file. Keep Newuser Storage M open.</source>
             <translation>تحميل الملف المختار، أبقي "ميغافيش" مفتوحة</translation>
         </message>
         <message>
@@ -2109,7 +2093,7 @@
             <translation>لا يمكن إعداد تخزين تقدم النقل</translation>
         </message>
         <message>
-            <source>Uploading selected file to the displayed folder. Keep DriveFish M open.</source>
+            <source>Uploading selected file to the displayed folder. Keep Newuser Storage M open.</source>
             <translation>تحميل الملف المحدد إلى المجلد المعروض. أبقي ميكافيش مفتوحاً</translation>
         </message>
         <message>
@@ -2121,11 +2105,11 @@
             <translation>أدخل اسم ملف جديد صالح.</translation>
         </message>
         <message>
-            <source>Creating folder. Keep DriveFish M open.</source>
+            <source>Creating folder. Keep Newuser Storage M open.</source>
             <translation>إنشاء مجلد، أبقي "ميغافيش" مفتوحة</translation>
         </message>
         <message>
-            <source>Updating cloud item. Keep DriveFish M open.</source>
+            <source>Updating cloud item. Keep Newuser Storage M open.</source>
             <translation>تحديث عنصر السحابة، أبقي "ميغافيش" مفتوحة</translation>
         </message>
         <message>
@@ -2476,7 +2460,7 @@
             <translation>اقرأ فقط</translation>
         </message>
         <message>
-            <source>Updating selected cloud item(s). Keep DriveFish M open.</source>
+            <source>Updating selected cloud item(s). Keep Newuser Storage M open.</source>
             <translation>تحديث عناصر السحابة المختارة) أبقي "ميغافيش" مفتوحة.</translation>
         </message>
         <message>
@@ -2638,7 +2622,7 @@
             <translation>إفتح القبو المحفوظ مع تصحيح جهاز Sailfish.</translation>
         </message>
         <message>
-            <source>Unlock interrupted. Keep DriveFish M open and the display unlocked.</source>
+            <source>Unlock interrupted. Keep Newuser Storage M open and the display unlocked.</source>
             <translation>إفتح المفتاح مقاطعة، أبقي "ميغافيش" مفتوحة و الإعلان غير مقفل</translation>
         </message>
         <message>
@@ -2946,7 +2930,7 @@
             <translation>تم التزامن توقف النسخة السابقة خارج الاتصال تحتفظ بها</translation>
         </message>
         <message>
-            <source>Sync paused. Reopen DriveFish M to retry.</source>
+            <source>Sync paused. Reopen Newuser Storage M to retry.</source>
             <translation>التزامن توقف إعادة فتح "ميغافيش" لمحاولة أخرى</translation>
         </message>
         <message>
@@ -3046,7 +3030,7 @@
             <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
         </message>
         <message>
-            <source>Sailfish Share opened DriveFish M without delivering a file. Try sharing from Documents or Downloads.</source>
+            <source>Sailfish Share opened Newuser Storage M without delivering a file. Try sharing from Documents or Downloads.</source>
             <translation>فتح "ميكافيش" من دون تسليم ملف، حاول مشاركة من الوثائق أو التنزيلات.</translation>
         </message>
         <message>
@@ -3058,7 +3042,7 @@
             <translation>إنهاء أو التخلص من تحميل المشترك المتوقع قبل إضافة المزيد من الملفات.</translation>
         </message>
         <message>
-            <source>DriveFish M could not read the shared items. Share a file from Documents or Downloads, or send plain text.</source>
+            <source>Newuser Storage M could not read the shared items. Share a file from Documents or Downloads, or send plain text.</source>
             <translation>لم تتمكن "ميغا فيش" من قراءة العناصر المشتركة. شارك ملفًا من الوثائق أو التنزيلات، أو أرسل نصًا بسيطًا.</translation>
         </message>
         <message>
@@ -3286,7 +3270,7 @@
             <translation>مقارنة المجلدات المحلية والسحابية...</translation>
         </message>
         <message>
-            <source>Sync paused. Reopen DriveFish M to try again.</source>
+            <source>Sync paused. Reopen Newuser Storage M to try again.</source>
             <translation>التزامن توقف، أعد فتح "ميغافيش" لمحاولة ثانية</translation>
         </message>
         <message>
@@ -3998,7 +3982,7 @@
             <translation>لم يتمكن من حفظ إعداد رمز المرور التطبيق.</translation>
         </message>
         <message>
-            <source>DriveFish M is locked.</source>
+            <source>Newuser Storage M is locked.</source>
             <translation>(ميغافيش) مغلق</translation>
         </message>
     </context>
@@ -4029,7 +4013,7 @@
             <translation>تسجيل الدخول إلى MEGA</translation>
         </message>
         <message>
-            <source>DriveFish M</source>
+            <source>Newuser Storage M</source>
             <translation>سمك الكبيرة</translation>
         </message>
         <message>
@@ -4163,7 +4147,7 @@
             <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
         <message>
-            <source>This file could not be opened in DriveFish M.</source>
+            <source>This file could not be opened in Newuser Storage M.</source>
             <translation>لم يتم فتح هذا الملف في "ميغافيش".</translation>
         </message>
         <message>
@@ -4224,7 +4208,7 @@
             <translation>الإجراءات</translation>
         </message>
         <message>
-            <source>Preview in DriveFish M</source>
+            <source>Preview in Newuser Storage M</source>
             <translation>عرض مسبق في "ميغافيش"</translation>
         </message>
         <message>
@@ -4801,7 +4785,7 @@
             <translation>تخزين محمّن غير متوفر</translation>
         </message>
         <message>
-            <source>Another DriveFish M window is using the saved accounts.</source>
+            <source>Another Newuser Storage M window is using the saved accounts.</source>
             <translation>نافذة أخرى من "ميغا فيش" تستخدم الحسابات المحفوظة</translation>
         </message>
         <message>
@@ -4917,7 +4901,7 @@
             <translation>جلسة MEGA المحفوظة غير صالحة. اختر تسجيل الدخول باستخدام كلمة المرور.</translation>
         </message>
         <message>
-            <source>Return to DriveFish M to finish unlocking.</source>
+            <source>Return to Newuser Storage M to finish unlocking.</source>
             <translation>عودوا إلى "ميغافيش" لإنهاء فتح القفل</translation>
         </message>
         <message>
@@ -4929,11 +4913,11 @@
             <translation>تم إزالة تسجيل الدخول المحفوظ من هذا الجهاز.</translation>
         </message>
         <message>
-            <source>Secure storage continuation expired. Reopen DriveFish M to retry or recover.</source>
+            <source>Secure storage continuation expired. Reopen Newuser Storage M to retry or recover.</source>
             <translation>انتهت مدة التخزين الآمنة إعادة فتح "ميغافيش" لمحاولة إعادة التخزين أو التعافي</translation>
         </message>
         <message>
-            <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
+            <source>Unlock interrupted. Try again with Newuser Storage M open and the screen unlocked.</source>
             <translation>إفتح المفتاح مقاطعة، حاول مرة أخرى مع فتح "ميغا فيش" وفتح الشاشة</translation>
         </message>
     </context>
@@ -5344,8 +5328,8 @@
             <translation>حول</translation>
         </message>
         <message>
-            <source>DriveFish M %1</source>
-            <translation>DriveFish M %1</translation>
+            <source>Newuser Storage M %1</source>
+            <translation>Newuser Storage M %1</translation>
         </message>
         <message>
             <source>Copy diagnostic report</source>
@@ -5470,7 +5454,7 @@
     <context>
         <name>SharedUploadPage</name>
         <message>
-            <source>Upload to DriveFish M</source>
+            <source>Upload to Newuser Storage M</source>
             <translation>تحميل إلى "ميغافيش"</translation>
         </message>
         <message>
@@ -5505,10 +5489,10 @@
     <context>
         <name>StartupError</name>
         <message>
-            <source>DriveFish M could not start.
+            <source>Newuser Storage M could not start.
 
 Close and reopen the app.</source>
-            <translation>تعذّر بدء تشغيل DriveFish M.
+            <translation>تعذّر بدء تشغيل Newuser Storage M.
 
 أغلق التطبيق وافتحه من جديد.</translation>
         </message>
@@ -5532,8 +5516,8 @@ Close and reopen the app.</source>
             <translation>Default sync folder</translation>
         </message>
         <message>
-            <source>Documents/DriveFish M</source>
-            <translation>Documents/DriveFish M</translation>
+            <source>Documents/Newuser Storage M</source>
+            <translation>Documents/Newuser Storage M</translation>
         </message>
         <message>
             <source>Reset default folders</source>
@@ -5606,8 +5590,8 @@ Close and reopen the app.</source>
             <translation>طائرة الكاميرا</translation>
         </message>
         <message>
-            <source>New folder in Documents/DriveFish M</source>
-            <translation>المجلد الجديد في الوثائق/DriveFish M</translation>
+            <source>New folder in Documents/Newuser Storage M</source>
+            <translation>المجلد الجديد في الوثائق/Newuser Storage M</translation>
         </message>
         <message>
             <source>Use default folder</source>
@@ -6037,7 +6021,7 @@ Close and reopen the app.</source>
             <translation>التنزيل</translation>
         </message>
         <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep DriveFish M open during transfers.</source>
+            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.</source>
             <translation>تحميلات فردية وتحميلات مدخنة تدعم ملفات تصل إلى 8 جيبي. إبقاء ميغا فيش مفتوحة أثناء التحويلات.</translation>
         </message>
         <message>

@@ -368,8 +368,8 @@
             <translation>ایپ پاس کوڈ</translation>
         </message>
         <message>
-            <source>Use 8 to 32 digits. DriveFish M locks when you leave it or lock your phone.</source>
-            <translation>8 سے 32 ہندسے استعمال کریں۔ ایپ سے نکلنے یا فون لاک کرنے پر DriveFish M مقفل ہو جاتا ہے۔</translation>
+            <source>Use 8 to 32 digits. Newuser Storage M locks when you leave it or lock your phone.</source>
+            <translation>8 سے 32 ہندسے استعمال کریں۔ ایپ سے نکلنے یا فون لاک کرنے پر Newuser Storage M مقفل ہو جاتا ہے۔</translation>
         </message>
         <message>
             <source>Current app passcode</source>
@@ -395,7 +395,7 @@
     <context>
         <name>AppUnlock</name>
         <message>
-            <source>Unlock DriveFish M</source>
+            <source>Unlock Newuser Storage M</source>
             <translation>میگا فش کو کھولیں</translation>
         </message>
         <message>
@@ -1548,18 +1548,6 @@
             <translation>فولڈر کے اعمال</translation>
         </message>
         <message>
-            <source>New folder</source>
-            <translation>نیا فولڈر</translation>
-        </message>
-        <message>
-            <source>Sort and view</source>
-            <translation>ترتیب اور نظارہ</translation>
-        </message>
-        <message>
-            <source>Refresh folder</source>
-            <translation>فولڈر کو تازہ کاری کریں</translation>
-        </message>
-        <message>
             <source>Make folder available offline</source>
             <translation>فولڈر آف لائن دستیاب کریں</translation>
         </message>
@@ -1623,8 +1611,8 @@
             <translation>ڈاؤن لوڈ</translation>
         </message>
         <message>
-            <source>DriveFish M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
-            <translation>DriveFish M ایک الگ فولڈر بناتا ہے اور فائلیں اور ذیلی فولڈر اس میں نقل کرتا ہے۔ ہر فائل کا سائز زیادہ سے زیادہ 8 GiB ہو سکتا ہے۔</translation>
+            <source>Newuser Storage M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
+            <translation>Newuser Storage M ایک الگ فولڈر بناتا ہے اور فائلیں اور ذیلی فولڈر اس میں نقل کرتا ہے۔ ہر فائل کا سائز زیادہ سے زیادہ 8 GiB ہو سکتا ہے۔</translation>
         </message>
     </context>
     <context>
@@ -1664,10 +1652,6 @@
         <message>
             <source>Open with…</source>
             <translation>اس کے ساتھ کھولیں…</translation>
-        </message>
-        <message>
-            <source>Save a copy…</source>
-            <translation>ایک کاپی محفوظ کریں...</translation>
         </message>
         <message>
             <source>Add to transfer queue</source>
@@ -1718,8 +1702,8 @@
             <translation>فولڈر تک رسائی</translation>
         </message>
         <message>
-            <source>Send a copy</source>
-            <translation>ایک کاپی بھیجیں</translation>
+            <source>Share file…</source>
+            <translation>فائل شیئر کریں…</translation>
         </message>
         <message>
             <source>Open public link</source>
@@ -1880,7 +1864,7 @@
             <translation>زبان</translation>
         </message>
         <message>
-            <source>Close and reopen DriveFish M to apply a new language.</source>
+            <source>Close and reopen Newuser Storage M to apply a new language.</source>
             <translation>میگا فش کو بند کریں اور دوبارہ کھولیں تاکہ نئی زبان کا اطلاق ہو۔</translation>
         </message>
         <message>
@@ -1981,7 +1965,7 @@
             <translation>منتقلی کی رفتار کی ترتیبات لاگو نہیں کیا جا سکتا.</translation>
         </message>
         <message>
-            <source>Open DriveFish M</source>
+            <source>Open Newuser Storage M</source>
             <translation>میگا فش کھولیں</translation>
         </message>
         <message>
@@ -2049,7 +2033,7 @@
             <translation>منزل مقصود فولڈر میں پہلے ہی اس نام کا ایک فائل موجود ہے۔</translation>
         </message>
         <message>
-            <source>Downloading selected file. Keep DriveFish M open.</source>
+            <source>Downloading selected file. Keep Newuser Storage M open.</source>
             <translation>منتخب فائل ڈاؤن لوڈ. میگا فش کھلا رکھیں.</translation>
         </message>
         <message>
@@ -2109,7 +2093,7 @@
             <translation>منتقلی کی ترقی ذخیرہ تیار نہیں کر سکتے.</translation>
         </message>
         <message>
-            <source>Uploading selected file to the displayed folder. Keep DriveFish M open.</source>
+            <source>Uploading selected file to the displayed folder. Keep Newuser Storage M open.</source>
             <translation>منتخب فائل کو دکھایا گیا فولڈر میں اپ لوڈ کرنا۔ میگا فش کھلا رکھیں.</translation>
         </message>
         <message>
@@ -2121,11 +2105,11 @@
             <translation>ایک درست نیا فولڈر نام درج کریں۔</translation>
         </message>
         <message>
-            <source>Creating folder. Keep DriveFish M open.</source>
+            <source>Creating folder. Keep Newuser Storage M open.</source>
             <translation>فولڈر بنانا۔ میگا فش کو کھلا رکھیں.</translation>
         </message>
         <message>
-            <source>Updating cloud item. Keep DriveFish M open.</source>
+            <source>Updating cloud item. Keep Newuser Storage M open.</source>
             <translation>بادل کی شے کو اپ ڈیٹ کرنا۔ میگا فش کھلا رکھیں.</translation>
         </message>
         <message>
@@ -2472,7 +2456,7 @@
             <translation>صرف پڑھنا</translation>
         </message>
         <message>
-            <source>Updating selected cloud item(s). Keep DriveFish M open.</source>
+            <source>Updating selected cloud item(s). Keep Newuser Storage M open.</source>
             <translation>منتخب کردہ کلاؤڈ آئٹم کو اپ ڈیٹ کرنا۔ میگا فش کو کھلا رکھیں.</translation>
         </message>
         <message>
@@ -2626,7 +2610,7 @@
             <translation>Sailfish آلہ کی توثیق کے ساتھ محفوظ خفیہ خانے کو کھولیں.</translation>
         </message>
         <message>
-            <source>Unlock interrupted. Keep DriveFish M open and the display unlocked.</source>
+            <source>Unlock interrupted. Keep Newuser Storage M open and the display unlocked.</source>
             <translation>انلاک مقاطع.میگا فش کھلا رکھیں اور ڈسپلے غیر مقفل.</translation>
         </message>
         <message>
@@ -2934,7 +2918,7 @@
             <translation>ہم آہنگی بند کر دیا گیا ہے. سابقہ آف لائن کاپی محفوظ ہے.</translation>
         </message>
         <message>
-            <source>Sync paused. Reopen DriveFish M to retry.</source>
+            <source>Sync paused. Reopen Newuser Storage M to retry.</source>
             <translation>ہم آہنگی رک گئی۔ دوبارہ کوشش کرنے کے لئے میگا فش کھولیں۔</translation>
         </message>
         <message>
@@ -3034,7 +3018,7 @@
             <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
         </message>
         <message>
-            <source>Sailfish Share opened DriveFish M without delivering a file. Try sharing from Documents or Downloads.</source>
+            <source>Sailfish Share opened Newuser Storage M without delivering a file. Try sharing from Documents or Downloads.</source>
             <translation>سیلفش شیئر نے میگا فش کو فائل فراہم کیے بغیر کھول دیا ہے۔ دستاویزات یا ڈاؤن لوڈ سے شیئر کرنے کی کوشش کریں۔</translation>
         </message>
         <message>
@@ -3046,7 +3030,7 @@
             <translation>مزید فائلیں شامل کرنے سے پہلے زیر التواء مشترکہ اپ لوڈ کو ختم یا خارج کردیں۔</translation>
         </message>
         <message>
-            <source>DriveFish M could not read the shared items. Share a file from Documents or Downloads, or send plain text.</source>
+            <source>Newuser Storage M could not read the shared items. Share a file from Documents or Downloads, or send plain text.</source>
             <translation>میگا فش مشترکہ اشیاء کو نہیں پڑھ سکا۔ دستاویزات یا ڈاؤن لوڈ سے فائل شیئر کریں ، یا سادہ متن بھیجیں۔</translation>
         </message>
         <message>
@@ -3274,7 +3258,7 @@
             <translation>مقامی اور بادل فولڈرز کا موازنہ...</translation>
         </message>
         <message>
-            <source>Sync paused. Reopen DriveFish M to try again.</source>
+            <source>Sync paused. Reopen Newuser Storage M to try again.</source>
             <translation>ہم آہنگی روک دیا. دوبارہ کوشش کرنے کے لئے میگا فش دوبارہ کھولیں.</translation>
         </message>
         <message>
@@ -3970,7 +3954,7 @@
             <translation>ایپ پاس کوڈ کی ترتیب محفوظ نہیں کیا جا سکا.</translation>
         </message>
         <message>
-            <source>DriveFish M is locked.</source>
+            <source>Newuser Storage M is locked.</source>
             <translation>میگا فش بند ہے.</translation>
         </message>
     </context>
@@ -4001,7 +3985,7 @@
             <translation>MEGA پر سائن ان کریں</translation>
         </message>
         <message>
-            <source>DriveFish M</source>
+            <source>Newuser Storage M</source>
             <translation>میگا فش</translation>
         </message>
         <message>
@@ -4135,7 +4119,7 @@
             <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
         <message>
-            <source>This file could not be opened in DriveFish M.</source>
+            <source>This file could not be opened in Newuser Storage M.</source>
             <translation>یہ فائل میگا فش میں نہیں کھولی جا سکی۔</translation>
         </message>
         <message>
@@ -4196,7 +4180,7 @@
             <translation>اقدامات</translation>
         </message>
         <message>
-            <source>Preview in DriveFish M</source>
+            <source>Preview in Newuser Storage M</source>
             <translation>میگا فش میں پیش نظارہ</translation>
         </message>
         <message>
@@ -4773,7 +4757,7 @@
             <translation>سیشن محفوظ اسٹوریج دستیاب نہیں ہے.</translation>
         </message>
         <message>
-            <source>Another DriveFish M window is using the saved accounts.</source>
+            <source>Another Newuser Storage M window is using the saved accounts.</source>
             <translation>ایک اور میگا فش ونڈو محفوظ اکاؤنٹس کا استعمال کر رہا ہے.</translation>
         </message>
         <message>
@@ -4889,7 +4873,7 @@
             <translation>محفوظ شدہ میگا سیشن غلط ہے۔ پاس ورڈ کے ساتھ سائن ان کریں منتخب کریں۔</translation>
         </message>
         <message>
-            <source>Return to DriveFish M to finish unlocking.</source>
+            <source>Return to Newuser Storage M to finish unlocking.</source>
             <translation>کھولنے کے لئے میگا فش میں واپس جائیں.</translation>
         </message>
         <message>
@@ -4901,11 +4885,11 @@
             <translation>اس آلہ سے محفوظ لاگ ان ہٹا دیا گیا.</translation>
         </message>
         <message>
-            <source>Secure storage continuation expired. Reopen DriveFish M to retry or recover.</source>
+            <source>Secure storage continuation expired. Reopen Newuser Storage M to retry or recover.</source>
             <translation>محفوظ اسٹوریج کی مدت ختم ہو گئی ہے۔ دوبارہ کوشش کرنے یا بازیابی کے لئے میگا فش کو دوبارہ کھولیں۔</translation>
         </message>
         <message>
-            <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
+            <source>Unlock interrupted. Try again with Newuser Storage M open and the screen unlocked.</source>
             <translation>انلاک کا وقت ٹوٹ گیا ہے۔ دوبارہ کوشش کریں جب میگا فش کھلا ہو اور اسکرین کو غیر مقفل کر دیا جائے۔</translation>
         </message>
     </context>
@@ -5316,8 +5300,8 @@
             <translation>کے بارے میں</translation>
         </message>
         <message>
-            <source>DriveFish M %1</source>
-            <translation>DriveFish M %1</translation>
+            <source>Newuser Storage M %1</source>
+            <translation>Newuser Storage M %1</translation>
         </message>
         <message>
             <source>Copy diagnostic report</source>
@@ -5442,7 +5426,7 @@
     <context>
         <name>SharedUploadPage</name>
         <message>
-            <source>Upload to DriveFish M</source>
+            <source>Upload to Newuser Storage M</source>
             <translation>میگا فش پر اپ لوڈ کریں</translation>
         </message>
         <message>
@@ -5477,10 +5461,10 @@
     <context>
         <name>StartupError</name>
         <message>
-            <source>DriveFish M could not start.
+            <source>Newuser Storage M could not start.
 
 Close and reopen the app.</source>
-            <translation>DriveFish M شروع نہیں ہو سکی۔
+            <translation>Newuser Storage M شروع نہیں ہو سکی۔
 
 ایپ بند کر کے دوبارہ کھولیں۔</translation>
         </message>
@@ -5504,8 +5488,8 @@ Close and reopen the app.</source>
             <translation>Default sync folder</translation>
         </message>
         <message>
-            <source>Documents/DriveFish M</source>
-            <translation>Documents/DriveFish M</translation>
+            <source>Documents/Newuser Storage M</source>
+            <translation>Documents/Newuser Storage M</translation>
         </message>
         <message>
             <source>Reset default folders</source>
@@ -5578,7 +5562,7 @@ Close and reopen the app.</source>
             <translation>کیمرہ رول</translation>
         </message>
         <message>
-            <source>New folder in Documents/DriveFish M</source>
+            <source>New folder in Documents/Newuser Storage M</source>
             <translation>دستاویزات/میگا فش میں نیا فولڈر</translation>
         </message>
         <message>
@@ -6009,7 +5993,7 @@ Close and reopen the app.</source>
             <translation>ڈاؤن لوڈ</translation>
         </message>
         <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep DriveFish M open during transfers.</source>
+            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.</source>
             <translation>انفرادی اپ لوڈ اور محفوظ ڈاؤن لوڈ 8 GiB تک کی فائلوں کی حمایت کرتے ہیں. منتقلی کے دوران میگا فش کو کھلا رکھیں.</translation>
         </message>
         <message>

@@ -2,7 +2,7 @@
 
 ## Getting started
 
-1. Open DriveFish M and sign in to your MEGA account. Tick **Remember sign-in** if you want to save this session. Complete two-factor authentication if required, then respond to any Sailfish secure storage prompt.
+1. Open Newuser Storage M and sign in to your MEGA account. Tick **Remember sign-in** if you want to save this session. Complete two-factor authentication if required, then respond to any Sailfish secure storage prompt.
 2. Tap **Drive** and open a folder. Tap a file to preview it, or open its action menu to download it, move it, or make it available offline.
 3. Open **Offline** to view saved files and transfers. You can also configure folder sync and camera backup there.
 
@@ -12,14 +12,17 @@ Screenshots are pending.
 
 ## Using the app
 
-- **Drive** opens cloud files. Use the shortcuts for favourites, recent files, shared items, and the Rubbish Bin. Pull down for the current folder’s actions, use the three dots on a file, or press and hold to select several items.
+- **Drive** opens cloud files. Use the shortcuts for favourites, recent files, shared items, and the Rubbish Bin. Pull down to refresh, sort, or select items. The three dots open actions for a single item, including **Select item** where selection is available.
+- **Move to Rubbish Bin** submits a single-item move immediately. You can restore the item from the bin. To move an open folder, pull down and use **Folder actions → Move to Rubbish Bin**.
+- In **Photos** and **Videos**, press and hold and then tap other items to select them. Use **Actions** to add them to an album or move them to Rubbish. Inside an album, press and hold for item actions, or choose **Select items** to manage several. **Remove from album** keeps the file in Drive. **Move to Rubbish Bin** moves the actual Drive file.
+- In multi-select, use **All**, **Clear**, or **Actions** at the bottom of the view. Tap the cross to exit selection. Going back from the album chooser or a confirmation keeps the current selection. After a partial batch result, the unprocessed items stay selected.
 - **Offline** lists saved folders and files directly below the **Transfers**, **Sync and backup**, and **Offline storage** rows. Pull down to search or filter by file type. Find saved downloads in **Transfers → History**.
-- Tap a **PDF, Office document, spreadsheet, or photo** in Drive or Offline to preview it in the app. DriveFish M uses the installed Sailfish components for PDFs and photos when available. The Office preview shows extracted text or spreadsheet cell values. From the top of the preview, pull down and select **Open with…** to see the original layout, figures, and charts in a compatible app.
+- Tap a **PDF, Office document, spreadsheet, or photo** in Drive or Offline to preview it in the app. Newuser Storage M uses the installed Sailfish components for PDFs and photos when available. The Office preview shows extracted text or spreadsheet cell values. From the top of the preview, pull down and select **Open with…** to see the original layout, figures, and charts in a compatible app.
 - In a photo preview, tap the pencil at the bottom right to crop, rotate, or adjust the original image using Sailfish Gallery. In a PDF, use Sailfish Documents’ highlight and note tools, then tap the upload icon at the top of the preview. The upload choices appear after the native editor finishes writing the working copy.
 - Choose **Upload version** for a file you own whose cloud revision is still current, with MEGA versioning enabled. To keep a separate cloud file, choose a name and Drive folder under **Save a copy**. Both options need an active MEGA session. For photo editing, the installed encoder must support the format. Use a single-image JPEG, PNG, BMP, TIFF, or WebP up to 48 MiB and 50 megapixels.
-- Choose **Open with…** from a file’s actions to open Sailfish’s chooser when several handlers are available. For large files, DriveFish M saves a copy to Downloads first. **Save a copy** exports an offline file to Downloads for later use.
+- Choose **Open with…** from a file’s actions to open Sailfish’s chooser when several handlers are available. For large files, Newuser Storage M saves a copy to Downloads first. **Download…** saves a cloud file to a device folder, and **Save a copy** exports an offline file to Downloads for later use.
 - Pinch to zoom in photo and document previews. Markdown previews display headings, lists, emphasis, and code. External images and links appear as text. Source files keep their indentation and scroll sideways for long lines. Video playback depends on device codecs.
-- **Photos** in Drive collects cloud images. DriveFish M can preview supported camera RAW, and HEIC, HEIF, and HIF files use the device’s image readers.
+- **Photos** in Drive collects cloud images. Newuser Storage M can preview supported camera RAW, and HEIC, HEIF, and HIF files use the device’s image readers.
 - **Upload** lets you select files and folders together. Tap a folder to browse it, or use its selection icon to upload the entire tree. The Transfers queue accepts individual files and holds up to 256 jobs.
 - **Settings → Storage** sets the default download destination and the parent folder for new sync pairs. Choose an exact local folder when setting up a pair. The picker shows shared folders permitted by Sailjail and mounted cards. Use a card filesystem that supports Unix file ownership and permissions, such as ext4, for sync and resumable downloads.
 - **Offline storage** can move the encrypted vault into a folder on the phone or memory card, while keeping 20 GB free. The move copies the local ciphertext without contacting MEGA.

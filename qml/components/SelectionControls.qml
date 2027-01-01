@@ -34,6 +34,7 @@ Rectangle {
             height: commands.height
             horizontalPadding: app.units(6)
             text: qsTr("All")
+            Accessible.description: controls.browser.selectAllLabel
             enabled: controls.browser.canSelectMore
             onClicked: controls.browser.selectVisible()
         }

@@ -1,17 +1,19 @@
-Name: harbour-drivefishm
-# Keep the launcher, executable and installed resources under the package identity.
-%global app_identity %{name}
+Name: harbour-storagem
+# Sailfish Secrets can identify callers by their executable path. Keep the
+# launcher and executable identities stable when changing the RPM name.
+%global app_identity harbour-drivefishm
 %global __provides_exclude_from ^/usr/libexec/harbour-drivefishm/image-codecs/.*$
 # LibRaw ships beside the preview executable.
 %global __requires_exclude ^libraw_r[.]so[.][0-9]+([(]|$)
-Version: 0.39.18
+Version: 0.39.21
 Release: 1
 Summary: An unofficial Sailfish OS client for MEGA cloud storage
 Group: Qt/Qt
 License: GPL-3.0-only AND BSD-2-Clause AND BSD-3-Clause AND BSL-1.0 AND ISC AND MIT AND LGPL-2.1-only AND CC-BY-3.0
 Source0: %{name}-%{version}.tar.bz2
-URL: https://github.com/newuser124531/drivefishm
+URL: https://github.com/newuser124531/harbour-storagem
 # Replace the previous RPM while retaining its Sailjail and Qt data identities.
+Obsoletes: harbour-drivefishm < %{version}
 Obsoletes: harbour-drivefish-for-mega < %{version}
 Requires: sailfishsilica-qt5
 Requires: declarative-transferengine-qt5
@@ -70,7 +72,7 @@ c++ -std=c++17 -O2 -Wall -Wextra -Werror sdk/worker/protocol_test.cpp -o drivefi
 ./drivefish-live-test
 c++ -std=c++17 -O2 -Wall -Wextra -Werror tests/session_export_test.cpp -o drivefish-session-export-test
 ./drivefish-session-export-test
-# Treat the SDK's Qt 5.6 headers as system headers while checking DriveFish M with -Werror.
+# Treat the SDK's Qt 5.6 headers as system headers while checking Newuser Storage M with -Werror.
 qt_cflags="$(pkg-config --cflags Qt5Core)"
 qt_cflags="$(printf '%s\n' "$qt_cflags" | sed -E 's/(^|[[:space:]])-I/\1-isystem /g')"
 c++ -std=c++11 -fPIC -O2 -Wall -Wextra -Werror $qt_cflags -Isdk-artifacts/vault-crypto/include \
@@ -97,6 +99,7 @@ if [ -x sdk-artifacts/image-codecs/drivefish-preview ]; then
     install -d %{buildroot}/usr/libexec/harbour-drivefishm/image-codecs
     install -m 0755 sdk-artifacts/image-codecs/* %{buildroot}/usr/libexec/harbour-drivefishm/image-codecs/
 fi
+# Keep the existing timer name, including user overrides and persistent timer state.
 install -D -m 0644 rpm/harbour-drivefishm-sync.desktop %{buildroot}%{_datadir}/applications/harbour-drivefishm-sync.desktop
 for unit in service timer; do
     install -D -m 0644 rpm/systemd/harbour-drivefishm-sync.$unit %{buildroot}%{_prefix}/lib/systemd/user/harbour-drivefishm-sync.$unit
@@ -121,9 +124,18 @@ install -m 0644 COPYRIGHT %{buildroot}%{_datadir}/%{app_identity}/COPYRIGHT
 %{_prefix}/lib/systemd/user/harbour-drivefishm-sync.service
 %{_prefix}/lib/systemd/user/harbour-drivefishm-sync.timer
 %{_prefix}/lib/systemd/user/timers.target.wants/harbour-drivefishm-sync.timer
-%{_datadir}/icons/hicolor/*/apps/%{app_identity}.png
+%{_datadir}/icons/hicolor/*/apps/%{name}.png
 
 %changelog
+* Thu Dec 31 2026 Newuser Storage M maintainers - 0.39.21-1
+- Rename the app and RPM, refresh the launcher icon, and keep existing account and offline data identities.
+
+* Sat Dec 26 2026 DriveFish M maintainers - 0.39.20-1
+- Refine pulley menus, item actions, and multi-select navigation.
+
+* Fri Dec 25 2026 DriveFish M maintainers - 0.39.19-1
+- Fix moves to Rubbish and add selection and album actions for photos and videos.
+
 * Thu Dec 24 2026 DriveFish M maintainers - 0.39.18-1
 - Refine the photo and Office previews and render basic Markdown formatting.
 

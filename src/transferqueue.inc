@@ -860,7 +860,7 @@ void LiveAccount::postNotification(const QString& message)
     const auto service = QStringLiteral("org.freedesktop.Notifications");
     auto call = QDBusMessage::createMethodCall(service, QStringLiteral("/org/freedesktop/Notifications"),
                                                service, QStringLiteral("Notify"));
-    call.setArguments(QVariantList{QStringLiteral("DriveFish M"), uint(0), QStringLiteral("harbour-drivefishm"),
+    call.setArguments(QVariantList{QStringLiteral("Newuser Storage M"), uint(0), QStringLiteral("harbour-storagem"),
         message, QString(), QVariant::fromValue(QStringList()), QVariantMap{{"desktop-entry", "harbour-drivefishm"}}, -1});
     QDBusConnection::sessionBus().asyncCall(call, 2000);
 }

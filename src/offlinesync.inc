@@ -414,7 +414,7 @@ void LiveAccount::offlineNext(){
         return;
     }
     if(!syncAllowed()||!offline_.ready()){
-        endOffline(tr("Sync paused. Reopen DriveFish M to retry."),false,false);
+        endOffline(tr("Sync paused. Reopen Newuser Storage M to retry."),false,false);
         return;
     }
     auto& job=*offlineJob_;

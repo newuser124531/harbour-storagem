@@ -8,10 +8,19 @@ Page {
     property var browser: null
     property string folderId
     property bool rubbish: false
+    property bool mediaCollection: false
+    property string viewMode
+    property string viewTerm
     property var selectedEntries: []
     readonly property var ids: selectedEntries.map(function(entry) { return entry.id })
     readonly property bool ready: !!browser && liveAccount.folderId === folderId && ids.length > 0 &&
+        liveAccount.viewMode === viewMode && liveAccount.viewTerm === viewTerm &&
         (rubbish ? liveAccount.active && !liveAccount.busy && liveAccount.viewMode === "RUBBISH" : liveAccount.canMutate)
+    readonly property bool mediaReady: !!browser && mediaCollection && ids.length > 0 &&
+        liveAccount.viewMode === viewMode && liveAccount.viewTerm === viewTerm && liveAccount.canTrash
+    readonly property bool albumEligible: selectedEntries.length > 0 && selectedEntries.every(function(entry) {
+        return liveAccount.canAddToAlbum(entry)
+    })
     readonly property var downloads: selectedEntries.filter(function(entry) { return entry.canDownload })
     readonly property var offlineEntries: selectedEntries.filter(function(entry) { return entry.canSaveOffline })
     readonly property bool hasFavourites: selectedEntries.some(function(entry) { return entry.favourite })
@@ -20,7 +29,6 @@ Page {
     function changeFavourites(value) {
         if (!ready) return
         liveAccount.favouriteMany(ids, value)
-        browser.clearFields()
         pageStack.pop()
     }
 
@@ -32,10 +40,19 @@ Page {
     }
 
     function confirm(operation) {
-        if (!ready) return
+        if (!ready && !mediaReady) return
         var snapshot = ids.slice(0)
-        browser.clearFields()
-        pageStack.replace(Qt.resolvedUrl("FileActionDialog.qml"), {operation: operation, selectedIds: snapshot})
+        pageStack.replace(Qt.resolvedUrl("FileActionDialog.qml"), {
+            operation: operation, selectedIds: snapshot, albumId: viewMode === "ALBUM" ? viewTerm : ""
+        })
+    }
+
+    function chooseAlbum() {
+        if (!mediaReady || !albumEligible) return
+        var snapshot = ids.slice(0)
+        pageStack.replace(Qt.resolvedUrl("AlbumsPage.qml"), {
+            itemIds: snapshot, sourceView: viewMode, sourceTerm: viewTerm
+        })
     }
 
     Connections {
@@ -52,20 +69,20 @@ Page {
             WorkspaceHeading { title: qsTr("%1 selected").arg(page.ids.length); backButton: true }
             HubRow {
                 kind: "copy"; title: qsTr("Copy to…")
-                visible: !page.rubbish
+                visible: !page.rubbish && !page.mediaCollection
                 enabled: page.ready
                 onClicked: page.chooseDestination(true)
             }
             HubRow {
                 kind: "move"; title: qsTr("Move to…")
-                visible: !page.rubbish
+                visible: !page.rubbish && !page.mediaCollection
                 enabled: page.ready
                 onClicked: page.chooseDestination(false)
             }
             HubRow {
                 kind: "download"; title: qsTr("Queue downloads")
                 detail: qsTr("%1 downloadable").arg(page.downloads.length)
-                visible: !page.rubbish && liveAccount.offlineReady && page.downloads.length > 0
+                visible: !page.rubbish && !page.mediaCollection && liveAccount.offlineReady && page.downloads.length > 0
                 enabled: page.ready && !liveAccount.queueRunning
                 onClicked: {
                     liveAccount.queueDownloads(page.downloads.map(function(entry) { return entry.id }))
@@ -75,7 +92,7 @@ Page {
             }
             HubRow {
                 kind: "sync"; title: qsTr("Make available offline")
-                visible: !page.rubbish && liveAccount.offlineReady && page.offlineEntries.length > 0
+                visible: !page.rubbish && !page.mediaCollection && liveAccount.offlineReady && page.offlineEntries.length > 0
                 enabled: page.ready && liveAccount.canSync
                 onClicked: {
                     liveAccount.pinOfflineSelection(page.offlineEntries.map(function(entry) { return entry.id }))
@@ -85,21 +102,33 @@ Page {
             }
             HubRow {
                 kind: "heart"; title: qsTr("Add to favourites")
-                visible: !page.rubbish && page.hasUnfavourited
+                visible: !page.rubbish && !page.mediaCollection && page.hasUnfavourited
                 enabled: page.ready
                 onClicked: page.changeFavourites(true)
             }
             HubRow {
                 kind: "heart"; title: qsTr("Remove from favourites")
-                visible: !page.rubbish && page.hasFavourites
+                visible: !page.rubbish && !page.mediaCollection && page.hasFavourites
                 enabled: page.ready
                 onClicked: page.changeFavourites(false)
+            }
+            HubRow {
+                kind: "image"; title: qsTranslate("ItemActionsPage", "Add to album")
+                visible: page.mediaCollection && page.albumEligible
+                enabled: page.mediaReady
+                onClicked: page.chooseAlbum()
+            }
+            HubRow {
+                kind: "close"; title: qsTranslate("ItemActionsPage", "Remove from album")
+                visible: page.viewMode === "ALBUM"
+                enabled: page.mediaReady
+                onClicked: page.confirm("albumRemove")
             }
             HubRow {
                 kind: "trash"; title: qsTr("Move to Rubbish Bin")
                 destructive: true
                 visible: !page.rubbish
-                enabled: page.ready
+                enabled: page.ready || page.mediaReady
                 onClicked: page.confirm("batch")
             }
             HubRow {

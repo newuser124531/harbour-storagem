@@ -63,7 +63,7 @@ Page {
                 }
                 HubRow {
                     compactAction: true; arrow: false
-                    kind: "document"; title: qsTr("Preview in DriveFish M")
+                    kind: "document"; title: qsTr("Preview in Newuser Storage M")
                     visible: !page.entry.directory && !!page.entry.previewable
                     enabled: page.ready
                     onClicked: liveAccount.previewOffline(page.entry.copy, page.entry.id)

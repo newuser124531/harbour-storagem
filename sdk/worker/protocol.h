@@ -953,11 +953,38 @@ template<class B,class IO> int serve(B& sdk,IO& io,session::SettleTime settle=st
                             "MANAGE-PARTIAL "+std::to_string(done)+"\n"))return 3;
                 continue;
             }
+            if(!std::strncmp(cmd,"ALBUM-ITEMS ",12)){
+                const auto fields=drive::split(cmd,' ');
+                std::vector<std::string> ids;
+                if(fields.size()<4||(fields[1]!="ADD"&&fields[1]!="REMOVE")||
+                   !drive::id(fields[2])||fields[2]==views::virtualId()||!views::batchItems(fields,3,ids))return 4;
+                const auto& action=fields[1];
+                const auto& album=fields[2];
+                const bool scope=action=="ADD"?(viewKind.empty()||views::mediaCollection(viewKind)):
+                    viewKind=="ALBUM"&&viewTarget==album;
+                drive::Page selection;
+                std::size_t done=0;
+                if(scope&&window.selection(current,ids,selection)&&
+                   std::none_of(selection.entries.begin(),selection.entries.end(),[](const drive::Entry& entry){return entry.directory;})){
+                    for(const auto& id:ids){
+                        const auto result=sdk.changeAlbum(action,album,id,selection);
+                        if(result==download::Result::Fatal){io.reply("MANAGE-FAILED\n");return 7;}
+                        if(result!=download::Result::Complete)break;
+                        ++done;
+                    }
+                }
+                if(!io.reply(!done?"MANAGE-REFUSED\n":done==ids.size()?"MANAGE-OK\n":
+                            "MANAGE-PARTIAL "+std::to_string(done)+"\n"))return 3;
+                continue;
+            }
             if(!std::strncmp(cmd,"TRASHMANY ",10)){
                 std::vector<std::string> ids;if(!views::batch(cmd,ids))return 4;
                 drive::Page selection;
                 std::size_t done=0;
-                if(viewKind.empty()&&window.selection(current,ids,selection)){
+                const bool media=views::mediaCollection(viewKind);
+                if((viewKind.empty()||media)&&window.selection(current,ids,selection)&&
+                   (!media||std::none_of(selection.entries.begin(),selection.entries.end(),
+                                         [](const drive::Entry& entry){return entry.directory;}))){
                     for(const auto& id:ids){
                         manage::Command command;command.source=id;command.action=manage::Action::Trash;
                         const auto result=sdk.manageNode(selection,command);
@@ -971,11 +998,21 @@ template<class B,class IO> int serve(B& sdk,IO& io,session::SettleTime settle=st
                             "MANAGE-PARTIAL "+std::to_string(done)+"\n"))return 3;
                 continue;
             }
-            if(!std::strncmp(cmd,"RENAME ",7)||!std::strncmp(cmd,"MOVE ",5)||!std::strncmp(cmd,"COPY ",5)||!std::strncmp(cmd,"TRASH ",6)){
+            const bool currentFolder=!std::strncmp(cmd,"FOLDER-SELF ",12);
+            if(currentFolder||!std::strncmp(cmd,"RENAME ",7)||!std::strncmp(cmd,"MOVE ",5)||!std::strncmp(cmd,"COPY ",5)||!std::strncmp(cmd,"TRASH ",6)){
                 manage::Command command;
-                if(!manage::request(cmd,command))return 4;
-                const auto& page=source(command.source);
-                const bool shared=viewKind=="SHARED"&&drive::valid(current)&&current.access=="FULL"&&
+                if(!manage::request(currentFolder?cmd+12:cmd,command))return 4;
+                drive::Page parent;
+                if(currentFolder){
+                    if(command.action!=manage::Action::Rename&&command.action!=manage::Action::Trash)return 4;
+                    if(viewKind.empty()&&drive::valid(current)&&current.id==command.source&&drive::id(current.parent)){
+                        // Authorise the folder using its own listing and recheck its real parent in manageNode.
+                        parent.id=current.parent;parent.parent="-";parent.name=current.name;parent.total=1;
+                        parent.entries.emplace_back(current.id,current.name,true,0);
+                    }
+                }
+                const auto& page=currentFolder?parent:source(command.source);
+                const bool shared=!currentFolder&&viewKind=="SHARED"&&drive::valid(current)&&current.access=="FULL"&&
                     command.action!=manage::Action::Copy&&shown(command.source)&&
                     (command.action!=manage::Action::Move||shown(command.argument));
                 const auto result=shared?sdk.manageShared(page,viewTarget,command):

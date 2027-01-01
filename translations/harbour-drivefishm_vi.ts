@@ -368,8 +368,8 @@
             <translation>Mã mật khẩu ứng dụng</translation>
         </message>
         <message>
-            <source>Use 8 to 32 digits. DriveFish M locks when you leave it or lock your phone.</source>
-            <translation>Dùng từ 8 đến 32 chữ số. DriveFish M sẽ khóa khi bạn rời ứng dụng hoặc khóa điện thoại.</translation>
+            <source>Use 8 to 32 digits. Newuser Storage M locks when you leave it or lock your phone.</source>
+            <translation>Dùng từ 8 đến 32 chữ số. Newuser Storage M sẽ khóa khi bạn rời ứng dụng hoặc khóa điện thoại.</translation>
         </message>
         <message>
             <source>Current app passcode</source>
@@ -395,8 +395,8 @@
     <context>
         <name>AppUnlock</name>
         <message>
-            <source>Unlock DriveFish M</source>
-            <translation>Mở khóa DriveFish M</translation>
+            <source>Unlock Newuser Storage M</source>
+            <translation>Mở khóa Newuser Storage M</translation>
         </message>
         <message>
             <source>App passcode</source>
@@ -1548,18 +1548,6 @@
             <translation>Hành động thư mục</translation>
         </message>
         <message>
-            <source>New folder</source>
-            <translation>Dữ liệu mới</translation>
-        </message>
-        <message>
-            <source>Sort and view</source>
-            <translation>Định dạng và xem</translation>
-        </message>
-        <message>
-            <source>Refresh folder</source>
-            <translation>Tải mới thư mục</translation>
-        </message>
-        <message>
             <source>Make folder available offline</source>
             <translation>Đưa thư mục ra ngoài mạng</translation>
         </message>
@@ -1623,8 +1611,8 @@
             <translation>Tải xuống</translation>
         </message>
         <message>
-            <source>DriveFish M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
-            <translation>DriveFish M tạo một thư mục riêng rồi sao chép các tệp và thư mục con vào đó. Mỗi tệp có thể có kích thước tối đa 8 GiB.</translation>
+            <source>Newuser Storage M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
+            <translation>Newuser Storage M tạo một thư mục riêng rồi sao chép các tệp và thư mục con vào đó. Mỗi tệp có thể có kích thước tối đa 8 GiB.</translation>
         </message>
     </context>
     <context>
@@ -1664,10 +1652,6 @@
         <message>
             <source>Open with…</source>
             <translation>Mở bằng…</translation>
-        </message>
-        <message>
-            <source>Save a copy…</source>
-            <translation>Chữ lại một bản sao...</translation>
         </message>
         <message>
             <source>Add to transfer queue</source>
@@ -1718,8 +1702,8 @@
             <translation>Nhập thư mục</translation>
         </message>
         <message>
-            <source>Send a copy</source>
-            <translation>Gửi một bản sao</translation>
+            <source>Share file…</source>
+            <translation>Chia sẻ tệp…</translation>
         </message>
         <message>
             <source>Open public link</source>
@@ -1880,8 +1864,8 @@
             <translation>Ngôn ngữ</translation>
         </message>
         <message>
-            <source>Close and reopen DriveFish M to apply a new language.</source>
-            <translation>Đóng và mở lại "DriveFish M" để áp dụng một ngôn ngữ mới.</translation>
+            <source>Close and reopen Newuser Storage M to apply a new language.</source>
+            <translation>Đóng và mở lại "Newuser Storage M" để áp dụng một ngôn ngữ mới.</translation>
         </message>
         <message>
             <source>Follow Sailfish language</source>
@@ -1981,8 +1965,8 @@
             <translation>- Chưa có thể áp dụng cài đặt tốc độ chuyển.</translation>
         </message>
         <message>
-            <source>Open DriveFish M</source>
-            <translation>Mở mở DriveFish M</translation>
+            <source>Open Newuser Storage M</source>
+            <translation>Mở mở Newuser Storage M</translation>
         </message>
         <message>
             <source>Cannot disable core dumps (errno %1). No login attempted.</source>
@@ -2049,7 +2033,7 @@
             <translation>Có một tệp có tên đó đã tồn tại trong thư mục đích.</translation>
         </message>
         <message>
-            <source>Downloading selected file. Keep DriveFish M open.</source>
+            <source>Downloading selected file. Keep Newuser Storage M open.</source>
             <translation>Tải xuống tập tin được chọn.</translation>
         </message>
         <message>
@@ -2109,7 +2093,7 @@
             <translation>Chưa có thể chuẩn bị lưu trữ tiến trình chuyển nhượng.</translation>
         </message>
         <message>
-            <source>Uploading selected file to the displayed folder. Keep DriveFish M open.</source>
+            <source>Uploading selected file to the displayed folder. Keep Newuser Storage M open.</source>
             <translation>Lắp đặt tập tin được chọn vào thư mục hiển thị.</translation>
         </message>
         <message>
@@ -2121,12 +2105,12 @@
             <translation>Nhập tên thư mục mới hợp lệ.</translation>
         </message>
         <message>
-            <source>Creating folder. Keep DriveFish M open.</source>
-            <translation>Tạo thư mục, giữ cho DriveFish M mở.</translation>
+            <source>Creating folder. Keep Newuser Storage M open.</source>
+            <translation>Tạo thư mục, giữ cho Newuser Storage M mở.</translation>
         </message>
         <message>
-            <source>Updating cloud item. Keep DriveFish M open.</source>
-            <translation>Tốt hơn, giữ cho DriveFish M mở.</translation>
+            <source>Updating cloud item. Keep Newuser Storage M open.</source>
+            <translation>Tốt hơn, giữ cho Newuser Storage M mở.</translation>
         </message>
         <message>
             <source>Enter a valid new name.</source>
@@ -2471,7 +2455,7 @@
             <translation>Đọc chỉ</translation>
         </message>
         <message>
-            <source>Updating selected cloud item(s). Keep DriveFish M open.</source>
+            <source>Updating selected cloud item(s). Keep Newuser Storage M open.</source>
             <translation>Tắc cập các mục đám mây được chọn.</translation>
         </message>
         <message>
@@ -2623,8 +2607,8 @@
             <translation>Mở khóa kho lưu bằng chứng minh thiết bị SailFish.</translation>
         </message>
         <message>
-            <source>Unlock interrupted. Keep DriveFish M open and the display unlocked.</source>
-            <translation>Tháo khóa bị gián đoạn, giữ cho DriveFish M mở và màn hình được mở khóa.</translation>
+            <source>Unlock interrupted. Keep Newuser Storage M open and the display unlocked.</source>
+            <translation>Tháo khóa bị gián đoạn, giữ cho Newuser Storage M mở và màn hình được mở khóa.</translation>
         </message>
         <message>
             <source>The saved key could not open the offline vault. Your encrypted files were preserved.</source>
@@ -2931,8 +2915,8 @@
             <translation>Tiêu chuẩn đã dừng lại, bản sao trước đó được giữ trong không gian.</translation>
         </message>
         <message>
-            <source>Sync paused. Reopen DriveFish M to retry.</source>
-            <translation>Tiêu chuẩn dừng lại, mở lại "DriveFish M" để thử lại.</translation>
+            <source>Sync paused. Reopen Newuser Storage M to retry.</source>
+            <translation>Tiêu chuẩn dừng lại, mở lại "Newuser Storage M" để thử lại.</translation>
         </message>
         <message>
             <source>Could not prepare the encrypted file.</source>
@@ -3031,8 +3015,8 @@
             <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
         </message>
         <message>
-            <source>Sailfish Share opened DriveFish M without delivering a file. Try sharing from Documents or Downloads.</source>
-            <translation>SailFish chia sẻ mở DriveFish M mà không chuyển giao một tệp.</translation>
+            <source>Sailfish Share opened Newuser Storage M without delivering a file. Try sharing from Documents or Downloads.</source>
+            <translation>SailFish chia sẻ mở Newuser Storage M mà không chuyển giao một tệp.</translation>
         </message>
         <message>
             <source>Share a MEGA file or folder link.</source>
@@ -3043,8 +3027,8 @@
             <translation>Hoàn thành hoặc loại bỏ tải lên chia sẻ đang chờ đợi trước khi thêm thêm các tệp.</translation>
         </message>
         <message>
-            <source>DriveFish M could not read the shared items. Share a file from Documents or Downloads, or send plain text.</source>
-            <translation>DriveFish M không thể đọc các mục được chia sẻ. chia sẻ một tệp từ tài liệu hoặc tải xuống, hoặc gửi văn bản đơn giản.</translation>
+            <source>Newuser Storage M could not read the shared items. Share a file from Documents or Downloads, or send plain text.</source>
+            <translation>Newuser Storage M không thể đọc các mục được chia sẻ. chia sẻ một tệp từ tài liệu hoặc tải xuống, hoặc gửi văn bản đơn giản.</translation>
         </message>
         <message>
             <source>Some items could not be read. Review the files below before uploading.</source>
@@ -3271,8 +3255,8 @@
             <translation>So sánh các thư mục địa phương và đám mây...</translation>
         </message>
         <message>
-            <source>Sync paused. Reopen DriveFish M to try again.</source>
-            <translation>Tự đồng bộ dừng lại, mở lại "DriveFish M" để thử lại.</translation>
+            <source>Sync paused. Reopen Newuser Storage M to try again.</source>
+            <translation>Tự đồng bộ dừng lại, mở lại "Newuser Storage M" để thử lại.</translation>
         </message>
         <message>
             <source>Folder copy finished. %1 file(s) transferred, %2 item(s) need review.</source>
@@ -3963,8 +3947,8 @@
             <translation>- Chưa thể lưu cài đặt mật khẩu ứng dụng.</translation>
         </message>
         <message>
-            <source>DriveFish M is locked.</source>
-            <translation>- DriveFish M bị khóa rồi.</translation>
+            <source>Newuser Storage M is locked.</source>
+            <translation>- Newuser Storage M bị khóa rồi.</translation>
         </message>
     </context>
     <context>
@@ -3994,7 +3978,7 @@
             <translation>Đăng nhập vào MEGA</translation>
         </message>
         <message>
-            <source>DriveFish M</source>
+            <source>Newuser Storage M</source>
             <translation>Cá lớn</translation>
         </message>
         <message>
@@ -4128,8 +4112,8 @@
             <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
         <message>
-            <source>This file could not be opened in DriveFish M.</source>
-            <translation>Dữ liệu này không thể mở được trong "DriveFish M".</translation>
+            <source>This file could not be opened in Newuser Storage M.</source>
+            <translation>Dữ liệu này không thể mở được trong "Newuser Storage M".</translation>
         </message>
         <message>
             <source>Open with…</source>
@@ -4189,8 +4173,8 @@
             <translation>Hành động</translation>
         </message>
         <message>
-            <source>Preview in DriveFish M</source>
-            <translation>Preview trong "DriveFish M"</translation>
+            <source>Preview in Newuser Storage M</source>
+            <translation>Preview trong "Newuser Storage M"</translation>
         </message>
         <message>
             <source>Open with…</source>
@@ -4766,8 +4750,8 @@
             <translation>Chỗ lưu trữ phòng không có sẵn.</translation>
         </message>
         <message>
-            <source>Another DriveFish M window is using the saved accounts.</source>
-            <translation>Chiếc cửa sổ khác của DriveFish M đang sử dụng các tài khoản được lưu.</translation>
+            <source>Another Newuser Storage M window is using the saved accounts.</source>
+            <translation>Chiếc cửa sổ khác của Newuser Storage M đang sử dụng các tài khoản được lưu.</translation>
         </message>
         <message>
             <source>Waiting for unattended sync to finish its current operation.</source>
@@ -4882,8 +4866,8 @@
             <translation>Trình MEGA được lưu là không hiệu lực. Chọn Đăng nhập bằng mật khẩu.</translation>
         </message>
         <message>
-            <source>Return to DriveFish M to finish unlocking.</source>
-            <translation>Trở lại với "DriveFish M" để hoàn thành việc mở khóa.</translation>
+            <source>Return to Newuser Storage M to finish unlocking.</source>
+            <translation>Trở lại với "Newuser Storage M" để hoàn thành việc mở khóa.</translation>
         </message>
         <message>
             <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
@@ -4894,12 +4878,12 @@
             <translation>Lưu trữ đăng nhập được loại bỏ khỏi thiết bị này.</translation>
         </message>
         <message>
-            <source>Secure storage continuation expired. Reopen DriveFish M to retry or recover.</source>
-            <translation>Mức lưu trữ an toàn đã hết hạn, mở lại DriveFish M để thử lại hoặc phục hồi.</translation>
+            <source>Secure storage continuation expired. Reopen Newuser Storage M to retry or recover.</source>
+            <translation>Mức lưu trữ an toàn đã hết hạn, mở lại Newuser Storage M để thử lại hoặc phục hồi.</translation>
         </message>
         <message>
-            <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
-            <translation>Thử lại khi mở cửa của "DriveFish M" và màn hình được mở khóa.</translation>
+            <source>Unlock interrupted. Try again with Newuser Storage M open and the screen unlocked.</source>
+            <translation>Thử lại khi mở cửa của "Newuser Storage M" và màn hình được mở khóa.</translation>
         </message>
     </context>
     <context>
@@ -5309,8 +5293,8 @@
             <translation>Về</translation>
         </message>
         <message>
-            <source>DriveFish M %1</source>
-            <translation>DriveFish M %1</translation>
+            <source>Newuser Storage M %1</source>
+            <translation>Newuser Storage M %1</translation>
         </message>
         <message>
             <source>Copy diagnostic report</source>
@@ -5435,7 +5419,7 @@
     <context>
         <name>SharedUploadPage</name>
         <message>
-            <source>Upload to DriveFish M</source>
+            <source>Upload to Newuser Storage M</source>
             <translation>Tải lên:</translation>
         </message>
         <message>
@@ -5470,10 +5454,10 @@
     <context>
         <name>StartupError</name>
         <message>
-            <source>DriveFish M could not start.
+            <source>Newuser Storage M could not start.
 
 Close and reopen the app.</source>
-            <translation>Không thể khởi động DriveFish M.
+            <translation>Không thể khởi động Newuser Storage M.
 
 Hãy đóng rồi mở lại ứng dụng.</translation>
         </message>
@@ -5497,8 +5481,8 @@ Hãy đóng rồi mở lại ứng dụng.</translation>
             <translation>Default sync folder</translation>
         </message>
         <message>
-            <source>Documents/DriveFish M</source>
-            <translation>Documents/DriveFish M</translation>
+            <source>Documents/Newuser Storage M</source>
+            <translation>Documents/Newuser Storage M</translation>
         </message>
         <message>
             <source>Reset default folders</source>
@@ -5571,8 +5555,8 @@ Hãy đóng rồi mở lại ứng dụng.</translation>
             <translation>Chuyển hình máy ảnh</translation>
         </message>
         <message>
-            <source>New folder in Documents/DriveFish M</source>
-            <translation>Dữ liệu mới trong tài liệu/DriveFish M</translation>
+            <source>New folder in Documents/Newuser Storage M</source>
+            <translation>Dữ liệu mới trong tài liệu/Newuser Storage M</translation>
         </message>
         <message>
             <source>Use default folder</source>
@@ -6002,8 +5986,8 @@ Hãy đóng rồi mở lại ứng dụng.</translation>
             <translation>Tải xuống</translation>
         </message>
         <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep DriveFish M open during transfers.</source>
-            <translation>Lưu trữ và tải lên cá nhân hỗ trợ các tệp lên đến 8 GiB. Giữ mở DriveFish M trong quá trình chuyển nhượng.</translation>
+            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.</source>
+            <translation>Lưu trữ và tải lên cá nhân hỗ trợ các tệp lên đến 8 GiB. Giữ mở Newuser Storage M trong quá trình chuyển nhượng.</translation>
         </message>
         <message>
             <source>Transfer speed limits</source>

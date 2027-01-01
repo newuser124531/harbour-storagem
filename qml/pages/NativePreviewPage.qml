@@ -97,7 +97,7 @@ Page {
                   viewer.status === Loader.Error && page.kind === "pdf" ?
                   qsTr("This PDF preview uses the Sailfish Documents PDF viewer.") :
                   page.kind === "video" ? qsTr("This video could not be played here. Try opening it in Sailfish.") :
-                  qsTr("This file could not be opened in DriveFish M.")
+                  qsTr("This file could not be opened in Newuser Storage M.")
             color: app.muted
             wrapMode: Text.Wrap
         }

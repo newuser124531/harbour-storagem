@@ -368,7 +368,7 @@
             <translation>앱 암호</translation>
         </message>
         <message>
-            <source>Use 8 to 32 digits. DriveFish M locks when you leave it or lock your phone.</source>
+            <source>Use 8 to 32 digits. Newuser Storage M locks when you leave it or lock your phone.</source>
             <translation>숫자 8~32자리를 사용하세요. 앱을 벗어나거나 휴대전화를 잠그면 DriveFish가 잠깁니다.</translation>
         </message>
         <message>
@@ -395,7 +395,7 @@
     <context>
         <name>AppUnlock</name>
         <message>
-            <source>Unlock DriveFish M</source>
+            <source>Unlock Newuser Storage M</source>
             <translation>메가피쉬를 잠금 해제</translation>
         </message>
         <message>
@@ -1548,18 +1548,6 @@
             <translation>폴더 동작</translation>
         </message>
         <message>
-            <source>New folder</source>
-            <translation>새로운 폴더</translation>
-        </message>
-        <message>
-            <source>Sort and view</source>
-            <translation>분류 및 보기</translation>
-        </message>
-        <message>
-            <source>Refresh folder</source>
-            <translation>리프레저 폴더</translation>
-        </message>
-        <message>
             <source>Make folder available offline</source>
             <translation>폴더를 오프라인에서 사용할 수 있도록</translation>
         </message>
@@ -1623,7 +1611,7 @@
             <translation>다운로드</translation>
         </message>
         <message>
-            <source>DriveFish M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
+            <source>Newuser Storage M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
             <translation>DriveFish는 별도의 폴더를 만들고 파일과 하위 폴더를 그곳에 복사합니다. 파일 하나당 최대 8 GiB까지 지원합니다.</translation>
         </message>
     </context>
@@ -1664,10 +1652,6 @@
         <message>
             <source>Open with…</source>
             <translation>연결 프로그램…</translation>
-        </message>
-        <message>
-            <source>Save a copy…</source>
-            <translation>복사본을 저장해두세요</translation>
         </message>
         <message>
             <source>Add to transfer queue</source>
@@ -1718,8 +1702,8 @@
             <translation>폴더 액세스</translation>
         </message>
         <message>
-            <source>Send a copy</source>
-            <translation>복사본을 보내</translation>
+            <source>Share file…</source>
+            <translation>파일 공유…</translation>
         </message>
         <message>
             <source>Open public link</source>
@@ -1880,7 +1864,7 @@
             <translation>언어</translation>
         </message>
         <message>
-            <source>Close and reopen DriveFish M to apply a new language.</source>
+            <source>Close and reopen Newuser Storage M to apply a new language.</source>
             <translation>메가피쉬를 닫고 다시 열면 새로운 언어를 적용할 수 있습니다.</translation>
         </message>
         <message>
@@ -1981,7 +1965,7 @@
             <translation>전송 속도 설정을 적용할 수 없었습니다.</translation>
         </message>
         <message>
-            <source>Open DriveFish M</source>
+            <source>Open Newuser Storage M</source>
             <translation>메가피쉬를 열</translation>
         </message>
         <message>
@@ -2049,7 +2033,7 @@
             <translation>그 이름의 파일은 이미 목적지 폴더에 있습니다.</translation>
         </message>
         <message>
-            <source>Downloading selected file. Keep DriveFish M open.</source>
+            <source>Downloading selected file. Keep Newuser Storage M open.</source>
             <translation>선택된 파일을 다운로드하고, 메가피쉬를 열어두세요.</translation>
         </message>
         <message>
@@ -2109,7 +2093,7 @@
             <translation>전송 진행 저장장치를 준비할 수 없습니다.</translation>
         </message>
         <message>
-            <source>Uploading selected file to the displayed folder. Keep DriveFish M open.</source>
+            <source>Uploading selected file to the displayed folder. Keep Newuser Storage M open.</source>
             <translation>선택된 파일을 표시된 폴더에 업로드합니다. 메가피쉬를 개방하도록 합니다.</translation>
         </message>
         <message>
@@ -2121,11 +2105,11 @@
             <translation>유효한 새로운 폴더 이름을 입력하세요.</translation>
         </message>
         <message>
-            <source>Creating folder. Keep DriveFish M open.</source>
+            <source>Creating folder. Keep Newuser Storage M open.</source>
             <translation>메가피쉬를 열어두세요</translation>
         </message>
         <message>
-            <source>Updating cloud item. Keep DriveFish M open.</source>
+            <source>Updating cloud item. Keep Newuser Storage M open.</source>
             <translation>클라우드 아이템 업데이트 해</translation>
         </message>
         <message>
@@ -2471,7 +2455,7 @@
             <translation>읽기만</translation>
         </message>
         <message>
-            <source>Updating selected cloud item(s). Keep DriveFish M open.</source>
+            <source>Updating selected cloud item(s). Keep Newuser Storage M open.</source>
             <translation>선택된 클라우드 아이템을 업데이트합니다. 메가피쉬를 개방하도록 합니다.</translation>
         </message>
         <message>
@@ -2623,7 +2607,7 @@
             <translation>Sailfish 장치 인증으로 저장된 트로프를 열어요</translation>
         </message>
         <message>
-            <source>Unlock interrupted. Keep DriveFish M open and the display unlocked.</source>
+            <source>Unlock interrupted. Keep Newuser Storage M open and the display unlocked.</source>
             <translation>메가피쉬를 열어 디스플레이를 잠금 해제해</translation>
         </message>
         <message>
@@ -2931,7 +2915,7 @@
             <translation>동기화 중단됐습니다. 이전 버전은 오프라인으로 보관되어 있습니다.</translation>
         </message>
         <message>
-            <source>Sync paused. Reopen DriveFish M to retry.</source>
+            <source>Sync paused. Reopen Newuser Storage M to retry.</source>
             <translation>시크네이션이 중단됐어 메가피쉬를 다시 열고</translation>
         </message>
         <message>
@@ -3031,7 +3015,7 @@
             <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
         </message>
         <message>
-            <source>Sailfish Share opened DriveFish M without delivering a file. Try sharing from Documents or Downloads.</source>
+            <source>Sailfish Share opened Newuser Storage M without delivering a file. Try sharing from Documents or Downloads.</source>
             <translation>Sailfish 공유는 메가피쉬를 열고 파일을 제공하지 않고서 공유하는 데 사용하세요.</translation>
         </message>
         <message>
@@ -3043,7 +3027,7 @@
             <translation>추가 파일을 추가하기 전에 대기중 공유 업로드를 완료하거나 폐기하십시오.</translation>
         </message>
         <message>
-            <source>DriveFish M could not read the shared items. Share a file from Documents or Downloads, or send plain text.</source>
+            <source>Newuser Storage M could not read the shared items. Share a file from Documents or Downloads, or send plain text.</source>
             <translation>메가피쉬는 공유된 항목을 읽을 수 없었습니다. 문서 또는 다운로드에서 파일을 공유하거나 순수한 텍스트를 전송하십시오.</translation>
         </message>
         <message>
@@ -3271,7 +3255,7 @@
             <translation>로컬 폴더와 클라우드 폴더를 비교하면...</translation>
         </message>
         <message>
-            <source>Sync paused. Reopen DriveFish M to try again.</source>
+            <source>Sync paused. Reopen Newuser Storage M to try again.</source>
             <translation>시크네이션이 중단됐어 메가피쉬를 다시 열고</translation>
         </message>
         <message>
@@ -3963,7 +3947,7 @@
             <translation>앱 암호 설정을 저장할 수 없었습니다.</translation>
         </message>
         <message>
-            <source>DriveFish M is locked.</source>
+            <source>Newuser Storage M is locked.</source>
             <translation>메가피쉬는 잠겨있어요</translation>
         </message>
     </context>
@@ -3994,7 +3978,7 @@
             <translation>MEGA에 로그인</translation>
         </message>
         <message>
-            <source>DriveFish M</source>
+            <source>Newuser Storage M</source>
             <translation>메가피쉬</translation>
         </message>
         <message>
@@ -4128,7 +4112,7 @@
             <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
         <message>
-            <source>This file could not be opened in DriveFish M.</source>
+            <source>This file could not be opened in Newuser Storage M.</source>
             <translation>이 파일은 메가피쉬에서 열 수 없었습니다.</translation>
         </message>
         <message>
@@ -4189,7 +4173,7 @@
             <translation>행동</translation>
         </message>
         <message>
-            <source>Preview in DriveFish M</source>
+            <source>Preview in Newuser Storage M</source>
             <translation>메가피쉬에서 미리보기</translation>
         </message>
         <message>
@@ -4766,7 +4750,7 @@
             <translation>보안 세션 저장 장치가 없습니다.</translation>
         </message>
         <message>
-            <source>Another DriveFish M window is using the saved accounts.</source>
+            <source>Another Newuser Storage M window is using the saved accounts.</source>
             <translation>또 다른 메가피쉬 창은 저장된 계정을 사용하고 있습니다.</translation>
         </message>
         <message>
@@ -4882,7 +4866,7 @@
             <translation>저장된 MEGA 세션은 무효입니다. 비밀번호로 로그인하세요</translation>
         </message>
         <message>
-            <source>Return to DriveFish M to finish unlocking.</source>
+            <source>Return to Newuser Storage M to finish unlocking.</source>
             <translation>메가피쉬로 돌아가 잠금을 풀을 수 있게 해</translation>
         </message>
         <message>
@@ -4894,11 +4878,11 @@
             <translation>이 장치에서 저장된 로그인 삭제</translation>
         </message>
         <message>
-            <source>Secure storage continuation expired. Reopen DriveFish M to retry or recover.</source>
+            <source>Secure storage continuation expired. Reopen Newuser Storage M to retry or recover.</source>
             <translation>보안 저장 기간이 만료됐습니다. 메가피쉬를 다시 열고 복구하세요.</translation>
         </message>
         <message>
-            <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
+            <source>Unlock interrupted. Try again with Newuser Storage M open and the screen unlocked.</source>
             <translation>잠금 해제 중단된 상태입니다. 메가피쉬를 열어 화면을 열고 다시 시도해보세요.</translation>
         </message>
     </context>
@@ -5309,8 +5293,8 @@
             <translation>에 관한 것</translation>
         </message>
         <message>
-            <source>DriveFish M %1</source>
-            <translation>DriveFish M %1</translation>
+            <source>Newuser Storage M %1</source>
+            <translation>Newuser Storage M %1</translation>
         </message>
         <message>
             <source>Copy diagnostic report</source>
@@ -5435,7 +5419,7 @@
     <context>
         <name>SharedUploadPage</name>
         <message>
-            <source>Upload to DriveFish M</source>
+            <source>Upload to Newuser Storage M</source>
             <translation>메가피쉬에 업로드</translation>
         </message>
         <message>
@@ -5470,7 +5454,7 @@
     <context>
         <name>StartupError</name>
         <message>
-            <source>DriveFish M could not start.
+            <source>Newuser Storage M could not start.
 
 Close and reopen the app.</source>
             <translation>DriveFish를 시작할 수 없습니다.
@@ -5497,8 +5481,8 @@ Close and reopen the app.</source>
             <translation>Default sync folder</translation>
         </message>
         <message>
-            <source>Documents/DriveFish M</source>
-            <translation>Documents/DriveFish M</translation>
+            <source>Documents/Newuser Storage M</source>
+            <translation>Documents/Newuser Storage M</translation>
         </message>
         <message>
             <source>Reset default folders</source>
@@ -5571,7 +5555,7 @@ Close and reopen the app.</source>
             <translation>카메라 롤</translation>
         </message>
         <message>
-            <source>New folder in Documents/DriveFish M</source>
+            <source>New folder in Documents/Newuser Storage M</source>
             <translation>문서/메가피쉬의 새로운 폴더</translation>
         </message>
         <message>
@@ -6002,7 +5986,7 @@ Close and reopen the app.</source>
             <translation>다운로드</translation>
         </message>
         <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep DriveFish M open during transfers.</source>
+            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.</source>
             <translation>개인 업로드 및 저장된 다운로드는 8 GiB까지의 파일을 지원합니다. 전송 중에 메가피쉬를 열려있게하십시오.</translation>
         </message>
         <message>

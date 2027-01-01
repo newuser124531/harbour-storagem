@@ -11,7 +11,7 @@ Page {
             id:settings;width:parent.width;spacing:Theme.paddingSmall
             PageHeader { title:qsTr("Transfers") }
             HubRow { kind:"storage";title:qsTr("Download location");detail:qsTr("Downloads");arrow:false;enabled:false }
-            Label { x:Theme.horizontalPageMargin;width:parent.width-2*x;text:qsTr("Individual uploads and saved downloads support files up to 8 GiB. Keep DriveFish M open during transfers.");font.pixelSize:Theme.fontSizeSmall;color:app.muted;wrapMode:Text.Wrap }
+            Label { x:Theme.horizontalPageMargin;width:parent.width-2*x;text:qsTr("Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.");font.pixelSize:Theme.fontSizeSmall;color:app.muted;wrapMode:Text.Wrap }
             HubRow {
                 kind: "settings"
                 title: qsTr("Transfer speed limits")

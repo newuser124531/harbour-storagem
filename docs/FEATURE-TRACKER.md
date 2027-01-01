@@ -1,10 +1,10 @@
-# DriveFish M feature tracker
+# Newuser Storage M feature tracker
 
-Release version `0.39.18`
+Release version `0.39.21`
 
-Reviewed on **24 December 2026** against the **DriveFish M 0.39.18** source. Feature numbers follow the original 0.13.0 list. Streaming (#40) is optional. Chat and calls (#89) remain excluded. [Changelog](../CHANGELOG.md) · [Jolla release checks](RELEASE-CHECKLIST.md)
+Reviewed on **1 January 2027** against the **Newuser Storage M 0.39.21** source. Feature numbers follow the original 0.13.0 list. Streaming (#40) is optional. Chat and calls (#89) remain excluded. [Changelog](../CHANGELOG.md) · [Jolla release checks](RELEASE-CHECKLIST.md)
 
-DriveFish M’s platform integration covers native Sailfish link handling and sharing. Confirm both paths with the app closed and running on the Jolla before the public release.
+Newuser Storage M’s platform integration covers native Sailfish link handling and sharing. Confirm both paths with the app closed and running on the Jolla before the public release.
 
 | Scope | Implemented | Partial | Missing | Total |
 | --- | ---: | ---: | ---: | ---: |
@@ -13,7 +13,7 @@ DriveFish M’s platform integration covers native Sailfish link handling and sh
 
 **Implemented** means this version contains a user-facing workflow. **Partial** means a substantive part of the target remains open. **Missing** means the requested workflow is absent. Excluded #89 and release gate #90 are outside the totals.
 
-**Verification.** Earlier versions passed two-way sync on the Jolla and host checks for isolated MP4 decoding, native share payloads, and 20-item upload batches. The 0.39.4 ARM64 RPM and release checks passed on the Mac. For 0.39.5, the patched LibRaw built on the host, reproduced the existing DNG preview, and extracted a preview from a Fujifilm X-T20 RAF. The photo editor button, Office previews, and lack of Markdown formatting were reported on the Jolla in 0.39.17. Host checks cover Markdown rendering, native editor wiring, and upload dispatch. The 0.39.18 ARM64 build and on-device checks remain pending. [Release checklist](RELEASE-CHECKLIST.md)
+**Verification.** Earlier versions passed two-way sync on the Jolla and host checks for isolated MP4 decoding, native share payloads, and 20-item upload batches. The 0.39.4 ARM64 RPM and release checks passed on the Mac. For 0.39.5, the patched LibRaw built on the host, reproduced the existing DNG preview, and extracted a preview from a Fujifilm X-T20 RAF. Host checks cover folder commands, selection after navigation, cancellation, partial completion across pages, and public link metadata. The first 0.39.21 ARM64 build stopped on a Qt 5.6 selection-list type mismatch. The source fix is in place. A successful ARM64 build and on-device checks remain pending. The renamed RPM retains the original launcher ID, executable path, sandbox, sign-in, vault, and sync identities. Verify the in-place upgrade and Harpoon behaviour on the Jolla. [Release checklist](RELEASE-CHECKLIST.md)
 
 ## Necessary features
 
@@ -23,7 +23,7 @@ DriveFish M’s platform integration covers native Sailfish link handling and sh
 | ---: | --- | --- | --- |
 | 1 | Continuous scrolling in large folders | Implemented | Scroll forward or backward to load adjacent pages without switching windows. The rolling cache retains up to 288 rows. |
 | 2 | Select across pages | Implemented | Press and hold to toggle a file or folder in Drive and Rubbish Bin. Retains up to 24 selected handles across scroll pages. The selection bar and pulley can add the current items without dropping selections from earlier pages. Batch operations revalidate each handle. |
-| 3 | Batch actions on more than eight items | Implemented | Drive and Rubbish Bin selections accept up to 24 items. Select all is available when the entire list fits. Larger folders offer selection up to the limit. The action page shows operations appropriate to the current view. |
+| 3 | Batch actions on more than eight items | Implemented | Select up to 24 items in Drive, Photos, Videos, albums, and Rubbish Bin. Enter selection from the pulley or the three dots. Backing out of a chooser or confirmation retains the selection. After a partial batch result, unprocessed items remain selected. |
 | 4 | Tappable folder breadcrumbs | Implemented | Tap an ancestor to return to it in Drive and supported shared-folder navigation. Drive and Offline use the native Sailfish page stack for swipe-back. |
 | 5 | Remember sort and layout per folder | Implemented | Owned Drive folders remember sort and list or grid layout per account. |
 | 6 | Filter search to files or folders | Implemented | All, Files, and Folders are available. |
@@ -71,7 +71,7 @@ Source evidence [Transfer queue](../src/transferqueue.inc) · [Upload picker](..
 
 | # | Target | Status | Coverage and remaining work |
 | ---: | --- | --- | --- |
-| 37 | View PDF in-app | Implemented | Tapping a PDF opens the installed Sailfish Documents page inside DriveFish M. Notes and highlights can be exported as a MEGA version or copy. The fallback uses the Sailfish PDF renderer for viewing. |
+| 37 | View PDF in-app | Implemented | Tapping a PDF opens the installed Sailfish Documents page inside Newuser Storage M. Notes and highlights can be exported as a MEGA version or copy. The fallback uses the Sailfish PDF renderer for viewing. |
 | 38 | Play audio in-app | Implemented | The isolated media player plays supported local or streamed audio through GStreamer. |
 | 39 | Play video in-app | Partial | The isolated decoder plays supported video in-app. **Open with…** opens the video in a system handler. Verify the original MP4 and other codecs on the Jolla. |
 | 42 | Load thumbnails while scrolling | Implemented | The grid updates thumbnail requests as rows enter view. It uses a rolling cache. Folder navigation remains bounded as in #1. |
@@ -94,7 +94,7 @@ Source evidence [Transfer queue](../src/transferqueue.inc) · [Upload picker](..
 | 53 | Create a download-only pair | Implemented | Download-only is available alongside two-way and upload-only. |
 | 54 | Sync promptly on file changes | Implemented | Opted-in unattended sync watches eligible pairs for coalesced local filesystem and MEGA changes while the phone is awake and the foreground app is closed. The schedule covers changes beyond the watcher limits and catches up after wake. Immediate sync during hardware suspend requires OS wake support. Jolla verification is pending. |
 | 55 | Sync with the screen locked or off | Implemented | The opted-in service can run while the phone is awake and Sailfish Secrets supplies the selected account credential without prompting. Verify lock and screen-off behaviour on the Jolla. |
-| 56 | Sync after closing the app or rebooting | Implemented | The user timer now catches up after boot and wake. Once the device is unlocked, the opted-in account can sync if Sailfish Secrets supplies its credential without prompting. Restart without opening DriveFish M needs Jolla qualification. |
+| 56 | Sync after closing the app or rebooting | Implemented | The user timer now catches up after boot and wake. Once the device is unlocked, the opted-in account can sync if Sailfish Secrets supplies its credential without prompting. Restart without opening Newuser Storage M needs Jolla qualification. |
 | 57 | Keep both sync-conflict versions side by side | Implemented | Keep both saves the local revision under a separate name and downloads the cloud revision under the original name. |
 | 58 | Compare conflict versions before resolving | Implemented | Shows local and cloud sizes and modification times where available. Compare supported text, images, and Office text side by side in private RAM, up to 8 MiB per file. |
 | 59 | Persistent per-folder log of transfers, skips, and failures | Implemented | The encrypted per-folder journal retains up to 12 runs within a 384 KiB catalogue budget per rule. Open an individual run to browse transferred, skipped, and failed paths. Totals disclose any paths omitted at the storage limit, including for older records. |
@@ -136,8 +136,8 @@ Source evidence [Link handling](../src/linkactivation.h) · [Cloud and share act
 | 82 | Create a MEGA account in-app | Implemented | Create a MEGA account and paste the confirmation link from the email in-app. Sign in after confirmation. The website remains accessible from the same screen. |
 | 83 | Change the password or recover an account | Implemented | Native password change supports the current password and 2FA. Native recovery validates the emailed link and recovery key before changing the password. Other recovery paths open on MEGA. |
 | 84 | Enable or disable MEGA 2FA in-app | Implemented | Account security shows a setup key and accepts a rotating authenticator code to enable or disable MEGA 2FA. |
-| 85 | Set a separate DriveFish M app passcode | Implemented | Settings offers an optional 8–32 digit local app lock. The foreground session and previews close when it locks. |
-| 86 | View and revoke other MEGA sessions | Implemented | Lists active sessions and allows individual sign-out. New sessions use the DriveFish M client name. On a normal close the app attempts to end its idle, unsaved password session. Verify on the Jolla. Older sessions may require individual sign-out. |
+| 85 | Set a separate Newuser Storage M app passcode | Implemented | Settings offers an optional 8–32 digit local app lock. The foreground session and previews close when it locks. |
+| 86 | View and revoke other MEGA sessions | Implemented | Lists active sessions and allows individual sign-out. New sessions use the Newuser Storage M client name. On a normal close the app attempts to end its idle, unsaved password session. Verify on the Jolla. Older sessions may require individual sign-out. |
 | 87 | Manage plans, subscriptions, and billing | Implemented | Shows SDK prices, the current plan and expiry, and reported subscription status, billing cycle, renewal date, and provider. Purchases and subscription changes open through MEGA, Google Play, or Apple. |
 | 88 | Use a translated interface | Implemented | Includes all 47 DeejayFish language choices. Each catalogue covers 1,713 Qt messages. Use Preferences in the Settings pulley to select a language or follow Sailfish. Native-speaker review and device checks remain. |
 
@@ -149,14 +149,14 @@ Source evidence [Saved accounts](../qml/pages/SavedAccountsPage.qml) · [Registr
 | ---: | --- | --- | --- |
 | 40 | Stream cloud audio or video | Implemented | Cloud streaming remains available for supported formats and codecs. Downloaded-file playback remains available independently. |
 | 41 | HEIC, RAW, and animated GIF previews | Partial | LibRaw handles supported camera RAW in the bounded helper. GIF animation keeps its size and frame limits. HEIC uses an installed Sailfish image handler. Use Open in Sailfish to hand off a file to a compatible system app when the in-app preview is unavailable. Native qualification remains pending. |
-| 44 | MEGA album browsing, editing, and sharing | Implemented | Browse, create, rename, and delete albums, add pictures, manage contents and covers, and create or revoke public album links. Verify album links with a signed-out browser. |
+| 44 | MEGA album browsing, editing, and sharing | Implemented | Browse, create, rename, and delete albums. Add or remove photos and videos individually or in batches, manage covers, and create or revoke public album links. Verify album links with a signed-out browser. |
 | 78 | Manage contacts and verify their credentials | Implemented | Manage contacts and requests, show the MEGA fingerprint, and verify it after comparing through a trusted channel. Verify the full workflow with two accounts. |
 
 Source evidence [Image preview](../src/sharing.inc) · [Bundled image decoder](../image-preview/main.cpp) · [Albums](../qml/pages/AlbumsPage.qml) · [Contact verification](../qml/pages/ContactSecurityPage.qml)
 
 ## Excluded features and release gate
 
-| # | Target | Scope | 0.39.18 status |
+| # | Target | Scope | 0.39.21 status |
 | ---: | --- | --- | --- |
 | 89 | Chat, voice calls, and video calls | Excluded | **Removed in 0.21.0 and still excluded.** The app, worker, and packaging omit chat, calling, and meeting-link handling. |
 | 90 | Qualify for everyday use on a primary account | Release gate | **Pending.** Confirm native installation and live account isolation, recovery, offline edits, interruption handling, permissions, and unattended sync on the Jolla. |
@@ -168,14 +168,45 @@ Source evidence [Release device checks](RELEASE-CHECKLIST.md)
 | Targets | Assessment |
 | --- | --- |
 | #88 | DeejayFish’s language list is recorded in [languages.json](../translations/languages.json). The Qt message audit checks all shipped catalogues for missing keys and changed placeholders. Linguistic review and testing on the phone remain. |
-| #22, #23 | Parallel transfers now have independent checkpoints, and one-shot copies keep an encrypted record of the destination and file outcomes. Upload checkpoint lifetime depends on MEGA. An upload interrupted during staging can retry because DriveFish M has yet to authorise a cloud write. The pinned SDK does not expose a server-side idempotency key or a commit-status query for this upload workflow after authorisation. A matching destination can complete the copy without another write. Other outcomes require explicit approval. [Pinned MEGA SDK API](https://raw.githubusercontent.com/meganz/sdk/8576e539c973fb718951ce7e0f36025b3f39833b/include/megaapi.h) |
+| #22, #23 | Parallel transfers now have independent checkpoints, and one-shot copies keep an encrypted record of the destination and file outcomes. Upload checkpoint lifetime depends on MEGA. An upload interrupted during staging can retry because Newuser Storage M has yet to authorise a cloud write. The pinned SDK does not expose a server-side idempotency key or a commit-status query for this upload workflow after authorisation. A matching destination can complete the copy without another write. Other outcomes require explicit approval. [Pinned MEGA SDK API](https://raw.githubusercontent.com/meganz/sdk/8576e539c973fb718951ce7e0f36025b3f39833b/include/megaapi.h) |
 | #34, #45, #46 | A picker for permitted files and a chooser for compatible handlers are feasible. Sailfish’s documented handoff can already show a chooser, depending on handlers. Sailfish documents file handoff and per-app file permissions. A live drive can be exposed where the FUSE runtime, mount permissions, and receiving app allow it. A native live location in arbitrary pickers would require a Sailfish provider API or support from each picker. [Sailfish URL and file handling](https://docs.sailfishos.org/Reference/Core_Areas_and_APIs/Apps_and_MW/URLs_and_Files/) · [Sailfish application permissions](https://docs.sailfishos.org/Develop/Apps/Application_Permissions/) |
 | #54, #56 | The background service keeps an authenticated watcher during bounded awake sessions. The schedule restarts the watcher and catches up on wake. Immediate delivery during suspend depends on supported wake or push infrastructure. The pinned SDK documents Android and iOS push types, with no Sailfish type listed. A powered-off phone cannot sync. The current encrypted-home and credentials design requires first device unlock after reboot. [Sailfish data encryption](https://docs.sailfishos.org/Support/Help_Articles/Encryption_of_User_Data/) · [systemd timer wake behaviour](https://www.freedesktop.org/software/systemd/man/252/systemd.timer.html) · [Pinned MEGA SDK API](https://github.com/meganz/sdk/blob/8576e539c973fb718951ce7e0f36025b3f39833b/include/megaapi.h) |
 | #87 | Native plan information is available through the pinned SDK. Subscription changes depend on MEGA and the payment channel. Subscriptions billed by a store can require management through that store. [Pinned MEGA SDK API](https://github.com/meganz/sdk/blob/8576e539c973fb718951ce7e0f36025b3f39833b/include/megaapi.h) · [MEGA recovery white paper](https://megalink.nz/SecurityWhitepaper.pdf#page=21) · [MEGA Google Play subscription information](https://play.google.com/store/apps/details?id=mega.privacy.android.app) |
 
-All 84 necessary targets now have an implementation path in source. Three remain partial. MP4 stability and codec compatibility need Jolla verification. Retry after an inconclusive cloud write and live integration with arbitrary pickers depend on capabilities outside DriveFish M. Immediate sync during hardware suspend still depends on platform support. Platform, account and payment limits constrain the guarantees described above.
+All 84 necessary targets now have an implementation path in source. Three remain partial. MP4 stability and codec compatibility need Jolla verification. Retry after an inconclusive cloud write and live integration with arbitrary pickers depend on capabilities outside Newuser Storage M. Immediate sync during hardware suspend still depends on platform support. Platform, account and payment limits constrain the guarantees described above.
 
 ## Next version
+
+### Usability backlog
+
+The interaction audit used the 0.39.19 source package. The 28 Jolla screenshots show 0.39.18. The screenshots show the Office pulley opening, and the maintainer confirmed that **Open with…** launches a viewer on the Jolla.
+
+#### Implemented in 0.39.20, pending Jolla verification
+
+- [x] **Start multi-select from the three dots.** Put **Select item** near the top wherever selection is supported, including Drive, Photos, Videos, albums, and Rubbish. Apply the selection when the originating view becomes active. The current action can run before the back transition completes.
+- [x] **Keep the selection while deciding.** Preserve the batch when the user backs out of confirmation or the album picker. Retain the items still needing attention after a partial result. Make the count and selection limit visible, with distinct controls to select all, clear the selection, and exit selection mode.
+- [x] **Make the pulley contextual.** Put **Select items**, **Sort and view**, and **Refresh** directly in the pulley where they apply, including Refresh inside owned folders. Show selection actions while selecting. Preserve **Albums** in Photos and Videos and keep **Empty Rubbish Bin** in Rubbish with confirmation.
+- [x] **Make the three-dot list easier to scan.** Open the item’s actions directly and put the frequent actions first. Use **Download…** for a device copy, **Share file…** for sending the file, and **Make available offline** for keeping an encrypted copy. Keep the list compact and make destructive actions distinct.
+- [x] **Keep album actions consistent.** Keep **Remove from album**, **Move to Rubbish Bin**, and **Select items** easy to find on a long press. Use the same removal behaviour from the three dots. Once submitted, removal should finish after the user goes back and the original file should remain in Drive.
+- [x] Offer **Remove public album link** only for albums that have a public link. Refresh the action after creating or removing a link.
+- [x] Add **Rename** and **Move to Rubbish Bin** to the open folder’s **Folder actions** when the user can change it. After a successful move to Rubbish, return to its parent folder.
+- [x] **Use a consistent pulley indicator.** Check Upload and Folder access on the Jolla. Both screenshots show a full-width bright bar. Use the thin idle indicator below the notch that Drive uses, with native active menu and dialog feedback.
+
+#### Later UX improvements
+
+- [ ] Give **Retry this file** and **Run queue** distinct behaviours. Retrying one transfer should leave the other jobs queued.
+- [ ] Show the queued job’s actual download destination, including a named memory card and folder. Use the standard Downloads location for older jobs that lack a stored destination.
+- [ ] Carry the result of adding files into Transfers. Show a rejection that just happened and scope later notices to the relevant transfer or operation.
+- [ ] **Upload.** Label the destination **To MEGA** and show the current device folder under **From this device**. Keep the source breadcrumb visible in nested and empty folders. Put **Select this folder** beside the folder it selects and use the existing selection count in the confirmation.
+- [ ] **Storage.** Keep the quota slider and add a precise way to set the value on large volumes. Display destinations as a human-readable volume and relative folder, with the full path available in details. Show the selected volume’s usable limit after the reserve.
+- [ ] **State and wording.** Use **No offline files** for an empty Offline tab. Use correct folder and file plurals and omit zero counts when the other count is useful. Treat successful sign-in removal as a short-lived notice so it goes away when the user begins signing in again.
+- [ ] **Sync and backup.** Group **Sync while minimised** and **Automatic sync on Wi-Fi only** under **Automatic sync** so their relationship is clear. Keep the saved-session requirement discoverable for **Sync while locked or closed**.
+
+#### Jolla follow-up for 0.39.19
+
+- [ ] Confirm the file and folder move to Rubbish after a back swipe, including when a same-named item is already in the bin.
+- [ ] Verify file link removal visibility, the first Transfers screen after a cloud refusal, and individual and batch actions in Photos, Videos, and albums.
+- [x] The maintainer confirmed that **Open with…** launches a viewer on 0.39.18.
 
 ### Saved sign-in
 
@@ -241,6 +272,9 @@ The selected account's journal reported `removing`, pending on the same boot. Th
 | 23 December 2026 | 0.39.16 | Switched Office files to the built-in preview with a hand-off for full formatting. |
 | 24 December 2026 | 0.39.17 | Added native photo editing and PDF annotation uploads as a MEGA version or copy. |
 | 24 December 2026 | 0.39.18 | Moved the photo pencil, fixed the Office preview pulley, and added formatted Markdown previews. |
+| 26 December 2026 | 0.39.20 | Refined pulley and three-dot actions, preserved multi-select across navigation and partial results, and added actions for an open folder. |
+| 31 December 2026 | 0.39.21 | Renamed the launcher and RPM, adopted the new launcher icon, and preserved the settings, vault, and sync identities. |
+| 25 December 2026 | 0.39.19 | Fixed folder moves to Rubbish, added media and album selection actions, and used link status to show public link removal. |
 | 23 December 2026 | 0.39.11 | Recovered from explicit Secrets permission denials without repeated reboot requests and fixed the reconnect pulley indicator. |
 | 23 December 2026 | 0.39.10 | Fixed device-code callback dispatch and recorded authentication outcomes in diagnostics. |
 | 23 December 2026 | 0.39.9 | Added device-code-protected profile cleanup with opt-in offline vault deletion. Sailfish device verification remains pending. |

@@ -177,7 +177,7 @@ void LiveAccount::unlockOfflineStorage()
 void LiveAccount::storageDiagnostic(const QString& marker)
 {
     if (!backgroundSyncMode()) {
-        qWarning("DriveFish M %s",qPrintable(marker));
+        qWarning("Newuser Storage M %s",qPrintable(marker));
         const auto timestamp = QDateTime::currentDateTimeUtc().toString(Qt::ISODate);
         storageLog_.append(timestamp + QLatin1Char(' ') + marker);
         if (storageLog_.size() > 30) storageLog_.removeFirst();
@@ -212,8 +212,8 @@ bool LiveAccount::copySupportReport() const
     const auto qt = info.value(QStringLiteral("qt")).toString();
     const auto sdk = info.value(QStringLiteral("sdkVersion")).toString();
     QStringList report{
-        QStringLiteral("DriveFish M %1").arg(version),
-        QStringLiteral("Package: %1").arg(package.isEmpty() ? QStringLiteral("harbour-drivefishm %1").arg(version) : package),
+        QStringLiteral("Newuser Storage M %1").arg(version),
+        QStringLiteral("Package: %1").arg(package.isEmpty() ? QStringLiteral("harbour-storagem %1").arg(version) : package),
         QStringLiteral("MEGA SDK: %1").arg(sdk.isEmpty() ? QStringLiteral("unknown") : sdk),
         QStringLiteral("System: %1 | Architecture: %2 | Qt: %3").arg(system,architecture,qt),
         QStringLiteral("Captured: %1").arg(QDateTime::currentDateTimeUtc().toString(Qt::ISODate))
@@ -235,7 +235,7 @@ bool LiveAccount::copySupportReport() const
 void LiveAccount::openSavedVault(const QString& slot,const QByteArray& key)
 {
     if ((!foreground()&&!unattendedAuthorized_) || screenOff_ || touchLocked_) {
-        storageStatus_ = tr("Unlock interrupted. Keep DriveFish M open and the display unlocked.");
+        storageStatus_ = tr("Unlock interrupted. Keep Newuser Storage M open and the display unlocked.");
         storageDiagnostic(QStringLiteral("DRIVEFISH_VAULT_OPEN_INTERRUPTED"));
         return;
     }

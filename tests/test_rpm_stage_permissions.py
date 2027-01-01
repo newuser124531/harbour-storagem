@@ -12,12 +12,12 @@ class RpmStagePermissions(unittest.TestCase):
     def test_private_umask_build_inputs(self):
         with tempfile.TemporaryDirectory() as directory:
             stage = pathlib.Path(directory)
-            source = stage / 'harbour-drivefishm-0.0.3'
+            source = stage / 'harbour-storagem-0.0.3'
             rpm = stage / 'rpm'
             source.mkdir(mode=0o700)
             rpm.mkdir(mode=0o700)
             (source / 'sdk-artifacts').mkdir(mode=0o700)
-            spec = rpm / 'harbour-drivefishm.spec'
+            spec = rpm / 'harbour-storagem.spec'
             notice = source / 'sdk-artifacts' / 'notice.txt'
             worker = source / 'sdk-artifacts' / 'worker'
             for file in (spec, notice, worker):

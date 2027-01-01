@@ -120,8 +120,10 @@ const liveAccount = {receiveSharedItems: items =>
         backend=(ROOT/'sdk/backend/live_backend.h').read_text()
         management=(ROOT/'sdk/backend/live_management.inc').read_text().split('manageNode(const',1)[1].split('bool browse(',1)[0]
         backend+=management
-        for needle in ('mf::manage::allowed(page,command)','destination(page.id)','selected->name!=node->getName()','node->getParentHandle()!=parent->getHandle()','noCollision(target.get(),name)','api_->getRubbishNode()','api_->renameNode','api_->moveNode','returned!=handle','confirmNode(copy?returned:handle,target.getHandle()'):
+        for needle in ('mf::manage::allowed(page,command)','destination(page.id)','mf::views::matches(node.get(),*selected)','node->getParentHandle()!=parent->getHandle()','noCollision(target.get(),name)','api_->getRubbishNode()','api_->renameNode','api_->moveNode','returned!=handle','confirmNode(copy?returned:handle,target.getHandle()'):
             self.assertIn(needle,management)
+        matches=(ROOT/'sdk/drive/mega_views.h').read_text().split('bool matches(',1)[1].split('\n}',1)[0]
+        self.assertIn('entry.name==node->getName()',matches)
         self.assertNotIn('api_->remove(',management)
         shared=backend.split('manageShared(const',1)[1].split('#include "live_management.inc"',1)[0]
         self.assertEqual(backend.count('api_->remove('),1)

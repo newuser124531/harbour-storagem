@@ -368,8 +368,8 @@
             <translation>Kode aplikacije</translation>
         </message>
         <message>
-            <source>Use 8 to 32 digits. DriveFish M locks when you leave it or lock your phone.</source>
-            <translation>Upotrijebite od 8 do 32 znamenke. DriveFish M se zaključava kad napustite aplikaciju ili zaključate telefon.</translation>
+            <source>Use 8 to 32 digits. Newuser Storage M locks when you leave it or lock your phone.</source>
+            <translation>Upotrijebite od 8 do 32 znamenke. Newuser Storage M se zaključava kad napustite aplikaciju ili zaključate telefon.</translation>
         </message>
         <message>
             <source>Current app passcode</source>
@@ -395,7 +395,7 @@
     <context>
         <name>AppUnlock</name>
         <message>
-            <source>Unlock DriveFish M</source>
+            <source>Unlock Newuser Storage M</source>
             <translation>Otvorite megafiš</translation>
         </message>
         <message>
@@ -1548,18 +1548,6 @@
             <translation>Akcije u mapi</translation>
         </message>
         <message>
-            <source>New folder</source>
-            <translation>Novi složki</translation>
-        </message>
-        <message>
-            <source>Sort and view</source>
-            <translation>Sortiranje i prikaz</translation>
-        </message>
-        <message>
-            <source>Refresh folder</source>
-            <translation>Obnavljanje mapi</translation>
-        </message>
-        <message>
             <source>Make folder available offline</source>
             <translation>Obavljajte dosje na mreži</translation>
         </message>
@@ -1623,8 +1611,8 @@
             <translation>Snimke</translation>
         </message>
         <message>
-            <source>DriveFish M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
-            <translation>DriveFish M stvara zasebnu mapu i u nju kopira datoteke i podmape. Svaka datoteka može imati do 8 GiB.</translation>
+            <source>Newuser Storage M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
+            <translation>Newuser Storage M stvara zasebnu mapu i u nju kopira datoteke i podmape. Svaka datoteka može imati do 8 GiB.</translation>
         </message>
     </context>
     <context>
@@ -1664,10 +1652,6 @@
         <message>
             <source>Open with…</source>
             <translation>Otvori pomoću…</translation>
-        </message>
-        <message>
-            <source>Save a copy…</source>
-            <translation>Sačuvaj kopiju...</translation>
         </message>
         <message>
             <source>Add to transfer queue</source>
@@ -1718,8 +1702,8 @@
             <translation>Pristup dosjecima</translation>
         </message>
         <message>
-            <source>Send a copy</source>
-            <translation>Pošalji kopiju.</translation>
+            <source>Share file…</source>
+            <translation>Dijeli datoteku…</translation>
         </message>
         <message>
             <source>Open public link</source>
@@ -1880,8 +1864,8 @@
             <translation>Jezik</translation>
         </message>
         <message>
-            <source>Close and reopen DriveFish M to apply a new language.</source>
-            <translation>Završi i ponovno otvori "DriveFish M" kako bi primijenio novi jezik.</translation>
+            <source>Close and reopen Newuser Storage M to apply a new language.</source>
+            <translation>Završi i ponovno otvori "Newuser Storage M" kako bi primijenio novi jezik.</translation>
         </message>
         <message>
             <source>Follow Sailfish language</source>
@@ -1981,7 +1965,7 @@
             <translation>Ne mogu primijeniti postavke brzine prenosa.</translation>
         </message>
         <message>
-            <source>Open DriveFish M</source>
+            <source>Open Newuser Storage M</source>
             <translation>Otvoreni megafiš</translation>
         </message>
         <message>
@@ -2049,7 +2033,7 @@
             <translation>Datoteka s tim imenom već postoji u mapi odredišta.</translation>
         </message>
         <message>
-            <source>Downloading selected file. Keep DriveFish M open.</source>
+            <source>Downloading selected file. Keep Newuser Storage M open.</source>
             <translation>Sklonite odabrani datoteke.</translation>
         </message>
         <message>
@@ -2109,7 +2093,7 @@
             <translation>Ne mogu pripremiti skladište postupka prenosa.</translation>
         </message>
         <message>
-            <source>Uploading selected file to the displayed folder. Keep DriveFish M open.</source>
+            <source>Uploading selected file to the displayed folder. Keep Newuser Storage M open.</source>
             <translation>Uploadaju odabrani datoteke u prikazanim fasciklom.</translation>
         </message>
         <message>
@@ -2121,12 +2105,12 @@
             <translation>Ubaci valjan novi naziv mape.</translation>
         </message>
         <message>
-            <source>Creating folder. Keep DriveFish M open.</source>
+            <source>Creating folder. Keep Newuser Storage M open.</source>
             <translation>-Ostavite otvorenu mapa.</translation>
         </message>
         <message>
-            <source>Updating cloud item. Keep DriveFish M open.</source>
-            <translation>-DriveFish M je otvoren.</translation>
+            <source>Updating cloud item. Keep Newuser Storage M open.</source>
+            <translation>-Newuser Storage M je otvoren.</translation>
         </message>
         <message>
             <source>Enter a valid new name.</source>
@@ -2473,7 +2457,7 @@
             <translation>Čitajte samo</translation>
         </message>
         <message>
-            <source>Updating selected cloud item(s). Keep DriveFish M open.</source>
+            <source>Updating selected cloud item(s). Keep Newuser Storage M open.</source>
             <translation>Održavanje odabranih oblaka.</translation>
         </message>
         <message>
@@ -2629,7 +2613,7 @@
             <translation>Otvorite spasio trezor sa SailFish autentifikacijom uređaja.</translation>
         </message>
         <message>
-            <source>Unlock interrupted. Keep DriveFish M open and the display unlocked.</source>
+            <source>Unlock interrupted. Keep Newuser Storage M open and the display unlocked.</source>
             <translation>Otvorite otvoreno i displej je otvoren.</translation>
         </message>
         <message>
@@ -2937,7 +2921,7 @@
             <translation>Sinkronisanje je zaustavljeno.</translation>
         </message>
         <message>
-            <source>Sync paused. Reopen DriveFish M to retry.</source>
+            <source>Sync paused. Reopen Newuser Storage M to retry.</source>
             <translation>Sinkronisanje je zaustavljeno, ponovno otvorite megafiš.</translation>
         </message>
         <message>
@@ -3037,8 +3021,8 @@
             <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
         </message>
         <message>
-            <source>Sailfish Share opened DriveFish M without delivering a file. Try sharing from Documents or Downloads.</source>
-            <translation>SailFish podeli otvorila je DriveFish M bez isporuke datoteke.</translation>
+            <source>Sailfish Share opened Newuser Storage M without delivering a file. Try sharing from Documents or Downloads.</source>
+            <translation>SailFish podeli otvorila je Newuser Storage M bez isporuke datoteke.</translation>
         </message>
         <message>
             <source>Share a MEGA file or folder link.</source>
@@ -3049,7 +3033,7 @@
             <translation>Završi ili odbaci čekajući udjeljen upladaj prije dodavanja više datoteka.</translation>
         </message>
         <message>
-            <source>DriveFish M could not read the shared items. Share a file from Documents or Downloads, or send plain text.</source>
+            <source>Newuser Storage M could not read the shared items. Share a file from Documents or Downloads, or send plain text.</source>
             <translation>Ne može pročitati dijeljene stavke.</translation>
         </message>
         <message>
@@ -3277,7 +3261,7 @@
             <translation>U poređenju lokalnih i cloud složki...</translation>
         </message>
         <message>
-            <source>Sync paused. Reopen DriveFish M to try again.</source>
+            <source>Sync paused. Reopen Newuser Storage M to try again.</source>
             <translation>Sinkronisanje je zaustavljeno, ponovno otvorite megafiš.</translation>
         </message>
         <message>
@@ -3977,8 +3961,8 @@
             <translation>Ne mogu sačuvati postavku aplikacije lozinke.</translation>
         </message>
         <message>
-            <source>DriveFish M is locked.</source>
-            <translation>-DriveFish M je zaključan.</translation>
+            <source>Newuser Storage M is locked.</source>
+            <translation>-Newuser Storage M je zaključan.</translation>
         </message>
     </context>
     <context>
@@ -4008,7 +3992,7 @@
             <translation>Upis na MEGA</translation>
         </message>
         <message>
-            <source>DriveFish M</source>
+            <source>Newuser Storage M</source>
             <translation>Ugrađivanje</translation>
         </message>
         <message>
@@ -4142,8 +4126,8 @@
             <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
         <message>
-            <source>This file could not be opened in DriveFish M.</source>
-            <translation>Ta datoteka nije mogla biti otvorena u "DriveFish M".</translation>
+            <source>This file could not be opened in Newuser Storage M.</source>
+            <translation>Ta datoteka nije mogla biti otvorena u "Newuser Storage M".</translation>
         </message>
         <message>
             <source>Open with…</source>
@@ -4203,7 +4187,7 @@
             <translation>Akcije</translation>
         </message>
         <message>
-            <source>Preview in DriveFish M</source>
+            <source>Preview in Newuser Storage M</source>
             <translation>Pregled u megafiš</translation>
         </message>
         <message>
@@ -4780,8 +4764,8 @@
             <translation>Ne mogu se zadržati.</translation>
         </message>
         <message>
-            <source>Another DriveFish M window is using the saved accounts.</source>
-            <translation>-Jedan DriveFish M prozor koristi sačuvane račune.</translation>
+            <source>Another Newuser Storage M window is using the saved accounts.</source>
+            <translation>-Jedan Newuser Storage M prozor koristi sačuvane račune.</translation>
         </message>
         <message>
             <source>Waiting for unattended sync to finish its current operation.</source>
@@ -4896,8 +4880,8 @@
             <translation>Sačuvana MEGA sjednica je nevažeća.</translation>
         </message>
         <message>
-            <source>Return to DriveFish M to finish unlocking.</source>
-            <translation>Vratite se u DriveFish M da završite otvaranje.</translation>
+            <source>Return to Newuser Storage M to finish unlocking.</source>
+            <translation>Vratite se u Newuser Storage M da završite otvaranje.</translation>
         </message>
         <message>
             <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
@@ -4908,11 +4892,11 @@
             <translation>Sačuvani log-in uklonjen s ovog uređaja.</translation>
         </message>
         <message>
-            <source>Secure storage continuation expired. Reopen DriveFish M to retry or recover.</source>
-            <translation>-Opet otvorite "DriveFish M" da ponovno pokušate ili se oporavite.</translation>
+            <source>Secure storage continuation expired. Reopen Newuser Storage M to retry or recover.</source>
+            <translation>-Opet otvorite "Newuser Storage M" da ponovno pokušate ili se oporavite.</translation>
         </message>
         <message>
-            <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
+            <source>Unlock interrupted. Try again with Newuser Storage M open and the screen unlocked.</source>
             <translation>Otvorite prekid, pokušajte ponovno s otvorenim i otvaranom ekrana.</translation>
         </message>
     </context>
@@ -5323,8 +5307,8 @@
             <translation>O</translation>
         </message>
         <message>
-            <source>DriveFish M %1</source>
-            <translation>DriveFish M %1</translation>
+            <source>Newuser Storage M %1</source>
+            <translation>Newuser Storage M %1</translation>
         </message>
         <message>
             <source>Copy diagnostic report</source>
@@ -5449,8 +5433,8 @@
     <context>
         <name>SharedUploadPage</name>
         <message>
-            <source>Upload to DriveFish M</source>
-            <translation>Uploadaj na DriveFish M</translation>
+            <source>Upload to Newuser Storage M</source>
+            <translation>Uploadaj na Newuser Storage M</translation>
         </message>
         <message>
             <source>Destination</source>
@@ -5484,10 +5468,10 @@
     <context>
         <name>StartupError</name>
         <message>
-            <source>DriveFish M could not start.
+            <source>Newuser Storage M could not start.
 
 Close and reopen the app.</source>
-            <translation>DriveFish M se nije mogao pokrenuti.
+            <translation>Newuser Storage M se nije mogao pokrenuti.
 
 Zatvorite aplikaciju i ponovno je otvorite.</translation>
         </message>
@@ -5511,8 +5495,8 @@ Zatvorite aplikaciju i ponovno je otvorite.</translation>
             <translation>Default sync folder</translation>
         </message>
         <message>
-            <source>Documents/DriveFish M</source>
-            <translation>Documents/DriveFish M</translation>
+            <source>Documents/Newuser Storage M</source>
+            <translation>Documents/Newuser Storage M</translation>
         </message>
         <message>
             <source>Reset default folders</source>
@@ -5585,8 +5569,8 @@ Zatvorite aplikaciju i ponovno je otvorite.</translation>
             <translation>Snimka</translation>
         </message>
         <message>
-            <source>New folder in Documents/DriveFish M</source>
-            <translation>Novi složki u dokumentima/DriveFish M</translation>
+            <source>New folder in Documents/Newuser Storage M</source>
+            <translation>Novi složki u dokumentima/Newuser Storage M</translation>
         </message>
         <message>
             <source>Use default folder</source>
@@ -6016,7 +6000,7 @@ Zatvorite aplikaciju i ponovno je otvorite.</translation>
             <translation>Snimke</translation>
         </message>
         <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep DriveFish M open during transfers.</source>
+            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.</source>
             <translation>Posebni upari i čuvanje preuzimaju podržava datoteke do 8 GiB.</translation>
         </message>
         <message>

@@ -5,7 +5,13 @@ Page {
     id: page
     property string itemId
     property string itemName
-    readonly property bool picking: itemId !== ""
+    property var itemIds: []
+    property string sourceView
+    property string sourceTerm
+    readonly property bool batch: itemIds.length > 0
+    readonly property bool picking: itemId !== "" || batch
+    readonly property bool sourceReady: !batch || (liveAccount.canTrash &&
+        liveAccount.viewMode === sourceView && liveAccount.viewTerm === sourceTerm)
     property bool requested: false
 
     function reload() {
@@ -26,6 +32,7 @@ Page {
             if (!liveAccount.sessionActive) {
                 page.itemName = ""
                 page.itemId = ""
+                page.itemIds = []
                 if (page.status === PageStatus.Active) pageStack.pop()
             } else page.reload()
         }
@@ -39,7 +46,7 @@ Page {
             width: parent.width
             PageHeader { title: page.picking ? qsTr("Add to album") : qsTr("Albums") }
             Label {
-                visible: page.picking
+                visible: page.picking && !page.batch
                 x: Theme.horizontalPageMargin
                 width: parent.width - 2 * x
                 textFormat: Text.PlainText
@@ -63,7 +70,7 @@ Page {
             id: row
             width: parent.width
             contentHeight: Theme.itemSizeSmall
-            enabled: liveAccount.active && !liveAccount.busy
+            enabled: liveAccount.active && !liveAccount.busy && page.sourceReady
             function removeAlbum() {
                 var albumId = modelData.id
                 remorseAction(qsTr("Deleting album"), function() {
@@ -71,7 +78,10 @@ Page {
                 })
             }
             onClicked: {
-                if (page.picking) {
+                if (page.batch) {
+                    liveAccount.changeAlbumItems("ADD", modelData.id, page.itemIds)
+                    pageStack.pop()
+                } else if (page.picking) {
                     liveAccount.changeAlbum("ADD", modelData.id, page.itemId)
                     pageStack.pop()
                 } else pageStack.push(Qt.resolvedUrl("CloudBrowserPage.qml"), {
@@ -102,6 +112,7 @@ Page {
                     }
                     MenuItem {
                         text: qsTr("Remove public album link")
+                        visible: !!modelData.linked
                         onClicked: {
                             var id = modelData.id
                             row.remorseAction(qsTr("Removing album link"), function() { liveAccount.shareAlbum(id, true) })

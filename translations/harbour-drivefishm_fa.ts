@@ -368,8 +368,8 @@
             <translation>رمز عبور اپلیکیشن</translation>
         </message>
         <message>
-            <source>Use 8 to 32 digits. DriveFish M locks when you leave it or lock your phone.</source>
-            <translation>از ۸ تا ۳۲ رقم استفاده کنید. وقتی از برنامه خارج شوید یا گوشی را قفل کنید، DriveFish M قفل می‌شود.</translation>
+            <source>Use 8 to 32 digits. Newuser Storage M locks when you leave it or lock your phone.</source>
+            <translation>از ۸ تا ۳۲ رقم استفاده کنید. وقتی از برنامه خارج شوید یا گوشی را قفل کنید، Newuser Storage M قفل می‌شود.</translation>
         </message>
         <message>
             <source>Current app passcode</source>
@@ -395,7 +395,7 @@
     <context>
         <name>AppUnlock</name>
         <message>
-            <source>Unlock DriveFish M</source>
+            <source>Unlock Newuser Storage M</source>
             <translation>باز کردن مگافش</translation>
         </message>
         <message>
@@ -1548,18 +1548,6 @@
             <translation>فعالیت های پوشه</translation>
         </message>
         <message>
-            <source>New folder</source>
-            <translation>پوشه جدید</translation>
-        </message>
-        <message>
-            <source>Sort and view</source>
-            <translation>دسته بندی و مشاهده</translation>
-        </message>
-        <message>
-            <source>Refresh folder</source>
-            <translation>پوشه تازه</translation>
-        </message>
-        <message>
             <source>Make folder available offline</source>
             <translation>پوشه ها را از طریق اینترنت در دسترس قرار دهید</translation>
         </message>
@@ -1623,8 +1611,8 @@
             <translation>دانلود</translation>
         </message>
         <message>
-            <source>DriveFish M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
-            <translation>DriveFish M یک پوشهٔ جداگانه ایجاد می‌کند و فایل‌ها و زیرپوشه‌ها را در آن کپی می‌کند. اندازهٔ هر فایل می‌تواند تا 8 GiB باشد.</translation>
+            <source>Newuser Storage M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
+            <translation>Newuser Storage M یک پوشهٔ جداگانه ایجاد می‌کند و فایل‌ها و زیرپوشه‌ها را در آن کپی می‌کند. اندازهٔ هر فایل می‌تواند تا 8 GiB باشد.</translation>
         </message>
     </context>
     <context>
@@ -1664,10 +1652,6 @@
         <message>
             <source>Open with…</source>
             <translation>باز کردن با…</translation>
-        </message>
-        <message>
-            <source>Save a copy…</source>
-            <translation>یه کپی ازش نگه دار</translation>
         </message>
         <message>
             <source>Add to transfer queue</source>
@@ -1718,8 +1702,8 @@
             <translation>دسترسی به پوشه</translation>
         </message>
         <message>
-            <source>Send a copy</source>
-            <translation>یه کپی بفرست</translation>
+            <source>Share file…</source>
+            <translation>هم‌رسانی فایل…</translation>
         </message>
         <message>
             <source>Open public link</source>
@@ -1880,7 +1864,7 @@
             <translation>زبان</translation>
         </message>
         <message>
-            <source>Close and reopen DriveFish M to apply a new language.</source>
+            <source>Close and reopen Newuser Storage M to apply a new language.</source>
             <translation>میگافیش را ببندید و باز کنید تا زبان جدیدی را بکار ببرید.</translation>
         </message>
         <message>
@@ -1981,7 +1965,7 @@
             <translation>نتونستم تنظیمات سرعت انتقال رو اجرا کنم</translation>
         </message>
         <message>
-            <source>Open DriveFish M</source>
+            <source>Open Newuser Storage M</source>
             <translation>مگافيش باز</translation>
         </message>
         <message>
@@ -2049,7 +2033,7 @@
             <translation>یک فایل با این نام در حال حاضر در پوشه مقصد وجود دارد.</translation>
         </message>
         <message>
-            <source>Downloading selected file. Keep DriveFish M open.</source>
+            <source>Downloading selected file. Keep Newuser Storage M open.</source>
             <translation>دانلود فایل انتخاب شده.</translation>
         </message>
         <message>
@@ -2109,7 +2093,7 @@
             <translation>نميتونم تخزين پيشرفت انتقال رو آماده کنم</translation>
         </message>
         <message>
-            <source>Uploading selected file to the displayed folder. Keep DriveFish M open.</source>
+            <source>Uploading selected file to the displayed folder. Keep Newuser Storage M open.</source>
             <translation>فایل انتخاب شده را به پوشه نمایش داده می شود.</translation>
         </message>
         <message>
@@ -2121,11 +2105,11 @@
             <translation>یک نام پوشه جدید معتبر وارد کنید.</translation>
         </message>
         <message>
-            <source>Creating folder. Keep DriveFish M open.</source>
+            <source>Creating folder. Keep Newuser Storage M open.</source>
             <translation>.فولدر رو مي سازم</translation>
         </message>
         <message>
-            <source>Updating cloud item. Keep DriveFish M open.</source>
+            <source>Updating cloud item. Keep Newuser Storage M open.</source>
             <translation>به روز رسانی ابری می کنم.</translation>
         </message>
         <message>
@@ -2471,7 +2455,7 @@
             <translation>فقط بخون</translation>
         </message>
         <message>
-            <source>Updating selected cloud item(s). Keep DriveFish M open.</source>
+            <source>Updating selected cloud item(s). Keep Newuser Storage M open.</source>
             <translation>به روز رسانی قطعات ابر انتخاب شده است.</translation>
         </message>
         <message>
@@ -2623,7 +2607,7 @@
             <translation>قفسه ذخیره شده رو با امكانيت دستگاه Sailfish باز کن</translation>
         </message>
         <message>
-            <source>Unlock interrupted. Keep DriveFish M open and the display unlocked.</source>
+            <source>Unlock interrupted. Keep Newuser Storage M open and the display unlocked.</source>
             <translation>باز کردن قطع شده.مگافيش رو باز نگه دار و صفحه نمایش باز باشه</translation>
         </message>
         <message>
@@ -2931,7 +2915,7 @@
             <translation>همگام سازی متوقف شده نسخه قبلی از اینترنت نگه داشته شده</translation>
         </message>
         <message>
-            <source>Sync paused. Reopen DriveFish M to retry.</source>
+            <source>Sync paused. Reopen Newuser Storage M to retry.</source>
             <translation>همگام سازی متوقف شد، مگا فش رو باز کن تا دوباره امتحان کني</translation>
         </message>
         <message>
@@ -3031,7 +3015,7 @@
             <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
         </message>
         <message>
-            <source>Sailfish Share opened DriveFish M without delivering a file. Try sharing from Documents or Downloads.</source>
+            <source>Sailfish Share opened Newuser Storage M without delivering a file. Try sharing from Documents or Downloads.</source>
             <translation>Sailfish اشتراک کردن میگافش را بدون ارسال یک فایل باز کرد. سعی کنید از اسناد یا دانلود ها به اشتراک بگذارید.</translation>
         </message>
         <message>
@@ -3043,7 +3027,7 @@
             <translation>قبل از اضافه کردن فایل های بیشتر، بارگذاری مشترک منتظر را تمام کنید یا حذف کنید.</translation>
         </message>
         <message>
-            <source>DriveFish M could not read the shared items. Share a file from Documents or Downloads, or send plain text.</source>
+            <source>Newuser Storage M could not read the shared items. Share a file from Documents or Downloads, or send plain text.</source>
             <translation>میگا فش نمی تواند آیتم های مشترک را بخواند. یک فایل از اسناد یا دانلود ها را به اشتراک بگذارید، یا متن ساده ارسال کنید.</translation>
         </message>
         <message>
@@ -3271,7 +3255,7 @@
             <translation>...با مقایسه پوشه های محلی و ابر</translation>
         </message>
         <message>
-            <source>Sync paused. Reopen DriveFish M to try again.</source>
+            <source>Sync paused. Reopen Newuser Storage M to try again.</source>
             <translation>همگام سازی متوقف شد، مگافيش رو باز کن تا دوباره امتحان کنه</translation>
         </message>
         <message>
@@ -3963,7 +3947,7 @@
             <translation>نتونستم تنظیم رمز عبور اپلیکیشن رو حفظ کنم</translation>
         </message>
         <message>
-            <source>DriveFish M is locked.</source>
+            <source>Newuser Storage M is locked.</source>
             <translation>مگافيش قفل شده</translation>
         </message>
     </context>
@@ -3994,7 +3978,7 @@
             <translation>به MEGA وارد شوید</translation>
         </message>
         <message>
-            <source>DriveFish M</source>
+            <source>Newuser Storage M</source>
             <translation>ماهی های بزرگ</translation>
         </message>
         <message>
@@ -4128,7 +4112,7 @@
             <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
         <message>
-            <source>This file could not be opened in DriveFish M.</source>
+            <source>This file could not be opened in Newuser Storage M.</source>
             <translation>اين پرونده رو نمي تونيم در ميگا فيش باز کنيم</translation>
         </message>
         <message>
@@ -4189,7 +4173,7 @@
             <translation>اقدامات</translation>
         </message>
         <message>
-            <source>Preview in DriveFish M</source>
+            <source>Preview in Newuser Storage M</source>
             <translation>پیش نمایش در میگافیش</translation>
         </message>
         <message>
@@ -4766,7 +4750,7 @@
             <translation>ذخیره سازی امن جلسه در دسترس نیست</translation>
         </message>
         <message>
-            <source>Another DriveFish M window is using the saved accounts.</source>
+            <source>Another Newuser Storage M window is using the saved accounts.</source>
             <translation>پنجره ی دیگری از "میگا فیش" حساب های ذخیره شده را استفاده می کند.</translation>
         </message>
         <message>
@@ -4882,7 +4866,7 @@
             <translation>جلسه MEGA ذخیره شده باطل است. با رمز عبور وارد شوید را انتخاب کنید.</translation>
         </message>
         <message>
-            <source>Return to DriveFish M to finish unlocking.</source>
+            <source>Return to Newuser Storage M to finish unlocking.</source>
             <translation>برگرد به ميگا فيش تا باز کردن رو تموم کني</translation>
         </message>
         <message>
@@ -4894,11 +4878,11 @@
             <translation>ثبت نام ذخیره شده از این دستگاه حذف شد.</translation>
         </message>
         <message>
-            <source>Secure storage continuation expired. Reopen DriveFish M to retry or recover.</source>
+            <source>Secure storage continuation expired. Reopen Newuser Storage M to retry or recover.</source>
             <translation>مدت نگهداري امن تموم شد.</translation>
         </message>
         <message>
-            <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
+            <source>Unlock interrupted. Try again with Newuser Storage M open and the screen unlocked.</source>
             <translation>باز کردن قطع شده دوباره امتحان کن با باز کردن مگافيش و باز کردن صفحه</translation>
         </message>
     </context>
@@ -5309,8 +5293,8 @@
             <translation>در مورد</translation>
         </message>
         <message>
-            <source>DriveFish M %1</source>
-            <translation>DriveFish M %1</translation>
+            <source>Newuser Storage M %1</source>
+            <translation>Newuser Storage M %1</translation>
         </message>
         <message>
             <source>Copy diagnostic report</source>
@@ -5435,7 +5419,7 @@
     <context>
         <name>SharedUploadPage</name>
         <message>
-            <source>Upload to DriveFish M</source>
+            <source>Upload to Newuser Storage M</source>
             <translation>به ميگافيش بارگذاری</translation>
         </message>
         <message>
@@ -5470,10 +5454,10 @@
     <context>
         <name>StartupError</name>
         <message>
-            <source>DriveFish M could not start.
+            <source>Newuser Storage M could not start.
 
 Close and reopen the app.</source>
-            <translation>DriveFish M راه‌اندازی نشد.
+            <translation>Newuser Storage M راه‌اندازی نشد.
 
 برنامه را ببندید و دوباره باز کنید.</translation>
         </message>
@@ -5497,8 +5481,8 @@ Close and reopen the app.</source>
             <translation>Default sync folder</translation>
         </message>
         <message>
-            <source>Documents/DriveFish M</source>
-            <translation>Documents/DriveFish M</translation>
+            <source>Documents/Newuser Storage M</source>
+            <translation>Documents/Newuser Storage M</translation>
         </message>
         <message>
             <source>Reset default folders</source>
@@ -5571,8 +5555,8 @@ Close and reopen the app.</source>
             <translation>رول دوربین</translation>
         </message>
         <message>
-            <source>New folder in Documents/DriveFish M</source>
-            <translation>پوشه جدید در اسناد/DriveFish M</translation>
+            <source>New folder in Documents/Newuser Storage M</source>
+            <translation>پوشه جدید در اسناد/Newuser Storage M</translation>
         </message>
         <message>
             <source>Use default folder</source>
@@ -6002,7 +5986,7 @@ Close and reopen the app.</source>
             <translation>دانلود</translation>
         </message>
         <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep DriveFish M open during transfers.</source>
+            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.</source>
             <translation>اپلود های فردی و دانلود های ذخیره شده از فایل های 8 GiB پشتیبانی می کنند. در هنگام انتقال، مگافیش را باز نگه دارید.</translation>
         </message>
         <message>

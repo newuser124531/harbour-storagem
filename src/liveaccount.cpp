@@ -275,7 +275,7 @@ void LiveAccount::writeTransferLimits()
 }
 void LiveAccount::arm(){
     if(process_)return;
-    if(!foreground()&&!unattendedAuthorized_){append(tr("Open DriveFish M"));return;}
+    if(!foreground()&&!unattendedAuthorized_){append(tr("Open Newuser Storage M"));return;}
     rlimit core{0,0};
     if(setrlimit(RLIMIT_CORE,&core)){const int code=errno;append(tr("Cannot disable core dumps (errno %1). No login attempted.").arg(code));return;}
     if(prctl(PR_SET_DUMPABLE,0,0,0,0)){const int code=errno;append(tr("Cannot protect process memory (errno %1). No login attempted.").arg(code));return;}
@@ -446,7 +446,7 @@ bool LiveAccount::downloadItem(const QVariantMap& row,bool openAfter,const QStri
     }
     command+='\n';
     send(command,DownloadReply,large?3630000:630000);
-    if(downloading()&&!syncing())notify(tr("Downloading selected file. Keep DriveFish M open."),tr("Downloading…"));
+    if(downloading()&&!syncing())notify(tr("Downloading selected file. Keep Newuser Storage M open."),tr("Downloading…"));
     return downloading();
 }
 
@@ -704,7 +704,7 @@ void LiveAccount::uploadFrom(const QString& directory,const QString& filename,co
     QByteArray command="UPLOAD "+folder.toLatin1()+" "+uploadName.toUtf8().toHex()+" "+QByteArray::number(qulonglong(bytes))+"\n";
     transferName_=filename;transferSource_=QDir(directory).filePath(filename);
     localFiles_.clear();emit clearInput();send(command,UploadReply,630000);
-    if(expected_==UploadReply)notify(tr("Uploading selected file to the displayed folder. Keep DriveFish M open."),tr("Uploading…"));
+    if(expected_==UploadReply)notify(tr("Uploading selected file to the displayed folder. Keep Newuser Storage M open."),tr("Uploading…"));
 }
 void LiveAccount::makeFolder(const QString& name){
     if(!canMutate()&&!canWriteShared())return;
@@ -712,7 +712,7 @@ void LiveAccount::makeFolder(const QString& name){
     const auto folder=canWriteShared()?viewTerm_:id_;
     QByteArray command="MKDIR "+folder.toLatin1()+" "+name.toUtf8().toHex()+"\n";
     localFiles_.clear();emit clearInput();send(command,FolderReply,35000);
-    if(expected_==FolderReply)append(tr("Creating folder. Keep DriveFish M open."));
+    if(expected_==FolderReply)append(tr("Creating folder. Keep Newuser Storage M open."));
 }
 void LiveAccount::manage(QByteArray command,const QString& action){
     if(!canMutate()&&!(action!="COPY"&&canRenameShared()))return;
@@ -725,14 +725,18 @@ void LiveAccount::manage(QByteArray command,const QString& action){
     }
     if(!selected||((parsed.action==mf::manage::Action::Move||parsed.action==mf::manage::Action::Copy)&&!target&&parsed.argument!=parent_.toStdString()))return;
     managementAction_=action;command+='\n';localFiles_.clear();emit clearInput();send(command,ManageReply,35000);
-    if(expected_==ManageReply)append(tr("Updating cloud item. Keep DriveFish M open."));
+    if(expected_==ManageReply)append(tr("Updating cloud item. Keep Newuser Storage M open."));
 }
 void LiveAccount::renameNode(const QString& id,const QString& name){
     if(!safeName(name)){append(tr("Enter a valid new name."));return;}
     manage("RENAME "+id.toLatin1()+" "+name.toUtf8().toHex(),QStringLiteral("RENAME"));
 }
 void LiveAccount::moveNode(const QString& id,const QString& target){manage("MOVE "+id.toLatin1()+" "+target.toLatin1(),QStringLiteral("MOVE"));}
-void LiveAccount::trashNode(const QString& id){manage("TRASH "+id.toLatin1(),QStringLiteral("TRASH"));}
+void LiveAccount::trashNode(const QString& id)
+{
+    if (canRenameShared()) manage("TRASH "+id.toLatin1(),QStringLiteral("TRASH"));
+    else trashMany(QStringList{id});
+}
 void LiveAccount::logout(){if(active()&&!busy()&&!storageBusy()){QByteArray command("REVOKE\n");send(command,LogoutReply,35000);}}
 void LiveAccount::toggleFilePause()
 {
@@ -862,11 +866,12 @@ void LiveAccount::stop(const QString& reason,bool revoked,bool retained){
     deadline_.stop();clearProgress();wipe(pendingLogin_);openAfterDownload_=false;auto* p=process_;process_=nullptr;const bool uncertain=submitted_&&!revoked&&!retained;phase_=Idle;expected_=None;started_=submitted_=false;
     wipe(output_);entries_.clear();localFiles_.clear();accountInfo_.clear();transferHistory_.clear();transferName_.clear();accountInitial_=false;title_.clear();id_.clear();parent_.clear();requested_.clear();downloadName_.clear();managementAction_.clear();pickLabel_.clear();pickIds_.clear();pickFolder_.clear();nextPickLabel_.clear();nextPickIds_.clear();nextPickFolder_.clear();viewMode_.clear();viewTerm_.clear();requestedView_.clear();requestedTerm_.clear();sort_=QStringLiteral("NAME");downloadBytes_=0;offset_=total_=requestedOffset_=0;
     transferSource_.clear();
-    managementBatchCount_=0;
+    managementBatchItems_.clear();
     downloadFolder_.clear();
     browserEntries_.clear();browserRows_.clear();browserSelection_.clear();browserPages_=browserStart_=0;requestedScroll_=false;
     nodeInfo_.clear();nodeInfoId_.clear();nodeInfoUpdateRefused_=false;
     linkItem_.clear();
+    albumLinkChange_=false;
     if(p){p->disconnect(this);if(p->state()!=QProcess::NotRunning){p->kill();p->waitForFinished(1500);}p->deleteLater();}
     // Do not remove a directory while a process may still be using it.
     if(p&&p->state()!=QProcess::NotRunning){

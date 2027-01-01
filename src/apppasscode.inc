@@ -76,5 +76,5 @@ void LiveAccount::lockApp()
     if(appLocked_||!appPasscodeEnabled())return;
     appLocked_=true;
     appPasscodeMessage_.clear();
-    expireBackground(tr("DriveFish M is locked."));
+    expireBackground(tr("Newuser Storage M is locked."));
 }

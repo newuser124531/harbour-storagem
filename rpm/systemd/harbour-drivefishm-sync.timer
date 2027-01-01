@@ -1,5 +1,5 @@
 [Unit]
-Description=Check for due DriveFish M sync pairs
+Description=Check for due Newuser Storage M sync pairs
 
 [Timer]
 OnStartupSec=1min

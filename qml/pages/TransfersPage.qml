@@ -7,10 +7,12 @@ Page {
     property bool history: false
     property string historyFilter: "all"
     property string historyQuery: ""
+    property string statusAtOpen
     readonly property var rows: !history ? liveAccount.transferQueue : liveAccount.transferHistory.filter(function(row) {
         return (historyFilter === "all" || row.kind === historyFilter) &&
             row.name.toLowerCase().indexOf(historyQuery.trim().toLowerCase()) >= 0
     })
+    Component.onCompleted: statusAtOpen = liveAccount.status
 
     RemorsePopup { id: clearHistory }
     RemorsePopup { id: forgetCopy }
@@ -148,7 +150,7 @@ Page {
                     x: Theme.horizontalPageMargin
                     width: parent.width - 2 * x
                     text: liveAccount.status
-                    visible: text !== "" && !liveAccount.transferring
+                    visible: text !== "" && text !== page.statusAtOpen && !liveAccount.transferring
                     color: app.accent
                     textFormat: Text.PlainText
                     font.pixelSize: app.fileMetaSize

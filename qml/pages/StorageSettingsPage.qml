@@ -21,7 +21,7 @@ Page {
             HubRow {
                 kind: "sync"
                 title: qsTr("Default sync folder")
-                detail: uiPrefs.syncFolder || qsTr("Documents/DriveFish M")
+                detail: uiPrefs.syncFolder || qsTr("Documents/Newuser Storage M")
                 onClicked: pageStack.push(Qt.resolvedUrl("DeviceFolderPage.qml"), {
                     pickedFolder: function(path) { return liveAccount.setDefaultStorageFolder(true, path) }
                 })

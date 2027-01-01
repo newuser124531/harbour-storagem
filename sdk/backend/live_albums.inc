@@ -32,23 +32,27 @@
         if(!loggedIn())return false;
         const std::unique_ptr<mega::MegaSetList> sets(api_->getSets());
         if(!sets||sets->size()>mf::drive::maxCount)return false;
-        std::vector<std::pair<std::string,std::string>> names;
+        std::vector<mf::drive::Entry> albums;
         for(unsigned i=0;i<sets->size();++i){
             const auto* set=sets->get(i);
             if(!set||set->type()!=mega::MegaSet::SET_TYPE_ALBUM||
                set->id()==mega::INVALID_HANDLE||!set->name()||!mf::drive::name(set->name()))continue;
             const auto id=mf::drive::handle(set->id());
-            if(id!=mf::views::virtualId())names.emplace_back(set->name(),id);
+            if(id==mf::views::virtualId())continue;
+            auto& row=albums.emplace_back(id,set->name(),true,0);
+            row.metadata=row.linked=set->isExported();
         }
-        std::sort(names.begin(),names.end());
+        std::sort(albums.begin(),albums.end(),[](const mf::drive::Entry& a,const mf::drive::Entry& b){
+            return a.name==b.name?a.id<b.id:a.name<b.name;
+        });
         mf::drive::Page page;
         page.id=mf::views::virtualId();
         page.parent="-";
         page.name="Albums";
         page.offset=offset;
-        page.total=names.size();
+        page.total=albums.size();
         for(auto i=offset;i<std::min(page.total,offset+mf::drive::pageSize);++i)
-            page.entries.emplace_back(names[i].second,names[i].first,true,0);
+            page.entries.push_back(albums[i]);
         if(!mf::drive::valid(page))return false;
         out=std::move(page);
         return true;

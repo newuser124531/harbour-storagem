@@ -1,5 +1,25 @@
 # Changelog
 
+## 0.39.21
+
+- Rename the app to Newuser Storage M, with Storage M in the launcher and `harbour-storagem` as the RPM name.
+- Use the new cloud-and-storage launcher icon.
+- Keep the existing launcher ID, executable path, saved sign-in, offline vault, and sync identities for in-place upgrades.
+- Fix Qt 5.6 compilation of selection refresh after a partially completed batch action.
+
+## 0.39.20
+
+- Put Refresh directly in folder pulleys and use a thin idle pulley indicator in Upload and Folder access.
+- Put Select item near the top of three-dot actions. Start selection when the browser is active again, preserve it when a dialog is cancelled, and keep unprocessed items selected after a batch is partly completed.
+- Reorder file actions, clarify download and sharing labels, expose rename and Rubbish actions inside owned folders, and show album link removal for linked albums.
+
+## 0.39.19
+
+- Send moves to Rubbish before leaving the action page, and move files and folders without renaming them when another item in Rubbish has the same name.
+- Select several photos or videos by pressing and holding, then add them to an album or move them to Rubbish.
+- Press and hold in an album for item actions, including adding to another album, removing from this album, and moving to Rubbish. Select multiple album items from the same menu.
+- Show public link removal only for items with a link, and keep earlier cloud notices out of the transfer queue.
+
 ## 0.39.18
 
 - Move the photo editor button to the bottom right of the preview.

@@ -11,7 +11,7 @@ PullDownMenu {
 
     MenuItem {
         text: qsTr("Select items")
-        visible: menu.normal && (browser.folderListing && !browser.pickingFolder || menu.rubbish)
+        visible: menu.normal && browser.supportsSelection && browser.visibleEntries.length > 0
         enabled: browser.canSelect && browser.visibleEntries.length > 0
         onClicked: browser.beginSelection(null)
     }
@@ -29,7 +29,7 @@ PullDownMenu {
         text: qsTr("Folder actions")
         visible: menu.normal && browser.writableFolder && liveAccount.hasParent
         onClicked: pageStack.push(Qt.resolvedUrl("FolderOptionsPage.qml"), {
-            folderId: liveAccount.folderId, folderName: liveAccount.driveTitle
+            folderId: liveAccount.folderId, folderName: liveAccount.driveTitle, folderPage: browser.ownerPage
         })
     }
     MenuItem {
@@ -64,7 +64,7 @@ PullDownMenu {
     }
     MenuItem {
         text: qsTr("Refresh")
-        visible: menu.normal && (!browser.writableFolder || !liveAccount.hasParent)
+        visible: menu.normal
         enabled: liveAccount.active && !liveAccount.busy
         onClicked: browser.refresh()
     }

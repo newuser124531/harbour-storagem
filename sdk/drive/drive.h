@@ -16,7 +16,7 @@ struct Entry {
     std::string id, name, shareOwner, shareAccess;
     bool directory=false;
     std::uint64_t size=0,modified=0,folders=0,files=0;
-    bool favourite=false,metadata=false;
+    bool favourite=false,metadata=false,linked=false;
     Entry()=default;
     Entry(std::string handle,std::string title,bool folder,std::uint64_t bytes):
         id(std::move(handle)),name(std::move(title)),directory(folder),size(bytes){}
@@ -72,7 +72,7 @@ inline std::string encode(const Page& p) {
     for(const auto& e:p.entries){
         out+=(e.directory?"D|":"F|")+e.id+"|"+std::to_string(e.size)+"|"+hex(e.name);
         if(!e.shareAccess.empty())out+="|"+(e.shareOwner.empty()?"-":hex(e.shareOwner))+"|"+e.shareAccess;
-        else if(e.metadata)out+="|"+std::to_string(e.modified)+"|"+std::to_string(e.folders)+"|"+std::to_string(e.files)+"|"+(e.favourite?"1":"0");
+        else if(e.metadata)out+="|"+std::to_string(e.modified)+"|"+std::to_string(e.folders)+"|"+std::to_string(e.files)+"|"+(e.favourite?"1":"0")+(e.linked?"|1":"");
         out+='\n';
     }
     out+="END\n";return out.size()<=maxFrame?out:"DRIVE-ERROR\n";
@@ -84,9 +84,15 @@ inline bool decode(const std::string& data,Page& page) {
     if((header.size()!=6&&header.size()!=7)||header[0]!="DRIVE"||!number(header[3],maxCount,offset)||!number(header[4],maxCount,total)||!unhex(header[5],p.name))return false;
     if(header.size()==7){if(header[6].empty())return false;p.access=header[6];}
     p.id=header[1];p.parent=header[2];p.offset=static_cast<std::size_t>(offset);p.total=static_cast<std::size_t>(total);
-    for(std::size_t i=1;i+2<lines.size();++i){auto f=split(lines[i],'|');Entry e{};if((f.size()!=4&&f.size()!=6&&f.size()!=8)||(f[0]!="D"&&f[0]!="F")||!number(f[2],std::numeric_limits<std::uint64_t>::max(),e.size)||!unhex(f[3],e.name))return false;e.directory=f[0]=="D";e.id=f[1];
+    for(std::size_t i=1;i+2<lines.size();++i){auto f=split(lines[i],'|');Entry e{};if((f.size()!=4&&f.size()!=6&&f.size()!=8&&f.size()!=9)||(f[0]!="D"&&f[0]!="F")||!number(f[2],std::numeric_limits<std::uint64_t>::max(),e.size)||!unhex(f[3],e.name))return false;e.directory=f[0]=="D";e.id=f[1];
         if(f.size()==6){if(f[5].empty()||(f[4]!="-"&&!unhex(f[4],e.shareOwner)))return false;e.shareAccess=f[5];}
-        if(f.size()==8){if(!number(f[4],253402300799ULL,e.modified)||!number(f[5],maxCount,e.folders)||!number(f[6],maxCount,e.files)||(f[7]!="0"&&f[7]!="1"))return false;e.metadata=true;e.favourite=f[7]=="1";}p.entries.push_back(std::move(e));}
+        if(f.size()>=8){
+            if(!number(f[4],253402300799ULL,e.modified)||!number(f[5],maxCount,e.folders)||
+               !number(f[6],maxCount,e.files)||(f[7]!="0"&&f[7]!="1")||(f.size()==9&&f[8]!="1"))return false;
+            e.metadata=true;e.favourite=f[7]=="1";e.linked=f.size()==9;
+        }
+        p.entries.push_back(std::move(e));
+    }
     if(!valid(p))return false;
     page=std::move(p);return true;
 }

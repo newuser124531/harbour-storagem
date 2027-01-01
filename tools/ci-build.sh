@@ -156,17 +156,17 @@ docker exec "$container" tar -C /output -cf - . |
     tar --no-same-owner -xf - -C "$work/output"
 docker rm -f "$container" >/dev/null
 container=
-stage="$work/harbour-drivefishm-$version"
+stage="$work/harbour-storagem-$version"
 cp -R "$work/app" "$stage"
 test "$(git rev-parse HEAD)" = "$head"
 python3 tools/ci-stage.py "$stage/sdk-artifacts" "$work/output" "$sdk" "$archive" "$image" "$image_id"
-cp "$stage/rpm/harbour-drivefishm.spec" "$work/rpm/"
+cp "$stage/rpm/harbour-storagem.spec" "$work/rpm/"
 bash tools/package-rpm-inputs.sh "$stage" "$work/rpm"
 docker run --rm --pull=never --platform linux/arm64 --entrypoint /bin/bash \
     -v "$work/rpm:/source/rpm:ro" -v "$work/RPMS:/source/RPMS" \
-    "$image_id" -c 'umask 022; exec buildrpm -p -s harbour-drivefishm.spec'
+    "$image_id" -c 'umask 022; exec buildrpm -p -s harbour-storagem.spec'
 rpms=()
-while IFS= read -r rpm_path; do rpms+=("$rpm_path"); done < <(find "$work/RPMS" -type f -name "harbour-drivefishm-$version-*.aarch64.rpm")
+while IFS= read -r rpm_path; do rpms+=("$rpm_path"); done < <(find "$work/RPMS" -type f -name "harbour-storagem-$version-*.aarch64.rpm")
 test "${#rpms[@]}" = 1
 rpm="${rpms[0]}"
 raw_libraries=("$work/output/image-codecs/"*.so.*)
@@ -179,7 +179,7 @@ docker run --rm --pull=never --network none --platform linux/arm64 --entrypoint 
 # Assemble the complete release before moving it into the publication directory.
 pending="$work/release"
 cp "$rpm" "$stage/sdk-artifacts/sdk-provenance.json" "$pending/"
-release_source="drivefishm-$version-corresponding-source"
+release_source="storagem-$version-corresponding-source"
 test "$(git rev-parse HEAD)" = "$head"
 bash tools/package-release-source.sh "$sdk" "$archive" "$stage/sdk-artifacts/sdk-provenance.json" "$work/$release_source"
 tar -czf "$pending/$release_source.tar.gz" -C "$work" "$release_source"

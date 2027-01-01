@@ -47,6 +47,9 @@ inline bool selected(const drive::Page& page,const std::string& id){
 }
 constexpr std::size_t browseWindowPages=12;
 constexpr std::size_t batchLimit=drive::pageSize;
+inline bool mediaCollection(const std::string& kind){
+    return kind=="PHOTOS"||kind=="VIDEOS"||kind=="ALBUM";
+}
 class Window {
     std::string scope_;
     std::vector<drive::Page> pages_;
@@ -54,13 +57,13 @@ class Window {
 public:
     void clear(){scope_.clear();pages_.clear();retained_={};}
     void add(const std::string& scope,const drive::Page& page,const std::vector<std::string>* keep=nullptr){
+        drive::Page kept;
         if(keep&&scope==scope_&&!pages_.empty()&&pages_.front().id==page.id){
+            selection(pages_.back(),*keep,kept);
             const bool before=page.offset+drive::pageSize==pages_.front().offset;
             const bool after=pages_.back().offset+drive::pageSize==page.offset;
             if(before||after){
-                drive::Page next;
-                selection(pages_.back(),*keep,next);
-                retained_=std::move(next);
+                retained_=std::move(kept);
                 if(before)pages_.insert(pages_.begin(),page);else pages_.push_back(page);
                 if(pages_.size()>browseWindowPages){
                     if(before)pages_.pop_back();else pages_.erase(pages_.begin());
@@ -68,9 +71,9 @@ public:
                 return;
             }
         }
-        retained_={};
         if(scope_!=scope||pages_.empty()||pages_.size()>=browseWindowPages||
            pages_.back().id!=page.id||pages_.back().offset+drive::pageSize!=page.offset)clear();
+        retained_=std::move(kept);
         scope_=scope;
         pages_.push_back(page);
     }
@@ -110,10 +113,17 @@ inline bool scrollRequest(const std::string& line,std::vector<std::string>& keep
     page=line.substr(split+1);
     return page.compare(0,7,"BROWSE ")==0||page.compare(0,5,"VIEW ")==0;
 }
+inline bool batchItems(const std::vector<std::string>& fields,std::size_t start,std::vector<std::string>& ids){
+    if(fields.size()<=start||fields.size()-start>batchLimit)return false;
+    std::set<std::string> seen;
+    for(std::size_t i=start;i<fields.size();++i)
+        if(!drive::id(fields[i])||fields[i]==virtualId()||!seen.insert(fields[i]).second)return false;
+    ids.assign(fields.begin()+start,fields.end());
+    return true;
+}
 inline bool batch(const std::string& line,std::vector<std::string>& ids){
-    auto p=drive::split(line,' ');if(p.size()<2||p.size()>batchLimit+1||p[0]!="TRASHMANY")return false;
-    std::set<std::string> seen;for(std::size_t i=1;i<p.size();++i)if(!drive::id(p[i])||p[i]==virtualId()||!seen.insert(p[i]).second)return false;
-    ids.assign(p.begin()+1,p.end());return true;
+    const auto fields=drive::split(line,' ');
+    return fields[0]=="TRASHMANY"&&batchItems(fields,1,ids);
 }
 inline bool order(const std::string& s){return s=="NAME"||s=="DESC"||s=="SIZE"||s=="NEWEST";}
 inline bool browse(const std::string& line,std::string& folder,std::size_t& offset,std::string& sort){

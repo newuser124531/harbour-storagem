@@ -86,7 +86,7 @@ int mountDrive(const char* argument)
     for(int signal:{SIGINT,SIGTERM,SIGHUP})sigaction(signal,&action,nullptr);
     std::vector<std::unique_ptr<mf::Request>> listeners;
     mega::MegaApi::setLogToConsole(false);
-    mega::MegaApi api("",scratch.c_str(),"DriveFish M/read-only-drive");
+    mega::MegaApi api("",scratch.c_str(),"Newuser Storage M/read-only-drive");
     api.setPublicKeyPinning(true);
     api.retrySSLerrors(false);
     api.setAutoResumeTransfers(false);

@@ -217,7 +217,7 @@ void LiveAccount::expectSharedItems()
 {
     QTimer::singleShot(5000,this,[this] {
         if (shareIntakeSeen_) return;
-        setSharedUploadMessage(tr("Sailfish Share opened DriveFish M without delivering a file. Try sharing from Documents or Downloads."));
+        setSharedUploadMessage(tr("Sailfish Share opened Newuser Storage M without delivering a file. Try sharing from Documents or Downloads."));
         emit sharedUploadReviewRequested();
     });
 }
@@ -286,7 +286,7 @@ void LiveAccount::receiveSharedItems(const QVariantList& items)
         wipe(bytes);
     }
     if (selected.isEmpty()) {
-        setSharedUploadMessage(tr("DriveFish M could not read the shared items. Share a file from Documents or Downloads, or send plain text."));
+        setSharedUploadMessage(tr("Newuser Storage M could not read the shared items. Share a file from Documents or Downloads, or send plain text."));
     } else {
         sharedTextRam_ = std::move(textRam);
         sharedPaths_ = selected;
@@ -434,7 +434,8 @@ void LiveAccount::shareAlbum(const QString& id, bool remove)
     if (std::none_of(albums_.cbegin(),albums_.cend(),[&](const QVariant& row){
         return row.toMap().value("id").toString()==id;
     })) return;
-    linkItem_.clear();
+    linkItem_=id;
+    albumLinkChange_=true;
     QByteArray frame=(remove?"ALBUM-UNLINK ":"ALBUM-LINK ")+id.toLatin1()+'\n';
     send(frame,LinkReply,35000);
 }
@@ -444,6 +445,7 @@ void LiveAccount::shareLink(const QString& id, bool remove)
     if (!active() || busy() || viewMode_ == QStringLiteral("RUBBISH") ||
         !displayed(id) || !mf::drive::id(id.toStdString())) return;
     linkItem_=id;
+    albumLinkChange_=false;
     QByteArray command = (remove ? "UNLINK " : "LINK ") + id.toLatin1() + '\n';
     send(command, LinkReply, 35000);
 }
@@ -458,6 +460,7 @@ void LiveAccount::protectPublicLink(const QString& id,const QString& password)
         return;
     }
     linkItem_=id;
+    albumLinkChange_=false;
     auto command=QByteArray("LINK-PROTECT ")+id.toLatin1()+' '+secret.toHex()+'\n';
     wipe(secret);
     send(command,LinkReply,35000);
@@ -746,18 +749,39 @@ bool LiveAccount::handleSharingReply(bool exited)
     if (kind == LinkReply) {
         const auto line = output_.trimmed();
         const auto id=linkItem_;
+        const bool album=albumLinkChange_;
         linkItem_.clear();
+        albumLinkChange_=false;
         wipe(output_);
+        const auto setLinkState=[&](bool linked){
+            if(id.isEmpty())return;
+            const auto update=[&](QVariantList& rows){
+                for(auto& value:rows){
+                    auto row=value.toMap();
+                    if(row.value("id").toString()!=id)continue;
+                    row.insert(QStringLiteral("linked"),linked);
+                    value=row;
+                }
+            };
+            if(album)update(albums_);
+            else {
+                for(auto* rows:{&entries_,&browserEntries_,&browserSelection_})update(*rows);
+                for(auto& rows:browserRows_)update(rows);
+            }
+        };
         if (line == "LINK-REMOVED") {
-            if (viewMode_=="LINKS") refresh();
+            setLinkState(false);
+            if (!album&&viewMode_=="LINKS") refresh();
             append(tr("Public link removed."));
         }
         else if (line == "LINK-REFUSED") append(tr("The public link could not be changed."));
         else if (line.startsWith("LINK ") &&
                  (mf::sharing::publicLink(line.mid(5).toStdString())||mf::sharing::protectedLink(line.mid(5).toStdString()))) {
+            setLinkState(true);
             emit changed();
             if (active() && !screenOff_ && !touchLocked_) emit publicLinkReady(QString::fromLatin1(line.mid(5)),id);
         } else if (line.startsWith("ALBUM-LINK ") && mf::sharing::albumLink(line.mid(11).toStdString())) {
+            setLinkState(true);
             emit changed();
             if (active() && !screenOff_ && !touchLocked_) emit publicLinkReady(QString::fromLatin1(line.mid(11)),QString());
         } else stop(tr("Invalid public link reply."));
@@ -1225,8 +1249,10 @@ bool LiveAccount::canPreview(const QVariantMap& entry) const
 
 bool LiveAccount::canAddToAlbum(const QVariantMap& entry) const
 {
-    return !entry.value("directory").toBool() &&
-        previewImage(QFileInfo(entry.value("name").toString()).suffix().toLower());
+    if(entry.value("directory").toBool())return false;
+    if(mf::views::mediaCollection(viewMode_.toStdString()))return true;
+    const auto suffix=QFileInfo(entry.value("name").toString()).suffix().toLower();
+    return previewImage(suffix)||nativePreviewKind(suffix)=="video";
 }
 
 bool LiveAccount::canPreviewImage(const QVariantMap& entry) const

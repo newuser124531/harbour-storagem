@@ -13,12 +13,13 @@ GridItem {
     readonly property bool offline: browser !== null && browser.hasOfflineCopy(entry.id)
     readonly property bool showActions: browser !== null && !selecting && !browser.pickingFolder
     readonly property bool canToggleSelection: browser !== null && browser.canSelect && !!entry.id
+    readonly property bool albumMenu: showActions && browser.targetView === "ALBUM"
 
     enabled: browser !== null && liveAccount.active && !liveAccount.busy
     Accessible.name: entry.name
     Accessible.description: selected ? qsTr("Selected") : entry.detail || ""
-    openMenuOnPressAndHold: enabled && showActions && !canToggleSelection
-    onPressAndHold: if (canToggleSelection) browser.beginSelection(entry)
+    openMenuOnPressAndHold: enabled && showActions && (albumMenu || !canToggleSelection)
+    onPressAndHold: if (canToggleSelection && !albumMenu) browser.beginSelection(entry)
     onClicked: if (browser) browser.activateEntry(entry)
     menu: Component {
         ContextMenu {
@@ -26,6 +27,30 @@ GridItem {
                 text: qsTr("Select items")
                 visible: tile.showActions && tile.browser.canSelect
                 onClicked: tile.browser.beginSelection(tile.entry)
+            }
+            MenuItem {
+                text: qsTranslate("ItemActionsPage", "Remove from album")
+                visible: tile.albumMenu
+                enabled: tile.enabled
+                onClicked: liveAccount.changeAlbum("REMOVE", liveAccount.viewTerm, tile.entry.id)
+            }
+            MenuItem {
+                text: qsTranslate("ItemActionsPage", "Move to Rubbish Bin")
+                visible: tile.albumMenu
+                enabled: liveAccount.canTrash
+                onClicked: liveAccount.trashNode(tile.entry.id)
+            }
+            MenuItem {
+                text: qsTranslate("ItemActionsPage", "Add to album")
+                visible: tile.albumMenu && liveAccount.canAddToAlbum(tile.entry)
+                onClicked: pageStack.push(Qt.resolvedUrl("AlbumsPage.qml"), {
+                    itemId: tile.entry.id, itemName: tile.entry.name
+                })
+            }
+            MenuItem {
+                text: qsTranslate("ItemActionsPage", "Set as album cover")
+                visible: tile.albumMenu
+                onClicked: liveAccount.changeAlbum("COVER", liveAccount.viewTerm, tile.entry.id)
             }
             MenuItem { text: qsTr("Details"); onClicked: tile.browser.showDetails(tile.entry) }
             MenuItem {

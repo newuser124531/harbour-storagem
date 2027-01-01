@@ -1,6 +1,6 @@
 [Desktop Entry]
 Type=Application
-Name=DriveFish M background sync
+Name=Newuser Storage M background sync
 Exec=/usr/bin/harbour-drivefishm --sync-watch
 NoDisplay=true
 

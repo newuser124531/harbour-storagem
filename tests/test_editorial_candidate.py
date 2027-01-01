@@ -108,16 +108,23 @@ assert.match(renderMarkdown('~~~py\n  **literal**'), /<pre>&nbsp; \*\*literal\*\
     def test_press_and_hold_toggles_selection(self):
         browser=(ROOT/'qml/pages/CloudWorkspace.qml').read_text()
         selection=browser[browser.index('    function beginSelection(entry)'):browser.index('    function selectVisible()')]
-        for delegate in ('CloudFileRow.qml', 'CloudGridTile.qml'):
-            source=(ROOT/'qml/pages'/delegate).read_text()
-            self.assertIn('if (canToggleSelection) browser.beginSelection(entry)',source)
-            self.assertRegex(source,r'openMenuOnPressAndHold: [^\n]+ && !canToggleSelection')
+        row=(ROOT/'qml/pages/CloudFileRow.qml').read_text()
+        self.assertIn('if (canToggleSelection) browser.beginSelection(entry)',row)
+        self.assertRegex(row,r'openMenuOnPressAndHold: [^\n]+ && !canToggleSelection')
+        tile=(ROOT/'qml/pages/CloudGridTile.qml').read_text()
+        self.assertIn('if (canToggleSelection && !albumMenu) browser.beginSelection(entry)',tile)
+        self.assertIn('openMenuOnPressAndHold: enabled && showActions && (albumMenu || !canToggleSelection)',tile)
+        self.assertIn('browser.targetView === "ALBUM"',tile)
         js=r'''
 const assert = require('node:assert/strict');
-const liveAccount = {selectionLimit: 2};
+const liveAccount = {selectionLimit: 2, selectedBrowserEntries: ids => ids.map(id => ({id}))};
 let canSelect = false;
+let supportsSelection = true, routeReady = true, viewIdentity = 'folder//';
 let selecting = false;
 let batchIds = [];
+let selectionIdentity = '', statusNotice = '', pendingSelectionId = '', pendingSelectionIdentity = '';
+const noticeTimer = {restart() {}};
+function clearFields() { selecting = false; batchIds = []; selectionIdentity = ''; }
 ''' + selection + r'''
 beginSelection({id: 'one'});
 assert.equal(selecting, false);
@@ -136,6 +143,29 @@ beginSelection({id: 'two'});
 assert.deepEqual(batchIds, []);
 assert.equal(selecting, true);
 beginSelection(null);
+assert.deepEqual(batchIds, []);
+clearFields();
+canSelect = false;
+selectAfterReturning('one');
+assert.equal(pendingSelectionId, 'one');
+assert.equal(selecting, false);
+canSelect = true;
+applyPendingSelection();
+assert.deepEqual(batchIds, ['one']);
+assert.equal(pendingSelectionId, '');
+beginSelection({id: 'two'});
+finishBatchSelection('other', '', '', ['one'], 'ignore');
+assert.deepEqual(batchIds, ['one', 'two']);
+finishBatchSelection('folder', '', '', ['one'], 'one left');
+assert.deepEqual(batchIds, ['two']);
+assert.equal(statusNotice, 'one left');
+finishBatchSelection('folder', '', '', ['two'], '');
+assert.equal(selecting, false);
+canSelect = false;
+selectAfterReturning('old');
+viewIdentity = 'other//';
+canSelect = true;
+applyPendingSelection();
 assert.deepEqual(batchIds, []);
 '''
         subprocess.run(['node','-e',js],check=True,timeout=10)

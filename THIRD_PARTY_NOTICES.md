@@ -1,6 +1,6 @@
 # Third-party notices
 
-The original DriveFish M code is licensed under [GPL-3.0](LICENSE). The components below keep their own licence and copyright notices. The native build packages upstream notices under `/usr/share/harbour-drivefishm/sdk-notices/`.
+The original Newuser Storage M code is licensed under [GPL-3.0](LICENSE). The components below keep their own licence and copyright notices. The native build packages upstream notices under `/usr/share/harbour-drivefishm/sdk-notices/`.
 
 | Component | Use and terms |
 | --- | --- |
@@ -10,7 +10,7 @@ The original DriveFish M code is licensed under [GPL-3.0](LICENSE). The componen
 | [libuv](https://libuv.org/), 1.53.0 | MIT with file-level notices. The verified archive and notices are retained for provenance. The standard SDK build disables libuv integration. |
 | [LibRaw](https://www.libraw.org/), 0.22.3 with security patches | The shared library is distributed under LibRaw’s LGPL-2.1 option. The package retains its alternative CDDL text and upstream component notices, including the BSD and MIT attributions. The corresponding source includes the exact patches. |
 | [Lucide](https://lucide.dev/) | The bundled font subset retains the ISC and Feather terms in [the font notice](qml/assets/lucide-LICENSE.txt). |
-| [Sailfish app icon template](https://sailfishos.org/design/icons/) | Launcher outline adapted from Jolla Ltd’s template under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). The outline was rotated and recoloured. The cloud-fish and white letter badge are original artwork. |
+| [Sailfish app icon template](https://sailfishos.org/design/icons/) | Launcher outline adapted from Jolla Ltd’s template under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). The outline was rotated and recoloured. The cloud and red letter badge are original artwork. |
 | Qt, Sailfish Silica, libsailfishapp, Sailfish Secrets, GStreamer, and the platform libraries | Provided by the Sailfish runtime. The build records the SDK package inventory and linked-library evidence. Platform packages keep their own terms. |
 
 The RAW decoder loads LibRaw from its own directory using `$ORIGIN`. The release includes the verified LibRaw source archive, patch series, build script, and native wrapper source in the `corresponding-source` asset. [Dependencies and source distribution](docs/DEPENDENCIES.md)

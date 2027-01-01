@@ -9,7 +9,7 @@ struct Mock:mf::session::BackendWithCache {
     bool logged=false,needMfa=false,fetchOk=true,revokeOk=true,resumeOk=true,suspendOk=true,accountDetailsOk=true;
     bool extraDestination=false, canCreateLink=true, longListing=false;
     unsigned refusePasteAt=0, accessCalls=0, permissionChanges=0, purgeCalls=0, emptyCalls=0, restoreCalls=0;
-    unsigned refuseRestoreAt=0;
+    unsigned refuseRestoreAt=0, albumCalls=0, refuseAlbumAt=0;
     bool sharedDownload=false,mediaOpened=false;
     bool checkpointDownload=false,checkpointUpload=false;
     char batchStatus='1';
@@ -190,8 +190,14 @@ struct Mock:mf::session::BackendWithCache {
         page.total=1;page.entries.emplace_back("00000000000000a1","Travel",true,0);
         return mf::drive::valid(page);
     }
-    mf::download::Result changeAlbum(const std::string&,const std::string&,
-                                    const std::string&,const mf::drive::Page&){return mutationResult;}
+    mf::download::Result changeAlbum(const std::string& action,const std::string&,
+                                    const std::string& id,const mf::drive::Page& page){
+        if(action=="ADD"||action=="REMOVE"||action=="COVER"){
+            assert(mf::views::selected(page,id));
+            if(++albumCalls==refuseAlbumAt)return mf::download::Result::Refused;
+        }
+        return mutationResult;
+    }
     bool openMedia(const mf::drive::Page& page,const std::string& id,std::uint64_t bytes,bool){
         mediaOpened=mf::views::selected(page,id)&&bytes==5;
         return mediaOpened;
@@ -632,6 +638,19 @@ int main(){
     {Mock b;IO io{{login,"BROWSE ROOT 0 DESC","COPY 0000000000000002 0000000000000003","LIST ROOT 0","TRASHMANY 0000000000000002 0000000000000003","REVOKE"},{},0};assert(mf::live::serve(b,io)==0&&b.manageCalls==3);}
     {Mock b;IO io{{login,"LIST ROOT 0","TRASHMANY 0000000000000002 0000000000000009","REVOKE"},{},0};assert(mf::live::serve(b,io)==0&&b.manageCalls==0&&io.output.find("MANAGE-REFUSED\n")!=std::string::npos);}
     {Mock b;IO io{{login,"LIST ROOT 0","TRASHMANY 0000000000000002 0000000000000002"},{},0};assert(mf::live::serve(b,io)==4&&b.manageCalls==0);}
+    {
+        const std::string folder="0000000000000003";
+        const std::string trash="FOLDER-SELF TRASH "+folder;
+        Mock b;
+        IO io{{login,"LIST ROOT 0",trash,"FOLDER-SELF TRASH 0000000000000001",
+               "VIEW PHOTOS - 0",trash,"LIST "+folder+" 0",
+               "FOLDER-SELF TRASH 0000000000000002",
+               "FOLDER-SELF RENAME "+folder+" "+mf::drive::hex("Renamed"),
+               "LIST "+folder+" 0",trash,"REVOKE"}, {}, 0};
+        assert(mf::live::serve(b,io)==0&&b.manageCalls==2);
+        assert(io.output.find("MANAGE-REFUSED\nMANAGE-REFUSED\nDRIVE|fffffffffffffffe")!=std::string::npos);
+        assert(io.output.find("MANAGE-OK\nREVOKED\n")!=std::string::npos);
+    }
 
     {Mock b;IO io{{login,"LIST ROOT 0","REVOKE"},{},0};assert(mf::live::serve(b,io)==0);assert(b.loginCalls==1&&b.listCalls==1&&b.revokeCalls==1);assert(io.output.find("READY\nACTIVE\nDRIVE|")==0&&io.output.find("REVOKED\n")!=std::string::npos);assert(io.output.find("secret")==std::string::npos);}
     {Mock b;b.needMfa=true;IO io{{login,mfa,"REVOKE"},{},0};assert(mf::live::serve(b,io)==0&&b.mfaCalls==1&&io.output=="READY\nMFA\nACTIVE\nREVOKED\n");}
@@ -809,6 +828,47 @@ int main(){
         assert(mf::drive::decode(mf::drive::encode(incoming),decoded)&&decoded.access=="FULL");
         incoming.access="OWNER";
         assert(!mf::drive::valid(incoming));
+    }
+    {
+        const std::string node="0000000000000002", folder="0000000000000003", album="00000000000000a1";
+        const std::string trash="TRASHMANY "+node;
+        const std::string add="ALBUM-ITEMS ADD "+album+" "+node;
+        const std::string remove="ALBUM-ITEMS REMOVE "+album+" "+node;
+        Mock backend;
+        IO io{{login,"VIEW PHOTOS - 0",add,remove,trash,"VIEW VIDEOS - 0",add,trash,
+               "VIEW ALBUM "+album+" 0",remove,trash,
+               "VIEW PHOTOS - 0","TRASHMANY "+node+" "+folder,
+               "VIEW INCOMING - 0",add,trash,"REVOKE"}, {}, 0};
+        assert(mf::live::serve(backend,io)==0);
+        assert(backend.albumCalls==3&&backend.manageCalls==3);
+        assert(io.output.find("MANAGE-OK\nMANAGE-REFUSED\nMANAGE-OK\n")!=std::string::npos);
+        assert(io.output.find("MANAGE-REFUSED\nMANAGE-REFUSED\nREVOKED\n")!=std::string::npos);
+
+        Mock partial;
+        partial.longListing=true;
+        partial.refuseAlbumAt=2;
+        const auto remaining=mf::drive::handle(26);
+        IO batch{{login,"VIEW PHOTOS - 0","SCROLL "+node+" VIEW PHOTOS - 24",
+                  add+" "+remaining,"SCROLL "+remaining+" VIEW PHOTOS - 0",
+                  "ALBUM-ITEMS ADD "+album+" "+remaining,
+                  "SCROLL "+remaining+" VIEW VIDEOS - 0","ALBUM-ITEMS ADD "+album+" "+remaining,
+                  "REVOKE"}, {}, 0};
+        assert(mf::live::serve(partial,batch)==0&&partial.albumCalls==3);
+        assert(batch.output.find("MANAGE-PARTIAL 1\n")!=std::string::npos);
+        assert(batch.output.find("MANAGE-REFUSED\nREVOKED\n")!=std::string::npos);
+
+        Mock duplicate;
+        IO repeated{{login,"VIEW PHOTOS - 0",add+" "+node}, {}, 0};
+        assert(mf::live::serve(duplicate,repeated)==4&&duplicate.albumCalls==0);
+
+        mf::drive::Page original, decoded;
+        original.id=mf::views::virtualId();original.name="Photos";original.parent="-";original.total=1;
+        original.entries.emplace_back(node,"Coast.jpg",false,5);
+        original.entries.back().metadata=true;
+        assert(mf::drive::decode(mf::drive::encode(original),decoded)&&!decoded.entries.front().linked);
+        original.entries.back().linked=true;
+        original.entries.back().favourite=true;
+        assert(mf::drive::decode(mf::drive::encode(original),decoded)&&decoded.entries.front().linked&&decoded.entries.front().favourite);
     }
     {
         const std::string root="0000000000000001", node="0000000000000002", shared="0000000000000003";

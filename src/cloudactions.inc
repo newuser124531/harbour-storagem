@@ -407,6 +407,26 @@ void LiveAccount::changeAlbum(const QString& operation,const QString& id,const Q
     send(frame,CloudReply,35000);
 }
 
+void LiveAccount::changeAlbumItems(const QString& operation,const QString& id,const QStringList& items)
+{
+    const bool add=operation=="ADD";
+    if(!canTrash()||(!add&&(operation!="REMOVE"||viewMode_!="ALBUM"||viewTerm_!=id))||
+       !mf::drive::id(id.toStdString())||id.toStdString()==mf::views::virtualId())return;
+    const auto entries=selectedBrowserEntries(items);
+    if(entries.isEmpty()||entries.size()!=items.size())return;
+    QByteArray frame=QByteArray("ALBUM-ITEMS ")+operation.toLatin1()+' '+id.toLatin1();
+    QStringList ordered;
+    for(const auto& value:entries){
+        const auto row=value.toMap();
+        const auto item=row.value("id").toString();
+        if(!mf::drive::id(item.toStdString())||row.value("directory").toBool()||
+           (add&&!canAddToAlbum(row)))return;
+        frame.append(' ').append(item.toLatin1());
+        ordered.append(item);
+    }
+    extraManagement(frame,QStringLiteral("ALBUM-")+operation,35000*ordered.size(),ordered);
+}
+
 bool LiveAccount::handleCloudReply(bool exited)
 {
     if (expected_ != CloudReply) return false;
@@ -648,7 +668,7 @@ bool LiveAccount::handleCloudReply(bool exited)
         }
         albums_.clear();
         for(const auto& row:page.entries)
-            albums_.append(QVariantMap{{"id",QString::fromStdString(row.id)},{"name",displayName(row.name)}});
+            albums_.append(QVariantMap{{"id",QString::fromStdString(row.id)},{"name",displayName(row.name)},{"linked",row.linked}});
         albumOffset_=int(page.offset);
         albumTotal_=int(page.total);
         status_.clear();

@@ -9,18 +9,33 @@
             (command.action!=Action::Move&&command.action!=Action::Copy)||!mf::drive::id(command.argument)||
             command.argument==page.id||command.argument==command.source||command.argument==mf::views::virtualId()))return Result::Refused;
         try{
-            auto parent=destination(page.id);if(!parent)return Result::Refused;
             const auto* selected=mf::manage::entry(page,command.source);
             std::uint64_t handle=0;if(!selected||!mf::drive::id(selected->id,&handle))return Result::Refused;
             std::unique_ptr<mega::MegaNode> node(api_->getNodeByHandle(handle));
-            if(!node||node->getParentHandle()!=parent->getHandle()||!node->getName()||selected->name!=node->getName()||
-                (selected->directory?node->getType()!=mega::MegaNode::TYPE_FOLDER:node->getType()!=mega::MegaNode::TYPE_FILE||node->getSize()<0||std::uint64_t(node->getSize())!=selected->size))return Result::Refused;
+            if(!mf::views::matches(node.get(),*selected))return Result::Refused;
+            const bool fromMedia=command.action==Action::Trash&&mf::views::virtualPage(page);
+            if(fromMedia&&selected->directory)return Result::Refused;
+            const auto parent=destination(fromMedia?mf::drive::handle(node->getParentHandle()):page.id);
+            if(!parent||node->getParentHandle()!=parent->getHandle())return Result::Refused;
+            if(command.action==Action::Trash){
+                const std::unique_ptr<mega::MegaNode> rubbish(api_->getRubbishNode());
+                if(!rubbish)return Result::Refused;
+                // Owned nodes are moved by handle. A same-named item in Rubbish can coexist.
+                folders_.push_back(std::make_unique<FolderRequest>());
+                api_->moveNode(node.get(),rubbish.get(),folders_.back().get());
+                int code=mf::unknown;
+                mega::MegaHandle returned=mega::INVALID_HANDLE;
+                bool overridden=true;
+                if(!folders_.back()->wait(code,returned,overridden)){poisoned_=true;return Result::Fatal;}
+                if(code!=mf::ok)return Result::Refused;
+                return returned==handle&&confirmNode(handle,rubbish->getHandle(),selected->name,
+                    selected->directory,selected->size)?Result::Complete:Result::Fatal;
+            }
             const bool rename=command.action==Action::Rename,copy=command.action==Action::Copy;
             std::string name=rename?command.argument:collision==mf::clipboard::Collision::Rename?choice:selected->name;
             if(collision==mf::clipboard::Collision::Rename&&!mf::upload::name(name))return Result::Refused;
             std::unique_ptr<mega::MegaNode> target;
             if(rename)target=destination(page.id);
-            else if(command.action==Action::Trash)target.reset(api_->getRubbishNode());
             else {
                 target=destination(command.argument);
                 if(target&&!browsedDestination){

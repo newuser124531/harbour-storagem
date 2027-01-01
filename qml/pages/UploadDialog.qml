@@ -94,6 +94,8 @@ Dialog {
         clip: true
         model: dialog.files
         PullDownMenu {
+            highlightColor: active ? app.accent : "transparent"
+            backgroundColor: app.dockColor
             MenuItem {
                 text: qsTr("Import MEGA link")
                 visible: !dialog.sharedDestination
@@ -116,6 +118,18 @@ Dialog {
         header: Column {
             width: picker.width
             spacing: Theme.paddingSmall
+            Item {
+                width: parent.width
+                height: app.units(12)
+                Rectangle {
+                    anchors { top: parent.top; topMargin: app.units(8); horizontalCenter: parent.horizontalCenter }
+                    width: app.units(24)
+                    height: Math.max(1, app.units(2))
+                    radius: height / 2
+                    color: app.accent
+                    opacity: 0.72
+                }
+            }
             DialogHeader {
                 title: dialog.sharedDestination ? qsTr("Upload to shared folder") : qsTr("Upload")
                 acceptText: dialog.selected.length ? qsTr("Upload %1").arg(dialog.selected.length) : qsTr("Upload")

@@ -368,8 +368,8 @@
             <translation>Passcode ya programu</translation>
         </message>
         <message>
-            <source>Use 8 to 32 digits. DriveFish M locks when you leave it or lock your phone.</source>
-            <translation>Tumia tarakimu 8 hadi 32. DriveFish M hujifunga unapoondoka kwenye programu au unapofunga simu yako.</translation>
+            <source>Use 8 to 32 digits. Newuser Storage M locks when you leave it or lock your phone.</source>
+            <translation>Tumia tarakimu 8 hadi 32. Newuser Storage M hujifunga unapoondoka kwenye programu au unapofunga simu yako.</translation>
         </message>
         <message>
             <source>Current app passcode</source>
@@ -395,8 +395,8 @@
     <context>
         <name>AppUnlock</name>
         <message>
-            <source>Unlock DriveFish M</source>
-            <translation>Kufungua DriveFish M</translation>
+            <source>Unlock Newuser Storage M</source>
+            <translation>Kufungua Newuser Storage M</translation>
         </message>
         <message>
             <source>App passcode</source>
@@ -1548,18 +1548,6 @@
             <translation>Mazoezi ya folda</translation>
         </message>
         <message>
-            <source>New folder</source>
-            <translation>Folda mpya</translation>
-        </message>
-        <message>
-            <source>Sort and view</source>
-            <translation>Kuamua na kuona</translation>
-        </message>
-        <message>
-            <source>Refresh folder</source>
-            <translation>Fungua folda</translation>
-        </message>
-        <message>
             <source>Make folder available offline</source>
             <translation>Fanya folda iwepo bila ya mtandao</translation>
         </message>
@@ -1623,8 +1611,8 @@
             <translation>Kupakua</translation>
         </message>
         <message>
-            <source>DriveFish M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
-            <translation>DriveFish M huunda folda tofauti na kunakili faili na folda ndogo humo. Kila faili inaweza kuwa hadi GiB 8.</translation>
+            <source>Newuser Storage M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
+            <translation>Newuser Storage M huunda folda tofauti na kunakili faili na folda ndogo humo. Kila faili inaweza kuwa hadi GiB 8.</translation>
         </message>
     </context>
     <context>
@@ -1664,10 +1652,6 @@
         <message>
             <source>Open with…</source>
             <translation>Fungua na...</translation>
-        </message>
-        <message>
-            <source>Save a copy…</source>
-            <translation>Weka nakala...</translation>
         </message>
         <message>
             <source>Add to transfer queue</source>
@@ -1718,8 +1702,8 @@
             <translation>Ufikiaji wa folda</translation>
         </message>
         <message>
-            <source>Send a copy</source>
-            <translation>Tuma nakala</translation>
+            <source>Share file…</source>
+            <translation>Shiriki faili…</translation>
         </message>
         <message>
             <source>Open public link</source>
@@ -1880,8 +1864,8 @@
             <translation>Lugha</translation>
         </message>
         <message>
-            <source>Close and reopen DriveFish M to apply a new language.</source>
-            <translation>Funga na ufungue tena DriveFish M ili kutumia lugha mpya.</translation>
+            <source>Close and reopen Newuser Storage M to apply a new language.</source>
+            <translation>Funga na ufungue tena Newuser Storage M ili kutumia lugha mpya.</translation>
         </message>
         <message>
             <source>Follow Sailfish language</source>
@@ -1981,8 +1965,8 @@
             <translation>Haikuweza kutumia mipangilio ya kasi ya uhamisho.</translation>
         </message>
         <message>
-            <source>Open DriveFish M</source>
-            <translation>Open DriveFish M</translation>
+            <source>Open Newuser Storage M</source>
+            <translation>Open Newuser Storage M</translation>
         </message>
         <message>
             <source>Cannot disable core dumps (errno %1). No login attempted.</source>
@@ -2049,7 +2033,7 @@
             <translation>Faili yenye jina hilo tayari ipo katika folda ya marudio.</translation>
         </message>
         <message>
-            <source>Downloading selected file. Keep DriveFish M open.</source>
+            <source>Downloading selected file. Keep Newuser Storage M open.</source>
             <translation>Kupakua faili ya kuchagua.</translation>
         </message>
         <message>
@@ -2109,8 +2093,8 @@
             <translation>Haiwezi kuandaa kuhifadhi maendeleo ya uhamisho.</translation>
         </message>
         <message>
-            <source>Uploading selected file to the displayed folder. Keep DriveFish M open.</source>
-            <translation>Uploading faili ya kuchagua kwenye folda kuonyeshwa. Kuweka DriveFish M wazi.</translation>
+            <source>Uploading selected file to the displayed folder. Keep Newuser Storage M open.</source>
+            <translation>Uploading faili ya kuchagua kwenye folda kuonyeshwa. Kuweka Newuser Storage M wazi.</translation>
         </message>
         <message>
             <source>Uploading…</source>
@@ -2121,11 +2105,11 @@
             <translation>Ingiza jina mpya la folda halali.</translation>
         </message>
         <message>
-            <source>Creating folder. Keep DriveFish M open.</source>
-            <translation>Kujenga folda. kuweka DriveFish M wazi.</translation>
+            <source>Creating folder. Keep Newuser Storage M open.</source>
+            <translation>Kujenga folda. kuweka Newuser Storage M wazi.</translation>
         </message>
         <message>
-            <source>Updating cloud item. Keep DriveFish M open.</source>
+            <source>Updating cloud item. Keep Newuser Storage M open.</source>
             <translation>Updating wingu kipengele.</translation>
         </message>
         <message>
@@ -2472,8 +2456,8 @@
             <translation>Soma tu</translation>
         </message>
         <message>
-            <source>Updating selected cloud item(s). Keep DriveFish M open.</source>
-            <translation>Kusasisha kuchagua wingu kipengele ((s). Kuweka DriveFish M wazi.</translation>
+            <source>Updating selected cloud item(s). Keep Newuser Storage M open.</source>
+            <translation>Kusasisha kuchagua wingu kipengele ((s). Kuweka Newuser Storage M wazi.</translation>
         </message>
         <message>
             <source>Name Z-A</source>
@@ -2626,8 +2610,8 @@
             <translation>Kufungua kuhifadhiwa hazina na Sailfish kifaa uthibitisho.</translation>
         </message>
         <message>
-            <source>Unlock interrupted. Keep DriveFish M open and the display unlocked.</source>
-            <translation>Kufungua kuvunjika. kuweka DriveFish M wazi na kuonyesha kufunguliwa.</translation>
+            <source>Unlock interrupted. Keep Newuser Storage M open and the display unlocked.</source>
+            <translation>Kufungua kuvunjika. kuweka Newuser Storage M wazi na kuonyesha kufunguliwa.</translation>
         </message>
         <message>
             <source>The saved key could not open the offline vault. Your encrypted files were preserved.</source>
@@ -2934,8 +2918,8 @@
             <translation>Uhariri umesimama, nakala ya awali imehifadhiwa.</translation>
         </message>
         <message>
-            <source>Sync paused. Reopen DriveFish M to retry.</source>
-            <translation>Sync imeacha, fungua tena DriveFish M ili ujaribu tena.</translation>
+            <source>Sync paused. Reopen Newuser Storage M to retry.</source>
+            <translation>Sync imeacha, fungua tena Newuser Storage M ili ujaribu tena.</translation>
         </message>
         <message>
             <source>Could not prepare the encrypted file.</source>
@@ -3034,8 +3018,8 @@
             <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
         </message>
         <message>
-            <source>Sailfish Share opened DriveFish M without delivering a file. Try sharing from Documents or Downloads.</source>
-            <translation>Sailfish Share kufunguliwa DriveFish M bila kutoa faili. Jaribu kushiriki kutoka Hati au Downloads.</translation>
+            <source>Sailfish Share opened Newuser Storage M without delivering a file. Try sharing from Documents or Downloads.</source>
+            <translation>Sailfish Share kufunguliwa Newuser Storage M bila kutoa faili. Jaribu kushiriki kutoka Hati au Downloads.</translation>
         </message>
         <message>
             <source>Share a MEGA file or folder link.</source>
@@ -3046,8 +3030,8 @@
             <translation>Kamilisha au uondoe kupakia kwa pamoja kabla ya kuongeza faili zaidi.</translation>
         </message>
         <message>
-            <source>DriveFish M could not read the shared items. Share a file from Documents or Downloads, or send plain text.</source>
-            <translation>DriveFish M hakuweza kusoma vitu pamoja. Shiriki faili kutoka Hati au Downloads, au kutuma maandishi rahisi.</translation>
+            <source>Newuser Storage M could not read the shared items. Share a file from Documents or Downloads, or send plain text.</source>
+            <translation>Newuser Storage M hakuweza kusoma vitu pamoja. Shiriki faili kutoka Hati au Downloads, au kutuma maandishi rahisi.</translation>
         </message>
         <message>
             <source>Some items could not be read. Review the files below before uploading.</source>
@@ -3274,8 +3258,8 @@
             <translation>Kulinganisha folda za ndani na wingu...</translation>
         </message>
         <message>
-            <source>Sync paused. Reopen DriveFish M to try again.</source>
-            <translation>Sync imefungwa, fungua tena DriveFish M ili ujaribu tena.</translation>
+            <source>Sync paused. Reopen Newuser Storage M to try again.</source>
+            <translation>Sync imefungwa, fungua tena Newuser Storage M ili ujaribu tena.</translation>
         </message>
         <message>
             <source>Folder copy finished. %1 file(s) transferred, %2 item(s) need review.</source>
@@ -3970,8 +3954,8 @@
             <translation>Haikuweza kuhifadhi mpangilio wa programu password.</translation>
         </message>
         <message>
-            <source>DriveFish M is locked.</source>
-            <translation>DriveFish M ni kufungwa.</translation>
+            <source>Newuser Storage M is locked.</source>
+            <translation>Newuser Storage M ni kufungwa.</translation>
         </message>
     </context>
     <context>
@@ -4001,7 +3985,7 @@
             <translation>Ingia kwenye MEGA</translation>
         </message>
         <message>
-            <source>DriveFish M</source>
+            <source>Newuser Storage M</source>
             <translation>Samaki wa juu</translation>
         </message>
         <message>
@@ -4135,8 +4119,8 @@
             <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
         <message>
-            <source>This file could not be opened in DriveFish M.</source>
-            <translation>Faili hii haikuweza kufunguliwa katika DriveFish M.</translation>
+            <source>This file could not be opened in Newuser Storage M.</source>
+            <translation>Faili hii haikuweza kufunguliwa katika Newuser Storage M.</translation>
         </message>
         <message>
             <source>Open with…</source>
@@ -4196,8 +4180,8 @@
             <translation>Hatua</translation>
         </message>
         <message>
-            <source>Preview in DriveFish M</source>
-            <translation>Maoni ya awali katika DriveFish M</translation>
+            <source>Preview in Newuser Storage M</source>
+            <translation>Maoni ya awali katika Newuser Storage M</translation>
         </message>
         <message>
             <source>Open with…</source>
@@ -4773,8 +4757,8 @@
             <translation>Hifadhi salama ya kikao haipo.</translation>
         </message>
         <message>
-            <source>Another DriveFish M window is using the saved accounts.</source>
-            <translation>Dirisha jingine la DriveFish M linatumia akaunti zilizohifadhiwa.</translation>
+            <source>Another Newuser Storage M window is using the saved accounts.</source>
+            <translation>Dirisha jingine la Newuser Storage M linatumia akaunti zilizohifadhiwa.</translation>
         </message>
         <message>
             <source>Waiting for unattended sync to finish its current operation.</source>
@@ -4889,8 +4873,8 @@
             <translation>Mkutano wa MEGA uliohifadhiwa ni batili. Chagua Ingia na nenosiri.</translation>
         </message>
         <message>
-            <source>Return to DriveFish M to finish unlocking.</source>
-            <translation>Kurudi kwenye DriveFish M kumaliza kufungua.</translation>
+            <source>Return to Newuser Storage M to finish unlocking.</source>
+            <translation>Kurudi kwenye Newuser Storage M kumaliza kufungua.</translation>
         </message>
         <message>
             <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
@@ -4901,12 +4885,12 @@
             <translation>Kuingia kuhifadhiwa kuondolewa kutoka kifaa hiki.</translation>
         </message>
         <message>
-            <source>Secure storage continuation expired. Reopen DriveFish M to retry or recover.</source>
+            <source>Secure storage continuation expired. Reopen Newuser Storage M to retry or recover.</source>
             <translation>Ufuatiliaji salama wa kuhifadhi umekwisha.</translation>
         </message>
         <message>
-            <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
-            <translation>Kufungua kuvunjika. Jaribu tena na DriveFish M wazi na screen kufunguliwa.</translation>
+            <source>Unlock interrupted. Try again with Newuser Storage M open and the screen unlocked.</source>
+            <translation>Kufungua kuvunjika. Jaribu tena na Newuser Storage M wazi na screen kufunguliwa.</translation>
         </message>
     </context>
     <context>
@@ -5316,8 +5300,8 @@
             <translation>Kuhusu</translation>
         </message>
         <message>
-            <source>DriveFish M %1</source>
-            <translation>DriveFish M %1</translation>
+            <source>Newuser Storage M %1</source>
+            <translation>Newuser Storage M %1</translation>
         </message>
         <message>
             <source>Copy diagnostic report</source>
@@ -5442,8 +5426,8 @@
     <context>
         <name>SharedUploadPage</name>
         <message>
-            <source>Upload to DriveFish M</source>
-            <translation>Pakia kwenye DriveFish M</translation>
+            <source>Upload to Newuser Storage M</source>
+            <translation>Pakia kwenye Newuser Storage M</translation>
         </message>
         <message>
             <source>Destination</source>
@@ -5477,10 +5461,10 @@
     <context>
         <name>StartupError</name>
         <message>
-            <source>DriveFish M could not start.
+            <source>Newuser Storage M could not start.
 
 Close and reopen the app.</source>
-            <translation>DriveFish M haikuweza kuanza.
+            <translation>Newuser Storage M haikuweza kuanza.
 
 Funga programu kisha uifungue tena.</translation>
         </message>
@@ -5504,8 +5488,8 @@ Funga programu kisha uifungue tena.</translation>
             <translation>Default sync folder</translation>
         </message>
         <message>
-            <source>Documents/DriveFish M</source>
-            <translation>Documents/DriveFish M</translation>
+            <source>Documents/Newuser Storage M</source>
+            <translation>Documents/Newuser Storage M</translation>
         </message>
         <message>
             <source>Reset default folders</source>
@@ -5578,8 +5562,8 @@ Funga programu kisha uifungue tena.</translation>
             <translation>Kamera roll</translation>
         </message>
         <message>
-            <source>New folder in Documents/DriveFish M</source>
-            <translation>Folda mpya katika Nyaraka/DriveFish M</translation>
+            <source>New folder in Documents/Newuser Storage M</source>
+            <translation>Folda mpya katika Nyaraka/Newuser Storage M</translation>
         </message>
         <message>
             <source>Use default folder</source>
@@ -6009,8 +5993,8 @@ Funga programu kisha uifungue tena.</translation>
             <translation>Kupakua</translation>
         </message>
         <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep DriveFish M open during transfers.</source>
-            <translation>Uploads binafsi na kupakuliwa kuhifadhiwa kusaidia faili hadi 8 GiB. kuweka DriveFish M wazi wakati wa uhamisho.</translation>
+            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.</source>
+            <translation>Uploads binafsi na kupakuliwa kuhifadhiwa kusaidia faili hadi 8 GiB. kuweka Newuser Storage M wazi wakati wa uhamisho.</translation>
         </message>
         <message>
             <source>Transfer speed limits</source>

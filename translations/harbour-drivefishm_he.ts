@@ -368,8 +368,8 @@
             <translation>קוד הסיסמה של האפליקציה</translation>
         </message>
         <message>
-            <source>Use 8 to 32 digits. DriveFish M locks when you leave it or lock your phone.</source>
-            <translation>יש להשתמש ב־8 עד 32 ספרות. DriveFish M ננעל כשיוצאים מהיישום או נועלים את הטלפון.</translation>
+            <source>Use 8 to 32 digits. Newuser Storage M locks when you leave it or lock your phone.</source>
+            <translation>יש להשתמש ב־8 עד 32 ספרות. Newuser Storage M ננעל כשיוצאים מהיישום או נועלים את הטלפון.</translation>
         </message>
         <message>
             <source>Current app passcode</source>
@@ -395,7 +395,7 @@
     <context>
         <name>AppUnlock</name>
         <message>
-            <source>Unlock DriveFish M</source>
+            <source>Unlock Newuser Storage M</source>
             <translation>פתח את המגרפיש</translation>
         </message>
         <message>
@@ -1548,18 +1548,6 @@
             <translation>פעולות תיק</translation>
         </message>
         <message>
-            <source>New folder</source>
-            <translation>תיק חדש</translation>
-        </message>
-        <message>
-            <source>Sort and view</source>
-            <translation>סורט וראי</translation>
-        </message>
-        <message>
-            <source>Refresh folder</source>
-            <translation>תיקון חידוש</translation>
-        </message>
-        <message>
             <source>Make folder available offline</source>
             <translation>תעשה את התיקיות זמינות מקוונת</translation>
         </message>
@@ -1623,8 +1611,8 @@
             <translation>הורדות</translation>
         </message>
         <message>
-            <source>DriveFish M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
-            <translation>DriveFish M יוצר תיקייה נפרדת ומעתיק אליה את הקבצים ואת תיקיות המשנה. הגודל המרבי לכל קובץ הוא 8 GiB.</translation>
+            <source>Newuser Storage M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
+            <translation>Newuser Storage M יוצר תיקייה נפרדת ומעתיק אליה את הקבצים ואת תיקיות המשנה. הגודל המרבי לכל קובץ הוא 8 GiB.</translation>
         </message>
     </context>
     <context>
@@ -1664,10 +1652,6 @@
         <message>
             <source>Open with…</source>
             <translation>פתיחה באמצעות…</translation>
-        </message>
-        <message>
-            <source>Save a copy…</source>
-            <translation>שמור עותק...</translation>
         </message>
         <message>
             <source>Add to transfer queue</source>
@@ -1718,8 +1702,8 @@
             <translation>גישה לקדמות</translation>
         </message>
         <message>
-            <source>Send a copy</source>
-            <translation>שלח עותק</translation>
+            <source>Share file…</source>
+            <translation>שיתוף קובץ…</translation>
         </message>
         <message>
             <source>Open public link</source>
@@ -1880,7 +1864,7 @@
             <translation>שפה</translation>
         </message>
         <message>
-            <source>Close and reopen DriveFish M to apply a new language.</source>
+            <source>Close and reopen Newuser Storage M to apply a new language.</source>
             <translation>סגור ופתח מחדש את ה"מגפיש" כדי להחיל שפה חדשה.</translation>
         </message>
         <message>
@@ -1981,7 +1965,7 @@
             <translation>לא יכולנו ליישם הגדרות מהירות העברה.</translation>
         </message>
         <message>
-            <source>Open DriveFish M</source>
+            <source>Open Newuser Storage M</source>
             <translation>פתח "מגפיש"</translation>
         </message>
         <message>
@@ -2049,7 +2033,7 @@
             <translation>קבוצה עם השם הזה כבר קיימת בתיקיית היעד.</translation>
         </message>
         <message>
-            <source>Downloading selected file. Keep DriveFish M open.</source>
+            <source>Downloading selected file. Keep Newuser Storage M open.</source>
             <translation>הורדת קבץ נבחר.</translation>
         </message>
         <message>
@@ -2109,7 +2093,7 @@
             <translation>לא יכול להכין אחסון של התקדמות העברה.</translation>
         </message>
         <message>
-            <source>Uploading selected file to the displayed folder. Keep DriveFish M open.</source>
+            <source>Uploading selected file to the displayed folder. Keep Newuser Storage M open.</source>
             <translation>העברת קבץ נבחר לקדף המוצג. לשמור על מגאפיש פתוח.</translation>
         </message>
         <message>
@@ -2121,11 +2105,11 @@
             <translation>הכניסו שם תיק חדש תקף.</translation>
         </message>
         <message>
-            <source>Creating folder. Keep DriveFish M open.</source>
+            <source>Creating folder. Keep Newuser Storage M open.</source>
             <translation>אני יוצר תיק, שמור את מגאפיש פתוח.</translation>
         </message>
         <message>
-            <source>Updating cloud item. Keep DriveFish M open.</source>
+            <source>Updating cloud item. Keep Newuser Storage M open.</source>
             <translation>עדכון פריט ענן.</translation>
         </message>
         <message>
@@ -2472,7 +2456,7 @@
             <translation>רק לקרוא</translation>
         </message>
         <message>
-            <source>Updating selected cloud item(s). Keep DriveFish M open.</source>
+            <source>Updating selected cloud item(s). Keep Newuser Storage M open.</source>
             <translation>עדכון של פריטים ענן נבחרים.</translation>
         </message>
         <message>
@@ -2626,7 +2610,7 @@
             <translation>פתח את הכספת הנשמרת עם אימות המכשיר של Sailfish.</translation>
         </message>
         <message>
-            <source>Unlock interrupted. Keep DriveFish M open and the display unlocked.</source>
+            <source>Unlock interrupted. Keep Newuser Storage M open and the display unlocked.</source>
             <translation>פתיחת המנעול נפרדה, שמרו על מגאפיש פתוחה והמסך פנוי.</translation>
         </message>
         <message>
@@ -2934,7 +2918,7 @@
             <translation>ההזדוי נעצר, העותק הקודם לא מקוון נשמר.</translation>
         </message>
         <message>
-            <source>Sync paused. Reopen DriveFish M to retry.</source>
+            <source>Sync paused. Reopen Newuser Storage M to retry.</source>
             <translation>סינכרון הפסק, לפתוח מחדש את "מגפיש" כדי לנסות שוב.</translation>
         </message>
         <message>
@@ -3034,8 +3018,8 @@
             <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
         </message>
         <message>
-            <source>Sailfish Share opened DriveFish M without delivering a file. Try sharing from Documents or Downloads.</source>
-            <translation>"Sailfishshare" פתחה את "DriveFish M" מבלי לספק קבצים. נסה לשתף אותם מ"מסמכים" או "הורדות".</translation>
+            <source>Sailfish Share opened Newuser Storage M without delivering a file. Try sharing from Documents or Downloads.</source>
+            <translation>"Sailfishshare" פתחה את "Newuser Storage M" מבלי לספק קבצים. נסה לשתף אותם מ"מסמכים" או "הורדות".</translation>
         </message>
         <message>
             <source>Share a MEGA file or folder link.</source>
@@ -3046,7 +3030,7 @@
             <translation>לסיים או זורם את ההפעלה המשותפת המתמתינה לפני שתוסיף עוד קבצים.</translation>
         </message>
         <message>
-            <source>DriveFish M could not read the shared items. Share a file from Documents or Downloads, or send plain text.</source>
+            <source>Newuser Storage M could not read the shared items. Share a file from Documents or Downloads, or send plain text.</source>
             <translation>מגאפיש לא הצליח לקרוא את פריטים משותפים. לחלוק קבוצה ממסמכים או הורדות, או לשלוח טקסט פשוט.</translation>
         </message>
         <message>
@@ -3274,7 +3258,7 @@
             <translation>בהשוואה של תיקיות מקומיות ושל ענן...</translation>
         </message>
         <message>
-            <source>Sync paused. Reopen DriveFish M to try again.</source>
+            <source>Sync paused. Reopen Newuser Storage M to try again.</source>
             <translation>סינכרון הפסק, לפתוח מחדש את ה"מגפיש" כדי לנסות שוב.</translation>
         </message>
         <message>
@@ -3970,7 +3954,7 @@
             <translation>לא הצלחתי לשמור את הגדרת קוד הסיסמה של האפליקציה.</translation>
         </message>
         <message>
-            <source>DriveFish M is locked.</source>
+            <source>Newuser Storage M is locked.</source>
             <translation>מגאפיש נעול.</translation>
         </message>
     </context>
@@ -4001,7 +3985,7 @@
             <translation>חישוב ב- MEGA</translation>
         </message>
         <message>
-            <source>DriveFish M</source>
+            <source>Newuser Storage M</source>
             <translation>דגים גדולים</translation>
         </message>
         <message>
@@ -4135,7 +4119,7 @@
             <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
         <message>
-            <source>This file could not be opened in DriveFish M.</source>
+            <source>This file could not be opened in Newuser Storage M.</source>
             <translation>הקובץ הזה לא יכול היה להיפתח ב"מגפיש".</translation>
         </message>
         <message>
@@ -4196,8 +4180,8 @@
             <translation>פעולות</translation>
         </message>
         <message>
-            <source>Preview in DriveFish M</source>
-            <translation>תצוגה ראשונה ב-DriveFish M</translation>
+            <source>Preview in Newuser Storage M</source>
+            <translation>תצוגה ראשונה ב-Newuser Storage M</translation>
         </message>
         <message>
             <source>Open with…</source>
@@ -4773,7 +4757,7 @@
             <translation>אחסון מאובטח של הפגישה לא זמין.</translation>
         </message>
         <message>
-            <source>Another DriveFish M window is using the saved accounts.</source>
+            <source>Another Newuser Storage M window is using the saved accounts.</source>
             <translation>חלון נוסף של מגאפיש משתמש בחשבונות המאוחרים.</translation>
         </message>
         <message>
@@ -4889,7 +4873,7 @@
             <translation>הפגישה MEGA הנחסנת אינה תקפה. בחרו להיכנס באמצעות סיסמה.</translation>
         </message>
         <message>
-            <source>Return to DriveFish M to finish unlocking.</source>
+            <source>Return to Newuser Storage M to finish unlocking.</source>
             <translation>תחזור למגפיש כדי לסיים את פתיחת המנעולים.</translation>
         </message>
         <message>
@@ -4901,11 +4885,11 @@
             <translation>חישוב כניסה שנמחק מהמצב הזה.</translation>
         </message>
         <message>
-            <source>Secure storage continuation expired. Reopen DriveFish M to retry or recover.</source>
+            <source>Secure storage continuation expired. Reopen Newuser Storage M to retry or recover.</source>
             <translation>תקופת האחסון הבטוחה נגמרה, לפתוח מחדש את "מגאפיש" כדי לנסות שוב או להתאושש.</translation>
         </message>
         <message>
-            <source>Unlock interrupted. Try again with DriveFish M open and the screen unlocked.</source>
+            <source>Unlock interrupted. Try again with Newuser Storage M open and the screen unlocked.</source>
             <translation>פתיחת המנעול נפרעה, תנסה שוב עם מגאפיש פתוח והמסך פותח.</translation>
         </message>
     </context>
@@ -5316,8 +5300,8 @@
             <translation>על</translation>
         </message>
         <message>
-            <source>DriveFish M %1</source>
-            <translation>DriveFish M %1</translation>
+            <source>Newuser Storage M %1</source>
+            <translation>Newuser Storage M %1</translation>
         </message>
         <message>
             <source>Copy diagnostic report</source>
@@ -5442,8 +5426,8 @@
     <context>
         <name>SharedUploadPage</name>
         <message>
-            <source>Upload to DriveFish M</source>
-            <translation>תעלה ל-DriveFish M</translation>
+            <source>Upload to Newuser Storage M</source>
+            <translation>תעלה ל-Newuser Storage M</translation>
         </message>
         <message>
             <source>Destination</source>
@@ -5477,10 +5461,10 @@
     <context>
         <name>StartupError</name>
         <message>
-            <source>DriveFish M could not start.
+            <source>Newuser Storage M could not start.
 
 Close and reopen the app.</source>
-            <translation>לא ניתן היה להפעיל את DriveFish M.
+            <translation>לא ניתן היה להפעיל את Newuser Storage M.
 
 יש לסגור את היישום ולפתוח אותו מחדש.</translation>
         </message>
@@ -5504,8 +5488,8 @@ Close and reopen the app.</source>
             <translation>Default sync folder</translation>
         </message>
         <message>
-            <source>Documents/DriveFish M</source>
-            <translation>Documents/DriveFish M</translation>
+            <source>Documents/Newuser Storage M</source>
+            <translation>Documents/Newuser Storage M</translation>
         </message>
         <message>
             <source>Reset default folders</source>
@@ -5578,8 +5562,8 @@ Close and reopen the app.</source>
             <translation>רול מצלמה</translation>
         </message>
         <message>
-            <source>New folder in Documents/DriveFish M</source>
-            <translation>תיק חדש במסמכים/DriveFish M</translation>
+            <source>New folder in Documents/Newuser Storage M</source>
+            <translation>תיק חדש במסמכים/Newuser Storage M</translation>
         </message>
         <message>
             <source>Use default folder</source>
@@ -6009,7 +5993,7 @@ Close and reopen the app.</source>
             <translation>הורדות</translation>
         </message>
         <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep DriveFish M open during transfers.</source>
+            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.</source>
             <translation>העלימות בודדים ועיצובים מאוחרים תומכים בקבצים עד 8 ג'י.</translation>
         </message>
         <message>

@@ -28,11 +28,15 @@ Page {
         anchors { fill: parent; topMargin: app.topSafeInset; bottomMargin: app.bottomSafeInset }
         clip: true
         model: page.loaded ? liveAccount.folderAccess : []
-        PullDownMenu { MenuItem { text: qsTr("Refresh"); enabled: !liveAccount.busy; onClicked: page.refresh() } }
+        PullDownMenu {
+            highlightColor: active ? app.accent : "transparent"
+            backgroundColor: app.dockColor
+            MenuItem { text: qsTr("Refresh"); enabled: !liveAccount.busy; onClicked: page.refresh() }
+        }
         header: Column {
             width: list.width
             spacing: Theme.paddingMedium
-            PageHeader { title: qsTr("Folder access"); description: page.folderName }
+            WorkspaceHeading { title: qsTr("Folder access"); description: page.folderName; pulley: true; backButton: true }
             ActionControl {
                 x: Theme.horizontalPageMargin
                 text: qsTr("Invite someone")

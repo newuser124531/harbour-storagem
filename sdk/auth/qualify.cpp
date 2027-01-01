@@ -50,7 +50,7 @@ int main(int argc, char**) {
     close(sink);
     try {
         {
-            mega::MegaApi api("", root.path, "DriveFish M");
+            mega::MegaApi api("", root.path, "Newuser Storage M");
             if (api.isLoggedIn()) return 4;
         }
         return dprintf(status, "DRIVEFISH HARDENED INIT PASS\n") < 0 ? 7 : 0;
