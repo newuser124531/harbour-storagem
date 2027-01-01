@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.0
+
+- Use a fresh Storage M launcher, Sailjail identity, secure-storage collections, and offline vault.
+- Update the MEGA SDK to 10.24.0 and keep its licence and build provenance.
+- Add an ARM64 Harbour candidate with public Qt playback, photo editing, and the standard file chooser. Keep the full integration set in the Harpoon build.
+
 ## 0.39.29
 
 - Reuse the loaded MEGA file tree when first saving a sign-in, keeping it in private RAM for the same authenticated session.

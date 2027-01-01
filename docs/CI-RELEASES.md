@@ -22,13 +22,14 @@ If GitHub reports a different asset, locate the original build or inspect the dr
 
 ## Jolla Store
 
-The GitHub RPM targets Sailfish OS 5.2 on ARM64. A Store build needs its own packaging profile and must pass Jolla’s Harbour RPM validator and manual QA.
+Both ARM64 builds target Sailfish OS 5.2. Build the Store candidate with `bash tools/ci-build.sh --local --harbour`. The candidate uses the same Storage M package identity and keeps the core Drive, transfer, and encrypted offline features.
 
-| Area | Work for a Store build |
+| Area | Store candidate |
 | --- | --- |
-| Media | Replace the direct GStreamer worker with supported Qt Multimedia APIs and test video on the Jolla. Check the remaining SDK worker dependencies against the validator. Sailfish Secrets and libcurl are listed. |
-| Sharing and PDF | Confirm support with Harbour before relying on `Sharing`, `Sailfish.Share`, the Transfer Engine dependency, or `Sailfish.Office.PDF`. The current allowlists do not list them. A Store build can use its file picker and a system-app hand-off while support is unavailable. |
-| Helpers and background work | Install private executables under the app’s share directory and libraries in its permitted library directory. Omit the systemd user timer and secondary desktop entry from the Store package unless Harbour confirms support. Keep foreground sync in the Store build. |
-| Submission | Run `sfdk check <rpm>` with the matching ARM64 target. Test a clean install, sign-in with two-factor authentication, transfers, offline access, and foreground sync. Prepare a description, icon, and anonymised screenshots for the listing. |
+| Sharing | Retains the Sailfish Share import and launch entries. Sailjail provides sharing through its base profile. Verify files from Gallery and links from Browser with Storage M running and closed, and confirm the runtime package availability with the validator and Jolla. |
+| Media and documents | Qt Multimedia handles playback, and a Silica editor crops, rotates, and adjusts photos before the usual save-back workflow. PDFs use **Open with…**. In-app PDF rendering and annotation require an allowed backend or approval of the Sailfish Documents integration. |
+| Background work | Folder sync and camera backup are available in the app. The package omits the systemd service and the FUSE mount. Closed-app sync still needs a supported scheduler. Investigate an opt-in `timed` event with Sailfish’s D-Bus activation and confirm it with Jolla before shipping. |
+| Profile cleanup | An existing Storage M app passcode verifies cleanup. Saved sign-in and offline storage still use Sailfish Secrets. A dedicated phone security-code prompt requires Jolla to allow the device authenticator calls. |
+| Submission | Run `bash tools/check-harbour-rpm.sh` to validate the local ARM64 RPM with Jolla’s validator in the existing builder. The private Store prerelease is tagged `v<version>-harbour.1` and includes the validator report for that exact RPM. Complete the Jolla checklist and prepare the description, icon, and anonymised screenshots for Store QA. |
 
-Keep one codebase and let the package profile select the supported integrations. GitHub and Harpoon can continue offering the full feature set. [Harbour instructions](https://docs.sailfishos.org/Develop/Apps/Harbour/) · [Validator and allowlists](https://github.com/sailfishos/sdk-harbour-rpmvalidator) · [Harbour FAQ](https://harbour.jolla.com/faq)
+The full build remains the Harpoon release. Keep the matching corresponding source with either distributed RPM. [Harbour instructions](https://docs.sailfishos.org/Develop/Apps/Harbour/) · [Validator and allowlists](https://github.com/sailfishos/sdk-harbour-rpmvalidator) · [Harbour FAQ](https://harbour.jolla.com/faq)

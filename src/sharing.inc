@@ -519,7 +519,7 @@ void LiveAccount::fetchNextThumbnail()
 }
 
 namespace {
-const QString rawPreviewWorker=QStringLiteral("/usr/libexec/harbour-drivefishm/image-codecs/drivefish-preview");
+const QString rawPreviewWorker=QStringLiteral("/usr/share/harbour-storagem/libexec/drivefish-preview");
 
 bool canPreviewRaw(const QString& suffix)
 {
@@ -985,6 +985,7 @@ bool LiveAccount::openSystemPreview(const QString& source, const QString& name, 
 
 void LiveAccount::clearFilePreview()
 {
+    if (previewEdit_.cancelled) previewEdit_.cancelled->store(true);
     previewTicket_ = 0;
     nativePreviewSource_ = QUrl();
     previewEdit_ = {};
@@ -1040,7 +1041,7 @@ QUrl LiveAccount::preparePreviewEdit(int ticket)
         append(tr("Not enough private preview space."));
         return {};
     }
-    if (!previewEdit_.photo.isEmpty() && !galleryScratch_) {
+    if (!storeBuild() && !previewEdit_.photo.isEmpty() && !galleryScratch_) {
         // Gallery uses QDir::tempPath for intermediates before writing its target.
         auto scratch = privateRamDirectory();
         if (!scratch || !qputenv("TMPDIR", QFile::encodeName(scratch->path()))) {
@@ -1052,6 +1053,66 @@ QUrl LiveAccount::preparePreviewEdit(int ticket)
     previewEdit_.output = dir.filePath(QStringLiteral("edited.") + file.suffix());
     previewEdit_.exportingPdf = previewEdit_.photo.isEmpty();
     return QUrl::fromLocalFile(previewEdit_.output);
+}
+
+bool LiveAccount::renderPhotoEdit(int ticket, QRectF crop, int turns, int brightness, int contrast)
+{
+    if (!storeBuild() || !hasPreviewEdit(ticket) || busy() ||
+        previewEdit_.cancelled || previewEdit_.output.isEmpty() || !previewEdit_.photo.isLocalFile() ||
+        turns < 0 || turns > 3 || brightness < -100 || brightness > 100 ||
+        contrast < -100 || contrast > 100 || !crop.isValid() ||
+        !QRectF(0, 0, 1, 1).contains(crop) || crop.width() < 0.01 || crop.height() < 0.01) return false;
+    const auto source = previewEdit_.photo.toLocalFile();
+    const auto target = previewEdit_.output;
+    const auto cancelled = std::make_shared<std::atomic_bool>(false);
+    previewEdit_.cancelled = cancelled;
+    auto* job = new QFutureWatcher<bool>(this);
+    connect(job, &QFutureWatcher<bool>::finished, this, [this, job, ticket] {
+        const bool ok = job->result() && previewEditReady(ticket);
+        job->deleteLater();
+        emit photoEditRendered(ticket, ok);
+    });
+    job->setFuture(QtConcurrent::run([source, target, crop, turns, brightness, contrast, cancelled] {
+        const QFileInfo file(source);
+        if (cancelled->load() || !editablePhoto(source, file.suffix())) return false;
+        QImageReader reader(source);
+        reader.setAutoTransform(true);
+        auto photo = reader.read();
+        if (photo.isNull() || cancelled->load()) return false;
+        if (turns) photo = photo.transformed(QTransform().rotate(turns * 90));
+        if (photo.isNull()) return false;
+        const QRect area = QRectF(crop.x() * photo.width(), crop.y() * photo.height(),
+            crop.width() * photo.width(), crop.height() * photo.height()).toAlignedRect()
+            .intersected(photo.rect());
+        if (area.isEmpty()) return false;
+        if (area != photo.rect()) photo = photo.copy(area);
+        if (photo.isNull()) return false;
+        if (brightness || contrast) {
+            photo = photo.convertToFormat(QImage::Format_ARGB32);
+            if (photo.isNull()) return false;
+            const auto adjust = [brightness, contrast](int v) {
+                return qBound(0, 128 + (v - 128) * (100 + contrast) / 100 + brightness, 255);
+            };
+            int table[256];
+            for (int value = 0; value < 256; ++value) table[value] = adjust(value);
+            for (int y = 0; y < photo.height(); ++y) {
+                if (cancelled->load()) return false;
+                auto* pixels = reinterpret_cast<QRgb*>(photo.scanLine(y));
+                for (int x = 0; x < photo.width(); ++x) {
+                    const auto p = pixels[x];
+                    pixels[x] = qRgba(table[qRed(p)], table[qGreen(p)], table[qBlue(p)], qAlpha(p));
+                }
+            }
+        }
+        QSaveFile output(target);
+        output.setDirectWriteFallback(false);
+        if (cancelled->load() || !output.open(QIODevice::WriteOnly) ||
+            !output.setPermissions(QFileDevice::ReadOwner | QFileDevice::WriteOwner)) return false;
+        QImageWriter writer(&output, editablePhotoFormat(file.suffix()));
+        return writer.write(photo) && !cancelled->load() && output.size() > 0 &&
+            quint64(output.size()) <= mf::download::maxBytes && output.commit();
+    }));
+    return true;
 }
 
 bool LiveAccount::previewEditReady(int ticket) const
@@ -1071,6 +1132,7 @@ bool LiveAccount::previewEditReady(int ticket) const
 void LiveAccount::discardPreviewEdit(int ticket)
 {
     if (!ticket || ticket != previewTicket_) return;
+    if (previewEdit_.cancelled) previewEdit_.cancelled->store(true);
     if (previewEdit_.exportingPdf) {
         releasePreview(ticket);
     } else {
@@ -1080,6 +1142,7 @@ void LiveAccount::discardPreviewEdit(int ticket)
             return;
         }
         previewEdit_.output.clear();
+        previewEdit_.cancelled.reset();
     }
 }
 
@@ -1123,11 +1186,16 @@ bool LiveAccount::savePreviewEdit(int ticket, bool newVersion, const QString& fo
 
 QUrl LiveAccount::sailfishPdfViewer(const QUrl& source) const
 {
+#ifdef STORAGEM_STORE
+    Q_UNUSED(source)
+    return {};
+#else
     if (!previewRam_ || !source.isLocalFile() || source != nativePreviewSource_ ||
         QFileInfo(source.toLocalFile()).suffix() != "pdf" || screenOff_ || touchLocked_ || !foreground()) return {};
     const QDir imports(QLibraryInfo::location(QLibraryInfo::Qml2ImportsPath));
     const auto path = imports.filePath(QStringLiteral("Sailfish/Office/PDFDocumentPage.qml"));
     return QFileInfo(path).isReadable() ? QUrl::fromLocalFile(path) : QUrl();
+#endif
 }
 
 bool LiveAccount::openStagedPreview(int ticket, const QString& name)

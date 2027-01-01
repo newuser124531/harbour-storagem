@@ -13,7 +13,7 @@ import xml.etree.ElementTree as ET
 ROOT = Path(__file__).resolve().parents[1]
 CATALOGUES = ROOT / 'translations'
 PLACEHOLDER = re.compile(r'%L?(?:n|[1-9][0-9]?)')
-PREFIX = 'harbour-drivefishm_'
+PREFIX = 'harbour-storagem_'
 
 
 def messages(path):

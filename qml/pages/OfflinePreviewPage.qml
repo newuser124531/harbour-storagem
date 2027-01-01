@@ -119,7 +119,7 @@ Page {
         Loader {
             id: gallery
             anchors.fill: photoArea
-            active: page.photo && !page.animated
+            active: page.photo && !page.animated && !liveAccount.storeBuild
             source: Qt.resolvedUrl("../viewers/GalleryViewport.qml")
             visible: status === Loader.Ready && !!item && !item.error
             onLoaded: {

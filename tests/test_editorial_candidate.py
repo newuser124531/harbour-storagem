@@ -185,7 +185,7 @@ assert.deepEqual(batchIds, []);
         self.assertNotIn('In Drive, use an item', page)
 
     def test_offline_shortcut_uses_current_page_stack(self):
-        shell=(ROOT/'qml/harbour-drivefishm.qml').read_text()
+        shell=(ROOT/'qml/harbour-storagem.qml').read_text()
         navigation=shell[shell.index('    function offlineRoot()'):shell.index('    Component.onCompleted:')]
         js=r'''
 const assert = require('node:assert/strict');
@@ -233,7 +233,7 @@ assert.equal(pageStack.currentPage.url, transfers);
         gui=(ROOT/'src/accountgui.inc').read_text()
         worker=(ROOT/'sdk/worker/session_export.h').read_text()
         workspace=(ROOT/'qml/pages/CloudWorkspace.qml').read_text()
-        shell=(ROOT/'qml/harbour-drivefishm.qml').read_text()
+        shell=(ROOT/'qml/harbour-storagem.qml').read_text()
         for marker in ('org.sailfishos.secrets.plugin.encryptedstorage.sqlcipher','SecretManager::OwnerOnlyMode','SecretManager::DeviceLockKeepUnlocked','SecretManager::PreventInteraction','SecretManager::SystemInteraction','inflight-boot','epoch==epoch_','DeleteCollectionRequest'):
             self.assertIn(marker,storage)
         self.assertIn('return !pending.isEmpty()&&pending==boot_;',storage)

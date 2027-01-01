@@ -1,0 +1,2 @@
+# ICU is statically linked into the Store worker. Its exact source ships with that RPM.
+icu4c-79.1-sources.tgz 06fa63ecb521048f8082f12ad988f6b678d90cbd88aafce24cbc94902b191d99 https://github.com/unicode-org/icu/releases/download/release-79.1/icu4c-79.1-sources.tgz

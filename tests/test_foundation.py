@@ -22,37 +22,37 @@ class SourceTests(unittest.TestCase):
         self.assertRegex(version, r'^\d+\.\d+\.\d+(?:\.\d+)?$')
         self.assertIn(f'Version: {version}', (ROOT / 'rpm/harbour-storagem.spec').read_text())
         project = (ROOT / 'storagem.pro').read_text()
-        self.assertIn('TARGET = harbour-drivefishm', project)
+        self.assertIn('TARGET = harbour-storagem', project)
         self.assertIn('DRIVEFISH_VERSION = $$cat($$PWD/VERSION)', project)
         self.assertIn('DEFINES += DRIVEFISH_VERSION=$$DRIVEFISH_VERSION', project)
         self.assertIn('setApplicationVersion(QStringLiteral(QT_STRINGIFY(DRIVEFISH_VERSION)))',
                       (ROOT / 'src/main.cpp').read_text())
         desktop = configparser.ConfigParser(interpolation=None)
-        desktop.read(ROOT / 'harbour-drivefishm.desktop')
+        desktop.read(ROOT / 'harbour-storagem.desktop')
         self.assertEqual(desktop['X-Sailjail']['Permissions'].split(';'),
-                         ['Internet', 'Secrets', 'Downloads', 'Documents', 'Pictures', 'Videos', 'Music', 'RemovableMedia', 'Sharing', 'PublicDir', 'Audio', 'DriveFishSecurityCode'])
+                         ['Internet', 'Secrets', 'Downloads', 'Documents', 'Pictures', 'Videos', 'Music', 'RemovableMedia', 'PublicDir', 'Audio', 'StorageMSecurityCode'])
         self.assertEqual(desktop['Desktop Entry']['Name'], 'Storage M')
         self.assertEqual(desktop['Desktop Entry']['Comment'], 'An unofficial Sailfish OS client for MEGA cloud storage')
         self.assertEqual(desktop['Desktop Entry']['Icon'], 'harbour-storagem')
         self.assertEqual(desktop['Desktop Entry']['X-Share-Methods'], 'upload;importlink;')
         self.assertEqual(desktop['X-Share Method upload']['SupportsMultipleFiles'], 'yes')
-        self.assertEqual(desktop['X-Sailjail']['OrganizationName'], 'org.drivefish')
-        self.assertEqual(desktop['X-Sailjail']['ApplicationName'], 'DriveFishForMega')
+        self.assertEqual(desktop['X-Sailjail']['OrganizationName'], 'io.github.newuser124531')
+        self.assertEqual(desktop['X-Sailjail']['ApplicationName'], 'StorageM')
         command = desktop['Desktop Entry']['Exec'].split()
-        self.assertEqual(command, ['harbour-drivefishm', '%u'])
+        self.assertEqual(command, ['harbour-storagem', '%u'])
         self.assertEqual(desktop['Desktop Entry']['MimeType'].split(';')[:-1], [
             'x-url-handler/mega.nz', 'x-url-handler/www.mega.nz',
             'x-url-handler/mega.co.nz', 'x-url-handler/mega.app', 'x-scheme-handler/mega'])
         self.assertEqual(desktop['X-Share Method importlink']['Capabilities'].split(';'),
                          ['text/x-url', 'text/uri-list', 'text/plain'])
-        self.assertEqual(desktop['X-Sailjail']['ExecDBus'], '/usr/bin/' + command[0] + ' --share')
+        self.assertEqual(desktop['X-Sailjail']['ExecDBus'], command[0] + ' --share')
         bus_name = '.'.join(desktop['X-Sailjail'][key] for key in ('OrganizationName', 'ApplicationName'))
         main = (ROOT / 'src/main.cpp').read_text()
         self.assertIn(f'const auto service=QStringLiteral("{bus_name}");', main)
         self.assertIn('bus.registerService(service)', main)
         self.assertIn('app->setApplicationDisplayName(QStringLiteral("Newuser Storage M"));', main)
-        self.assertIn('app.setApplicationName(QStringLiteral("DriveFishForMega"));', main)
-        self.assertIn('app.setOrganizationName(QStringLiteral("org.drivefish"));', main)
+        self.assertIn('app.setApplicationName(QStringLiteral("StorageM"));', main)
+        self.assertIn('app.setOrganizationName(QStringLiteral("io.github.newuser124531"));', main)
         self.assertIn('bus.registerObject(QStringLiteral("/share/importlink"), &linkReceiver', main)
         self.assertLess(main.index('view->setSource('), main.index('bus.registerService('))
         sharing = (ROOT / 'qml/components/NativeSharing.qml').read_text()
@@ -61,38 +61,35 @@ class SourceTests(unittest.TestCase):
         self.assertIn('ShareResource.FilePathType', sharing)
         self.assertIn('ShareResource.StringDataType', sharing)
 
-    def test_package_upgrade_keeps_independent_storage_and_services(self):
+    def test_fresh_package_uses_independent_storage_and_services(self):
         desktop = configparser.ConfigParser(interpolation=None)
-        desktop.read(ROOT / 'rpm/harbour-drivefishm-sync.desktop')
-        self.assertEqual(desktop['X-Sailjail']['OrganizationName'], 'org.drivefish')
-        self.assertEqual(desktop['X-Sailjail']['ApplicationName'], 'DriveFishForMega')
-        self.assertEqual(desktop['Desktop Entry']['Exec'], '/usr/bin/harbour-drivefishm --sync-watch')
+        desktop.read(ROOT / 'rpm/harbour-storagem-sync.desktop')
+        self.assertEqual(desktop['X-Sailjail']['OrganizationName'], 'io.github.newuser124531')
+        self.assertEqual(desktop['X-Sailjail']['ApplicationName'], 'StorageM')
+        self.assertEqual(desktop['Desktop Entry']['Exec'], '/usr/bin/harbour-storagem --sync-watch')
         main = (ROOT / 'src/main.cpp').read_text()
-        self.assertIn('app.setOrganizationName(QStringLiteral("org.drivefish"));', main)
-        self.assertIn('app.setApplicationName(QStringLiteral("DriveFishForMega"));', main)
+        self.assertIn('app.setOrganizationName(QStringLiteral("io.github.newuser124531"));', main)
+        self.assertIn('app.setApplicationName(QStringLiteral("StorageM"));', main)
         activation = (ROOT / 'src/linkactivation.h').read_text()
-        self.assertIn('"org.drivefish.DriveFishForMega.Links"', activation)
-        self.assertIn('"org.drivefish.DriveFishForMega.Links"', main)
+        self.assertIn('"io.github.newuser124531.StorageM.Links"', activation)
+        self.assertIn('"io.github.newuser124531.StorageM.Links"', main)
         spec_text = (ROOT / 'rpm/harbour-storagem.spec').read_text()
         self.assertNotRegex(spec_text, r'(?m)^(Provides|Obsoletes|Conflicts):.*harbour-megafish')
-        self.assertIn('%global app_identity harbour-drivefishm', spec_text)
-        self.assertIn('Obsoletes: harbour-drivefishm < %{version}', spec_text)
-        self.assertIn('Obsoletes: harbour-drivefish-for-mega < %{version}', spec_text)
+        self.assertIn('%global app_identity %{name}', spec_text)
+        self.assertNotRegex(spec_text, r'(?m)^Obsoletes:')
         session = (ROOT / 'src/rememberedsession.cpp').read_text()
-        self.assertIn('QStringLiteral("DFM")+s.left(28)', session)
+        self.assertIn('QStringLiteral("SM1")+s.left(28)', session)
         self.assertIn('Secret::Identifier(id_,collection(),plugin)', session)
         self.assertIn('QStringLiteral("/remembered-session-v1.ini")', session)
         self.assertIn('SecretManager::OwnerOnlyMode', session)
-        self.assertIn('".drivefish-for-mega-vault-"', (ROOT / 'src/vaultstorage.inc').read_text())
+        self.assertIn('".storagem-vault-"', (ROOT / 'src/vaultstorage.inc').read_text())
         folders = (ROOT / 'src/foldersync.inc').read_text()
-        self.assertIn('QStringLiteral("DriveFish M/")', folders)
         self.assertIn('QStringLiteral("Newuser Storage M/")', folders)
-        self.assertIn('if (QFileInfo::exists(previous)) return previous;', folders)
-        service = (ROOT / 'rpm/systemd/harbour-drivefishm-sync.service').read_text()
-        self.assertIn('harbour-drivefishm-sync.desktop -- /usr/bin/harbour-drivefishm --sync-watch', service)
+        service = (ROOT / 'rpm/systemd/harbour-storagem-sync.service').read_text()
+        self.assertIn('harbour-storagem-sync.desktop -- /usr/bin/harbour-storagem --sync-watch', service)
 
     def test_shared_upload_review(self):
-        window = (ROOT / 'qml/harbour-drivefishm.qml').read_text()
+        window = (ROOT / 'qml/harbour-storagem.qml').read_text()
         review = (ROOT / 'qml/pages/SharedUploadPage.qml').read_text()
         controller = (ROOT / 'src/sharing.inc').read_text()
         replies = (ROOT / 'src/livebrowser.inc').read_text()
@@ -139,11 +136,24 @@ class SourceTests(unittest.TestCase):
         self.assertNotIn('--privileged', build)
         self.assertIn('docker network disconnect', build)
 
+    def test_store_profile_uses_public_playback_and_separate_staging(self):
+        spec = (ROOT / 'rpm/harbour-storagem.spec').read_text()
+        build = (ROOT / 'tools/ci-build.sh').read_text()
+        player = (ROOT / 'qml/viewers/QtPlayback.qml').read_text()
+        desktop = configparser.ConfigParser(interpolation=None)
+        desktop.read(ROOT / 'harbour-storagem.desktop')
+        self.assertIn('dist/harbour-candidate', build)
+        self.assertIn('import QtMultimedia 5.6', player)
+        self.assertIn('sed -i \'s/;StorageMSecurityCode$//\'', spec)
+        self.assertIn('GalleryViewport GalleryPhotoEditor PdfViewport IsolatedPlayback', spec)
+        self.assertIn('X-Share-Methods', desktop['Desktop Entry'])
+        self.assertNotIn('Sharing', desktop['X-Sailjail']['Permissions'].split(';'))
+
     def test_sdk_pin(self):
         lock = (ROOT / 'third_party/mega-sdk.lock').read_text()
         self.assertIn('https://github.com/meganz/sdk.git', lock)
-        self.assertIn('MEGA_SDK_TAG=v10.23.0', lock)
-        self.assertIn('MEGA_SDK_COMMIT=8576e539c973fb718951ce7e0f36025b3f39833b', lock)
+        self.assertIn('MEGA_SDK_TAG=v10.24.0', lock)
+        self.assertIn('MEGA_SDK_COMMIT=f9ca0dc74d922ce7925449bed3bc1941824c79c3', lock)
 
 
 class PublishGuardTests(unittest.TestCase):
@@ -221,7 +231,7 @@ elif args[:2] in (['release', 'create'], ['release', 'upload']):
         assert '- Release notes' in notes
         release = {'draft': True, 'prerelease': True, 'assets': []}
     for name in args:
-        if name.startswith('dist/ci-release/'):
+        if name.startswith(('dist/ci-release/', 'dist/harbour-candidate/')) or name == 'dist/harbour-validation.txt':
             asset = Path(name)
             assert asset.name not in [row['name'] for row in release['assets']]
             checksum = hashlib.sha256(asset.read_bytes()).hexdigest()
@@ -321,6 +331,32 @@ else:
         self.assertNotEqual(result.returncode, 0)
         self.assertIn('already has a regular release', result.stderr)
         self.assertFalse(self.log.exists())
+
+    def test_harbour_prerelease_requires_report_for_exact_rpm(self):
+        directory = self.root / 'dist/harbour-candidate'
+        shutil.move(self.codecs.parent, directory)
+        manifest = directory / 'build-info.json'
+        data = json.loads(manifest.read_text())
+        data['profile'] = 'harbour'
+        manifest.write_text(json.dumps(data))
+        third_party = self.root / 'third_party'
+        third_party.mkdir()
+        pin = (ROOT / 'third_party/harbour-validator.lock').read_text().strip()
+        (third_party / 'harbour-validator.lock').write_text(pin + '\n')
+        report = self.root / 'dist/harbour-validation.txt'
+        report.write_text(f'Validator revision: {pin}\nRPM SHA-256: {"0" * 64}\n'
+                          f'Validation succeeded: /candidate/{data["rpm"]}\n')
+        result = self.stage('--harbour-prerelease', script='ci-publish.sh')
+        self.assertNotEqual(result.returncode, 0)
+        self.assertFalse(self.log.exists())
+        report.write_text(f'Validator revision: {pin}\nRPM SHA-256: {data["sha256"]}\n'
+                          f'Validation succeeded: /candidate/{data["rpm"]}\n')
+        result = self.stage('--harbour-prerelease', script='ci-publish.sh')
+        self.assertEqual(result.returncode, 0, result.stderr)
+        log = self.log.read_text()
+        self.assertIn(f'v{self.version}-harbour.1', log)
+        self.assertIn('dist/harbour-validation.txt', log)
+        self.assertEqual(len(json.loads(self.release.read_text())['assets']), 8)
 
     def test_public_check_flags_old_assets_without_writes(self):
         self.env['MOCK_LEGACY'] = 'v0.39.4'

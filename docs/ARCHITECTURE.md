@@ -6,7 +6,7 @@ The Sailfish Silica interface talks to `LiveAccount` on Qt's event loop. The con
 
 Sailfish Secrets holds the remembered session and offline key for each account. A boot-aware journal records unfinished credential operations. The encrypted vault holds offline files, transfer checkpoints, and sync rules. Explicit exports and local mirrors use ordinary files under the destination's permissions.
 
-The foreground app and background sync service use the original executable, `/usr/bin/harbour-drivefishm`, and share the original Sailjail and Qt identities. Sailfish Secrets can use the executable path to identify the owner of a collection. The RPM rename retains that path, the launcher ID, the collection identifiers, and the account and vault paths. The foreground app owns the matching D-Bus service. Subsequent launcher and link invocations forward to that process. Sailfish sends files to `/share/upload` and links to `/share/importlink`. Both routes show a review before writing to MEGA.
+The foreground app and the full build’s background sync service use `/usr/bin/harbour-storagem` and share the `io.github.newuser124531.StorageM` Sailjail and Qt identity. Storage M has its own Secrets collections and vault. The foreground app owns the matching D-Bus service. Subsequent launcher and link invocations forward to that process. Sailfish shares files to `/share/upload` and links to `/share/importlink`. Both routes show a review before writing to MEGA.
 
 ## Transfers and sync
 

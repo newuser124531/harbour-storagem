@@ -3,7 +3,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 root="${1:-qml}"
-test -f "$root/harbour-drivefishm.qml"
+test -f "$root/harbour-storagem.qml"
 test -f "$root/StartupError.qml"
 version="$(pkg-config --modversion Qt5Qml)"
 test "$version" = 5.6.3

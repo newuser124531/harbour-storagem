@@ -32,6 +32,7 @@ Page {
             }
             TextSwitch {
                 width: parent.width
+                visible: !liveAccount.storeBuild
                 text: qsTr("Sync while locked or closed")
                 checked: liveAccount.unattendedSync
                 enabled: !liveAccount.busy && liveAccount.hasSavedSession && liveAccount.secureStorageAvailable

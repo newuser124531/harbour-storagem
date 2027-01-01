@@ -5,8 +5,14 @@ Dialog {
     id: dialog
     property string profile
     property string profileLabel
-    canAccept: liveAccount.canCleanUpSavedProfile && profile === liveAccount.selectedAccount
-    onAccepted: liveAccount.cleanUpSavedProfile(profile, deleteCopies.checked)
+    canAccept: liveAccount.canCleanUpSavedProfile && profile === liveAccount.selectedAccount &&
+               (!liveAccount.storeBuild || passcode.text.length >= 8)
+    onAccepted: {
+        if (liveAccount.storeBuild) liveAccount.cleanUpWithAppPasscode(profile, deleteCopies.checked, passcode.text)
+        else liveAccount.cleanUpSavedProfile(profile, deleteCopies.checked)
+        passcode.text = ""
+    }
+    onRejected: passcode.text = ""
 
     SilicaFlickable {
         anchors.fill: parent
@@ -34,6 +40,15 @@ Dialog {
                 checked: false
                 text: qsTr("Delete encrypted offline copies")
                 description: qsTr("Removing the offline key makes any remaining copies unreadable.")
+            }
+            TextField {
+                id: passcode
+                width: parent.width
+                visible: liveAccount.storeBuild
+                label: qsTranslate("AppPasscodePage", "App passcode")
+                echoMode: TextInput.Password
+                inputMethodHints: Qt.ImhDigitsOnly | Qt.ImhHiddenText | Qt.ImhSensitiveData
+                maximumLength: 32
             }
         }
     }

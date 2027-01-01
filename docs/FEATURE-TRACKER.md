@@ -1,8 +1,8 @@
 # Newuser Storage M feature tracker
 
-Release version `0.39.29`
+Release version `1.0.0`
 
-Reviewed on **1 January 2027** against the **Newuser Storage M 0.39.29** source. Feature numbers follow the original 0.13.0 list. Streaming (#40) is optional. Chat and calls (#89) remain excluded. [Changelog](../CHANGELOG.md) · [Jolla release checks](RELEASE-CHECKLIST.md)
+Reviewed on **1 January 2027** against the **Newuser Storage M 1.0.0** candidate. Feature numbers follow the original 0.13.0 list. Streaming (#40) is optional. Chat and calls (#89) remain excluded. [Changelog](../CHANGELOG.md) · [Jolla release checks](RELEASE-CHECKLIST.md)
 
 Newuser Storage M’s platform integration covers native Sailfish link handling and sharing. Confirm both paths with the app closed and running on the Jolla before the public release.
 
@@ -13,7 +13,9 @@ Newuser Storage M’s platform integration covers native Sailfish link handling 
 
 **Implemented** means this version contains a user-facing workflow. **Partial** means a substantive part of the target remains open. **Missing** means the requested workflow is absent. Excluded #89 and release gate #90 are outside the totals.
 
-**Verification.** Earlier versions passed two-way sync on the Jolla and host checks for isolated MP4 decoding, native share payloads, and 20-item upload batches. The 0.39.4 ARM64 RPM and release checks passed on the Mac. For 0.39.5, the patched LibRaw built on the host, reproduced the existing DNG preview, and extracted a preview from a Fujifilm X-T20 RAF. Host checks cover folder commands, selection after navigation, cancellation, partial completion across pages, and public link metadata. Encrypted cache save and reuse passed on the Jolla with 0.39.28. The ARM64 build and on-device timing checks for 0.39.29 remain pending. The renamed RPM retains the original launcher ID, executable path, sandbox, sign-in, vault, and sync identities. Verify the in-place upgrade and Harpoon behaviour on the Jolla. [Release checklist](RELEASE-CHECKLIST.md)
+**Verification.** Earlier versions passed two-way sync on the Jolla and host checks for isolated MP4 decoding, native share payloads, and 20-item upload batches. The 0.39.4 ARM64 RPM and release checks passed on the Mac. For 0.39.5, the patched LibRaw built on the host, reproduced the existing DNG preview, and extracted a preview from a Fujifilm X-T20 RAF. Host checks cover folder commands, selection after navigation, cancellation, partial completion across pages, and public link metadata. Encrypted cache save and reuse passed on the Jolla with 0.39.28. The 1.0.0 candidates require ARM64 and Jolla qualification. Install with a fresh profile. The launcher, Sailjail, Secrets, offline vault, and sync identities are distinct from the DriveFish-era prereleases. [Release checklist](RELEASE-CHECKLIST.md)
+
+The table describes the full Harpoon build. The Harbour candidate retains the core Drive, transfer, sharing, and offline workflows, and uses Qt Multimedia and a portable photo editor. The candidate hands PDFs to a system viewer, uses an existing Storage M passcode for verified cleanup, and omits the packaged sync timer and optional FUSE mount. The Store-specific restrictions and validation are tracked in [Build and release](CI-RELEASES.md#jolla-store).
 
 ## Necessary features
 
@@ -107,7 +109,7 @@ Source evidence [Transfer queue](../src/transferqueue.inc) · [Upload picker](..
 | 66 | Dedicated camera history with skip reasons | Implemented | Camera history shows per-item reasons including media type, exclusions, recent changes, and already-backed-up files. Run totals include entries beyond the retained path budget. |
 | 67 | View and manage other devices in Device Centre | Implemented | Pages through registered backup records in groups of 64, shows state and time, and offers pause or resume for eligible remote records. Other remote-management operations depend on MEGA and supported clients. |
 
-Source evidence [Sync engine and history](../src/foldersync.inc) · [Conflict dialog](../qml/pages/SyncConflictDialog.qml) · [Individual sync run](../qml/pages/SyncRunPage.qml) · [Unattended worker](../src/unattendedsync.inc) · [User timer](../rpm/systemd/harbour-drivefishm-sync.timer) · [Device Centre](../qml/pages/DeviceCentrePage.qml)
+Source evidence [Sync engine and history](../src/foldersync.inc) · [Conflict dialog](../qml/pages/SyncConflictDialog.qml) · [Individual sync run](../qml/pages/SyncRunPage.qml) · [Unattended worker](../src/unattendedsync.inc) · [User timer](../rpm/systemd/harbour-storagem-sync.timer) · [Device Centre](../qml/pages/DeviceCentrePage.qml)
 
 ### Sharing and public links
 
@@ -156,7 +158,7 @@ Source evidence [Image preview](../src/sharing.inc) · [Bundled image decoder](.
 
 ## Excluded features and release gate
 
-| # | Target | Scope | 0.39.29 status |
+| # | Target | Scope | 1.0.0 status |
 | ---: | --- | --- | --- |
 | 89 | Chat, voice calls, and video calls | Excluded | **Removed in 0.21.0 and still excluded.** The app, worker, and packaging omit chat, calling, and meeting-link handling. |
 | 90 | Qualify for everyday use on a primary account | Release gate | **Pending.** Confirm native installation and live account isolation, recovery, offline edits, interruption handling, permissions, and unattended sync on the Jolla. |
@@ -241,6 +243,7 @@ The selected account's journal reported `removing`, pending on the same boot. Th
 
 | Date | Revision | Update |
 | --- | --- | --- |
+| 1 January 2027 | 1.0.0 candidate | Adopt a fresh Storage M identity, update the MEGA SDK to 10.24.0, and add a separate Harbour candidate. |
 | 1 January 2027 | 0.39.29 | Reuse the in-memory file tree when saving sign-in and load account statistics after the first folder. |
 | 1 January 2027 | 0.39.28 `b28aedb` | Support larger encrypted tree snapshots. Confirmed on the Jolla that a 249,192,448-byte snapshot is saved and reused. |
 | 18 December 2026 | 0.21.0 `efed30c` | Recorded the required and optional scope and verified the source baseline. |

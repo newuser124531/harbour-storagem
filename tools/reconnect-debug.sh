@@ -11,7 +11,7 @@ fi
 
 ssh -T -- "$phone" "sh -s $mode" <<'JOLLA'
 set -eu
-config="${XDG_CONFIG_HOME:-$HOME/.config}/org.drivefish/DriveFishForMega"
+config="${XDG_CONFIG_HOME:-$HOME/.config}/io.github.newuser124531/StorageM"
 if [ ! -d "$config" ]; then
     printf '%s\n' 'Open Storage M and remember a sign-in before running this check.' >&2
     exit 1

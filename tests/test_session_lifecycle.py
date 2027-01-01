@@ -11,7 +11,7 @@ class LifecycleTests(unittest.TestCase):
     def test_reconnect_trace_collects_one_attempt_and_only_cleans_its_files(self):
         with tempfile.TemporaryDirectory() as td:
             home = pathlib.Path(td)
-            config = home / '.config/org.drivefish/DriveFishForMega'
+            config = home / '.config/io.github.newuser124531/StorageM'
             config.mkdir(parents=True)
             journal = config / 'remembered-session-v1.ini'
             journal.write_text('untouched')
@@ -146,7 +146,7 @@ int main(){
         account = (ROOT/'src/accountgui.inc').read_text()
         request = (ROOT/'src/devicecoderequest.cpp').read_text()
         vault = (ROOT/'src/vaultstorage.inc').read_text()
-        permissions = (ROOT/'rpm/DriveFishSecurityCode.permission').read_text()
+        permissions = (ROOT/'rpm/StorageMSecurityCode.permission').read_text()
 
         self.assertIn('enabled: liveAccount.canCleanUpSavedProfile', page)
         self.assertIn('checked: false', dialog)

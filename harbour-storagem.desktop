@@ -1,0 +1,25 @@
+[Desktop Entry]
+Type=Application
+Name=Storage M
+Comment=An unofficial Sailfish OS client for MEGA cloud storage
+Icon=harbour-storagem
+Exec=harbour-storagem %u
+MimeType=x-url-handler/mega.nz;x-url-handler/www.mega.nz;x-url-handler/mega.co.nz;x-url-handler/mega.app;x-scheme-handler/mega;
+Categories=Utility;
+X-Share-Methods=upload;importlink;
+
+[X-Sailjail]
+OrganizationName=io.github.newuser124531
+ApplicationName=StorageM
+ExecDBus=harbour-storagem --share
+Permissions=Internet;Secrets;Downloads;Documents;Pictures;Videos;Music;RemovableMedia;PublicDir;Audio;StorageMSecurityCode
+
+[X-Share Method upload]
+Description=Upload to Newuser Storage M
+Capabilities=*
+SupportsMultipleFiles=yes
+
+[X-Share Method importlink]
+Description=Open MEGA link in Newuser Storage M
+Capabilities=text/x-url;text/uri-list;text/plain
+SupportsMultipleFiles=no

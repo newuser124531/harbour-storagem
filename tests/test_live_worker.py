@@ -27,11 +27,11 @@ class LiveTests(unittest.TestCase):
         self.assertIn('TextInput.Password',qml);self.assertIn('onClearInput',qml)
         for needle in ('PR_SET_PDEATHSIG','PR_SET_NO_NEW_PRIVS','PR_SET_DUMPABLE','TMPFS_MAGIC','clearenv()'):
             self.assertIn(needle,worker)
-        self.assertIn('/usr/libexec/harbour-drivefishm/drivefish-live-worker',spec)
+        self.assertIn('/usr/share/harbour-storagem/libexec/drivefish-live-worker',spec)
     def test_interactive_sign_in_guards(self):
         page=(ROOT/'qml/pages/LiveAccountPage.qml').read_text()
         controller=(ROOT/'src/liveaccount.cpp').read_text()+(ROOT/'src/lifecycle.inc').read_text()
-        app=(ROOT/'qml/harbour-drivefishm.qml').read_text()
+        app=(ROOT/'qml/harbour-storagem.qml').read_text()
         self.assertIn('initialPage: Component { LiveAccountPage {} }',app)
         self.assertIn('page.status === PageStatus.Active',page)
         submit=page.split('function submitPassword()',1)[1].split('readonly property bool showPasswordForm',1)[0]

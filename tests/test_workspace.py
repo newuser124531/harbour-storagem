@@ -171,7 +171,7 @@ assert.notEqual(pushed[1].options.itemIds, ids);
 
     @unittest.skipUnless(shutil.which('node'), 'JavaScript runtime required')
     def test_embedded_document_page_and_fallback(self):
-        shell = (ROOT / 'qml/harbour-drivefishm.qml').read_text()
+        shell = (ROOT / 'qml/harbour-storagem.qml').read_text()
         header = (ROOT / 'src/liveaccount.h').read_text()
         signature = re.search(r'void nativePreviewReady\(([^)]+)\);', header).group(1)
         parameters = [parameter.split()[-1] for parameter in signature.split(',')]
@@ -249,7 +249,7 @@ assert.equal(pageStack.pushed.at(-1)[0], 'pages/NativePreviewPage.qml');
 
     def test_preview_edits_use_native_gallery_and_existing_upload_guards(self):
         photo = (ROOT / 'qml/pages/OfflinePreviewPage.qml').read_text()
-        shell = (ROOT / 'qml/harbour-drivefishm.qml').read_text()
+        shell = (ROOT / 'qml/harbour-storagem.qml').read_text()
         native = (ROOT / 'qml/viewers/GalleryPhotoEditor.qml').read_text()
         self.assertIn('ImageEditDialog {}', native)
         self.assertIn('app.editPhoto(page, page.previewTicket)', photo)
@@ -275,7 +275,8 @@ assert.equal(pageStack.pushed.at(-1)[0], 'pages/NativePreviewPage.qml');
         self.assertIn('!foreground() || screenOff_ || touchLocked_', handoff)
         self.assertIn('openSystemPreview(source.filePath(), name, quint64(source.size()))', handoff)
         page = (ROOT / 'qml/pages/NativePreviewPage.qml').read_text()
-        self.assertIn('if (kind === "office") return liveAccount.openStagedPreview(previewTicket, fileName)', page)
+        self.assertIn('if (kind === "office" || externalPdf) return liveAccount.openStagedPreview(previewTicket, fileName)', page)
+        self.assertIn('if (externalPdf) return', page)
         self.assertIn('top: page.kind === "office" ? parent.top : heading.bottom', page)
         self.assertIn('onOpenWithRequested: viewer.item.handoffFailed = !page.openWith()', page)
         viewport = (ROOT / 'qml/viewers/OfficeTextViewport.qml').read_text()

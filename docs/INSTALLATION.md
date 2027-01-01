@@ -16,7 +16,7 @@ For private releases, add a fine-grained GitHub token under Harpoon’s **Settin
 2. Verify the RPM checksum using the companion file. On a Mac, open Terminal in the download folder and run `shasum -a 256 -c 'downloaded-file.rpm.sha256'`, substituting the actual checksum filename.
 3. Open the verified RPM from Sailfish downloads to install it. With Developer Mode, you can also run `devel-su rpm -Uvh <path-to-rpm>` on the phone.
 
-For the first upgrade from DriveFish M, close the app and install the new RPM over the existing one. If Harpoon offers the upgrade, use it. If the package name change prevents Harpoon from offering it, download the RPM and upgrade with `devel-su rpm -Uvh <path-to-rpm>`. Open **Storage M** and check saved sign-in, offline files, and sync. If saved sign-in fails, copy the report from **Settings → About** before attempting recovery. [Release checklist](RELEASE-CHECKLIST.md)
+The first 1.0.0 installation uses a fresh app identity. If upgrading from a private prerelease, export any offline-only changes you want to keep and remove the prerelease before installing. Sign in again and select your folders and offline storage. [Release checklist](RELEASE-CHECKLIST.md)
 
 ## After installation
 

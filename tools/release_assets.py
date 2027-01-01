@@ -17,7 +17,7 @@ def check(condition, message):
         raise ValueError(message)
 
 
-def record(directory, version, head, fuse, tracker_source, source_name):
+def record(directory, version, head, fuse, tracker_source, source_name, profile='full'):
     root = Path(directory)
     rpm, = root.glob('*.rpm')
     tracker = Path(tracker_source).read_bytes()
@@ -35,11 +35,11 @@ def record(directory, version, head, fuse, tracker_source, source_name):
                 corresponding_source_sha256=source_hash,
                 sdk_provenance_sha256=sha256(root / 'sdk-provenance.json'),
                 feature_tracker_sha256=sha256(tracker_path), fuse=fuse == 'yes',
-                kind=BUILD_KIND)
+                kind=BUILD_KIND, profile=profile)
     (root / 'build-info.json').write_text(json.dumps(data, indent=2) + '\n')
 
 
-def verify(directory, version, head):
+def verify(directory, version, head, profile='full'):
     root = Path(directory)
     manifest = root / 'build-info.json'
     check(manifest.is_file() and not manifest.is_symlink(),
@@ -49,6 +49,8 @@ def verify(directory, version, head):
           'The staged build belongs to a different version or commit.')
     check(data['target'] == TARGET and data['kind'] == BUILD_KIND and isinstance(data['fuse'], bool),
           'Build metadata does not describe the expected native target.')
+    check(data['profile'] == profile and profile in ('full', 'harbour'),
+          'The package was built for a different distribution profile.')
 
     rpm = data['rpm']
     source = f'storagem-{version}-corresponding-source.tar.gz'
@@ -88,6 +90,25 @@ def missing(expected, release):
     return sorted(unmatched)
 
 
+def harbour_report(expected, report_path, manifest, revision):
+    assets = json.loads(expected)
+    info = json.loads(Path(manifest).read_text())
+    report = Path(report_path)
+    check(report.is_file() and not report.is_symlink(), 'Run the official Harbour validator on this RPM first.')
+    lines = report.read_text().splitlines()
+    rpm = info['rpm']
+    check(info['profile'] == 'harbour' and assets.get(rpm) == 'sha256:' + info['sha256'],
+          'The validation report needs a verified Harbour candidate.')
+    check(lines[:2] == [f'Validator revision: {Path(revision).read_text().strip()}',
+                        f"RPM SHA-256: {info['sha256']}"] and
+          f'Validation succeeded: /candidate/{rpm}' in lines and
+          not any(line.startswith('Validation failed:') for line in lines),
+          'The official validator report does not confirm this RPM.')
+    assets['harbour-validation.txt'] = 'sha256:' + sha256(report)
+    return assets
+
+
+
 if __name__ == '__main__':
     operation, *args = sys.argv[1:]
     try:
@@ -97,7 +118,9 @@ if __name__ == '__main__':
             print(json.dumps(verify(*args)))
         elif operation == 'missing':
             print('\n'.join(missing(*args)))
+        elif operation == 'harbour-report':
+            print(json.dumps(harbour_report(*args)))
         else:
-            raise ValueError('Expected record, verify or missing.')
+            raise ValueError('Expected record, verify, missing or harbour-report.')
     except (AttributeError, KeyError, OSError, TypeError, ValueError) as error:
         raise SystemExit(f'Release verification failed: {error}')

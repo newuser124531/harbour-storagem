@@ -49,6 +49,9 @@
 #include <QClipboard>
 #include <QImageReader>
 #include <QImageWriter>
+#include <QFutureWatcher>
+#include <QtConcurrentRun>
+#include <QTransform>
 #include <QBuffer>
 #include <QTextCodec>
 #include <QJsonArray>
@@ -346,7 +349,7 @@ void LiveAccount::launchWorker()
     append(tr("Preparing secure connection…"));
     if (process_ != process) return;
     deadline_.start(15000);
-    process->start(QStringLiteral("/usr/libexec/harbour-drivefishm/drivefish-live-worker"),
+    process->start(QStringLiteral("/usr/share/harbour-storagem/libexec/drivefish-live-worker"),
                    {QStringLiteral("--session"), cache_->path()}, QIODevice::ReadWrite);
 }
 void LiveAccount::send(QByteArray& data,Expected expected,int timeout){

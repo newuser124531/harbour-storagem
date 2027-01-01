@@ -34,6 +34,13 @@ def stage_binary(source, directory):
 def main():
     dest, out, sdk, archives = map(Path, sys.argv[1:5])
     image_ref, image_id = sys.argv[5:7]
+    profile = sys.argv[7] if len(sys.argv) > 7 else 'full'
+    pins = ARCHIVE_PINS.copy()
+    if profile == 'harbour':
+        pins.update(line.split()[:2] for line in (ROOT / 'third_party/harbour-archives.lock').read_text().splitlines()
+                    if line and not line.startswith('#'))
+    elif profile != 'full':
+        raise SystemExit('Unknown package profile.')
     if image_ref != BUILDER or not re.fullmatch(r'sha256:[0-9a-f]{64}', image_id):
         raise SystemExit('Unexpected builder identity.')
     revision = subprocess.check_output(['git', '-C', str(sdk), 'rev-parse', 'HEAD'], text=True).strip()
@@ -45,7 +52,7 @@ def main():
     dest.mkdir()
     notices = dest / 'notices'
     counts = {'mega-sdk': sdk_notices(sdk, notices / 'mega-sdk')}
-    for name, pin in ARCHIVE_PINS.items():
+    for name, pin in pins.items():
         require_hash(archives / name, pin)
         counts[name] = archive_notices(archives / name, notices / name)
 
@@ -87,7 +94,8 @@ def main():
         'builder_image_id': image_id,
         'source_commit': subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=ROOT, text=True).strip(),
         'transport_patch_sha256': sha256(ROOT / 'third_party/patches/mega-sdk-strict-transport.patch'),
-        'archive_sha256': ARCHIVE_PINS,
+        'archive_sha256': pins,
+        'rpm_profile': profile,
         'notices': counts,
         'workers': {worker: dict(sha256=worker_checksum,
                                  evidence={check: sha256(out / f'{worker}-{check}.txt') for check in checks})},

@@ -97,7 +97,8 @@ Page {
             }
             Button {
                 anchors.horizontalCenter: parent.horizontalCenter
-                visible: liveAccount.idle && liveAccount.hasSavedSession
+                visible: liveAccount.idle && liveAccount.hasSavedSession &&
+                         (!liveAccount.storeBuild || liveAccount.appPasscodeEnabled)
                 enabled: !liveAccount.storageBusy
                 text: page.passwordSignIn ? qsTr("Use saved sign-in") : qsTr("Sign in with password")
                 onClicked: {

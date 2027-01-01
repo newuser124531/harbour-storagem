@@ -14,4 +14,6 @@ Run `bash tools/test.sh` for host checks and `python3 tools/check-translations.p
 
 The standard RPM has no FUSE runtime dependency. To build the optional read-only mount, set `DRIVEFISH_ENABLE_FUSE=yes` and install the matching FUSE runtime on the phone. Set `DRIVEFISH_FUSE_API=2` or `3` when the phone requires that version.
 
+For a local Store candidate, run `bash tools/ci-build.sh --local --harbour`. The candidate and its corresponding source are staged in `dist/harbour-candidate`. It has its own numeric RPM release suffix. Run `bash tools/check-harbour-rpm.sh` for local validation with Jolla’s pinned validator and the same image. A failure leaves the RPM and a log in `dist` for diagnosis.
+
 [Publishing the RPM](CI-RELEASES.md) · [Dependency sources and notices](DEPENDENCIES.md)

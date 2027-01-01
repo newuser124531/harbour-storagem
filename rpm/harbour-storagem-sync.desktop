@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Newuser Storage M background sync
+Exec=/usr/bin/harbour-storagem --sync-watch
+NoDisplay=true
+
+[X-Sailjail]
+OrganizationName=io.github.newuser124531
+ApplicationName=StorageM
+Permissions=Internet;Secrets;Downloads;Documents;Pictures;Videos;Music;RemovableMedia

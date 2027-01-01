@@ -99,7 +99,7 @@ bool writeLocation(const QString& base, const QString& slot,
 QString vaultDirectoryName(const QString& slot, const VaultLocation& location)
 {
     // Existing card descriptors locate vaults by this stable directory prefix.
-    if (location.card) return QStringLiteral(".drivefish-for-mega-vault-") + location.token;
+    if (location.card) return QStringLiteral(".storagem-vault-") + location.token;
     const auto name = QStringLiteral("offline-") + slot;
     return location.token.isEmpty() ? name : name + QLatin1Char('-') + location.token;
 }

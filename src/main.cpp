@@ -26,14 +26,14 @@
 namespace {
 void setAppIdentity(QCoreApplication& app)
 {
-    app.setOrganizationName(QStringLiteral("org.drivefish"));
-    // Keep this Qt identity stable for the settings, credential journal, and vault.
-    app.setApplicationName(QStringLiteral("DriveFishForMega"));
+    app.setOrganizationName(QStringLiteral("io.github.newuser124531"));
+    // Use the same Qt identity when the launcher or background worker starts.
+    app.setApplicationName(QStringLiteral("StorageM"));
     app.setApplicationVersion(QStringLiteral(QT_STRINGIFY(DRIVEFISH_VERSION)));
 }
 }
 
-int main(int argc, char **argv)
+Q_DECL_EXPORT int main(int argc, char **argv)
 {
     const bool watch=argc==2&&std::strcmp(argv[1],"--sync-watch")==0;
     if(watch||(argc==2&&std::strcmp(argv[1],"--sync-once")==0)){
@@ -41,7 +41,7 @@ int main(int argc, char **argv)
         setAppIdentity(app);
         UiPreferences preferences;
         QTranslator translator;
-        mf::installAppLanguage(app,translator,preferences,QStringLiteral("/usr/share/harbour-drivefishm/translations"));
+        mf::installAppLanguage(app,translator,preferences,QStringLiteral("/usr/share/harbour-storagem/translations"));
         LiveAccount account(preferences, LiveAccount::Mode::BackgroundSync);
         QTimer::singleShot(0,&account,[&account,watch]{account.runUnattended(watch);});
         return app.exec();
@@ -54,7 +54,7 @@ int main(int argc, char **argv)
     const bool incoming=arguments.size()==2&&!arguments.last().startsWith(QLatin1Char('-'));
     const bool expectingShare=arguments.contains(QStringLiteral("--share"));
     auto bus=QDBusConnection::sessionBus();
-    const auto service=QStringLiteral("org.drivefish.DriveFishForMega");
+    const auto service=QStringLiteral("io.github.newuser124531.StorageM");
     const auto object=QStringLiteral("/links");
     LinkActivation activation;
     SharedLinkReceiver linkReceiver(activation);
@@ -64,7 +64,7 @@ int main(int argc, char **argv)
     };
     const auto forwardActivation=[&]{
         const auto method=incoming ? QStringLiteral("Open") : QStringLiteral("Activate");
-        auto call=QDBusMessage::createMethodCall(service,object,QStringLiteral("org.drivefish.DriveFishForMega.Links"),
+        auto call=QDBusMessage::createMethodCall(service,object,QStringLiteral("io.github.newuser124531.StorageM.Links"),
                                                  method);
         if (incoming) call << uri;
         else call << expectingShare;
@@ -86,7 +86,7 @@ int main(int argc, char **argv)
     view->rootContext()->setContextProperty(QStringLiteral("liveAccount"), &liveAccount);
     view->rootContext()->setContextProperty(QStringLiteral("linkActivation"), &activation);
     view->rootContext()->setContextProperty(QStringLiteral("uiPrefs"), &uiPrefs);
-    view->setSource(SailfishApp::pathTo(QStringLiteral("qml/harbour-drivefishm.qml")));
+    view->setSource(SailfishApp::pathTo(QStringLiteral("qml/harbour-storagem.qml")));
     if(view->status()!=QQuickView::Ready||!view->rootObject()){
         for(const auto& error:view->errors())qWarning("Newuser Storage M QML startup: %s",qPrintable(error.toString()));
         view->setResizeMode(QQuickView::SizeRootObjectToView);

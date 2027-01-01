@@ -7,6 +7,7 @@ The native build records dependency versions, the RPM inventory, linked librarie
 - The RAW preview helper ships with LibRaw 0.22.3 and fixes for CVE-2026-135167, CVE-2026-135176, CVE-2026-135177, CVE-2026-150694, and CVE-2026-150718. Four fixes come from upstream. Newuser Storage M adds the X-Trans buffer bounds check. The package records the patch digests. [Image lock](../third_party/image-codecs.lock) · [Patch series](../third_party/patches/libraw) · [RAW build script](../tools/build-image-codecs.sh)
 - HEIC preview uses the installed Qt image readers. The media player uses the installed GStreamer decoders for HEVC. The RPM includes the RAW helper and its LibRaw library.
 - Sailfish supplies Qt and system services. The standard RPM does not require FUSE. The optional read-only FUSE mirror requires a compatible runtime.
+- The Harbour candidate links pinned ICU 79.1 statically into the MEGA worker. The build verifies the archive and includes its licence notices and matching source. [Harbour archive lock](../third_party/harbour-archives.lock)
 
 ## GPL corresponding source
 

@@ -1,11 +1,16 @@
 TEMPLATE = app
-TARGET = harbour-drivefishm
-QT += core gui quick qml network dbus
+TARGET = harbour-storagem
+QT += core gui quick qml network dbus concurrent
 CONFIG += c++11 link_pkgconfig
+contains(CONFIG, storagem_store) {
+    DEFINES += STORAGEM_STORE
+    QMAKE_LFLAGS += -Wl,--disable-new-dtags -Wl,--export-dynamic-symbol=main
+    QMAKE_RPATHDIR += /usr/share/harbour-storagem/lib
+}
 DRIVEFISH_VERSION = $$cat($$PWD/VERSION)
 isEmpty(DRIVEFISH_VERSION): error("Missing application version")
 DEFINES += DRIVEFISH_VERSION=$$DRIVEFISH_VERSION
-DISTFILES += VERSION qml/pages/ProfileCleanupDialog.qml rpm/DriveFishSecurityCode.permission
+DISTFILES += VERSION qml/pages/ProfileCleanupDialog.qml rpm/StorageMSecurityCode.permission
 SOURCES += src/devicecoderequest.cpp
 HEADERS += src/devicecoderequest.h
 PKGCONFIG += sailfishapp sailfishsecrets zlib sqlite3
@@ -20,8 +25,8 @@ HEADERS += src/devicefolders.h src/videopreview.h src/mediaworkerprotocol.h src/
 # Install the Sailjail profile and native application resources.
 target.path = /usr/bin
 appqml.files = qml
-appqml.path = /usr/share/harbour-drivefishm
-desktop.files = harbour-drivefishm.desktop
+appqml.path = /usr/share/harbour-storagem
+desktop.files = harbour-storagem.desktop
 desktop.path = /usr/share/applications
 INSTALLS += target appqml desktop
 icon86.files = icons/86x86/harbour-storagem.png
@@ -36,7 +41,7 @@ INSTALLS += icon128
 icon172.files = icons/172x172/harbour-storagem.png
 icon172.path = /usr/share/icons/hicolor/172x172/apps
 INSTALLS += icon172
-DISTFILES += qml/StartupError.qml tests/qml_syntax.cpp tools/check-qml.sh src/lifecycle.inc src/livebrowser.inc qml/pages/CloudWorkspace.qml qml/pages/CloudFileRow.qml qml/pages/FileActionDialog.qml qml/pages/UploadDialog.qml qml/pages/SettingsPage.qml qml/pages/LiveAccountPage.qml qml/harbour-drivefishm.qml qml/cover/CoverPage.qml harbour-storagem.desktop rpm/harbour-storagem.spec
+DISTFILES += qml/StartupError.qml tests/qml_syntax.cpp tools/check-qml.sh src/lifecycle.inc src/livebrowser.inc qml/pages/CloudWorkspace.qml qml/pages/CloudFileRow.qml qml/pages/FileActionDialog.qml qml/pages/UploadDialog.qml qml/pages/SettingsPage.qml qml/pages/LiveAccountPage.qml qml/harbour-storagem.qml qml/cover/CoverPage.qml harbour-storagem.desktop rpm/harbour-storagem.spec
 
 DISTFILES += src/vaultstorage.inc src/reconnect.inc src/nodecache.inc src/offlinesync.inc sdk/vault/envelope.h qml/pages/OfflinePage.qml qml/pages/CloudBrowserPage.qml src/accountgui.inc qml/layout.js qml/components/MFIcon.qml qml/components/HubRow.qml qml/components/HeaderAction.qml qml/components/AccountCard.qml qml/pages/CloudGridTile.qml qml/pages/ItemActionsPage.qml qml/pages/CreatePage.qml qml/pages/TransfersPage.qml qml/pages/SessionDialog.qml
 
@@ -81,7 +86,7 @@ DISTFILES += qml/pages/TransferLimitsDialog.qml
 
 DISTFILES += qml/pages/SavedAccountsPage.qml
 
-DISTFILES += src/unattendedsync.inc rpm/harbour-drivefishm-sync.desktop rpm/systemd/harbour-drivefishm-sync.service rpm/systemd/harbour-drivefishm-sync.timer
+DISTFILES += src/unattendedsync.inc rpm/harbour-storagem-sync.desktop rpm/systemd/harbour-storagem-sync.service rpm/systemd/harbour-storagem-sync.timer
 
 DISTFILES += sdk/worker/file_requests.h sdk/backend/live_file_requests.inc sdk/backend/live_request_actions.inc src/filerequestgui.inc qml/pages/FileRequestsPage.qml qml/pages/NewFileRequestDialog.qml
 
@@ -101,6 +106,6 @@ DISTFILES += qml/pages/PasteDialog.qml
 DISTFILES += qml/pages/SyncComparisonPage.qml
 DISTFILES += src/apppasscode.inc qml/pages/AppPasscodePage.qml qml/pages/AppUnlock.qml
 DISTFILES += qml/pages/AboutPage.qml
-TRANSLATIONS += $$files(translations/harbour-drivefishm_*.ts)
+TRANSLATIONS += $$files(translations/harbour-storagem_*.ts)
 
 DISTFILES += qml/pages/StorageSettingsPage.qml qml/components/DeviceLocations.qml

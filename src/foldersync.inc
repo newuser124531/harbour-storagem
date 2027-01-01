@@ -26,14 +26,7 @@ QString mirrorDirectory(const QString& id,bool driveMirror)
     if (documents.isEmpty()) return {};
     const auto name = driveMirror ? QStringLiteral("Drive-") + id : id;
     const QDir root(documents);
-    // Keep existing implicit pairs pointed at their original directories.
-    const auto current = root.filePath(QStringLiteral("Newuser Storage M/") + name);
-    if (QFileInfo::exists(current)) return current;
-    for (const auto& parent : {QStringLiteral("DriveFishForMega/"), QStringLiteral("DriveFish M/")}) {
-        const auto previous = root.filePath(parent + name);
-        if (QFileInfo::exists(previous)) return previous;
-    }
-    return current;
+    return root.filePath(QStringLiteral("Newuser Storage M/") + name);
 }
 
 bool exactDirectory(const QString& path, bool create)

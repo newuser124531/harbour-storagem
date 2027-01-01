@@ -1,0 +1,8 @@
+[Unit]
+Description=Newuser Storage M unattended sync
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/sailjail -p harbour-storagem-sync.desktop -- /usr/bin/harbour-storagem --sync-watch
+TimeoutStartSec=110min
+KillMode=control-group

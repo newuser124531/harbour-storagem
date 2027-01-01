@@ -32,7 +32,7 @@ inline QString installAppLanguage(QCoreApplication& app,QTranslator& translator,
     QFile source(directory.filePath(QStringLiteral("languages.json")));
     QVariantList rows;
     QStringList available{QStringLiteral("en")};
-    const auto prefix=QStringLiteral("harbour-drivefishm_");
+    const auto prefix=QStringLiteral("harbour-storagem_");
     if(source.open(QIODevice::ReadOnly)){
         const auto entries=QJsonDocument::fromJson(source.read(16384)).array();
         for(const auto& entry:entries){

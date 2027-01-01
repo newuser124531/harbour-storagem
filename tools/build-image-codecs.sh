@@ -34,7 +34,7 @@ link_flags='-Wl,-z,relro,-z,now,-z,noexecstack'
 )
 
 c++ -std=c++20 $flags -fPIE -pie $link_flags -Wall -Wextra -Werror \
-    -isystem "$prefix/include" -L"$prefix/lib" -Wl,-rpath,'$ORIGIN' \
+    -isystem "$prefix/include" -L"$prefix/lib" -Wl,-rpath,'$ORIGIN/../lib' \
     -Wl,-rpath-link,"$prefix/lib" "$source_root/image-preview/main.cpp" \
     -lraw_r -o "$output/drivefish-preview"
 shared="$prefix/lib/libraw_r.so"

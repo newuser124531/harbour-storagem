@@ -10,7 +10,7 @@
 
 class LinkActivation final : public QObject {
     Q_OBJECT
-    Q_CLASSINFO("D-Bus Interface","org.drivefish.DriveFishForMega.Links")
+    Q_CLASSINFO("D-Bus Interface","io.github.newuser124531.StorageM.Links")
     Q_PROPERTY(QString pending READ pending NOTIFY pendingChanged)
 public:
     QString pending()const{return pending_;}

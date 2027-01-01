@@ -105,7 +105,7 @@ void LiveAccount::renameSavedAccount(const QString& profile,const QString& label
 
 void LiveAccount::setUnattendedSync(bool enabled)
 {
-    if(!foreground()||screenOff_||touchLocked_||busy())return;
+    if(storeBuild()||!foreground()||screenOff_||touchLocked_||busy())return;
     if(enabled&&(!active()||!usingSavedSession_||!offlineReady()||offline_.syncRules().isEmpty())){
         append(tr("Open a saved account with a sync pair before enabling unattended sync."));
         return;
@@ -223,9 +223,9 @@ void LiveAccount::storageDiagnostic(const QString& marker)
 
 QVariantMap LiveAccount::aboutInfo() const
 {
-    QFile build(QStringLiteral("/usr/share/harbour-drivefishm/build-version"));
+    QFile build(QStringLiteral("/usr/share/harbour-storagem/build-version"));
     const QString package = build.open(QIODevice::ReadOnly) ? QString::fromLatin1(build.read(96)).trimmed() : QString();
-    QFile provenance(QStringLiteral("/usr/share/harbour-drivefishm/sdk-provenance.json"));
+    QFile provenance(QStringLiteral("/usr/share/harbour-storagem/sdk-provenance.json"));
     const auto sdkVersion = provenance.open(QIODevice::ReadOnly) ?
         QJsonDocument::fromJson(provenance.read(65536)).object().value(QStringLiteral("sdk_version")).toString() : QString();
     return {{QStringLiteral("packageVersion"),package},
@@ -295,7 +295,7 @@ void LiveAccount::forgetSaved(){
 }
 void LiveAccount::cleanUpSavedProfile(const QString& profile, bool deleteCopies)
 {
-    if (!canCleanUpSavedProfile() || profile != remembered_.profile()) return;
+    if (storeBuild() || !canCleanUpSavedProfile() || profile != remembered_.profile()) return;
 
     cleanupProfile_ = profile;
     cleanupCopies_ = deleteCopies;
@@ -317,6 +317,19 @@ void LiveAccount::cleanUpSavedProfile(const QString& profile, bool deleteCopies)
     if (profileCleanup_) profileCleanup_->start(tr("Remove saved sign-in"));
 }
 
+void LiveAccount::cleanUpWithAppPasscode(const QString& profile, bool deleteCopies, const QString& passcode)
+{
+    if (!storeBuild() || !canCleanUpSavedProfile() || profile != remembered_.profile() || !protectSavedMemory()) return;
+    if (!verifyAppPasscode(passcode)) {
+        append(appPasscodeMessage_);
+        return;
+    }
+    cleanupProfile_ = profile;
+    cleanupCopies_ = deleteCopies;
+    cleanupVerified_ = true;
+    finishProfileCleanup();
+}
+
 void LiveAccount::cancelProfileCleanup()
 {
     if (profileCleanup_) {
@@ -331,7 +344,7 @@ void LiveAccount::cancelProfileCleanup()
 
 void LiveAccount::finishProfileCleanup()
 {
-    if (!profileCleanup_ || !cleanupVerified_ || !foreground()) return;
+    if (!cleanupVerified_ || (!profileCleanup_ && !storeBuild()) || !foreground()) return;
     const auto profile = cleanupProfile_;
     const bool deleteCopies = cleanupCopies_;
     cancelProfileCleanup();

@@ -1,30 +1,40 @@
 Name: harbour-storagem
-# Sailfish Secrets can identify callers by their executable path. Keep the
-# launcher and executable identities stable when changing the RPM name.
-%global app_identity harbour-drivefishm
-%global __provides_exclude_from ^/usr/libexec/harbour-drivefishm/image-codecs/.*$
+# The Store candidate uses public APIs and the Harbour installation layout.
+%if 0%{?storagem_store}
+%global store_suffix .1
+%endif
+%global app_identity %{name}
+%global __provides_exclude_from ^/usr/share/harbour-storagem/lib/.*$
 # LibRaw ships beside the preview executable.
 %global __requires_exclude ^libraw_r[.]so[.][0-9]+([(]|$)
-Version: 0.39.29
-Release: 1
+Version: 1.0.0
+Release: 1%{?store_suffix}
 Summary: An unofficial Sailfish OS client for MEGA cloud storage
 Group: Qt/Qt
+%if 0%{?storagem_store}
+License: GPL-3.0-only AND BSD-2-Clause AND BSD-3-Clause AND BSL-1.0 AND ISC AND MIT AND LGPL-2.1-only AND CC-BY-3.0 AND Unicode-3.0
+%else
 License: GPL-3.0-only AND BSD-2-Clause AND BSD-3-Clause AND BSL-1.0 AND ISC AND MIT AND LGPL-2.1-only AND CC-BY-3.0
+%endif
 Source0: %{name}-%{version}.tar.bz2
 URL: https://github.com/newuser124531/harbour-storagem
-# Replace the previous RPM while retaining its Sailjail and Qt data identities.
-Obsoletes: harbour-drivefishm < %{version}
-Obsoletes: harbour-drivefish-for-mega < %{version}
 Requires: sailfishsilica-qt5
-Requires: declarative-transferengine-qt5
 Requires: sailfishsecretsdaemon-secretsplugins-default
+%if 0%{?storagem_store}
+Requires: qt5-qtdeclarative-import-multimedia
+%else
+Requires: declarative-transferengine-qt5
 Requires: qt5-qtmultimedia-plugin-mediaservice-gstmediaplayer
+%endif
 BuildRequires: pkgconfig(sailfishapp)
 BuildRequires: pkgconfig(sailfishsecrets)
+%if !0%{?storagem_store}
 BuildRequires: pkgconfig(gstreamer-1.0) >= 1.10
 BuildRequires: pkgconfig(gstreamer-app-1.0)
 BuildRequires: pkgconfig(gstreamer-video-1.0)
+%endif
 BuildRequires: pkgconfig(Qt5Core)
+BuildRequires: pkgconfig(Qt5Concurrent)
 BuildRequires: pkgconfig(zlib)
 BuildRequires: pkgconfig(sqlite3)
 BuildRequires: pkgconfig(Qt5Gui)
@@ -44,17 +54,23 @@ two-way folder sync, camera backup, File Requests, and scheduled sync.
 %setup -q -n %{name}-%{version}
 
 %build
+%if 0%{?storagem_store}
+%qmake5 CONFIG+=storagem_store
+%else
 %qmake5
+%endif
 make %{?_smp_mflags}
 linguist="$(qmake -qt=5 -query QT_HOST_BINS)/lrelease"
-for catalogue in translations/harbour-drivefishm_*.ts; do
+for catalogue in translations/harbour-storagem_*.ts; do
     "$linguist" -nounfinished "$catalogue" -qm "${catalogue%.ts}.qm"
 done
+%if !0%{?storagem_store}
 c++ -std=c++11 -O2 -fPIC -fstack-protector-strong -D_FORTIFY_SOURCE=2 -Wall -Wextra \
     -pie -Wl,-z,relro,-z,now,-z,noexecstack \
     $(pkg-config --cflags Qt5Core gstreamer-1.0 gstreamer-app-1.0 gstreamer-video-1.0) \
     src/mediaworker.cpp $(pkg-config --libs Qt5Core gstreamer-1.0 gstreamer-app-1.0 gstreamer-video-1.0) \
     -o drivefish-media-worker
+%endif
 
 %check
 # Reject malformed QML from the actual RPM staging tree before publication.
@@ -89,45 +105,63 @@ rm -f drivefish-drive-test drivefish-live-test
 
 %install
 %qmake5_install
-install -D -m 0644 rpm/DriveFishSecurityCode.permission %{buildroot}%{_sysconfdir}/sailjail/permissions/DriveFishSecurityCode.permission
+%if 0%{?storagem_store}
+sed -i 's/;StorageMSecurityCode$//' %{buildroot}%{_datadir}/applications/%{name}.desktop
+sed -i '/^\[Desktop Entry\]$/a X-Nemo-Application-Type=silica-qt5' %{buildroot}%{_datadir}/applications/%{name}.desktop
+for viewer in GalleryViewport GalleryPhotoEditor PdfViewport IsolatedPlayback; do
+    rm "%{buildroot}%{_datadir}/%{name}/qml/viewers/$viewer.qml"
+done
+%else
+install -D -m 0644 rpm/StorageMSecurityCode.permission %{buildroot}%{_sysconfdir}/sailjail/permissions/StorageMSecurityCode.permission
+install -D -m 0755 drivefish-media-worker %{buildroot}/usr/share/harbour-storagem/libexec/drivefish-media-worker
+for viewer in QtPlayback PhotoEditor; do
+    rm "%{buildroot}%{_datadir}/%{name}/qml/viewers/$viewer.qml"
+done
+%endif
 printf '%%s\n' '%{name} %{version}-%{release}' > %{buildroot}%{_datadir}/%{app_identity}/build-version
-install -D -m 0755 drivefish-media-worker %{buildroot}/usr/libexec/harbour-drivefishm/drivefish-media-worker
 install -d %{buildroot}%{_datadir}/%{app_identity}/translations
-install -m 0644 translations/languages.json translations/harbour-drivefishm_*.qm %{buildroot}%{_datadir}/%{app_identity}/translations/
+install -m 0644 translations/languages.json translations/harbour-storagem_*.qm %{buildroot}%{_datadir}/%{app_identity}/translations/
 # Private native helpers inherit the launching process’s permissions.
-install -D -m 0755 sdk-artifacts/drivefish-live-worker %{buildroot}/usr/libexec/harbour-drivefishm/drivefish-live-worker
-if [ -x sdk-artifacts/image-codecs/drivefish-preview ]; then
-    install -d %{buildroot}/usr/libexec/harbour-drivefishm/image-codecs
-    install -m 0755 sdk-artifacts/image-codecs/* %{buildroot}/usr/libexec/harbour-drivefishm/image-codecs/
-fi
-# Keep the existing timer name, including user overrides and persistent timer state.
-install -D -m 0644 rpm/harbour-drivefishm-sync.desktop %{buildroot}%{_datadir}/applications/harbour-drivefishm-sync.desktop
+install -D -m 0755 sdk-artifacts/drivefish-live-worker %{buildroot}/usr/share/harbour-storagem/libexec/drivefish-live-worker
+install -D -m 0755 sdk-artifacts/image-codecs/drivefish-preview %{buildroot}%{_datadir}/%{name}/libexec/drivefish-preview
+install -d %{buildroot}%{_datadir}/%{name}/lib
+install -m 0644 sdk-artifacts/image-codecs/libraw_r.so.* %{buildroot}%{_datadir}/%{name}/lib/
+%if !0%{?storagem_store}
+install -D -m 0644 rpm/harbour-storagem-sync.desktop %{buildroot}%{_datadir}/applications/harbour-storagem-sync.desktop
 for unit in service timer; do
-    install -D -m 0644 rpm/systemd/harbour-drivefishm-sync.$unit %{buildroot}%{_prefix}/lib/systemd/user/harbour-drivefishm-sync.$unit
+    install -D -m 0644 rpm/systemd/harbour-storagem-sync.$unit %{buildroot}%{_prefix}/lib/systemd/user/harbour-storagem-sync.$unit
 done
 mkdir -p %{buildroot}%{_prefix}/lib/systemd/user/timers.target.wants
-ln -s ../harbour-drivefishm-sync.timer %{buildroot}%{_prefix}/lib/systemd/user/timers.target.wants/harbour-drivefishm-sync.timer
+ln -s ../harbour-storagem-sync.timer %{buildroot}%{_prefix}/lib/systemd/user/timers.target.wants/harbour-storagem-sync.timer
+%endif
 mkdir -p %{buildroot}%{_datadir}/%{app_identity}/sdk-notices
 cp -a sdk-artifacts/notices/. %{buildroot}%{_datadir}/%{app_identity}/sdk-notices/
 install -m 0644 sdk-artifacts/sdk-provenance.json %{buildroot}%{_datadir}/%{app_identity}/sdk-provenance.json
 install -m 0644 THIRD_PARTY_NOTICES.md %{buildroot}%{_datadir}/%{app_identity}/THIRD_PARTY_NOTICES.md
 install -m 0644 COPYRIGHT %{buildroot}%{_datadir}/%{app_identity}/COPYRIGHT
+install -m 0644 LICENSE %{buildroot}%{_datadir}/%{app_identity}/LICENSE
 
 %files
 %defattr(-,root,root,-)
+%if !0%{?storagem_store}
 %license LICENSE third_party/MEGA-SDK-LICENSE
+%endif
 %{_bindir}/%{app_identity}
-%{_sysconfdir}/sailjail/permissions/DriveFishSecurityCode.permission
-/usr/libexec/harbour-drivefishm
 %{_datadir}/%{app_identity}
 %{_datadir}/applications/%{app_identity}.desktop
-%{_datadir}/applications/harbour-drivefishm-sync.desktop
-%{_prefix}/lib/systemd/user/harbour-drivefishm-sync.service
-%{_prefix}/lib/systemd/user/harbour-drivefishm-sync.timer
-%{_prefix}/lib/systemd/user/timers.target.wants/harbour-drivefishm-sync.timer
+%if !0%{?storagem_store}
+%{_sysconfdir}/sailjail/permissions/StorageMSecurityCode.permission
+%{_datadir}/applications/harbour-storagem-sync.desktop
+%{_prefix}/lib/systemd/user/harbour-storagem-sync.service
+%{_prefix}/lib/systemd/user/harbour-storagem-sync.timer
+%{_prefix}/lib/systemd/user/timers.target.wants/harbour-storagem-sync.timer
+%endif
 %{_datadir}/icons/hicolor/*/apps/%{name}.png
 
 %changelog
+* Fri Jan 01 2027 Newuser Storage M maintainers - 1.0.0-1
+- Adopt a fresh package identity, update the MEGA SDK to 10.24.0, and prepare a separate Harbour candidate.
+
 * Fri Jan 01 2027 Newuser Storage M maintainers - 0.39.29-1
 - Reuse the loaded tree when saving a sign-in and load account details after opening the drive.
 

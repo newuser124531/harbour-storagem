@@ -2,11 +2,13 @@
 # Verify the build and GitHub assets before staging or publishing a release.
 set -euo pipefail
 source "$(dirname "$0")/common.sh"
-usage='Use --draft, --prerelease, --publish, --check-public or --publish-public.'
+usage='Use --draft, --prerelease, --harbour-prerelease, --publish, --check-public or --publish-public.'
 [ "$#" -eq 1 ] || fail "$usage"
 mode="$1"
+profile=full
 case "$mode" in
     --draft|--prerelease|--publish) visibility=true ;;
+    --harbour-prerelease) visibility=true; profile=harbour; mode=--prerelease ;;
     --check-public|--publish-public) visibility=false ;;
     *) fail "$usage" ;;
 esac
@@ -14,6 +16,12 @@ repo=newuser124531/harbour-storagem
 head="$(git rev-parse HEAD)"
 tag="v$VERSION"
 directory=dist/ci-release
+title="Newuser Storage M $VERSION"
+if [ "$profile" = harbour ]; then
+    tag="$tag-harbour.1"
+    directory=dist/harbour-candidate
+    title="$title (Harbour candidate)"
+fi
 
 verify_visibility() {
     local actual
@@ -58,7 +66,14 @@ if [ "$mode" = --publish-public ]; then check_legacy_releases; fi
 test "$(gh api "repos/$repo/git/ref/heads/main" --jq .object.sha)" = "$head" ||
     fail 'Push the verified build commit to main first.'
 if [ "$mode" != --draft ]; then verify_tag; fi
-verified="$(python3 tools/release_assets.py verify "$directory" "$VERSION" "$head")"
+verified="$(python3 tools/release_assets.py verify "$directory" "$VERSION" "$head" "$profile")"
+assets=("$directory"/*)
+if [ "$profile" = harbour ]; then
+    report=dist/harbour-validation.txt
+    verified="$(python3 tools/release_assets.py harbour-report "$verified" "$report" \
+        "$directory/build-info.json" third_party/harbour-validator.lock)"
+    assets+=("$report")
+fi
 release="$(release_info)"
 if [ -z "$release" ]; then
     notes="$(mktemp "dist/drivefish-notes.XXXXXXXX")"
@@ -69,9 +84,20 @@ if [ -z "$release" ]; then
         section
     ' > "$notes"
     test -n "$(tr -d '[:space:]' < "$notes")" || fail "Add changelog notes for $tag."
+    if [ "$profile" = harbour ]; then
+        cat >> "$notes" <<'NOTES'
+
+This Harbour candidate includes the validator report, the ARM64 RPM, and the corresponding source.
+
+- Media plays using Qt Multimedia. The in-app photo editor can save an edit as a MEGA version or a copy.
+- PDFs open in a compatible system viewer. Sync runs while Storage M is open. Profile cleanup uses the Storage M passcode.
+
+Jolla device testing and Store QA are pending.
+NOTES
+    fi
     verify_visibility
     gh release create "$tag" --repo "$repo" --target "$head" --draft --prerelease \
-        --title "Newuser Storage M $VERSION" --notes-file "$notes" "$directory"/*
+        --title "$title" --notes-file "$notes" "${assets[@]}"
 else
     if [ "$mode" = --prerelease ]; then
         test "$(gh release view "$tag" --repo "$repo" --json isDraft,isPrerelease --jq '.isDraft or .isPrerelease')" = true ||
@@ -83,7 +109,11 @@ else
             fail 'Published release assets are incomplete. Review the release on GitHub.'
         uploads=()
         while IFS= read -r filename; do
-            uploads+=("$directory/$filename")
+            if [ "$profile" = harbour ] && [ "$filename" = harbour-validation.txt ]; then
+                uploads+=("$report")
+            else
+                uploads+=("$directory/$filename")
+            fi
         done <<< "$missing"
         verify_visibility
         gh release upload "$tag" --repo "$repo" "${uploads[@]}"

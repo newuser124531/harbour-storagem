@@ -50,7 +50,7 @@ int main(int argc, char** argv)
         activations = 0;
         auto server = QDBusConnection::sessionBus();
         const auto client = QDBusConnection::connectToBus(QDBusConnection::SessionBus, QStringLiteral("drivefish-test-client"));
-        const auto service = QStringLiteral("org.drivefish.DriveFishForMega");
+        const auto service = QStringLiteral("io.github.newuser124531.StorageM");
         assert(server.registerObject(QStringLiteral("/links"), &link, QDBusConnection::ExportScriptableSlots));
         assert(server.registerObject(QStringLiteral("/share/importlink"), &receiver, QDBusConnection::ExportScriptableSlots));
         assert(server.registerService(service));

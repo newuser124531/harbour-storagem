@@ -1,4 +1,5 @@
 #pragma once
+#include <atomic>
 #include <QObject>
 #include <QMap>
 #include <vector>
@@ -126,6 +127,7 @@ class LiveAccount : public QObject {
     Q_PROPERTY(bool canUnlockOfflineStorage READ canUnlockOfflineStorage NOTIFY changed)
     Q_PROPERTY(bool canForgetSaved READ canForgetSaved NOTIFY changed)
     Q_PROPERTY(bool canCleanUpSavedProfile READ canCleanUpSavedProfile NOTIFY changed)
+    Q_PROPERTY(bool storeBuild READ storeBuild CONSTANT)
     Q_PROPERTY(bool canStartFreshSignIn READ canStartFreshSignIn NOTIFY changed)
     Q_PROPERTY(bool secureStorageAvailable READ secureStorageAvailable NOTIFY changed)
     Q_PROPERTY(QString queuedUploadFolder READ queuedUploadFolder NOTIFY changed)
@@ -236,8 +238,16 @@ public:
         return !profileCleanup_ && foreground() && !busy() && (idle() || active()) && remembered_.canErase();
     }
     bool canCleanUpSavedProfile() const {
-        return !profileCleanup_ && foreground() && !screenOff_ && !touchLocked_ && idle() &&
+        return (!storeBuild() || appPasscodeEnabled()) &&
+            !profileCleanup_ && foreground() && !screenOff_ && !touchLocked_ && idle() &&
             !busy() && remembered_.canErase(true);
+    }
+    bool storeBuild() const {
+#ifdef STORAGEM_STORE
+        return true;
+#else
+        return false;
+#endif
     }
     bool canStartFreshSignIn() const {
         return idle() && !storageBusy() && remembered_.removalPending() && remembered_.canSelect(QString());
@@ -384,6 +394,7 @@ public:
     Q_INVOKABLE void cancelSavedUnlock();
     Q_INVOKABLE void forgetSaved();
     Q_INVOKABLE void cleanUpSavedProfile(const QString& profile, bool deleteCopies);
+    Q_INVOKABLE void cleanUpWithAppPasscode(const QString& profile, bool deleteCopies, const QString& passcode);
     Q_INVOKABLE void refreshAccount();
     Q_INVOKABLE void arm();
     Q_INVOKABLE void login(const QString& email,const QString& password,bool usePassword,bool rememberSignIn);
@@ -429,6 +440,7 @@ public:
     Q_INVOKABLE bool openStagedPreview(int ticket, const QString& name);
     Q_INVOKABLE QVariantMap previewEditInfo(int ticket) const;
     Q_INVOKABLE QUrl preparePreviewEdit(int ticket);
+    Q_INVOKABLE bool renderPhotoEdit(int ticket, QRectF crop, int turns, int brightness, int contrast);
     Q_INVOKABLE bool previewEditReady(int ticket) const;
     Q_INVOKABLE void discardPreviewEdit(int ticket);
     Q_INVOKABLE bool savePreviewEdit(int ticket, bool newVersion, const QString& folder, const QString& name);
@@ -523,6 +535,7 @@ signals:
                             const QString& copyId,const QString& itemId,int ticket);
     void previewCleared();
     void previewEditSaved(int ticket);
+    void photoEditRendered(int ticket, bool ok);
     void thumbnailsChanged();
     void accountSelectionChanged();
     void versionRestored();
@@ -877,6 +890,7 @@ private:
         QUrl photo;
         QString name, node, account, output;
         bool exportingPdf = false;
+        std::shared_ptr<std::atomic_bool> cancelled;
     };
     PreviewEdit previewEdit_;
     int previewEditUpload_ = 0;

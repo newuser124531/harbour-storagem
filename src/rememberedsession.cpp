@@ -235,7 +235,7 @@ bool RememberedSession::foreground() const{
     return !background_&&getuid()!=0&&getuid()==geteuid()&&getgid()==getegid()&&
         QGuiApplication::applicationState()==Qt::ApplicationActive;
 }
-QString RememberedSession::collection() const{QString s=id_;s.remove(QLatin1Char('-'));return QStringLiteral("DFM")+s.left(28);}
+QString RememberedSession::collection() const{QString s=id_;s.remove(QLatin1Char('-'));return QStringLiteral("SM1")+s.left(28);}
 void RememberedSession::tell(const QString& text){message_=text;emit changed();}
 void RememberedSession::clearToken(){eraseBytes(token_);}
 bool RememberedSession::syncJournal()
