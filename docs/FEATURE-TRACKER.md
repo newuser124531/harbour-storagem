@@ -1,8 +1,8 @@
 # Newuser Storage M feature tracker
 
-Release version `0.39.24`
+Release version `0.39.25`
 
-Reviewed on **1 January 2027** against the **Newuser Storage M 0.39.24** source. Feature numbers follow the original 0.13.0 list. Streaming (#40) is optional. Chat and calls (#89) remain excluded. [Changelog](../CHANGELOG.md) · [Jolla release checks](RELEASE-CHECKLIST.md)
+Reviewed on **1 January 2027** against the **Newuser Storage M 0.39.25** source. Feature numbers follow the original 0.13.0 list. Streaming (#40) is optional. Chat and calls (#89) remain excluded. [Changelog](../CHANGELOG.md) · [Jolla release checks](RELEASE-CHECKLIST.md)
 
 Newuser Storage M’s platform integration covers native Sailfish link handling and sharing. Confirm both paths with the app closed and running on the Jolla before the public release.
 
@@ -13,7 +13,7 @@ Newuser Storage M’s platform integration covers native Sailfish link handling 
 
 **Implemented** means this version contains a user-facing workflow. **Partial** means a substantive part of the target remains open. **Missing** means the requested workflow is absent. Excluded #89 and release gate #90 are outside the totals.
 
-**Verification.** Earlier versions passed two-way sync on the Jolla and host checks for isolated MP4 decoding, native share payloads, and 20-item upload batches. The 0.39.4 ARM64 RPM and release checks passed on the Mac. For 0.39.5, the patched LibRaw built on the host, reproduced the existing DNG preview, and extracted a preview from a Fujifilm X-T20 RAF. Host checks cover folder commands, selection after navigation, cancellation, partial completion across pages, and public link metadata. The ARM64 build and on-device timing checks for 0.39.24 remain pending. The renamed RPM retains the original launcher ID, executable path, sandbox, sign-in, vault, and sync identities. Verify the in-place upgrade and Harpoon behaviour on the Jolla. [Release checklist](RELEASE-CHECKLIST.md)
+**Verification.** Earlier versions passed two-way sync on the Jolla and host checks for isolated MP4 decoding, native share payloads, and 20-item upload batches. The 0.39.4 ARM64 RPM and release checks passed on the Mac. For 0.39.5, the patched LibRaw built on the host, reproduced the existing DNG preview, and extracted a preview from a Fujifilm X-T20 RAF. Host checks cover folder commands, selection after navigation, cancellation, partial completion across pages, and public link metadata. The ARM64 build and on-device timing checks for 0.39.25 remain pending. The renamed RPM retains the original launcher ID, executable path, sandbox, sign-in, vault, and sync identities. Verify the in-place upgrade and Harpoon behaviour on the Jolla. [Release checklist](RELEASE-CHECKLIST.md)
 
 ## Necessary features
 
@@ -156,7 +156,7 @@ Source evidence [Image preview](../src/sharing.inc) · [Bundled image decoder](.
 
 ## Excluded features and release gate
 
-| # | Target | Scope | 0.39.24 status |
+| # | Target | Scope | 0.39.25 status |
 | ---: | --- | --- | --- |
 | 89 | Chat, voice calls, and video calls | Excluded | **Removed in 0.21.0 and still excluded.** The app, worker, and packaging omit chat, calling, and meeting-link handling. |
 | 90 | Qualify for everyday use on a primary account | Release gate | **Pending.** Confirm native installation and live account isolation, recovery, offline edits, interruption handling, permissions, and unattended sync on the Jolla. |
@@ -177,7 +177,7 @@ All 84 necessary targets now have an implementation path in source. Three remain
 
 ## Saved reconnect cache and diagnostics
 
-0.39.24 creates and refreshes the per-account encrypted MEGA file-tree cache after a successful saved reconnect, regardless of the time spent fetching the tree. The snapshot is limited to 16 MiB, remains tied to the saved session, and is only decrypted in private RAM. The optional SSH diagnostic compares cold and warm runs on the same phone without changing saved sign-ins or offline copies. The Harbour validator passed on the separately built 0.39.22 Store candidate. The 0.39.24 Harpoon build and the cache’s effect on Jolla reconnect time remain to be verified.
+0.39.25 creates and refreshes the per-account encrypted MEGA file-tree cache after a successful saved reconnect, regardless of the time spent fetching the tree. The snapshot is limited to 16 MiB, remains tied to the saved session, and is only decrypted in private RAM. The optional SSH diagnostic compares cold and warm runs on the same phone without changing saved sign-ins or offline copies. The Harbour validator passed on the separately built 0.39.22 Store candidate. On a cached reconnect, the first folder can appear while MEGA is still delivering remote changes. Once the SDK confirms catch-up, the visible browser refreshes when it is idle. The 0.39.25 ARM64 build, Jolla timings, and automatic refresh remain to be verified.
 
 ## Next version
 

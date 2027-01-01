@@ -64,6 +64,8 @@ Item {
         (searching ? liveAccount.viewTerm === searchTerm :
          (targetView === "SHARED" || targetView === "ALBUM") ? liveAccount.viewTerm === folderRoute :
          !folderListing || (folderRoute !== "" ? liveAccount.folderId === folderRoute : !liveAccount.hasParent))
+    readonly property bool canRefreshAfterReconnect: current && routeReady && liveAccount.reconnectRefreshReady &&
+        !pickingFolder && !selecting && scrollAnchor === "" && !(gridMode ? grid.moving : list.moving)
     readonly property bool writableShare: current && !pickingFolder && targetView === "SHARED" &&
         routeReady && liveAccount.canWriteShared
     readonly property bool writableFolder: current && !pickingFolder && folderListing && routeReady && liveAccount.canMutate
@@ -154,6 +156,11 @@ Item {
     }
     onRouteReadyChanged: if (routeReady && current && pendingPosition >= 0) resumePosition.restart()
     Timer {
+        interval: 120
+        running: workspace.canRefreshAfterReconnect
+        onTriggered: workspace.refreshAfterReconnect()
+    }
+    Timer {
         id: resumePosition
         interval: 0
         onTriggered: {
@@ -234,6 +241,15 @@ Item {
             routeRequested = false
             loadRoute()
         }
+    }
+
+    function refreshAfterReconnect() {
+        if (!canRefreshAfterReconnect) return
+        var view = gridMode ? grid : list
+        var index = view.indexAt(view.contentX + 1, view.contentY + 1)
+        if (index >= 0 && index < visibleEntries.length)
+            scrollAnchor = visibleEntries[index].id
+        liveAccount.refreshAfterReconnect()
     }
 
     function search() {

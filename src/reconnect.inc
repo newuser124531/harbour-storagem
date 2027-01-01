@@ -1,3 +1,36 @@
+namespace {
+bool cachedTreeIsCurrent(const QString& path)
+{
+    return QFile::exists(QDir(path).filePath(QString::fromLatin1(mf::progress::cachedTreeCurrent)));
+}
+}
+
+void LiveAccount::watchReconnectCatchUp()
+{
+    if (!nodeCacheRestored_ || !cache_) return;
+    const auto path = cache_->path();
+    // If MEGA caught up before the first listing, that listing is already current.
+    if (cachedTreeIsCurrent(path) || !reconnectWatcher_.addPath(path)) return;
+    // The worker can signal between the first check and installing the watch.
+    QTimer::singleShot(0, this, [this, path] { reconnectTreeCurrent(path); });
+}
+
+void LiveAccount::reconnectTreeCurrent(const QString& path)
+{
+    if (!cache_ || cache_->path() != path || !reconnectWatcher_.directories().contains(path) ||
+        !cachedTreeIsCurrent(path)) return;
+    reconnectWatcher_.removePath(path);
+    reconnectRefreshPending_ = true;
+    emit changed();
+}
+
+void LiveAccount::refreshAfterReconnect()
+{
+    if (!reconnectRefreshReady()) return;
+    reconnectRefreshPending_ = false;
+    refresh();
+}
+
 // The SSH helper requests one foreground trace through the app's config directory.
 void LiveAccount::startReconnectTrace()
 {

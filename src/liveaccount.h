@@ -92,6 +92,7 @@ class LiveAccount : public QObject {
     Q_PROPERTY(QString driveRange READ driveRange NOTIFY changed)
     Q_PROPERTY(QVariantList entries READ entries NOTIFY changed)
     Q_PROPERTY(QVariantList browserEntries READ browserEntries NOTIFY changed)
+    Q_PROPERTY(bool reconnectRefreshReady READ reconnectRefreshReady NOTIFY changed)
     Q_PROPERTY(bool canAppendBrowserPage READ canAppendBrowserPage NOTIFY changed)
     Q_PROPERTY(bool earlierBrowserWindow READ earlierBrowserWindow NOTIFY changed)
     Q_PROPERTY(int selectionLimit READ selectionLimit CONSTANT)
@@ -276,6 +277,10 @@ public:
     QString driveRange()const;
     QVariantList entries()const{return entries_;}
     QVariantList browserEntries()const{return id_.isEmpty()?QVariantList():browserEntries_;}
+    bool reconnectRefreshReady() const {
+        return reconnectRefreshPending_ && active() && !screenOff_ && !touchLocked_ &&
+               !busy() && !id_.isEmpty();
+    }
     bool canAppendBrowserPage() const;
     bool earlierBrowserWindow()const{return browserStart_>0;}
     int selectionLimit() const;
@@ -470,6 +475,7 @@ public:
     Q_INVOKABLE void renameCurrentFolder(const QString& folder,const QString& name);
     Q_INVOKABLE void trashCurrentFolder(const QString& folder);
     Q_INVOKABLE void refresh();
+    Q_INVOKABLE void refreshAfterReconnect();
     Q_INVOKABLE void cycleSort();
     Q_INVOKABLE void pick(const QString& id,bool copy);
     Q_INVOKABLE void pickMany(const QStringList& ids,bool copy);
@@ -576,7 +582,10 @@ private:
     void finishReconnectTrace();
     bool readReconnectTiming();
     void finishReconnect(bool ready);
+    void watchReconnectCatchUp();
+    void reconnectTreeCurrent(const QString& path);
     QFile reconnectTrace_;
+    QFileSystemWatcher reconnectWatcher_;
     QElapsedTimer reconnectClock_;
     qint64 reconnectSecretsMs_ = 0;
     qint64 reconnectWorkerAt_ = 0;
@@ -584,6 +593,7 @@ private:
     qint64 reconnectFolderAt_ = -1;
     bool reconnectTimingReceived_ = false;
     bool reconnectRootPending_ = false;
+    bool reconnectRefreshPending_ = false;
     bool bypassNodeCache_ = false;
     QByteArray nodeCacheContext_;
     bool nodeCacheRestored_ = false;

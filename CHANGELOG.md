@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.39.25
+
+- Show the first folder from the cached tree as soon as it is available, then refresh the open folder once MEGA has delivered the outstanding changes.
+
 ## 0.39.24
 
 - Create and reuse the encrypted MEGA file-tree cache by default for eligible saved sign-ins.

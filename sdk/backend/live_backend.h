@@ -195,8 +195,18 @@ public:
 };
 class CloudChangeListener final : public mega::MegaGlobalListener {
     std::string marker_;
+    std::string treeMarker_;
+    bool trackCatchUp_ = false;
 public:
-    explicit CloudChangeListener(const std::string& root):marker_(mf::progress::path(root,mf::progress::remoteChanges)){}
+    explicit CloudChangeListener(const std::string& root)
+        : marker_(mf::progress::path(root,mf::progress::remoteChanges)),
+          treeMarker_(mf::progress::path(root,mf::progress::cachedTreeCurrent)) {}
+    void trackCachedTree(bool restored) { trackCatchUp_ = restored; }
+    void onEvent(mega::MegaApi*, mega::MegaEvent* event) override
+    {
+        if (trackCatchUp_ && event && event->getType() == mega::MegaEvent::EVENT_NODES_CURRENT)
+            mf::progress::marker(treeMarker_, true);
+    }
     void onNodesUpdate(mega::MegaApi*,mega::MegaNodeList* nodes) override
     {
         if(!nodes){mf::progress::marker(marker_,true);return;}
@@ -298,6 +308,7 @@ public:
             mega::MegaApi::setLogToConsole(false);
             mega::MegaApi::setLogLevel(mega::MegaApi::LOG_LEVEL_FATAL);
             api_=std::make_unique<LiveMegaApi>("",path.c_str(),"Newuser Storage M");
+            changes_.trackCachedTree(restored);
             api_->addGlobalListener(&changes_);
             api_->setAutoResumeTransfers(false);
             api_->setPublicKeyPinning(true);api_->retrySSLerrors(false);

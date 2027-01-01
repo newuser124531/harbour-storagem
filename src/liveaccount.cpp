@@ -147,6 +147,8 @@ LiveAccount::LiveAccount(UiPreferences& prefs, Mode mode, QObject* parent)
     });
     remoteSyncTimer_.setInterval(4000);
     connect(&remoteSyncTimer_,&QTimer::timeout,this,&LiveAccount::noteRemoteSyncChange);
+    connect(&reconnectWatcher_, &QFileSystemWatcher::directoryChanged,
+            this, &LiveAccount::reconnectTreeCurrent);
     connect(&syncWatcher_,&QFileSystemWatcher::directoryChanged,this,&LiveAccount::noteLocalSyncChange);
     connect(&syncWatcher_,&QFileSystemWatcher::fileChanged,this,&LiveAccount::noteLocalSyncChange);
     deadline_.setSingleShot(true);
@@ -794,6 +796,9 @@ void LiveAccount::cancel()
 }
 void LiveAccount::stop(const QString& reason,bool revoked,bool retained){
     finishReconnect(false);
+    const auto watched = reconnectWatcher_.directories();
+    if (!watched.isEmpty()) reconnectWatcher_.removePaths(watched);
+    reconnectRefreshPending_ = false;
     wipe(nodeCacheContext_);
     nodeCacheRestored_ = false;
     rememberAfterLogin_ = false;

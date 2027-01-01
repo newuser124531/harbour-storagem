@@ -9,6 +9,7 @@ constexpr const char* copying = "transfer-copying";
 constexpr const char* verifying = "transfer-verifying";
 constexpr const char* reconnect = "transfer-reconnect";
 constexpr const char* remoteChanges = "remote-node-changes";
+constexpr const char* cachedTreeCurrent = "cached-tree-current";
 inline bool marker(const std::string& path,bool enabled){
     if(!enabled)return !unlink(path.c_str())||errno==ENOENT;
     const int fd=open(path.c_str(),O_WRONLY|O_CREAT|O_EXCL|O_NOFOLLOW|O_CLOEXEC,0600);

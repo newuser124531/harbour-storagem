@@ -6,6 +6,53 @@ import unittest
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 
 class WorkspaceTests(unittest.TestCase):
+    @unittest.skipUnless(shutil.which('node'), 'JavaScript runtime required')
+    def test_cached_reconnect_refresh_waits_for_current_idle_folder(self):
+        workspace = (ROOT/'qml/pages/CloudWorkspace.qml').read_text()
+        readiness = workspace.split('readonly property bool canRefreshAfterReconnect:', 1)[1]
+        readiness = readiness.split('readonly property bool writableShare:', 1)[0].strip()
+        method = workspace.split('    function refreshAfterReconnect()', 1)[1].split('    function search()', 1)[0]
+        script = r'''
+const assert = require('node:assert/strict');
+let requests = 0, current = true, routeReady = true, selecting = false, pickingFolder = false;
+let scrollAnchor = '', gridMode = false;
+const visibleEntries = [{id: 'first'}, {id: 'under-scroll'}];
+const list = { moving: false, indexAt: () => 1 };
+const grid = { moving: false, indexAt: () => 0 };
+const liveAccount = { reconnectRefreshReady: false, refreshAfterReconnect() {
+    requests++;
+    this.reconnectRefreshReady = false;
+}};
+''' + 'function ready() { return (' + readiness + '); }\n' + r'''
+function tryRefresh() {
+    let canRefreshAfterReconnect = ready();
+    function refreshAfterReconnect()''' + method + r'''
+    refreshAfterReconnect();
+}
+tryRefresh();
+assert.equal(requests, 0);
+liveAccount.reconnectRefreshReady = true;
+for (const block of [
+    value => current = !value,
+    value => routeReady = !value,
+    value => selecting = value,
+    value => pickingFolder = value,
+    value => list.moving = value
+]) {
+    block(true);
+    tryRefresh();
+    assert.equal(requests, 0);
+    block(false);
+}
+tryRefresh();
+assert.equal(requests, 1);
+assert.equal(scrollAnchor, 'under-scroll');
+scrollAnchor = '';
+tryRefresh();
+assert.equal(requests, 1);
+'''
+        subprocess.run(['node', '-e', script], check=True, timeout=10)
+
     def test_live_view_guards_and_actions(self):
         header=(ROOT/'src/liveaccount.h').read_text()
         controller=(ROOT/'src/liveaccount.cpp').read_text()+(ROOT/'src/livebrowser.inc').read_text()

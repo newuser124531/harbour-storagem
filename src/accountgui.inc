@@ -457,6 +457,7 @@ bool LiveAccount::handleAccountReply(bool exited){
             traceReconnect(QStringLiteral("DRIVEFISH_RECONNECT_ACCOUNT_CHECK_MS %1")
                 .arg(reconnectFolderAt_-reconnectAccountAt_));
         }
+        if (reconnectRootPending_) watchReconnectCatchUp();
         if(backgroundSyncMode()){
             unattendedReady_=!accountIdentity_.isEmpty()&&offline_.account()==accountIdentity_;
             if(unattendedReady_)advanceUnattended();
