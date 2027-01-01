@@ -1,32 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="86" height="86" viewBox="0 0 86 86">
-  <title>Storage (M)</title>
-  <!-- Jolla Sailfish Apps launcher template outline, rotated 90 degrees. CC BY 3.0. -->
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="86" height="86" viewBox="0 0 86 86" role="img" aria-labelledby="title">
+  <title id="title">Newuser Storage M</title>
+  <desc>A cloud above a shallow storage drawer; M provider badge.</desc>
+  <!-- Tile outline adapted from Jolla's Sailfish OS app icon template (CC BY 3.0).
+       Source: https://sailfishos.org/design/icons/
+       Licence: https://creativecommons.org/licenses/by/3.0/
+       Colours and foreground artwork adapted for Newuser. -->
   <defs>
-    <linearGradient id="blue" x1="0.3" y1="0.3" x2="85.7" y2="85.7" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#527bc5"/>
-      <stop offset="1" stop-color="#2c4989"/>
+    <linearGradient id="storage-tile" x1="1" y1="-2" x2="83" y2="81" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6788C0"/>
+      <stop offset=".48" stop-color="#426299"/>
+      <stop offset="1" stop-color="#263C68"/>
     </linearGradient>
   </defs>
-  <path fill="url(#blue)" transform="rotate(90 43 43)" d="M84.277,0.3H43C19.417,0.3,0.3,19.418,0.3,43v41.277c0,0.786,0.637,1.423,1.423,1.423H43 c23.583,0,42.7-19.118,42.7-42.7V1.723C85.7,0.937,85.063,0.3,84.277,0.3z"/>
-
-  <path fill="#ffffff" fill-rule="evenodd" transform="translate(41.5 38.15) scale(1.44) translate(-43 -41.65)" d="
-    M18.28 49.9
-    C17.25 49.9 16.75 49.22 16.75 47.8
-    C16.75 43 20.6 39.2 25.35 39.2
-    Q26.45 39.2 27.45 39.47
-    C28.64 32.68 34.31 28.05 41.25 28.05
-    C48.16 28.05 53.53 32.89 54.24 39.01
-    Q55.43 38.7 56.55 38.7
-    C61.23 38.7 63.72 42.34 63.72 47.34
-    C63.72 48.93 63.13 49.9 61.84 49.9Z
-    M18.35 51.3H62.25
-    C61.6 53.55 59.63 55.25 56.37 55.25H23.7
-    C21.2 55.25 19.29 53.86 18.35 51.3Z
-    M36.7 52.55h8.2a.68 .68 0 0 1 0 1.36h-8.2a.68 .68 0 0 1 0-1.36Z"/>
-
-  <g transform="translate(79.85 78.8) scale(1.7) translate(-79.85 -78.8)">
-    <rect x="62.45" y="61.4" width="17.4" height="17.4" rx="4.85" fill="#102d41"/>
-    <rect x="63.15" y="62.1" width="16" height="16" rx="4.2" fill="#ffffff"/>
-    <path fill="#c83543" transform="translate(71.15 70.1) scale(1.18) translate(-71.15 -70.1)" d="M66.65 74.35v-8.5h2.15l2.35 3.74 2.35-3.74h2.15v8.5h-1.87v-5.62l-2.63 3.98-2.63-3.98v5.62Z"/>
+  <path fill="url(#storage-tile)" d="M84.277 .3H43C19.417 .3 .3 19.418 .3 43v41.277c0 .786 .637 1.423 1.423 1.423H43c23.583 0 42.7-19.118 42.7-42.7V1.723C85.7 .937 85.063 .3 84.277 .3Z"/>
+  <g>
+    <path fill="#FFF0D5" d="M14.8 49.8c-2.95 0-4.46-2.35-4.46-5.52 0-6.85 4.92-11.73 11.3-11.73 1.06 0 2.21.17 3.26.46C26.61 24.2 33.38 19.12 41.2 19.12c8.4 0 15.2 5.59 16.19 13.63a9.97 9.97 0 0 1 2.74-.36c6.68 0 11.55 4.85 11.55 11.42 0 3.68-1.51 5.99-4.43 5.99Z"/>
+    <path fill="#BCD0E5" fill-rule="evenodd" d="M12.9 52.15h56.25c-1.1 4.23-4.6 6.98-9.15 6.98H22.1c-4.64 0-7.93-2.83-9.2-6.98Z
+    M34.06 54.05a1.23 1.23 0 0 0 0 2.46h12.55a1.23 1.23 0 0 0 0-2.46Z"/>
+  </g>
+  <g aria-label="M" transform="translate(-1.5 -1.5)">
+    <rect x="52.7" y="53.1" width="21.2" height="21.2" rx="6.4" fill="#FFF3DC" stroke="#34537D" stroke-width="1.2"/>
+    <path transform="translate(54.3 54.7)" fill="#A93442" fill-rule="evenodd" d="M2.3 2.2h3.05l3.65 5.51 3.65-5.51h3.05v13.6h-2.85V6.64L9 12.11 5.15 6.64v9.16H2.3Z"/>
   </g>
 </svg>
