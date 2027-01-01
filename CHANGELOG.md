@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.39.22
+
+- Refresh the repository documentation and Newuser artwork.
+
 ## 0.39.21
 
 - Rename the app to Newuser Storage M, with Storage M in the launcher and `harbour-storagem` as the RPM name.
