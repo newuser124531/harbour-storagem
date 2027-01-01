@@ -69,8 +69,7 @@ DISTFILES += qml/components/ActionControl.qml qml/components/SegmentedControl.qm
              qml/components/DriveShortcuts.qml qml/components/SelectionControls.qml
 DISTFILES += qml/components/WorkspaceHeading.qml qml/components/WorkspaceSection.qml \
              qml/assets/lucide.ttf qml/assets/lucide-LICENSE.txt qml/SourcePreview.js
-DISTFILES += qml/components/FallbackGlyph.qml qml/components/TransferSummary.qml \
-             qml/pages/TransferSettingsPage.qml qml/pages/SyncSettingsPage.qml
+DISTFILES += qml/components/FallbackGlyph.qml qml/components/TransferSummary.qml qml/pages/SyncSettingsPage.qml
 DISTFILES += qml/pages/SelectionActionsPage.qml qml/pages/FolderAccessPage.qml
 DISTFILES += qml/pages/FolderMemberDialog.qml qml/pages/TransferDetailsPage.qml
 DISTFILES += qml/pages/NativePreviewPage.qml qml/pages/SearchOptionsDialog.qml

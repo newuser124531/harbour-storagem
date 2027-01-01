@@ -501,24 +501,12 @@
             <translation>Одновременно</translation>
         </message>
         <message>
-            <source>MEGA account</source>
-            <translation>Счет MEGA</translation>
-        </message>
-        <message>
-            <source>Session</source>
-            <translation>Заседание</translation>
-        </message>
-        <message>
             <source>Remember sign-in</source>
             <translation>Помни , что ты подписался .</translation>
         </message>
         <message>
             <source>Saved on this device</source>
             <translation>Заведено на этом устройстве</translation>
-        </message>
-        <message>
-            <source>Set up protected access</source>
-            <translation>Настройка защищенного доступа</translation>
         </message>
         <message>
             <source>Active MEGA sessions</source>
@@ -539,6 +527,30 @@
         <message>
             <source>Sign out</source>
             <translation>Выписывайтесь .</translation>
+        </message>
+        <message>
+            <source>MEGA Account and Security</source>
+            <translation>Аккаунт MEGA и безопасность</translation>
+        </message>
+        <message>
+            <source>MEGA accounts</source>
+            <translation>Счета MEGA</translation>
+        </message>
+        <message>
+            <source>Not saved</source>
+            <translation>Не сохранен</translation>
+        </message>
+        <message>
+            <source>App passcode</source>
+            <translation>Код пароля приложения</translation>
+        </message>
+        <message>
+            <source>Enabled</source>
+            <translation>Включено</translation>
+        </message>
+        <message>
+            <source>Disabled</source>
+            <translation>Осуществляемые</translation>
         </message>
     </context>
     <context>
@@ -5335,10 +5347,6 @@
             <translation>Настройки</translation>
         </message>
         <message>
-            <source>Preferences</source>
-            <translation>Преференции</translation>
-        </message>
-        <message>
             <source>Appearance</source>
             <translation>По внешнему виду</translation>
         </message>
@@ -5347,56 +5355,8 @@
             <translation>Сохранение</translation>
         </message>
         <message>
-            <source>Account</source>
-            <translation>Аккаунт</translation>
-        </message>
-        <message>
-            <source>MEGA account</source>
-            <translation>Счет MEGA</translation>
-        </message>
-        <message>
             <source>Language</source>
             <translation>Язык</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>Перечисления</translation>
-        </message>
-        <message>
-            <source>Privacy and security</source>
-            <translation>Конфиденциальность и безопасность</translation>
-        </message>
-        <message>
-            <source>App passcode</source>
-            <translation>Код пароля приложения</translation>
-        </message>
-        <message>
-            <source>Enabled</source>
-            <translation>Включено</translation>
-        </message>
-        <message>
-            <source>Disabled</source>
-            <translation>Осуществляемые</translation>
-        </message>
-        <message>
-            <source>MEGA accounts</source>
-            <translation>Счета MEGA</translation>
-        </message>
-        <message>
-            <source>Remember sign-in</source>
-            <translation>Помни , что ты подписался .</translation>
-        </message>
-        <message>
-            <source>Offline storage unlocked</source>
-            <translation>Оффлайн хранилище отключено</translation>
-        </message>
-        <message>
-            <source>Saved on this device</source>
-            <translation>Заведено на этом устройстве</translation>
-        </message>
-        <message>
-            <source>Not saved</source>
-            <translation>Не сохранен</translation>
         </message>
     </context>
     <context>
@@ -5525,6 +5485,34 @@ Close and reopen the app.</source>
         <message>
             <source>Unlock offline storage</source>
             <translation>Отключить автономное хранилище</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>Перечисления</translation>
+        </message>
+        <message>
+            <source>Transfer speed limits</source>
+            <translation>Пределы скорости передачи</translation>
+        </message>
+        <message>
+            <source>Manual transfers on Wi-Fi only</source>
+            <translation>Ручные переводы только по Wi-Fi</translation>
+        </message>
+        <message>
+            <source>Continue queue after a failed transfer</source>
+            <translation>Продолжайте очередь после неудачной передачи</translation>
+        </message>
+        <message>
+            <source>Parallel queue transfers</source>
+            <translation>Параллельные перечисления в очереди</translation>
+        </message>
+        <message>
+            <source>Keep download progress</source>
+            <translation>Продолжайте продвижение загрузки</translation>
+        </message>
+        <message>
+            <source>Keep upload progress</source>
+            <translation>Сохранять ход загрузки</translation>
         </message>
     </context>
     <context>
@@ -5999,49 +5987,6 @@ Close and reopen the app.</source>
         <message>
             <source>Enter 0 for unlimited speed. Changes apply when the next file starts.</source>
             <translation>Введите 0 для неограниченной скорости. Изменения применяются при запуске следующего файла.</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSettingsPage</name>
-        <message>
-            <source>Transfers</source>
-            <translation>Перечисления</translation>
-        </message>
-        <message>
-            <source>Download location</source>
-            <translation>Место загрузки</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Скачивания</translation>
-        </message>
-        <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.</source>
-            <translation>По отдельным загрузкам и сохранению загрузок поддерживаются файлы до 8 ГБ.</translation>
-        </message>
-        <message>
-            <source>Transfer speed limits</source>
-            <translation>Пределы скорости передачи</translation>
-        </message>
-        <message>
-            <source>Manual transfers on Wi-Fi only</source>
-            <translation>Ручные переводы только по Wi-Fi</translation>
-        </message>
-        <message>
-            <source>Continue queue after a failed transfer</source>
-            <translation>Продолжайте очередь после неудачной передачи</translation>
-        </message>
-        <message>
-            <source>Parallel queue transfers</source>
-            <translation>Параллельные перечисления в очереди</translation>
-        </message>
-        <message>
-            <source>Keep download progress</source>
-            <translation>Продолжайте продвижение загрузки</translation>
-        </message>
-        <message>
-            <source>Keep upload progress</source>
-            <translation>Сохранять ход загрузки</translation>
         </message>
     </context>
     <context>

@@ -501,24 +501,12 @@
             <translation>Uus konto</translation>
         </message>
         <message>
-            <source>MEGA account</source>
-            <translation>MEGA konto</translation>
-        </message>
-        <message>
-            <source>Session</source>
-            <translation>Koosolek</translation>
-        </message>
-        <message>
             <source>Remember sign-in</source>
             <translation>Pea meeles, et sa oled sisse loginud.</translation>
         </message>
         <message>
             <source>Saved on this device</source>
             <translation>Säästetud seadmel</translation>
-        </message>
-        <message>
-            <source>Set up protected access</source>
-            <translation>Säästa kaitstud juurdepääs</translation>
         </message>
         <message>
             <source>Active MEGA sessions</source>
@@ -539,6 +527,30 @@
         <message>
             <source>Sign out</source>
             <translation>Kirjuta välja</translation>
+        </message>
+        <message>
+            <source>MEGA Account and Security</source>
+            <translation>MEGA konto ja turvalisus</translation>
+        </message>
+        <message>
+            <source>MEGA accounts</source>
+            <translation>MEGA-kontod</translation>
+        </message>
+        <message>
+            <source>Not saved</source>
+            <translation>Ei ole salvestatud</translation>
+        </message>
+        <message>
+            <source>App passcode</source>
+            <translation>rakenduse salasõna</translation>
+        </message>
+        <message>
+            <source>Enabled</source>
+            <translation>Võimalus</translation>
+        </message>
+        <message>
+            <source>Disabled</source>
+            <translation>Invaliidsed</translation>
         </message>
     </context>
     <context>
@@ -5328,10 +5340,6 @@
             <translation>Seadused</translation>
         </message>
         <message>
-            <source>Preferences</source>
-            <translation>Eelistused</translation>
-        </message>
-        <message>
             <source>Appearance</source>
             <translation>Nähtus</translation>
         </message>
@@ -5340,56 +5348,8 @@
             <translation>Säilitamine</translation>
         </message>
         <message>
-            <source>Account</source>
-            <translation>Konto</translation>
-        </message>
-        <message>
-            <source>MEGA account</source>
-            <translation>MEGA konto</translation>
-        </message>
-        <message>
             <source>Language</source>
             <translation>Keel</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>Ülemkordused</translation>
-        </message>
-        <message>
-            <source>Privacy and security</source>
-            <translation>Isiklus ja turvalisus</translation>
-        </message>
-        <message>
-            <source>App passcode</source>
-            <translation>rakenduse salasõna</translation>
-        </message>
-        <message>
-            <source>Enabled</source>
-            <translation>Võimalus</translation>
-        </message>
-        <message>
-            <source>Disabled</source>
-            <translation>Invaliidsed</translation>
-        </message>
-        <message>
-            <source>MEGA accounts</source>
-            <translation>MEGA-kontod</translation>
-        </message>
-        <message>
-            <source>Remember sign-in</source>
-            <translation>Pea meeles, et sa oled sisse loginud.</translation>
-        </message>
-        <message>
-            <source>Offline storage unlocked</source>
-            <translation>Omsetatud ladustamine</translation>
-        </message>
-        <message>
-            <source>Saved on this device</source>
-            <translation>Säästetud seadmel</translation>
-        </message>
-        <message>
-            <source>Not saved</source>
-            <translation>Ei ole salvestatud</translation>
         </message>
     </context>
     <context>
@@ -5518,6 +5478,34 @@ Sulgege rakendus ja avage see uuesti.</translation>
         <message>
             <source>Unlock offline storage</source>
             <translation>Lükka välja offline ladustamine</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>Ülemkordused</translation>
+        </message>
+        <message>
+            <source>Transfer speed limits</source>
+            <translation>Transfereerimiskiiruspiiranguid</translation>
+        </message>
+        <message>
+            <source>Manual transfers on Wi-Fi only</source>
+            <translation>Ainult Wi-Fi kaudu manuaalsed ülekannad</translation>
+        </message>
+        <message>
+            <source>Continue queue after a failed transfer</source>
+            <translation>Jätkake järjekord pärast ebaõnnestunud ülekande</translation>
+        </message>
+        <message>
+            <source>Parallel queue transfers</source>
+            <translation>Paralleelsed järjekorras tehtud edasimakseid</translation>
+        </message>
+        <message>
+            <source>Keep download progress</source>
+            <translation>Jätka alla laadimise edusamme</translation>
+        </message>
+        <message>
+            <source>Keep upload progress</source>
+            <translation>Salvesta üleslaadimise edenemine</translation>
         </message>
     </context>
     <context>
@@ -5992,49 +5980,6 @@ Sulgege rakendus ja avage see uuesti.</translation>
         <message>
             <source>Enter 0 for unlimited speed. Changes apply when the next file starts.</source>
             <translation>Võtke 0 piiramatuks kiiruseks. Muudused kehtivad järgmise faili alguse ajal.</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSettingsPage</name>
-        <message>
-            <source>Transfers</source>
-            <translation>Ülemkordused</translation>
-        </message>
-        <message>
-            <source>Download location</source>
-            <translation>Laadipaik</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Lase alla</translation>
-        </message>
-        <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.</source>
-            <translation>Üksik üles laadimine ja salvestamine toetavad failid kuni 8 GiB. Hoia Newuser Storage M üleandmise ajal avatud.</translation>
-        </message>
-        <message>
-            <source>Transfer speed limits</source>
-            <translation>Transfereerimiskiiruspiiranguid</translation>
-        </message>
-        <message>
-            <source>Manual transfers on Wi-Fi only</source>
-            <translation>Ainult Wi-Fi kaudu manuaalsed ülekannad</translation>
-        </message>
-        <message>
-            <source>Continue queue after a failed transfer</source>
-            <translation>Jätkake järjekord pärast ebaõnnestunud ülekande</translation>
-        </message>
-        <message>
-            <source>Parallel queue transfers</source>
-            <translation>Paralleelsed järjekorras tehtud edasimakseid</translation>
-        </message>
-        <message>
-            <source>Keep download progress</source>
-            <translation>Jätka alla laadimise edusamme</translation>
-        </message>
-        <message>
-            <source>Keep upload progress</source>
-            <translation>Salvesta üleslaadimise edenemine</translation>
         </message>
     </context>
     <context>

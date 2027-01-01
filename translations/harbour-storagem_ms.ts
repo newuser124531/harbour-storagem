@@ -501,24 +501,12 @@
             <translation>Perisian baru</translation>
         </message>
         <message>
-            <source>MEGA account</source>
-            <translation>akaun MEGA</translation>
-        </message>
-        <message>
-            <source>Session</source>
-            <translation>Sesi</translation>
-        </message>
-        <message>
             <source>Remember sign-in</source>
             <translation>ingat sign-in</translation>
         </message>
         <message>
             <source>Saved on this device</source>
             <translation>Di simpan pada peranti ini</translation>
-        </message>
-        <message>
-            <source>Set up protected access</source>
-            <translation>Menetapkan akses yang dilindungi</translation>
         </message>
         <message>
             <source>Active MEGA sessions</source>
@@ -539,6 +527,30 @@
         <message>
             <source>Sign out</source>
             <translation>Tulis keluar</translation>
+        </message>
+        <message>
+            <source>MEGA Account and Security</source>
+            <translation>Akaun MEGA dan keselamatan</translation>
+        </message>
+        <message>
+            <source>MEGA accounts</source>
+            <translation>akaun MEGA</translation>
+        </message>
+        <message>
+            <source>Not saved</source>
+            <translation>Tak disimpan</translation>
+        </message>
+        <message>
+            <source>App passcode</source>
+            <translation>Kod laluan aplikasi</translation>
+        </message>
+        <message>
+            <source>Enabled</source>
+            <translation>Dibolehkan</translation>
+        </message>
+        <message>
+            <source>Disabled</source>
+            <translation>Penderita</translation>
         </message>
     </context>
     <context>
@@ -5321,10 +5333,6 @@
             <translation>Seting</translation>
         </message>
         <message>
-            <source>Preferences</source>
-            <translation>Keutamaan</translation>
-        </message>
-        <message>
             <source>Appearance</source>
             <translation>Penampakannya</translation>
         </message>
@@ -5333,56 +5341,8 @@
             <translation>Simpanan</translation>
         </message>
         <message>
-            <source>Account</source>
-            <translation>Akaun</translation>
-        </message>
-        <message>
-            <source>MEGA account</source>
-            <translation>akaun MEGA</translation>
-        </message>
-        <message>
             <source>Language</source>
             <translation>Bahasa</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>Pindahan</translation>
-        </message>
-        <message>
-            <source>Privacy and security</source>
-            <translation>Privasi dan keselamatan</translation>
-        </message>
-        <message>
-            <source>App passcode</source>
-            <translation>Kod laluan aplikasi</translation>
-        </message>
-        <message>
-            <source>Enabled</source>
-            <translation>Dibolehkan</translation>
-        </message>
-        <message>
-            <source>Disabled</source>
-            <translation>Penderita</translation>
-        </message>
-        <message>
-            <source>MEGA accounts</source>
-            <translation>akaun MEGA</translation>
-        </message>
-        <message>
-            <source>Remember sign-in</source>
-            <translation>ingat sign-in</translation>
-        </message>
-        <message>
-            <source>Offline storage unlocked</source>
-            <translation>Simpanan luar talian dibuka</translation>
-        </message>
-        <message>
-            <source>Saved on this device</source>
-            <translation>Di simpan pada peranti ini</translation>
-        </message>
-        <message>
-            <source>Not saved</source>
-            <translation>Tak disimpan</translation>
         </message>
     </context>
     <context>
@@ -5511,6 +5471,34 @@ Tutup dan buka semula aplikasi.</translation>
         <message>
             <source>Unlock offline storage</source>
             <translation>Membuka storan offline</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>Pindahan</translation>
+        </message>
+        <message>
+            <source>Transfer speed limits</source>
+            <translation>had kelajuan pemindahan</translation>
+        </message>
+        <message>
+            <source>Manual transfers on Wi-Fi only</source>
+            <translation>Pindahan manual hanya melalui Wi-Fi</translation>
+        </message>
+        <message>
+            <source>Continue queue after a failed transfer</source>
+            <translation>Berlanjut berantakan selepas pemindahan gagal</translation>
+        </message>
+        <message>
+            <source>Parallel queue transfers</source>
+            <translation>Pindahan barisan sejajar</translation>
+        </message>
+        <message>
+            <source>Keep download progress</source>
+            <translation>Menjaga kemajuan muat turun</translation>
+        </message>
+        <message>
+            <source>Keep upload progress</source>
+            <translation>Simpan kemajuan muat naik</translation>
         </message>
     </context>
     <context>
@@ -5985,49 +5973,6 @@ Tutup dan buka semula aplikasi.</translation>
         <message>
             <source>Enter 0 for unlimited speed. Changes apply when the next file starts.</source>
             <translation>Masukkan 0 untuk kelajuan tanpa had. Perubahan berlaku apabila fail seterusnya bermula.</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSettingsPage</name>
-        <message>
-            <source>Transfers</source>
-            <translation>Pindahan</translation>
-        </message>
-        <message>
-            <source>Download location</source>
-            <translation>Pendapatan</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Muat turun</translation>
-        </message>
-        <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.</source>
-            <translation>Uploader dan muat turun individu menyokong fail sehingga 8 GiB. Jauhkan Newuser Storage M terbuka semasa pemindahan.</translation>
-        </message>
-        <message>
-            <source>Transfer speed limits</source>
-            <translation>had kelajuan pemindahan</translation>
-        </message>
-        <message>
-            <source>Manual transfers on Wi-Fi only</source>
-            <translation>Pindahan manual hanya melalui Wi-Fi</translation>
-        </message>
-        <message>
-            <source>Continue queue after a failed transfer</source>
-            <translation>Berlanjut berantakan selepas pemindahan gagal</translation>
-        </message>
-        <message>
-            <source>Parallel queue transfers</source>
-            <translation>Pindahan barisan sejajar</translation>
-        </message>
-        <message>
-            <source>Keep download progress</source>
-            <translation>Menjaga kemajuan muat turun</translation>
-        </message>
-        <message>
-            <source>Keep upload progress</source>
-            <translation>Simpan kemajuan muat naik</translation>
         </message>
     </context>
     <context>

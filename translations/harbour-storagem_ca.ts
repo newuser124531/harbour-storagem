@@ -501,24 +501,12 @@
             <translation>Conta de refrescament</translation>
         </message>
         <message>
-            <source>MEGA account</source>
-            <translation>Conta MEGA</translation>
-        </message>
-        <message>
-            <source>Session</source>
-            <translation>Sessió</translation>
-        </message>
-        <message>
             <source>Remember sign-in</source>
             <translation>Recorda la inscripció</translation>
         </message>
         <message>
             <source>Saved on this device</source>
             <translation>Emmagatzemat en aquest dispositiu</translation>
-        </message>
-        <message>
-            <source>Set up protected access</source>
-            <translation>Configurar accés protegit</translation>
         </message>
         <message>
             <source>Active MEGA sessions</source>
@@ -539,6 +527,30 @@
         <message>
             <source>Sign out</source>
             <translation>Sorteix</translation>
+        </message>
+        <message>
+            <source>MEGA Account and Security</source>
+            <translation>Compte de MEGA i seguretat</translation>
+        </message>
+        <message>
+            <source>MEGA accounts</source>
+            <translation>Contes MEGA</translation>
+        </message>
+        <message>
+            <source>Not saved</source>
+            <translation>No es va salvar</translation>
+        </message>
+        <message>
+            <source>App passcode</source>
+            <translation>Codi de contrasenya d'aplicació</translation>
+        </message>
+        <message>
+            <source>Enabled</source>
+            <translation>Abilitat</translation>
+        </message>
+        <message>
+            <source>Disabled</source>
+            <translation>Discapacitats</translation>
         </message>
     </context>
     <context>
@@ -5328,10 +5340,6 @@
             <translation>Configuracions</translation>
         </message>
         <message>
-            <source>Preferences</source>
-            <translation>Preferències</translation>
-        </message>
-        <message>
             <source>Appearance</source>
             <translation>Aparició</translation>
         </message>
@@ -5340,56 +5348,8 @@
             <translation>Emmagatzematge</translation>
         </message>
         <message>
-            <source>Account</source>
-            <translation>Compte</translation>
-        </message>
-        <message>
-            <source>MEGA account</source>
-            <translation>Conta MEGA</translation>
-        </message>
-        <message>
             <source>Language</source>
             <translation>Idioma</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>Transferències</translation>
-        </message>
-        <message>
-            <source>Privacy and security</source>
-            <translation>Privacitat i seguretat</translation>
-        </message>
-        <message>
-            <source>App passcode</source>
-            <translation>Codi de contrasenya d'aplicació</translation>
-        </message>
-        <message>
-            <source>Enabled</source>
-            <translation>Abilitat</translation>
-        </message>
-        <message>
-            <source>Disabled</source>
-            <translation>Discapacitats</translation>
-        </message>
-        <message>
-            <source>MEGA accounts</source>
-            <translation>Contes MEGA</translation>
-        </message>
-        <message>
-            <source>Remember sign-in</source>
-            <translation>Recorda la inscripció</translation>
-        </message>
-        <message>
-            <source>Offline storage unlocked</source>
-            <translation>Disbloquejar el almacenament offline</translation>
-        </message>
-        <message>
-            <source>Saved on this device</source>
-            <translation>Emmagatzemat en aquest dispositiu</translation>
-        </message>
-        <message>
-            <source>Not saved</source>
-            <translation>No es va salvar</translation>
         </message>
     </context>
     <context>
@@ -5518,6 +5478,34 @@ Tanqueu l'aplicació i torneu-la a obrir.</translation>
         <message>
             <source>Unlock offline storage</source>
             <translation>Desbloquejar el almacenament offline</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>Transferències</translation>
+        </message>
+        <message>
+            <source>Transfer speed limits</source>
+            <translation>Limits de velocitat de transferència</translation>
+        </message>
+        <message>
+            <source>Manual transfers on Wi-Fi only</source>
+            <translation>Transferències manuales només a través de Wi-Fi</translation>
+        </message>
+        <message>
+            <source>Continue queue after a failed transfer</source>
+            <translation>Continuar en fila després d'una transferència fallida</translation>
+        </message>
+        <message>
+            <source>Parallel queue transfers</source>
+            <translation>Transferències de fila paral·lela</translation>
+        </message>
+        <message>
+            <source>Keep download progress</source>
+            <translation>Mantingui el progrés de descarrega</translation>
+        </message>
+        <message>
+            <source>Keep upload progress</source>
+            <translation>Conserva el progrés de les pujades</translation>
         </message>
     </context>
     <context>
@@ -5992,49 +5980,6 @@ Tanqueu l'aplicació i torneu-la a obrir.</translation>
         <message>
             <source>Enter 0 for unlimited speed. Changes apply when the next file starts.</source>
             <translation>Introdueix 0 per a la velocitat il·limitada. Els canvis s'apliquen quan el següent fitxer comença.</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSettingsPage</name>
-        <message>
-            <source>Transfers</source>
-            <translation>Transferències</translation>
-        </message>
-        <message>
-            <source>Download location</source>
-            <translation>Lloc de descarregar</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Descargues</translation>
-        </message>
-        <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.</source>
-            <translation>Les càrregues individuals i les descarregades salvades donen suport a fitxers fins a 8 GiB. Mantingui Newuser Storage M obert durant les transferències.</translation>
-        </message>
-        <message>
-            <source>Transfer speed limits</source>
-            <translation>Limits de velocitat de transferència</translation>
-        </message>
-        <message>
-            <source>Manual transfers on Wi-Fi only</source>
-            <translation>Transferències manuales només a través de Wi-Fi</translation>
-        </message>
-        <message>
-            <source>Continue queue after a failed transfer</source>
-            <translation>Continuar en fila després d'una transferència fallida</translation>
-        </message>
-        <message>
-            <source>Parallel queue transfers</source>
-            <translation>Transferències de fila paral·lela</translation>
-        </message>
-        <message>
-            <source>Keep download progress</source>
-            <translation>Mantingui el progrés de descarrega</translation>
-        </message>
-        <message>
-            <source>Keep upload progress</source>
-            <translation>Conserva el progrés de les pujades</translation>
         </message>
     </context>
     <context>

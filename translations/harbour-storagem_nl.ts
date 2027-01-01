@@ -501,24 +501,12 @@
             <translation>Vernieuwingsaccount</translation>
         </message>
         <message>
-            <source>MEGA account</source>
-            <translation>MEGA-rekening</translation>
-        </message>
-        <message>
-            <source>Session</source>
-            <translation>Sessie</translation>
-        </message>
-        <message>
             <source>Remember sign-in</source>
             <translation>Onthoud je aanmelding .</translation>
         </message>
         <message>
             <source>Saved on this device</source>
             <translation>Op deze apparaat opgeslagen</translation>
-        </message>
-        <message>
-            <source>Set up protected access</source>
-            <translation>Bevestig beschermde toegang</translation>
         </message>
         <message>
             <source>Active MEGA sessions</source>
@@ -539,6 +527,30 @@
         <message>
             <source>Sign out</source>
             <translation>- Ik ben er niet .</translation>
+        </message>
+        <message>
+            <source>MEGA Account and Security</source>
+            <translation>MEGA-account en beveiliging</translation>
+        </message>
+        <message>
+            <source>MEGA accounts</source>
+            <translation>MEGA-rekeningen</translation>
+        </message>
+        <message>
+            <source>Not saved</source>
+            <translation>Niet opgeslagen</translation>
+        </message>
+        <message>
+            <source>App passcode</source>
+            <translation>Passcode van de app</translation>
+        </message>
+        <message>
+            <source>Enabled</source>
+            <translation>Geactiveerd</translation>
+        </message>
+        <message>
+            <source>Disabled</source>
+            <translation>Geïnvalid</translation>
         </message>
     </context>
     <context>
@@ -5328,10 +5340,6 @@
             <translation>Instellingen</translation>
         </message>
         <message>
-            <source>Preferences</source>
-            <translation>Voorkeuren</translation>
-        </message>
-        <message>
             <source>Appearance</source>
             <translation>Uiterlijk</translation>
         </message>
@@ -5340,56 +5348,8 @@
             <translation>Opberging</translation>
         </message>
         <message>
-            <source>Account</source>
-            <translation>Account</translation>
-        </message>
-        <message>
-            <source>MEGA account</source>
-            <translation>MEGA-rekening</translation>
-        </message>
-        <message>
             <source>Language</source>
             <translation>Taal</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>Overdrachten</translation>
-        </message>
-        <message>
-            <source>Privacy and security</source>
-            <translation>Privacy en veiligheid</translation>
-        </message>
-        <message>
-            <source>App passcode</source>
-            <translation>Passcode van de app</translation>
-        </message>
-        <message>
-            <source>Enabled</source>
-            <translation>Geactiveerd</translation>
-        </message>
-        <message>
-            <source>Disabled</source>
-            <translation>Geïnvalid</translation>
-        </message>
-        <message>
-            <source>MEGA accounts</source>
-            <translation>MEGA-rekeningen</translation>
-        </message>
-        <message>
-            <source>Remember sign-in</source>
-            <translation>Onthoud je aanmelding .</translation>
-        </message>
-        <message>
-            <source>Offline storage unlocked</source>
-            <translation>Offline opslag ontgrendeld</translation>
-        </message>
-        <message>
-            <source>Saved on this device</source>
-            <translation>Op deze apparaat opgeslagen</translation>
-        </message>
-        <message>
-            <source>Not saved</source>
-            <translation>Niet opgeslagen</translation>
         </message>
     </context>
     <context>
@@ -5518,6 +5478,34 @@ Sluit de app en open deze opnieuw.</translation>
         <message>
             <source>Unlock offline storage</source>
             <translation>Ontsluit offline opslag</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>Overdrachten</translation>
+        </message>
+        <message>
+            <source>Transfer speed limits</source>
+            <translation>Verplaatssnelheidslimieten</translation>
+        </message>
+        <message>
+            <source>Manual transfers on Wi-Fi only</source>
+            <translation>Alleen handmatige overdrachten via Wi-Fi</translation>
+        </message>
+        <message>
+            <source>Continue queue after a failed transfer</source>
+            <translation>Doorgaan met de wachtrij na een mislukte overdracht</translation>
+        </message>
+        <message>
+            <source>Parallel queue transfers</source>
+            <translation>Parallelle wachtrijstransfers</translation>
+        </message>
+        <message>
+            <source>Keep download progress</source>
+            <translation>Hou de download voortgang</translation>
+        </message>
+        <message>
+            <source>Keep upload progress</source>
+            <translation>Uploadvoortgang bewaren</translation>
         </message>
     </context>
     <context>
@@ -5992,49 +5980,6 @@ Sluit de app en open deze opnieuw.</translation>
         <message>
             <source>Enter 0 for unlimited speed. Changes apply when the next file starts.</source>
             <translation>Voer 0 in voor onbeperkte snelheid. Veranderingen gelden wanneer het volgende bestand wordt gestart.</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSettingsPage</name>
-        <message>
-            <source>Transfers</source>
-            <translation>Overdrachten</translation>
-        </message>
-        <message>
-            <source>Download location</source>
-            <translation>Locatie van download</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Afladen</translation>
-        </message>
-        <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.</source>
-            <translation>Individuele uploades en opgeslagen downloads ondersteunen bestanden tot 8 GiB. Houd Newuser Storage M open tijdens overdrachten.</translation>
-        </message>
-        <message>
-            <source>Transfer speed limits</source>
-            <translation>Verplaatssnelheidslimieten</translation>
-        </message>
-        <message>
-            <source>Manual transfers on Wi-Fi only</source>
-            <translation>Alleen handmatige overdrachten via Wi-Fi</translation>
-        </message>
-        <message>
-            <source>Continue queue after a failed transfer</source>
-            <translation>Doorgaan met de wachtrij na een mislukte overdracht</translation>
-        </message>
-        <message>
-            <source>Parallel queue transfers</source>
-            <translation>Parallelle wachtrijstransfers</translation>
-        </message>
-        <message>
-            <source>Keep download progress</source>
-            <translation>Hou de download voortgang</translation>
-        </message>
-        <message>
-            <source>Keep upload progress</source>
-            <translation>Uploadvoortgang bewaren</translation>
         </message>
     </context>
     <context>

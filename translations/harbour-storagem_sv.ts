@@ -501,24 +501,12 @@
             <translation>Uppdateringskonto</translation>
         </message>
         <message>
-            <source>MEGA account</source>
-            <translation>MEGA-konto</translation>
-        </message>
-        <message>
-            <source>Session</source>
-            <translation>Sammanträde</translation>
-        </message>
-        <message>
             <source>Remember sign-in</source>
             <translation>Kom ihåg att logga in.</translation>
         </message>
         <message>
             <source>Saved on this device</source>
             <translation>Spara på den här enheten</translation>
-        </message>
-        <message>
-            <source>Set up protected access</source>
-            <translation>Inrätta skyddad åtkomst</translation>
         </message>
         <message>
             <source>Active MEGA sessions</source>
@@ -539,6 +527,30 @@
         <message>
             <source>Sign out</source>
             <translation>- Skriv in.</translation>
+        </message>
+        <message>
+            <source>MEGA Account and Security</source>
+            <translation>MEGA-konto och säkerhet</translation>
+        </message>
+        <message>
+            <source>MEGA accounts</source>
+            <translation>MEGA-kontoer</translation>
+        </message>
+        <message>
+            <source>Not saved</source>
+            <translation>Inte sparat</translation>
+        </message>
+        <message>
+            <source>App passcode</source>
+            <translation>Apppasskod</translation>
+        </message>
+        <message>
+            <source>Enabled</source>
+            <translation>Tillåtna</translation>
+        </message>
+        <message>
+            <source>Disabled</source>
+            <translation>Behindrade</translation>
         </message>
     </context>
     <context>
@@ -5328,10 +5340,6 @@
             <translation>Inställningar</translation>
         </message>
         <message>
-            <source>Preferences</source>
-            <translation>Företräden</translation>
-        </message>
-        <message>
             <source>Appearance</source>
             <translation>Utseende</translation>
         </message>
@@ -5340,56 +5348,8 @@
             <translation>Förvaring</translation>
         </message>
         <message>
-            <source>Account</source>
-            <translation>Konto</translation>
-        </message>
-        <message>
-            <source>MEGA account</source>
-            <translation>MEGA-konto</translation>
-        </message>
-        <message>
             <source>Language</source>
             <translation>Språk</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>Överföringar</translation>
-        </message>
-        <message>
-            <source>Privacy and security</source>
-            <translation>Privatliv och säkerhet</translation>
-        </message>
-        <message>
-            <source>App passcode</source>
-            <translation>Apppasskod</translation>
-        </message>
-        <message>
-            <source>Enabled</source>
-            <translation>Tillåtna</translation>
-        </message>
-        <message>
-            <source>Disabled</source>
-            <translation>Behindrade</translation>
-        </message>
-        <message>
-            <source>MEGA accounts</source>
-            <translation>MEGA-kontoer</translation>
-        </message>
-        <message>
-            <source>Remember sign-in</source>
-            <translation>Kom ihåg att logga in.</translation>
-        </message>
-        <message>
-            <source>Offline storage unlocked</source>
-            <translation>Offline lagring låst</translation>
-        </message>
-        <message>
-            <source>Saved on this device</source>
-            <translation>Spara på den här enheten</translation>
-        </message>
-        <message>
-            <source>Not saved</source>
-            <translation>Inte sparat</translation>
         </message>
     </context>
     <context>
@@ -5518,6 +5478,34 @@ Stäng appen och öppna den igen.</translation>
         <message>
             <source>Unlock offline storage</source>
             <translation>Avlåsa offline lagring</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>Överföringar</translation>
+        </message>
+        <message>
+            <source>Transfer speed limits</source>
+            <translation>Överföringshastighetsgränser</translation>
+        </message>
+        <message>
+            <source>Manual transfers on Wi-Fi only</source>
+            <translation>Enbart manuella överföringar via Wi-Fi</translation>
+        </message>
+        <message>
+            <source>Continue queue after a failed transfer</source>
+            <translation>Fortsätt att stå i kö efter en misslyckad överföring</translation>
+        </message>
+        <message>
+            <source>Parallel queue transfers</source>
+            <translation>Parallell kööverföring</translation>
+        </message>
+        <message>
+            <source>Keep download progress</source>
+            <translation>Håll nedladdningens utveckling</translation>
+        </message>
+        <message>
+            <source>Keep upload progress</source>
+            <translation>Spara uppladdningsförloppet</translation>
         </message>
     </context>
     <context>
@@ -5992,49 +5980,6 @@ Stäng appen och öppna den igen.</translation>
         <message>
             <source>Enter 0 for unlimited speed. Changes apply when the next file starts.</source>
             <translation>Ange 0 för obegränsad hastighet. Ändringar gäller när nästa fil startas.</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSettingsPage</name>
-        <message>
-            <source>Transfers</source>
-            <translation>Överföringar</translation>
-        </message>
-        <message>
-            <source>Download location</source>
-            <translation>Längdplats</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Nedladdningar</translation>
-        </message>
-        <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.</source>
-            <translation>Individuella laddningar och sparas nedladdningar stöder filer upp till 8 GiB. Håll Newuser Storage M öppen under överföringar.</translation>
-        </message>
-        <message>
-            <source>Transfer speed limits</source>
-            <translation>Överföringshastighetsgränser</translation>
-        </message>
-        <message>
-            <source>Manual transfers on Wi-Fi only</source>
-            <translation>Enbart manuella överföringar via Wi-Fi</translation>
-        </message>
-        <message>
-            <source>Continue queue after a failed transfer</source>
-            <translation>Fortsätt att stå i kö efter en misslyckad överföring</translation>
-        </message>
-        <message>
-            <source>Parallel queue transfers</source>
-            <translation>Parallell kööverföring</translation>
-        </message>
-        <message>
-            <source>Keep download progress</source>
-            <translation>Håll nedladdningens utveckling</translation>
-        </message>
-        <message>
-            <source>Keep upload progress</source>
-            <translation>Spara uppladdningsförloppet</translation>
         </message>
     </context>
     <context>

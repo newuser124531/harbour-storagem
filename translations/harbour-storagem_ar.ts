@@ -501,24 +501,12 @@
             <translation>حساب التجديد</translation>
         </message>
         <message>
-            <source>MEGA account</source>
-            <translation>حساب MEGA</translation>
-        </message>
-        <message>
-            <source>Session</source>
-            <translation>الجلسة</translation>
-        </message>
-        <message>
             <source>Remember sign-in</source>
             <translation>تذكر التسجيل</translation>
         </message>
         <message>
             <source>Saved on this device</source>
             <translation>تم حفظها على هذا الجهاز</translation>
-        </message>
-        <message>
-            <source>Set up protected access</source>
-            <translation>إعداد الوصول المحمية</translation>
         </message>
         <message>
             <source>Active MEGA sessions</source>
@@ -539,6 +527,30 @@
         <message>
             <source>Sign out</source>
             <translation>إبرم الإشارة</translation>
+        </message>
+        <message>
+            <source>MEGA Account and Security</source>
+            <translation>حساب MEGA والأمان</translation>
+        </message>
+        <message>
+            <source>MEGA accounts</source>
+            <translation>حسابات MEGA</translation>
+        </message>
+        <message>
+            <source>Not saved</source>
+            <translation>لم يتم حفظها</translation>
+        </message>
+        <message>
+            <source>App passcode</source>
+            <translation>رمز مرور التطبيق</translation>
+        </message>
+        <message>
+            <source>Enabled</source>
+            <translation>تم إعطائها</translation>
+        </message>
+        <message>
+            <source>Disabled</source>
+            <translation>المعاقين</translation>
         </message>
     </context>
     <context>
@@ -5356,10 +5368,6 @@
             <translation>الإعدادات</translation>
         </message>
         <message>
-            <source>Preferences</source>
-            <translation>التفضيلات</translation>
-        </message>
-        <message>
             <source>Appearance</source>
             <translation>المظهر</translation>
         </message>
@@ -5368,56 +5376,8 @@
             <translation>التخزين</translation>
         </message>
         <message>
-            <source>Account</source>
-            <translation>الحساب</translation>
-        </message>
-        <message>
-            <source>MEGA account</source>
-            <translation>حساب MEGA</translation>
-        </message>
-        <message>
             <source>Language</source>
             <translation>اللغة</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>التحويلات</translation>
-        </message>
-        <message>
-            <source>Privacy and security</source>
-            <translation>الخصوصية والأمن</translation>
-        </message>
-        <message>
-            <source>App passcode</source>
-            <translation>رمز مرور التطبيق</translation>
-        </message>
-        <message>
-            <source>Enabled</source>
-            <translation>تم إعطائها</translation>
-        </message>
-        <message>
-            <source>Disabled</source>
-            <translation>المعاقين</translation>
-        </message>
-        <message>
-            <source>MEGA accounts</source>
-            <translation>حسابات MEGA</translation>
-        </message>
-        <message>
-            <source>Remember sign-in</source>
-            <translation>تذكر التسجيل</translation>
-        </message>
-        <message>
-            <source>Offline storage unlocked</source>
-            <translation>تخزين خارج الإنترنت مفتوح</translation>
-        </message>
-        <message>
-            <source>Saved on this device</source>
-            <translation>تم حفظها على هذا الجهاز</translation>
-        </message>
-        <message>
-            <source>Not saved</source>
-            <translation>لم يتم حفظها</translation>
         </message>
     </context>
     <context>
@@ -5546,6 +5506,34 @@ Close and reopen the app.</source>
         <message>
             <source>Unlock offline storage</source>
             <translation>إفتح التخزين خارج الاتصال</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>التحويلات</translation>
+        </message>
+        <message>
+            <source>Transfer speed limits</source>
+            <translation>حدود سرعة النقل</translation>
+        </message>
+        <message>
+            <source>Manual transfers on Wi-Fi only</source>
+            <translation>التحويلات اليدوية على شبكة واي فاي فقط</translation>
+        </message>
+        <message>
+            <source>Continue queue after a failed transfer</source>
+            <translation>استمر في الصف بعد فشل النقل</translation>
+        </message>
+        <message>
+            <source>Parallel queue transfers</source>
+            <translation>تحويلات في صف متوازي</translation>
+        </message>
+        <message>
+            <source>Keep download progress</source>
+            <translation>إبق على التقدم في تنزيل</translation>
+        </message>
+        <message>
+            <source>Keep upload progress</source>
+            <translation>حفظ تقدم الرفع</translation>
         </message>
     </context>
     <context>
@@ -6020,49 +6008,6 @@ Close and reopen the app.</source>
         <message>
             <source>Enter 0 for unlimited speed. Changes apply when the next file starts.</source>
             <translation>أدخل 0 لسرعة غير محدودة. تطبق التغييرات عند بدء الملف التالي.</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSettingsPage</name>
-        <message>
-            <source>Transfers</source>
-            <translation>التحويلات</translation>
-        </message>
-        <message>
-            <source>Download location</source>
-            <translation>موقع التنزيل</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>التنزيل</translation>
-        </message>
-        <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.</source>
-            <translation>تحميلات فردية وتحميلات مدخنة تدعم ملفات تصل إلى 8 جيبي. إبقاء ميغا فيش مفتوحة أثناء التحويلات.</translation>
-        </message>
-        <message>
-            <source>Transfer speed limits</source>
-            <translation>حدود سرعة النقل</translation>
-        </message>
-        <message>
-            <source>Manual transfers on Wi-Fi only</source>
-            <translation>التحويلات اليدوية على شبكة واي فاي فقط</translation>
-        </message>
-        <message>
-            <source>Continue queue after a failed transfer</source>
-            <translation>استمر في الصف بعد فشل النقل</translation>
-        </message>
-        <message>
-            <source>Parallel queue transfers</source>
-            <translation>تحويلات في صف متوازي</translation>
-        </message>
-        <message>
-            <source>Keep download progress</source>
-            <translation>إبق على التقدم في تنزيل</translation>
-        </message>
-        <message>
-            <source>Keep upload progress</source>
-            <translation>حفظ تقدم الرفع</translation>
         </message>
     </context>
     <context>

@@ -501,24 +501,12 @@
             <translation>Račun o osnažanju</translation>
         </message>
         <message>
-            <source>MEGA account</source>
-            <translation>Uloženje u MEGA račun</translation>
-        </message>
-        <message>
-            <source>Session</source>
-            <translation>Sjednica</translation>
-        </message>
-        <message>
             <source>Remember sign-in</source>
             <translation>Sjeti se prijave</translation>
         </message>
         <message>
             <source>Saved on this device</source>
             <translation>Sačuvani na ovom uređaju</translation>
-        </message>
-        <message>
-            <source>Set up protected access</source>
-            <translation>Ugrađivanje zaštićenog pristupa</translation>
         </message>
         <message>
             <source>Active MEGA sessions</source>
@@ -539,6 +527,30 @@
         <message>
             <source>Sign out</source>
             <translation>Potpiši se.</translation>
+        </message>
+        <message>
+            <source>MEGA Account and Security</source>
+            <translation>MEGA račun i sigurnost</translation>
+        </message>
+        <message>
+            <source>MEGA accounts</source>
+            <translation>Uloga:</translation>
+        </message>
+        <message>
+            <source>Not saved</source>
+            <translation>Ne spasio</translation>
+        </message>
+        <message>
+            <source>App passcode</source>
+            <translation>Kode aplikacije</translation>
+        </message>
+        <message>
+            <source>Enabled</source>
+            <translation>U mogućnosti</translation>
+        </message>
+        <message>
+            <source>Disabled</source>
+            <translation>S invaliditetom</translation>
         </message>
     </context>
     <context>
@@ -5335,10 +5347,6 @@
             <translation>Uloženje</translation>
         </message>
         <message>
-            <source>Preferences</source>
-            <translation>Prijatnosti</translation>
-        </message>
-        <message>
             <source>Appearance</source>
             <translation>Izgled</translation>
         </message>
@@ -5347,56 +5355,8 @@
             <translation>Uloženje</translation>
         </message>
         <message>
-            <source>Account</source>
-            <translation>Račun</translation>
-        </message>
-        <message>
-            <source>MEGA account</source>
-            <translation>Uloženje u MEGA račun</translation>
-        </message>
-        <message>
             <source>Language</source>
             <translation>Jezik</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>Promet</translation>
-        </message>
-        <message>
-            <source>Privacy and security</source>
-            <translation>Privatnost i sigurnost</translation>
-        </message>
-        <message>
-            <source>App passcode</source>
-            <translation>Kode aplikacije</translation>
-        </message>
-        <message>
-            <source>Enabled</source>
-            <translation>U mogućnosti</translation>
-        </message>
-        <message>
-            <source>Disabled</source>
-            <translation>S invaliditetom</translation>
-        </message>
-        <message>
-            <source>MEGA accounts</source>
-            <translation>Uloga:</translation>
-        </message>
-        <message>
-            <source>Remember sign-in</source>
-            <translation>Sjeti se prijave</translation>
-        </message>
-        <message>
-            <source>Offline storage unlocked</source>
-            <translation>Nepripremljeno skladištenje</translation>
-        </message>
-        <message>
-            <source>Saved on this device</source>
-            <translation>Sačuvani na ovom uređaju</translation>
-        </message>
-        <message>
-            <source>Not saved</source>
-            <translation>Ne spasio</translation>
         </message>
     </context>
     <context>
@@ -5525,6 +5485,34 @@ Zatvorite aplikaciju i ponovno je otvorite.</translation>
         <message>
             <source>Unlock offline storage</source>
             <translation>Otvorite vanjavnu skladištenje</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>Promet</translation>
+        </message>
+        <message>
+            <source>Transfer speed limits</source>
+            <translation>Srednja ograničenja brzine prijenosa</translation>
+        </message>
+        <message>
+            <source>Manual transfers on Wi-Fi only</source>
+            <translation>U skladu s člankom 3. stavkom 1.</translation>
+        </message>
+        <message>
+            <source>Continue queue after a failed transfer</source>
+            <translation>U redu je.</translation>
+        </message>
+        <message>
+            <source>Parallel queue transfers</source>
+            <translation>U skladu s člankom 4. stavkom 1.</translation>
+        </message>
+        <message>
+            <source>Keep download progress</source>
+            <translation>Držite napredak preuzimanja</translation>
+        </message>
+        <message>
+            <source>Keep upload progress</source>
+            <translation>Spremi napredak prijenosa</translation>
         </message>
     </context>
     <context>
@@ -5999,49 +5987,6 @@ Zatvorite aplikaciju i ponovno je otvorite.</translation>
         <message>
             <source>Enter 0 for unlimited speed. Changes apply when the next file starts.</source>
             <translation>Ustavite 0 za neograničenju brzine.</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSettingsPage</name>
-        <message>
-            <source>Transfers</source>
-            <translation>Promet</translation>
-        </message>
-        <message>
-            <source>Download location</source>
-            <translation>Mjesto preuzimanja</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Snimke</translation>
-        </message>
-        <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.</source>
-            <translation>Posebni upari i čuvanje preuzimaju podržava datoteke do 8 GiB.</translation>
-        </message>
-        <message>
-            <source>Transfer speed limits</source>
-            <translation>Srednja ograničenja brzine prijenosa</translation>
-        </message>
-        <message>
-            <source>Manual transfers on Wi-Fi only</source>
-            <translation>U skladu s člankom 3. stavkom 1.</translation>
-        </message>
-        <message>
-            <source>Continue queue after a failed transfer</source>
-            <translation>U redu je.</translation>
-        </message>
-        <message>
-            <source>Parallel queue transfers</source>
-            <translation>U skladu s člankom 4. stavkom 1.</translation>
-        </message>
-        <message>
-            <source>Keep download progress</source>
-            <translation>Držite napredak preuzimanja</translation>
-        </message>
-        <message>
-            <source>Keep upload progress</source>
-            <translation>Spremi napredak prijenosa</translation>
         </message>
     </context>
     <context>

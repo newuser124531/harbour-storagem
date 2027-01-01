@@ -501,24 +501,12 @@
             <translation>Refresh account</translation>
         </message>
         <message>
-            <source>MEGA account</source>
-            <translation>MEGA account</translation>
-        </message>
-        <message>
-            <source>Session</source>
-            <translation>Session</translation>
-        </message>
-        <message>
             <source>Remember sign-in</source>
             <translation>Remember sign-in</translation>
         </message>
         <message>
             <source>Saved on this device</source>
             <translation>Saved on this device</translation>
-        </message>
-        <message>
-            <source>Set up protected access</source>
-            <translation>Set up protected access</translation>
         </message>
         <message>
             <source>Active MEGA sessions</source>
@@ -539,6 +527,30 @@
         <message>
             <source>Sign out</source>
             <translation>Sign out</translation>
+        </message>
+        <message>
+            <source>MEGA Account and Security</source>
+            <translation>MEGA Account and Security</translation>
+        </message>
+        <message>
+            <source>MEGA accounts</source>
+            <translation>MEGA accounts</translation>
+        </message>
+        <message>
+            <source>Not saved</source>
+            <translation>Not saved</translation>
+        </message>
+        <message>
+            <source>App passcode</source>
+            <translation>App passcode</translation>
+        </message>
+        <message>
+            <source>Enabled</source>
+            <translation>Enabled</translation>
+        </message>
+        <message>
+            <source>Disabled</source>
+            <translation>Disabled</translation>
         </message>
     </context>
     <context>
@@ -5351,10 +5363,6 @@
             <translation>Settings</translation>
         </message>
         <message>
-            <source>Preferences</source>
-            <translation>Preferences</translation>
-        </message>
-        <message>
             <source>Appearance</source>
             <translation>Appearance</translation>
         </message>
@@ -5363,56 +5371,8 @@
             <translation>Storage</translation>
         </message>
         <message>
-            <source>Account</source>
-            <translation>Account</translation>
-        </message>
-        <message>
-            <source>MEGA account</source>
-            <translation>MEGA account</translation>
-        </message>
-        <message>
             <source>Language</source>
             <translation>Language</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>Transfers</translation>
-        </message>
-        <message>
-            <source>Privacy and security</source>
-            <translation>Privacy and security</translation>
-        </message>
-        <message>
-            <source>App passcode</source>
-            <translation>App passcode</translation>
-        </message>
-        <message>
-            <source>Enabled</source>
-            <translation>Enabled</translation>
-        </message>
-        <message>
-            <source>Disabled</source>
-            <translation>Disabled</translation>
-        </message>
-        <message>
-            <source>MEGA accounts</source>
-            <translation>MEGA accounts</translation>
-        </message>
-        <message>
-            <source>Remember sign-in</source>
-            <translation>Remember sign-in</translation>
-        </message>
-        <message>
-            <source>Offline storage unlocked</source>
-            <translation>Offline storage unlocked</translation>
-        </message>
-        <message>
-            <source>Saved on this device</source>
-            <translation>Saved on this device</translation>
-        </message>
-        <message>
-            <source>Not saved</source>
-            <translation>Not saved</translation>
         </message>
     </context>
     <context>
@@ -5541,6 +5501,34 @@ Close and reopen the app.</translation>
         <message>
             <source>Unlock offline storage</source>
             <translation>Unlock offline storage</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>Transfers</translation>
+        </message>
+        <message>
+            <source>Transfer speed limits</source>
+            <translation>Transfer speed limits</translation>
+        </message>
+        <message>
+            <source>Manual transfers on Wi-Fi only</source>
+            <translation>Manual transfers on Wi-Fi only</translation>
+        </message>
+        <message>
+            <source>Continue queue after a failed transfer</source>
+            <translation>Continue queue after a failed transfer</translation>
+        </message>
+        <message>
+            <source>Parallel queue transfers</source>
+            <translation>Parallel queue transfers</translation>
+        </message>
+        <message>
+            <source>Keep download progress</source>
+            <translation>Keep download progress</translation>
+        </message>
+        <message>
+            <source>Keep upload progress</source>
+            <translation>Keep upload progress</translation>
         </message>
     </context>
     <context>
@@ -6015,49 +6003,6 @@ Close and reopen the app.</translation>
         <message>
             <source>Enter 0 for unlimited speed. Changes apply when the next file starts.</source>
             <translation>Enter 0 for unlimited speed. Changes apply when the next file starts.</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSettingsPage</name>
-        <message>
-            <source>Transfers</source>
-            <translation>Transfers</translation>
-        </message>
-        <message>
-            <source>Download location</source>
-            <translation>Download location</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Downloads</translation>
-        </message>
-        <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.</source>
-            <translation>Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.</translation>
-        </message>
-        <message>
-            <source>Transfer speed limits</source>
-            <translation>Transfer speed limits</translation>
-        </message>
-        <message>
-            <source>Manual transfers on Wi-Fi only</source>
-            <translation>Manual transfers on Wi-Fi only</translation>
-        </message>
-        <message>
-            <source>Continue queue after a failed transfer</source>
-            <translation>Continue queue after a failed transfer</translation>
-        </message>
-        <message>
-            <source>Parallel queue transfers</source>
-            <translation>Parallel queue transfers</translation>
-        </message>
-        <message>
-            <source>Keep download progress</source>
-            <translation>Keep download progress</translation>
-        </message>
-        <message>
-            <source>Keep upload progress</source>
-            <translation>Keep upload progress</translation>
         </message>
     </context>
     <context>

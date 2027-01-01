@@ -501,24 +501,12 @@
             <translation>更新アカウント</translation>
         </message>
         <message>
-            <source>MEGA account</source>
-            <translation>メガ口座</translation>
-        </message>
-        <message>
-            <source>Session</source>
-            <translation>会議</translation>
-        </message>
-        <message>
             <source>Remember sign-in</source>
             <translation>サインインを覚えておきましょう</translation>
         </message>
         <message>
             <source>Saved on this device</source>
             <translation>このデバイスに保存</translation>
-        </message>
-        <message>
-            <source>Set up protected access</source>
-            <translation>保護されたアクセス設定</translation>
         </message>
         <message>
             <source>Active MEGA sessions</source>
@@ -539,6 +527,30 @@
         <message>
             <source>Sign out</source>
             <translation>署名する</translation>
+        </message>
+        <message>
+            <source>MEGA Account and Security</source>
+            <translation>MEGAアカウントとセキュリティ</translation>
+        </message>
+        <message>
+            <source>MEGA accounts</source>
+            <translation>メガ口座</translation>
+        </message>
+        <message>
+            <source>Not saved</source>
+            <translation>保存されていない</translation>
+        </message>
+        <message>
+            <source>App passcode</source>
+            <translation>アプリのパスワード</translation>
+        </message>
+        <message>
+            <source>Enabled</source>
+            <translation>許可</translation>
+        </message>
+        <message>
+            <source>Disabled</source>
+            <translation>障害者</translation>
         </message>
     </context>
     <context>
@@ -5321,10 +5333,6 @@
             <translation>設定</translation>
         </message>
         <message>
-            <source>Preferences</source>
-            <translation>優先順位</translation>
-        </message>
-        <message>
             <source>Appearance</source>
             <translation>顔</translation>
         </message>
@@ -5333,56 +5341,8 @@
             <translation>貯蔵</translation>
         </message>
         <message>
-            <source>Account</source>
-            <translation>アカウント</translation>
-        </message>
-        <message>
-            <source>MEGA account</source>
-            <translation>メガ口座</translation>
-        </message>
-        <message>
             <source>Language</source>
             <translation>言語</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>移転</translation>
-        </message>
-        <message>
-            <source>Privacy and security</source>
-            <translation>プライバシーとセキュリティ</translation>
-        </message>
-        <message>
-            <source>App passcode</source>
-            <translation>アプリのパスワード</translation>
-        </message>
-        <message>
-            <source>Enabled</source>
-            <translation>許可</translation>
-        </message>
-        <message>
-            <source>Disabled</source>
-            <translation>障害者</translation>
-        </message>
-        <message>
-            <source>MEGA accounts</source>
-            <translation>メガ口座</translation>
-        </message>
-        <message>
-            <source>Remember sign-in</source>
-            <translation>サインインを覚えておきましょう</translation>
-        </message>
-        <message>
-            <source>Offline storage unlocked</source>
-            <translation>オフラインストレージ開封</translation>
-        </message>
-        <message>
-            <source>Saved on this device</source>
-            <translation>このデバイスに保存</translation>
-        </message>
-        <message>
-            <source>Not saved</source>
-            <translation>保存されていない</translation>
         </message>
     </context>
     <context>
@@ -5511,6 +5471,34 @@ Close and reopen the app.</source>
         <message>
             <source>Unlock offline storage</source>
             <translation>オフラインストレージを解除</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>移転</translation>
+        </message>
+        <message>
+            <source>Transfer speed limits</source>
+            <translation>転送速度制限</translation>
+        </message>
+        <message>
+            <source>Manual transfers on Wi-Fi only</source>
+            <translation>ワイ・ファイでの手動転送のみ</translation>
+        </message>
+        <message>
+            <source>Continue queue after a failed transfer</source>
+            <translation>転送失敗後,並列を継続する</translation>
+        </message>
+        <message>
+            <source>Parallel queue transfers</source>
+            <translation>並行列の移転</translation>
+        </message>
+        <message>
+            <source>Keep download progress</source>
+            <translation>ダウンロードの進行を継続する</translation>
+        </message>
+        <message>
+            <source>Keep upload progress</source>
+            <translation>アップロードの進捗を保存</translation>
         </message>
     </context>
     <context>
@@ -5985,49 +5973,6 @@ Close and reopen the app.</source>
         <message>
             <source>Enter 0 for unlimited speed. Changes apply when the next file starts.</source>
             <translation>制限のない速度で 0 を入力します.次のファイルが起動するときに変更は適用されます.</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSettingsPage</name>
-        <message>
-            <source>Transfers</source>
-            <translation>移転</translation>
-        </message>
-        <message>
-            <source>Download location</source>
-            <translation>ダウンロード場所</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>ダウンロード</translation>
-        </message>
-        <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.</source>
-            <translation>移動中にDriveFishを開いておく.</translation>
-        </message>
-        <message>
-            <source>Transfer speed limits</source>
-            <translation>転送速度制限</translation>
-        </message>
-        <message>
-            <source>Manual transfers on Wi-Fi only</source>
-            <translation>ワイ・ファイでの手動転送のみ</translation>
-        </message>
-        <message>
-            <source>Continue queue after a failed transfer</source>
-            <translation>転送失敗後,並列を継続する</translation>
-        </message>
-        <message>
-            <source>Parallel queue transfers</source>
-            <translation>並行列の移転</translation>
-        </message>
-        <message>
-            <source>Keep download progress</source>
-            <translation>ダウンロードの進行を継続する</translation>
-        </message>
-        <message>
-            <source>Keep upload progress</source>
-            <translation>アップロードの進捗を保存</translation>
         </message>
     </context>
     <context>

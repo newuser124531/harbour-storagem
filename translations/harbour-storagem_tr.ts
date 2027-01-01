@@ -501,24 +501,12 @@
             <translation>Aktarma hesabı</translation>
         </message>
         <message>
-            <source>MEGA account</source>
-            <translation>MEGA hesabı</translation>
-        </message>
-        <message>
-            <source>Session</source>
-            <translation>Sessiyon</translation>
-        </message>
-        <message>
             <source>Remember sign-in</source>
             <translation>Kayıt etmeyi unutma .</translation>
         </message>
         <message>
             <source>Saved on this device</source>
             <translation>Bu cihazda kaydedildi</translation>
-        </message>
-        <message>
-            <source>Set up protected access</source>
-            <translation>Korunmuş erişim ayarlayın</translation>
         </message>
         <message>
             <source>Active MEGA sessions</source>
@@ -539,6 +527,30 @@
         <message>
             <source>Sign out</source>
             <translation>İmzalayın .</translation>
+        </message>
+        <message>
+            <source>MEGA Account and Security</source>
+            <translation>MEGA hesabı ve güvenlik</translation>
+        </message>
+        <message>
+            <source>MEGA accounts</source>
+            <translation>MEGA hesapları</translation>
+        </message>
+        <message>
+            <source>Not saved</source>
+            <translation>Kaydetilmedi</translation>
+        </message>
+        <message>
+            <source>App passcode</source>
+            <translation>Uygulama şifreyi</translation>
+        </message>
+        <message>
+            <source>Enabled</source>
+            <translation>Uygulama</translation>
+        </message>
+        <message>
+            <source>Disabled</source>
+            <translation>Engelliler</translation>
         </message>
     </context>
     <context>
@@ -5321,10 +5333,6 @@
             <translation>Ayarlar</translation>
         </message>
         <message>
-            <source>Preferences</source>
-            <translation>Tercihleri</translation>
-        </message>
-        <message>
             <source>Appearance</source>
             <translation>Görevi</translation>
         </message>
@@ -5333,56 +5341,8 @@
             <translation>Depolama</translation>
         </message>
         <message>
-            <source>Account</source>
-            <translation>Hesap</translation>
-        </message>
-        <message>
-            <source>MEGA account</source>
-            <translation>MEGA hesabı</translation>
-        </message>
-        <message>
             <source>Language</source>
             <translation>Dil</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>Depolamalar</translation>
-        </message>
-        <message>
-            <source>Privacy and security</source>
-            <translation>Bilgi ve güvenlik</translation>
-        </message>
-        <message>
-            <source>App passcode</source>
-            <translation>Uygulama şifreyi</translation>
-        </message>
-        <message>
-            <source>Enabled</source>
-            <translation>Uygulama</translation>
-        </message>
-        <message>
-            <source>Disabled</source>
-            <translation>Engelliler</translation>
-        </message>
-        <message>
-            <source>MEGA accounts</source>
-            <translation>MEGA hesapları</translation>
-        </message>
-        <message>
-            <source>Remember sign-in</source>
-            <translation>Kayıt etmeyi unutma .</translation>
-        </message>
-        <message>
-            <source>Offline storage unlocked</source>
-            <translation>Çevrimiçi depolama kilitlenmedi</translation>
-        </message>
-        <message>
-            <source>Saved on this device</source>
-            <translation>Bu cihazda kaydedildi</translation>
-        </message>
-        <message>
-            <source>Not saved</source>
-            <translation>Kaydetilmedi</translation>
         </message>
     </context>
     <context>
@@ -5511,6 +5471,34 @@ Uygulamayı kapatıp yeniden açın.</translation>
         <message>
             <source>Unlock offline storage</source>
             <translation>OFFLINE depolama kilidini aç</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>Depolamalar</translation>
+        </message>
+        <message>
+            <source>Transfer speed limits</source>
+            <translation>Değişken hız sınırı</translation>
+        </message>
+        <message>
+            <source>Manual transfers on Wi-Fi only</source>
+            <translation>- Yönlü transferler sadece Wi-Fi üzerinden</translation>
+        </message>
+        <message>
+            <source>Continue queue after a failed transfer</source>
+            <translation>Uyarı başarısız olduktan sonra sıraya devam edin .</translation>
+        </message>
+        <message>
+            <source>Parallel queue transfers</source>
+            <translation>Dönüştürme sırası</translation>
+        </message>
+        <message>
+            <source>Keep download progress</source>
+            <translation>İndirme ilerlemesini sürdür</translation>
+        </message>
+        <message>
+            <source>Keep upload progress</source>
+            <translation>Yükleme ilerlemesini kaydet</translation>
         </message>
     </context>
     <context>
@@ -5985,49 +5973,6 @@ Uygulamayı kapatıp yeniden açın.</translation>
         <message>
             <source>Enter 0 for unlimited speed. Changes apply when the next file starts.</source>
             <translation>Sınırsız hız için 0 girin. Değişiklikler bir sonraki dosya başlatıldığında geçerlidir.</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSettingsPage</name>
-        <message>
-            <source>Transfers</source>
-            <translation>Depolamalar</translation>
-        </message>
-        <message>
-            <source>Download location</source>
-            <translation>İndirme yeri</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>İndirme</translation>
-        </message>
-        <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.</source>
-            <translation>Bireysel yüklemeler ve kaydedilen indirmeler 8 GiB'ye kadar dosyaları destekler.</translation>
-        </message>
-        <message>
-            <source>Transfer speed limits</source>
-            <translation>Değişken hız sınırı</translation>
-        </message>
-        <message>
-            <source>Manual transfers on Wi-Fi only</source>
-            <translation>- Yönlü transferler sadece Wi-Fi üzerinden</translation>
-        </message>
-        <message>
-            <source>Continue queue after a failed transfer</source>
-            <translation>Uyarı başarısız olduktan sonra sıraya devam edin .</translation>
-        </message>
-        <message>
-            <source>Parallel queue transfers</source>
-            <translation>Dönüştürme sırası</translation>
-        </message>
-        <message>
-            <source>Keep download progress</source>
-            <translation>İndirme ilerlemesini sürdür</translation>
-        </message>
-        <message>
-            <source>Keep upload progress</source>
-            <translation>Yükleme ilerlemesini kaydet</translation>
         </message>
     </context>
     <context>

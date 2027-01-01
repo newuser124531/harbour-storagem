@@ -501,24 +501,12 @@
             <translation>Tờ cập nhật</translation>
         </message>
         <message>
-            <source>MEGA account</source>
-            <translation>MEGA tài khoản</translation>
-        </message>
-        <message>
-            <source>Session</source>
-            <translation>Trò họp</translation>
-        </message>
-        <message>
             <source>Remember sign-in</source>
             <translation>Nhớ đăng nhập</translation>
         </message>
         <message>
             <source>Saved on this device</source>
             <translation>Tự lưu trên thiết bị này</translation>
-        </message>
-        <message>
-            <source>Set up protected access</source>
-            <translation>Đặt quyền truy cập được bảo vệ</translation>
         </message>
         <message>
             <source>Active MEGA sessions</source>
@@ -539,6 +527,30 @@
         <message>
             <source>Sign out</source>
             <translation>Đăng ký ra</translation>
+        </message>
+        <message>
+            <source>MEGA Account and Security</source>
+            <translation>Tài khoản MEGA và bảo mật</translation>
+        </message>
+        <message>
+            <source>MEGA accounts</source>
+            <translation>Số tiền của MEGA</translation>
+        </message>
+        <message>
+            <source>Not saved</source>
+            <translation>- không được lưu</translation>
+        </message>
+        <message>
+            <source>App passcode</source>
+            <translation>Mã mật khẩu ứng dụng</translation>
+        </message>
+        <message>
+            <source>Enabled</source>
+            <translation>Tích hoạt</translation>
+        </message>
+        <message>
+            <source>Disabled</source>
+            <translation>Khối khuyết tật</translation>
         </message>
     </context>
     <context>
@@ -5321,10 +5333,6 @@
             <translation>Cài đặt</translation>
         </message>
         <message>
-            <source>Preferences</source>
-            <translation>Tự ưu tiên</translation>
-        </message>
-        <message>
             <source>Appearance</source>
             <translation>Nhìn ra</translation>
         </message>
@@ -5333,56 +5341,8 @@
             <translation>Đài lưu trữ</translation>
         </message>
         <message>
-            <source>Account</source>
-            <translation>Tài khoản</translation>
-        </message>
-        <message>
-            <source>MEGA account</source>
-            <translation>MEGA tài khoản</translation>
-        </message>
-        <message>
             <source>Language</source>
             <translation>Ngôn ngữ</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>Chuyển</translation>
-        </message>
-        <message>
-            <source>Privacy and security</source>
-            <translation>Quyền riêng tư và an ninh</translation>
-        </message>
-        <message>
-            <source>App passcode</source>
-            <translation>Mã mật khẩu ứng dụng</translation>
-        </message>
-        <message>
-            <source>Enabled</source>
-            <translation>Tích hoạt</translation>
-        </message>
-        <message>
-            <source>Disabled</source>
-            <translation>Khối khuyết tật</translation>
-        </message>
-        <message>
-            <source>MEGA accounts</source>
-            <translation>Số tiền của MEGA</translation>
-        </message>
-        <message>
-            <source>Remember sign-in</source>
-            <translation>Nhớ đăng nhập</translation>
-        </message>
-        <message>
-            <source>Offline storage unlocked</source>
-            <translation>Tầm không dây được mở khóa</translation>
-        </message>
-        <message>
-            <source>Saved on this device</source>
-            <translation>Tự lưu trên thiết bị này</translation>
-        </message>
-        <message>
-            <source>Not saved</source>
-            <translation>- không được lưu</translation>
         </message>
     </context>
     <context>
@@ -5511,6 +5471,34 @@ Hãy đóng rồi mở lại ứng dụng.</translation>
         <message>
             <source>Unlock offline storage</source>
             <translation>Khóa kho không hoạt động</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>Chuyển</translation>
+        </message>
+        <message>
+            <source>Transfer speed limits</source>
+            <translation>Hạn chế tốc độ chuyển</translation>
+        </message>
+        <message>
+            <source>Manual transfers on Wi-Fi only</source>
+            <translation>Chuyển chuyển thủ công chỉ trên Wi-Fi</translation>
+        </message>
+        <message>
+            <source>Continue queue after a failed transfer</source>
+            <translation>Cứ tiếp tục xếp hàng sau khi chuyển không thành công</translation>
+        </message>
+        <message>
+            <source>Parallel queue transfers</source>
+            <translation>Chuyển chuyển hàng song</translation>
+        </message>
+        <message>
+            <source>Keep download progress</source>
+            <translation>Tiếp tục tải về tiến bộ</translation>
+        </message>
+        <message>
+            <source>Keep upload progress</source>
+            <translation>Lưu tiến độ tải lên</translation>
         </message>
     </context>
     <context>
@@ -5985,49 +5973,6 @@ Hãy đóng rồi mở lại ứng dụng.</translation>
         <message>
             <source>Enter 0 for unlimited speed. Changes apply when the next file starts.</source>
             <translation>Nhập 0 để tốc độ không giới hạn.</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSettingsPage</name>
-        <message>
-            <source>Transfers</source>
-            <translation>Chuyển</translation>
-        </message>
-        <message>
-            <source>Download location</source>
-            <translation>Địa điểm tải xuống</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Tải xuống</translation>
-        </message>
-        <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.</source>
-            <translation>Lưu trữ và tải lên cá nhân hỗ trợ các tệp lên đến 8 GiB. Giữ mở Newuser Storage M trong quá trình chuyển nhượng.</translation>
-        </message>
-        <message>
-            <source>Transfer speed limits</source>
-            <translation>Hạn chế tốc độ chuyển</translation>
-        </message>
-        <message>
-            <source>Manual transfers on Wi-Fi only</source>
-            <translation>Chuyển chuyển thủ công chỉ trên Wi-Fi</translation>
-        </message>
-        <message>
-            <source>Continue queue after a failed transfer</source>
-            <translation>Cứ tiếp tục xếp hàng sau khi chuyển không thành công</translation>
-        </message>
-        <message>
-            <source>Parallel queue transfers</source>
-            <translation>Chuyển chuyển hàng song</translation>
-        </message>
-        <message>
-            <source>Keep download progress</source>
-            <translation>Tiếp tục tải về tiến bộ</translation>
-        </message>
-        <message>
-            <source>Keep upload progress</source>
-            <translation>Lưu tiến độ tải lên</translation>
         </message>
     </context>
     <context>

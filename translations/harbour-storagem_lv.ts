@@ -501,24 +501,12 @@
             <translation>Atjauninājuma kontu</translation>
         </message>
         <message>
-            <source>MEGA account</source>
-            <translation>MEGA konta</translation>
-        </message>
-        <message>
-            <source>Session</source>
-            <translation>Sēcija</translation>
-        </message>
-        <message>
             <source>Remember sign-in</source>
             <translation>Atcerieties reģistrēties</translation>
         </message>
         <message>
             <source>Saved on this device</source>
             <translation>Aplikācijā saglabāts</translation>
-        </message>
-        <message>
-            <source>Set up protected access</source>
-            <translation>Izveido aizsargātu piekļuvi</translation>
         </message>
         <message>
             <source>Active MEGA sessions</source>
@@ -539,6 +527,30 @@
         <message>
             <source>Sign out</source>
             <translation>Izskatiet</translation>
+        </message>
+        <message>
+            <source>MEGA Account and Security</source>
+            <translation>MEGA konts un drošība</translation>
+        </message>
+        <message>
+            <source>MEGA accounts</source>
+            <translation>MEGA kontu</translation>
+        </message>
+        <message>
+            <source>Not saved</source>
+            <translation>Neizlikts</translation>
+        </message>
+        <message>
+            <source>App passcode</source>
+            <translation>Aplikācijas salas kods</translation>
+        </message>
+        <message>
+            <source>Enabled</source>
+            <translation>Atļauj</translation>
+        </message>
+        <message>
+            <source>Disabled</source>
+            <translation>Izslēgts</translation>
         </message>
     </context>
     <context>
@@ -5335,10 +5347,6 @@
             <translation>Jautājumi</translation>
         </message>
         <message>
-            <source>Preferences</source>
-            <translation>Priekšlikumi</translation>
-        </message>
-        <message>
             <source>Appearance</source>
             <translation>Izskatījums</translation>
         </message>
@@ -5347,56 +5355,8 @@
             <translation>Saimniekošana</translation>
         </message>
         <message>
-            <source>Account</source>
-            <translation>Konts</translation>
-        </message>
-        <message>
-            <source>MEGA account</source>
-            <translation>MEGA konta</translation>
-        </message>
-        <message>
             <source>Language</source>
             <translation>Valoda</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>Nodarbinātības valsts aģentūra</translation>
-        </message>
-        <message>
-            <source>Privacy and security</source>
-            <translation>Privātība un drošība</translation>
-        </message>
-        <message>
-            <source>App passcode</source>
-            <translation>Aplikācijas salas kods</translation>
-        </message>
-        <message>
-            <source>Enabled</source>
-            <translation>Atļauj</translation>
-        </message>
-        <message>
-            <source>Disabled</source>
-            <translation>Izslēgts</translation>
-        </message>
-        <message>
-            <source>MEGA accounts</source>
-            <translation>MEGA kontu</translation>
-        </message>
-        <message>
-            <source>Remember sign-in</source>
-            <translation>Atcerieties reģistrēties</translation>
-        </message>
-        <message>
-            <source>Offline storage unlocked</source>
-            <translation>Neatbloķēta neattiecīgā glabāšana</translation>
-        </message>
-        <message>
-            <source>Saved on this device</source>
-            <translation>Aplikācijā saglabāts</translation>
-        </message>
-        <message>
-            <source>Not saved</source>
-            <translation>Neizlikts</translation>
         </message>
     </context>
     <context>
@@ -5525,6 +5485,34 @@ Aizveriet lietotni un atveriet to vēlreiz.</translation>
         <message>
             <source>Unlock offline storage</source>
             <translation>Atsludināt neattiecas uzglabāšanas</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>Nodarbinātības valsts aģentūra</translation>
+        </message>
+        <message>
+            <source>Transfer speed limits</source>
+            <translation>Nosaukums: sabiedrība ar ierobežotu atbildību "PRODUCTIONS"</translation>
+        </message>
+        <message>
+            <source>Manual transfers on Wi-Fi only</source>
+            <translation>Manuali pārvedumi tikai ar Wi-Fi</translation>
+        </message>
+        <message>
+            <source>Continue queue after a failed transfer</source>
+            <translation>Turpiniet sarunu pēc neveiksmīga pārveduma</translation>
+        </message>
+        <message>
+            <source>Parallel queue transfers</source>
+            <translation>Paralelās sarkanās pārskaitīšanas</translation>
+        </message>
+        <message>
+            <source>Keep download progress</source>
+            <translation>Turpiniet lejupielādēt progresus</translation>
+        </message>
+        <message>
+            <source>Keep upload progress</source>
+            <translation>Saglabāt augšupielādes norisi</translation>
         </message>
     </context>
     <context>
@@ -5999,49 +5987,6 @@ Aizveriet lietotni un atveriet to vēlreiz.</translation>
         <message>
             <source>Enter 0 for unlimited speed. Changes apply when the next file starts.</source>
             <translation>Ja ir ierobežota ātruma, ievietojiet 0. Izmaiņas attiecas, kad sākas nākamais fails.</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSettingsPage</name>
-        <message>
-            <source>Transfers</source>
-            <translation>Nodarbinātības valsts aģentūra</translation>
-        </message>
-        <message>
-            <source>Download location</source>
-            <translation>Izlabojuma vieta</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Izņemšanas</translation>
-        </message>
-        <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.</source>
-            <translation>Atsevišķi uzlabojumi un saglabātie uzlabojumi atbalsta datumus līdz 8 GiB.</translation>
-        </message>
-        <message>
-            <source>Transfer speed limits</source>
-            <translation>Nosaukums: sabiedrība ar ierobežotu atbildību "PRODUCTIONS"</translation>
-        </message>
-        <message>
-            <source>Manual transfers on Wi-Fi only</source>
-            <translation>Manuali pārvedumi tikai ar Wi-Fi</translation>
-        </message>
-        <message>
-            <source>Continue queue after a failed transfer</source>
-            <translation>Turpiniet sarunu pēc neveiksmīga pārveduma</translation>
-        </message>
-        <message>
-            <source>Parallel queue transfers</source>
-            <translation>Paralelās sarkanās pārskaitīšanas</translation>
-        </message>
-        <message>
-            <source>Keep download progress</source>
-            <translation>Turpiniet lejupielādēt progresus</translation>
-        </message>
-        <message>
-            <source>Keep upload progress</source>
-            <translation>Saglabāt augšupielādes norisi</translation>
         </message>
     </context>
     <context>

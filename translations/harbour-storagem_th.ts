@@ -501,24 +501,12 @@
             <translation>การอัพเดท</translation>
         </message>
         <message>
-            <source>MEGA account</source>
-            <translation>บัญชี MEGA</translation>
-        </message>
-        <message>
-            <source>Session</source>
-            <translation>การประชุม</translation>
-        </message>
-        <message>
             <source>Remember sign-in</source>
             <translation>จําการลงทะเบียน</translation>
         </message>
         <message>
             <source>Saved on this device</source>
             <translation>เก็บไว้ในอุปกรณ์นี้</translation>
-        </message>
-        <message>
-            <source>Set up protected access</source>
-            <translation>กําหนดการเข้าที่คุ้มกัน</translation>
         </message>
         <message>
             <source>Active MEGA sessions</source>
@@ -539,6 +527,30 @@
         <message>
             <source>Sign out</source>
             <translation>ลงทะเบียน</translation>
+        </message>
+        <message>
+            <source>MEGA Account and Security</source>
+            <translation>บัญชี MEGA และความปลอดภัย</translation>
+        </message>
+        <message>
+            <source>MEGA accounts</source>
+            <translation>บัญชี MEGA</translation>
+        </message>
+        <message>
+            <source>Not saved</source>
+            <translation>ไม่ถูกบันทึก</translation>
+        </message>
+        <message>
+            <source>App passcode</source>
+            <translation>รหัสผ่านแอพ</translation>
+        </message>
+        <message>
+            <source>Enabled</source>
+            <translation>อนุญาต</translation>
+        </message>
+        <message>
+            <source>Disabled</source>
+            <translation>คนพิการ</translation>
         </message>
     </context>
     <context>
@@ -5321,10 +5333,6 @@
             <translation>การตั้งค่า</translation>
         </message>
         <message>
-            <source>Preferences</source>
-            <translation>ความชอบ</translation>
-        </message>
-        <message>
             <source>Appearance</source>
             <translation>หน้าตา</translation>
         </message>
@@ -5333,56 +5341,8 @@
             <translation>การเก็บ</translation>
         </message>
         <message>
-            <source>Account</source>
-            <translation>บัญชี</translation>
-        </message>
-        <message>
-            <source>MEGA account</source>
-            <translation>บัญชี MEGA</translation>
-        </message>
-        <message>
             <source>Language</source>
             <translation>ภาษา</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>การโอนเงิน</translation>
-        </message>
-        <message>
-            <source>Privacy and security</source>
-            <translation>ความเป็นส่วนตัวและความปลอดภัย</translation>
-        </message>
-        <message>
-            <source>App passcode</source>
-            <translation>รหัสผ่านแอพ</translation>
-        </message>
-        <message>
-            <source>Enabled</source>
-            <translation>อนุญาต</translation>
-        </message>
-        <message>
-            <source>Disabled</source>
-            <translation>คนพิการ</translation>
-        </message>
-        <message>
-            <source>MEGA accounts</source>
-            <translation>บัญชี MEGA</translation>
-        </message>
-        <message>
-            <source>Remember sign-in</source>
-            <translation>จําการลงทะเบียน</translation>
-        </message>
-        <message>
-            <source>Offline storage unlocked</source>
-            <translation>การเก็บของนอกระบบเปิด</translation>
-        </message>
-        <message>
-            <source>Saved on this device</source>
-            <translation>เก็บไว้ในอุปกรณ์นี้</translation>
-        </message>
-        <message>
-            <source>Not saved</source>
-            <translation>ไม่ถูกบันทึก</translation>
         </message>
     </context>
     <context>
@@ -5511,6 +5471,34 @@ Close and reopen the app.</source>
         <message>
             <source>Unlock offline storage</source>
             <translation>เปิดล็อคการเก็บของนอกระบบ</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>การโอนเงิน</translation>
+        </message>
+        <message>
+            <source>Transfer speed limits</source>
+            <translation>ขั้นขอบความเร็วการโอน</translation>
+        </message>
+        <message>
+            <source>Manual transfers on Wi-Fi only</source>
+            <translation>การโอนเงินแบบมือถือผ่าน Wi-Fi เท่านั้น</translation>
+        </message>
+        <message>
+            <source>Continue queue after a failed transfer</source>
+            <translation>ต่อไปติดต่อต่อต่อหลังจากการโอนที่ล้มเหลว</translation>
+        </message>
+        <message>
+            <source>Parallel queue transfers</source>
+            <translation>การโอนแบบตรงสาย</translation>
+        </message>
+        <message>
+            <source>Keep download progress</source>
+            <translation>ส่งข้อมูลต่อ</translation>
+        </message>
+        <message>
+            <source>Keep upload progress</source>
+            <translation>บันทึกความคืบหน้าการอัปโหลด</translation>
         </message>
     </context>
     <context>
@@ -5985,49 +5973,6 @@ Close and reopen the app.</source>
         <message>
             <source>Enter 0 for unlimited speed. Changes apply when the next file starts.</source>
             <translation>กรอก 0 เพื่อความเร็วไม่จํากัด การเปลี่ยนแปลงใช้เวลาเริ่มต้นไฟล์ต่อไป</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSettingsPage</name>
-        <message>
-            <source>Transfers</source>
-            <translation>การโอนเงิน</translation>
-        </message>
-        <message>
-            <source>Download location</source>
-            <translation>ที่ตั้งดาวน์โหลด</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>การดาวน์โหลด</translation>
-        </message>
-        <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.</source>
-            <translation>การอัพหลอดและการดาวน์โหลดส่วนตัวสนับสนุนไฟล์สูงถึง 8 GiB</translation>
-        </message>
-        <message>
-            <source>Transfer speed limits</source>
-            <translation>ขั้นขอบความเร็วการโอน</translation>
-        </message>
-        <message>
-            <source>Manual transfers on Wi-Fi only</source>
-            <translation>การโอนเงินแบบมือถือผ่าน Wi-Fi เท่านั้น</translation>
-        </message>
-        <message>
-            <source>Continue queue after a failed transfer</source>
-            <translation>ต่อไปติดต่อต่อต่อหลังจากการโอนที่ล้มเหลว</translation>
-        </message>
-        <message>
-            <source>Parallel queue transfers</source>
-            <translation>การโอนแบบตรงสาย</translation>
-        </message>
-        <message>
-            <source>Keep download progress</source>
-            <translation>ส่งข้อมูลต่อ</translation>
-        </message>
-        <message>
-            <source>Keep upload progress</source>
-            <translation>บันทึกความคืบหน้าการอัปโหลด</translation>
         </message>
     </context>
     <context>

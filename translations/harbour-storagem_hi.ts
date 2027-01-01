@@ -501,24 +501,12 @@
             <translation>ताज़ा खाता</translation>
         </message>
         <message>
-            <source>MEGA account</source>
-            <translation>मेगा खाता</translation>
-        </message>
-        <message>
-            <source>Session</source>
-            <translation>सत्र</translation>
-        </message>
-        <message>
             <source>Remember sign-in</source>
             <translation>साइन इन याद रखें</translation>
         </message>
         <message>
             <source>Saved on this device</source>
             <translation>इस डिवाइस पर सहेजा गया</translation>
-        </message>
-        <message>
-            <source>Set up protected access</source>
-            <translation>संरक्षित पहुँच स्थापित करें</translation>
         </message>
         <message>
             <source>Active MEGA sessions</source>
@@ -539,6 +527,30 @@
         <message>
             <source>Sign out</source>
             <translation>साइन आउट करें</translation>
+        </message>
+        <message>
+            <source>MEGA Account and Security</source>
+            <translation>MEGA खाता और सुरक्षा</translation>
+        </message>
+        <message>
+            <source>MEGA accounts</source>
+            <translation>मेगा खाता</translation>
+        </message>
+        <message>
+            <source>Not saved</source>
+            <translation>सहेजी नहीं</translation>
+        </message>
+        <message>
+            <source>App passcode</source>
+            <translation>एप्लिकेशन पासकोड</translation>
+        </message>
+        <message>
+            <source>Enabled</source>
+            <translation>सक्षम</translation>
+        </message>
+        <message>
+            <source>Disabled</source>
+            <translation>विकलांग</translation>
         </message>
     </context>
     <context>
@@ -5328,10 +5340,6 @@
             <translation>सेटिंग्स</translation>
         </message>
         <message>
-            <source>Preferences</source>
-            <translation>प्राथमिकताएँ</translation>
-        </message>
-        <message>
             <source>Appearance</source>
             <translation>उपस्थिति</translation>
         </message>
@@ -5340,56 +5348,8 @@
             <translation>भंडारण</translation>
         </message>
         <message>
-            <source>Account</source>
-            <translation>खाता</translation>
-        </message>
-        <message>
-            <source>MEGA account</source>
-            <translation>मेगा खाता</translation>
-        </message>
-        <message>
             <source>Language</source>
             <translation>भाषा</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>हस्तांतरण</translation>
-        </message>
-        <message>
-            <source>Privacy and security</source>
-            <translation>गोपनीयता और सुरक्षा</translation>
-        </message>
-        <message>
-            <source>App passcode</source>
-            <translation>एप्लिकेशन पासकोड</translation>
-        </message>
-        <message>
-            <source>Enabled</source>
-            <translation>सक्षम</translation>
-        </message>
-        <message>
-            <source>Disabled</source>
-            <translation>विकलांग</translation>
-        </message>
-        <message>
-            <source>MEGA accounts</source>
-            <translation>मेगा खाता</translation>
-        </message>
-        <message>
-            <source>Remember sign-in</source>
-            <translation>साइन इन याद रखें</translation>
-        </message>
-        <message>
-            <source>Offline storage unlocked</source>
-            <translation>ऑफ़लाइन भंडारण अनलॉक</translation>
-        </message>
-        <message>
-            <source>Saved on this device</source>
-            <translation>इस डिवाइस पर सहेजा गया</translation>
-        </message>
-        <message>
-            <source>Not saved</source>
-            <translation>सहेजी नहीं</translation>
         </message>
     </context>
     <context>
@@ -5518,6 +5478,34 @@ Close and reopen the app.</source>
         <message>
             <source>Unlock offline storage</source>
             <translation>ऑफ़लाइन भंडारण अनलॉक करें</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>हस्तांतरण</translation>
+        </message>
+        <message>
+            <source>Transfer speed limits</source>
+            <translation>स्थानांतरण गति सीमाएँ</translation>
+        </message>
+        <message>
+            <source>Manual transfers on Wi-Fi only</source>
+            <translation>केवल वाई-फाई पर मैनुअल ट्रांसफर</translation>
+        </message>
+        <message>
+            <source>Continue queue after a failed transfer</source>
+            <translation>असफल हस्तांतरण के बाद कतार जारी रखें</translation>
+        </message>
+        <message>
+            <source>Parallel queue transfers</source>
+            <translation>समानांतर कतार में स्थानांतरण</translation>
+        </message>
+        <message>
+            <source>Keep download progress</source>
+            <translation>डाउनलोड प्रगति को बनाए रखें</translation>
+        </message>
+        <message>
+            <source>Keep upload progress</source>
+            <translation>अपलोड की प्रगति सहेजें</translation>
         </message>
     </context>
     <context>
@@ -5992,49 +5980,6 @@ Close and reopen the app.</source>
         <message>
             <source>Enter 0 for unlimited speed. Changes apply when the next file starts.</source>
             <translation>अनलिमिटेड गति के लिए 0 दर्ज करें। अगले फ़ाइल शुरू होने पर परिवर्तन लागू होते हैं.</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSettingsPage</name>
-        <message>
-            <source>Transfers</source>
-            <translation>हस्तांतरण</translation>
-        </message>
-        <message>
-            <source>Download location</source>
-            <translation>डाउनलोड स्थान</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>डाउनलोड</translation>
-        </message>
-        <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.</source>
-            <translation>व्यक्तिगत अपलोड और सहेजे गए डाउनलोड 8 GiB तक फ़ाइलों का समर्थन करते हैं। स्थानांतरण के दौरान मेगाफिश को खुला रखें।</translation>
-        </message>
-        <message>
-            <source>Transfer speed limits</source>
-            <translation>स्थानांतरण गति सीमाएँ</translation>
-        </message>
-        <message>
-            <source>Manual transfers on Wi-Fi only</source>
-            <translation>केवल वाई-फाई पर मैनुअल ट्रांसफर</translation>
-        </message>
-        <message>
-            <source>Continue queue after a failed transfer</source>
-            <translation>असफल हस्तांतरण के बाद कतार जारी रखें</translation>
-        </message>
-        <message>
-            <source>Parallel queue transfers</source>
-            <translation>समानांतर कतार में स्थानांतरण</translation>
-        </message>
-        <message>
-            <source>Keep download progress</source>
-            <translation>डाउनलोड प्रगति को बनाए रखें</translation>
-        </message>
-        <message>
-            <source>Keep upload progress</source>
-            <translation>अपलोड की प्रगति सहेजें</translation>
         </message>
     </context>
     <context>

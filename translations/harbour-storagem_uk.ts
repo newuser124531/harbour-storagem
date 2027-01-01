@@ -501,24 +501,12 @@
             <translation>Оновлення рахунку</translation>
         </message>
         <message>
-            <source>MEGA account</source>
-            <translation>MEGA-рахунк</translation>
-        </message>
-        <message>
-            <source>Session</source>
-            <translation>Сесія</translation>
-        </message>
-        <message>
             <source>Remember sign-in</source>
             <translation>Не забувайте про підпис</translation>
         </message>
         <message>
             <source>Saved on this device</source>
             <translation>Заховано на цьому пристрої</translation>
-        </message>
-        <message>
-            <source>Set up protected access</source>
-            <translation>Створення захищеного доступу</translation>
         </message>
         <message>
             <source>Active MEGA sessions</source>
@@ -539,6 +527,30 @@
         <message>
             <source>Sign out</source>
             <translation>Запишіть</translation>
+        </message>
+        <message>
+            <source>MEGA Account and Security</source>
+            <translation>Обліковий запис MEGA й безпека</translation>
+        </message>
+        <message>
+            <source>MEGA accounts</source>
+            <translation>Счет MEGA</translation>
+        </message>
+        <message>
+            <source>Not saved</source>
+            <translation>Не збережено</translation>
+        </message>
+        <message>
+            <source>App passcode</source>
+            <translation>Код пропуску додатку</translation>
+        </message>
+        <message>
+            <source>Enabled</source>
+            <translation>Включено</translation>
+        </message>
+        <message>
+            <source>Disabled</source>
+            <translation>Інваліди</translation>
         </message>
     </context>
     <context>
@@ -5335,10 +5347,6 @@
             <translation>Наклади</translation>
         </message>
         <message>
-            <source>Preferences</source>
-            <translation>Преференції</translation>
-        </message>
-        <message>
             <source>Appearance</source>
             <translation>Вигляд</translation>
         </message>
@@ -5347,56 +5355,8 @@
             <translation>Заховування</translation>
         </message>
         <message>
-            <source>Account</source>
-            <translation>Обліковий запис</translation>
-        </message>
-        <message>
-            <source>MEGA account</source>
-            <translation>MEGA-рахунк</translation>
-        </message>
-        <message>
             <source>Language</source>
             <translation>Мова</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>Виведення</translation>
-        </message>
-        <message>
-            <source>Privacy and security</source>
-            <translation>Пособімість та безпека</translation>
-        </message>
-        <message>
-            <source>App passcode</source>
-            <translation>Код пропуску додатку</translation>
-        </message>
-        <message>
-            <source>Enabled</source>
-            <translation>Включено</translation>
-        </message>
-        <message>
-            <source>Disabled</source>
-            <translation>Інваліди</translation>
-        </message>
-        <message>
-            <source>MEGA accounts</source>
-            <translation>Счет MEGA</translation>
-        </message>
-        <message>
-            <source>Remember sign-in</source>
-            <translation>Не забувайте про підпис</translation>
-        </message>
-        <message>
-            <source>Offline storage unlocked</source>
-            <translation>Обезблоковано зберігання в інтернеті</translation>
-        </message>
-        <message>
-            <source>Saved on this device</source>
-            <translation>Заховано на цьому пристрої</translation>
-        </message>
-        <message>
-            <source>Not saved</source>
-            <translation>Не збережено</translation>
         </message>
     </context>
     <context>
@@ -5525,6 +5485,34 @@ Close and reopen the app.</source>
         <message>
             <source>Unlock offline storage</source>
             <translation>Виключити зберігання в автономному режимі</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>Виведення</translation>
+        </message>
+        <message>
+            <source>Transfer speed limits</source>
+            <translation>Преміт швидкості передачі</translation>
+        </message>
+        <message>
+            <source>Manual transfers on Wi-Fi only</source>
+            <translation>Ручні переведення тільки на Wi-Fi</translation>
+        </message>
+        <message>
+            <source>Continue queue after a failed transfer</source>
+            <translation>Продовжити чергу після невдалого переведення</translation>
+        </message>
+        <message>
+            <source>Parallel queue transfers</source>
+            <translation>Параллельні переліки</translation>
+        </message>
+        <message>
+            <source>Keep download progress</source>
+            <translation>Продовжуйте перехід завантаження</translation>
+        </message>
+        <message>
+            <source>Keep upload progress</source>
+            <translation>Зберігати перебіг вивантаження</translation>
         </message>
     </context>
     <context>
@@ -5999,49 +5987,6 @@ Close and reopen the app.</source>
         <message>
             <source>Enter 0 for unlimited speed. Changes apply when the next file starts.</source>
             <translation>Введіть 0 для не обмеженої швидкості. Зміни застосовуються, коли починається наступний файл.</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSettingsPage</name>
-        <message>
-            <source>Transfers</source>
-            <translation>Виведення</translation>
-        </message>
-        <message>
-            <source>Download location</source>
-            <translation>Місце завантаження</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Завантаження</translation>
-        </message>
-        <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.</source>
-            <translation>Індивідуальні завантаження та збережені завантаження підтримують файли до 8 ГіБ.</translation>
-        </message>
-        <message>
-            <source>Transfer speed limits</source>
-            <translation>Преміт швидкості передачі</translation>
-        </message>
-        <message>
-            <source>Manual transfers on Wi-Fi only</source>
-            <translation>Ручні переведення тільки на Wi-Fi</translation>
-        </message>
-        <message>
-            <source>Continue queue after a failed transfer</source>
-            <translation>Продовжити чергу після невдалого переведення</translation>
-        </message>
-        <message>
-            <source>Parallel queue transfers</source>
-            <translation>Параллельні переліки</translation>
-        </message>
-        <message>
-            <source>Keep download progress</source>
-            <translation>Продовжуйте перехід завантаження</translation>
-        </message>
-        <message>
-            <source>Keep upload progress</source>
-            <translation>Зберігати перебіг вивантаження</translation>
         </message>
     </context>
     <context>

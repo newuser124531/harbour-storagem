@@ -501,24 +501,12 @@
             <translation>Atnaujinimo sąskaita</translation>
         </message>
         <message>
-            <source>MEGA account</source>
-            <translation>MEGA sąskaita</translation>
-        </message>
-        <message>
-            <source>Session</source>
-            <translation>Sėdinys</translation>
-        </message>
-        <message>
             <source>Remember sign-in</source>
             <translation>Atminkite prisijungti</translation>
         </message>
         <message>
             <source>Saved on this device</source>
             <translation>Įrašyta į šį įrenginį</translation>
-        </message>
-        <message>
-            <source>Set up protected access</source>
-            <translation>Įkurti apsaugotą prieigą</translation>
         </message>
         <message>
             <source>Active MEGA sessions</source>
@@ -539,6 +527,30 @@
         <message>
             <source>Sign out</source>
             <translation>Pasirašyk.</translation>
+        </message>
+        <message>
+            <source>MEGA Account and Security</source>
+            <translation>MEGA paskyra ir sauga</translation>
+        </message>
+        <message>
+            <source>MEGA accounts</source>
+            <translation>MEGA sąskaitos</translation>
+        </message>
+        <message>
+            <source>Not saved</source>
+            <translation>Nepaslėpta</translation>
+        </message>
+        <message>
+            <source>App passcode</source>
+            <translation>Paslaugų kodas</translation>
+        </message>
+        <message>
+            <source>Enabled</source>
+            <translation>Įgalinti</translation>
+        </message>
+        <message>
+            <source>Disabled</source>
+            <translation>Neįgaliojus</translation>
         </message>
     </context>
     <context>
@@ -5335,10 +5347,6 @@
             <translation>Pastabos</translation>
         </message>
         <message>
-            <source>Preferences</source>
-            <translation>Priemonės</translation>
-        </message>
-        <message>
             <source>Appearance</source>
             <translation>Išvaizda</translation>
         </message>
@@ -5347,56 +5355,8 @@
             <translation>Paslaugymas</translation>
         </message>
         <message>
-            <source>Account</source>
-            <translation>Paskyra</translation>
-        </message>
-        <message>
-            <source>MEGA account</source>
-            <translation>MEGA sąskaita</translation>
-        </message>
-        <message>
             <source>Language</source>
             <translation>Kalba</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>Pervedimai</translation>
-        </message>
-        <message>
-            <source>Privacy and security</source>
-            <translation>Saugumas ir privatumas</translation>
-        </message>
-        <message>
-            <source>App passcode</source>
-            <translation>Paslaugų kodas</translation>
-        </message>
-        <message>
-            <source>Enabled</source>
-            <translation>Įgalinti</translation>
-        </message>
-        <message>
-            <source>Disabled</source>
-            <translation>Neįgaliojus</translation>
-        </message>
-        <message>
-            <source>MEGA accounts</source>
-            <translation>MEGA sąskaitos</translation>
-        </message>
-        <message>
-            <source>Remember sign-in</source>
-            <translation>Atminkite prisijungti</translation>
-        </message>
-        <message>
-            <source>Offline storage unlocked</source>
-            <translation>Neprijungtas saugyklas</translation>
-        </message>
-        <message>
-            <source>Saved on this device</source>
-            <translation>Įrašyta į šį įrenginį</translation>
-        </message>
-        <message>
-            <source>Not saved</source>
-            <translation>Nepaslėpta</translation>
         </message>
     </context>
     <context>
@@ -5525,6 +5485,34 @@ Uždarykite programėlę ir vėl ją atidarykite.</translation>
         <message>
             <source>Unlock offline storage</source>
             <translation>Išblokuoti neaktyvią saugyklą</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>Pervedimai</translation>
+        </message>
+        <message>
+            <source>Transfer speed limits</source>
+            <translation>Perdavimo greitis</translation>
+        </message>
+        <message>
+            <source>Manual transfers on Wi-Fi only</source>
+            <translation>Išmaniniai pervedimai tik Wi-Fi</translation>
+        </message>
+        <message>
+            <source>Continue queue after a failed transfer</source>
+            <translation>Paskui nesėkmingai perkeltas</translation>
+        </message>
+        <message>
+            <source>Parallel queue transfers</source>
+            <translation>Paraleliniai eilės pervedimai</translation>
+        </message>
+        <message>
+            <source>Keep download progress</source>
+            <translation>Skaitykite atsisiųsti</translation>
+        </message>
+        <message>
+            <source>Keep upload progress</source>
+            <translation>Išsaugoti įkėlimo eigą</translation>
         </message>
     </context>
     <context>
@@ -5999,49 +5987,6 @@ Uždarykite programėlę ir vėl ją atidarykite.</translation>
         <message>
             <source>Enter 0 for unlimited speed. Changes apply when the next file starts.</source>
             <translation>Įveskite 0 nelimitetiniam greičiui.</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSettingsPage</name>
-        <message>
-            <source>Transfers</source>
-            <translation>Pervedimai</translation>
-        </message>
-        <message>
-            <source>Download location</source>
-            <translation>Nuodavimo vieta</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Iškrauti</translation>
-        </message>
-        <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.</source>
-            <translation>Įkelti ir atsisiųsti atskirai palaiko failus iki 8 GiB.</translation>
-        </message>
-        <message>
-            <source>Transfer speed limits</source>
-            <translation>Perdavimo greitis</translation>
-        </message>
-        <message>
-            <source>Manual transfers on Wi-Fi only</source>
-            <translation>Išmaniniai pervedimai tik Wi-Fi</translation>
-        </message>
-        <message>
-            <source>Continue queue after a failed transfer</source>
-            <translation>Paskui nesėkmingai perkeltas</translation>
-        </message>
-        <message>
-            <source>Parallel queue transfers</source>
-            <translation>Paraleliniai eilės pervedimai</translation>
-        </message>
-        <message>
-            <source>Keep download progress</source>
-            <translation>Skaitykite atsisiųsti</translation>
-        </message>
-        <message>
-            <source>Keep upload progress</source>
-            <translation>Išsaugoti įkėlimo eigą</translation>
         </message>
     </context>
     <context>

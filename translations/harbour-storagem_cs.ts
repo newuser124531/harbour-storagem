@@ -501,24 +501,12 @@
             <translation>Účet o obnovení</translation>
         </message>
         <message>
-            <source>MEGA account</source>
-            <translation>Účet MEGA</translation>
-        </message>
-        <message>
-            <source>Session</source>
-            <translation>Sedení</translation>
-        </message>
-        <message>
             <source>Remember sign-in</source>
             <translation>Pamatujte se na přihlášku.</translation>
         </message>
         <message>
             <source>Saved on this device</source>
             <translation>Uloženo na tomto zařízení</translation>
-        </message>
-        <message>
-            <source>Set up protected access</source>
-            <translation>Vytvořte chráněný přístup</translation>
         </message>
         <message>
             <source>Active MEGA sessions</source>
@@ -539,6 +527,30 @@
         <message>
             <source>Sign out</source>
             <translation>Přihlásit se</translation>
+        </message>
+        <message>
+            <source>MEGA Account and Security</source>
+            <translation>Účet MEGA a zabezpečení</translation>
+        </message>
+        <message>
+            <source>MEGA accounts</source>
+            <translation>Účetní závěry</translation>
+        </message>
+        <message>
+            <source>Not saved</source>
+            <translation>Nezapravené</translation>
+        </message>
+        <message>
+            <source>App passcode</source>
+            <translation>Úhrn kód aplikace</translation>
+        </message>
+        <message>
+            <source>Enabled</source>
+            <translation>Vypustil</translation>
+        </message>
+        <message>
+            <source>Disabled</source>
+            <translation>Znižující</translation>
         </message>
     </context>
     <context>
@@ -5335,10 +5347,6 @@
             <translation>Nařízení</translation>
         </message>
         <message>
-            <source>Preferences</source>
-            <translation>Předsady</translation>
-        </message>
-        <message>
             <source>Appearance</source>
             <translation>Výsledek</translation>
         </message>
@@ -5347,56 +5355,8 @@
             <translation>Uložení</translation>
         </message>
         <message>
-            <source>Account</source>
-            <translation>Účet</translation>
-        </message>
-        <message>
-            <source>MEGA account</source>
-            <translation>Účet MEGA</translation>
-        </message>
-        <message>
             <source>Language</source>
             <translation>Jazyk</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>Přenosy</translation>
-        </message>
-        <message>
-            <source>Privacy and security</source>
-            <translation>Soukromí a bezpečnost</translation>
-        </message>
-        <message>
-            <source>App passcode</source>
-            <translation>Úhrn kód aplikace</translation>
-        </message>
-        <message>
-            <source>Enabled</source>
-            <translation>Vypustil</translation>
-        </message>
-        <message>
-            <source>Disabled</source>
-            <translation>Znižující</translation>
-        </message>
-        <message>
-            <source>MEGA accounts</source>
-            <translation>Účetní závěry</translation>
-        </message>
-        <message>
-            <source>Remember sign-in</source>
-            <translation>Pamatujte se na přihlášku.</translation>
-        </message>
-        <message>
-            <source>Offline storage unlocked</source>
-            <translation>Nezavřeno offline skladování</translation>
-        </message>
-        <message>
-            <source>Saved on this device</source>
-            <translation>Uloženo na tomto zařízení</translation>
-        </message>
-        <message>
-            <source>Not saved</source>
-            <translation>Nezapravené</translation>
         </message>
     </context>
     <context>
@@ -5525,6 +5485,34 @@ Zavřete aplikaci a znovu ji otevřete.</translation>
         <message>
             <source>Unlock offline storage</source>
             <translation>Odemknout offline ukládání</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>Přenosy</translation>
+        </message>
+        <message>
+            <source>Transfer speed limits</source>
+            <translation>Omezení rychlosti přenosu</translation>
+        </message>
+        <message>
+            <source>Manual transfers on Wi-Fi only</source>
+            <translation>Ruční převod pouze na Wi-Fi</translation>
+        </message>
+        <message>
+            <source>Continue queue after a failed transfer</source>
+            <translation>Po neúspěšném přenosu pokračujte v řadě</translation>
+        </message>
+        <message>
+            <source>Parallel queue transfers</source>
+            <translation>Přenosy v paralelní řadě</translation>
+        </message>
+        <message>
+            <source>Keep download progress</source>
+            <translation>Udržujte pokrok stažení</translation>
+        </message>
+        <message>
+            <source>Keep upload progress</source>
+            <translation>Uchovat průběh nahrávání</translation>
         </message>
     </context>
     <context>
@@ -5999,49 +5987,6 @@ Zavřete aplikaci a znovu ji otevřete.</translation>
         <message>
             <source>Enter 0 for unlimited speed. Changes apply when the next file starts.</source>
             <translation>Vložte 0 pro neomezenou rychlost. Změny se použijí při spuštění dalšího souboru.</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSettingsPage</name>
-        <message>
-            <source>Transfers</source>
-            <translation>Přenosy</translation>
-        </message>
-        <message>
-            <source>Download location</source>
-            <translation>Místo stažení</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Snížení</translation>
-        </message>
-        <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.</source>
-            <translation>Posádky a ukládky podporují soubory až do 8 GiB.</translation>
-        </message>
-        <message>
-            <source>Transfer speed limits</source>
-            <translation>Omezení rychlosti přenosu</translation>
-        </message>
-        <message>
-            <source>Manual transfers on Wi-Fi only</source>
-            <translation>Ruční převod pouze na Wi-Fi</translation>
-        </message>
-        <message>
-            <source>Continue queue after a failed transfer</source>
-            <translation>Po neúspěšném přenosu pokračujte v řadě</translation>
-        </message>
-        <message>
-            <source>Parallel queue transfers</source>
-            <translation>Přenosy v paralelní řadě</translation>
-        </message>
-        <message>
-            <source>Keep download progress</source>
-            <translation>Udržujte pokrok stažení</translation>
-        </message>
-        <message>
-            <source>Keep upload progress</source>
-            <translation>Uchovat průběh nahrávání</translation>
         </message>
     </context>
     <context>

@@ -501,24 +501,12 @@
             <translation>Oppfriskningskonto</translation>
         </message>
         <message>
-            <source>MEGA account</source>
-            <translation>MEGA-konto</translation>
-        </message>
-        <message>
-            <source>Session</source>
-            <translation>Sesjon</translation>
-        </message>
-        <message>
             <source>Remember sign-in</source>
             <translation>Husk å logge inn</translation>
         </message>
         <message>
             <source>Saved on this device</source>
             <translation>Lagret på denne enheten</translation>
-        </message>
-        <message>
-            <source>Set up protected access</source>
-            <translation>Sett opp beskyttet tilgang</translation>
         </message>
         <message>
             <source>Active MEGA sessions</source>
@@ -539,6 +527,30 @@
         <message>
             <source>Sign out</source>
             <translation>Skriv ut</translation>
+        </message>
+        <message>
+            <source>MEGA Account and Security</source>
+            <translation>MEGA-konto og sikkerhet</translation>
+        </message>
+        <message>
+            <source>MEGA accounts</source>
+            <translation>MEGA-kontoer</translation>
+        </message>
+        <message>
+            <source>Not saved</source>
+            <translation>Ikke lagret</translation>
+        </message>
+        <message>
+            <source>App passcode</source>
+            <translation>Apppasskoder</translation>
+        </message>
+        <message>
+            <source>Enabled</source>
+            <translation>Oppgitt</translation>
+        </message>
+        <message>
+            <source>Disabled</source>
+            <translation>Invalid</translation>
         </message>
     </context>
     <context>
@@ -5328,10 +5340,6 @@
             <translation>Innstillinger</translation>
         </message>
         <message>
-            <source>Preferences</source>
-            <translation>Preferanser</translation>
-        </message>
-        <message>
             <source>Appearance</source>
             <translation>Utseende</translation>
         </message>
@@ -5340,56 +5348,8 @@
             <translation>Lagring</translation>
         </message>
         <message>
-            <source>Account</source>
-            <translation>Konto</translation>
-        </message>
-        <message>
-            <source>MEGA account</source>
-            <translation>MEGA-konto</translation>
-        </message>
-        <message>
             <source>Language</source>
             <translation>Språk</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>Overførsler</translation>
-        </message>
-        <message>
-            <source>Privacy and security</source>
-            <translation>Personvern og sikkerhet</translation>
-        </message>
-        <message>
-            <source>App passcode</source>
-            <translation>Apppasskoder</translation>
-        </message>
-        <message>
-            <source>Enabled</source>
-            <translation>Oppgitt</translation>
-        </message>
-        <message>
-            <source>Disabled</source>
-            <translation>Invalid</translation>
-        </message>
-        <message>
-            <source>MEGA accounts</source>
-            <translation>MEGA-kontoer</translation>
-        </message>
-        <message>
-            <source>Remember sign-in</source>
-            <translation>Husk å logge inn</translation>
-        </message>
-        <message>
-            <source>Offline storage unlocked</source>
-            <translation>Offline lagring låst</translation>
-        </message>
-        <message>
-            <source>Saved on this device</source>
-            <translation>Lagret på denne enheten</translation>
-        </message>
-        <message>
-            <source>Not saved</source>
-            <translation>Ikke lagret</translation>
         </message>
     </context>
     <context>
@@ -5518,6 +5478,34 @@ Lukk appen og åpne den på nytt.</translation>
         <message>
             <source>Unlock offline storage</source>
             <translation>Løsning av offline lagring</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>Overførsler</translation>
+        </message>
+        <message>
+            <source>Transfer speed limits</source>
+            <translation>Overføringshastighetsgrenser</translation>
+        </message>
+        <message>
+            <source>Manual transfers on Wi-Fi only</source>
+            <translation>Bare manuelle overføringer via Wi-Fi</translation>
+        </message>
+        <message>
+            <source>Continue queue after a failed transfer</source>
+            <translation>Fortsette kø etter en mislykkede overføring</translation>
+        </message>
+        <message>
+            <source>Parallel queue transfers</source>
+            <translation>Parallel køoverføringer</translation>
+        </message>
+        <message>
+            <source>Keep download progress</source>
+            <translation>Hold nedlasting fremgang</translation>
+        </message>
+        <message>
+            <source>Keep upload progress</source>
+            <translation>Lagre fremdriften for opplastinger</translation>
         </message>
     </context>
     <context>
@@ -5992,49 +5980,6 @@ Lukk appen og åpne den på nytt.</translation>
         <message>
             <source>Enter 0 for unlimited speed. Changes apply when the next file starts.</source>
             <translation>Skriv inn 0 for ubegrenset hastighet. Endringer gjelder når neste fil starter.</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSettingsPage</name>
-        <message>
-            <source>Transfers</source>
-            <translation>Overførsler</translation>
-        </message>
-        <message>
-            <source>Download location</source>
-            <translation>Nedlastingssted</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Nedlastinger</translation>
-        </message>
-        <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.</source>
-            <translation>Individuelle opplastinger og lagre nedlastinger støtter filer opptil 8 GiB. Hold Newuser Storage M åpen under overføringer.</translation>
-        </message>
-        <message>
-            <source>Transfer speed limits</source>
-            <translation>Overføringshastighetsgrenser</translation>
-        </message>
-        <message>
-            <source>Manual transfers on Wi-Fi only</source>
-            <translation>Bare manuelle overføringer via Wi-Fi</translation>
-        </message>
-        <message>
-            <source>Continue queue after a failed transfer</source>
-            <translation>Fortsette kø etter en mislykkede overføring</translation>
-        </message>
-        <message>
-            <source>Parallel queue transfers</source>
-            <translation>Parallel køoverføringer</translation>
-        </message>
-        <message>
-            <source>Keep download progress</source>
-            <translation>Hold nedlasting fremgang</translation>
-        </message>
-        <message>
-            <source>Keep upload progress</source>
-            <translation>Lagre fremdriften for opplastinger</translation>
         </message>
     </context>
     <context>

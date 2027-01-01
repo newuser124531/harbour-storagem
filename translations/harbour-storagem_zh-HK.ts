@@ -501,24 +501,12 @@
             <translation>更新帳戶</translation>
         </message>
         <message>
-            <source>MEGA account</source>
-            <translation>梅加帳戶</translation>
-        </message>
-        <message>
-            <source>Session</source>
-            <translation>議會</translation>
-        </message>
-        <message>
             <source>Remember sign-in</source>
             <translation>記得登錄</translation>
         </message>
         <message>
             <source>Saved on this device</source>
             <translation>在這個裝置上保存</translation>
-        </message>
-        <message>
-            <source>Set up protected access</source>
-            <translation>設定保護的接入</translation>
         </message>
         <message>
             <source>Active MEGA sessions</source>
@@ -539,6 +527,30 @@
         <message>
             <source>Sign out</source>
             <translation>請註冊下載</translation>
+        </message>
+        <message>
+            <source>MEGA Account and Security</source>
+            <translation>MEGA 帳戶與保安</translation>
+        </message>
+        <message>
+            <source>MEGA accounts</source>
+            <translation>超級銀行帳戶</translation>
+        </message>
+        <message>
+            <source>Not saved</source>
+            <translation>沒有保存</translation>
+        </message>
+        <message>
+            <source>App passcode</source>
+            <translation>應用程式密碼</translation>
+        </message>
+        <message>
+            <source>Enabled</source>
+            <translation>已啟動</translation>
+        </message>
+        <message>
+            <source>Disabled</source>
+            <translation>殘疾人</translation>
         </message>
     </context>
     <context>
@@ -5321,10 +5333,6 @@
             <translation>設定</translation>
         </message>
         <message>
-            <source>Preferences</source>
-            <translation>選擇</translation>
-        </message>
-        <message>
             <source>Appearance</source>
             <translation>顯示的外觀</translation>
         </message>
@@ -5333,56 +5341,8 @@
             <translation>存儲時間</translation>
         </message>
         <message>
-            <source>Account</source>
-            <translation>帳戶</translation>
-        </message>
-        <message>
-            <source>MEGA account</source>
-            <translation>梅加帳戶</translation>
-        </message>
-        <message>
             <source>Language</source>
             <translation>語言</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>轉讓</translation>
-        </message>
-        <message>
-            <source>Privacy and security</source>
-            <translation>隱私與安全</translation>
-        </message>
-        <message>
-            <source>App passcode</source>
-            <translation>應用程式密碼</translation>
-        </message>
-        <message>
-            <source>Enabled</source>
-            <translation>已啟動</translation>
-        </message>
-        <message>
-            <source>Disabled</source>
-            <translation>殘疾人</translation>
-        </message>
-        <message>
-            <source>MEGA accounts</source>
-            <translation>超級銀行帳戶</translation>
-        </message>
-        <message>
-            <source>Remember sign-in</source>
-            <translation>記得登錄</translation>
-        </message>
-        <message>
-            <source>Offline storage unlocked</source>
-            <translation>沒有網路存儲</translation>
-        </message>
-        <message>
-            <source>Saved on this device</source>
-            <translation>在這個裝置上保存</translation>
-        </message>
-        <message>
-            <source>Not saved</source>
-            <translation>沒有保存</translation>
         </message>
     </context>
     <context>
@@ -5511,6 +5471,34 @@ Close and reopen the app.</source>
         <message>
             <source>Unlock offline storage</source>
             <translation>關閉無線存儲</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>轉讓</translation>
+        </message>
+        <message>
+            <source>Transfer speed limits</source>
+            <translation>轉移速度限制</translation>
+        </message>
+        <message>
+            <source>Manual transfers on Wi-Fi only</source>
+            <translation>只有使用Wi-Fi的手動轉移</translation>
+        </message>
+        <message>
+            <source>Continue queue after a failed transfer</source>
+            <translation>轉移失敗後繼續排隊</translation>
+        </message>
+        <message>
+            <source>Parallel queue transfers</source>
+            <translation>隨行排隊轉移</translation>
+        </message>
+        <message>
+            <source>Keep download progress</source>
+            <translation>繼續下載進步</translation>
+        </message>
+        <message>
+            <source>Keep upload progress</source>
+            <translation>保留上載進度</translation>
         </message>
     </context>
     <context>
@@ -5985,49 +5973,6 @@ Close and reopen the app.</source>
         <message>
             <source>Enter 0 for unlimited speed. Changes apply when the next file starts.</source>
             <translation>輸入0以表示無限速度. 下一檔開始時,會發生變更.</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSettingsPage</name>
-        <message>
-            <source>Transfers</source>
-            <translation>轉讓</translation>
-        </message>
-        <message>
-            <source>Download location</source>
-            <translation>下載位置</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>接下來</translation>
-        </message>
-        <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.</source>
-            <translation>存儲檔案支持高達8Gb的文件.</translation>
-        </message>
-        <message>
-            <source>Transfer speed limits</source>
-            <translation>轉移速度限制</translation>
-        </message>
-        <message>
-            <source>Manual transfers on Wi-Fi only</source>
-            <translation>只有使用Wi-Fi的手動轉移</translation>
-        </message>
-        <message>
-            <source>Continue queue after a failed transfer</source>
-            <translation>轉移失敗後繼續排隊</translation>
-        </message>
-        <message>
-            <source>Parallel queue transfers</source>
-            <translation>隨行排隊轉移</translation>
-        </message>
-        <message>
-            <source>Keep download progress</source>
-            <translation>繼續下載進步</translation>
-        </message>
-        <message>
-            <source>Keep upload progress</source>
-            <translation>保留上載進度</translation>
         </message>
     </context>
     <context>

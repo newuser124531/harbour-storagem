@@ -3,6 +3,7 @@ import Sailfish.Silica 1.0
 import "../components"
 
 Page {
+    Rectangle { anchors.fill: parent; color: app.canvasColor; z: -1 }
     SilicaFlickable {
         anchors { fill: parent; topMargin: app.topSafeInset; bottomMargin: app.bottomSafeInset }
         contentHeight: body.height + Theme.paddingLarge
@@ -39,6 +40,43 @@ Page {
                 detail: liveAccount.offlineReady ? liveAccount.offlineUsageText : qsTr("Unlock offline storage")
                 enabled: liveAccount.offlineReady && !liveAccount.busy
                 onClicked: pageStack.push(Qt.resolvedUrl("OfflineLimitDialog.qml"))
+            }
+
+            WorkspaceSection { text: qsTr("Transfers") }
+            HubRow {
+                kind: "settings"
+                title: qsTr("Transfer speed limits")
+                onClicked: pageStack.push(Qt.resolvedUrl("TransferLimitsDialog.qml"))
+            }
+            TextSwitch {
+                width: parent.width
+                text: qsTr("Manual transfers on Wi-Fi only")
+                checked: uiPrefs.wifiTransfers
+                onCheckedChanged: if (checked !== uiPrefs.wifiTransfers) uiPrefs.wifiTransfers = checked
+            }
+            TextSwitch {
+                width: parent.width
+                text: qsTr("Continue queue after a failed transfer")
+                checked: uiPrefs.skipFailedTransfers
+                onCheckedChanged: if (checked !== uiPrefs.skipFailedTransfers) uiPrefs.skipFailedTransfers = checked
+            }
+            TextSwitch {
+                width: parent.width
+                text: qsTr("Parallel queue transfers")
+                checked: uiPrefs.parallelTransfers
+                onCheckedChanged: if (checked !== uiPrefs.parallelTransfers) uiPrefs.parallelTransfers = checked
+            }
+            TextSwitch {
+                width: parent.width
+                text: qsTr("Keep download progress")
+                checked: uiPrefs.resumeQueuedDownloads
+                onCheckedChanged: if (checked !== uiPrefs.resumeQueuedDownloads) uiPrefs.resumeQueuedDownloads = checked
+            }
+            TextSwitch {
+                width: parent.width
+                text: qsTr("Keep upload progress")
+                checked: uiPrefs.resumeQueuedUploads
+                onCheckedChanged: if (checked !== uiPrefs.resumeQueuedUploads) uiPrefs.resumeQueuedUploads = checked
             }
         }
         VerticalScrollDecorator {}

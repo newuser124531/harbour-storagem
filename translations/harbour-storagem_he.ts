@@ -501,24 +501,12 @@
             <translation>חשבון חידוש</translation>
         </message>
         <message>
-            <source>MEGA account</source>
-            <translation>חשבון MEGA</translation>
-        </message>
-        <message>
-            <source>Session</source>
-            <translation>הפגישה</translation>
-        </message>
-        <message>
             <source>Remember sign-in</source>
             <translation>זכור חישוב.</translation>
         </message>
         <message>
             <source>Saved on this device</source>
             <translation>נשמר על המכשיר הזה</translation>
-        </message>
-        <message>
-            <source>Set up protected access</source>
-            <translation>להגדיר גישה מוגנת</translation>
         </message>
         <message>
             <source>Active MEGA sessions</source>
@@ -539,6 +527,30 @@
         <message>
             <source>Sign out</source>
             <translation>תירשם</translation>
+        </message>
+        <message>
+            <source>MEGA Account and Security</source>
+            <translation>חשבון MEGA ואבטחה</translation>
+        </message>
+        <message>
+            <source>MEGA accounts</source>
+            <translation>חשבונות MEGA</translation>
+        </message>
+        <message>
+            <source>Not saved</source>
+            <translation>לא נשמר</translation>
+        </message>
+        <message>
+            <source>App passcode</source>
+            <translation>קוד הסיסמה של האפליקציה</translation>
+        </message>
+        <message>
+            <source>Enabled</source>
+            <translation>אפשרות</translation>
+        </message>
+        <message>
+            <source>Disabled</source>
+            <translation>מוגבלים</translation>
         </message>
     </context>
     <context>
@@ -5328,10 +5340,6 @@
             <translation>הגדרות</translation>
         </message>
         <message>
-            <source>Preferences</source>
-            <translation>העדפות</translation>
-        </message>
-        <message>
             <source>Appearance</source>
             <translation>מראה</translation>
         </message>
@@ -5340,56 +5348,8 @@
             <translation>אחסון</translation>
         </message>
         <message>
-            <source>Account</source>
-            <translation>חשבון</translation>
-        </message>
-        <message>
-            <source>MEGA account</source>
-            <translation>חשבון MEGA</translation>
-        </message>
-        <message>
             <source>Language</source>
             <translation>שפה</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>העברות</translation>
-        </message>
-        <message>
-            <source>Privacy and security</source>
-            <translation>פרטיות וביטחון</translation>
-        </message>
-        <message>
-            <source>App passcode</source>
-            <translation>קוד הסיסמה של האפליקציה</translation>
-        </message>
-        <message>
-            <source>Enabled</source>
-            <translation>אפשרות</translation>
-        </message>
-        <message>
-            <source>Disabled</source>
-            <translation>מוגבלים</translation>
-        </message>
-        <message>
-            <source>MEGA accounts</source>
-            <translation>חשבונות MEGA</translation>
-        </message>
-        <message>
-            <source>Remember sign-in</source>
-            <translation>זכור חישוב.</translation>
-        </message>
-        <message>
-            <source>Offline storage unlocked</source>
-            <translation>אחסון מקוון פתוח</translation>
-        </message>
-        <message>
-            <source>Saved on this device</source>
-            <translation>נשמר על המכשיר הזה</translation>
-        </message>
-        <message>
-            <source>Not saved</source>
-            <translation>לא נשמר</translation>
         </message>
     </context>
     <context>
@@ -5518,6 +5478,34 @@ Close and reopen the app.</source>
         <message>
             <source>Unlock offline storage</source>
             <translation>פותח אחסון מקוון</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>העברות</translation>
+        </message>
+        <message>
+            <source>Transfer speed limits</source>
+            <translation>גבולות מהירות העברה</translation>
+        </message>
+        <message>
+            <source>Manual transfers on Wi-Fi only</source>
+            <translation>העברת ידנית רק באמצעות Wi-Fi</translation>
+        </message>
+        <message>
+            <source>Continue queue after a failed transfer</source>
+            <translation>המשך בתור לאחר העברה לא נכשלה</translation>
+        </message>
+        <message>
+            <source>Parallel queue transfers</source>
+            <translation>העברות בשורה מקבילת</translation>
+        </message>
+        <message>
+            <source>Keep download progress</source>
+            <translation>תמשיך להוריד את התקדמות</translation>
+        </message>
+        <message>
+            <source>Keep upload progress</source>
+            <translation>שמירת התקדמות ההעלאה</translation>
         </message>
     </context>
     <context>
@@ -5992,49 +5980,6 @@ Close and reopen the app.</source>
         <message>
             <source>Enter 0 for unlimited speed. Changes apply when the next file starts.</source>
             <translation>הכניס את 0 עבור מהירות בלתי מוגבלת. השינויים מתיישבים כאשר הקובץ הבא מתחיל.</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSettingsPage</name>
-        <message>
-            <source>Transfers</source>
-            <translation>העברות</translation>
-        </message>
-        <message>
-            <source>Download location</source>
-            <translation>מיקום הורדה</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>הורדות</translation>
-        </message>
-        <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.</source>
-            <translation>העלימות בודדים ועיצובים מאוחרים תומכים בקבצים עד 8 ג'י.</translation>
-        </message>
-        <message>
-            <source>Transfer speed limits</source>
-            <translation>גבולות מהירות העברה</translation>
-        </message>
-        <message>
-            <source>Manual transfers on Wi-Fi only</source>
-            <translation>העברת ידנית רק באמצעות Wi-Fi</translation>
-        </message>
-        <message>
-            <source>Continue queue after a failed transfer</source>
-            <translation>המשך בתור לאחר העברה לא נכשלה</translation>
-        </message>
-        <message>
-            <source>Parallel queue transfers</source>
-            <translation>העברות בשורה מקבילת</translation>
-        </message>
-        <message>
-            <source>Keep download progress</source>
-            <translation>תמשיך להוריד את התקדמות</translation>
-        </message>
-        <message>
-            <source>Keep upload progress</source>
-            <translation>שמירת התקדמות ההעלאה</translation>
         </message>
     </context>
     <context>

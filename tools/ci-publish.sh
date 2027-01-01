@@ -90,7 +90,7 @@ if [ -z "$release" ]; then
 This Harbour candidate includes the validator report, the ARM64 RPM, and the corresponding source.
 
 - Media plays using Qt Multimedia. The in-app photo editor can save an edit as a MEGA version or a copy.
-- PDFs open in a compatible system viewer. Sync runs while Storage M is open. Profile cleanup uses the Storage M passcode.
+- PDFs open in the in-app reader. Sync runs while Storage M is open. Profile cleanup uses the Storage M passcode.
 
 Jolla device testing and Store QA are pending.
 NOTES

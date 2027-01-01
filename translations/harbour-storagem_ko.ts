@@ -501,24 +501,12 @@
             <translation>리프레저 계좌</translation>
         </message>
         <message>
-            <source>MEGA account</source>
-            <translation>메가 계좌</translation>
-        </message>
-        <message>
-            <source>Session</source>
-            <translation>회의</translation>
-        </message>
-        <message>
             <source>Remember sign-in</source>
             <translation>로그인 기억하세요</translation>
         </message>
         <message>
             <source>Saved on this device</source>
             <translation>이 장치에 저장</translation>
-        </message>
-        <message>
-            <source>Set up protected access</source>
-            <translation>보호된 접근을 설정</translation>
         </message>
         <message>
             <source>Active MEGA sessions</source>
@@ -539,6 +527,30 @@
         <message>
             <source>Sign out</source>
             <translation>출입</translation>
+        </message>
+        <message>
+            <source>MEGA Account and Security</source>
+            <translation>MEGA 계정 및 보안</translation>
+        </message>
+        <message>
+            <source>MEGA accounts</source>
+            <translation>메가 계좌</translation>
+        </message>
+        <message>
+            <source>Not saved</source>
+            <translation>저장되지 않았습니다</translation>
+        </message>
+        <message>
+            <source>App passcode</source>
+            <translation>앱 암호</translation>
+        </message>
+        <message>
+            <source>Enabled</source>
+            <translation>허용</translation>
+        </message>
+        <message>
+            <source>Disabled</source>
+            <translation>장애인</translation>
         </message>
     </context>
     <context>
@@ -5321,10 +5333,6 @@
             <translation>설정</translation>
         </message>
         <message>
-            <source>Preferences</source>
-            <translation>우선순위</translation>
-        </message>
-        <message>
             <source>Appearance</source>
             <translation>외모</translation>
         </message>
@@ -5333,56 +5341,8 @@
             <translation>저장</translation>
         </message>
         <message>
-            <source>Account</source>
-            <translation>계정</translation>
-        </message>
-        <message>
-            <source>MEGA account</source>
-            <translation>메가 계좌</translation>
-        </message>
-        <message>
             <source>Language</source>
             <translation>언어</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>환승</translation>
-        </message>
-        <message>
-            <source>Privacy and security</source>
-            <translation>개인 정보 보호 및 보안</translation>
-        </message>
-        <message>
-            <source>App passcode</source>
-            <translation>앱 암호</translation>
-        </message>
-        <message>
-            <source>Enabled</source>
-            <translation>허용</translation>
-        </message>
-        <message>
-            <source>Disabled</source>
-            <translation>장애인</translation>
-        </message>
-        <message>
-            <source>MEGA accounts</source>
-            <translation>메가 계좌</translation>
-        </message>
-        <message>
-            <source>Remember sign-in</source>
-            <translation>로그인 기억하세요</translation>
-        </message>
-        <message>
-            <source>Offline storage unlocked</source>
-            <translation>오프라인 저장 장치가 잠금되지 않았습니다</translation>
-        </message>
-        <message>
-            <source>Saved on this device</source>
-            <translation>이 장치에 저장</translation>
-        </message>
-        <message>
-            <source>Not saved</source>
-            <translation>저장되지 않았습니다</translation>
         </message>
     </context>
     <context>
@@ -5511,6 +5471,34 @@ Close and reopen the app.</source>
         <message>
             <source>Unlock offline storage</source>
             <translation>오프라인 저장소를 잠금 해제</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>환승</translation>
+        </message>
+        <message>
+            <source>Transfer speed limits</source>
+            <translation>전송 속도 제한</translation>
+        </message>
+        <message>
+            <source>Manual transfers on Wi-Fi only</source>
+            <translation>와이파이에서만 수동 전송</translation>
+        </message>
+        <message>
+            <source>Continue queue after a failed transfer</source>
+            <translation>실패한 전송 후 계속 대기열</translation>
+        </message>
+        <message>
+            <source>Parallel queue transfers</source>
+            <translation>병렬열 전송</translation>
+        </message>
+        <message>
+            <source>Keep download progress</source>
+            <translation>다운로드 진행을 계속하십시오</translation>
+        </message>
+        <message>
+            <source>Keep upload progress</source>
+            <translation>업로드 진행 상태 저장</translation>
         </message>
     </context>
     <context>
@@ -5985,49 +5973,6 @@ Close and reopen the app.</source>
         <message>
             <source>Enter 0 for unlimited speed. Changes apply when the next file starts.</source>
             <translation>무제한 속도로 0을 입력합니다. 다음 파일 시작 시 변경이 적용됩니다.</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSettingsPage</name>
-        <message>
-            <source>Transfers</source>
-            <translation>환승</translation>
-        </message>
-        <message>
-            <source>Download location</source>
-            <translation>다운로드 위치</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>다운로드</translation>
-        </message>
-        <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.</source>
-            <translation>개인 업로드 및 저장된 다운로드는 8 GiB까지의 파일을 지원합니다. 전송 중에 메가피쉬를 열려있게하십시오.</translation>
-        </message>
-        <message>
-            <source>Transfer speed limits</source>
-            <translation>전송 속도 제한</translation>
-        </message>
-        <message>
-            <source>Manual transfers on Wi-Fi only</source>
-            <translation>와이파이에서만 수동 전송</translation>
-        </message>
-        <message>
-            <source>Continue queue after a failed transfer</source>
-            <translation>실패한 전송 후 계속 대기열</translation>
-        </message>
-        <message>
-            <source>Parallel queue transfers</source>
-            <translation>병렬열 전송</translation>
-        </message>
-        <message>
-            <source>Keep download progress</source>
-            <translation>다운로드 진행을 계속하십시오</translation>
-        </message>
-        <message>
-            <source>Keep upload progress</source>
-            <translation>업로드 진행 상태 저장</translation>
         </message>
     </context>
     <context>

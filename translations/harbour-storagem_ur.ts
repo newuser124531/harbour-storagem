@@ -501,24 +501,12 @@
             <translation>تازہ کاری اکاؤنٹ</translation>
         </message>
         <message>
-            <source>MEGA account</source>
-            <translation>میگا اکاؤنٹ</translation>
-        </message>
-        <message>
-            <source>Session</source>
-            <translation>اجلاس</translation>
-        </message>
-        <message>
             <source>Remember sign-in</source>
             <translation>سائن ان یاد رکھیں</translation>
         </message>
         <message>
             <source>Saved on this device</source>
             <translation>اس آلہ پر محفوظ</translation>
-        </message>
-        <message>
-            <source>Set up protected access</source>
-            <translation>محفوظ رسائی قائم کریں</translation>
         </message>
         <message>
             <source>Active MEGA sessions</source>
@@ -539,6 +527,30 @@
         <message>
             <source>Sign out</source>
             <translation>دستخط کریں</translation>
+        </message>
+        <message>
+            <source>MEGA Account and Security</source>
+            <translation>MEGA اکاؤنٹ اور سیکیورٹی</translation>
+        </message>
+        <message>
+            <source>MEGA accounts</source>
+            <translation>میگا اکاؤنٹس</translation>
+        </message>
+        <message>
+            <source>Not saved</source>
+            <translation>محفوظ نہیں</translation>
+        </message>
+        <message>
+            <source>App passcode</source>
+            <translation>ایپ پاس کوڈ</translation>
+        </message>
+        <message>
+            <source>Enabled</source>
+            <translation>قابل بنائی گئی</translation>
+        </message>
+        <message>
+            <source>Disabled</source>
+            <translation>معذور</translation>
         </message>
     </context>
     <context>
@@ -5328,10 +5340,6 @@
             <translation>ترتیبات</translation>
         </message>
         <message>
-            <source>Preferences</source>
-            <translation>ترجیحات</translation>
-        </message>
-        <message>
             <source>Appearance</source>
             <translation>ظاہری شکل</translation>
         </message>
@@ -5340,56 +5348,8 @@
             <translation>ذخیرہ</translation>
         </message>
         <message>
-            <source>Account</source>
-            <translation>اکاؤنٹ</translation>
-        </message>
-        <message>
-            <source>MEGA account</source>
-            <translation>میگا اکاؤنٹ</translation>
-        </message>
-        <message>
             <source>Language</source>
             <translation>زبان</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>منتقلی</translation>
-        </message>
-        <message>
-            <source>Privacy and security</source>
-            <translation>رازداری اور سلامتی</translation>
-        </message>
-        <message>
-            <source>App passcode</source>
-            <translation>ایپ پاس کوڈ</translation>
-        </message>
-        <message>
-            <source>Enabled</source>
-            <translation>قابل بنائی گئی</translation>
-        </message>
-        <message>
-            <source>Disabled</source>
-            <translation>معذور</translation>
-        </message>
-        <message>
-            <source>MEGA accounts</source>
-            <translation>میگا اکاؤنٹس</translation>
-        </message>
-        <message>
-            <source>Remember sign-in</source>
-            <translation>سائن ان یاد رکھیں</translation>
-        </message>
-        <message>
-            <source>Offline storage unlocked</source>
-            <translation>آف لائن اسٹوریج غیر مقفل</translation>
-        </message>
-        <message>
-            <source>Saved on this device</source>
-            <translation>اس آلہ پر محفوظ</translation>
-        </message>
-        <message>
-            <source>Not saved</source>
-            <translation>محفوظ نہیں</translation>
         </message>
     </context>
     <context>
@@ -5518,6 +5478,34 @@ Close and reopen the app.</source>
         <message>
             <source>Unlock offline storage</source>
             <translation>آف لائن اسٹوریج کو غیر مقفل کریں</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>منتقلی</translation>
+        </message>
+        <message>
+            <source>Transfer speed limits</source>
+            <translation>منتقلی کی رفتار کی حد</translation>
+        </message>
+        <message>
+            <source>Manual transfers on Wi-Fi only</source>
+            <translation>صرف وائی فائی پر دستی ٹرانسفر</translation>
+        </message>
+        <message>
+            <source>Continue queue after a failed transfer</source>
+            <translation>ناکام منتقلی کے بعد قطار جاری رکھیں</translation>
+        </message>
+        <message>
+            <source>Parallel queue transfers</source>
+            <translation>متوازی قطار کی منتقلیاں</translation>
+        </message>
+        <message>
+            <source>Keep download progress</source>
+            <translation>ڈاؤن لوڈ کی ترقی کو جاری رکھیں</translation>
+        </message>
+        <message>
+            <source>Keep upload progress</source>
+            <translation>اپ لوڈ کی پیش رفت محفوظ کریں</translation>
         </message>
     </context>
     <context>
@@ -5992,49 +5980,6 @@ Close and reopen the app.</source>
         <message>
             <source>Enter 0 for unlimited speed. Changes apply when the next file starts.</source>
             <translation>لامحدود رفتار کے لئے 0 درج کریں۔ جب اگلی فائل شروع ہوتی ہے تو تبدیلیاں لاگو ہوتی ہیں۔</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSettingsPage</name>
-        <message>
-            <source>Transfers</source>
-            <translation>منتقلی</translation>
-        </message>
-        <message>
-            <source>Download location</source>
-            <translation>ڈاؤن لوڈ کی جگہ</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>ڈاؤن لوڈ</translation>
-        </message>
-        <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.</source>
-            <translation>انفرادی اپ لوڈ اور محفوظ ڈاؤن لوڈ 8 GiB تک کی فائلوں کی حمایت کرتے ہیں. منتقلی کے دوران میگا فش کو کھلا رکھیں.</translation>
-        </message>
-        <message>
-            <source>Transfer speed limits</source>
-            <translation>منتقلی کی رفتار کی حد</translation>
-        </message>
-        <message>
-            <source>Manual transfers on Wi-Fi only</source>
-            <translation>صرف وائی فائی پر دستی ٹرانسفر</translation>
-        </message>
-        <message>
-            <source>Continue queue after a failed transfer</source>
-            <translation>ناکام منتقلی کے بعد قطار جاری رکھیں</translation>
-        </message>
-        <message>
-            <source>Parallel queue transfers</source>
-            <translation>متوازی قطار کی منتقلیاں</translation>
-        </message>
-        <message>
-            <source>Keep download progress</source>
-            <translation>ڈاؤن لوڈ کی ترقی کو جاری رکھیں</translation>
-        </message>
-        <message>
-            <source>Keep upload progress</source>
-            <translation>اپ لوڈ کی پیش رفت محفوظ کریں</translation>
         </message>
     </context>
     <context>

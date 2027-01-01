@@ -501,24 +501,12 @@
             <translation>Λογαριασμός αναζωογόνησης</translation>
         </message>
         <message>
-            <source>MEGA account</source>
-            <translation>Λογαριασμός MEGA</translation>
-        </message>
-        <message>
-            <source>Session</source>
-            <translation>Συνεδρίαση</translation>
-        </message>
-        <message>
             <source>Remember sign-in</source>
             <translation>Θυμηθείτε να εγγραφείτε.</translation>
         </message>
         <message>
             <source>Saved on this device</source>
             <translation>Αποθηκευμένο σε αυτή τη συσκευή</translation>
-        </message>
-        <message>
-            <source>Set up protected access</source>
-            <translation>Εγκαταστήστε προστατευμένη πρόσβαση</translation>
         </message>
         <message>
             <source>Active MEGA sessions</source>
@@ -539,6 +527,30 @@
         <message>
             <source>Sign out</source>
             <translation>Υπογράψτε .</translation>
+        </message>
+        <message>
+            <source>MEGA Account and Security</source>
+            <translation>Λογαριασμός MEGA και ασφάλεια</translation>
+        </message>
+        <message>
+            <source>MEGA accounts</source>
+            <translation>Λογαριασμοί MEGA</translation>
+        </message>
+        <message>
+            <source>Not saved</source>
+            <translation>Δεν έχει αποθηκευτεί</translation>
+        </message>
+        <message>
+            <source>App passcode</source>
+            <translation>Κώδικας πρόσβασης της εφαρμογής</translation>
+        </message>
+        <message>
+            <source>Enabled</source>
+            <translation>Επιτρέπεται</translation>
+        </message>
+        <message>
+            <source>Disabled</source>
+            <translation>Αναπηρία</translation>
         </message>
     </context>
     <context>
@@ -5328,10 +5340,6 @@
             <translation>Ρυθμίσεις</translation>
         </message>
         <message>
-            <source>Preferences</source>
-            <translation>Προτιμήσεις</translation>
-        </message>
-        <message>
             <source>Appearance</source>
             <translation>Εμφάνιση</translation>
         </message>
@@ -5340,56 +5348,8 @@
             <translation>Αποθήκευση</translation>
         </message>
         <message>
-            <source>Account</source>
-            <translation>Λογαριασμός</translation>
-        </message>
-        <message>
-            <source>MEGA account</source>
-            <translation>Λογαριασμός MEGA</translation>
-        </message>
-        <message>
             <source>Language</source>
             <translation>Γλώσσα</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>Μεταφορές</translation>
-        </message>
-        <message>
-            <source>Privacy and security</source>
-            <translation>Προσωπικότητα και ασφάλεια</translation>
-        </message>
-        <message>
-            <source>App passcode</source>
-            <translation>Κώδικας πρόσβασης της εφαρμογής</translation>
-        </message>
-        <message>
-            <source>Enabled</source>
-            <translation>Επιτρέπεται</translation>
-        </message>
-        <message>
-            <source>Disabled</source>
-            <translation>Αναπηρία</translation>
-        </message>
-        <message>
-            <source>MEGA accounts</source>
-            <translation>Λογαριασμοί MEGA</translation>
-        </message>
-        <message>
-            <source>Remember sign-in</source>
-            <translation>Θυμηθείτε να εγγραφείτε.</translation>
-        </message>
-        <message>
-            <source>Offline storage unlocked</source>
-            <translation>Αποκλεισμένη αποθήκευση εκτός σύνδεσης</translation>
-        </message>
-        <message>
-            <source>Saved on this device</source>
-            <translation>Αποθηκευμένο σε αυτή τη συσκευή</translation>
-        </message>
-        <message>
-            <source>Not saved</source>
-            <translation>Δεν έχει αποθηκευτεί</translation>
         </message>
     </context>
     <context>
@@ -5518,6 +5478,34 @@ Close and reopen the app.</source>
         <message>
             <source>Unlock offline storage</source>
             <translation>Ανοίξτε την αποθήκευση εκτός σύνδεσης</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>Μεταφορές</translation>
+        </message>
+        <message>
+            <source>Transfer speed limits</source>
+            <translation>Συγκράτησης των ταχυτήτων μεταφοράς</translation>
+        </message>
+        <message>
+            <source>Manual transfers on Wi-Fi only</source>
+            <translation>Εγχειρικές μεταβιβάσεις μόνο μέσω Wi-Fi</translation>
+        </message>
+        <message>
+            <source>Continue queue after a failed transfer</source>
+            <translation>Συνεχίστε την ουρά μετά από αποτυχημένη μεταφορά</translation>
+        </message>
+        <message>
+            <source>Parallel queue transfers</source>
+            <translation>Παράλληλες μεταβιβάσεις σε ουρά</translation>
+        </message>
+        <message>
+            <source>Keep download progress</source>
+            <translation>Συνεχίστε την εξέλιξη της λήψης</translation>
+        </message>
+        <message>
+            <source>Keep upload progress</source>
+            <translation>Διατήρηση προόδου μεταφόρτωσης</translation>
         </message>
     </context>
     <context>
@@ -5992,49 +5980,6 @@ Close and reopen the app.</source>
         <message>
             <source>Enter 0 for unlimited speed. Changes apply when the next file starts.</source>
             <translation>Εισάγετε 0 για απεριόριστη ταχύτητα. Οι αλλαγές ισχύουν όταν ξεκινά το επόμενο αρχείο.</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSettingsPage</name>
-        <message>
-            <source>Transfers</source>
-            <translation>Μεταφορές</translation>
-        </message>
-        <message>
-            <source>Download location</source>
-            <translation>Τοποθεσία λήψης</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Κατεβάσεις</translation>
-        </message>
-        <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.</source>
-            <translation>Οι επιμέρους μεταφορές και οι αποθηκευμένες μεταφορές υποστηρίζουν αρχεία έως 8 GiB. Κρατήστε το Newuser Storage M ανοιχτό κατά τη διάρκεια των μεταβιβάσεων.</translation>
-        </message>
-        <message>
-            <source>Transfer speed limits</source>
-            <translation>Συγκράτησης των ταχυτήτων μεταφοράς</translation>
-        </message>
-        <message>
-            <source>Manual transfers on Wi-Fi only</source>
-            <translation>Εγχειρικές μεταβιβάσεις μόνο μέσω Wi-Fi</translation>
-        </message>
-        <message>
-            <source>Continue queue after a failed transfer</source>
-            <translation>Συνεχίστε την ουρά μετά από αποτυχημένη μεταφορά</translation>
-        </message>
-        <message>
-            <source>Parallel queue transfers</source>
-            <translation>Παράλληλες μεταβιβάσεις σε ουρά</translation>
-        </message>
-        <message>
-            <source>Keep download progress</source>
-            <translation>Συνεχίστε την εξέλιξη της λήψης</translation>
-        </message>
-        <message>
-            <source>Keep upload progress</source>
-            <translation>Διατήρηση προόδου μεταφόρτωσης</translation>
         </message>
     </context>
     <context>

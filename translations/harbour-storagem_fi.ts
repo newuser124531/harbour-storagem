@@ -501,24 +501,12 @@
             <translation>Uusiutustili</translation>
         </message>
         <message>
-            <source>MEGA account</source>
-            <translation>MEGA-tili</translation>
-        </message>
-        <message>
-            <source>Session</source>
-            <translation>Kokous</translation>
-        </message>
-        <message>
             <source>Remember sign-in</source>
             <translation>Muista kirjautua .</translation>
         </message>
         <message>
             <source>Saved on this device</source>
             <translation>Tämä laitteen tallennus</translation>
-        </message>
-        <message>
-            <source>Set up protected access</source>
-            <translation>Aseta suojattu pääsy</translation>
         </message>
         <message>
             <source>Active MEGA sessions</source>
@@ -539,6 +527,30 @@
         <message>
             <source>Sign out</source>
             <translation>- Kirjoita ulos .</translation>
+        </message>
+        <message>
+            <source>MEGA Account and Security</source>
+            <translation>MEGA-tili ja suojaus</translation>
+        </message>
+        <message>
+            <source>MEGA accounts</source>
+            <translation>MEGA-tilinpäätöksiä</translation>
+        </message>
+        <message>
+            <source>Not saved</source>
+            <translation>Ei ole tallennettu</translation>
+        </message>
+        <message>
+            <source>App passcode</source>
+            <translation>Sovelluksen salasana</translation>
+        </message>
+        <message>
+            <source>Enabled</source>
+            <translation>Voima</translation>
+        </message>
+        <message>
+            <source>Disabled</source>
+            <translation>Vammaiset</translation>
         </message>
     </context>
     <context>
@@ -5328,10 +5340,6 @@
             <translation>Asetukset</translation>
         </message>
         <message>
-            <source>Preferences</source>
-            <translation>Ehdotukset</translation>
-        </message>
-        <message>
             <source>Appearance</source>
             <translation>Näytös</translation>
         </message>
@@ -5340,56 +5348,8 @@
             <translation>Säilytys</translation>
         </message>
         <message>
-            <source>Account</source>
-            <translation>Tili</translation>
-        </message>
-        <message>
-            <source>MEGA account</source>
-            <translation>MEGA-tili</translation>
-        </message>
-        <message>
             <source>Language</source>
             <translation>Kieli</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>Siirrot</translation>
-        </message>
-        <message>
-            <source>Privacy and security</source>
-            <translation>Yksityisyys ja turvallisuus</translation>
-        </message>
-        <message>
-            <source>App passcode</source>
-            <translation>Sovelluksen salasana</translation>
-        </message>
-        <message>
-            <source>Enabled</source>
-            <translation>Voima</translation>
-        </message>
-        <message>
-            <source>Disabled</source>
-            <translation>Vammaiset</translation>
-        </message>
-        <message>
-            <source>MEGA accounts</source>
-            <translation>MEGA-tilinpäätöksiä</translation>
-        </message>
-        <message>
-            <source>Remember sign-in</source>
-            <translation>Muista kirjautua .</translation>
-        </message>
-        <message>
-            <source>Offline storage unlocked</source>
-            <translation>Offline-varastointi lukittu</translation>
-        </message>
-        <message>
-            <source>Saved on this device</source>
-            <translation>Tämä laitteen tallennus</translation>
-        </message>
-        <message>
-            <source>Not saved</source>
-            <translation>Ei ole tallennettu</translation>
         </message>
     </context>
     <context>
@@ -5518,6 +5478,34 @@ Sulje sovellus ja avaa se uudelleen.</translation>
         <message>
             <source>Unlock offline storage</source>
             <translation>Lukkaa offline-laitos</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>Siirrot</translation>
+        </message>
+        <message>
+            <source>Transfer speed limits</source>
+            <translation>Siirtosopeusrajat</translation>
+        </message>
+        <message>
+            <source>Manual transfers on Wi-Fi only</source>
+            <translation>Käsikirjoitukset vain Wi-Fi:llä</translation>
+        </message>
+        <message>
+            <source>Continue queue after a failed transfer</source>
+            <translation>Jatka jonossa epäonnistuneen siirron jälkeen</translation>
+        </message>
+        <message>
+            <source>Parallel queue transfers</source>
+            <translation>Jäljellä olevia siirtoja</translation>
+        </message>
+        <message>
+            <source>Keep download progress</source>
+            <translation>Jatka latauksen edistymistä</translation>
+        </message>
+        <message>
+            <source>Keep upload progress</source>
+            <translation>Tallenna lähetyksen eteneminen</translation>
         </message>
     </context>
     <context>
@@ -5992,49 +5980,6 @@ Sulje sovellus ja avaa se uudelleen.</translation>
         <message>
             <source>Enter 0 for unlimited speed. Changes apply when the next file starts.</source>
             <translation>Valitse 0 rajoittamattoman nopeuden vuoksi. Muutokset ovat voimassa seuraavan tiedoston käynnistymisen yhteydessä.</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSettingsPage</name>
-        <message>
-            <source>Transfers</source>
-            <translation>Siirrot</translation>
-        </message>
-        <message>
-            <source>Download location</source>
-            <translation>Ladatapaikka</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Laskelu</translation>
-        </message>
-        <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.</source>
-            <translation>Yksittäiset lataukset ja tallennukset tukevat jopa 8 GiB:n tiedostoja.</translation>
-        </message>
-        <message>
-            <source>Transfer speed limits</source>
-            <translation>Siirtosopeusrajat</translation>
-        </message>
-        <message>
-            <source>Manual transfers on Wi-Fi only</source>
-            <translation>Käsikirjoitukset vain Wi-Fi:llä</translation>
-        </message>
-        <message>
-            <source>Continue queue after a failed transfer</source>
-            <translation>Jatka jonossa epäonnistuneen siirron jälkeen</translation>
-        </message>
-        <message>
-            <source>Parallel queue transfers</source>
-            <translation>Jäljellä olevia siirtoja</translation>
-        </message>
-        <message>
-            <source>Keep download progress</source>
-            <translation>Jatka latauksen edistymistä</translation>
-        </message>
-        <message>
-            <source>Keep upload progress</source>
-            <translation>Tallenna lähetyksen eteneminen</translation>
         </message>
     </context>
     <context>

@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.4
+
+- Put Appearance, Language, Storage, MEGA Account and Security, and About directly in Settings.
+- Combine storage and transfer preferences. Group saved MEGA accounts, remembered sign-in, and the app passcode with account controls.
+
 ## 1.0.3
 
 - Put Preferences directly in Settings. The Settings pulley now offers **Copy diagnostic report**.

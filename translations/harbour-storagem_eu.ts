@@ -501,24 +501,12 @@
             <translation>Kontu berriak</translation>
         </message>
         <message>
-            <source>MEGA account</source>
-            <translation>Kontu handiak</translation>
-        </message>
-        <message>
-            <source>Session</source>
-            <translation>Saioa</translation>
-        </message>
-        <message>
             <source>Remember sign-in</source>
             <translation>Gogoratu izena ematea.</translation>
         </message>
         <message>
             <source>Saved on this device</source>
             <translation>Gailu honetan gordeta.</translation>
-        </message>
-        <message>
-            <source>Set up protected access</source>
-            <translation>Sarbide babestu bat ezarri.</translation>
         </message>
         <message>
             <source>Active MEGA sessions</source>
@@ -539,6 +527,30 @@
         <message>
             <source>Sign out</source>
             <translation>- Sinatu.</translation>
+        </message>
+        <message>
+            <source>MEGA Account and Security</source>
+            <translation>MEGA kontua eta segurtasuna</translation>
+        </message>
+        <message>
+            <source>MEGA accounts</source>
+            <translation>Kontuak</translation>
+        </message>
+        <message>
+            <source>Not saved</source>
+            <translation>Ez dago salbatuta.</translation>
+        </message>
+        <message>
+            <source>App passcode</source>
+            <translation>Aplikazioaren pasahitza</translation>
+        </message>
+        <message>
+            <source>Enabled</source>
+            <translation>Ahaltu dut</translation>
+        </message>
+        <message>
+            <source>Disabled</source>
+            <translation>Desgaituta</translation>
         </message>
     </context>
     <context>
@@ -5328,10 +5340,6 @@
             <translation>Jarriera</translation>
         </message>
         <message>
-            <source>Preferences</source>
-            <translation>Atseginak</translation>
-        </message>
-        <message>
             <source>Appearance</source>
             <translation>Itxura</translation>
         </message>
@@ -5340,56 +5348,8 @@
             <translation>Biltegiratzea</translation>
         </message>
         <message>
-            <source>Account</source>
-            <translation>Kontua</translation>
-        </message>
-        <message>
-            <source>MEGA account</source>
-            <translation>Kontu handiak</translation>
-        </message>
-        <message>
             <source>Language</source>
             <translation>Hizkuntza</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>Transferentziak</translation>
-        </message>
-        <message>
-            <source>Privacy and security</source>
-            <translation>Pribatutasuna eta segurtasuna</translation>
-        </message>
-        <message>
-            <source>App passcode</source>
-            <translation>Aplikazioaren pasahitza</translation>
-        </message>
-        <message>
-            <source>Enabled</source>
-            <translation>Ahaltu dut</translation>
-        </message>
-        <message>
-            <source>Disabled</source>
-            <translation>Desgaituta</translation>
-        </message>
-        <message>
-            <source>MEGA accounts</source>
-            <translation>Kontuak</translation>
-        </message>
-        <message>
-            <source>Remember sign-in</source>
-            <translation>Gogoratu izena ematea.</translation>
-        </message>
-        <message>
-            <source>Offline storage unlocked</source>
-            <translation>Ez dago sarbiderik.</translation>
-        </message>
-        <message>
-            <source>Saved on this device</source>
-            <translation>Gailu honetan gordeta.</translation>
-        </message>
-        <message>
-            <source>Not saved</source>
-            <translation>Ez dago salbatuta.</translation>
         </message>
     </context>
     <context>
@@ -5518,6 +5478,34 @@ Itxi aplikazioa eta ireki berriro.</translation>
         <message>
             <source>Unlock offline storage</source>
             <translation>Desblokeatu ez dagoen biltegia</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>Transferentziak</translation>
+        </message>
+        <message>
+            <source>Transfer speed limits</source>
+            <translation>Transferentzia abiadura muga</translation>
+        </message>
+        <message>
+            <source>Manual transfers on Wi-Fi only</source>
+            <translation>Wi-Fi bidezko eskuzko transferentziak bakarrik</translation>
+        </message>
+        <message>
+            <source>Continue queue after a failed transfer</source>
+            <translation>Jarraitu ilaran transferentzia huts egin ondoren.</translation>
+        </message>
+        <message>
+            <source>Parallel queue transfers</source>
+            <translation>Ordezko transferentziak</translation>
+        </message>
+        <message>
+            <source>Keep download progress</source>
+            <translation>Jarraitu deskargatzen</translation>
+        </message>
+        <message>
+            <source>Keep upload progress</source>
+            <translation>Gorde igoeren aurrerapena</translation>
         </message>
     </context>
     <context>
@@ -5992,49 +5980,6 @@ Itxi aplikazioa eta ireki berriro.</translation>
         <message>
             <source>Enter 0 for unlimited speed. Changes apply when the next file starts.</source>
             <translation>Sartu 0 abiadura mugagabean.</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSettingsPage</name>
-        <message>
-            <source>Transfers</source>
-            <translation>Transferentziak</translation>
-        </message>
-        <message>
-            <source>Download location</source>
-            <translation>Deskargatu lekuak</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Deskargatu</translation>
-        </message>
-        <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.</source>
-            <translation>Kargatu eta salbatu bakoitzak 8 GiBko artxiboak babesten ditu.</translation>
-        </message>
-        <message>
-            <source>Transfer speed limits</source>
-            <translation>Transferentzia abiadura muga</translation>
-        </message>
-        <message>
-            <source>Manual transfers on Wi-Fi only</source>
-            <translation>Wi-Fi bidezko eskuzko transferentziak bakarrik</translation>
-        </message>
-        <message>
-            <source>Continue queue after a failed transfer</source>
-            <translation>Jarraitu ilaran transferentzia huts egin ondoren.</translation>
-        </message>
-        <message>
-            <source>Parallel queue transfers</source>
-            <translation>Ordezko transferentziak</translation>
-        </message>
-        <message>
-            <source>Keep download progress</source>
-            <translation>Jarraitu deskargatzen</translation>
-        </message>
-        <message>
-            <source>Keep upload progress</source>
-            <translation>Gorde igoeren aurrerapena</translation>
         </message>
     </context>
     <context>

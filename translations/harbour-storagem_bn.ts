@@ -501,24 +501,12 @@
             <translation>রিফ্রেশ অ্যাকাউন্ট</translation>
         </message>
         <message>
-            <source>MEGA account</source>
-            <translation>মেগা অ্যাকাউন্ট</translation>
-        </message>
-        <message>
-            <source>Session</source>
-            <translation>অধিবেশন</translation>
-        </message>
-        <message>
             <source>Remember sign-in</source>
             <translation>সাইন ইন করতে মনে রাখবেন</translation>
         </message>
         <message>
             <source>Saved on this device</source>
             <translation>এই ডিভাইসে সংরক্ষিত</translation>
-        </message>
-        <message>
-            <source>Set up protected access</source>
-            <translation>সুরক্ষিত অ্যাক্সেস সেট আপ করুন</translation>
         </message>
         <message>
             <source>Active MEGA sessions</source>
@@ -539,6 +527,30 @@
         <message>
             <source>Sign out</source>
             <translation>সাইন আউট</translation>
+        </message>
+        <message>
+            <source>MEGA Account and Security</source>
+            <translation>MEGA অ্যাকাউন্ট ও নিরাপত্তা</translation>
+        </message>
+        <message>
+            <source>MEGA accounts</source>
+            <translation>মেগা অ্যাকাউন্ট</translation>
+        </message>
+        <message>
+            <source>Not saved</source>
+            <translation>সংরক্ষিত নয়</translation>
+        </message>
+        <message>
+            <source>App passcode</source>
+            <translation>অ্যাপ্লিকেশন পাসকোড</translation>
+        </message>
+        <message>
+            <source>Enabled</source>
+            <translation>সক্ষম</translation>
+        </message>
+        <message>
+            <source>Disabled</source>
+            <translation>অক্ষম</translation>
         </message>
     </context>
     <context>
@@ -5328,10 +5340,6 @@
             <translation>সেটিংস</translation>
         </message>
         <message>
-            <source>Preferences</source>
-            <translation>পছন্দসমূহ</translation>
-        </message>
-        <message>
             <source>Appearance</source>
             <translation>চেহারা</translation>
         </message>
@@ -5340,56 +5348,8 @@
             <translation>সঞ্চয়</translation>
         </message>
         <message>
-            <source>Account</source>
-            <translation>অ্যাকাউন্ট</translation>
-        </message>
-        <message>
-            <source>MEGA account</source>
-            <translation>মেগা অ্যাকাউন্ট</translation>
-        </message>
-        <message>
             <source>Language</source>
             <translation>ভাষা</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>স্থানান্তর</translation>
-        </message>
-        <message>
-            <source>Privacy and security</source>
-            <translation>গোপনীয়তা ও নিরাপত্তা</translation>
-        </message>
-        <message>
-            <source>App passcode</source>
-            <translation>অ্যাপ্লিকেশন পাসকোড</translation>
-        </message>
-        <message>
-            <source>Enabled</source>
-            <translation>সক্ষম</translation>
-        </message>
-        <message>
-            <source>Disabled</source>
-            <translation>অক্ষম</translation>
-        </message>
-        <message>
-            <source>MEGA accounts</source>
-            <translation>মেগা অ্যাকাউন্ট</translation>
-        </message>
-        <message>
-            <source>Remember sign-in</source>
-            <translation>সাইন ইন করতে মনে রাখবেন</translation>
-        </message>
-        <message>
-            <source>Offline storage unlocked</source>
-            <translation>অফলাইন স্টোরেজ আনলক করা</translation>
-        </message>
-        <message>
-            <source>Saved on this device</source>
-            <translation>এই ডিভাইসে সংরক্ষিত</translation>
-        </message>
-        <message>
-            <source>Not saved</source>
-            <translation>সংরক্ষিত নয়</translation>
         </message>
     </context>
     <context>
@@ -5518,6 +5478,34 @@ Close and reopen the app.</source>
         <message>
             <source>Unlock offline storage</source>
             <translation>অফলাইন স্টোরেজ আনলক করুন</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>স্থানান্তর</translation>
+        </message>
+        <message>
+            <source>Transfer speed limits</source>
+            <translation>স্থানান্তর গতির সীমা</translation>
+        </message>
+        <message>
+            <source>Manual transfers on Wi-Fi only</source>
+            <translation>শুধুমাত্র ওয়াই-ফাইতে ম্যানুয়াল ট্রান্সফার</translation>
+        </message>
+        <message>
+            <source>Continue queue after a failed transfer</source>
+            <translation>ব্যর্থ ট্রান্সফারের পর ক্রম অব্যাহত</translation>
+        </message>
+        <message>
+            <source>Parallel queue transfers</source>
+            <translation>সমান্তরাল ক্যো স্থানান্তর</translation>
+        </message>
+        <message>
+            <source>Keep download progress</source>
+            <translation>ডাউনলোডের অগ্রগতি বজায় রাখুন</translation>
+        </message>
+        <message>
+            <source>Keep upload progress</source>
+            <translation>আপলোডের অগ্রগতি রাখুন</translation>
         </message>
     </context>
     <context>
@@ -5992,49 +5980,6 @@ Close and reopen the app.</source>
         <message>
             <source>Enter 0 for unlimited speed. Changes apply when the next file starts.</source>
             <translation>অনির্দিষ্ট গতির জন্য 0 লিখুন। পরবর্তী ফাইলটি শুরু হওয়ার সময় পরিবর্তনগুলি প্রযোজ্য।</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSettingsPage</name>
-        <message>
-            <source>Transfers</source>
-            <translation>স্থানান্তর</translation>
-        </message>
-        <message>
-            <source>Download location</source>
-            <translation>ডাউনলোডের অবস্থান</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>ডাউনলোড</translation>
-        </message>
-        <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.</source>
-            <translation>ব্যক্তিগত আপলোড এবং সংরক্ষিত ডাউনলোডগুলি 8 গিগাবাইট পর্যন্ত ফাইল সমর্থন করে। স্থানান্তরের সময় মেগাফিশ খোলা রাখুন।</translation>
-        </message>
-        <message>
-            <source>Transfer speed limits</source>
-            <translation>স্থানান্তর গতির সীমা</translation>
-        </message>
-        <message>
-            <source>Manual transfers on Wi-Fi only</source>
-            <translation>শুধুমাত্র ওয়াই-ফাইতে ম্যানুয়াল ট্রান্সফার</translation>
-        </message>
-        <message>
-            <source>Continue queue after a failed transfer</source>
-            <translation>ব্যর্থ ট্রান্সফারের পর ক্রম অব্যাহত</translation>
-        </message>
-        <message>
-            <source>Parallel queue transfers</source>
-            <translation>সমান্তরাল ক্যো স্থানান্তর</translation>
-        </message>
-        <message>
-            <source>Keep download progress</source>
-            <translation>ডাউনলোডের অগ্রগতি বজায় রাখুন</translation>
-        </message>
-        <message>
-            <source>Keep upload progress</source>
-            <translation>আপলোডের অগ্রগতি রাখুন</translation>
         </message>
     </context>
     <context>

@@ -501,24 +501,12 @@
             <translation>حساب تازه</translation>
         </message>
         <message>
-            <source>MEGA account</source>
-            <translation>حساب MEGA</translation>
-        </message>
-        <message>
-            <source>Session</source>
-            <translation>جلسه</translation>
-        </message>
-        <message>
             <source>Remember sign-in</source>
             <translation>يادت باشه که وارد شده</translation>
         </message>
         <message>
             <source>Saved on this device</source>
             <translation>در این دستگاه ذخیره شده</translation>
-        </message>
-        <message>
-            <source>Set up protected access</source>
-            <translation>دسترسی محافظت شده را تنظیم کنید</translation>
         </message>
         <message>
             <source>Active MEGA sessions</source>
@@ -539,6 +527,30 @@
         <message>
             <source>Sign out</source>
             <translation>از اينجا خارج شو</translation>
+        </message>
+        <message>
+            <source>MEGA Account and Security</source>
+            <translation>حساب MEGA و امنیت</translation>
+        </message>
+        <message>
+            <source>MEGA accounts</source>
+            <translation>حساب های MEGA</translation>
+        </message>
+        <message>
+            <source>Not saved</source>
+            <translation>حفظ نشده</translation>
+        </message>
+        <message>
+            <source>App passcode</source>
+            <translation>رمز عبور اپلیکیشن</translation>
+        </message>
+        <message>
+            <source>Enabled</source>
+            <translation>فعال شد</translation>
+        </message>
+        <message>
+            <source>Disabled</source>
+            <translation>معلول</translation>
         </message>
     </context>
     <context>
@@ -5321,10 +5333,6 @@
             <translation>تنظیمات</translation>
         </message>
         <message>
-            <source>Preferences</source>
-            <translation>اولویت ها</translation>
-        </message>
-        <message>
             <source>Appearance</source>
             <translation>ظاهر</translation>
         </message>
@@ -5333,56 +5341,8 @@
             <translation>ذخیره سازی</translation>
         </message>
         <message>
-            <source>Account</source>
-            <translation>حساب</translation>
-        </message>
-        <message>
-            <source>MEGA account</source>
-            <translation>حساب MEGA</translation>
-        </message>
-        <message>
             <source>Language</source>
             <translation>زبان</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>انتقال</translation>
-        </message>
-        <message>
-            <source>Privacy and security</source>
-            <translation>حریم خصوصی و امنیت</translation>
-        </message>
-        <message>
-            <source>App passcode</source>
-            <translation>رمز عبور اپلیکیشن</translation>
-        </message>
-        <message>
-            <source>Enabled</source>
-            <translation>فعال شد</translation>
-        </message>
-        <message>
-            <source>Disabled</source>
-            <translation>معلول</translation>
-        </message>
-        <message>
-            <source>MEGA accounts</source>
-            <translation>حساب های MEGA</translation>
-        </message>
-        <message>
-            <source>Remember sign-in</source>
-            <translation>يادت باشه که وارد شده</translation>
-        </message>
-        <message>
-            <source>Offline storage unlocked</source>
-            <translation>ذخیره سازی غیر آنلاین باز شده</translation>
-        </message>
-        <message>
-            <source>Saved on this device</source>
-            <translation>در این دستگاه ذخیره شده</translation>
-        </message>
-        <message>
-            <source>Not saved</source>
-            <translation>حفظ نشده</translation>
         </message>
     </context>
     <context>
@@ -5511,6 +5471,34 @@ Close and reopen the app.</source>
         <message>
             <source>Unlock offline storage</source>
             <translation>ذخیره سازی غیر فعال را باز کنید</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>انتقال</translation>
+        </message>
+        <message>
+            <source>Transfer speed limits</source>
+            <translation>محدودیت سرعت انتقال</translation>
+        </message>
+        <message>
+            <source>Manual transfers on Wi-Fi only</source>
+            <translation>انتقال دستی فقط از طریق Wi-Fi</translation>
+        </message>
+        <message>
+            <source>Continue queue after a failed transfer</source>
+            <translation>بعد از انتقال شکست خورده قطار ادامه دهید</translation>
+        </message>
+        <message>
+            <source>Parallel queue transfers</source>
+            <translation>انتقال های قطار موازی</translation>
+        </message>
+        <message>
+            <source>Keep download progress</source>
+            <translation>ادامه پیشرفت دانلود</translation>
+        </message>
+        <message>
+            <source>Keep upload progress</source>
+            <translation>ذخیرهٔ پیشرفت بارگذاری</translation>
         </message>
     </context>
     <context>
@@ -5985,49 +5973,6 @@ Close and reopen the app.</source>
         <message>
             <source>Enter 0 for unlimited speed. Changes apply when the next file starts.</source>
             <translation>برای سرعت نامحدود 0 را وارد کنید. تغییرات زمانی که فایل بعدی شروع می شود اعمال می شوند.</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSettingsPage</name>
-        <message>
-            <source>Transfers</source>
-            <translation>انتقال</translation>
-        </message>
-        <message>
-            <source>Download location</source>
-            <translation>مکان دانلود</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>دانلود</translation>
-        </message>
-        <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.</source>
-            <translation>اپلود های فردی و دانلود های ذخیره شده از فایل های 8 GiB پشتیبانی می کنند. در هنگام انتقال، مگافیش را باز نگه دارید.</translation>
-        </message>
-        <message>
-            <source>Transfer speed limits</source>
-            <translation>محدودیت سرعت انتقال</translation>
-        </message>
-        <message>
-            <source>Manual transfers on Wi-Fi only</source>
-            <translation>انتقال دستی فقط از طریق Wi-Fi</translation>
-        </message>
-        <message>
-            <source>Continue queue after a failed transfer</source>
-            <translation>بعد از انتقال شکست خورده قطار ادامه دهید</translation>
-        </message>
-        <message>
-            <source>Parallel queue transfers</source>
-            <translation>انتقال های قطار موازی</translation>
-        </message>
-        <message>
-            <source>Keep download progress</source>
-            <translation>ادامه پیشرفت دانلود</translation>
-        </message>
-        <message>
-            <source>Keep upload progress</source>
-            <translation>ذخیرهٔ پیشرفت بارگذاری</translation>
         </message>
     </context>
     <context>

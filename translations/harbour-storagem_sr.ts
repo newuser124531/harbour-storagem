@@ -501,24 +501,12 @@
             <translation>Распаснути рачун</translation>
         </message>
         <message>
-            <source>MEGA account</source>
-            <translation>Мега рачун</translation>
-        </message>
-        <message>
-            <source>Session</source>
-            <translation>Сесција</translation>
-        </message>
-        <message>
             <source>Remember sign-in</source>
             <translation>Сети се пријаве</translation>
         </message>
         <message>
             <source>Saved on this device</source>
             <translation>Счувана на овом уређају</translation>
-        </message>
-        <message>
-            <source>Set up protected access</source>
-            <translation>Устави заштићен приступ</translation>
         </message>
         <message>
             <source>Active MEGA sessions</source>
@@ -539,6 +527,30 @@
         <message>
             <source>Sign out</source>
             <translation>Уписајте се.</translation>
+        </message>
+        <message>
+            <source>MEGA Account and Security</source>
+            <translation>MEGA налог и безбедност</translation>
+        </message>
+        <message>
+            <source>MEGA accounts</source>
+            <translation>Мега рачуни</translation>
+        </message>
+        <message>
+            <source>Not saved</source>
+            <translation>Не спасана</translation>
+        </message>
+        <message>
+            <source>App passcode</source>
+            <translation>Код апликације</translation>
+        </message>
+        <message>
+            <source>Enabled</source>
+            <translation>Увођен</translation>
+        </message>
+        <message>
+            <source>Disabled</source>
+            <translation>Дисакција</translation>
         </message>
     </context>
     <context>
@@ -5335,10 +5347,6 @@
             <translation>Постављања</translation>
         </message>
         <message>
-            <source>Preferences</source>
-            <translation>Преференције</translation>
-        </message>
-        <message>
             <source>Appearance</source>
             <translation>Увид</translation>
         </message>
@@ -5347,56 +5355,8 @@
             <translation>Схрањеност</translation>
         </message>
         <message>
-            <source>Account</source>
-            <translation>Налог</translation>
-        </message>
-        <message>
-            <source>MEGA account</source>
-            <translation>Мега рачун</translation>
-        </message>
-        <message>
             <source>Language</source>
             <translation>Језик</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>Предаци</translation>
-        </message>
-        <message>
-            <source>Privacy and security</source>
-            <translation>Приватност и безбедност</translation>
-        </message>
-        <message>
-            <source>App passcode</source>
-            <translation>Код апликације</translation>
-        </message>
-        <message>
-            <source>Enabled</source>
-            <translation>Увођен</translation>
-        </message>
-        <message>
-            <source>Disabled</source>
-            <translation>Дисакција</translation>
-        </message>
-        <message>
-            <source>MEGA accounts</source>
-            <translation>Мега рачуни</translation>
-        </message>
-        <message>
-            <source>Remember sign-in</source>
-            <translation>Сети се пријаве</translation>
-        </message>
-        <message>
-            <source>Offline storage unlocked</source>
-            <translation>Обликована складиштења офлайн</translation>
-        </message>
-        <message>
-            <source>Saved on this device</source>
-            <translation>Счувана на овом уређају</translation>
-        </message>
-        <message>
-            <source>Not saved</source>
-            <translation>Не спасана</translation>
         </message>
     </context>
     <context>
@@ -5525,6 +5485,34 @@ Close and reopen the app.</source>
         <message>
             <source>Unlock offline storage</source>
             <translation>Откључи складиштење офлајн</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>Предаци</translation>
+        </message>
+        <message>
+            <source>Transfer speed limits</source>
+            <translation>Преграничне брзине преноса</translation>
+        </message>
+        <message>
+            <source>Manual transfers on Wi-Fi only</source>
+            <translation>Ручни преводи само на Ви-Фи</translation>
+        </message>
+        <message>
+            <source>Continue queue after a failed transfer</source>
+            <translation>Продолжите очеку након неуспешног преноса</translation>
+        </message>
+        <message>
+            <source>Parallel queue transfers</source>
+            <translation>Предаје у паралелном реду</translation>
+        </message>
+        <message>
+            <source>Keep download progress</source>
+            <translation>Продолжите да преузимате напредак</translation>
+        </message>
+        <message>
+            <source>Keep upload progress</source>
+            <translation>Сачувај напредак отпремања</translation>
         </message>
     </context>
     <context>
@@ -5999,49 +5987,6 @@ Close and reopen the app.</source>
         <message>
             <source>Enter 0 for unlimited speed. Changes apply when the next file starts.</source>
             <translation>Устави 0 за неограничен брзину. Промене се примењују када се следећа датотека покреће.</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSettingsPage</name>
-        <message>
-            <source>Transfers</source>
-            <translation>Предаци</translation>
-        </message>
-        <message>
-            <source>Download location</source>
-            <translation>Место преузимања</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Свлачење</translation>
-        </message>
-        <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.</source>
-            <translation>Индивидуални преузимања и спасавања су поддржава файлове до 8 ГИБ. Држите МегаФиш отворене током преноса.</translation>
-        </message>
-        <message>
-            <source>Transfer speed limits</source>
-            <translation>Преграничне брзине преноса</translation>
-        </message>
-        <message>
-            <source>Manual transfers on Wi-Fi only</source>
-            <translation>Ручни преводи само на Ви-Фи</translation>
-        </message>
-        <message>
-            <source>Continue queue after a failed transfer</source>
-            <translation>Продолжите очеку након неуспешног преноса</translation>
-        </message>
-        <message>
-            <source>Parallel queue transfers</source>
-            <translation>Предаје у паралелном реду</translation>
-        </message>
-        <message>
-            <source>Keep download progress</source>
-            <translation>Продолжите да преузимате напредак</translation>
-        </message>
-        <message>
-            <source>Keep upload progress</source>
-            <translation>Сачувај напредак отпремања</translation>
         </message>
     </context>
     <context>

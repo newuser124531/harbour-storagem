@@ -501,24 +501,12 @@
             <translation>Frissítés számlája</translation>
         </message>
         <message>
-            <source>MEGA account</source>
-            <translation>MEGA számla</translation>
-        </message>
-        <message>
-            <source>Session</source>
-            <translation>Ülési ülés</translation>
-        </message>
-        <message>
             <source>Remember sign-in</source>
             <translation>Ne felejtsétek be a bejelentkezést!</translation>
         </message>
         <message>
             <source>Saved on this device</source>
             <translation>A készülékben mentve</translation>
-        </message>
-        <message>
-            <source>Set up protected access</source>
-            <translation>A védett hozzáférés létrehozása</translation>
         </message>
         <message>
             <source>Active MEGA sessions</source>
@@ -539,6 +527,30 @@
         <message>
             <source>Sign out</source>
             <translation>Írja ki!</translation>
+        </message>
+        <message>
+            <source>MEGA Account and Security</source>
+            <translation>MEGA-fiók és biztonság</translation>
+        </message>
+        <message>
+            <source>MEGA accounts</source>
+            <translation>MEGA-számlák</translation>
+        </message>
+        <message>
+            <source>Not saved</source>
+            <translation>Nem mentett</translation>
+        </message>
+        <message>
+            <source>App passcode</source>
+            <translation>A felhasználói kód</translation>
+        </message>
+        <message>
+            <source>Enabled</source>
+            <translation>Beengedett</translation>
+        </message>
+        <message>
+            <source>Disabled</source>
+            <translation>A fogyatékossággal élő</translation>
         </message>
     </context>
     <context>
@@ -5321,10 +5333,6 @@
             <translation>Beállítások</translation>
         </message>
         <message>
-            <source>Preferences</source>
-            <translation>A kedvezmények</translation>
-        </message>
-        <message>
             <source>Appearance</source>
             <translation>A megjelenés</translation>
         </message>
@@ -5333,56 +5341,8 @@
             <translation>A tárolás</translation>
         </message>
         <message>
-            <source>Account</source>
-            <translation>Fiók</translation>
-        </message>
-        <message>
-            <source>MEGA account</source>
-            <translation>MEGA számla</translation>
-        </message>
-        <message>
             <source>Language</source>
             <translation>Nyelv</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>Áthelyezések</translation>
-        </message>
-        <message>
-            <source>Privacy and security</source>
-            <translation>Biztonsági és magánélet</translation>
-        </message>
-        <message>
-            <source>App passcode</source>
-            <translation>A felhasználói kód</translation>
-        </message>
-        <message>
-            <source>Enabled</source>
-            <translation>Beengedett</translation>
-        </message>
-        <message>
-            <source>Disabled</source>
-            <translation>A fogyatékossággal élő</translation>
-        </message>
-        <message>
-            <source>MEGA accounts</source>
-            <translation>MEGA-számlák</translation>
-        </message>
-        <message>
-            <source>Remember sign-in</source>
-            <translation>Ne felejtsétek be a bejelentkezést!</translation>
-        </message>
-        <message>
-            <source>Offline storage unlocked</source>
-            <translation>A offline tárolás ki van zárva</translation>
-        </message>
-        <message>
-            <source>Saved on this device</source>
-            <translation>A készülékben mentve</translation>
-        </message>
-        <message>
-            <source>Not saved</source>
-            <translation>Nem mentett</translation>
         </message>
     </context>
     <context>
@@ -5511,6 +5471,34 @@ Zárja be az alkalmazást, majd nyissa meg újra.</translation>
         <message>
             <source>Unlock offline storage</source>
             <translation>Kiszárulása offline tárolás</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>Áthelyezések</translation>
+        </message>
+        <message>
+            <source>Transfer speed limits</source>
+            <translation>Átviteli sebességkorlátok</translation>
+        </message>
+        <message>
+            <source>Manual transfers on Wi-Fi only</source>
+            <translation>A kézi átvitel csak Wi-Fi-on</translation>
+        </message>
+        <message>
+            <source>Continue queue after a failed transfer</source>
+            <translation>A sor folytatása a kudarcban lévő átvitel után</translation>
+        </message>
+        <message>
+            <source>Parallel queue transfers</source>
+            <translation>Egy párhuzamos sorú átadások</translation>
+        </message>
+        <message>
+            <source>Keep download progress</source>
+            <translation>Folyamatosan töltse le a folyamatot</translation>
+        </message>
+        <message>
+            <source>Keep upload progress</source>
+            <translation>A feltöltés állásának mentése</translation>
         </message>
     </context>
     <context>
@@ -5985,49 +5973,6 @@ Zárja be az alkalmazást, majd nyissa meg újra.</translation>
         <message>
             <source>Enter 0 for unlimited speed. Changes apply when the next file starts.</source>
             <translation>Be kell írnia a 0-ot a korlátlan sebességhez. A változások akkor érvényesek, amikor az új fájl megkezdődik.</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSettingsPage</name>
-        <message>
-            <source>Transfers</source>
-            <translation>Áthelyezések</translation>
-        </message>
-        <message>
-            <source>Download location</source>
-            <translation>Letöltés helye</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Letöltések</translation>
-        </message>
-        <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.</source>
-            <translation>Az egyes feltöltések és mentések támogatják a 8 GiB-es fájlokat.</translation>
-        </message>
-        <message>
-            <source>Transfer speed limits</source>
-            <translation>Átviteli sebességkorlátok</translation>
-        </message>
-        <message>
-            <source>Manual transfers on Wi-Fi only</source>
-            <translation>A kézi átvitel csak Wi-Fi-on</translation>
-        </message>
-        <message>
-            <source>Continue queue after a failed transfer</source>
-            <translation>A sor folytatása a kudarcban lévő átvitel után</translation>
-        </message>
-        <message>
-            <source>Parallel queue transfers</source>
-            <translation>Egy párhuzamos sorú átadások</translation>
-        </message>
-        <message>
-            <source>Keep download progress</source>
-            <translation>Folyamatosan töltse le a folyamatot</translation>
-        </message>
-        <message>
-            <source>Keep upload progress</source>
-            <translation>A feltöltés állásának mentése</translation>
         </message>
     </context>
     <context>

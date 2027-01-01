@@ -501,24 +501,12 @@
             <translation>Rekodi ya upya</translation>
         </message>
         <message>
-            <source>MEGA account</source>
-            <translation>Akaunti ya MEGA</translation>
-        </message>
-        <message>
-            <source>Session</source>
-            <translation>Mkutano</translation>
-        </message>
-        <message>
             <source>Remember sign-in</source>
             <translation>Kumbuka kuingia</translation>
         </message>
         <message>
             <source>Saved on this device</source>
             <translation>Imehifadhiwa kwenye kifaa hiki</translation>
-        </message>
-        <message>
-            <source>Set up protected access</source>
-            <translation>Weka upatikanaji salama</translation>
         </message>
         <message>
             <source>Active MEGA sessions</source>
@@ -539,6 +527,30 @@
         <message>
             <source>Sign out</source>
             <translation>Kujiandikisha</translation>
+        </message>
+        <message>
+            <source>MEGA Account and Security</source>
+            <translation>Akaunti ya MEGA na usalama</translation>
+        </message>
+        <message>
+            <source>MEGA accounts</source>
+            <translation>Akaunti za MEGA</translation>
+        </message>
+        <message>
+            <source>Not saved</source>
+            <translation>Haikokolewa</translation>
+        </message>
+        <message>
+            <source>App passcode</source>
+            <translation>Passcode ya programu</translation>
+        </message>
+        <message>
+            <source>Enabled</source>
+            <translation>Inaweza</translation>
+        </message>
+        <message>
+            <source>Disabled</source>
+            <translation>Walemavu</translation>
         </message>
     </context>
     <context>
@@ -5328,10 +5340,6 @@
             <translation>Mipangilio</translation>
         </message>
         <message>
-            <source>Preferences</source>
-            <translation>Mapendeleo</translation>
-        </message>
-        <message>
             <source>Appearance</source>
             <translation>Kuonekana</translation>
         </message>
@@ -5340,56 +5348,8 @@
             <translation>Uhifadhi</translation>
         </message>
         <message>
-            <source>Account</source>
-            <translation>Akaunti</translation>
-        </message>
-        <message>
-            <source>MEGA account</source>
-            <translation>Akaunti ya MEGA</translation>
-        </message>
-        <message>
             <source>Language</source>
             <translation>Lugha</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>Uhamisho</translation>
-        </message>
-        <message>
-            <source>Privacy and security</source>
-            <translation>Faragha na usalama</translation>
-        </message>
-        <message>
-            <source>App passcode</source>
-            <translation>Passcode ya programu</translation>
-        </message>
-        <message>
-            <source>Enabled</source>
-            <translation>Inaweza</translation>
-        </message>
-        <message>
-            <source>Disabled</source>
-            <translation>Walemavu</translation>
-        </message>
-        <message>
-            <source>MEGA accounts</source>
-            <translation>Akaunti za MEGA</translation>
-        </message>
-        <message>
-            <source>Remember sign-in</source>
-            <translation>Kumbuka kuingia</translation>
-        </message>
-        <message>
-            <source>Offline storage unlocked</source>
-            <translation>Hifadhi ya nje ya mtandao imefunguliwa</translation>
-        </message>
-        <message>
-            <source>Saved on this device</source>
-            <translation>Imehifadhiwa kwenye kifaa hiki</translation>
-        </message>
-        <message>
-            <source>Not saved</source>
-            <translation>Haikokolewa</translation>
         </message>
     </context>
     <context>
@@ -5518,6 +5478,34 @@ Funga programu kisha uifungue tena.</translation>
         <message>
             <source>Unlock offline storage</source>
             <translation>Kufungua uhifadhi nje ya mtandao</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>Uhamisho</translation>
+        </message>
+        <message>
+            <source>Transfer speed limits</source>
+            <translation>Mipaka ya kasi ya uhamisho</translation>
+        </message>
+        <message>
+            <source>Manual transfers on Wi-Fi only</source>
+            <translation>Uhamisho wa mwongozo kwenye Wi-Fi tu</translation>
+        </message>
+        <message>
+            <source>Continue queue after a failed transfer</source>
+            <translation>Endelea na mstari baada ya uhamisho wa kutofaulu</translation>
+        </message>
+        <message>
+            <source>Parallel queue transfers</source>
+            <translation>Uhamisho wa safu ya kuunganisha</translation>
+        </message>
+        <message>
+            <source>Keep download progress</source>
+            <translation>Endelea kupakua maendeleo</translation>
+        </message>
+        <message>
+            <source>Keep upload progress</source>
+            <translation>Hifadhi maendeleo ya upakiaji</translation>
         </message>
     </context>
     <context>
@@ -5992,49 +5980,6 @@ Funga programu kisha uifungue tena.</translation>
         <message>
             <source>Enter 0 for unlimited speed. Changes apply when the next file starts.</source>
             <translation>Ingiza 0 kwa kasi isiyo na kikomo. Mabadiliko yanafaa wakati faili ya pili huanza.</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSettingsPage</name>
-        <message>
-            <source>Transfers</source>
-            <translation>Uhamisho</translation>
-        </message>
-        <message>
-            <source>Download location</source>
-            <translation>Mahali pa kupakua</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Kupakua</translation>
-        </message>
-        <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.</source>
-            <translation>Uploads binafsi na kupakuliwa kuhifadhiwa kusaidia faili hadi 8 GiB. kuweka Newuser Storage M wazi wakati wa uhamisho.</translation>
-        </message>
-        <message>
-            <source>Transfer speed limits</source>
-            <translation>Mipaka ya kasi ya uhamisho</translation>
-        </message>
-        <message>
-            <source>Manual transfers on Wi-Fi only</source>
-            <translation>Uhamisho wa mwongozo kwenye Wi-Fi tu</translation>
-        </message>
-        <message>
-            <source>Continue queue after a failed transfer</source>
-            <translation>Endelea na mstari baada ya uhamisho wa kutofaulu</translation>
-        </message>
-        <message>
-            <source>Parallel queue transfers</source>
-            <translation>Uhamisho wa safu ya kuunganisha</translation>
-        </message>
-        <message>
-            <source>Keep download progress</source>
-            <translation>Endelea kupakua maendeleo</translation>
-        </message>
-        <message>
-            <source>Keep upload progress</source>
-            <translation>Hifadhi maendeleo ya upakiaji</translation>
         </message>
     </context>
     <context>

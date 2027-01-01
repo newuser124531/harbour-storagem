@@ -501,24 +501,12 @@
             <translation>Account de reînnoire</translation>
         </message>
         <message>
-            <source>MEGA account</source>
-            <translation>contul MEGA</translation>
-        </message>
-        <message>
-            <source>Session</source>
-            <translation>Sesiune</translation>
-        </message>
-        <message>
             <source>Remember sign-in</source>
             <translation>Amintiţi-vă de semnare</translation>
         </message>
         <message>
             <source>Saved on this device</source>
             <translation>Salvat pe acest dispozitiv</translation>
-        </message>
-        <message>
-            <source>Set up protected access</source>
-            <translation>Înființarea accesului protejat</translation>
         </message>
         <message>
             <source>Active MEGA sessions</source>
@@ -539,6 +527,30 @@
         <message>
             <source>Sign out</source>
             <translation>Înregistraţi-vă .</translation>
+        </message>
+        <message>
+            <source>MEGA Account and Security</source>
+            <translation>Cont MEGA și securitate</translation>
+        </message>
+        <message>
+            <source>MEGA accounts</source>
+            <translation>Comentariile MEGA</translation>
+        </message>
+        <message>
+            <source>Not saved</source>
+            <translation>Nu este salvat</translation>
+        </message>
+        <message>
+            <source>App passcode</source>
+            <translation>Codice de accesare a aplicației</translation>
+        </message>
+        <message>
+            <source>Enabled</source>
+            <translation>Abilitate</translation>
+        </message>
+        <message>
+            <source>Disabled</source>
+            <translation>Invalide</translation>
         </message>
     </context>
     <context>
@@ -5335,10 +5347,6 @@
             <translation>Setări</translation>
         </message>
         <message>
-            <source>Preferences</source>
-            <translation>Preferințe</translation>
-        </message>
-        <message>
             <source>Appearance</source>
             <translation>Apariţia</translation>
         </message>
@@ -5347,56 +5355,8 @@
             <translation>Depozite</translation>
         </message>
         <message>
-            <source>Account</source>
-            <translation>Cont</translation>
-        </message>
-        <message>
-            <source>MEGA account</source>
-            <translation>contul MEGA</translation>
-        </message>
-        <message>
             <source>Language</source>
             <translation>Limbă</translation>
-        </message>
-        <message>
-            <source>Transfers</source>
-            <translation>Cursuri</translation>
-        </message>
-        <message>
-            <source>Privacy and security</source>
-            <translation>Privilitatea și securitatea</translation>
-        </message>
-        <message>
-            <source>App passcode</source>
-            <translation>Codice de accesare a aplicației</translation>
-        </message>
-        <message>
-            <source>Enabled</source>
-            <translation>Abilitate</translation>
-        </message>
-        <message>
-            <source>Disabled</source>
-            <translation>Invalide</translation>
-        </message>
-        <message>
-            <source>MEGA accounts</source>
-            <translation>Comentariile MEGA</translation>
-        </message>
-        <message>
-            <source>Remember sign-in</source>
-            <translation>Amintiţi-vă de semnare</translation>
-        </message>
-        <message>
-            <source>Offline storage unlocked</source>
-            <translation>Depozita offline desblocată</translation>
-        </message>
-        <message>
-            <source>Saved on this device</source>
-            <translation>Salvat pe acest dispozitiv</translation>
-        </message>
-        <message>
-            <source>Not saved</source>
-            <translation>Nu este salvat</translation>
         </message>
     </context>
     <context>
@@ -5525,6 +5485,34 @@ Close and reopen the app.</source>
         <message>
             <source>Unlock offline storage</source>
             <translation>Desblochează stocarea offline</translation>
+        </message>
+        <message>
+            <source>Transfers</source>
+            <translation>Cursuri</translation>
+        </message>
+        <message>
+            <source>Transfer speed limits</source>
+            <translation>limitele de viteză de transfer</translation>
+        </message>
+        <message>
+            <source>Manual transfers on Wi-Fi only</source>
+            <translation>transferuri manuale numai prin Wi-Fi</translation>
+        </message>
+        <message>
+            <source>Continue queue after a failed transfer</source>
+            <translation>Rămâi în coadă după un transfer eşuat</translation>
+        </message>
+        <message>
+            <source>Parallel queue transfers</source>
+            <translation>Cursuri de coadă paralele</translation>
+        </message>
+        <message>
+            <source>Keep download progress</source>
+            <translation>Ţineţi-vă de descărcare</translation>
+        </message>
+        <message>
+            <source>Keep upload progress</source>
+            <translation>Salvează progresul încărcării</translation>
         </message>
     </context>
     <context>
@@ -5999,49 +5987,6 @@ Close and reopen the app.</source>
         <message>
             <source>Enter 0 for unlimited speed. Changes apply when the next file starts.</source>
             <translation>Se introduc 0 pentru viteza nelimitată. Schimbările se aplică când începe următorul fișier.</translation>
-        </message>
-    </context>
-    <context>
-        <name>TransferSettingsPage</name>
-        <message>
-            <source>Transfers</source>
-            <translation>Cursuri</translation>
-        </message>
-        <message>
-            <source>Download location</source>
-            <translation>Localizare de descărcare</translation>
-        </message>
-        <message>
-            <source>Downloads</source>
-            <translation>Descărcări</translation>
-        </message>
-        <message>
-            <source>Individual uploads and saved downloads support files up to 8 GiB. Keep Newuser Storage M open during transfers.</source>
-            <translation>Înregistrările individuale și înregistrările de descărcare suportă fișiere până la 8 GiB.</translation>
-        </message>
-        <message>
-            <source>Transfer speed limits</source>
-            <translation>limitele de viteză de transfer</translation>
-        </message>
-        <message>
-            <source>Manual transfers on Wi-Fi only</source>
-            <translation>transferuri manuale numai prin Wi-Fi</translation>
-        </message>
-        <message>
-            <source>Continue queue after a failed transfer</source>
-            <translation>Rămâi în coadă după un transfer eşuat</translation>
-        </message>
-        <message>
-            <source>Parallel queue transfers</source>
-            <translation>Cursuri de coadă paralele</translation>
-        </message>
-        <message>
-            <source>Keep download progress</source>
-            <translation>Ţineţi-vă de descărcare</translation>
-        </message>
-        <message>
-            <source>Keep upload progress</source>
-            <translation>Salvează progresul încărcării</translation>
         </message>
     </context>
     <context>
