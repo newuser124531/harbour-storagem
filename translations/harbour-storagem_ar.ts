@@ -4151,10 +4151,6 @@
             <translation>هذا الملف لا يحتوي على نص يمكن قراءته أو لم يتم تحليله.</translation>
         </message>
         <message>
-            <source>This PDF preview uses the Sailfish Documents PDF viewer.</source>
-            <translation>هذا المشاهدة المسبقة من الفيديو يستخدم عرض "وثائق السلاح البحرية"</translation>
-        </message>
-        <message>
             <source>This video could not be played here. Try opening it in Sailfish.</source>
             <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
@@ -4165,10 +4161,6 @@
         <message>
             <source>Open with…</source>
             <translation>فتح باستخدام…</translation>
-        </message>
-        <message>
-            <source>Open this PDF in a compatible Sailfish app.</source>
-            <translation>افتح ملف PDF هذا في تطبيق Sailfish متوافق.</translation>
         </message>
     </context>
     <context>
@@ -4201,16 +4193,24 @@
     <context>
         <name>OfficeTextViewport</name>
         <message>
-            <source>Cell values</source>
-            <translation>قيم الخلايا</translation>
-        </message>
-        <message>
-            <source>Document text</source>
-            <translation>نص الوثيقة</translation>
-        </message>
-        <message>
             <source>This preview shows part of the file.</source>
             <translation>هذه المشاهدة الاولى تظهر جزءا من الملف.</translation>
+        </message>
+        <message>
+            <source>Sheet</source>
+            <translation>ورقة</translation>
+        </message>
+        <message>
+            <source>Sheet %1</source>
+            <translation>ورقة %1</translation>
+        </message>
+        <message>
+            <source>Charts</source>
+            <translation>المخططات</translation>
+        </message>
+        <message>
+            <source>Chart %1</source>
+            <translation>المخطط %1</translation>
         </message>
     </context>
     <context>

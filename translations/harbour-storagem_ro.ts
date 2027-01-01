@@ -4130,10 +4130,6 @@
             <translation>Fișierul nu are text legibil sau nu a putut fi analizat.</translation>
         </message>
         <message>
-            <source>This PDF preview uses the Sailfish Documents PDF viewer.</source>
-            <translation>Prealabilul de pe acest document se folosește de vizualizatorul de documente Sail fish.</translation>
-        </message>
-        <message>
             <source>This video could not be played here. Try opening it in Sailfish.</source>
             <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
@@ -4144,10 +4140,6 @@
         <message>
             <source>Open with…</source>
             <translation>Deschide cu…</translation>
-        </message>
-        <message>
-            <source>Open this PDF in a compatible Sailfish app.</source>
-            <translation>Deschideți acest PDF într-o aplicație Sailfish compatibilă.</translation>
         </message>
     </context>
     <context>
@@ -4180,16 +4172,24 @@
     <context>
         <name>OfficeTextViewport</name>
         <message>
-            <source>Cell values</source>
-            <translation>Valorile celulelor</translation>
-        </message>
-        <message>
-            <source>Document text</source>
-            <translation>Textul documentului</translation>
-        </message>
-        <message>
             <source>This preview shows part of the file.</source>
             <translation>Prealabil, se vede o parte din dosar.</translation>
+        </message>
+        <message>
+            <source>Sheet</source>
+            <translation>Foaie</translation>
+        </message>
+        <message>
+            <source>Sheet %1</source>
+            <translation>Foaie %1</translation>
+        </message>
+        <message>
+            <source>Charts</source>
+            <translation>Diagrame</translation>
+        </message>
+        <message>
+            <source>Chart %1</source>
+            <translation>Diagramă %1</translation>
         </message>
     </context>
     <context>

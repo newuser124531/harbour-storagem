@@ -4123,10 +4123,6 @@
             <translation>اس فائل میں کوئی پڑھنے کے قابل متن نہیں ہے یا تجزیہ نہیں کیا جا سکتا.</translation>
         </message>
         <message>
-            <source>This PDF preview uses the Sailfish Documents PDF viewer.</source>
-            <translation>اس پی ڈی ایف پیش نظارہ میں سیلفش دستاویزات پی ڈی ایف دیکھنے والا استعمال کیا جاتا ہے.</translation>
-        </message>
-        <message>
             <source>This video could not be played here. Try opening it in Sailfish.</source>
             <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
@@ -4137,10 +4133,6 @@
         <message>
             <source>Open with…</source>
             <translation>اس کے ساتھ کھولیں…</translation>
-        </message>
-        <message>
-            <source>Open this PDF in a compatible Sailfish app.</source>
-            <translation>یہ PDF کسی موافق Sailfish ایپ میں کھولیں۔</translation>
         </message>
     </context>
     <context>
@@ -4173,16 +4165,24 @@
     <context>
         <name>OfficeTextViewport</name>
         <message>
-            <source>Cell values</source>
-            <translation>سیل ویلیوز</translation>
-        </message>
-        <message>
-            <source>Document text</source>
-            <translation>دستاویز کا متن</translation>
-        </message>
-        <message>
             <source>This preview shows part of the file.</source>
             <translation>اس پیش نظارہ میں فائل کا ایک حصہ دکھایا گیا ہے۔</translation>
+        </message>
+        <message>
+            <source>Sheet</source>
+            <translation>ورق</translation>
+        </message>
+        <message>
+            <source>Sheet %1</source>
+            <translation>ورق %1</translation>
+        </message>
+        <message>
+            <source>Charts</source>
+            <translation>چارٹس</translation>
+        </message>
+        <message>
+            <source>Chart %1</source>
+            <translation>چارٹ %1</translation>
         </message>
     </context>
     <context>

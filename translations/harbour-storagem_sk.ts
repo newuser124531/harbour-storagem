@@ -4130,10 +4130,6 @@
             <translation>V tomto súbore nie je čitateľný text alebo ho nebolo možné analyzovať.</translation>
         </message>
         <message>
-            <source>This PDF preview uses the Sailfish Documents PDF viewer.</source>
-            <translation>V tomto predbežnom zobrazení sa používa prehliadač SailFish dokumentov.</translation>
-        </message>
-        <message>
             <source>This video could not be played here. Try opening it in Sailfish.</source>
             <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
@@ -4144,10 +4140,6 @@
         <message>
             <source>Open with…</source>
             <translation>Otvoriť v aplikácii…</translation>
-        </message>
-        <message>
-            <source>Open this PDF in a compatible Sailfish app.</source>
-            <translation>Otvorte tento PDF súbor v kompatibilnej aplikácii pre Sailfish.</translation>
         </message>
     </context>
     <context>
@@ -4180,16 +4172,24 @@
     <context>
         <name>OfficeTextViewport</name>
         <message>
-            <source>Cell values</source>
-            <translation>Celuľové hodnoty</translation>
-        </message>
-        <message>
-            <source>Document text</source>
-            <translation>Testu dokumentu</translation>
-        </message>
-        <message>
             <source>This preview shows part of the file.</source>
             <translation>V tejto prehliadke je časť súboru.</translation>
+        </message>
+        <message>
+            <source>Sheet</source>
+            <translation>Hárok</translation>
+        </message>
+        <message>
+            <source>Sheet %1</source>
+            <translation>Hárok %1</translation>
+        </message>
+        <message>
+            <source>Charts</source>
+            <translation>Grafy</translation>
+        </message>
+        <message>
+            <source>Chart %1</source>
+            <translation>Graf %1</translation>
         </message>
     </context>
     <context>

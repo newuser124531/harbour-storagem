@@ -39,6 +39,8 @@ def main():
     if profile == 'harbour':
         pins.update(line.split()[:2] for line in (ROOT / 'third_party/harbour-archives.lock').read_text().splitlines()
                     if line and not line.startswith('#'))
+        name, digest, _ = (ROOT / 'third_party/pdf-reader.lock').read_text().split()
+        pins[name] = digest
     elif profile != 'full':
         raise SystemExit('Unknown package profile.')
     if image_ref != BUILDER or not re.fullmatch(r'sha256:[0-9a-f]{64}', image_id):
@@ -60,6 +62,12 @@ def main():
     if not (crypto / 'include/sodium.h').is_file() or not (crypto / 'libsodium.a').is_file():
         raise SystemExit('Missing verified vault library or headers.')
     shutil.copytree(crypto, dest / 'vault-crypto')
+    if profile == 'harbour':
+        pdf = out / 'pdf-reader'
+        pdf_libraries = ('libmupdf.a', 'libmupdf-third.a')
+        if not all((pdf / name).is_file() for name in pdf_libraries):
+            raise SystemExit('Missing verified PDF reader libraries.')
+        shutil.copytree(pdf, dest / 'pdf-reader')
 
     worker = 'drivefish-live-worker'
     worker_checksum = stage_binary(out / worker, dest)
@@ -105,6 +113,8 @@ def main():
                              patches={patch.name: sha256(patch) for patch in sorted(
                                  (ROOT / 'third_party/patches/libraw').glob('*.patch'))}),
     }
+    if profile == 'harbour':
+        manifest['pdf_reader_sha256'] = {name: sha256(pdf / name) for name in pdf_libraries}
     (dest / 'sdk-provenance.json').write_text(json.dumps(manifest, indent=2) + '\n')
 
 

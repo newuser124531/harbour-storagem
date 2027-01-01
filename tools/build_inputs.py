@@ -33,7 +33,7 @@ def require_aarch64(path):
 
 def is_notice(name):
     name = name.lower()
-    return bool(re.match(r'^(?:licen[cs]e|copying|copyright|notice|unlicense)(?:[._-].*|$)', name))
+    return bool(re.match(r'^(?:licen[cs]e|copying|copyright|notice|unlicense|ofl|ftl)(?:[._-].*|$)', name))
 
 
 def safe_path(name):

@@ -4130,10 +4130,6 @@
             <translation>Šią failą negalima perskaityti arba jo negalima išanalizuoti.</translation>
         </message>
         <message>
-            <source>This PDF preview uses the Sailfish Documents PDF viewer.</source>
-            <translation>Šiems "PDF" išankstinio vaizdo įrašams naudojasi "Sail fish" dokumentų "PDF" žiūrovas.</translation>
-        </message>
-        <message>
             <source>This video could not be played here. Try opening it in Sailfish.</source>
             <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
@@ -4144,10 +4140,6 @@
         <message>
             <source>Open with…</source>
             <translation>Atverti naudojant…</translation>
-        </message>
-        <message>
-            <source>Open this PDF in a compatible Sailfish app.</source>
-            <translation>Atverkite šį PDF suderinamoje „Sailfish“ programėlėje.</translation>
         </message>
     </context>
     <context>
@@ -4180,16 +4172,24 @@
     <context>
         <name>OfficeTextViewport</name>
         <message>
-            <source>Cell values</source>
-            <translation>Komunikacijų vertė</translation>
-        </message>
-        <message>
-            <source>Document text</source>
-            <translation>Daktaro tekstas</translation>
-        </message>
-        <message>
             <source>This preview shows part of the file.</source>
             <translation>Ši išankstinė matoma dalį failų.</translation>
+        </message>
+        <message>
+            <source>Sheet</source>
+            <translation>Lapas</translation>
+        </message>
+        <message>
+            <source>Sheet %1</source>
+            <translation>Lapas %1</translation>
+        </message>
+        <message>
+            <source>Charts</source>
+            <translation>Diagramos</translation>
+        </message>
+        <message>
+            <source>Chart %1</source>
+            <translation>Diagrama %1</translation>
         </message>
     </context>
     <context>

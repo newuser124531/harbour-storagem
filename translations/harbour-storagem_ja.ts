@@ -4116,10 +4116,6 @@
             <translation>このファイルには読めるテキストがないか解析できない.</translation>
         </message>
         <message>
-            <source>This PDF preview uses the Sailfish Documents PDF viewer.</source>
-            <translation>このPDFプレビューでは Sailfish ドキュメントのPDFビューヤーを使用しています.</translation>
-        </message>
-        <message>
             <source>This video could not be played here. Try opening it in Sailfish.</source>
             <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
@@ -4130,10 +4126,6 @@
         <message>
             <source>Open with…</source>
             <translation>別のアプリで開く…</translation>
-        </message>
-        <message>
-            <source>Open this PDF in a compatible Sailfish app.</source>
-            <translation>この PDF を対応する Sailfish アプリで開いてください。</translation>
         </message>
     </context>
     <context>
@@ -4166,16 +4158,24 @@
     <context>
         <name>OfficeTextViewport</name>
         <message>
-            <source>Cell values</source>
-            <translation>細胞値</translation>
-        </message>
-        <message>
-            <source>Document text</source>
-            <translation>文書のテキスト</translation>
-        </message>
-        <message>
             <source>This preview shows part of the file.</source>
             <translation>このプレビューはファイルの一部を示しています</translation>
+        </message>
+        <message>
+            <source>Sheet</source>
+            <translation>シート</translation>
+        </message>
+        <message>
+            <source>Sheet %1</source>
+            <translation>シート%1</translation>
+        </message>
+        <message>
+            <source>Charts</source>
+            <translation>グラフ</translation>
+        </message>
+        <message>
+            <source>Chart %1</source>
+            <translation>グラフ%1</translation>
         </message>
     </context>
     <context>

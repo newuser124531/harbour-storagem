@@ -4123,10 +4123,6 @@
             <translation>Tässä tiedostossa ei ole luettavaa tekstiä tai sitä ei voitu analysoida.</translation>
         </message>
         <message>
-            <source>This PDF preview uses the Sailfish Documents PDF viewer.</source>
-            <translation>Tässä PDF-näytössä käytetään Sailfish Documents PDF -näyttelyä.</translation>
-        </message>
-        <message>
             <source>This video could not be played here. Try opening it in Sailfish.</source>
             <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
@@ -4137,10 +4133,6 @@
         <message>
             <source>Open with…</source>
             <translation>Avaa sovelluksella…</translation>
-        </message>
-        <message>
-            <source>Open this PDF in a compatible Sailfish app.</source>
-            <translation>Avaa tämä PDF yhteensopivassa Sailfish-sovelluksessa.</translation>
         </message>
     </context>
     <context>
@@ -4173,16 +4165,24 @@
     <context>
         <name>OfficeTextViewport</name>
         <message>
-            <source>Cell values</source>
-            <translation>Selin arvot</translation>
-        </message>
-        <message>
-            <source>Document text</source>
-            <translation>Dokumentti teksti</translation>
-        </message>
-        <message>
             <source>This preview shows part of the file.</source>
             <translation>Tässä esittelyssä näkyy osa tiedostosta.</translation>
+        </message>
+        <message>
+            <source>Sheet</source>
+            <translation>Laskentataulukko</translation>
+        </message>
+        <message>
+            <source>Sheet %1</source>
+            <translation>Laskentataulukko %1</translation>
+        </message>
+        <message>
+            <source>Charts</source>
+            <translation>Kaaviot</translation>
+        </message>
+        <message>
+            <source>Chart %1</source>
+            <translation>Kaavio %1</translation>
         </message>
     </context>
     <context>

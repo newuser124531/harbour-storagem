@@ -21,6 +21,9 @@
 #include "uipreferences.h"
 #include "applanguage.h"
 #include "videopreview.h"
+#ifdef STORAGEM_STORE
+#include "pdfpreview.h"
+#endif
 #include <qqml.h>
 
 namespace {
@@ -81,6 +84,9 @@ Q_DECL_EXPORT int main(int argc, char **argv)
     const QStringList rtl{QStringLiteral("ar"),QStringLiteral("fa"),QStringLiteral("he"),QStringLiteral("ur")};
     app->setLayoutDirection(rtl.contains(language)?Qt::RightToLeft:Qt::LeftToRight);
     qmlRegisterType<VideoPreview>("DriveFish.Media", 1, 0, "VideoPreview");
+#ifdef STORAGEM_STORE
+    qmlRegisterType<PdfPreview>("DriveFish.Media", 1, 0, "PdfPreview");
+#endif
     LiveAccount liveAccount(uiPrefs, LiveAccount::Mode::Interactive);
     std::unique_ptr<QQuickView> view(SailfishApp::createView());
     view->rootContext()->setContextProperty(QStringLiteral("liveAccount"), &liveAccount);

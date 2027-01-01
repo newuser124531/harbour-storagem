@@ -4123,10 +4123,6 @@
             <translation>Faili hii haina maandishi kusoma au haikuweza kuchambuliwa.</translation>
         </message>
         <message>
-            <source>This PDF preview uses the Sailfish Documents PDF viewer.</source>
-            <translation>Hii PDF preview inatumia Sailfish Nyaraka PDF viewer.</translation>
-        </message>
-        <message>
             <source>This video could not be played here. Try opening it in Sailfish.</source>
             <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
@@ -4137,10 +4133,6 @@
         <message>
             <source>Open with…</source>
             <translation>Fungua na...</translation>
-        </message>
-        <message>
-            <source>Open this PDF in a compatible Sailfish app.</source>
-            <translation>Fungua PDF hii katika programu inayotumika kwenye Sailfish.</translation>
         </message>
     </context>
     <context>
@@ -4173,16 +4165,24 @@
     <context>
         <name>OfficeTextViewport</name>
         <message>
-            <source>Cell values</source>
-            <translation>Thamani za seli</translation>
-        </message>
-        <message>
-            <source>Document text</source>
-            <translation>Ujumbe wa hati</translation>
-        </message>
-        <message>
             <source>This preview shows part of the file.</source>
             <translation>Maoni ya awali yanaonyesha sehemu ya faili.</translation>
+        </message>
+        <message>
+            <source>Sheet</source>
+            <translation>Laha</translation>
+        </message>
+        <message>
+            <source>Sheet %1</source>
+            <translation>Laha %1</translation>
+        </message>
+        <message>
+            <source>Charts</source>
+            <translation>Chati</translation>
+        </message>
+        <message>
+            <source>Chart %1</source>
+            <translation>Chati %1</translation>
         </message>
     </context>
     <context>

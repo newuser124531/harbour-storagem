@@ -4123,10 +4123,6 @@
             <translation>Αυτό το αρχείο δεν έχει αναγνωρίσιμο κείμενο ή δεν μπορούσε να αναλύσει.</translation>
         </message>
         <message>
-            <source>This PDF preview uses the Sailfish Documents PDF viewer.</source>
-            <translation>Αυτή η προεπισκόπηση του ΠΔΠ χρησιμοποιεί το πρόγραμμα προβολής των εγγράφων Sailfish.</translation>
-        </message>
-        <message>
             <source>This video could not be played here. Try opening it in Sailfish.</source>
             <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
@@ -4137,10 +4133,6 @@
         <message>
             <source>Open with…</source>
             <translation>Ανοίξτε με...</translation>
-        </message>
-        <message>
-            <source>Open this PDF in a compatible Sailfish app.</source>
-            <translation>Ανοίξτε αυτό το PDF σε συμβατή εφαρμογή Sailfish.</translation>
         </message>
     </context>
     <context>
@@ -4173,16 +4165,24 @@
     <context>
         <name>OfficeTextViewport</name>
         <message>
-            <source>Cell values</source>
-            <translation>Αξίες κυττάρων</translation>
-        </message>
-        <message>
-            <source>Document text</source>
-            <translation>Τεξί εγγράφου</translation>
-        </message>
-        <message>
             <source>This preview shows part of the file.</source>
             <translation>Αυτή η προεπισκόπηση δείχνει μέρος του φακέλου.</translation>
+        </message>
+        <message>
+            <source>Sheet</source>
+            <translation>Φύλλο</translation>
+        </message>
+        <message>
+            <source>Sheet %1</source>
+            <translation>Φύλλο %1</translation>
+        </message>
+        <message>
+            <source>Charts</source>
+            <translation>Γραφήματα</translation>
+        </message>
+        <message>
+            <source>Chart %1</source>
+            <translation>Γράφημα %1</translation>
         </message>
     </context>
     <context>

@@ -146,6 +146,9 @@ class SourceTests(unittest.TestCase):
         self.assertIn('import QtMultimedia 5.6', player)
         self.assertIn('sed -i \'s/;StorageMSecurityCode$//\'', spec)
         self.assertIn('GalleryViewport GalleryPhotoEditor PdfViewport IsolatedPlayback', spec)
+        self.assertIn('third_party/pdf-reader.lock', build)
+        self.assertIn('BundledPdfViewport', spec)
+        self.assertIn('import DriveFish.Media 1.0', (ROOT / 'qml/viewers/BundledPdfViewport.qml').read_text())
         self.assertIn('X-Share-Methods', desktop['Desktop Entry'])
         self.assertNotIn('Sharing', desktop['X-Sailjail']['Permissions'].split(';'))
 

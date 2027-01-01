@@ -115,7 +115,7 @@ fetch() {
     return 1
 }
 input_locks=(third_party/sdk-archives.lock third_party/image-codecs.lock)
-if [ "$profile" = harbour ]; then input_locks+=(third_party/harbour-archives.lock); fi
+if [ "$profile" = harbour ]; then input_locks+=(third_party/harbour-archives.lock third_party/pdf-reader.lock); fi
 for inputs in "${input_locks[@]}"; do
     while read -r -a fields; do
         case "${fields[0]-}" in ''|\#*) continue ;; esac
@@ -164,6 +164,10 @@ docker exec -e "STORAGEM_PROFILE=$profile" -e "DRIVEFISH_ENABLE_FUSE=$drivefish_
     "$container" /bin/bash /input/app/tools/ci-sdk.sh
 docker exec "$container" /bin/bash /input/app/tools/build-image-codecs.sh \
     /input/archives /drivefish-image-codec-build /output/image-codecs
+if [ "$profile" = harbour ]; then
+    docker exec "$container" /bin/bash /input/app/tools/build-pdf-reader.sh \
+        /input/archives /drivefish-pdf-build /output/pdf-reader
+fi
 # Unpack on the host as the build user so the host can remove the staging tree.
 docker exec "$container" tar -C /output -cf - . |
     tar --no-same-owner -xf - -C "$work/output"

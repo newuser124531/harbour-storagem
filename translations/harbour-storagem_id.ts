@@ -4116,10 +4116,6 @@
             <translation>Berkas ini tidak memiliki teks yang dapat dibaca atau tidak bisa dianalisis.</translation>
         </message>
         <message>
-            <source>This PDF preview uses the Sailfish Documents PDF viewer.</source>
-            <translation>Pratinjau pdf ini menggunakan pemirsa Sail fish document pdf.</translation>
-        </message>
-        <message>
             <source>This video could not be played here. Try opening it in Sailfish.</source>
             <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
@@ -4130,10 +4126,6 @@
         <message>
             <source>Open with…</source>
             <translation>Buka dengan…</translation>
-        </message>
-        <message>
-            <source>Open this PDF in a compatible Sailfish app.</source>
-            <translation>Buka PDF ini di aplikasi Sailfish yang kompatibel.</translation>
         </message>
     </context>
     <context>
@@ -4166,16 +4158,24 @@
     <context>
         <name>OfficeTextViewport</name>
         <message>
-            <source>Cell values</source>
-            <translation>nilai sel</translation>
-        </message>
-        <message>
-            <source>Document text</source>
-            <translation>Teks dokumen</translation>
-        </message>
-        <message>
             <source>This preview shows part of the file.</source>
             <translation>Pratinjau ini menunjukkan bagian dari file.</translation>
+        </message>
+        <message>
+            <source>Sheet</source>
+            <translation>Lembar</translation>
+        </message>
+        <message>
+            <source>Sheet %1</source>
+            <translation>Lembar %1</translation>
+        </message>
+        <message>
+            <source>Charts</source>
+            <translation>Bagan</translation>
+        </message>
+        <message>
+            <source>Chart %1</source>
+            <translation>Bagan %1</translation>
         </message>
     </context>
     <context>

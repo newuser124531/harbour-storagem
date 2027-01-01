@@ -4116,10 +4116,6 @@
             <translation>Ez a fájl nem tartalmaz olvasható szöveget, vagy nem lehet átvizsgálni.</translation>
         </message>
         <message>
-            <source>This PDF preview uses the Sailfish Documents PDF viewer.</source>
-            <translation>Ez a pdf előnézet az Értékes Hajódokmányok pdf nézőjét használja.</translation>
-        </message>
-        <message>
             <source>This video could not be played here. Try opening it in Sailfish.</source>
             <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
@@ -4130,10 +4126,6 @@
         <message>
             <source>Open with…</source>
             <translation>Megnyitás ezzel…</translation>
-        </message>
-        <message>
-            <source>Open this PDF in a compatible Sailfish app.</source>
-            <translation>Nyissa meg ezt a PDF-et egy kompatibilis Sailfish-alkalmazásban.</translation>
         </message>
     </context>
     <context>
@@ -4166,16 +4158,24 @@
     <context>
         <name>OfficeTextViewport</name>
         <message>
-            <source>Cell values</source>
-            <translation>Hálózatértékek</translation>
-        </message>
-        <message>
-            <source>Document text</source>
-            <translation>A dokumentum szövegét</translation>
-        </message>
-        <message>
             <source>This preview shows part of the file.</source>
             <translation>Ez a előnézet a fájlok egy részét mutatja.</translation>
+        </message>
+        <message>
+            <source>Sheet</source>
+            <translation>Munkalap</translation>
+        </message>
+        <message>
+            <source>Sheet %1</source>
+            <translation>Munkalap %1</translation>
+        </message>
+        <message>
+            <source>Charts</source>
+            <translation>Diagramok</translation>
+        </message>
+        <message>
+            <source>Chart %1</source>
+            <translation>Diagram %1</translation>
         </message>
     </context>
     <context>

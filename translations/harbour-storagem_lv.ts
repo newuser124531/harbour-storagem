@@ -4130,10 +4130,6 @@
             <translation>Šī faila nav lasāmajā tekstā vai nevarēja analizēt.</translation>
         </message>
         <message>
-            <source>This PDF preview uses the Sailfish Documents PDF viewer.</source>
-            <translation>Šī Pdf priekšizskats izmanto Pērnputes dokumentu Pdf skatītāju.</translation>
-        </message>
-        <message>
             <source>This video could not be played here. Try opening it in Sailfish.</source>
             <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
@@ -4144,10 +4140,6 @@
         <message>
             <source>Open with…</source>
             <translation>Atvērt ar…</translation>
-        </message>
-        <message>
-            <source>Open this PDF in a compatible Sailfish app.</source>
-            <translation>Atveriet šo PDF saderīgā Sailfish lietotnē.</translation>
         </message>
     </context>
     <context>
@@ -4180,16 +4172,24 @@
     <context>
         <name>OfficeTextViewport</name>
         <message>
-            <source>Cell values</source>
-            <translation>Celules vērtības</translation>
-        </message>
-        <message>
-            <source>Document text</source>
-            <translation>Datu teksts</translation>
-        </message>
-        <message>
             <source>This preview shows part of the file.</source>
             <translation>Šī priekšizskats ir daļa no faila.</translation>
+        </message>
+        <message>
+            <source>Sheet</source>
+            <translation>Lapa</translation>
+        </message>
+        <message>
+            <source>Sheet %1</source>
+            <translation>Lapa %1</translation>
+        </message>
+        <message>
+            <source>Charts</source>
+            <translation>Diagrammas</translation>
+        </message>
+        <message>
+            <source>Chart %1</source>
+            <translation>Diagramma %1</translation>
         </message>
     </context>
     <context>

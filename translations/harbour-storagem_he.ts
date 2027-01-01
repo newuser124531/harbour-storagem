@@ -4123,10 +4123,6 @@
             <translation>בקובץ זה אין טקסט קריא או לא ניתן לנתח.</translation>
         </message>
         <message>
-            <source>This PDF preview uses the Sailfish Documents PDF viewer.</source>
-            <translation>הצפייה המקדימה של פד"פ זו משתמשת במבטא פד"ף של מסמכים סילפיש.</translation>
-        </message>
-        <message>
             <source>This video could not be played here. Try opening it in Sailfish.</source>
             <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
@@ -4137,10 +4133,6 @@
         <message>
             <source>Open with…</source>
             <translation>פתיחה באמצעות…</translation>
-        </message>
-        <message>
-            <source>Open this PDF in a compatible Sailfish app.</source>
-            <translation>פתחו קובץ PDF זה ביישום Sailfish תואם.</translation>
         </message>
     </context>
     <context>
@@ -4173,16 +4165,24 @@
     <context>
         <name>OfficeTextViewport</name>
         <message>
-            <source>Cell values</source>
-            <translation>ערכי תאים</translation>
-        </message>
-        <message>
-            <source>Document text</source>
-            <translation>טקסט המסמך</translation>
-        </message>
-        <message>
             <source>This preview shows part of the file.</source>
             <translation>הצפייה המובילה זו מראה חלק מהתיק.</translation>
+        </message>
+        <message>
+            <source>Sheet</source>
+            <translation>גיליון</translation>
+        </message>
+        <message>
+            <source>Sheet %1</source>
+            <translation>גיליון %1</translation>
+        </message>
+        <message>
+            <source>Charts</source>
+            <translation>תרשימים</translation>
+        </message>
+        <message>
+            <source>Chart %1</source>
+            <translation>תרשים %1</translation>
         </message>
     </context>
     <context>

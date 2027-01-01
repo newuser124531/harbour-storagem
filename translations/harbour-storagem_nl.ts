@@ -4123,10 +4123,6 @@
             <translation>Dit bestand bevat geen leesbare tekst of kon niet worden geanalyseerd.</translation>
         </message>
         <message>
-            <source>This PDF preview uses the Sailfish Documents PDF viewer.</source>
-            <translation>Deze PDF-voorbeeld maakt gebruik van de Sailfish Documents PDF-kijk.</translation>
-        </message>
-        <message>
             <source>This video could not be played here. Try opening it in Sailfish.</source>
             <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
@@ -4137,10 +4133,6 @@
         <message>
             <source>Open with…</source>
             <translation>Openen met…</translation>
-        </message>
-        <message>
-            <source>Open this PDF in a compatible Sailfish app.</source>
-            <translation>Open deze pdf in een compatibele Sailfish-app.</translation>
         </message>
     </context>
     <context>
@@ -4173,16 +4165,24 @@
     <context>
         <name>OfficeTextViewport</name>
         <message>
-            <source>Cell values</source>
-            <translation>Cellenwaarden</translation>
-        </message>
-        <message>
-            <source>Document text</source>
-            <translation>Tekst van het document</translation>
-        </message>
-        <message>
             <source>This preview shows part of the file.</source>
             <translation>Deze voorskou toont een deel van het dossier.</translation>
+        </message>
+        <message>
+            <source>Sheet</source>
+            <translation>Werkblad</translation>
+        </message>
+        <message>
+            <source>Sheet %1</source>
+            <translation>Werkblad %1</translation>
+        </message>
+        <message>
+            <source>Charts</source>
+            <translation>Grafieken</translation>
+        </message>
+        <message>
+            <source>Chart %1</source>
+            <translation>Grafiek %1</translation>
         </message>
     </context>
     <context>

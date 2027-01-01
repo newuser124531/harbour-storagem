@@ -4123,10 +4123,6 @@
             <translation>Ce fichier ne contient pas de texte lisible ou ne peut être analysé.</translation>
         </message>
         <message>
-            <source>This PDF preview uses the Sailfish Documents PDF viewer.</source>
-            <translation>Cette vue d'avance PDF utilise le navigateur PDF Sailfish Documents.</translation>
-        </message>
-        <message>
             <source>This video could not be played here. Try opening it in Sailfish.</source>
             <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
@@ -4137,10 +4133,6 @@
         <message>
             <source>Open with…</source>
             <translation>Ouvrir avec…</translation>
-        </message>
-        <message>
-            <source>Open this PDF in a compatible Sailfish app.</source>
-            <translation>Ouvrez ce PDF dans une application Sailfish compatible.</translation>
         </message>
     </context>
     <context>
@@ -4173,16 +4165,24 @@
     <context>
         <name>OfficeTextViewport</name>
         <message>
-            <source>Cell values</source>
-            <translation>Value de cellule</translation>
-        </message>
-        <message>
-            <source>Document text</source>
-            <translation>Le texte du document</translation>
-        </message>
-        <message>
             <source>This preview shows part of the file.</source>
             <translation>Cette vue d'avance montre une partie du dossier.</translation>
+        </message>
+        <message>
+            <source>Sheet</source>
+            <translation>Feuille</translation>
+        </message>
+        <message>
+            <source>Sheet %1</source>
+            <translation>Feuille %1</translation>
+        </message>
+        <message>
+            <source>Charts</source>
+            <translation>Graphiques</translation>
+        </message>
+        <message>
+            <source>Chart %1</source>
+            <translation>Graphique %1</translation>
         </message>
     </context>
     <context>

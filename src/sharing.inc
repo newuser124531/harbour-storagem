@@ -649,6 +649,9 @@ bool canPreviewLocalFile(const QString& name, quint64 bytes)
     if (!bytes || bytes > mf::download::maxBytes) return false;
     const auto suffix = QFileInfo(name).suffix().toLower();
     const auto kind = nativePreviewKind(suffix);
+#ifdef STORAGEM_STORE
+    if (kind == "pdf") return bytes <= mf::maxOfficePreviewBytes;
+#endif
     if (kind == "office") return bytes <= mf::maxOfficePreviewBytes;
     return previewImage(suffix) || !kind.isEmpty() ||
         (previewText(suffix) && bytes <= 256 * 1024);
@@ -1231,8 +1234,30 @@ QVariantMap LiveAccount::readOfficePreview(const QUrl& source) const
         return {};
     }
     const auto preview = mf::readOfficePreview(path);
-    if (preview.text.isEmpty()) return {};
+    if (preview.text.isEmpty() && preview.markup.isEmpty()) return {};
+    QVariantList assets;
+    for (int slot = 0; slot < preview.images.size(); ++slot) {
+        QBuffer input;
+        input.setData(preview.images.at(slot));
+        input.open(QIODevice::ReadOnly);
+        QImageReader reader(&input);
+        reader.setDecideFormatFromContent(true);
+        const auto size = reader.size();
+        if (!size.isValid() || size.width() > 8192 || size.height() > 8192 ||
+            qint64(size.width()) * size.height() > 12000000) continue;
+        reader.setAutoTransform(true);
+        if (size.width() > 800 || size.height() > 800)
+            reader.setScaledSize(size.scaled(800, 800, Qt::KeepAspectRatio));
+        const auto image = reader.read();
+        const auto target = QDir(previewRam_->path()).filePath(QStringLiteral("office-asset-%1.png").arg(slot));
+        QSaveFile output(target);
+        if (!image.isNull() && output.open(QIODevice::WriteOnly) && image.save(&output, "PNG") &&
+            output.commit())
+            assets.append(QVariantMap{{"slot", slot}, {"url", QUrl::fromLocalFile(target)}, {"width", image.width()}});
+    }
     return {{QStringLiteral("text"), preview.text}, {QStringLiteral("table"), preview.table},
+        {QStringLiteral("markup"), preview.markup}, {QStringLiteral("assets"), assets},
+        {QStringLiteral("sheets"), preview.sheets}, {QStringLiteral("charts"), preview.charts},
         {QStringLiteral("truncated"), preview.truncated}};
 }
 

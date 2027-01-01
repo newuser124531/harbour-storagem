@@ -4116,10 +4116,6 @@
             <translation>이 파일에는 읽을 수 있는 텍스트가 없습니다. 또는 분석할 수 없었습니다.</translation>
         </message>
         <message>
-            <source>This PDF preview uses the Sailfish Documents PDF viewer.</source>
-            <translation>이 파일드 프리뷰는 Sailfish 문서의 파일드뷰어를 사용합니다.</translation>
-        </message>
-        <message>
             <source>This video could not be played here. Try opening it in Sailfish.</source>
             <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
@@ -4130,10 +4126,6 @@
         <message>
             <source>Open with…</source>
             <translation>연결 프로그램…</translation>
-        </message>
-        <message>
-            <source>Open this PDF in a compatible Sailfish app.</source>
-            <translation>이 PDF를 호환되는 Sailfish 앱에서 여세요.</translation>
         </message>
     </context>
     <context>
@@ -4166,16 +4158,24 @@
     <context>
         <name>OfficeTextViewport</name>
         <message>
-            <source>Cell values</source>
-            <translation>세포 값</translation>
-        </message>
-        <message>
-            <source>Document text</source>
-            <translation>문서 텍스트</translation>
-        </message>
-        <message>
             <source>This preview shows part of the file.</source>
             <translation>이 미리보기에서는 파일의 일부를 보여줍니다.</translation>
+        </message>
+        <message>
+            <source>Sheet</source>
+            <translation>시트</translation>
+        </message>
+        <message>
+            <source>Sheet %1</source>
+            <translation>시트 %1</translation>
+        </message>
+        <message>
+            <source>Charts</source>
+            <translation>차트</translation>
+        </message>
+        <message>
+            <source>Chart %1</source>
+            <translation>차트 %1</translation>
         </message>
     </context>
     <context>

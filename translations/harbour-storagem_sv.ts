@@ -4123,10 +4123,6 @@
             <translation>Denna fil har ingen läsbar text eller kunde inte analyseras.</translation>
         </message>
         <message>
-            <source>This PDF preview uses the Sailfish Documents PDF viewer.</source>
-            <translation>I denna PDF-avsikt används Seilfish Documents PDF-visorn.</translation>
-        </message>
-        <message>
             <source>This video could not be played here. Try opening it in Sailfish.</source>
             <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
@@ -4137,10 +4133,6 @@
         <message>
             <source>Open with…</source>
             <translation>Öppna med…</translation>
-        </message>
-        <message>
-            <source>Open this PDF in a compatible Sailfish app.</source>
-            <translation>Öppna den här PDF-filen i en kompatibel Sailfish-app.</translation>
         </message>
     </context>
     <context>
@@ -4173,16 +4165,24 @@
     <context>
         <name>OfficeTextViewport</name>
         <message>
-            <source>Cell values</source>
-            <translation>Cells värden</translation>
-        </message>
-        <message>
-            <source>Document text</source>
-            <translation>Dokumentet</translation>
-        </message>
-        <message>
             <source>This preview shows part of the file.</source>
             <translation>Den här förhandsvisningen visar en del av filen.</translation>
+        </message>
+        <message>
+            <source>Sheet</source>
+            <translation>Blad</translation>
+        </message>
+        <message>
+            <source>Sheet %1</source>
+            <translation>Blad %1</translation>
+        </message>
+        <message>
+            <source>Charts</source>
+            <translation>Diagram</translation>
+        </message>
+        <message>
+            <source>Chart %1</source>
+            <translation>Diagram %1</translation>
         </message>
     </context>
     <context>

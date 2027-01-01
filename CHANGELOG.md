@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.1
+
+- Open PDFs directly in the Harbour build with a PDF-only renderer, page navigation, pinch zoom, and password entry.
+- Show formatted Office text, embedded raster figures, separate worksheet grids, and simple charts from stored data. Use formatted values without running spreadsheet formulas.
+- Use Sailfish’s installed codecs through Qt Multimedia in the Harbour build. Add a seek slider and release playback before clearing the private preview. Restore the photo edit button for eligible photos.
+- Keep the Storage M package identity, settings, saved accounts, and encrypted vault.
+
 ## 1.0.0
 
 - Use a fresh Storage M launcher, Sailjail identity, secure-storage collections, and offline vault.

@@ -4130,10 +4130,6 @@
             <translation>У цьому файлі немає читання тексту або його не можна було проаналізувати.</translation>
         </message>
         <message>
-            <source>This PDF preview uses the Sailfish Documents PDF viewer.</source>
-            <translation>У цьому попередньому прогляду з використанням виглядача файлів SailFish.</translation>
-        </message>
-        <message>
             <source>This video could not be played here. Try opening it in Sailfish.</source>
             <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
@@ -4144,10 +4140,6 @@
         <message>
             <source>Open with…</source>
             <translation>Відкрити за допомогою…</translation>
-        </message>
-        <message>
-            <source>Open this PDF in a compatible Sailfish app.</source>
-            <translation>Відкрийте цей PDF у сумісній програмі Sailfish.</translation>
         </message>
     </context>
     <context>
@@ -4180,16 +4172,24 @@
     <context>
         <name>OfficeTextViewport</name>
         <message>
-            <source>Cell values</source>
-            <translation>Колічні значення</translation>
-        </message>
-        <message>
-            <source>Document text</source>
-            <translation>Тест документа</translation>
-        </message>
-        <message>
             <source>This preview shows part of the file.</source>
             <translation>На цьому передбаченні відображається частина файлу.</translation>
+        </message>
+        <message>
+            <source>Sheet</source>
+            <translation>Аркуш</translation>
+        </message>
+        <message>
+            <source>Sheet %1</source>
+            <translation>Аркуш %1</translation>
+        </message>
+        <message>
+            <source>Charts</source>
+            <translation>Діаграми</translation>
+        </message>
+        <message>
+            <source>Chart %1</source>
+            <translation>Діаграма %1</translation>
         </message>
     </context>
     <context>

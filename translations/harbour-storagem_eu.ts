@@ -4123,10 +4123,6 @@
             <translation>Fitxategi honek ez du testu irakurgarria edo ezin izan da aztertu.</translation>
         </message>
         <message>
-            <source>This PDF preview uses the Sailfish Documents PDF viewer.</source>
-            <translation>PDF aurrezpide honetan Sailfish Dokumentuak PDF ikuslearen erabilera dago.</translation>
-        </message>
-        <message>
             <source>This video could not be played here. Try opening it in Sailfish.</source>
             <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
@@ -4137,10 +4133,6 @@
         <message>
             <source>Open with…</source>
             <translation>Honekin ireki…</translation>
-        </message>
-        <message>
-            <source>Open this PDF in a compatible Sailfish app.</source>
-            <translation>Ireki PDF hau Sailfish aplikazio bateragarri batean.</translation>
         </message>
     </context>
     <context>
@@ -4173,16 +4165,24 @@
     <context>
         <name>OfficeTextViewport</name>
         <message>
-            <source>Cell values</source>
-            <translation>Zelula-balioak</translation>
-        </message>
-        <message>
-            <source>Document text</source>
-            <translation>Dokumentuaren testua</translation>
-        </message>
-        <message>
             <source>This preview shows part of the file.</source>
             <translation>Argazkiaren zati bat dago aurrez ikusi beharrean.</translation>
+        </message>
+        <message>
+            <source>Sheet</source>
+            <translation>Orria</translation>
+        </message>
+        <message>
+            <source>Sheet %1</source>
+            <translation>Orria %1</translation>
+        </message>
+        <message>
+            <source>Charts</source>
+            <translation>Diagramak</translation>
+        </message>
+        <message>
+            <source>Chart %1</source>
+            <translation>Diagrama %1</translation>
         </message>
     </context>
     <context>

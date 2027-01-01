@@ -275,8 +275,9 @@ assert.equal(pageStack.pushed.at(-1)[0], 'pages/NativePreviewPage.qml');
         self.assertIn('!foreground() || screenOff_ || touchLocked_', handoff)
         self.assertIn('openSystemPreview(source.filePath(), name, quint64(source.size()))', handoff)
         page = (ROOT / 'qml/pages/NativePreviewPage.qml').read_text()
-        self.assertIn('if (kind === "office" || externalPdf) return liveAccount.openStagedPreview(previewTicket, fileName)', page)
-        self.assertIn('if (externalPdf) return', page)
+        self.assertIn('if (kind === "office" || kind === "pdf") return liveAccount.openStagedPreview(previewTicket, fileName)', page)
+        self.assertIn('liveAccount.storeBuild ? "BundledPdfViewport" : "PdfViewport"', page)
+        self.assertNotIn('externalPdf', page)
         self.assertIn('top: page.kind === "office" ? parent.top : heading.bottom', page)
         self.assertIn('onOpenWithRequested: viewer.item.handoffFailed = !page.openWith()', page)
         viewport = (ROOT / 'qml/viewers/OfficeTextViewport.qml').read_text()
@@ -286,17 +287,17 @@ assert.equal(pageStack.pushed.at(-1)[0], 'pages/NativePreviewPage.qml');
         self.assertIn('onClicked: surface.openWithRequested()', viewport)
 
     @unittest.skipUnless(shutil.which('node'), 'JavaScript runtime required')
-    def test_spreadsheet_fallback_escapes_cells_and_separates_sheets(self):
+    def test_spreadsheet_grid_labels_columns_and_escapes_cells(self):
         viewport = (ROOT / 'qml/viewers/OfficeTextViewport.qml').read_text()
         markup = viewport.split('    function cellsMarkup', 1)[1].split('\n    function resizeText', 1)[0]
         highlight = (ROOT / 'qml/SourcePreview.js').read_text().split('\n', 1)[1]
         script = highlight + '\nconst SourcePreview = {escapeText};\nfunction cellsMarkup' + markup + r'''
 const assert = require('node:assert/strict');
-const result = cellsMarkup('Walks <2026>\n1\tRoute\t\t<img src=remote>\n\nTotals\n2\t3 & 4');
-assert.equal((result.match(/<table/g) || []).length, 2);
-assert.match(result, /<h3>Walks &lt;2026&gt;<\/h3>/);
+const result = cellsMarkup('1\tRoute\t\t<img src=remote>\n7\t3 & 4');
+assert.equal((result.match(/<table/g) || []).length, 1);
+assert.match(result, /<th>A<\/th><th>B<\/th><th>C<\/th>/);
 assert.match(result, /<th>1<\/th><td>Route<\/td><td><\/td><td>&lt;img src=remote&gt;<\/td>/);
-assert.match(result, /<th>2<\/th><td>3 &amp; 4<\/td>/);
+assert.match(result, /<th>7<\/th><td>3 &amp; 4<\/td>/);
 assert.doesNotMatch(result, /<img/);
 '''
         subprocess.run(['node', '-e', script], check=True, timeout=10)

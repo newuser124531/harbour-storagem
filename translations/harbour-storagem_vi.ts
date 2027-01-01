@@ -4116,10 +4116,6 @@
             <translation>Dữ liệu này không có văn bản đọc được hoặc không thể phân tích.</translation>
         </message>
         <message>
-            <source>This PDF preview uses the Sailfish Documents PDF viewer.</source>
-            <translation>Đoạn xem trước này sử dụng trình xem file Sail fish.</translation>
-        </message>
-        <message>
             <source>This video could not be played here. Try opening it in Sailfish.</source>
             <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
@@ -4130,10 +4126,6 @@
         <message>
             <source>Open with…</source>
             <translation>Mở bằng…</translation>
-        </message>
-        <message>
-            <source>Open this PDF in a compatible Sailfish app.</source>
-            <translation>Mở PDF này bằng ứng dụng Sailfish tương thích.</translation>
         </message>
     </context>
     <context>
@@ -4166,16 +4158,24 @@
     <context>
         <name>OfficeTextViewport</name>
         <message>
-            <source>Cell values</source>
-            <translation>Số lượng tế bào</translation>
-        </message>
-        <message>
-            <source>Document text</source>
-            <translation>văn bản tài liệu</translation>
-        </message>
-        <message>
             <source>This preview shows part of the file.</source>
             <translation>Đoạn xem trước này cho thấy một phần của tệp.</translation>
+        </message>
+        <message>
+            <source>Sheet</source>
+            <translation>Trang tính</translation>
+        </message>
+        <message>
+            <source>Sheet %1</source>
+            <translation>Trang tính %1</translation>
+        </message>
+        <message>
+            <source>Charts</source>
+            <translation>Biểu đồ</translation>
+        </message>
+        <message>
+            <source>Chart %1</source>
+            <translation>Biểu đồ %1</translation>
         </message>
     </context>
     <context>

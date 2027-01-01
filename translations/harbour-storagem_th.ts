@@ -4116,10 +4116,6 @@
             <translation>ไฟล์นี้ไม่มีข้อความอ่านได้ หรือไม่สามารถพิจารณา</translation>
         </message>
         <message>
-            <source>This PDF preview uses the Sailfish Documents PDF viewer.</source>
-            <translation>ภาพหน้าแรกของพีดีเอฟนี้ใช้เครื่องดูพีดีเอฟเอกสาร Sailfish</translation>
-        </message>
-        <message>
             <source>This video could not be played here. Try opening it in Sailfish.</source>
             <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
@@ -4130,10 +4126,6 @@
         <message>
             <source>Open with…</source>
             <translation>เปิดด้วย…</translation>
-        </message>
-        <message>
-            <source>Open this PDF in a compatible Sailfish app.</source>
-            <translation>เปิด PDF นี้ในแอป Sailfish ที่เข้ากันได้</translation>
         </message>
     </context>
     <context>
@@ -4166,16 +4158,24 @@
     <context>
         <name>OfficeTextViewport</name>
         <message>
-            <source>Cell values</source>
-            <translation>ค่าเซลล์</translation>
-        </message>
-        <message>
-            <source>Document text</source>
-            <translation>ข้อความเอกสาร</translation>
-        </message>
-        <message>
             <source>This preview shows part of the file.</source>
             <translation>ภาพล่วงหน้านี้แสดงส่วนหนึ่งของแฟ้ม</translation>
+        </message>
+        <message>
+            <source>Sheet</source>
+            <translation>แผ่นงาน</translation>
+        </message>
+        <message>
+            <source>Sheet %1</source>
+            <translation>แผ่นงาน %1</translation>
+        </message>
+        <message>
+            <source>Charts</source>
+            <translation>แผนภูมิ</translation>
+        </message>
+        <message>
+            <source>Chart %1</source>
+            <translation>แผนภูมิ %1</translation>
         </message>
     </context>
     <context>

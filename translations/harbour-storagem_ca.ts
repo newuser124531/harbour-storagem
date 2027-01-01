@@ -4123,10 +4123,6 @@
             <translation>Aquest fitxer no té text legible o no es pot analizar.</translation>
         </message>
         <message>
-            <source>This PDF preview uses the Sailfish Documents PDF viewer.</source>
-            <translation>Aquesta vista previa de PDF utilitza el visualitzador de documents de la pesca de vela.</translation>
-        </message>
-        <message>
             <source>This video could not be played here. Try opening it in Sailfish.</source>
             <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
@@ -4137,10 +4133,6 @@
         <message>
             <source>Open with…</source>
             <translation>Obre amb…</translation>
-        </message>
-        <message>
-            <source>Open this PDF in a compatible Sailfish app.</source>
-            <translation>Obriu aquest PDF en una aplicació compatible de Sailfish.</translation>
         </message>
     </context>
     <context>
@@ -4173,16 +4165,24 @@
     <context>
         <name>OfficeTextViewport</name>
         <message>
-            <source>Cell values</source>
-            <translation>Valors de cèl·lules</translation>
-        </message>
-        <message>
-            <source>Document text</source>
-            <translation>Text del document</translation>
-        </message>
-        <message>
             <source>This preview shows part of the file.</source>
             <translation>Aquesta vista previa mostra una part del fitxer.</translation>
+        </message>
+        <message>
+            <source>Sheet</source>
+            <translation>Full</translation>
+        </message>
+        <message>
+            <source>Sheet %1</source>
+            <translation>Full %1</translation>
+        </message>
+        <message>
+            <source>Charts</source>
+            <translation>Gràfics</translation>
+        </message>
+        <message>
+            <source>Chart %1</source>
+            <translation>Gràfic %1</translation>
         </message>
     </context>
     <context>

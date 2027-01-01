@@ -4123,10 +4123,6 @@
             <translation>Este ficheiro não possui texto legível ou não pode ser analisado.</translation>
         </message>
         <message>
-            <source>This PDF preview uses the Sailfish Documents PDF viewer.</source>
-            <translation>Esta prévia de PDF usa o visor de documentos de Sailfish PDF.</translation>
-        </message>
-        <message>
             <source>This video could not be played here. Try opening it in Sailfish.</source>
             <translation>Não foi possível reproduzir este vídeo. Tente abri-lo no Sailfish.</translation>
         </message>
@@ -4137,10 +4133,6 @@
         <message>
             <source>Open with…</source>
             <translation>Abrir com…</translation>
-        </message>
-        <message>
-            <source>Open this PDF in a compatible Sailfish app.</source>
-            <translation>Abra este PDF numa aplicação Sailfish compatível.</translation>
         </message>
     </context>
     <context>
@@ -4173,16 +4165,24 @@
     <context>
         <name>OfficeTextViewport</name>
         <message>
-            <source>Cell values</source>
-            <translation>Valores de células</translation>
-        </message>
-        <message>
-            <source>Document text</source>
-            <translation>Texto do documento</translation>
-        </message>
-        <message>
             <source>This preview shows part of the file.</source>
             <translation>Esta prévia mostra parte do ficheiro.</translation>
+        </message>
+        <message>
+            <source>Sheet</source>
+            <translation>Folha</translation>
+        </message>
+        <message>
+            <source>Sheet %1</source>
+            <translation>Folha %1</translation>
+        </message>
+        <message>
+            <source>Charts</source>
+            <translation>Gráficos</translation>
+        </message>
+        <message>
+            <source>Chart %1</source>
+            <translation>Gráfico %1</translation>
         </message>
     </context>
     <context>

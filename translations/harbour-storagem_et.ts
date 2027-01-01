@@ -4123,10 +4123,6 @@
             <translation>See fail ei ole lugematu teksti või seda ei saanud analüüsida.</translation>
         </message>
         <message>
-            <source>This PDF preview uses the Sailfish Documents PDF viewer.</source>
-            <translation>See PDF-näitaja kasutab Sailfish Documents PDF-näitajat.</translation>
-        </message>
-        <message>
             <source>This video could not be played here. Try opening it in Sailfish.</source>
             <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
@@ -4137,10 +4133,6 @@
         <message>
             <source>Open with…</source>
             <translation>Ava rakendusega…</translation>
-        </message>
-        <message>
-            <source>Open this PDF in a compatible Sailfish app.</source>
-            <translation>Ava see PDF ühilduvas Sailfishi rakenduses.</translation>
         </message>
     </context>
     <context>
@@ -4173,16 +4165,24 @@
     <context>
         <name>OfficeTextViewport</name>
         <message>
-            <source>Cell values</source>
-            <translation>Rakkude väärtused</translation>
-        </message>
-        <message>
-            <source>Document text</source>
-            <translation>Dokumenti tekst</translation>
-        </message>
-        <message>
             <source>This preview shows part of the file.</source>
             <translation>See eelvaade näitab osa failist.</translation>
+        </message>
+        <message>
+            <source>Sheet</source>
+            <translation>Leht</translation>
+        </message>
+        <message>
+            <source>Sheet %1</source>
+            <translation>Leht %1</translation>
+        </message>
+        <message>
+            <source>Charts</source>
+            <translation>Diagrammid</translation>
+        </message>
+        <message>
+            <source>Chart %1</source>
+            <translation>Diagramm %1</translation>
         </message>
     </context>
     <context>

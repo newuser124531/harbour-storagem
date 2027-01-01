@@ -44,7 +44,7 @@ Page {
         } else liveAccount.previewNextPhoto(requestedPhoto, previewTicket)
     }
     readonly property bool photo: imageUrl.toString() !== ""
-    readonly property bool canEditPhoto: gallery.status === Loader.Ready && !!photoEdit.photo &&
+    readonly property bool canEditPhoto: !!photoEdit.photo &&
                                          photoEdit.photo.toString() !== ""
     readonly property string sourceLanguage: photo ? "" : SourcePreview.languageFor(fileName)
     readonly property bool sourceCode: sourceLanguage !== "" && sourceLanguage !== "markdown"

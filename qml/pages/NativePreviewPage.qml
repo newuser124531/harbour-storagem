@@ -11,11 +11,10 @@ Page {
     property string copyId
     property string itemId
     readonly property bool available: documentUrl.toString() !== ""
-    readonly property bool externalPdf: kind === "pdf" && liveAccount.storeBuild
-    readonly property bool failed: externalPdf || viewer.status === Loader.Error || (viewer.item ? viewer.item.failed : false)
+    readonly property bool failed: viewer.status === Loader.Error || (viewer.item ? viewer.item.failed : false)
 
     function openWith() {
-        if (kind === "office" || externalPdf) return liveAccount.openStagedPreview(previewTicket, fileName)
+        if (kind === "office" || kind === "pdf") return liveAccount.openStagedPreview(previewTicket, fileName)
         if (copyId) liveAccount.openWithOffline(copyId, itemId)
         else liveAccount.openWithCloud(itemId)
     }
@@ -31,7 +30,6 @@ Page {
     }
 
     Component.onCompleted: {
-        if (externalPdf) return
         if (kind === "office") {
             viewer.setSource(Qt.resolvedUrl("../viewers/OfficeTextViewport.qml"), {
                 preview: liveAccount.readOfficePreview(documentUrl),
@@ -40,7 +38,7 @@ Page {
             })
             return
         }
-        var module = kind === "pdf" ? "PdfViewport" : "MediaViewport"
+        var module = kind === "pdf" ? (liveAccount.storeBuild ? "BundledPdfViewport" : "PdfViewport") : "MediaViewport"
         viewer.setSource(Qt.resolvedUrl("../viewers/" + module + ".qml"), {
             documentUrl: page.documentUrl, kind: page.kind
         })
@@ -96,9 +94,6 @@ Page {
             text: !page.available ? qsTr("Preview closed.") :
                   page.kind === "office" && viewer.status !== Loader.Error ?
                   qsTr("This file has no readable text or could not be parsed.") :
-                  page.externalPdf ? qsTr("Open this PDF in a compatible Sailfish app.") :
-                  viewer.status === Loader.Error && page.kind === "pdf" ?
-                  qsTr("This PDF preview uses the Sailfish Documents PDF viewer.") :
                   page.kind === "video" ? qsTr("This video could not be played here. Try opening it in Sailfish.") :
                   qsTr("This file could not be opened in Newuser Storage M.")
             color: app.muted
@@ -107,7 +102,7 @@ Page {
         ActionControl {
             text: qsTr("Open with…")
             kind: "document"
-            visible: page.available && page.failed && (page.kind === "office" || page.externalPdf || page.itemId !== "")
+            visible: page.available && page.failed && (page.kind === "office" || page.kind === "pdf" || page.itemId !== "")
             enabled: page.copyId ? liveAccount.offlineReady : liveAccount.active && !liveAccount.busy
             onClicked: page.openWith()
         }

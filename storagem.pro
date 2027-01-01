@@ -4,6 +4,13 @@ QT += core gui quick qml network dbus concurrent
 CONFIG += c++11 link_pkgconfig
 contains(CONFIG, storagem_store) {
     DEFINES += STORAGEM_STORE
+    PDF_READER = $$PWD/sdk-artifacts/pdf-reader
+    !exists($$PDF_READER/libmupdf.a): error("Missing verified PDF reader build inputs")
+    INCLUDEPATH += $$PDF_READER/include
+    LIBS += $$PDF_READER/libmupdf.a $$PDF_READER/libmupdf-third.a -lm -pthread
+    QMAKE_LFLAGS += -Wl,--gc-sections
+    SOURCES += src/pdfpreview.cpp
+    HEADERS += src/pdfpreview.h
     QMAKE_LFLAGS += -Wl,--disable-new-dtags -Wl,--export-dynamic-symbol=main
     QMAKE_RPATHDIR += /usr/share/harbour-storagem/lib
 }

@@ -3,7 +3,8 @@ import QtMultimedia 5.6
 
 Item {
     id: playback
-    property alias source: media.source
+    property url source
+    property bool closed: false
     property bool video
     readonly property bool failed: media.error !== MediaPlayer.NoError || media.status === MediaPlayer.InvalidMedia
     readonly property bool playing: media.playbackState === MediaPlayer.PlayingState
@@ -14,12 +15,20 @@ Item {
 
     function play() { media.play() }
     function pause() { media.pause() }
-    function seek(positionMs) { media.seek(positionMs) }
+    function seek(positionMs) { if (!closed && media.seekable) media.seek(positionMs) }
+    function close() {
+        if (closed) return
+        media.stop()
+        closed = true
+    }
 
-    MediaPlayer { id: media }
+    MediaPlayer {
+        id: media
+        source: playback.closed ? "" : playback.source
+    }
     VideoOutput {
         anchors.fill: parent
-        source: playback.video ? media : null
+        source: playback.video && !playback.closed ? media : null
     }
-    Component.onDestruction: media.stop()
+    Component.onDestruction: close()
 }

@@ -4123,14 +4123,6 @@
             <translation>This file has no readable text or could not be parsed.</translation>
         </message>
         <message>
-            <source>Open this PDF in a compatible Sailfish app.</source>
-            <translation>Open this PDF in a compatible Sailfish app.</translation>
-        </message>
-        <message>
-            <source>This PDF preview uses the Sailfish Documents PDF viewer.</source>
-            <translation>This PDF preview uses the Sailfish Documents PDF viewer.</translation>
-        </message>
-        <message>
             <source>This video could not be played here. Try opening it in Sailfish.</source>
             <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
@@ -4173,16 +4165,24 @@
     <context>
         <name>OfficeTextViewport</name>
         <message>
-            <source>Cell values</source>
-            <translation>Cell values</translation>
-        </message>
-        <message>
-            <source>Document text</source>
-            <translation>Document text</translation>
-        </message>
-        <message>
             <source>This preview shows part of the file.</source>
             <translation>This preview shows part of the file.</translation>
+        </message>
+        <message>
+            <source>Sheet</source>
+            <translation>Sheet</translation>
+        </message>
+        <message>
+            <source>Sheet %1</source>
+            <translation>Sheet %1</translation>
+        </message>
+        <message>
+            <source>Charts</source>
+            <translation>Charts</translation>
+        </message>
+        <message>
+            <source>Chart %1</source>
+            <translation>Chart %1</translation>
         </message>
     </context>
     <context>

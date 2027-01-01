@@ -13,6 +13,7 @@ Item {
     readonly property bool loading: player ? player.loading : false
 
     function close() {
+        if (player && player.close) player.close()
         closed = true
     }
 
@@ -27,18 +28,27 @@ Item {
         active: !surface.closed
         source: Qt.resolvedUrl(liveAccount.storeBuild ? "QtPlayback.qml" : "IsolatedPlayback.qml")
         onLoaded: {
-            item.source = Qt.binding(function() { return surface.documentUrl })
             item.video = Qt.binding(function() { return surface.kind === "video" })
+            item.source = Qt.binding(function() { return surface.documentUrl })
         }
     }
     Column {
         id: controls
         anchors { left: parent.left; right: parent.right; bottom: parent.bottom; margins: Theme.paddingMedium }
-        ProgressBar {
+        Slider {
+            id: seekControl
             width: parent.width
+            minimumValue: 0
             maximumValue: player ? Math.max(1, player.duration) : 1
-            value: player ? player.position : 0
-            valueText: qsTr("%1 / %2").arg(surface.elapsed(value)).arg(surface.elapsed(player ? player.duration : 0))
+            stepSize: 1
+            enabled: !!player && player.seekable && !surface.loading
+            valueText: qsTr("%1 / %2").arg(surface.elapsed(sliderValue))
+                           .arg(surface.elapsed(player ? player.duration : 0))
+            onDownChanged: if (!down && enabled) player.seek(Math.round(sliderValue))
+            Connections {
+                target: surface.player
+                onPositionChanged: if (!seekControl.down) seekControl.value = surface.player.position
+            }
         }
         Label {
             width: parent.width

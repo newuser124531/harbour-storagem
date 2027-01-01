@@ -2,6 +2,11 @@
 
 #include <QFile>
 #include <QFileInfo>
+#include <QDir>
+#include <QDate>
+#include <QLocale>
+#include <QRegularExpression>
+#include <cmath>
 #include <QHash>
 #include <QVector>
 #include <QXmlStreamReader>
@@ -78,6 +83,7 @@ public:
     }
 
     bool contains(const QByteArray& name) const { return entries_.contains(name); }
+    QList<QByteArray> names() const { return entries_.keys(); }
 
     QByteArray part(const QByteArray& name)
     {
@@ -221,13 +227,17 @@ bool readOpenDocument(const QByteArray& data, mf::OfficePreview& result, bool sp
     quint64 rowNumber = 1;
     bool root = false, paragraph = false, inCell = false;
     int rows = 1, columns = 1, previous = -1;
+    int sheetStart = 0;
+    QString sheetName;
     while (next(xml)) {
         if (xml.isStartElement()) {
             root |= is(xml, ":office:1.0", "document-content");
             if (spreadsheet && is(xml, ":table:1.0", "table")) {
                 if (!result.text.isEmpty()) line(result.text, result.truncated);
-                append(result.text, attribute(xml, ":table:1.0", "name"), result.truncated);
+                sheetName = attribute(xml, ":table:1.0", "name").left(256);
+                append(result.text, sheetName, result.truncated);
                 line(result.text, result.truncated);
+                sheetStart = result.text.size();
                 rowNumber = 1;
             } else if (spreadsheet && is(xml, ":table:1.0", "table-row")) {
                 rows = repeat(xml, "number-rows-repeated");
@@ -279,6 +289,11 @@ bool readOpenDocument(const QByteArray& data, mf::OfficePreview& result, bool sp
                     result.truncated |= visible < rows || result.text.size() == maxText;
                 }
                 rowNumber += rows;
+            } else if (spreadsheet && is(xml, ":table:1.0", "table")) {
+                if (result.sheets.size() < maxSections)
+                    result.sheets.append(QVariantMap{{"name", sheetName}, {"rows", result.text.mid(sheetStart)}});
+                else
+                    result.truncated = true;
             }
         }
     }
@@ -334,13 +349,51 @@ bool sharedStrings(const QByteArray& data, QVector<QString>& strings, bool& trun
     return !xml.hasError();
 }
 
-bool readWorksheet(const QByteArray& data, const QVector<QString>& strings, mf::OfficePreview& result)
+using CellFormats = QVector<int>;
+
+CellFormats cellFormats(const QByteArray& bytes)
+{
+    CellFormats formats;
+    bool cells = false;
+    QXmlStreamReader xml(bytes);
+    while (next(xml)) {
+        if (xml.isEndElement() && is(xml, spreadsheetNs, "cellXfs")) break;
+        if (!xml.isStartElement()) continue;
+        if (is(xml, spreadsheetNs, "cellXfs")) cells = true;
+        if (cells && is(xml, spreadsheetNs, "xf") && formats.size() < 4096)
+            formats.append(xml.attributes().value(QLatin1String("numFmtId")).toInt());
+    }
+    return xml.hasError() ? CellFormats() : formats;
+}
+
+QString formattedCell(const QString& raw, int format, bool date1904)
+{
+    bool valid = false;
+    const auto number = raw.toDouble(&valid);
+    if (!valid || !std::isfinite(number)) return raw;
+    const QLocale locale;
+    if (format == 9 || format == 10)
+        return locale.toString(number * 100, 'f', format == 9 ? 0 : 2) + QLatin1Char('%');
+    if (format >= 14 && format <= 17 && number >= 1 && number < 3000000) {
+        // Excel includes a fictitious leap day in the 1900 date system.
+        if (!date1904 && int(number) == 60) return QStringLiteral("29/02/1900");
+        const QDate start = date1904 ? QDate(1904, 1, 1) :
+            (number < 60 ? QDate(1899, 12, 31) : QDate(1899, 12, 30));
+        return locale.toString(start.addDays(qint64(number)), QLocale::ShortFormat);
+    }
+    if (format >= 1 && format <= 4)
+        return locale.toString(number, 'f', (format == 2 || format == 4) ? 2 : 0);
+    return raw;
+}
+
+bool readWorksheet(const QByteArray& data, const QVector<QString>& strings, const CellFormats& formats,
+                   bool date1904, mf::OfficePreview& result)
 {
     QXmlStreamReader xml(data);
     QString row, value, type;
     quint64 rowNumber = 0;
     bool root = false, characters = false;
-    int index = 0, previous = -1;
+    int index = 0, previous = -1, style = -1;
     while (next(xml)) {
         if (xml.isStartElement()) {
             root |= is(xml, spreadsheetNs, "worksheet");
@@ -353,6 +406,9 @@ bool readWorksheet(const QByteArray& data, const QVector<QString>& strings, mf::
             } else if (is(xml, spreadsheetNs, "c")) {
                 index = column(xml.attributes().value(QLatin1String("r")));
                 type = xml.attributes().value(QLatin1String("t")).toString();
+                bool valid = false;
+                style = xml.attributes().value(QLatin1String("s")).toInt(&valid);
+                if (!valid) style = 0;
                 value.clear();
             } else if (is(xml, spreadsheetNs, "v") || is(xml, spreadsheetNs, "t")) {
                 characters = true;
@@ -369,6 +425,8 @@ bool readWorksheet(const QByteArray& data, const QVector<QString>& strings, mf::
                     value = valid && entry >= 0 && entry < strings.size() ? strings.at(entry) : QString();
                 } else if (type == QLatin1String("b")) {
                     value = value == QLatin1String("1") ? QStringLiteral("TRUE") : QStringLiteral("FALSE");
+                } else if ((type.isEmpty() || type == "n") && style >= 0 && style < formats.size()) {
+                    value = formattedCell(value, formats.at(style), date1904);
                 }
                 cell(row, value, index, previous, result.truncated);
             } else if (is(xml, spreadsheetNs, "row") && !row.trimmed().isEmpty()) {
@@ -410,10 +468,16 @@ bool readOpenXmlParts(OfficeZip& zip, mf::OfficePreview& result, bool spreadshee
     if (spreadsheet && zip.contains("xl/sharedStrings.xml") &&
         !sharedStrings(zip.part("xl/sharedStrings.xml"), strings, result.truncated))
         return false;
+    const auto formats = spreadsheet ? cellFormats(zip.part("xl/styles.xml")) : CellFormats();
     QXmlStreamReader xml(zip.part(base + name));
+    bool date1904 = false;
     int sections = 0;
     int readable = 0;
     while (next(xml)) {
+        if (spreadsheet && xml.isStartElement() && is(xml, ns, "workbookPr")) {
+            const auto flag = xml.attributes().value(QLatin1String("date1904"));
+            date1904 = flag == QLatin1String("1") || flag == QLatin1String("true");
+        }
         if (!xml.isStartElement() || !is(xml, ns, spreadsheet ? "sheet" : "sldId"))
             continue;
         if (++sections > maxSections || result.text.size() >= maxText) {
@@ -427,7 +491,7 @@ bool readOpenXmlParts(OfficeZip& zip, mf::OfficePreview& result, bool spreadshee
         }
         const auto part = zip.part(links.value(id));
         mf::OfficePreview section;
-        const bool read = spreadsheet ? readWorksheet(part, strings, section) :
+        const bool read = spreadsheet ? readWorksheet(part, strings, formats, date1904, section) :
             readParagraphs(part, "/drawingml/2006/main", "p", section);
         result.truncated |= !read || section.truncated;
         if (!read)
@@ -439,8 +503,297 @@ bool readOpenXmlParts(OfficeZip& zip, mf::OfficePreview& result, bool spreadshee
         append(result.text, heading, result.truncated);
         line(result.text, result.truncated);
         append(result.text, section.text, result.truncated);
+        if (spreadsheet)
+            result.sheets.append(QVariantMap{{"name", heading.left(256)}, {"rows", section.text}});
     }
     return !xml.hasError() && readable > 0;
+}
+
+const auto wordNs = "/wordprocessingml/2006/main";
+const auto drawingNs = "/drawingml/2006/main";
+const auto textNs = ":text:1.0";
+const auto tableNs = ":table:1.0";
+const auto chartNs = "/drawingml/2006/chart";
+const auto odfChartNs = ":chart:1.0";
+const auto xlink = "http://www.w3.org/1999/xlink";
+
+QByteArray localPart(const QString& target, const QString& directory)
+{
+    if (target.isEmpty() || target.contains(':') || target.contains('\\')) return {};
+    const auto path = QDir::cleanPath(target.startsWith('/') ? target.mid(1) : directory + target);
+    if (path.startsWith("../") || path.startsWith('/') || path == "..") return {};
+    return path.toUtf8();
+}
+
+QHash<QString, QByteArray> imageTargets(OfficeZip& zip)
+{
+    QHash<QString, QByteArray> result;
+    QXmlStreamReader xml(zip.part("word/_rels/document.xml.rels"));
+    while (next(xml)) {
+        if (!xml.isStartElement() || !is(xml, relationshipsNs, "Relationship")) continue;
+        const auto fields = xml.attributes();
+        if (!fields.value("Type").endsWith(QLatin1String("/image")) ||
+            fields.value("TargetMode") == QLatin1String("External")) continue;
+        auto target = localPart(fields.value("Target").toString(), QStringLiteral("word/"));
+        if (target.startsWith("word/media/"))
+            result.insert(fields.value("Id").toString(), target);
+    }
+    return xml.hasError() ? QHash<QString, QByteArray>() : result;
+}
+
+struct TextStyle {
+    bool bold = false;
+    bool italic = false;
+    bool underline = false;
+};
+
+QString styled(const QString& text, const TextStyle& style)
+{
+    auto value = text.toHtmlEscaped().replace(QLatin1Char('\n'), QStringLiteral("<br/>"));
+    if (style.bold) value = QStringLiteral("<b>") + value + QStringLiteral("</b>");
+    if (style.italic) value = QStringLiteral("<i>") + value + QStringLiteral("</i>");
+    if (style.underline) value = QStringLiteral("<u>") + value + QStringLiteral("</u>");
+    return value;
+}
+
+QHash<QString, TextStyle> odfStyles(const QByteArray& content, const QByteArray& entries)
+{
+    QHash<QString, TextStyle> styles;
+    for (const auto& data : {entries, content}) {
+        QXmlStreamReader xml(data);
+        QString name;
+        while (next(xml)) {
+            if (xml.isEndElement() && is(xml, ":style:1.0", "style")) name.clear();
+            if (!xml.isStartElement()) continue;
+            if (is(xml, ":style:1.0", "style")) name = attribute(xml, ":style:1.0", "name");
+            if (!name.isEmpty() && name.size() < 256 && styles.size() < 2048 &&
+                is(xml, ":style:1.0", "text-properties")) {
+                TextStyle style;
+                style.bold = attribute(xml, ":xsl-fo-compatible:1.0", "font-weight") == "bold";
+                style.italic = attribute(xml, ":xsl-fo-compatible:1.0", "font-style") == "italic";
+                const auto underline = attribute(xml, ":style:1.0", "text-underline-style");
+                style.underline = !underline.isEmpty() && underline != "none";
+                styles.insert(name, style);
+            }
+        }
+    }
+    return styles;
+}
+
+QString imageMarkup(OfficeZip& zip, const QByteArray& path, mf::OfficePreview& preview)
+{
+    if (preview.images.size() >= 8 || !(path.startsWith("Pictures/") || path.startsWith("word/media/")))
+        return {};
+    auto image = zip.part(path);
+    // Only bounded embedded raster images, with no external URLs or active content.
+    if (!(image.startsWith("\x89PNG\r\n\x1a\n") || image.startsWith("\xff\xd8\xff") ||
+          image.startsWith("GIF87a") || image.startsWith("GIF89a"))) return {};
+    if (image.size() > 4 * 1024 * 1024) return {};
+    const auto slot = preview.images.size();
+    preview.images.append(std::move(image));
+    return QStringLiteral("<img src=\"storagem-preview-asset-%1\"/>").arg(slot);
+}
+
+QString richDocument(OfficeZip& zip, const QByteArray& data, bool word, mf::OfficePreview& preview)
+{
+    const auto images = word ? imageTargets(zip) : QHash<QString, QByteArray>();
+    const auto styles = word ? QHash<QString, TextStyle>() : odfStyles(data, zip.part("styles.xml"));
+    QXmlStreamReader xml(data);
+    QString html, paragraph, run;
+    TextStyle style;
+    QVector<TextStyle> spans;
+    bool inText = false, inParagraph = false, bullet = false;
+    QString tag;
+    while (next(xml)) {
+        if (xml.isStartElement()) {
+            if (word && is(xml, wordNs, "r")) {
+                run.clear();
+                style = {};
+            } else if (word && (is(xml, wordNs, "b") || is(xml, wordNs, "i") || is(xml, wordNs, "u"))) {
+                const auto value = attribute(xml, wordNs, "val");
+                const bool enabled = value != "0" && value != "false" && value != "none";
+                if (is(xml, wordNs, "b")) style.bold = enabled;
+                if (is(xml, wordNs, "i")) style.italic = enabled;
+                if (is(xml, wordNs, "u")) style.underline = enabled;
+            } else if (word && is(xml, wordNs, "t")) {
+                inText = true;
+            } else if (word && is(xml, wordNs, "pStyle")) {
+                const auto name = attribute(xml, wordNs, "val").toLower();
+                if (name == "title" || name == "heading1") tag = QStringLiteral("h2");
+                else if (name.startsWith("heading")) tag = QStringLiteral("h3");
+            } else if (word && is(xml, wordNs, "numPr")) {
+                bullet = true;
+            } else if (word && (is(xml, wordNs, "br") || is(xml, wordNs, "tab"))) {
+                append(run, is(xml, wordNs, "br") ? QStringLiteral("\n") : QStringLiteral("    "), preview.truncated);
+            } else if (word && is(xml, drawingNs, "blip")) {
+                append(paragraph, imageMarkup(zip, images.value(attribute(xml, relationshipsNs, "embed")), preview),
+                       preview.truncated);
+            } else if (!word && is(xml, ":drawing:1.0", "image")) {
+                const auto target = localPart(xml.attributes().value(QLatin1String(xlink), QLatin1String("href")).toString(), {});
+                append(inParagraph ? paragraph : html, imageMarkup(zip, target, preview), preview.truncated);
+            } else if (is(xml, word ? wordNs : textNs, "p") || (!word && is(xml, textNs, "h"))) {
+                inParagraph = true;
+                paragraph.clear();
+                bullet = false;
+                tag = is(xml, textNs, "h") ? QStringLiteral("h2") : QStringLiteral("p");
+                style = styles.value(attribute(xml, textNs, "style-name"));
+                spans.clear();
+            } else if (!word && inParagraph && is(xml, textNs, "span")) {
+                spans.append(style);
+                const auto name = attribute(xml, textNs, "style-name");
+                if (styles.contains(name)) {
+                    const auto own = styles.value(name);
+                    style.bold |= own.bold;
+                    style.italic |= own.italic;
+                    style.underline |= own.underline;
+                }
+            } else if (!word && inParagraph && is(xml, textNs, "line-break")) {
+                append(paragraph, QStringLiteral("<br/>"), preview.truncated);
+            } else if (!word && inParagraph && (is(xml, textNs, "s") || is(xml, textNs, "tab"))) {
+                const auto count = is(xml, textNs, "tab") ? 4 : attribute(xml, textNs, "c").toInt();
+                append(paragraph, QString(qBound(1, count, 32), QChar(0xa0)), preview.truncated);
+            } else if (is(xml, word ? wordNs : tableNs, word ? "tbl" : "table")) {
+                append(html, QStringLiteral("<table border=\"1\" cellspacing=\"0\" cellpadding=\"5\">"), preview.truncated);
+            } else if (is(xml, word ? wordNs : tableNs, word ? "tr" : "table-row")) {
+                append(html, QStringLiteral("<tr>"), preview.truncated);
+            } else if (is(xml, word ? wordNs : tableNs, word ? "tc" : "table-cell")) {
+                append(html, QStringLiteral("<td>"), preview.truncated);
+            } else if (!word && is(xml, textNs, "list")) {
+                append(html, QStringLiteral("<ul>"), preview.truncated);
+            } else if (!word && is(xml, textNs, "list-item")) {
+                append(html, QStringLiteral("<li>"), preview.truncated);
+            }
+        } else if (xml.isCharacters() && inParagraph) {
+            const auto value = xml.text().toString();
+            if (word && inText) append(run, value, preview.truncated);
+            if (!word) append(paragraph, styled(value, style), preview.truncated);
+        } else if (xml.isEndElement()) {
+            if (word && is(xml, wordNs, "t")) inText = false;
+            else if (word && is(xml, wordNs, "r")) append(paragraph, styled(run, style), preview.truncated);
+            else if (!word && is(xml, textNs, "span") && !spans.isEmpty()) style = spans.takeLast();
+            else if (is(xml, word ? wordNs : textNs, "p") || (!word && is(xml, textNs, "h"))) {
+                if (bullet) paragraph.prepend(QStringLiteral("&#8226; "));
+                append(html, QStringLiteral("<%1>%2</%1>").arg(tag, paragraph), preview.truncated);
+                inParagraph = false;
+            } else if (is(xml, word ? wordNs : tableNs, word ? "tc" : "table-cell")) {
+                append(html, QStringLiteral("</td>"), preview.truncated);
+            } else if (is(xml, word ? wordNs : tableNs, word ? "tr" : "table-row")) {
+                append(html, QStringLiteral("</tr>"), preview.truncated);
+            } else if (is(xml, word ? wordNs : tableNs, word ? "tbl" : "table")) {
+                append(html, QStringLiteral("</table>"), preview.truncated);
+            } else if (!word && is(xml, textNs, "list-item")) {
+                append(html, QStringLiteral("</li>"), preview.truncated);
+            } else if (!word && is(xml, textNs, "list")) {
+                append(html, QStringLiteral("</ul>"), preview.truncated);
+            }
+        }
+        if (html.size() >= maxText) break;
+    }
+    return xml.hasError() ? QString() : html;
+}
+
+QVariantList rangeValues(const QString& reference, const QVariantList& sheets)
+{
+    // Both OOXML (Sheet!$A$1:$A$5) and OpenDocument ($Sheet.$A$1:.$A$5).
+    static const QRegularExpression cell(QStringLiteral("([A-Z]{1,3})\\$?(\\d{1,7})$"));
+    const auto parts = reference.split(QLatin1Char(':'));
+    if (parts.isEmpty() || parts.size() > 2) return {};
+    const auto first = cell.match(parts.first());
+    const auto last = cell.match(parts.last());
+    if (!first.hasMatch() || !last.hasMatch()) return {};
+    auto sheetName = parts.first().left(first.capturedStart()).remove(QLatin1Char('$'));
+    if (sheetName.endsWith('!') || sheetName.endsWith('.')) sheetName.chop(1);
+    if (sheetName.startsWith(QChar(0x27)) && sheetName.endsWith(QChar(0x27)))
+        sheetName = sheetName.mid(1, sheetName.size() - 2).replace("''", "'");
+    if (sheetName.contains('[') || sheetName.contains(']')) return {};
+    const auto firstCol = column(first.capturedRef(1));
+    const auto lastCol = column(last.capturedRef(1));
+    const auto firstRow = first.captured(2).toUInt();
+    const auto lastRow = last.captured(2).toUInt();
+    if (firstCol < 0 || firstCol > lastCol || lastCol >= maxColumns ||
+        !firstRow || lastRow < firstRow || (firstCol != lastCol && firstRow != lastRow)) return {};
+    for (const auto& sheet : sheets) {
+        const auto data = sheet.toMap();
+        if (sheetName.isEmpty() ? sheets.size() != 1 : data.value("name").toString() != sheetName) continue;
+        QVariantList values;
+        for (const auto& line : data.value("rows").toString().split(QLatin1Char('\n'))) {
+            const auto fields = line.split(QLatin1Char('\t'));
+            const auto row = fields.first().toUInt();
+            if (row < firstRow || row > lastRow) continue;
+            for (int col = firstCol; col <= lastCol && col + 1 < fields.size(); ++col) {
+                const auto str = fields.at(col + 1);
+                bool valid = false;
+                auto value = str.toDouble(&valid);
+                if (!valid) value = QLocale().toDouble(str, &valid);
+                if (valid && std::isfinite(value)) values.append(value);
+                if (values.size() >= 48) return values;
+            }
+        }
+        return values;
+    }
+    return {};
+}
+
+QVariantList chartNumbers(const QByteArray& bytes, bool xlsx, const QVariantList& sheets)
+{
+    QVariantList result;
+    QXmlStreamReader xml(bytes);
+    QString ref;
+    bool inSeries = false, inValues = false, inCell = false;
+    while (next(xml)) {
+        if (xml.isStartElement()) {
+            if (xlsx) {
+                if (is(xml, chartNs, "ser")) inSeries = true;
+                if (inSeries && (is(xml, chartNs, "val") || is(xml, chartNs, "yVal"))) inValues = true;
+                if (inValues && is(xml, chartNs, "f")) {
+                    ref = xml.readElementText();
+                    continue;
+                }
+                if (inValues && is(xml, chartNs, "pt")) inCell = true;
+                if (!inCell || !is(xml, chartNs, "v")) continue;
+            } else {
+                if (is(xml, odfChartNs, "plot-area")) inSeries = true;
+                if (inSeries && ref.isEmpty() && is(xml, odfChartNs, "series"))
+                    ref = attribute(xml, odfChartNs, "values-cell-range-address");
+                if (!inSeries || !is(xml, tableNs, "table-cell")) continue;
+            }
+            bool ok = false;
+            const auto value = xlsx ? xml.readElementText().toDouble(&ok) :
+                attribute(xml, ":office:1.0", "value").toDouble(&ok);
+            if (ok && std::isfinite(value)) result.append(value);
+            if (result.size() >= 48) break;
+        } else if (xml.isEndElement()) {
+            if (xlsx && is(xml, chartNs, "pt")) inCell = false;
+            if (xlsx && is(xml, chartNs, "ser")) {
+                if (result.isEmpty() && !ref.isEmpty()) result = rangeValues(ref, sheets);
+                if (!result.isEmpty()) break;
+                inSeries = false;
+                ref.clear();
+            }
+            if (xlsx && (is(xml, chartNs, "val") || is(xml, chartNs, "yVal"))) inValues = false;
+        }
+    }
+    if (xml.hasError()) return {};
+    if (!xlsx && !ref.isEmpty()) {
+        const auto values = rangeValues(ref, sheets);
+        if (!values.isEmpty()) return values;
+    }
+    return result;
+}
+
+void readCharts(OfficeZip& zip, bool xlsx, mf::OfficePreview& preview)
+{
+    auto names = zip.names();
+    std::sort(names.begin(), names.end());
+    int checked = 0;
+    for (const auto& name : names) {
+        const bool candidate = xlsx ? name.startsWith("xl/charts/chart") && name.endsWith(".xml") :
+            name.endsWith("/content.xml") && !name.startsWith("META-INF/");
+        if (!candidate) continue;
+        if (++checked > 12 || preview.charts.size() >= 4) break;
+        const auto values = chartNumbers(zip.part(name), xlsx, preview.sheets);
+        if (!values.isEmpty()) preview.charts.append(QVariant(values));
+    }
 }
 }
 
@@ -461,13 +814,19 @@ mf::OfficePreview mf::readOfficePreview(const QString& path)
     OfficePreview result;
     result.table = suffix == "xlsx" || suffix == "ods";
     bool read = false;
-    if (suffix == "docx")
-        read = readParagraphs(zip.part("word/document.xml"), "/wordprocessingml/2006/main", "document", result);
-    else if (suffix == "odt" || suffix == "ods" || suffix == "odp")
-        read = readOpenDocument(zip.part("content.xml"), result, result.table);
-    else if (suffix == "xlsx" || suffix == "pptx")
+    if (suffix == "docx") {
+        const auto content = zip.part("word/document.xml");
+        read = readParagraphs(content, wordNs, "document", result);
+        if (read) result.markup = richDocument(zip, content, true, result);
+    } else if (suffix == "odt" || suffix == "ods" || suffix == "odp") {
+        const auto content = zip.part("content.xml");
+        read = readOpenDocument(content, result, result.table);
+        if (read && suffix == "odt") result.markup = richDocument(zip, content, false, result);
+    } else if (suffix == "xlsx" || suffix == "pptx") {
         read = readOpenXmlParts(zip, result, result.table);
-    if (!read || result.text.trimmed().isEmpty())
+    }
+    if (read && result.table) readCharts(zip, suffix == "xlsx", result);
+    if (!read || (result.text.trimmed().isEmpty() && result.markup.isEmpty()))
         return {};
     return result;
 }

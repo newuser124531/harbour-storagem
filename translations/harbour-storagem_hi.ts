@@ -4123,10 +4123,6 @@
             <translation>इस फ़ाइल में कोई पठनीय पाठ नहीं है या इसे पार्स नहीं किया जा सका।</translation>
         </message>
         <message>
-            <source>This PDF preview uses the Sailfish Documents PDF viewer.</source>
-            <translation>यह पीडीएफ पूर्वावलोकन साइलफिश डॉक्यूमेंट्स पीडीएफ दर्शक का उपयोग करता है।</translation>
-        </message>
-        <message>
             <source>This video could not be played here. Try opening it in Sailfish.</source>
             <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
@@ -4137,10 +4133,6 @@
         <message>
             <source>Open with…</source>
             <translation>इससे खोलें…</translation>
-        </message>
-        <message>
-            <source>Open this PDF in a compatible Sailfish app.</source>
-            <translation>इस PDF को किसी संगत Sailfish ऐप में खोलें।</translation>
         </message>
     </context>
     <context>
@@ -4173,16 +4165,24 @@
     <context>
         <name>OfficeTextViewport</name>
         <message>
-            <source>Cell values</source>
-            <translation>सेल मान</translation>
-        </message>
-        <message>
-            <source>Document text</source>
-            <translation>दस्तावेज़ पाठ</translation>
-        </message>
-        <message>
             <source>This preview shows part of the file.</source>
             <translation>यह पूर्वावलोकन फ़ाइल का एक हिस्सा दिखाता है।</translation>
+        </message>
+        <message>
+            <source>Sheet</source>
+            <translation>शीट</translation>
+        </message>
+        <message>
+            <source>Sheet %1</source>
+            <translation>शीट %1</translation>
+        </message>
+        <message>
+            <source>Charts</source>
+            <translation>चार्ट</translation>
+        </message>
+        <message>
+            <source>Chart %1</source>
+            <translation>चार्ट %1</translation>
         </message>
     </context>
     <context>

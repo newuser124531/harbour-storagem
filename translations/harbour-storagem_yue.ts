@@ -4116,10 +4116,6 @@
             <translation>呢份文件冇讀取文字或者無法解析</translation>
         </message>
         <message>
-            <source>This PDF preview uses the Sailfish Documents PDF viewer.</source>
-            <translation>呢份PDF預覽用 Sailfish文件PDF查看器</translation>
-        </message>
-        <message>
             <source>This video could not be played here. Try opening it in Sailfish.</source>
             <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
@@ -4130,10 +4126,6 @@
         <message>
             <source>Open with…</source>
             <translation>用其他程式開啟…</translation>
-        </message>
-        <message>
-            <source>Open this PDF in a compatible Sailfish app.</source>
-            <translation>用相容嘅 Sailfish 應用程式開呢個 PDF。</translation>
         </message>
     </context>
     <context>
@@ -4166,16 +4158,24 @@
     <context>
         <name>OfficeTextViewport</name>
         <message>
-            <source>Cell values</source>
-            <translation>細胞值</translation>
-        </message>
-        <message>
-            <source>Document text</source>
-            <translation>文件文本</translation>
-        </message>
-        <message>
             <source>This preview shows part of the file.</source>
             <translation>呢度係文件嘅一部分</translation>
+        </message>
+        <message>
+            <source>Sheet</source>
+            <translation>工作表</translation>
+        </message>
+        <message>
+            <source>Sheet %1</source>
+            <translation>工作表%1</translation>
+        </message>
+        <message>
+            <source>Charts</source>
+            <translation>圖表</translation>
+        </message>
+        <message>
+            <source>Chart %1</source>
+            <translation>圖表%1</translation>
         </message>
     </context>
     <context>

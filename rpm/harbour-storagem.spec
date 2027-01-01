@@ -7,12 +7,12 @@ Name: harbour-storagem
 %global __provides_exclude_from ^/usr/share/harbour-storagem/lib/.*$
 # LibRaw ships beside the preview executable.
 %global __requires_exclude ^libraw_r[.]so[.][0-9]+([(]|$)
-Version: 1.0.0
+Version: 1.0.1
 Release: 1%{?store_suffix}
 Summary: An unofficial Sailfish OS client for MEGA cloud storage
 Group: Qt/Qt
 %if 0%{?storagem_store}
-License: GPL-3.0-only AND BSD-2-Clause AND BSD-3-Clause AND BSL-1.0 AND ISC AND MIT AND LGPL-2.1-only AND CC-BY-3.0 AND Unicode-3.0
+License: GPL-3.0-only AND BSD-2-Clause AND BSD-3-Clause AND BSL-1.0 AND ISC AND MIT AND LGPL-2.1-only AND CC-BY-3.0 AND Unicode-3.0 AND AGPL-3.0-or-later AND Apache-2.0 AND FTL AND OFL-1.1 AND IJG
 %else
 License: GPL-3.0-only AND BSD-2-Clause AND BSD-3-Clause AND BSL-1.0 AND ISC AND MIT AND LGPL-2.1-only AND CC-BY-3.0
 %endif
@@ -99,6 +99,16 @@ c++ -std=c++11 -fPIC -O2 -Wall -Wextra -Werror $qt_cflags -Isdk-artifacts/vault-
 c++ -std=c++11 -fPIC -O2 -Wall -Wextra -Werror $qt_cflags \
     tests/office_reader_test.cpp src/officereader.cpp $(pkg-config --libs Qt5Core zlib) -o drivefish-office-test
 ./drivefish-office-test
+%if 0%{?storagem_store}
+"$qt_host_bins/moc" src/pdfpreview.h -o moc_pdfpreview_test.cpp
+c++ -std=c++11 -fPIC -O2 -Isdk-artifacts/pdf-reader/include \
+    $(pkg-config --cflags Qt5Quick Qt5Concurrent) \
+    tests/pdf_preview_test.cpp src/pdfpreview.cpp moc_pdfpreview_test.cpp \
+    sdk-artifacts/pdf-reader/libmupdf.a sdk-artifacts/pdf-reader/libmupdf-third.a \
+    $(pkg-config --libs Qt5Quick Qt5Concurrent) -lm -pthread -o drivefish-pdf-test
+./drivefish-pdf-test
+rm -f drivefish-pdf-test moc_pdfpreview_test.cpp
+%endif
 rm -f drivefish-office-test drivefish-offline-test
 rm -f drivefish-session-export-test
 rm -f drivefish-drive-test drivefish-live-test
@@ -114,7 +124,7 @@ done
 %else
 install -D -m 0644 rpm/StorageMSecurityCode.permission %{buildroot}%{_sysconfdir}/sailjail/permissions/StorageMSecurityCode.permission
 install -D -m 0755 drivefish-media-worker %{buildroot}/usr/share/harbour-storagem/libexec/drivefish-media-worker
-for viewer in QtPlayback PhotoEditor; do
+for viewer in QtPlayback PhotoEditor BundledPdfViewport; do
     rm "%{buildroot}%{_datadir}/%{name}/qml/viewers/$viewer.qml"
 done
 %endif
@@ -159,6 +169,9 @@ install -m 0644 LICENSE %{buildroot}%{_datadir}/%{app_identity}/LICENSE
 %{_datadir}/icons/hicolor/*/apps/%{name}.png
 
 %changelog
+* Fri Jan 01 2027 Newuser Storage M maintainers - 1.0.1-1
+- Add in-app PDF rendering for Harbour, formatted Office previews, and a media seek bar.
+
 * Fri Jan 01 2027 Newuser Storage M maintainers - 1.0.0-1
 - Adopt a fresh package identity, update the MEGA SDK to 10.24.0, and prepare a separate Harbour candidate.
 

@@ -4123,10 +4123,6 @@
             <translation>Questo file non contiene testo leggibile o non è stato possibile analizzare.</translation>
         </message>
         <message>
-            <source>This PDF preview uses the Sailfish Documents PDF viewer.</source>
-            <translation>Questa visualizzazione PDF utilizza il visualizzatore PDF Sailfish Documents.</translation>
-        </message>
-        <message>
             <source>This video could not be played here. Try opening it in Sailfish.</source>
             <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
@@ -4137,10 +4133,6 @@
         <message>
             <source>Open with…</source>
             <translation>Apri con…</translation>
-        </message>
-        <message>
-            <source>Open this PDF in a compatible Sailfish app.</source>
-            <translation>Apri questo PDF in un’app Sailfish compatibile.</translation>
         </message>
     </context>
     <context>
@@ -4173,16 +4165,24 @@
     <context>
         <name>OfficeTextViewport</name>
         <message>
-            <source>Cell values</source>
-            <translation>Valori delle celle</translation>
-        </message>
-        <message>
-            <source>Document text</source>
-            <translation>Testi del documento</translation>
-        </message>
-        <message>
             <source>This preview shows part of the file.</source>
             <translation>Questa anteprima mostra una parte del file.</translation>
+        </message>
+        <message>
+            <source>Sheet</source>
+            <translation>Foglio</translation>
+        </message>
+        <message>
+            <source>Sheet %1</source>
+            <translation>Foglio %1</translation>
+        </message>
+        <message>
+            <source>Charts</source>
+            <translation>Grafici</translation>
+        </message>
+        <message>
+            <source>Chart %1</source>
+            <translation>Grafico %1</translation>
         </message>
     </context>
     <context>

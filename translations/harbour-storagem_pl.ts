@@ -4130,10 +4130,6 @@
             <translation>Ten plik nie zawiera czytelnego tekstu lub nie można go przeanalizować.</translation>
         </message>
         <message>
-            <source>This PDF preview uses the Sailfish Documents PDF viewer.</source>
-            <translation>W tym przeglądzie w wersji pdf używany jest widok dokumentów Sail fish.</translation>
-        </message>
-        <message>
             <source>This video could not be played here. Try opening it in Sailfish.</source>
             <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
@@ -4144,10 +4140,6 @@
         <message>
             <source>Open with…</source>
             <translation>Otwórz za pomocą…</translation>
-        </message>
-        <message>
-            <source>Open this PDF in a compatible Sailfish app.</source>
-            <translation>Otwórz ten PDF w zgodnej aplikacji Sailfish.</translation>
         </message>
     </context>
     <context>
@@ -4180,16 +4172,24 @@
     <context>
         <name>OfficeTextViewport</name>
         <message>
-            <source>Cell values</source>
-            <translation>Wartości komórek</translation>
-        </message>
-        <message>
-            <source>Document text</source>
-            <translation>tekst dokumentu</translation>
-        </message>
-        <message>
             <source>This preview shows part of the file.</source>
             <translation>W tym przeglądzie znajduje się część pliku.</translation>
+        </message>
+        <message>
+            <source>Sheet</source>
+            <translation>Arkusz</translation>
+        </message>
+        <message>
+            <source>Sheet %1</source>
+            <translation>Arkusz %1</translation>
+        </message>
+        <message>
+            <source>Charts</source>
+            <translation>Wykresy</translation>
+        </message>
+        <message>
+            <source>Chart %1</source>
+            <translation>Wykres %1</translation>
         </message>
     </context>
     <context>

@@ -1,6 +1,6 @@
 # Newuser Storage M feature tracker
 
-Release version `1.0.0`
+Release version `1.0.1`
 
 Reviewed on **1 January 2027** against the **Newuser Storage M 1.0.0** candidate. Feature numbers follow the original 0.13.0 list. Streaming (#40) is optional. Chat and calls (#89) remain excluded. [Changelog](../CHANGELOG.md) · [Jolla release checks](RELEASE-CHECKLIST.md)
 
@@ -13,9 +13,9 @@ Newuser Storage M’s platform integration covers native Sailfish link handling 
 
 **Implemented** means this version contains a user-facing workflow. **Partial** means a substantive part of the target remains open. **Missing** means the requested workflow is absent. Excluded #89 and release gate #90 are outside the totals.
 
-**Verification.** Earlier versions passed two-way sync on the Jolla and host checks for isolated MP4 decoding, native share payloads, and 20-item upload batches. The 0.39.4 ARM64 RPM and release checks passed on the Mac. For 0.39.5, the patched LibRaw built on the host, reproduced the existing DNG preview, and extracted a preview from a Fujifilm X-T20 RAF. Host checks cover folder commands, selection after navigation, cancellation, partial completion across pages, and public link metadata. Encrypted cache save and reuse passed on the Jolla with 0.39.28. The 1.0.0 candidates require ARM64 and Jolla qualification. Install with a fresh profile. The launcher, Sailjail, Secrets, offline vault, and sync identities are distinct from the DriveFish-era prereleases. [Release checklist](RELEASE-CHECKLIST.md)
+**Verification.** Earlier versions passed two-way sync on the Jolla and host checks for isolated MP4 decoding, native share payloads, and 20-item upload batches. The 0.39.4 ARM64 RPM and release checks passed on the Mac. For 0.39.5, the patched LibRaw built on the host, reproduced the existing DNG preview, and extracted a preview from a Fujifilm X-T20 RAF. Host checks cover folder commands, selection after navigation, cancellation, partial completion across pages, and public link metadata. Encrypted cache save and reuse passed on the Jolla with 0.39.28. The 1.0.1 candidate requires ARM64 and Jolla qualification. Users upgrading from Storage M 1.0.0 keep the same profile. The launcher, Sailjail, Secrets, offline vault, and sync identities are distinct from the DriveFish-era prereleases. [Release checklist](RELEASE-CHECKLIST.md)
 
-The table describes the full Harpoon build. The Harbour candidate retains the core Drive, transfer, sharing, and offline workflows, and uses Qt Multimedia and a portable photo editor. The candidate hands PDFs to a system viewer, uses an existing Storage M passcode for verified cleanup, and omits the packaged sync timer and optional FUSE mount. The Store-specific restrictions and validation are tracked in [Build and release](CI-RELEASES.md#jolla-store).
+The table describes the full Harpoon build. The Harbour candidate retains the core Drive, transfer, sharing, and offline workflows, and uses Qt Multimedia and a portable photo editor. The candidate opens PDFs with a privately bundled PDF-only renderer, uses an existing Storage M passcode for verified cleanup, and omits the packaged sync timer and optional FUSE mount. The Store-specific restrictions and validation are tracked in [Build and release](CI-RELEASES.md#jolla-store).
 
 ## Necessary features
 
@@ -73,11 +73,11 @@ Source evidence [Transfer queue](../src/transferqueue.inc) · [Upload picker](..
 
 | # | Target | Status | Coverage and remaining work |
 | ---: | --- | --- | --- |
-| 37 | View PDF in-app | Implemented | Tapping a PDF opens the installed Sailfish Documents page inside Newuser Storage M. Notes and highlights can be exported as a MEGA version or copy. The fallback uses the Sailfish PDF renderer for viewing. |
+| 37 | View PDF in-app | Implemented | Tapping a PDF opens the installed Sailfish Documents page inside Newuser Storage M. Notes and highlights can be exported as a MEGA version or copy. The Harbour build opens PDFs with MuPDF, including page navigation, pinch zoom, and password entry. PDF annotation remains available in the full build. |
 | 38 | Play audio in-app | Implemented | The isolated media player plays supported local or streamed audio through GStreamer. |
 | 39 | Play video in-app | Partial | The isolated decoder plays supported video in-app. **Open with…** opens the video in a system handler. Verify the original MP4 and other codecs on the Jolla. |
 | 42 | Load thumbnails while scrolling | Implemented | The grid updates thumbnail requests as rows enter view. It uses a rolling cache. Folder navigation remains bounded as in #1. |
-| 43 | Swipe between full-screen photos | Implemented | The built-in photo preview supports swiping between adjacent eligible images. With the Sailfish Gallery component, pinch to zoom, use the arrows to browse the same images, or open Gallery’s editor for a supported photo. |
+| 43 | Swipe between full-screen photos | Implemented | The built-in photo preview supports swiping between adjacent eligible images. The Harbour preview displays the edit action for eligible photos. With the Sailfish Gallery component, pinch to zoom, use the arrows to browse the same images, or open Gallery’s editor for a supported photo. |
 | 45 | Explicit Open with chooser | Implemented | **Open with…** in cloud and offline file actions goes directly to the system file opener. Sailfish shows a chooser for multiple installed handlers. |
 | 46 | Browse Cloud Drive from Files or other pickers | Partial | Browse Drive from Files can mirror a selected cloud folder, open its local path, copy the path, and refresh it. Local mirrors work in compatible pickers with access to that path. The optional mount exposes live read-only access where FUSE and the receiving app permit it. Native registration as a live location in arbitrary stock and third-party pickers remains unavailable through documented Sailfish app APIs. |
 | 47 | Search encrypted offline copies by filename | Implemented | Offline search covers filenames across saved copies and can filter by file type. |
@@ -86,7 +86,7 @@ Source evidence [Transfer queue](../src/transferqueue.inc) · [Upload picker](..
 | 50 | Browse the original offline folder tree | Implemented | Saved folders and files appear below full-width management rows. Folders open as a nested hierarchy and files follow the same viewer routing as Drive. |
 | 51 | Save offline edits to the original cloud file | Implemented | Save photo edits and PDF annotations from the app, or choose an edit in Downloads. A new version requires an owned file, versioning enabled, and the saved revision still current. Save a copy lets you pick a separate filename and folder. Refresh the offline copy after write-back. |
 
-**Document viewing.** The installed Sailfish PDF reader remains available in-app. The built-in reader shows extracted text or spreadsheet cells for supported Office files up to 64 MiB. Use **Open with…** from the preview’s pull-down menu or file actions for full Office formatting, figures, and charts in a compatible viewer. Markdown, Python, LaTeX, and other supported UTF-8 or BOM-marked UTF-16 files have built-in previews up to 256 KiB, with basic Markdown formatting or syntax colouring and horizontal scrolling for source files. [Preview code](../src/sharing.inc) · [Preview privacy](../PRIVACY.md)
+**Document viewing.** Drive and Offline open supported documents in-app. DOCX and ODT previews preserve basic text styles, headings, tables, and embedded raster figures. XLSX and ODS have sheet selection, bounded grids, and a chart view for simple numeric data. Spreadsheets show stored values. Full page layout, advanced charts, and some image formats need a separate office viewer. The preview limit for these documents and Harbour PDFs is 64 MiB. Markdown, Python, LaTeX, and other supported UTF-8 or BOM-marked UTF-16 files have built-in previews up to 256 KiB, with basic Markdown formatting or syntax colouring and horizontal scrolling for source files. [Preview code](../src/sharing.inc) · [Preview privacy](../PRIVACY.md)
 
 ### Sync and camera backup
 
@@ -141,7 +141,7 @@ Source evidence [Link handling](../src/linkactivation.h) · [Cloud and share act
 | 85 | Set a separate Newuser Storage M app passcode | Implemented | Settings offers an optional 8–32 digit local app lock. The foreground session and previews close when it locks. |
 | 86 | View and revoke other MEGA sessions | Implemented | Lists active sessions and allows individual sign-out. New sessions use the Newuser Storage M client name. On a normal close the app attempts to end its idle, unsaved password session. Verify on the Jolla. Older sessions may require individual sign-out. |
 | 87 | Manage plans, subscriptions, and billing | Implemented | Shows SDK prices, the current plan and expiry, and reported subscription status, billing cycle, renewal date, and provider. Purchases and subscription changes open through MEGA, Google Play, or Apple. |
-| 88 | Use a translated interface | Implemented | Includes all 47 DeejayFish language choices. Each catalogue covers 1,713 Qt messages. Use Preferences in the Settings pulley to select a language or follow Sailfish. Native-speaker review and device checks remain. |
+| 88 | Use a translated interface | Implemented | Includes all 47 DeejayFish language choices. Each catalogue covers 1,507 Qt messages. Use Preferences in the Settings pulley to select a language or follow Sailfish. Native-speaker review and device checks remain. |
 
 Source evidence [Saved accounts](../qml/pages/SavedAccountsPage.qml) · [Registration and recovery entry points](../qml/pages/LiveAccountPage.qml) · [Account security](../qml/pages/AccountSecurityPage.qml) · [Local passcode](../src/apppasscode.inc) · [Cloud account](../qml/pages/CloudAccountPage.qml) · [Plans and billing](../qml/pages/PlansPage.qml) · [Language settings](../qml/pages/LanguagePage.qml)
 

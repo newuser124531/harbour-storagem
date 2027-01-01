@@ -4137,10 +4137,6 @@
             <translation>Ta datoteka nima besedila ali se ne more pregledati.</translation>
         </message>
         <message>
-            <source>This PDF preview uses the Sailfish Documents PDF viewer.</source>
-            <translation>V tem predoglednem videu je uporabljen preglednik za navigacijo v obliki SailFish Document.</translation>
-        </message>
-        <message>
             <source>This video could not be played here. Try opening it in Sailfish.</source>
             <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
@@ -4151,10 +4147,6 @@
         <message>
             <source>Open with…</source>
             <translation>Odpri z…</translation>
-        </message>
-        <message>
-            <source>Open this PDF in a compatible Sailfish app.</source>
-            <translation>Odprite ta PDF v združljivi aplikaciji za Sailfish.</translation>
         </message>
     </context>
     <context>
@@ -4187,16 +4179,24 @@
     <context>
         <name>OfficeTextViewport</name>
         <message>
-            <source>Cell values</source>
-            <translation>Vrednosti celic</translation>
-        </message>
-        <message>
-            <source>Document text</source>
-            <translation>besedilo dokumenta</translation>
-        </message>
-        <message>
             <source>This preview shows part of the file.</source>
             <translation>Ta predvajalka prikazuje del datoteke.</translation>
+        </message>
+        <message>
+            <source>Sheet</source>
+            <translation>List</translation>
+        </message>
+        <message>
+            <source>Sheet %1</source>
+            <translation>List %1</translation>
+        </message>
+        <message>
+            <source>Charts</source>
+            <translation>Grafikoni</translation>
+        </message>
+        <message>
+            <source>Chart %1</source>
+            <translation>Grafikon %1</translation>
         </message>
     </context>
     <context>

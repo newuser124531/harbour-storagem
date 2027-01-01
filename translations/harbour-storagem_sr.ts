@@ -4130,10 +4130,6 @@
             <translation>Ова датотека нема читати текст или није могао бити проанализован.</translation>
         </message>
         <message>
-            <source>This PDF preview uses the Sailfish Documents PDF viewer.</source>
-            <translation>Овај преглед ПДФ користи прегледач ПДФ "Селфиш Документи".</translation>
-        </message>
-        <message>
             <source>This video could not be played here. Try opening it in Sailfish.</source>
             <translation>This video could not be played here. Try opening it in Sailfish.</translation>
         </message>
@@ -4144,10 +4140,6 @@
         <message>
             <source>Open with…</source>
             <translation>Отвори помоћу…</translation>
-        </message>
-        <message>
-            <source>Open this PDF in a compatible Sailfish app.</source>
-            <translation>Отворите овај PDF у компатибилној апликацији за Sailfish.</translation>
         </message>
     </context>
     <context>
@@ -4180,16 +4172,24 @@
     <context>
         <name>OfficeTextViewport</name>
         <message>
-            <source>Cell values</source>
-            <translation>Значења ћелија</translation>
-        </message>
-        <message>
-            <source>Document text</source>
-            <translation>Текст документа</translation>
-        </message>
-        <message>
             <source>This preview shows part of the file.</source>
             <translation>Овај преглед показује део датотеке.</translation>
+        </message>
+        <message>
+            <source>Sheet</source>
+            <translation>Лист</translation>
+        </message>
+        <message>
+            <source>Sheet %1</source>
+            <translation>Лист %1</translation>
+        </message>
+        <message>
+            <source>Charts</source>
+            <translation>Графикони</translation>
+        </message>
+        <message>
+            <source>Chart %1</source>
+            <translation>Графикон %1</translation>
         </message>
     </context>
     <context>
