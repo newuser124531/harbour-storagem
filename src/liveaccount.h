@@ -1,6 +1,7 @@
 #pragma once
 #include <atomic>
 #include <QObject>
+#include <QRectF>
 #include <QMap>
 #include <vector>
 #include <QProcess>
