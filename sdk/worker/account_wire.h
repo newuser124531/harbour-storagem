@@ -12,6 +12,7 @@ constexpr int foregroundTreeDeadlineMs = (foregroundTreeTimeoutSeconds + 5) * 10
 constexpr char foregroundResume[] = "RESUME-FOREGROUND ";
 constexpr char timedResumeCommand[] = "RESUME-TIMED ";
 constexpr char resumeAuthenticated[] = "RESUME-AUTHENTICATED\n";
+enum class DetailsState { Pending, Ready, Unavailable };
 struct Subscription {
     std::uint64_t plan=0,status=0,renewal=0,gateway=0;
     std::string method,cycle;

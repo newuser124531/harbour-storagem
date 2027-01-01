@@ -1,10 +1,13 @@
 #pragma once
 
+#include <QDir>
 #include <QFile>
+#include <QFileInfo>
 #include <QStorageInfo>
 #include <QStringList>
 #include <QTemporaryDir>
 #include <linux/magic.h>
+#include <cstdio>
 #include <memory>
 #include <sys/stat.h>
 #include <sys/vfs.h>
@@ -24,7 +27,7 @@ inline std::unique_ptr<QTemporaryDir> workspace(const QString& prefix, qint64 mi
                                                 const QString& preferred = {})
 {
     QStringList parents;
-    if (!preferred.isEmpty() && isPrivate(preferred)) parents.append(preferred);
+    if (!preferred.isEmpty()) parents.append(preferred);
     parents << QStringLiteral("/run/user/%1").arg(qulonglong(geteuid()))
             << QStringLiteral("/dev/shm") << QStringLiteral("/tmp");
     for (const auto& parent : parents) {
@@ -40,5 +43,17 @@ inline std::unique_ptr<QTemporaryDir> workspace(const QString& prefix, qint64 mi
         if (candidate->isValid() && isPrivate(candidate->path())) return candidate;
     }
     return {};
+}
+
+// Only call this after the original MEGA worker has closed its database.
+inline std::unique_ptr<QTemporaryDir> stageNodeCache(const QString& worker)
+{
+    const auto source = QDir(worker).filePath(QStringLiteral("sdk-1"));
+    if (!isPrivate(worker) || !isPrivate(source)) return {};
+    auto next = workspace(QStringLiteral("drivefish-live"), 0, QFileInfo(worker).absolutePath());
+    if (!next) return {};
+    const auto destination = QDir(next->path()).filePath(QStringLiteral("resume-node-cache"));
+    if (::rename(QFile::encodeName(source).constData(), QFile::encodeName(destination).constData())) return {};
+    return next;
 }
 }}

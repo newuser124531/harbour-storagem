@@ -32,9 +32,21 @@
         assert(io.output.find("READY\nRESUME-TIMING ")==0);
         assert(io.output.find(" 0\nRESUME-EXPIRED\n")!=std::string::npos);
     }
-    {Mock b;IO io{{resume,"ACCOUNT","SESSION"},{},0};assert(mf::live::serve(b,io)==0&&!b.logged);
-     auto a=io.output.find("ACCOUNT|"),end=io.output.find('\n',a);mf::account::Details info;assert(a!=std::string::npos&&mf::account::decode(io.output.substr(a,end-a+1),info)&&info.used==123&&info.capacity==456&&info.plan==1);
-     a=io.output.find("SESSION ");end=io.output.find('\n',a);std::string token;assert(a!=std::string::npos&&mf::account::tokenFrame(io.output.substr(a,end-a+1),token)&&token=="synthetic_123");}
+    {
+        Mock b;
+        b.deferAccountDetails=true;
+        IO io{{resume,"ACCOUNT-IDENTITY","BROWSE ROOT 0 NAME","ACCOUNT","BROWSE ROOT 0 NAME","ACCOUNT","SESSION"},{},0};
+        assert(mf::live::serve(b,io)==0&&!b.logged);
+        assert(io.output.find("READY\nACTIVE\n"+mf::account::encodeIdentity("fixture")+"DRIVE|")==0);
+        assert(io.output.find("ACCOUNT-PENDING\nDRIVE|")!=std::string::npos && b.listCalls==2);
+        auto a=io.output.find("ACCOUNT|"),end=io.output.find('\n',a);
+        mf::account::Details info;
+        assert(a!=std::string::npos&&mf::account::decode(io.output.substr(a,end-a+1),info)&&
+               info.used==123&&info.capacity==456&&info.plan==1);
+        a=io.output.find("SESSION ");end=io.output.find('\n',a);
+        std::string token;
+        assert(a!=std::string::npos&&mf::account::tokenFrame(io.output.substr(a,end-a+1),token)&&token=="synthetic_123");
+    }
     {Mock b;IO io{{resume,"REVOKE"},{},0};assert(mf::live::serve(b,io)==0&&!b.logged&&b.revokeCalls==1);}
     {Mock b;b.suspendOk=false;IO io{{resume,"SESSION"},{},0};assert(mf::live::serve(b,io)==6&&b.logged&&io.output=="READY\nACTIVE\nSESSION-ERROR\n");}
     {Mock b;b.resumeOk=false;IO io{{resume},{},0};assert(mf::live::serve(b,io)==5&&!b.logged&&io.output=="READY\nRESUME-EXPIRED\n");}
@@ -49,10 +61,10 @@
     {
         Mock b;
         b.accountDetailsOk=false;
-        IO io{{resume,"ACCOUNT","SESSION"},{},0};
+        IO io{{resume,"ACCOUNT-IDENTITY","ACCOUNT","SESSION"},{},0};
         assert(mf::live::serve(b,io)==0&&!b.logged);
         const auto frame=mf::account::encodeIdentity("fixture");
-        assert(io.output.find("ACTIVE\n"+frame+"SESSION ")!=std::string::npos);
+        assert(io.output.find("ACTIVE\n"+frame+"ACCOUNT-ERROR\nSESSION ")!=std::string::npos);
         std::string identity;
         assert(mf::account::decodeIdentity(frame,identity)&&identity=="fixture");
         assert(!mf::account::decodeIdentity("ACCOUNT-ID|00\n",identity));

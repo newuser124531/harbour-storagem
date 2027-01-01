@@ -2,13 +2,10 @@
 #include "../worker/account_wire.h"
 #include <megaapi.h>
 #include <mutex>
-#include <condition_variable>
 #include <memory>
-#include <chrono>
 namespace mf { namespace live {
 class AccountRequest final:public mega::MegaRequestListener {
     std::mutex mutex_;
-    std::condition_variable condition_;
     bool done_=false,ok_=false;
     mf::account::Details details_;
 public:
@@ -45,12 +42,15 @@ public:
                 }
             }
         }
-        done_=true;condition_.notify_one();
+        done_=true;
     }
-    bool wait(mf::account::Details& out){
-        std::unique_lock<std::mutex> lock(mutex_);
-        if(!condition_.wait_for(lock,std::chrono::seconds(25),[this]{return done_;})||!ok_)return false;
-        out=details_;return true;
+    mf::account::DetailsState poll(mf::account::Details& out){
+        using State = mf::account::DetailsState;
+        std::lock_guard<std::mutex> lock(mutex_);
+        if (!done_) return State::Pending;
+        if (!ok_) return State::Unavailable;
+        out=details_;
+        return State::Ready;
     }
 };
 }}

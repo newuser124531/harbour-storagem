@@ -5,6 +5,14 @@ bool cachedTreeIsCurrent(const QString& path)
 }
 }
 
+void LiveAccount::clearRememberedTree()
+{
+    rememberedTreeTimer_.stop();
+    rememberedTree_.reset();
+    wipe(rememberedTreeToken_);
+    rememberedTreeAccount_.clear();
+}
+
 void LiveAccount::watchReconnectCatchUp()
 {
     if (!nodeCacheRestored_ || !cache_) return;
@@ -161,7 +169,8 @@ void LiveAccount::finishReconnect(bool ready)
             return;
         }
         if (nodeCacheContext_.isEmpty() || !offline_.ready() || offline_.slot_ != remembered_.profile() ||
-            accountIdentity_.isEmpty() || offline_.account() != accountIdentity_) {
+            accountIdentity_.isEmpty() || accountIdentity_ != nodeCacheAccount_ ||
+            offline_.account() != accountIdentity_) {
             traceReconnect(QStringLiteral("DRIVEFISH_NODE_CACHE_SAVE_SKIPPED VAULT_OR_ACCOUNT_UNAVAILABLE"));
             finishReconnectTrace();
             return;

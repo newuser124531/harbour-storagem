@@ -261,7 +261,7 @@ assert.equal(pageStack.currentPage.url, transfers);
         for destination in ('TransfersPage.qml','SyncsPage.qml'):
             self.assertIn('pageStack.push(Qt.resolvedUrl("'+destination+'"))',offline)
         self.assertIn('property string section: "drive"',workspace)
-        self.assertIn('if(initial)root();',gui)
+        self.assertIn('else root();',gui)
         self.assertIn('topMargin: app.topSafeInset',workspace)
         self.assertIn('app.bottomSafeInset',workspace)
         self.assertIn('Screen.topCutout',shell)

@@ -44,7 +44,7 @@ class LiveTests(unittest.TestCase):
         self.assertIn('tklock_mode_ind',controller)
         self.assertIn('resumeForeground()',controller)
         self.assertIn('LiveAccount liveAccount(uiPrefs, LiveAccount::Mode::Interactive);',(ROOT/'src/main.cpp').read_text())
-        arm=controller.split('void LiveAccount::arm(){',1)[1].split('void LiveAccount::send',1)[0]
+        arm=controller.split('void LiveAccount::armWithTree(',1)[1].split('void LiveAccount::send',1)[0]
         self.assertLess(arm.index('!foreground()'),arm.index('setrlimit('))
-        self.assertLess(arm.index('!prepareCache()'),arm.index('new QProcess'))
+        self.assertLess(arm.index('!prepareCache(std::move(tree))'),arm.index('new QProcess'))
         self.assertNotIn('canBegin',arm)

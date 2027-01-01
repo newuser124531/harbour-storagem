@@ -1,4 +1,5 @@
 #include "../src/offlinevault.h"
+#include "../src/ramworkspace.h"
 
 #include <QCoreApplication>
 #include <QDateTime>
@@ -180,6 +181,23 @@ int main(int argc,char** argv){
     write(nodePath,ciphertext);
     OfflineVault::discardNodeCache(slot);
     assert(!QFile::exists(nodePath) && QFile::exists(catalog));
+
+    // The in-process handoff moves only the closed SDK directory and keeps
+    // the same database inode, even for a tree too large to duplicate in RAM.
+    const auto previousTree = QDir(sdk).filePath(nodeFile);
+    const auto transfer = QDir(nodeRam.path()).filePath("transfer");
+    write(transfer, "previous worker only");
+    struct stat before{}, after{};
+    assert(stat(QFile::encodeName(previousTree).constData(), &before) == 0);
+    auto handoff = mf::ram::stageNodeCache(nodeRam.path());
+    assert(handoff && mf::ram::isPrivate(handoff->path()));
+    const auto movedTree = QDir(handoff->path()).filePath("resume-node-cache/" + nodeFile);
+    assert(stat(QFile::encodeName(movedTree).constData(), &after) == 0);
+    assert(before.st_dev == after.st_dev && before.st_ino == after.st_ino);
+    assert(!QFile::exists(previousTree) && QFile::exists(transfer));
+    assert(!mf::ram::stageNodeCache(nodeRam.path()));
+    handoff.reset();
+    assert(!QFile::exists(movedTree));
 
     vault.lock();
     assert(!vault.transferReconnect()&&vault.copies().isEmpty()&&vault.syncRules().isEmpty()&&vault.transferQueue().isEmpty()&&

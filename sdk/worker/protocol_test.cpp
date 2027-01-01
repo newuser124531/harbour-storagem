@@ -7,6 +7,7 @@
 #include <vector>
 struct Mock:mf::session::BackendWithCache {
     bool logged=false,needMfa=false,fetchOk=true,revokeOk=true,resumeOk=true,suspendOk=true,accountDetailsOk=true;
+    bool deferAccountDetails=false;
     int treeTimeoutSeconds=0;
     bool extraDestination=false, canCreateLink=true, longListing=false;
     unsigned refusePasteAt=0, accessCalls=0, permissionChanges=0, purgeCalls=0, emptyCalls=0, restoreCalls=0;
@@ -91,7 +92,13 @@ struct Mock:mf::session::BackendWithCache {
     }
     mf::download::Result importPublicFile(const std::string&, const std::string&){return mutationResult;}
     std::string accountIdentity(){return logged ? "fixture" : "";}
-    bool accountDetails(mf::account::Details& out){if(!logged||!accountDetailsOk)return false;out.email="fixture@example.invalid";out.identity="fixture";out.used=123;out.capacity=456;out.plan=1;return true;}
+    mf::account::DetailsState accountDetails(mf::account::Details& out){
+        using State=mf::account::DetailsState;
+        if(!logged||!accountDetailsOk)return State::Unavailable;
+        if(deferAccountDetails){deferAccountDetails=false;return State::Pending;}
+        out.email="fixture@example.invalid";out.identity="fixture";out.used=123;out.capacity=456;out.plan=1;
+        return State::Ready;
+    }
     bool listPlans(std::vector<mf::plans::Plan>& rows){rows.push_back({1,1,999,2048,"EUR"});return logged;}
     mf::download::Result createNewAccount(const char* email,const char* password,const char* first,const char* last){
         assert(!logged&&std::string(email)=="fixture@example.invalid"&&std::string(password)=="fixture123"&&

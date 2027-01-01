@@ -132,6 +132,7 @@ void LiveAccount::touchLockState(const QString& value){
     }
 }
 void LiveAccount::expireBackground(const QString& reason){
+    clearRememberedTree();
     cancelProfileCleanup();
     emit protectedContentClosed();
     const bool release=remembered_.backgroundEnabled();
@@ -169,6 +170,7 @@ void LiveAccount::resumeForeground(){
     if(process_&&process_->bytesAvailable()>0)receive(process_);
     else if(!process_&&!screenOff_&&!touchLocked_)restoreSilently();
     restoreSyncView();
+    if (accountDetailsPending_) accountDetailsTimer_.start(150);
 }
 void LiveAccount::submitPendingLogin(){
     if(pendingLogin_.isEmpty())return;

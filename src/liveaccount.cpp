@@ -152,6 +152,10 @@ LiveAccount::LiveAccount(UiPreferences& prefs, Mode mode, QObject* parent)
             this, &LiveAccount::reconnectTreeCurrent);
     nodeCacheTimer_.setInterval(25);
     connect(&nodeCacheTimer_, &QTimer::timeout, this, &LiveAccount::pollNodeCache);
+    rememberedTreeTimer_.setSingleShot(true);
+    connect(&rememberedTreeTimer_, &QTimer::timeout, this, &LiveAccount::clearRememberedTree);
+    accountDetailsTimer_.setSingleShot(true);
+    connect(&accountDetailsTimer_, &QTimer::timeout, this, &LiveAccount::pollAccountDetails);
     connect(&syncWatcher_,&QFileSystemWatcher::directoryChanged,this,&LiveAccount::noteLocalSyncChange);
     connect(&syncWatcher_,&QFileSystemWatcher::fileChanged,this,&LiveAccount::noteLocalSyncChange);
     deadline_.setSingleShot(true);
@@ -166,6 +170,13 @@ LiveAccount::LiveAccount(UiPreferences& prefs, Mode mode, QObject* parent)
         else stop(tr("Worker deadline exceeded."));
     });
     connect(&remembered_,&RememberedSession::changed,this,&LiveAccount::changed);
+    connect(&remembered_, &RememberedSession::changed, this, [this] {
+        if (rememberedTreeAccount_.isEmpty() || remembered_.busy()) return;
+        // Secrets can finish one request and queue its continuation in the same turn.
+        QTimer::singleShot(0, this, [this] {
+            if (!remembered_.busy()) clearRememberedTree();
+        });
+    });
     connect(&remembered_,&RememberedSession::diagnostic,this,&LiveAccount::storageDiagnostic);
     connect(&remembered_,&RememberedSession::restored,this,&LiveAccount::resumeRemembered,Qt::DirectConnection);
     connect(&remembered_,&RememberedSession::vaultKey,this,&LiveAccount::openSavedVault,Qt::DirectConnection);
@@ -227,6 +238,7 @@ LiveAccount::LiveAccount(UiPreferences& prefs, Mode mode, QObject* parent)
     setupLifecycle();
 }
 LiveAccount::~LiveAccount(){
+    clearRememberedTree();
     nodeCacheTimer_.stop();
     offline_.cancelNodeCache();
     const bool closeUnsavedSession = !backgroundSyncMode() && sessionActive() && !busy() &&
@@ -258,9 +270,10 @@ void LiveAccount::notify(const QString& report,const QString& notice){status_=no
 std::unique_ptr<QTemporaryDir> LiveAccount::privateRamDirectory(qint64 minimumBytes) const{
     return mf::ram::workspace(QStringLiteral("drivefish-live"), minimumBytes);
 }
-bool LiveAccount::prepareCache(){
+bool LiveAccount::prepareCache(std::unique_ptr<QTemporaryDir> tree){
+    nodeCacheRestored_ = bool(tree);
     const auto restoreSpace = bypassNodeCache_ || nodeCacheContext_.isEmpty() ? 0 : offline_.nodeCacheRestoreSpace();
-    cache_ = privateRamDirectory(restoreSpace);
+    cache_ = tree ? std::move(tree) : privateRamDirectory(restoreSpace);
     if (!cache_ && restoreSpace > 0) cache_ = privateRamDirectory();
     writeTransferLimits();
     return bool(cache_);
@@ -278,12 +291,15 @@ void LiveAccount::writeTransferLimits()
         append(tr("Could not apply transfer speed settings."));
 }
 void LiveAccount::arm(){
+    armWithTree({});
+}
+void LiveAccount::armWithTree(std::unique_ptr<QTemporaryDir> tree){
     if(process_)return;
     if(!foreground()&&!unattendedAuthorized_){append(tr("Open Newuser Storage M"));return;}
     rlimit core{0,0};
     if(setrlimit(RLIMIT_CORE,&core)){const int code=errno;append(tr("Cannot disable core dumps (errno %1). No login attempted.").arg(code));return;}
     if(prctl(PR_SET_DUMPABLE,0,0,0,0)){const int code=errno;append(tr("Cannot protect process memory (errno %1). No login attempted.").arg(code));return;}
-    if(!prepareCache()){append(tr("No private writable RAM-backed cache available. No login attempted."));return;}
+    if(!prepareCache(std::move(tree))){append(tr("No private writable RAM-backed cache available. No login attempted."));return;}
     auto* p=new QProcess(this);process_=p;phase_=Starting;expected_=ReadyReply;started_=submitted_=false;output_.clear();
     QProcessEnvironment env;env.insert(QStringLiteral("PATH"),QStringLiteral("/usr/bin:/bin"));env.insert(QStringLiteral("LC_ALL"),QStringLiteral("C"));p->setProcessEnvironment(env);p->setWorkingDirectory(cache_->path());p->setStandardErrorFile(QStringLiteral("/dev/null"));
     connect(p,&QProcess::started,this,[this,p]{if(process_==p){started_=true;receive(p);}});
@@ -302,6 +318,12 @@ void LiveAccount::arm(){
         if (process_ == p)
             stop(tr("Worker exited (code %1, status %2).").arg(code).arg(int(exitStatus)));
     });
+    if (nodeCacheRestored_) {
+        traceReconnect(QStringLiteral("DRIVEFISH_NODE_CACHE_RESTORE_MS 0 STAGED 1 HANDOFF"));
+        storageDiagnostic(QStringLiteral("DRIVEFISH_NODE_CACHE_HANDOFF_STAGED"));
+        launchWorker();
+        return;
+    }
     if (!bypassNodeCache_ && !nodeCacheContext_.isEmpty() &&
         offline_.startNodeCache(OfflineVault::NodeCacheTask::Restore, cache_->path(), nodeCacheContext_)) {
         nodeCacheRestoring_ = true;
@@ -340,6 +362,7 @@ void LiveAccount::login(const QString& email,const QString& password,bool usePas
     }
     storageStatus_.clear();
     if(!foreground()||screenOff_||touchLocked_||(!ready()&&!idle()))return;
+    clearRememberedTree();
     QByteArray a=email.toUtf8(),b=password.toUtf8();
     if(!valid(a,1024)||!valid(b,4096)){wipe(a);wipe(b);emit clearInput();append(tr("Invalid or oversized login input."));return;}
     QByteArray ah=a.toHex(),bh=b.toHex();wipe(a);wipe(b);
@@ -808,6 +831,9 @@ void LiveAccount::cancel()
     if(process_)stop(tr("Session ended."));
 }
 void LiveAccount::stop(const QString& reason,bool revoked,bool retained){
+    clearRememberedTree();
+    accountDetailsTimer_.stop();
+    accountDetailsPending_ = initialFolderOpened_ = false;
     nodeCacheTimer_.stop();
     offline_.cancelNodeCache();
     nodeCacheRestoring_ = false;
@@ -817,6 +843,7 @@ void LiveAccount::stop(const QString& reason,bool revoked,bool retained){
     if (!watched.isEmpty()) reconnectWatcher_.removePaths(watched);
     reconnectRefreshPending_ = false;
     wipe(nodeCacheContext_);
+    nodeCacheAccount_.clear();
     nodeCacheRestored_ = false;
     rememberAfterLogin_ = false;
     previewEditUpload_ = 0;
@@ -898,7 +925,7 @@ void LiveAccount::stop(const QString& reason,bool revoked,bool retained){
     openWithAfterDownload_ = false;
     clearPreviews();
     deadline_.stop();clearProgress();wipe(pendingLogin_);openAfterDownload_=false;auto* p=process_;process_=nullptr;const bool uncertain=submitted_&&!revoked&&!retained;phase_=Idle;expected_=None;started_=submitted_=false;
-    wipe(output_);entries_.clear();localFiles_.clear();accountInfo_.clear();transferHistory_.clear();transferName_.clear();accountInitial_=false;title_.clear();id_.clear();parent_.clear();requested_.clear();downloadName_.clear();managementAction_.clear();pickLabel_.clear();pickIds_.clear();pickFolder_.clear();nextPickLabel_.clear();nextPickIds_.clear();nextPickFolder_.clear();viewMode_.clear();viewTerm_.clear();requestedView_.clear();requestedTerm_.clear();sort_=QStringLiteral("NAME");downloadBytes_=0;offset_=total_=requestedOffset_=0;
+    wipe(output_);entries_.clear();localFiles_.clear();accountInfo_.clear();transferHistory_.clear();transferName_.clear();title_.clear();id_.clear();parent_.clear();requested_.clear();downloadName_.clear();managementAction_.clear();pickLabel_.clear();pickIds_.clear();pickFolder_.clear();nextPickLabel_.clear();nextPickIds_.clear();nextPickFolder_.clear();viewMode_.clear();viewTerm_.clear();requestedView_.clear();requestedTerm_.clear();sort_=QStringLiteral("NAME");downloadBytes_=0;offset_=total_=requestedOffset_=0;
     transferSource_.clear();
     managementBatchItems_.clear();
     downloadFolder_.clear();

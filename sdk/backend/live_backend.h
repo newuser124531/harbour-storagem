@@ -224,6 +224,8 @@ class Live final:public mf::session::BackendWithCache, public mf::drive::Backend
     unsigned generation_=0;
     std::vector<std::unique_ptr<mf::Request>> listeners_;
     std::vector<std::unique_ptr<AccountRequest>> accounts_;
+    AccountRequest* pendingAccount_ = nullptr;
+    std::chrono::steady_clock::time_point accountDeadline_;
     std::vector<std::unique_ptr<FileTransfer>> transfers_;
     std::vector<std::unique_ptr<FolderRequest>> folders_, versionRequests_;
     std::vector<std::unique_ptr<mega::MegaCancelToken>> cancellations_;
@@ -295,7 +297,7 @@ public:
     ~Live()override{api_.reset();}
     bool fresh()override{
         if(poisoned_||generation_>=3||loggedIn())return false;
-        api_.reset();accounts_.clear();listeners_.clear();transfers_.clear();folders_.clear();versionRequests_.clear();cancellations_.clear();exports_.clear();
+        api_.reset();pendingAccount_=nullptr;accounts_.clear();listeners_.clear();transfers_.clear();folders_.clear();versionRequests_.clear();cancellations_.clear();exports_.clear();
         try{
             const auto path=root_+"/sdk-"+std::to_string(++generation_);
             const auto seed=root_+"/resume-node-cache";
@@ -324,13 +326,24 @@ public:
         const std::unique_ptr<char[]> handle(api_->getMyUserHandle());
         return handle ? std::string(handle.get()) : std::string();
     }
-    bool accountDetails(mf::account::Details& out){
-        if(!loggedIn()||accounts_.size()>=16)return false;
+    mf::account::DetailsState accountDetails(mf::account::Details& out){
+        using State = mf::account::DetailsState;
+        if (!loggedIn()) return State::Unavailable;
+        const auto now = std::chrono::steady_clock::now();
+        if (pendingAccount_) {
+            const auto state = pendingAccount_->poll(out);
+            if (state == State::Pending && now < accountDeadline_) return State::Pending;
+            pendingAccount_ = nullptr;
+            return state == State::Pending ? State::Unavailable : state;
+        }
+        if (accounts_.size() >= 16) return State::Unavailable;
         try{
             accounts_.push_back(std::make_unique<AccountRequest>());
             api_->getAccountDetails(accounts_.back().get());
-            return accounts_.back()->wait(out)&&loggedIn();
-        }catch(...){return false;}
+            pendingAccount_ = accounts_.back().get();
+            accountDeadline_ = now + std::chrono::seconds(25);
+            return State::Pending;
+        }catch(...){return State::Unavailable;}
     }
     mf::SessionSecret session()override{return mf::SessionSecret(loggedIn()?api_->dumpSession():nullptr);}
     mf::Result perform(mf::Operation op,const char* a=nullptr,const char* b=nullptr,const char* c=nullptr)override{

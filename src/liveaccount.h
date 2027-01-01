@@ -572,7 +572,9 @@ private:
     bool savePairRule(const QString& id,const QJsonObject& rule);
     void restoreSyncView();
     void finishAccountSwitch(const QString& profile);
-    void requestAccount(bool initial);
+    enum class AccountQuery { InitialIdentity, VerifyIdentity, Details };
+    void requestAccount(AccountQuery query);
+    void pollAccountDetails();
     bool handleAccountReply(bool exited);
     void resumeRemembered(const QByteArray& token);
     void openSavedVault(const QString& slot,const QByteArray& key);
@@ -585,8 +587,10 @@ private:
     void finishReconnect(bool ready);
     void watchReconnectCatchUp();
     void reconnectTreeCurrent(const QString& path);
+    void clearRememberedTree();
     QFile reconnectTrace_;
     QTimer nodeCacheTimer_;
+    QTimer rememberedTreeTimer_;
     QFileSystemWatcher reconnectWatcher_;
     QElapsedTimer reconnectClock_;
     QElapsedTimer nodeCacheClock_;
@@ -601,12 +605,17 @@ private:
     bool bypassNodeCache_ = false;
     bool nodeCacheRestoring_ = false;
     QByteArray nodeCacheContext_;
+    QString nodeCacheAccount_;
     bool nodeCacheRestored_ = false;
+    std::unique_ptr<QTemporaryDir> rememberedTree_;
+    QByteArray rememberedTreeToken_;
+    QString rememberedTreeAccount_;
     bool protectSavedMemory();
     bool recordTransfer(bool download,bool success,const QString& result,const QJsonArray* jobs=nullptr);
     bool openDownload(const QString& name);
     void restoreSaved(bool interactive);
-    bool prepareCache();
+    bool prepareCache(std::unique_ptr<QTemporaryDir> tree);
+    void armWithTree(std::unique_ptr<QTemporaryDir> tree);
     void launchWorker();
     void pollNodeCache();
     void writeTransferLimits();
@@ -806,6 +815,7 @@ private:
     bool folderAccessReady_=false;
     QHash<QString,qint64> offlineAttempts_;
     QVariantMap accountInfo_;
+    QTimer accountDetailsTimer_;
     QVariantList transferHistory_;
     QString transferName_, transferSource_;
     QString fileRequestAction_,fileRequestFolder_,fileRequestPage_,fileRequestTitle_,fileRequestFolderName_;
@@ -818,7 +828,8 @@ private:
     QVariantList accountSessions_;
     bool switchingAccount_=false,revokingForSwitch_=false;
     QString nextAccount_;
-    bool accountInitial_=false;
+    AccountQuery accountQuery_=AccountQuery::Details;
+    bool initialFolderOpened_=false, accountDetailsPending_=false;
     bool silentRestoreAttempted_=false;
     QProcess* process_=nullptr;
     std::unique_ptr<MediaStream> mediaStream_;

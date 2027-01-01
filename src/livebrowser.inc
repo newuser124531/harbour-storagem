@@ -134,7 +134,7 @@ void LiveAccount::receive(QProcess* p,bool exited){
             if (restored) storageStatus_ = offline_.ready() ? tr("Saved sign-in and encrypted offline storage unlocked.") :
                                                            tr("Signed in. Encrypted offline storage could not be opened.");
             if (reconnectClock_.isValid()) reconnectAccountAt_ = reconnectClock_.elapsed();
-            requestAccount(true);
+            requestAccount(AccountQuery::InitialIdentity);
             append(restored ? QStringLiteral("DRIVEFISH_SAVED_SESSION_CONNECTED") :
                                QStringLiteral("DRIVEFISH_LOGIN_CONNECTED"),false);
             return;
@@ -167,6 +167,10 @@ void LiveAccount::receive(QProcess* p,bool exited){
         else if (unavailable) append(tr("View unavailable; reopen the cloud drive."));
         else append(QStringLiteral("DRIVEFISH_DIRECTORY_LOADED"),false);
         if (firstReconnectFolder) finishReconnect(!unavailable);
+        if (!unavailable && !initialFolderOpened_) {
+            initialFolderOpened_ = true;
+            refreshAccount();
+        }
         return;
     }
     else if ((kind == DownloadReply || kind == UploadReply) && queuedTransfer_) {

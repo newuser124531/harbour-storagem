@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.39.29
+
+- Reuse the loaded MEGA file tree when first saving a sign-in, keeping it in private RAM for the same authenticated session.
+- Open the first folder after verifying the account, then load quota and subscription details in the background.
+
 ## 0.39.28
 
 - Support encrypted file-tree snapshots up to 512 MiB, subject to free space in private RAM and in app storage.

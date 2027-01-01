@@ -194,9 +194,16 @@ template<class B,class IO> int serve(B& sdk,IO& io,session::SettleTime settle=st
                 if(!views::scrollRequest(cmd,pinned,scrollPage))return 4;
                 cmd=scrollPage.c_str();
             }
+            if (!std::strcmp(cmd, "ACCOUNT-IDENTITY")) {
+                if (!io.reply(account::encodeIdentity(sdk.accountIdentity()))) return 3;
+                continue;
+            }
             if(!std::strcmp(cmd,"ACCOUNT")){
+                using State = account::DetailsState;
                 account::Details info;
-                if(!io.reply(sdk.accountDetails(info)?account::encode(info):account::encodeIdentity(sdk.accountIdentity())))return 3;
+                const auto state = sdk.accountDetails(info);
+                if (!io.reply(state == State::Ready ? account::encode(info) :
+                              state == State::Pending ? "ACCOUNT-PENDING\n" : "ACCOUNT-ERROR\n")) return 3;
                 continue;
             }
             if(!std::strcmp(cmd,"SUSPEND")){
