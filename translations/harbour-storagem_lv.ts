@@ -5836,6 +5836,10 @@ Aizveriet lietotni un atveriet to vēlreiz.</translation>
             <translation>Jautājums:</translation>
         </message>
         <message>
+            <source>Sync while closed</source>
+            <translation>Sinhronizēt, kad lietotne ir aizvērta</translation>
+        </message>
+        <message>
             <source>Sync while locked or closed</source>
             <translation>Sinhronizācija, kamēr ir slēgta vai aizsludināta</translation>
         </message>

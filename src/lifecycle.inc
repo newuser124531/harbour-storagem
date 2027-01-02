@@ -11,7 +11,7 @@ bool LiveAccount::syncAllowed() const
         (!folderSync_ || !folderSync_->camera || !folderSync_->rule.value("chargingOnly").toBool() || chargerOn_) &&
         (!scheduledSyncRunning_ || !prefs_.syncWifiOnly() || wifiAvailable()) &&
         (foreground() || canRunBackgroundSync() ||
-         (unattendedAuthorized_&&unattendedReady_&&!unattendedEnding_));
+         (unattendedAuthorized_&&unattendedReady_&&!unattendedEnding_&&unattendedMayRun()));
 }
 bool LiveAccount::canStartSync() const
 {
@@ -52,8 +52,9 @@ void LiveAccount::setupLifecycle(){
     const QString service=QStringLiteral("com.nokia.mce");
     const QString path=QStringLiteral("/com/nokia/mce/signal");
     const QString iface=QStringLiteral("com.nokia.mce.signal");
-    const bool display=backgroundSyncMode()||bus.connect(service,path,iface,QStringLiteral("display_status_ind"),this,SLOT(screenState(QString)));
-    const bool lock=backgroundSyncMode()||bus.connect(service,path,iface,QStringLiteral("tklock_mode_ind"),this,SLOT(touchLockState(QString)));
+    const bool observeDevice = !backgroundSyncMode() || storeBuild();
+    const bool display=!observeDevice||bus.connect(service,path,iface,QStringLiteral("display_status_ind"),this,SLOT(screenState(QString)));
+    const bool lock=!observeDevice||bus.connect(service,path,iface,QStringLiteral("tklock_mode_ind"),this,SLOT(touchLockState(QString)));
     bus.connect(service,path,iface,QStringLiteral("charger_state_ind"),this,SLOT(chargerState(QString)));
     const auto queryCharger=[this,bus,service]{
         const auto revision=chargerRevision_;
@@ -91,7 +92,7 @@ void LiveAccount::setupLifecycle(){
             else if(!isDisplay&&revision==lockRevision_)touchLockState(reply.value());
         });
     };
-    if(!backgroundSyncMode()){
+    if(observeDevice){
         query(QStringLiteral("get_display_status"),true);
         query(QStringLiteral("get_tklock_mode"),false);
     }

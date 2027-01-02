@@ -5829,6 +5829,10 @@ Close and reopen the app.</source>
             <translation>Αυτοαutomatic sync μόνο στο Wi-Fi</translation>
         </message>
         <message>
+            <source>Sync while closed</source>
+            <translation>Συγχρονισμός με κλειστή εφαρμογή</translation>
+        </message>
+        <message>
             <source>Sync while locked or closed</source>
             <translation>Συγχρονισμός κατά την κλειδαριά ή το κλείσιμο</translation>
         </message>

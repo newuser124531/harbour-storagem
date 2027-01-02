@@ -5836,6 +5836,10 @@ Zatvorite aplikaciju i ponovno je otvorite.</translation>
             <translation>Samotvorna sinhronizacija samo na Wi-Fi</translation>
         </message>
         <message>
+            <source>Sync while closed</source>
+            <translation>Sinkroniziraj dok je aplikacija zatvorena</translation>
+        </message>
+        <message>
             <source>Sync while locked or closed</source>
             <translation>Sinkroniranje dok je zaključan ili zatvoren</translation>
         </message>

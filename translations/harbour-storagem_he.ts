@@ -5829,6 +5829,10 @@ Close and reopen the app.</source>
             <translation>סינכרון אוטומטי רק ב-Wi-Fi</translation>
         </message>
         <message>
+            <source>Sync while closed</source>
+            <translation>סנכרון כשהיישום סגור</translation>
+        </message>
+        <message>
             <source>Sync while locked or closed</source>
             <translation>סינכרון בזמן נעול או סגור</translation>
         </message>

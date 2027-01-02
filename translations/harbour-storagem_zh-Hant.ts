@@ -5822,6 +5822,10 @@ Close and reopen the app.</source>
             <translation>只有Wi-Fi上自動同步</translation>
         </message>
         <message>
+            <source>Sync while closed</source>
+            <translation>應用程式關閉時同步</translation>
+        </message>
+        <message>
             <source>Sync while locked or closed</source>
             <translation>在鎖定或關閉時同步</translation>
         </message>

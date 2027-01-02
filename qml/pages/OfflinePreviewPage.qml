@@ -16,6 +16,12 @@ Page {
     property var photoEdit: ({})
     property bool editFailed
     readonly property bool offline: copyId !== ""
+
+    function openWith() {
+        if (!previewTicket || !itemId) return
+        if (offline) liveAccount.openWithOffline(copyId, itemId)
+        else liveAccount.openWithCloud(itemId)
+    }
     readonly property bool animated: /\.gif$/i.test(imageUrl.toString())
     readonly property var photos: photo ? (offline ? liveAccount.offlineFiles(copyId) : liveAccount.browserEntries)
         .filter(function(entry) { return liveAccount.canPreviewImage(entry) }) : []
@@ -81,10 +87,20 @@ Page {
 
     Rectangle { anchors.fill: parent; color: app.canvasColor; z: -1 }
 
-    Item {
+    SilicaFlickable {
+        id: photoPane
         anchors { fill: parent; topMargin: app.topSafeInset; bottomMargin: app.bottomSafeInset }
         visible: page.photo
-
+        contentHeight: height
+        flickableDirection: Flickable.VerticalFlick
+        boundsBehavior: Flickable.DragOverBounds
+        PreviewFileMenu {
+            copyId: page.copyId
+            itemId: page.itemId
+            previewReady: page.previewTicket !== 0 && page.itemId !== ""
+            onOpenWithRequested: page.openWith()
+        }
+        contentWidth: width
         Column {
             id: photoHeader
             width: parent.width
@@ -243,7 +259,14 @@ Page {
                 clip: true
                 contentHeight: content.height + Theme.paddingLarge
                 contentWidth: Math.max(width, editor.contentWidth + 2 * Theme.horizontalPageMargin)
+                boundsBehavior: Flickable.DragOverBounds
                 flickableDirection: page.sourceCode ? Flickable.HorizontalAndVerticalFlick : Flickable.AutoFlickDirection
+                PreviewFileMenu {
+                    copyId: page.copyId
+                    itemId: page.itemId
+                    previewReady: page.previewTicket !== 0 && page.itemId !== ""
+                    onOpenWithRequested: page.openWith()
+                }
                 Column {
                     id: content
                     width: textView.width

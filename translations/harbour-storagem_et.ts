@@ -5829,6 +5829,10 @@ Sulgege rakendus ja avage see uuesti.</translation>
             <translation>Automaatne sünkroneerimine ainult Wi-Fi-ga</translation>
         </message>
         <message>
+            <source>Sync while closed</source>
+            <translation>Sünkrooni suletud rakenduse korral</translation>
+        </message>
+        <message>
             <source>Sync while locked or closed</source>
             <translation>Sinkroniseerimine lukustatud või suletud ajal</translation>
         </message>

@@ -5836,6 +5836,10 @@ Close and reopen the app.</source>
             <translation>Sincronizare automată numai pe Wi-Fi</translation>
         </message>
         <message>
+            <source>Sync while closed</source>
+            <translation>Sincronizează când aplicația este închisă</translation>
+        </message>
+        <message>
             <source>Sync while locked or closed</source>
             <translation>Simcronizare în timp ce este blocată sau închisă</translation>
         </message>

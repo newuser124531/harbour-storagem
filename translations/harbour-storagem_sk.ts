@@ -5836,6 +5836,10 @@ Zatvorte aplikáciu a znova ju otvorte.</translation>
             <translation>Samotná synchronizácia na Wi-Fi</translation>
         </message>
         <message>
+            <source>Sync while closed</source>
+            <translation>Synchronizovať pri zatvorenej aplikácii</translation>
+        </message>
+        <message>
             <source>Sync while locked or closed</source>
             <translation>S synchronizáciou zablokované alebo zatvorené</translation>
         </message>

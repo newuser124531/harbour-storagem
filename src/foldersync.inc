@@ -189,7 +189,30 @@ bool LiveAccount::savePairRule(const QString& id, const QJsonObject& rule)
     auto rules = offline_.syncRules();
     if (rule.isEmpty()) rules.remove(id);
     else rules.insert(id,rule);
-    return offline_.setSyncRules(accountIdentity_,rules);
+    if (!offline_.setSyncRules(accountIdentity_,rules)) return false;
+#ifdef STORAGEM_STORE
+    const auto profile = unattendedProfile();
+    if (!backgroundSyncMode() && !profile.isEmpty()) {
+        const int seconds = closedSyncInterval();
+        if (!seconds) closedSync::disable();
+        else if (seconds != closedSync::interval() && !closedSync::schedule(profile, seconds))
+            append(tr("Could not update unattended sync for this account."));
+    }
+#endif
+    return true;
+}
+
+int LiveAccount::closedSyncInterval() const
+{
+    int shortest = 0;
+    const auto rules = offline_.syncRules();
+    for (auto it = rules.begin(); it != rules.end(); ++it) {
+        const auto rule = it.value().toObject();
+        if (rule.value("paused").toBool()) continue;
+        const int seconds = syncMinutes(rule) * 60;
+        if (!shortest || seconds < shortest) shortest = seconds;
+    }
+    return shortest;
 }
 
 QString LiveAccount::driveFilesRule() const
@@ -709,6 +732,10 @@ void LiveAccount::syncPairReadPage()
         QDirIterator iter(source,QDir::Files|QDir::Dirs|QDir::NoDotAndDotDot);
         int scanned = 0;
         while (iter.hasNext()) {
+            if (storeBuild() && backgroundSyncMode() && !unattendedMayRun()) {
+                endFolderSync(tr("Sync stopped. Completed changes were kept."));
+                return;
+            }
             if (++scanned > syncEntryLimit) {
                 endFolderSync(tr("The local folder exceeds the sync scan limit."));
                 return;
@@ -794,6 +821,10 @@ void LiveAccount::syncPairNextItem()
         return;
     }
     while (!job.remaining.isEmpty()) {
+        if (storeBuild() && backgroundSyncMode() && !unattendedMayRun()) {
+            endFolderSync(tr("Sync stopped. Completed changes were kept."));
+            return;
+        }
         if(job.oneShot&&!transferNetworkReady()){
             endFolderSync(prefs_.wifiTransfers()?tr("The folder copy stopped when Wi-Fi disconnected. Completed files were kept."):
                 tr("Sync paused. Reopen Newuser Storage M to try again."));

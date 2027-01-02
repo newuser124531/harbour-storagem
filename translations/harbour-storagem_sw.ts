@@ -5829,6 +5829,10 @@ Funga programu kisha uifungue tena.</translation>
             <translation>Automatic sync kwenye Wi-Fi tu</translation>
         </message>
         <message>
+            <source>Sync while closed</source>
+            <translation>Sawazisha programu ikiwa imefungwa</translation>
+        </message>
+        <message>
             <source>Sync while locked or closed</source>
             <translation>Sync wakati imefungwa au imefungwa</translation>
         </message>

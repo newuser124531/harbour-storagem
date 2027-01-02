@@ -5836,6 +5836,10 @@ Uždarykite programėlę ir vėl ją atidarykite.</translation>
             <translation>Ne tik Wi-Fi ryšio sinchronikavimas</translation>
         </message>
         <message>
+            <source>Sync while closed</source>
+            <translation>Sinchronizuoti uždarius programėlę</translation>
+        </message>
+        <message>
             <source>Sync while locked or closed</source>
             <translation>Sinkronikavimas užrakintas arba uždarytas</translation>
         </message>

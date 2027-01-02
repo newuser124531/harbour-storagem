@@ -5829,6 +5829,10 @@ Close and reopen the app.</source>
             <translation>केवल वाई-फाई पर स्वचालित सिंक</translation>
         </message>
         <message>
+            <source>Sync while closed</source>
+            <translation>ऐप बंद होने पर सिंक करें</translation>
+        </message>
+        <message>
             <source>Sync while locked or closed</source>
             <translation>लॉक या बंद होने पर सिंक करें</translation>
         </message>

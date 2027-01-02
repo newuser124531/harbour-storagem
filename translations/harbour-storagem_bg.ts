@@ -5829,6 +5829,10 @@ Close and reopen the app.</source>
             <translation>Автоматично синхронизиране само на Wi-Fi</translation>
         </message>
         <message>
+            <source>Sync while closed</source>
+            <translation>Синхронизиране при затворено приложение</translation>
+        </message>
+        <message>
             <source>Sync while locked or closed</source>
             <translation>Синхронизиране, докато е заключено или затворено</translation>
         </message>

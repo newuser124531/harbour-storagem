@@ -5829,6 +5829,10 @@ Itxi aplikazioa eta ireki berriro.</translation>
             <translation>Wi-Fi-rekin bakarrik sinkronizatzen da automatikoki.</translation>
         </message>
         <message>
+            <source>Sync while closed</source>
+            <translation>Sinkronizatu aplikazioa itxita dagoenean</translation>
+        </message>
+        <message>
             <source>Sync while locked or closed</source>
             <translation>Sinkronizazioa itxita edo itxita dagoenean</translation>
         </message>

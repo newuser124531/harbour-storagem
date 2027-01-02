@@ -5836,6 +5836,10 @@ Zamknij aplikację i otwórz ją ponownie.</translation>
             <translation>Samodzielna synchronizacja wyłącznie w Wi-Fi</translation>
         </message>
         <message>
+            <source>Sync while closed</source>
+            <translation>Synchronizuj przy zamkniętej aplikacji</translation>
+        </message>
+        <message>
             <source>Sync while locked or closed</source>
             <translation>Synkronowanie w czasie zamknięcia lub zamykania</translation>
         </message>

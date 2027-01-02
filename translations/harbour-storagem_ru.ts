@@ -5836,6 +5836,10 @@ Close and reopen the app.</source>
             <translation>автоматическое синхронизация только на Wi-Fi</translation>
         </message>
         <message>
+            <source>Sync while closed</source>
+            <translation>Синхронизация при закрытом приложении</translation>
+        </message>
+        <message>
             <source>Sync while locked or closed</source>
             <translation>синхронизировать в замкнутом или закрытом режиме</translation>
         </message>

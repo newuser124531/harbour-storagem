@@ -283,8 +283,11 @@ assert.equal(pageStack.pushed.at(-1)[0], 'pages/NativePreviewPage.qml');
         viewport = (ROOT / 'qml/viewers/OfficeTextViewport.qml').read_text()
         self.assertIn('\nSilicaFlickable {', viewport)
         self.assertIn('boundsBehavior: Flickable.DragOverBounds', viewport)
-        self.assertIn('\n    PullDownMenu {', viewport)
-        self.assertIn('onClicked: surface.openWithRequested()', viewport)
+        self.assertIn('\n    PreviewFileMenu {', viewport)
+        self.assertIn('onOpenWithRequested: surface.openWithRequested()', viewport)
+        menu = (ROOT / 'qml/components/PreviewFileMenu.qml').read_text()
+        self.assertIn('\nPullDownMenu {', menu)
+        self.assertIn('onClicked: actions.openWithRequested()', menu)
 
     @unittest.skipUnless(shutil.which('node'), 'JavaScript runtime required')
     def test_spreadsheet_grid_labels_columns_and_escapes_cells(self):

@@ -11,7 +11,7 @@ contains(CONFIG, storagem_store) {
     # Qt must resolve its image and font symbols from the Sailfish libraries.
     QMAKE_LFLAGS += -Wl,--gc-sections -Wl,--exclude-libs,libmupdf.a:libmupdf-third.a
     SOURCES += src/pdfpreview.cpp
-    HEADERS += src/pdfpreview.h
+    HEADERS += src/pdfpreview.h src/closedsync.h
     QMAKE_LFLAGS += -Wl,--disable-new-dtags -Wl,--export-dynamic-symbol=main
     QMAKE_RPATHDIR += /usr/share/harbour-storagem/lib
 }
@@ -116,3 +116,4 @@ DISTFILES += qml/pages/AboutPage.qml
 TRANSLATIONS += $$files(translations/harbour-storagem_*.ts)
 
 DISTFILES += qml/pages/StorageSettingsPage.qml qml/components/DeviceLocations.qml
+DISTFILES += qml/components/PreviewFileMenu.qml

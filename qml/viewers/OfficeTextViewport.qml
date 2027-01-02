@@ -7,7 +7,8 @@ SilicaFlickable {
     id: surface
     property var preview: ({})
     property string fileName
-    property bool offline
+    property string copyId
+    property string itemId
     property bool handoffFailed
     property real zoom: 1
     property int section: 0
@@ -71,14 +72,11 @@ SilicaFlickable {
         zoom = Math.max(0.75, Math.min(3, value))
         contentY = position * Math.max(0, contentHeight - height)
     }
-    PullDownMenu {
-        highlightColor: active ? app.accent : "transparent"
-        backgroundColor: app.dockColor
-        MenuItem {
-            text: qsTranslate("NativePreviewPage", "Open with…")
-            enabled: surface.offline ? liveAccount.offlineReady : liveAccount.active && !liveAccount.busy
-            onClicked: surface.openWithRequested()
-        }
+    PreviewFileMenu {
+        copyId: surface.copyId
+        itemId: surface.itemId
+        previewReady: !surface.failed
+        onOpenWithRequested: surface.openWithRequested()
     }
     Column {
         id: content

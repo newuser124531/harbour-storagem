@@ -5829,6 +5829,10 @@ Pecha a aplicación e volve abrila.</translation>
             <translation>Sincronización automática só en Wi-Fi</translation>
         </message>
         <message>
+            <source>Sync while closed</source>
+            <translation>Sincronizar coa aplicación pechada</translation>
+        </message>
+        <message>
             <source>Sync while locked or closed</source>
             <translation>Sincronización mentres está bloqueada ou pechada</translation>
         </message>

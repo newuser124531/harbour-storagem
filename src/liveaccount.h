@@ -226,7 +226,10 @@ public:
     Q_INVOKABLE void revokeAccountSession(const QString& session);
     QVariantList savedAccounts() const{return remembered_.accounts();}
     QString selectedAccount() const{return remembered_.profile();}
-    bool unattendedSync() const{return remembered_.backgroundEnabled();}
+    bool unattendedSync() const { return !unattendedProfile().isEmpty(); }
+    QString unattendedProfile() const;
+    void releaseForClosedSync();
+    int closedSyncInterval() const;
     Q_INVOKABLE void selectAccount(const QString& profile);
     Q_INVOKABLE void renameSavedAccount(const QString& profile,const QString& label);
     Q_INVOKABLE void setUnattendedSync(bool enabled);
@@ -763,6 +766,7 @@ private:
     QFileSystemWatcher unattendedRemoteWatcher_;
     bool unattendedWatch_=false, unattendedWatchesReady_=false;
     bool unattendedAuthorized_=false,unattendedEnding_=false,unattendedReady_=false;
+    bool unattendedMayRun() const;
     qint64 unattendedNextAlerts_=0;
     int unattendedCompleted_=0;
     QTimer syncTimer_, offlineMoveTimer_;

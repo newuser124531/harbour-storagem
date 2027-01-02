@@ -1,8 +1,8 @@
 # Newuser Storage M feature tracker
 
-Release version `1.0.5`
+Release version `1.0.7`
 
-Reviewed on **1 January 2027** against the **Newuser Storage M 1.0.5** candidate. Feature numbers follow the original 0.13.0 list. Streaming (#40) is optional. Chat and calls (#89) remain excluded. [Changelog](../CHANGELOG.md) · [Jolla release checks](RELEASE-CHECKLIST.md)
+Reviewed on **2 January 2027** against the **Newuser Storage M 1.0.7** candidate. Feature numbers follow the original 0.13.0 list. Streaming (#40) is optional. Chat and calls (#89) remain excluded. [Changelog](../CHANGELOG.md) · [Jolla release checks](RELEASE-CHECKLIST.md)
 
 Newuser Storage M’s platform integration covers native Sailfish link handling and sharing. Confirm both paths with the app closed and running on the Jolla before the public release.
 
@@ -94,7 +94,7 @@ Source evidence [Transfer queue](../src/transferqueue.inc) · [Upload picker](..
 | ---: | --- | --- | --- |
 | 52 | Pair an existing phone folder | Implemented | Choose an existing folder in a permitted device location. |
 | 53 | Create a download-only pair | Implemented | Download-only is available alongside two-way and upload-only. |
-| 54 | Sync promptly on file changes | Implemented | Opted-in unattended sync watches eligible pairs for coalesced local filesystem and MEGA changes while the phone is awake and the foreground app is closed. The schedule covers changes beyond the watcher limits and catches up after wake. Immediate sync during hardware suspend requires OS wake support. Jolla verification is pending. |
+| 54 | Sync promptly on file changes | Implemented in-app; experimental while closed | The Harbour candidate follows the configured intervals and checks all due pairs while the phone is awake and unlocked. The separate full build can watch for changes while closed. Harbour validation, launch, power, and interruption testing are pending for 1.0.7. |
 | 55 | Sync with the screen locked or off | Implemented | The opted-in service can run while the phone is awake and Sailfish Secrets supplies the selected account credential without prompting. Verify lock and screen-off behaviour on the Jolla. |
 | 56 | Sync after closing the app or rebooting | Implemented | The user timer now catches up after boot and wake. Once the device is unlocked, the opted-in account can sync if Sailfish Secrets supplies its credential without prompting. Restart without opening Newuser Storage M needs Jolla qualification. |
 | 57 | Keep both sync-conflict versions side by side | Implemented | Keep both saves the local revision under a separate name and downloads the cloud revision under the original name. |
@@ -212,15 +212,18 @@ The interaction audit used the 0.39.19 source package. The 28 Jolla screenshots 
 - [ ] **Upload.** Label the destination **To MEGA** and show the current device folder under **From this device**. Keep the source breadcrumb visible in nested and empty folders. Put **Select this folder** beside the folder it selects and use the existing selection count in the confirmation.
 - [ ] **Storage.** Keep the quota slider and add a precise way to set the value on large volumes. Display destinations as a human-readable volume and relative folder, with the full path available in details. Show the selected volume’s usable limit after the reserve.
 - [ ] **State and wording.** Use **No offline files** for an empty Offline tab. Use correct folder and file plurals and omit zero counts when the other count is useful. Treat successful sign-in removal as a short-lived notice so it goes away when the user begins signing in again.
-- [ ] **Sync and backup.** Group **Sync while minimised** and **Automatic sync on Wi-Fi only** under **Automatic sync** so their relationship is clear. Keep the saved-session requirement discoverable for **Sync while locked or closed**.
+- [ ] **Sync and backup.** Group **Sync while minimised** and **Automatic sync on Wi-Fi only** under **Automatic sync** so their relationship is clear. Verify first enable, disable, and foreground handoff for **Sync while closed**.
 
 #### Jolla follow-up for 0.39.19
 
 - [ ] Confirm the file and folder move to Rubbish after a back swipe, including when a same-named item is already in the bin.
 - [ ] Verify file link removal visibility, the first Transfers screen after a cloud refusal, and individual and batch actions in Photos, Videos, and albums.
 - [x] The maintainer confirmed that **Open with…** launches a viewer on 0.39.18.
+- [ ] In 1.0.7, verify the restored preview pulley in the Harbour build, including photos, text, PDFs, Office files, audio, and video.
 
 ### Saved sign-in
+
+**1.0.7 Harbour candidate.** Reconnect offers password sign-in and directly exposes the existing Sailfish Secrets offline-key recovery. Renewing the saved session requires signing in to the matching MEGA account. Verify recovery with an existing encrypted copy on the Jolla.
 
 **0.39.11.** Automatic sign-in after closing and reopening the app, and the thin reconnect indicator below the notch, passed on a Jolla running 5.2.0.23. A later cleanup attempt reached the device authenticator and timed out before deleting anything. The user reported recovery after a phone restart.
 

@@ -103,15 +103,46 @@ void LiveAccount::renameSavedAccount(const QString& profile,const QString& label
     if(!remembered_.setLabel(profile,label))append(tr("Could not save this account label."));
 }
 
+QString LiveAccount::unattendedProfile() const
+{
+    if (!remembered_.backgroundEnabled()) return {};
+    const auto profile = remembered_.profile();
+#ifdef STORAGEM_STORE
+    if (!closedSync::enabled(profile)) return {};
+#endif
+    return profile;
+}
+
+void LiveAccount::releaseForClosedSync()
+{
+    // The hidden activation window opened the journal before D-Bus dispatch.
+    // Give the worker the same lease as the existing standalone sync process.
+    if (storeBuild()) remembered_.releaseForBackground();
+}
+
 void LiveAccount::setUnattendedSync(bool enabled)
 {
-    if(storeBuild()||!foreground()||screenOff_||touchLocked_||busy())return;
+    if(!foreground()||screenOff_||touchLocked_||busy())return;
     if(enabled&&(!active()||!usingSavedSession_||!offlineReady()||offline_.syncRules().isEmpty())){
         append(tr("Open a saved account with a sync pair before enabling unattended sync."));
+        emit changed();
         return;
     }
+#ifdef STORAGEM_STORE
+    const auto profile = remembered_.profile();
+    if (enabled && !closedSync::schedule(profile, closedSyncInterval())) {
+        append(tr("Could not update unattended sync for this account."));
+        emit changed();
+        return;
+    }
+    if (!enabled && closedSync::enabled(profile)) closedSync::disable();
+#endif
     if(!remembered_.setBackgroundEnabled(enabled))append(tr("Could not update unattended sync for this account."));
     else if(enabled&&!prefs_.automaticSync())prefs_.setAutomaticSync(true);
+#ifdef STORAGEM_STORE
+    if (enabled && !remembered_.backgroundEnabled()) closedSync::disable();
+    emit changed();
+#endif
 }
 
 void LiveAccount::restoreSaved(){restoreSaved(true);}
@@ -383,7 +414,8 @@ void LiveAccount::resumeRemembered(const QByteArray& token)
     if (reconnectClock_.isValid())
         traceReconnect(QStringLiteral("DRIVEFISH_RECONNECT_VAULT_AND_CONTINUATION_MS %1")
             .arg(reconnectClock_.elapsed()-reconnectSecretsMs_));
-    const bool vaultMatches = !backgroundSyncMode() && offline_.ready() && offline_.slot_ == remembered_.profile();
+    const bool vaultMatches = (!backgroundSyncMode() || storeBuild()) &&
+        offline_.ready() && offline_.slot_ == remembered_.profile();
     const bool matchingHandoff = vaultMatches && !bypassNodeCache_ && !rememberedTreeAccount_.isEmpty() &&
         (offline_.account().isEmpty() || offline_.account() == rememberedTreeAccount_) &&
         rememberedTreeToken_ == QCryptographicHash::hash(token, QCryptographicHash::Sha256);

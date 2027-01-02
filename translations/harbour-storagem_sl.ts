@@ -5843,6 +5843,10 @@ Zaprite aplikacijo in jo znova odprite.</translation>
             <translation>Samodejna sinhronizacija samo na Wi-Fi</translation>
         </message>
         <message>
+            <source>Sync while closed</source>
+            <translation>Sinhroniziraj, ko je aplikacija zaprta</translation>
+        </message>
+        <message>
             <source>Sync while locked or closed</source>
             <translation>Sinkronira se, če je zaprt ali zaključen</translation>
         </message>

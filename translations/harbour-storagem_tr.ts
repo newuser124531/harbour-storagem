@@ -5822,6 +5822,10 @@ Uygulamayı kapatıp yeniden açın.</translation>
             <translation>Otomatik senkronize sadece Wi-Fi</translation>
         </message>
         <message>
+            <source>Sync while closed</source>
+            <translation>Uygulama kapalıyken eşitle</translation>
+        </message>
+        <message>
             <source>Sync while locked or closed</source>
             <translation>Kilitli veya kapalıyken senkronize</translation>
         </message>

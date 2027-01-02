@@ -5829,6 +5829,10 @@ Tanqueu l'aplicació i torneu-la a obrir.</translation>
             <translation>Sincronificació automàtica només en Wi-Fi</translation>
         </message>
         <message>
+            <source>Sync while closed</source>
+            <translation>Sincronitza amb l’aplicació tancada</translation>
+        </message>
+        <message>
             <source>Sync while locked or closed</source>
             <translation>Sincronizació mentre està tancada o tancada</translation>
         </message>

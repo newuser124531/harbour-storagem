@@ -5822,6 +5822,10 @@ Zárja be az alkalmazást, majd nyissa meg újra.</translation>
             <translation>A Wi-Fi-on történő automatikus szinkronizáció</translation>
         </message>
         <message>
+            <source>Sync while closed</source>
+            <translation>Szinkronizálás bezárt alkalmazásnál</translation>
+        </message>
+        <message>
             <source>Sync while locked or closed</source>
             <translation>Zárva vagy bezárva szinkronizál</translation>
         </message>

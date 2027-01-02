@@ -5829,6 +5829,10 @@ Sulje sovellus ja avaa se uudelleen.</translation>
             <translation>Vain Wi-Fi:n automaattinen synkronointi</translation>
         </message>
         <message>
+            <source>Sync while closed</source>
+            <translation>Synkronoi sovelluksen ollessa suljettuna</translation>
+        </message>
+        <message>
             <source>Sync while locked or closed</source>
             <translation>Synkronointi lukittu tai suljettu</translation>
         </message>

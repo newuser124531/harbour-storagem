@@ -5852,6 +5852,10 @@ Close and reopen the app.</translation>
             <translation>Automatic sync on Wi-Fi only</translation>
         </message>
         <message>
+            <source>Sync while closed</source>
+            <translation>Sync while closed</translation>
+        </message>
+        <message>
             <source>Sync while locked or closed</source>
             <translation>Sync while locked or closed</translation>
         </message>

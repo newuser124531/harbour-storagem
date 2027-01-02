@@ -5829,6 +5829,10 @@ Chiudi e riapri l'app.</translation>
             <translation>Sincronizzazione automatica solo su Wi-Fi</translation>
         </message>
         <message>
+            <source>Sync while closed</source>
+            <translation>Sincronizza ad app chiusa</translation>
+        </message>
+        <message>
             <source>Sync while locked or closed</source>
             <translation>Sincronizzazione quando bloccato o chiuso</translation>
         </message>

@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.7
+
+- Restore the preview pulley for PDFs, Office files, photos, text, and audio and video. It provides the usual Open with, download or export, and share actions where available.
+- Restore password sign-in and encrypted offline storage recovery from Reconnect. An authenticated session for the original account can update the remembered sign-in using the existing offline key.
+- Add opt-in closed-app sync to the Harbour candidate. It checks all due pairs at their configured cadence while the phone is awake and unlocked, using the usual network, charging, and transfer rules.
+
 ## 1.0.5
 
 - Open the upload picker or cloud search using native Sailfish cover actions. Both wait for normal sign-in or unlock.

@@ -5822,6 +5822,10 @@ Close and reopen the app.</source>
             <translation>การสอดคล้องอัตโนมัติทาง Wi-Fi เท่านั้น</translation>
         </message>
         <message>
+            <source>Sync while closed</source>
+            <translation>ซิงค์ขณะปิดแอป</translation>
+        </message>
+        <message>
             <source>Sync while locked or closed</source>
             <translation>ซินคอนแกร่งระหว่างปิดหรือล็อค</translation>
         </message>

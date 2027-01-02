@@ -5836,6 +5836,10 @@ Close and reopen the app.</source>
             <translation>Автоматска синхронизација само на Ви-Фи</translation>
         </message>
         <message>
+            <source>Sync while closed</source>
+            <translation>Синхронизуј док је апликација затворена</translation>
+        </message>
+        <message>
             <source>Sync while locked or closed</source>
             <translation>Синхронизација док је закључана или затворена</translation>
         </message>

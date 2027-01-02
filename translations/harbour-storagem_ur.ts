@@ -5829,6 +5829,10 @@ Close and reopen the app.</source>
             <translation>صرف وائی فائی پر خودکار ہم آہنگی</translation>
         </message>
         <message>
+            <source>Sync while closed</source>
+            <translation>ایپ بند ہونے پر مطابقت پذیر کریں</translation>
+        </message>
+        <message>
             <source>Sync while locked or closed</source>
             <translation>بند یا بند ہونے پر مطابقت پذیری</translation>
         </message>

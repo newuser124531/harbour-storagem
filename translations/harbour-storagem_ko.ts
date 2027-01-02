@@ -5822,6 +5822,10 @@ Close and reopen the app.</source>
             <translation>와이파이에서만 자동 동기화</translation>
         </message>
         <message>
+            <source>Sync while closed</source>
+            <translation>앱이 닫혀 있을 때 동기화</translation>
+        </message>
+        <message>
             <source>Sync while locked or closed</source>
             <translation>잠금 또는 닫힌 상태에서 동기화</translation>
         </message>

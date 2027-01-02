@@ -2,13 +2,14 @@
 # Verify the build and GitHub assets before staging or publishing a release.
 set -euo pipefail
 source "$(dirname "$0")/common.sh"
-usage='Use --draft, --prerelease, --harbour-prerelease, --publish, --check-public or --publish-public.'
+usage='Use --draft, --prerelease, --harbour-prerelease, --harbour-public-prerelease, --publish, --check-public or --publish-public.'
 [ "$#" -eq 1 ] || fail "$usage"
 mode="$1"
 profile=full
 case "$mode" in
     --draft|--prerelease|--publish) visibility=true ;;
     --harbour-prerelease) visibility=true; profile=harbour; mode=--prerelease ;;
+    --harbour-public-prerelease) visibility=false; profile=harbour; mode=--prerelease ;;
     --check-public|--publish-public) visibility=false ;;
     *) fail "$usage" ;;
 esac
@@ -62,7 +63,7 @@ if [ "$mode" = --check-public ]; then
 fi
 
 verify_visibility
-if [ "$mode" = --publish-public ]; then check_legacy_releases; fi
+if [ "$visibility" = false ]; then check_legacy_releases; fi
 test "$(gh api "repos/$repo/git/ref/heads/main" --jq .object.sha)" = "$head" ||
     fail 'Push the verified build commit to main first.'
 if [ "$mode" != --draft ]; then verify_tag; fi
@@ -90,7 +91,7 @@ if [ -z "$release" ]; then
 This Harbour candidate includes the validator report, the ARM64 RPM, and the corresponding source.
 
 - Media plays using Qt Multimedia. The in-app photo editor can save an edit as a MEGA version or a copy.
-- PDFs open in the in-app reader. Sync runs while Storage M is open. Profile cleanup uses the Storage M passcode.
+- PDFs open in the in-app reader. Profile cleanup uses the Storage M passcode.
 
 Jolla device testing and Store QA are pending.
 NOTES
@@ -120,7 +121,12 @@ else
     fi
 fi
 
-release="$(release_info)"
+for attempt in 1 2 3 4 5 6; do
+    release="$(release_info)"
+    [ -z "$release" ] || break
+    [ "$attempt" = 6 ] || sleep 2
+done
+test -n "$release" || fail 'GitHub has not confirmed the draft yet. Rerun the publish command.'
 missing="$(python3 tools/release_assets.py missing "$verified" "$release")"
 test -z "$missing" || fail 'The release is missing verified assets.'
 if [ "$mode" = --prerelease ]; then

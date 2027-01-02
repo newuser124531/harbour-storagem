@@ -1,7 +1,11 @@
 #include "devicefolders.h"
 #include "liveaccount.h"
 #include "ramworkspace.h"
+#ifdef STORAGEM_STORE
+#include "closedsync.h"
+#endif
 #include <QtEndian>
+#include <algorithm>
 #include "mediastream.h"
 #include "officereader.h"
 #include "../sdk/worker/media_wire.h"
@@ -185,6 +189,12 @@ LiveAccount::LiveAccount(UiPreferences& prefs, Mode mode, QObject* parent)
     connect(&remembered_,&RememberedSession::vaultKey,this,&LiveAccount::openSavedVault,Qt::DirectConnection);
     connect(&prefs_,&UiPreferences::changed,this,[this]{
         writeTransferLimits();
+#ifdef STORAGEM_STORE
+        if (!backgroundSyncMode() && !prefs_.automaticSync() && unattendedSync()) {
+            closedSync::disable();
+            emit changed();
+        }
+#endif
         if(!prefs_.automaticSync())clearSyncWatches();
         if(prefs_.automaticSync()&&sessionActive()&&!backgroundSyncMode())remoteSyncTimer_.start();
         else remoteSyncTimer_.stop();

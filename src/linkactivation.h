@@ -29,6 +29,11 @@ public:
         emit pendingChanged();
     }
 public slots:
+#ifdef STORAGEM_STORE
+    Q_SCRIPTABLE void ScheduledSync(const QVariantMap& arguments) {
+        emit scheduledSyncRequested(arguments);
+    }
+#endif
     Q_SCRIPTABLE bool Activate(bool expectingShare) {
         emit activationRequested(expectingShare);
         return true;
@@ -43,6 +48,9 @@ public slots:
         return true;
     }
 signals:
+#ifdef STORAGEM_STORE
+    void scheduledSyncRequested(const QVariantMap& arguments);
+#endif
     void activationRequested(bool expectingShare);
     void pendingChanged();
     void activated();

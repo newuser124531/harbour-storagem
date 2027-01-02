@@ -5822,6 +5822,10 @@ Hãy đóng rồi mở lại ứng dụng.</translation>
             <translation>Tự động đồng bộ hóa trên Wi-Fi chỉ</translation>
         </message>
         <message>
+            <source>Sync while closed</source>
+            <translation>Đồng bộ khi ứng dụng đã đóng</translation>
+        </message>
+        <message>
             <source>Sync while locked or closed</source>
             <translation>Tích hợp khi khóa hoặc đóng</translation>
         </message>

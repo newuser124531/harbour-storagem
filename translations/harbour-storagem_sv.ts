@@ -5829,6 +5829,10 @@ Stäng appen och öppna den igen.</translation>
             <translation>Automatisk synkronisering på Wi-Fi</translation>
         </message>
         <message>
+            <source>Sync while closed</source>
+            <translation>Synkronisera när appen är stängd</translation>
+        </message>
+        <message>
             <source>Sync while locked or closed</source>
             <translation>Synkronisera när den är låst eller stängd</translation>
         </message>

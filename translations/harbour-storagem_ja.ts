@@ -5822,6 +5822,10 @@ Close and reopen the app.</source>
             <translation>自動同期 Wi-Fiのみ</translation>
         </message>
         <message>
+            <source>Sync while closed</source>
+            <translation>アプリを閉じている間も同期</translation>
+        </message>
+        <message>
             <source>Sync while locked or closed</source>
             <translation>鍵を閉じて/閉じている間に同期する</translation>
         </message>

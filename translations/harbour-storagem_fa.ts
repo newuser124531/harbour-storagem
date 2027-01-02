@@ -5822,6 +5822,10 @@ Close and reopen the app.</source>
             <translation>همگام سازی خودکار فقط در Wi-Fi</translation>
         </message>
         <message>
+            <source>Sync while closed</source>
+            <translation>همگام‌سازی هنگام بسته بودن برنامه</translation>
+        </message>
+        <message>
             <source>Sync while locked or closed</source>
             <translation>همگام سازی در زمان قفل شدن یا بسته شدن</translation>
         </message>

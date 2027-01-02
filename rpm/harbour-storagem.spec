@@ -7,7 +7,7 @@ Name: harbour-storagem
 %global __provides_exclude_from ^/usr/share/harbour-storagem/lib/.*$
 # LibRaw ships beside the preview executable.
 %global __requires_exclude ^libraw_r[.]so[.][0-9]+([(]|$)
-Version: 1.0.5
+Version: 1.0.7
 Release: 1%{?store_suffix}
 Summary: An unofficial Sailfish OS client for MEGA cloud storage
 Group: Qt/Qt

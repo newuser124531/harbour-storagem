@@ -97,8 +97,7 @@ Page {
             }
             Button {
                 anchors.horizontalCenter: parent.horizontalCenter
-                visible: liveAccount.idle && liveAccount.hasSavedSession &&
-                         (!liveAccount.storeBuild || liveAccount.appPasscodeEnabled)
+                visible: liveAccount.idle && liveAccount.hasSavedSession
                 enabled: !liveAccount.storageBusy
                 text: page.passwordSignIn ? qsTr("Use saved sign-in") : qsTr("Sign in with password")
                 onClicked: {
@@ -172,6 +171,13 @@ Page {
                 visible: liveAccount.canStartFreshSignIn
                 title: qsTr("Start a fresh sign-in")
                 onClicked: liveAccount.selectAccount("")
+            }
+            HubRow {
+                kind: "lock"
+                visible: liveAccount.idle && liveAccount.hasSavedSession && !liveAccount.offlineReady
+                enabled: liveAccount.canUnlockOfflineStorage
+                title: qsTranslate("OfflinePage", "Unlock offline storage")
+                onClicked: liveAccount.unlockOfflineStorage()
             }
             HubRow {
                 kind: "download"

@@ -5857,6 +5857,10 @@ Close and reopen the app.</source>
             <translation>المزامنة الآلية على شبكة Wi-Fi فقط</translation>
         </message>
         <message>
+            <source>Sync while closed</source>
+            <translation>المزامنة أثناء إغلاق التطبيق</translation>
+        </message>
+        <message>
             <source>Sync while locked or closed</source>
             <translation>المزامن أثناء إغلاقه أو إغلاقه</translation>
         </message>

@@ -7,10 +7,32 @@ bool LiveAccount::backgroundCommand(Expected expected)const
         (expected==SyncPageReply||expected==SyncWriteReply||expected==DownloadReply);
 }
 
+bool LiveAccount::unattendedMayRun() const
+{
+#ifdef STORAGEM_STORE
+    return displayKnown_ && lockKnown_ && !screenOff_ && !touchLocked_;
+#else
+    return true;
+#endif
+}
+
 void LiveAccount::runUnattended(bool watch)
 {
+#ifdef STORAGEM_STORE
+    if (!unattendedClock_.isValid()) {
+        unattendedClock_.start();
+        if (!displayKnown_ || !lockKnown_) {
+            // The read-only MCE queries run as the worker starts.
+            QTimer::singleShot(2200, this, [this, watch] { runUnattended(watch); });
+            return;
+        }
+    }
+#endif
     if(!backgroundSyncMode()||!prefs_.automaticSync()||!remembered_.backgroundEnabled()||
-       remembered_.foregroundWaiting()||(prefs_.syncWifiOnly()&&!wifiAvailable())){
+       remembered_.foregroundWaiting()||!unattendedMayRun()||
+       (storeBuild()&&unattendedProfile().isEmpty())||
+       (prefs_.syncWifiOnly()&&!wifiAvailable())){
+        if (storeBuild()) qInfo("STORAGEM_CLOSED_SYNC_SKIPPED");
         finishUnattended(true);
         return;
     }
@@ -20,16 +42,18 @@ void LiveAccount::runUnattended(bool watch)
     }
     unattendedAuthorized_=true;
     unattendedWatch_=watch;
-    unattendedClock_.start();
+    if (!unattendedClock_.isValid()) unattendedClock_.start();
     unattendedTimer_.setInterval(1000);
     connect(&unattendedTimer_,&QTimer::timeout,this,&LiveAccount::checkUnattended);
     unattendedTimer_.start();
+    if (storeBuild()) qInfo("STORAGEM_CLOSED_SYNC_STARTED");
     remembered_.restore(false);
 }
 
 void LiveAccount::checkUnattended()
 {
-    if(remembered_.foregroundWaiting()){
+    const bool allowed = unattendedMayRun() && (!storeBuild() || !unattendedProfile().isEmpty());
+    if(remembered_.foregroundWaiting() || !allowed){
         if(folderSync_){
             syncPauseRequested_=true;
             if(transferring()&&cache_)
@@ -48,7 +72,7 @@ void LiveAccount::checkUnattended()
 void LiveAccount::advanceUnattended()
 {
     if(unattendedEnding_||busy())return;
-    if(remembered_.foregroundWaiting()||!offline_.accepts(accountIdentity_)||
+    if(remembered_.foregroundWaiting()||!unattendedMayRun()||!offline_.accepts(accountIdentity_)||
        (unattendedWatch_&&unattendedClock_.elapsed()>=40*60*1000)){
         finishUnattended(true);
         return;
@@ -58,7 +82,7 @@ void LiveAccount::advanceUnattended()
         return;
     }
     const auto watchTime=unattendedClock_.elapsed();
-    if(unattendedNextAlerts_==0||(unattendedWatch_&&watchTime>=unattendedNextAlerts_)){
+    if(!storeBuild()&&(unattendedNextAlerts_==0||(unattendedWatch_&&watchTime>=unattendedNextAlerts_))){
         unattendedNextAlerts_=watchTime+120000;
         pollAccountAlerts();
         if(expected_==CloudReply)return;
@@ -108,6 +132,9 @@ void LiveAccount::advanceUnattended()
            (config.value("camera").toBool()&&config.value("chargingOnly").toBool()&&!chargerOn_))continue;
         eligible=true;
         const auto attempted=offlineAttempts_.value(rule.key());
+        // A closed-app scan visits each due pair once, even if a long
+        // transfer outlasts the pair's configured interval.
+        if (storeBuild() && attempted) continue;
         const auto updated=qMax(config.value("updated").toString().toLongLong(),attempted);
         const auto changed=dueLocalChanges_.value(rule.key(),-1);
         const bool changedDue=unattendedWatch_&&changed>=0&&changed<=monotonic&&
@@ -133,6 +160,7 @@ void LiveAccount::finishUnattended(bool ok)
     if(process_)stop(QString(),false,true);
     offline_.lock();
     if(ok){
+        if (storeBuild() && unattendedAuthorized_) qInfo("STORAGEM_CLOSED_SYNC_FINISHED");
         if(unattendedCompleted_&&!unattendedWatch_)
             qInfo("DRIVEFISH_UNATTENDED_SYNC_COMPLETE %d",unattendedCompleted_);
     }else qWarning("DRIVEFISH_UNATTENDED_SYNC_STOPPED");

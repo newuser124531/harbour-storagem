@@ -22,6 +22,7 @@
 #include "applanguage.h"
 #include "videopreview.h"
 #ifdef STORAGEM_STORE
+#include "closedsync.h"
 #include "pdfpreview.h"
 #endif
 #include <qqml.h>
@@ -40,6 +41,9 @@ Q_DECL_EXPORT int main(int argc, char **argv)
 {
     const bool watch=argc==2&&std::strcmp(argv[1],"--sync-watch")==0;
     if(watch||(argc==2&&std::strcmp(argv[1],"--sync-once")==0)){
+#ifdef STORAGEM_STORE
+        if (watch) return 2;
+#endif
         QCoreApplication app(argc,argv);
         setAppIdentity(app);
         UiPreferences preferences;
@@ -56,6 +60,15 @@ Q_DECL_EXPORT int main(int argc, char **argv)
     const auto arguments=app->arguments();
     const bool incoming=arguments.size()==2&&!arguments.last().startsWith(QLatin1Char('-'));
     const bool expectingShare=arguments.contains(QStringLiteral("--share"));
+#ifdef STORAGEM_STORE
+    // The generated Sailjail service handles timers and shares. Only show the
+    // window when an actual share, link, or launcher request arrives.
+    const bool quietActivation = expectingShare;
+    bool windowRequested = !quietActivation;
+    QTimer activationTimeout;
+    activationTimeout.setSingleShot(true);
+    QProcess closedWorker;
+#endif
     auto bus=QDBusConnection::sessionBus();
     const auto service=QStringLiteral("io.github.newuser124531.StorageM");
     const auto object=QStringLiteral("/links");
@@ -102,7 +115,11 @@ Q_DECL_EXPORT int main(int argc, char **argv)
             return 2;
         }
     }
-    const auto showWindow=[&view]{
+    const auto showWindow=[&]{
+#ifdef STORAGEM_STORE
+        activationTimeout.stop();
+        windowRequested = true;
+#endif
         view->show();
         view->requestActivate();
     };
@@ -117,6 +134,51 @@ Q_DECL_EXPORT int main(int argc, char **argv)
         if (share) liveAccount.expectSharedItems();
         showWindow();
     });
+#ifdef STORAGEM_STORE
+    const auto exitQuietly = [&] {
+        if (!windowRequested) app->quit();
+    };
+    // Let the bounded worker release its account lease if the window closes
+    // while the worker is handing control back to the foreground.
+    app->setQuitOnLastWindowClosed(false);
+    QObject::connect(app.get(), &QGuiApplication::lastWindowClosed, app.get(), [&] {
+        windowRequested = false;
+        if (closedWorker.state() == QProcess::NotRunning) app->quit();
+    });
+    QObject::connect(&activationTimeout, &QTimer::timeout, app.get(), exitQuietly);
+    QObject::connect(&liveAccount, &LiveAccount::sharedUploadReviewRequested, view.get(), [&] {
+        if (!windowRequested) showWindow();
+    });
+    QObject::connect(&activation, &LinkActivation::scheduledSyncRequested, app.get(),
+                     [&](const QVariantMap& payload) {
+        if (!closedSync::matches(payload)) return;
+        activationTimeout.stop();
+        const bool workerRunning = closedWorker.state() != QProcess::NotRunning;
+        // A long transfer can span the next due time. The worker still
+        // owns the saved-account lease, so carry forward its schedule.
+        const auto profile = workerRunning ? closedSync::profile() : liveAccount.unattendedProfile();
+        if (!uiPrefs.automaticSync() || profile.isEmpty() ||
+            !closedSync::schedule(profile, closedSync::interval())) {
+            closedSync::disable();
+        } else if (!windowRequested && !workerRunning) {
+            liveAccount.releaseForClosedSync();
+            closedWorker.setProcessChannelMode(QProcess::ForwardedChannels);
+            closedWorker.start(QStringLiteral("/usr/bin/harbour-storagem"),
+                               {QStringLiteral("--sync-once")});
+            return;
+        }
+        if (!workerRunning) exitQuietly();
+    });
+    QObject::connect(&closedWorker, static_cast<void(QProcess::*)(int, QProcess::ExitStatus)>(&QProcess::finished),
+                     app.get(), exitQuietly);
+    QObject::connect(&closedWorker, static_cast<void(QProcess::*)(QProcess::ProcessError)>(&QProcess::error),
+                     app.get(), [&](QProcess::ProcessError error) {
+        if (error == QProcess::FailedToStart) {
+            qWarning("STORAGEM_CLOSED_SYNC_WORKER_FAILED");
+            exitQuietly();
+        }
+    });
+#endif
 
     // Export the native share and link handlers before accepting D-Bus calls.
     const bool linksReady=bus.registerObject(object,&activation,QDBusConnection::ExportScriptableSlots);
@@ -133,8 +195,14 @@ Q_DECL_EXPORT int main(int argc, char **argv)
         if(serviceRunning())return forwardActivation();
         qWarning() << "DRIVEFISH_SHARE_REGISTRATION_FAILED" << bus.lastError().name();
     }
-    if (expectingShare) liveAccount.expectSharedItems();
-    view->show();
+#ifdef STORAGEM_STORE
+    if (quietActivation) activationTimeout.start(5000);
+    else
+#endif
+    {
+        if (expectingShare) liveAccount.expectSharedItems();
+        view->show();
+    }
     if (incoming) activation.Open(uri);
     return app->exec();
 }

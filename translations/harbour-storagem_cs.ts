@@ -5836,6 +5836,10 @@ Zavřete aplikaci a znovu ji otevřete.</translation>
             <translation>automatické synchronizace pouze na Wi-Fi</translation>
         </message>
         <message>
+            <source>Sync while closed</source>
+            <translation>Synchronizovat při zavřené aplikaci</translation>
+        </message>
+        <message>
             <source>Sync while locked or closed</source>
             <translation>Synchronizace při zavírací nebo uzavřené</translation>
         </message>

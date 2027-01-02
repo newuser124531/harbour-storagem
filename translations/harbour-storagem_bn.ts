@@ -5829,6 +5829,10 @@ Close and reopen the app.</source>
             <translation>শুধুমাত্র ওয়াই-ফাইতে স্বয়ংক্রিয় সিঙ্ক</translation>
         </message>
         <message>
+            <source>Sync while closed</source>
+            <translation>অ্যাপ বন্ধ থাকলে সিঙ্ক করুন</translation>
+        </message>
+        <message>
             <source>Sync while locked or closed</source>
             <translation>লক বা বন্ধ অবস্থায় সিঙ্ক</translation>
         </message>

@@ -5822,6 +5822,10 @@ Tutup dan buka kembali aplikasi.</translation>
             <translation>Sinkronisasi otomatis hanya di Wi-Fi</translation>
         </message>
         <message>
+            <source>Sync while closed</source>
+            <translation>Sinkronkan saat aplikasi ditutup</translation>
+        </message>
+        <message>
             <source>Sync while locked or closed</source>
             <translation>Sinkronisasi saat dikunci atau ditutup</translation>
         </message>
