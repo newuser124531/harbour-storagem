@@ -568,12 +568,12 @@
             <translation>Kutsu kansion</translation>
         </message>
         <message>
-            <source>Open link</source>
-            <translation>Avaa linkki</translation>
+            <source>Open</source>
+            <translation>Avaa</translation>
         </message>
         <message>
-            <source>Send invitation</source>
-            <translation>Lähetä kutsu</translation>
+            <source>Send</source>
+            <translation>Lähetä</translation>
         </message>
         <message>
             <source>Public MEGA file or folder link</source>
@@ -717,7 +717,7 @@
         </message>
         <message>
             <source>Recent files</source>
-            <translation>Viimeiset tiedostot</translation>
+            <translation>Viimeisimmät tiedostot</translation>
         </message>
         <message>
             <source>Shared</source>
@@ -756,8 +756,8 @@
             <translation>%1 valittu</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>Käytä tätä kantaa</translation>
+            <source>Use folder</source>
+            <translation>Käytä kansiota</translation>
         </message>
         <message>
             <source>Search files</source>
@@ -801,11 +801,11 @@
         </message>
         <message>
             <source>Incoming</source>
-            <translation>Jaettu sinulle</translation>
+            <translation>Minulle</translation>
         </message>
         <message>
             <source>Outgoing</source>
-            <translation>Jakamasi</translation>
+            <translation>Minulta</translation>
         </message>
         <message>
             <source>Links</source>
@@ -873,7 +873,7 @@
         </message>
         <message>
             <source>Load more</source>
-            <translation>Lisää ladatta</translation>
+            <translation>Näytä lisää</translation>
         </message>
     </context>
     <context>
@@ -1015,8 +1015,8 @@
             <translation>Valitse kansio</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>Käytä tätä kantaa</translation>
+            <source>Use folder</source>
+            <translation>Käytä kansiota</translation>
         </message>
         <message>
             <source>Up one folder</source>
@@ -1160,7 +1160,7 @@
         </message>
         <message>
             <source>Recent files</source>
-            <translation>Viimeiset tiedostot</translation>
+            <translation>Viimeisimmät tiedostot</translation>
         </message>
         <message>
             <source>Shared</source>
@@ -1178,7 +1178,15 @@
             <source>Settings</source>
             <translation>Asetukset</translation>
         </message>
-    </context>
+        <message>
+        <source>Bin</source>
+        <translation>Roskakori</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>Viimeisimmät</translation>
+    </message>
+</context>
     <context>
         <name>EditFileRequestDialog</name>
         <message>
@@ -4154,8 +4162,8 @@
             <translation>Uusi tiedostohakemus</translation>
         </message>
         <message>
-            <source>Create and copy link</source>
-            <translation>Luoda ja kopioida linkki</translation>
+            <source>Create</source>
+            <translation>Luo</translation>
         </message>
         <message>
             <source>Files will be uploaded to %1. Contributors see the display name and request details.</source>
@@ -5018,8 +5026,8 @@
             <translation>Laittakaa versio</translation>
         </message>
         <message>
-            <source>Save to vault</source>
-            <translation>Säästä se voileihin</translation>
+            <source>Save</source>
+            <translation>Tallenna</translation>
         </message>
         <message>
             <source>Edited file in Downloads</source>
@@ -6013,7 +6021,7 @@ Sulje sovellus ja avaa se uudelleen.</translation>
         </message>
         <message>
             <source>Run queue</source>
-            <translation>Käytä jonossa</translation>
+            <translation>Käynnistä jono</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
@@ -6115,7 +6123,11 @@ Sulje sovellus ja avaa se uudelleen.</translation>
             <source>Unlock offline storage to use the transfer queue.</source>
             <translation>Lukitse offline-varastointi siirtosarjan käytettäväksi.</translation>
         </message>
-    </context>
+        <message>
+        <source>Pause queue</source>
+        <translation>Keskeytä jono</translation>
+    </message>
+</context>
     <context>
         <name>UploadDialog</name>
         <message>

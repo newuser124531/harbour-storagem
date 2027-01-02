@@ -45,7 +45,7 @@ Page {
             ActionControl {
                 x: Theme.horizontalPageMargin
                 width: parent.width - 2*x
-                text: qsTr("Use this folder")
+                text: qsTr("Use folder")
                 primary: true
                 enabled: liveAccount.selectableDeviceFolder(page.currentFolder, page.writable)
                 onClicked: {

@@ -568,12 +568,12 @@
             <translation>Invite to folder</translation>
         </message>
         <message>
-            <source>Open link</source>
-            <translation>Open link</translation>
+            <source>Open</source>
+            <translation>Open</translation>
         </message>
         <message>
-            <source>Send invitation</source>
-            <translation>Send invitation</translation>
+            <source>Send</source>
+            <translation>Send</translation>
         </message>
         <message>
             <source>Public MEGA file or folder link</source>
@@ -756,8 +756,8 @@
             <translation>%1 selected</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>Use this folder</translation>
+            <source>Use folder</source>
+            <translation>Use folder</translation>
         </message>
         <message>
             <source>Search files</source>
@@ -801,11 +801,11 @@
         </message>
         <message>
             <source>Incoming</source>
-            <translation>Incoming</translation>
+            <translation>With me</translation>
         </message>
         <message>
             <source>Outgoing</source>
-            <translation>Outgoing</translation>
+            <translation>By me</translation>
         </message>
         <message>
             <source>Links</source>
@@ -1015,8 +1015,8 @@
             <translation>Choose folder</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>Use this folder</translation>
+            <source>Use folder</source>
+            <translation>Use folder</translation>
         </message>
         <message>
             <source>Up one folder</source>
@@ -1178,7 +1178,15 @@
             <source>Settings</source>
             <translation>Settings</translation>
         </message>
-    </context>
+        <message>
+        <source>Bin</source>
+        <translation>Bin</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>Recent</translation>
+    </message>
+</context>
     <context>
         <name>EditFileRequestDialog</name>
         <message>
@@ -4154,8 +4162,8 @@
             <translation>New File Request</translation>
         </message>
         <message>
-            <source>Create and copy link</source>
-            <translation>Create and copy link</translation>
+            <source>Create</source>
+            <translation>Create</translation>
         </message>
         <message>
             <source>Files will be uploaded to %1. Contributors see the display name and request details.</source>
@@ -5041,8 +5049,8 @@
             <translation>Update cloud file</translation>
         </message>
         <message>
-            <source>Save to vault</source>
-            <translation>Save to vault</translation>
+            <source>Save</source>
+            <translation>Save</translation>
         </message>
         <message>
             <source>Edited file in Downloads</source>
@@ -6138,7 +6146,11 @@ Close and reopen the app.</translation>
             <source>Unlock offline storage to use the transfer queue.</source>
             <translation>Unlock offline storage to use the transfer queue.</translation>
         </message>
-    </context>
+        <message>
+        <source>Pause queue</source>
+        <translation>Pause queue</translation>
+    </message>
+</context>
     <context>
         <name>UploadDialog</name>
         <message>

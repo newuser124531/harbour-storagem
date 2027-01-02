@@ -568,12 +568,12 @@
             <translation>Inviter til mappe</translation>
         </message>
         <message>
-            <source>Open link</source>
-            <translation>Åpne lenken</translation>
+            <source>Open</source>
+            <translation>Åpne</translation>
         </message>
         <message>
-            <source>Send invitation</source>
-            <translation>Send innbydelse</translation>
+            <source>Send</source>
+            <translation>Send</translation>
         </message>
         <message>
             <source>Public MEGA file or folder link</source>
@@ -729,7 +729,7 @@
         </message>
         <message>
             <source>Photos</source>
-            <translation>Bildene</translation>
+            <translation>Bilder</translation>
         </message>
         <message>
             <source>Search</source>
@@ -756,8 +756,8 @@
             <translation>%1 utvalgt</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>Bruk denne mappen</translation>
+            <source>Use folder</source>
+            <translation>Bruk mappe</translation>
         </message>
         <message>
             <source>Search files</source>
@@ -801,15 +801,15 @@
         </message>
         <message>
             <source>Incoming</source>
-            <translation>Delt med deg</translation>
+            <translation>Med meg</translation>
         </message>
         <message>
             <source>Outgoing</source>
-            <translation>Delt av deg</translation>
+            <translation>Fra meg</translation>
         </message>
         <message>
             <source>Links</source>
-            <translation>Linker</translation>
+            <translation>Lenker</translation>
         </message>
         <message>
             <source>File Requests</source>
@@ -873,7 +873,7 @@
         </message>
         <message>
             <source>Load more</source>
-            <translation>Last mer</translation>
+            <translation>Vis flere</translation>
         </message>
     </context>
     <context>
@@ -1015,8 +1015,8 @@
             <translation>Velg mappe</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>Bruk denne mappen</translation>
+            <source>Use folder</source>
+            <translation>Bruk mappe</translation>
         </message>
         <message>
             <source>Up one folder</source>
@@ -1172,13 +1172,21 @@
         </message>
         <message>
             <source>Photos</source>
-            <translation>Bildene</translation>
+            <translation>Bilder</translation>
         </message>
         <message>
             <source>Settings</source>
             <translation>Innstillinger</translation>
         </message>
-    </context>
+        <message>
+        <source>Bin</source>
+        <translation>Papirkurv</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>Nylige</translation>
+    </message>
+</context>
     <context>
         <name>EditFileRequestDialog</name>
         <message>
@@ -4154,8 +4162,8 @@
             <translation>Ny filforlang</translation>
         </message>
         <message>
-            <source>Create and copy link</source>
-            <translation>Skape og kopiere link</translation>
+            <source>Create</source>
+            <translation>Opprett</translation>
         </message>
         <message>
             <source>Files will be uploaded to %1. Contributors see the display name and request details.</source>
@@ -5018,8 +5026,8 @@
             <translation>Uploader versjon</translation>
         </message>
         <message>
-            <source>Save to vault</source>
-            <translation>Spar til trevessen</translation>
+            <source>Save</source>
+            <translation>Lagre</translation>
         </message>
         <message>
             <source>Edited file in Downloads</source>
@@ -6013,7 +6021,7 @@ Lukk appen og åpne den på nytt.</translation>
         </message>
         <message>
             <source>Run queue</source>
-            <translation>Kjør kø</translation>
+            <translation>Start kø</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
@@ -6115,7 +6123,11 @@ Lukk appen og åpne den på nytt.</translation>
             <source>Unlock offline storage to use the transfer queue.</source>
             <translation>Løsning av offline lagring for å bruke overføring kø.</translation>
         </message>
-    </context>
+        <message>
+        <source>Pause queue</source>
+        <translation>Sett kø på pause</translation>
+    </message>
+</context>
     <context>
         <name>UploadDialog</name>
         <message>

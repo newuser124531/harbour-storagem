@@ -568,12 +568,12 @@
             <translation>Поканка към папка</translation>
         </message>
         <message>
-            <source>Open link</source>
-            <translation>Отваряне на връзката</translation>
+            <source>Open</source>
+            <translation>Отвори</translation>
         </message>
         <message>
-            <source>Send invitation</source>
-            <translation>Изпрати покана</translation>
+            <source>Send</source>
+            <translation>Изпрати</translation>
         </message>
         <message>
             <source>Public MEGA file or folder link</source>
@@ -717,7 +717,7 @@
         </message>
         <message>
             <source>Recent files</source>
-            <translation>Последните файлове</translation>
+            <translation>Последни файлове</translation>
         </message>
         <message>
             <source>Shared</source>
@@ -729,11 +729,11 @@
         </message>
         <message>
             <source>Photos</source>
-            <translation>Фотографии</translation>
+            <translation>Снимки</translation>
         </message>
         <message>
             <source>Search</source>
-            <translation>Търсене</translation>
+            <translation>Търси</translation>
         </message>
         <message>
             <source>Cloud drive</source>
@@ -756,8 +756,8 @@
             <translation>%1 избрани</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>Използвайте този папка</translation>
+            <source>Use folder</source>
+            <translation>Използвай папката</translation>
         </message>
         <message>
             <source>Search files</source>
@@ -801,15 +801,15 @@
         </message>
         <message>
             <source>Incoming</source>
-            <translation>Споделени с вас</translation>
+            <translation>С мен</translation>
         </message>
         <message>
             <source>Outgoing</source>
-            <translation>Споделени от вас</translation>
+            <translation>От мен</translation>
         </message>
         <message>
             <source>Links</source>
-            <translation>Свързани</translation>
+            <translation>Връзки</translation>
         </message>
         <message>
             <source>File Requests</source>
@@ -873,7 +873,7 @@
         </message>
         <message>
             <source>Load more</source>
-            <translation>Зареди още</translation>
+            <translation>Още</translation>
         </message>
     </context>
     <context>
@@ -1015,8 +1015,8 @@
             <translation>Избор на папка</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>Използвайте този папка</translation>
+            <source>Use folder</source>
+            <translation>Използвай папката</translation>
         </message>
         <message>
             <source>Up one folder</source>
@@ -1160,7 +1160,7 @@
         </message>
         <message>
             <source>Recent files</source>
-            <translation>Последните файлове</translation>
+            <translation>Последни файлове</translation>
         </message>
         <message>
             <source>Shared</source>
@@ -1172,13 +1172,21 @@
         </message>
         <message>
             <source>Photos</source>
-            <translation>Фотографии</translation>
+            <translation>Снимки</translation>
         </message>
         <message>
             <source>Settings</source>
             <translation>Настройки</translation>
         </message>
-    </context>
+        <message>
+        <source>Bin</source>
+        <translation>Кошче</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>Последни</translation>
+    </message>
+</context>
     <context>
         <name>EditFileRequestDialog</name>
         <message>
@@ -4154,8 +4162,8 @@
             <translation>Заявка за нов файл</translation>
         </message>
         <message>
-            <source>Create and copy link</source>
-            <translation>Създаване и копиране на връзка</translation>
+            <source>Create</source>
+            <translation>Създай</translation>
         </message>
         <message>
             <source>Files will be uploaded to %1. Contributors see the display name and request details.</source>
@@ -5018,8 +5026,8 @@
             <translation>Изтегляне на версия</translation>
         </message>
         <message>
-            <source>Save to vault</source>
-            <translation>Спазвайте в трезора.</translation>
+            <source>Save</source>
+            <translation>Запази</translation>
         </message>
         <message>
             <source>Edited file in Downloads</source>
@@ -6013,7 +6021,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Run queue</source>
-            <translation>Изпълнете опашката</translation>
+            <translation>Пусни опашката</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
@@ -6115,7 +6123,11 @@ Close and reopen the app.</source>
             <source>Unlock offline storage to use the transfer queue.</source>
             <translation>Отключете офлайн съхранението, за да използвате реда на прехвърляне.</translation>
         </message>
-    </context>
+        <message>
+        <source>Pause queue</source>
+        <translation>Пауза на опашката</translation>
+    </message>
+</context>
     <context>
         <name>UploadDialog</name>
         <message>

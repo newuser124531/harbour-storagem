@@ -568,12 +568,12 @@
             <translation>Poziv v mapko</translation>
         </message>
         <message>
-            <source>Open link</source>
-            <translation>Odpri povezavo</translation>
+            <source>Open</source>
+            <translation>Odpri</translation>
         </message>
         <message>
-            <source>Send invitation</source>
-            <translation>Pošlji povabilo.</translation>
+            <source>Send</source>
+            <translation>Pošlji</translation>
         </message>
         <message>
             <source>Public MEGA file or folder link</source>
@@ -721,7 +721,7 @@
         </message>
         <message>
             <source>Shared</source>
-            <translation>V skupni rabi</translation>
+            <translation>Deljeno</translation>
         </message>
         <message>
             <source>Rubbish Bin</source>
@@ -729,7 +729,7 @@
         </message>
         <message>
             <source>Photos</source>
-            <translation>Slike</translation>
+            <translation>Fotografije</translation>
         </message>
         <message>
             <source>Search</source>
@@ -756,8 +756,8 @@
             <translation>%1 izbrani</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>Uporabi ta mapka</translation>
+            <source>Use folder</source>
+            <translation>Uporabi mapo</translation>
         </message>
         <message>
             <source>Search files</source>
@@ -801,15 +801,15 @@
         </message>
         <message>
             <source>Incoming</source>
-            <translation>V skupni rabi z vami</translation>
+            <translation>Z mano</translation>
         </message>
         <message>
             <source>Outgoing</source>
-            <translation>V vaši skupni rabi</translation>
+            <translation>Delim jaz</translation>
         </message>
         <message>
             <source>Links</source>
-            <translation>V povezavi</translation>
+            <translation>Povezave</translation>
         </message>
         <message>
             <source>File Requests</source>
@@ -873,7 +873,7 @@
         </message>
         <message>
             <source>Load more</source>
-            <translation>Nosi več</translation>
+            <translation>Naloži več</translation>
         </message>
     </context>
     <context>
@@ -1015,8 +1015,8 @@
             <translation>Izberi mapo</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>Uporabi ta mapka</translation>
+            <source>Use folder</source>
+            <translation>Uporabi mapo</translation>
         </message>
         <message>
             <source>Up one folder</source>
@@ -1156,7 +1156,7 @@
         <name>DriveShortcuts</name>
         <message>
             <source>Favourites</source>
-            <translation>Priljubljene</translation>
+            <translation>Priljubljeno</translation>
         </message>
         <message>
             <source>Recent files</source>
@@ -1164,7 +1164,7 @@
         </message>
         <message>
             <source>Shared</source>
-            <translation>V skupni rabi</translation>
+            <translation>Deljeno</translation>
         </message>
         <message>
             <source>Rubbish Bin</source>
@@ -1172,13 +1172,21 @@
         </message>
         <message>
             <source>Photos</source>
-            <translation>Slike</translation>
+            <translation>Fotografije</translation>
         </message>
         <message>
             <source>Settings</source>
             <translation>Nastavitve</translation>
         </message>
-    </context>
+        <message>
+        <source>Bin</source>
+        <translation>Koš</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>Nedavno</translation>
+    </message>
+</context>
     <context>
         <name>EditFileRequestDialog</name>
         <message>
@@ -4168,8 +4176,8 @@
             <translation>Za novo zahtevo za datoteko</translation>
         </message>
         <message>
-            <source>Create and copy link</source>
-            <translation>Vključite in kopirate povezavo</translation>
+            <source>Create</source>
+            <translation>Ustvari</translation>
         </message>
         <message>
             <source>Files will be uploaded to %1. Contributors see the display name and request details.</source>
@@ -5032,8 +5040,8 @@
             <translation>Prikazni različica</translation>
         </message>
         <message>
-            <source>Save to vault</source>
-            <translation>Prihranite se v trezor.</translation>
+            <source>Save</source>
+            <translation>Shrani</translation>
         </message>
         <message>
             <source>Edited file in Downloads</source>
@@ -5297,7 +5305,7 @@
         </message>
         <message>
             <source>All</source>
-            <translation>Vsem.</translation>
+            <translation>Vse</translation>
         </message>
         <message>
             <source>Clear</source>
@@ -6027,7 +6035,7 @@ Zaprite aplikacijo in jo znova odprite.</translation>
         </message>
         <message>
             <source>Run queue</source>
-            <translation>V redu je.</translation>
+            <translation>Zaženi čakalno vrsto</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
@@ -6129,7 +6137,11 @@ Zaprite aplikacijo in jo znova odprite.</translation>
             <source>Unlock offline storage to use the transfer queue.</source>
             <translation>Odključite nepridržljivo shranjevanje za uporabo vrstice prenosa.</translation>
         </message>
-    </context>
+        <message>
+        <source>Pause queue</source>
+        <translation>Začasno ustavi vrsto</translation>
+    </message>
+</context>
     <context>
         <name>UploadDialog</name>
         <message>

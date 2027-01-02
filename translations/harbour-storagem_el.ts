@@ -568,12 +568,12 @@
             <translation>Καλέστε στο φάκελο</translation>
         </message>
         <message>
-            <source>Open link</source>
-            <translation>Άνοιγμα συνδέσμου</translation>
+            <source>Open</source>
+            <translation>Άνοιγμα</translation>
         </message>
         <message>
-            <source>Send invitation</source>
-            <translation>Στείλε πρόσκληση</translation>
+            <source>Send</source>
+            <translation>Αποστολή</translation>
         </message>
         <message>
             <source>Public MEGA file or folder link</source>
@@ -756,8 +756,8 @@
             <translation>%1 επιλεγμένα</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>Χρησιμοποιήστε αυτό το φάκελο</translation>
+            <source>Use folder</source>
+            <translation>Χρήση φακέλου</translation>
         </message>
         <message>
             <source>Search files</source>
@@ -801,15 +801,15 @@
         </message>
         <message>
             <source>Incoming</source>
-            <translation>Κοινόχρηστα με εσάς</translation>
+            <translation>Με εμένα</translation>
         </message>
         <message>
             <source>Outgoing</source>
-            <translation>Κοινόχρηστα από εσάς</translation>
+            <translation>Από εμένα</translation>
         </message>
         <message>
             <source>Links</source>
-            <translation>Αριστερά</translation>
+            <translation>Σύνδεσμοι</translation>
         </message>
         <message>
             <source>File Requests</source>
@@ -873,7 +873,7 @@
         </message>
         <message>
             <source>Load more</source>
-            <translation>Περισσότερα φορτώστε</translation>
+            <translation>Περισσότερα</translation>
         </message>
     </context>
     <context>
@@ -1015,8 +1015,8 @@
             <translation>Επιλογή φακέλου</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>Χρησιμοποιήστε αυτό το φάκελο</translation>
+            <source>Use folder</source>
+            <translation>Χρήση φακέλου</translation>
         </message>
         <message>
             <source>Up one folder</source>
@@ -1178,7 +1178,15 @@
             <source>Settings</source>
             <translation>Ρυθμίσεις</translation>
         </message>
-    </context>
+        <message>
+        <source>Bin</source>
+        <translation>Κάδος</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>Πρόσφατα</translation>
+    </message>
+</context>
     <context>
         <name>EditFileRequestDialog</name>
         <message>
@@ -4154,8 +4162,8 @@
             <translation>Νέο αίτημα αρχείου</translation>
         </message>
         <message>
-            <source>Create and copy link</source>
-            <translation>Δημιουργήστε και αντιγράψτε το σύνδεσμο</translation>
+            <source>Create</source>
+            <translation>Δημιουργία</translation>
         </message>
         <message>
             <source>Files will be uploaded to %1. Contributors see the display name and request details.</source>
@@ -5018,8 +5026,8 @@
             <translation>Εφορτώστε έκδοση</translation>
         </message>
         <message>
-            <source>Save to vault</source>
-            <translation>Αποθηκεύστε το χρηματοκιβώτιο</translation>
+            <source>Save</source>
+            <translation>Αποθήκευση</translation>
         </message>
         <message>
             <source>Edited file in Downloads</source>
@@ -5283,11 +5291,11 @@
         </message>
         <message>
             <source>All</source>
-            <translation>Όλοι</translation>
+            <translation>Όλα</translation>
         </message>
         <message>
             <source>Clear</source>
-            <translation>Εκκαθάριση</translation>
+            <translation>Καθαρισμός</translation>
         </message>
         <message>
             <source>Actions</source>
@@ -6013,7 +6021,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Run queue</source>
-            <translation>Δράση ουρά</translation>
+            <translation>Έναρξη ουράς</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
@@ -6115,7 +6123,11 @@ Close and reopen the app.</source>
             <source>Unlock offline storage to use the transfer queue.</source>
             <translation>Ανοίξτε την αποθήκευση εκτός σύνδεσης για να χρησιμοποιήσετε την ουρά μεταφοράς.</translation>
         </message>
-    </context>
+        <message>
+        <source>Pause queue</source>
+        <translation>Παύση ουράς</translation>
+    </message>
+</context>
     <context>
         <name>UploadDialog</name>
         <message>

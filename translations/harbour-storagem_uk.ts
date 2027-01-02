@@ -568,12 +568,12 @@
             <translation>Запрошуйте в папку</translation>
         </message>
         <message>
-            <source>Open link</source>
-            <translation>Відкрити посилання</translation>
+            <source>Open</source>
+            <translation>Відкрити</translation>
         </message>
         <message>
-            <source>Send invitation</source>
-            <translation>Посилайте запрошення</translation>
+            <source>Send</source>
+            <translation>Надіслати</translation>
         </message>
         <message>
             <source>Public MEGA file or folder link</source>
@@ -729,7 +729,7 @@
         </message>
         <message>
             <source>Photos</source>
-            <translation>Снимки</translation>
+            <translation>Фото</translation>
         </message>
         <message>
             <source>Search</source>
@@ -756,8 +756,8 @@
             <translation>%1 вибрано</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>Використовуйте цю папку</translation>
+            <source>Use folder</source>
+            <translation>Вибрати папку</translation>
         </message>
         <message>
             <source>Search files</source>
@@ -801,15 +801,15 @@
         </message>
         <message>
             <source>Incoming</source>
-            <translation>Відкриті для вас</translation>
+            <translation>Для мене</translation>
         </message>
         <message>
             <source>Outgoing</source>
-            <translation>Відкриті вами</translation>
+            <translation>Від мене</translation>
         </message>
         <message>
             <source>Links</source>
-            <translation>Зліки</translation>
+            <translation>Посилання</translation>
         </message>
         <message>
             <source>File Requests</source>
@@ -873,7 +873,7 @@
         </message>
         <message>
             <source>Load more</source>
-            <translation>Завантажити більше</translation>
+            <translation>Показати ще</translation>
         </message>
     </context>
     <context>
@@ -1015,8 +1015,8 @@
             <translation>Вибрати папку</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>Використовуйте цю папку</translation>
+            <source>Use folder</source>
+            <translation>Вибрати папку</translation>
         </message>
         <message>
             <source>Up one folder</source>
@@ -1172,13 +1172,21 @@
         </message>
         <message>
             <source>Photos</source>
-            <translation>Снимки</translation>
+            <translation>Фото</translation>
         </message>
         <message>
             <source>Settings</source>
             <translation>Налаштування</translation>
         </message>
-    </context>
+        <message>
+        <source>Bin</source>
+        <translation>Кошик</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>Недавні</translation>
+    </message>
+</context>
     <context>
         <name>EditFileRequestDialog</name>
         <message>
@@ -4161,8 +4169,8 @@
             <translation>Запрос на новий файл</translation>
         </message>
         <message>
-            <source>Create and copy link</source>
-            <translation>Створення і копіювання посилання</translation>
+            <source>Create</source>
+            <translation>Створити</translation>
         </message>
         <message>
             <source>Files will be uploaded to %1. Contributors see the display name and request details.</source>
@@ -5025,8 +5033,8 @@
             <translation>Завантаження версії</translation>
         </message>
         <message>
-            <source>Save to vault</source>
-            <translation>Забережіть у сховище</translation>
+            <source>Save</source>
+            <translation>Зберегти</translation>
         </message>
         <message>
             <source>Edited file in Downloads</source>
@@ -6020,7 +6028,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Run queue</source>
-            <translation>Витісніть чергову</translation>
+            <translation>Запустити чергу</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
@@ -6122,7 +6130,11 @@ Close and reopen the app.</source>
             <source>Unlock offline storage to use the transfer queue.</source>
             <translation>Виключіть оффлайнове зберігання для використання переліку передач.</translation>
         </message>
-    </context>
+        <message>
+        <source>Pause queue</source>
+        <translation>Призупинити чергу</translation>
+    </message>
+</context>
     <context>
         <name>UploadDialog</name>
         <message>

@@ -568,12 +568,12 @@
             <translation>הזמין למגוון</translation>
         </message>
         <message>
-            <source>Open link</source>
-            <translation>פתיחת קישור</translation>
+            <source>Open</source>
+            <translation>פתיחה</translation>
         </message>
         <message>
-            <source>Send invitation</source>
-            <translation>שלח הזמנה</translation>
+            <source>Send</source>
+            <translation>שליחה</translation>
         </message>
         <message>
             <source>Public MEGA file or folder link</source>
@@ -717,7 +717,7 @@
         </message>
         <message>
             <source>Recent files</source>
-            <translation>קבצים קרובים</translation>
+            <translation>קבצים אחרונים</translation>
         </message>
         <message>
             <source>Shared</source>
@@ -756,8 +756,8 @@
             <translation>%1 נבחר</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>השתמשו בתיק הזה</translation>
+            <source>Use folder</source>
+            <translation>שימוש בתיקייה</translation>
         </message>
         <message>
             <source>Search files</source>
@@ -801,11 +801,11 @@
         </message>
         <message>
             <source>Incoming</source>
-            <translation>שותפו איתך</translation>
+            <translation>איתי</translation>
         </message>
         <message>
             <source>Outgoing</source>
-            <translation>שותפו על ידך</translation>
+            <translation>ממני</translation>
         </message>
         <message>
             <source>Links</source>
@@ -873,7 +873,7 @@
         </message>
         <message>
             <source>Load more</source>
-            <translation>תטעיו עוד</translation>
+            <translation>טעינת עוד</translation>
         </message>
     </context>
     <context>
@@ -1015,8 +1015,8 @@
             <translation>בחירת תיקייה</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>השתמשו בתיק הזה</translation>
+            <source>Use folder</source>
+            <translation>שימוש בתיקייה</translation>
         </message>
         <message>
             <source>Up one folder</source>
@@ -1160,7 +1160,7 @@
         </message>
         <message>
             <source>Recent files</source>
-            <translation>קבצים קרובים</translation>
+            <translation>קבצים אחרונים</translation>
         </message>
         <message>
             <source>Shared</source>
@@ -1178,7 +1178,15 @@
             <source>Settings</source>
             <translation>הגדרות</translation>
         </message>
-    </context>
+        <message>
+        <source>Bin</source>
+        <translation>סל המיחזור</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>אחרונים</translation>
+    </message>
+</context>
     <context>
         <name>EditFileRequestDialog</name>
         <message>
@@ -4154,8 +4162,8 @@
             <translation>בקשה קבצים חדשים</translation>
         </message>
         <message>
-            <source>Create and copy link</source>
-            <translation>ליצור וקופי את הקישור</translation>
+            <source>Create</source>
+            <translation>יצירה</translation>
         </message>
         <message>
             <source>Files will be uploaded to %1. Contributors see the display name and request details.</source>
@@ -5018,8 +5026,8 @@
             <translation>תרגום</translation>
         </message>
         <message>
-            <source>Save to vault</source>
-            <translation>שמור לקספת</translation>
+            <source>Save</source>
+            <translation>שמירה</translation>
         </message>
         <message>
             <source>Edited file in Downloads</source>
@@ -5283,7 +5291,7 @@
         </message>
         <message>
             <source>All</source>
-            <translation>כל אחד</translation>
+            <translation>הכול</translation>
         </message>
         <message>
             <source>Clear</source>
@@ -6013,7 +6021,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Run queue</source>
-            <translation>תפעיל בתור</translation>
+            <translation>הפעלת התור</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
@@ -6115,7 +6123,11 @@ Close and reopen the app.</source>
             <source>Unlock offline storage to use the transfer queue.</source>
             <translation>פתח את החומר מחוץ לתפקוד כדי להשתמש בשורה של העברה.</translation>
         </message>
-    </context>
+        <message>
+        <source>Pause queue</source>
+        <translation>השהיית התור</translation>
+    </message>
+</context>
     <context>
         <name>UploadDialog</name>
         <message>

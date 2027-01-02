@@ -568,12 +568,12 @@
             <translation>Undang ke folder</translation>
         </message>
         <message>
-            <source>Open link</source>
-            <translation>Buka tautan</translation>
+            <source>Open</source>
+            <translation>Buka</translation>
         </message>
         <message>
-            <source>Send invitation</source>
-            <translation>Kirim undangan</translation>
+            <source>Send</source>
+            <translation>Kirim</translation>
         </message>
         <message>
             <source>Public MEGA file or folder link</source>
@@ -729,7 +729,7 @@
         </message>
         <message>
             <source>Photos</source>
-            <translation>Poto</translation>
+            <translation>Foto</translation>
         </message>
         <message>
             <source>Search</source>
@@ -756,8 +756,8 @@
             <translation>%1 dipilih</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>Gunakkan folder ini</translation>
+            <source>Use folder</source>
+            <translation>Pakai folder</translation>
         </message>
         <message>
             <source>Search files</source>
@@ -801,11 +801,11 @@
         </message>
         <message>
             <source>Incoming</source>
-            <translation>Dibagikan kepada Anda</translation>
+            <translation>Untuk saya</translation>
         </message>
         <message>
             <source>Outgoing</source>
-            <translation>Dibagikan oleh Anda</translation>
+            <translation>Oleh saya</translation>
         </message>
         <message>
             <source>Links</source>
@@ -873,7 +873,7 @@
         </message>
         <message>
             <source>Load more</source>
-            <translation>Bawa lebih banyak</translation>
+            <translation>Muat lagi</translation>
         </message>
     </context>
     <context>
@@ -1015,8 +1015,8 @@
             <translation>Pilih folder</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>Gunakkan folder ini</translation>
+            <source>Use folder</source>
+            <translation>Pakai folder</translation>
         </message>
         <message>
             <source>Up one folder</source>
@@ -1172,13 +1172,21 @@
         </message>
         <message>
             <source>Photos</source>
-            <translation>Poto</translation>
+            <translation>Foto</translation>
         </message>
         <message>
             <source>Settings</source>
             <translation>Pengaturan</translation>
         </message>
-    </context>
+        <message>
+        <source>Bin</source>
+        <translation>Sampah</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>Terbaru</translation>
+    </message>
+</context>
     <context>
         <name>EditFileRequestDialog</name>
         <message>
@@ -4147,8 +4155,8 @@
             <translation>Permit Berkas baru</translation>
         </message>
         <message>
-            <source>Create and copy link</source>
-            <translation>Membuang dan menyalin link</translation>
+            <source>Create</source>
+            <translation>Buat</translation>
         </message>
         <message>
             <source>Files will be uploaded to %1. Contributors see the display name and request details.</source>
@@ -5011,8 +5019,8 @@
             <translation>Upload versi</translation>
         </message>
         <message>
-            <source>Save to vault</source>
-            <translation>Simpan ke peti mati</translation>
+            <source>Save</source>
+            <translation>Simpan</translation>
         </message>
         <message>
             <source>Edited file in Downloads</source>
@@ -5276,11 +5284,11 @@
         </message>
         <message>
             <source>All</source>
-            <translation>semua</translation>
+            <translation>Semua</translation>
         </message>
         <message>
             <source>Clear</source>
-            <translation>Hapus</translation>
+            <translation>Batal pilih</translation>
         </message>
         <message>
             <source>Actions</source>
@@ -6006,7 +6014,7 @@ Tutup dan buka kembali aplikasi.</translation>
         </message>
         <message>
             <source>Run queue</source>
-            <translation>Layar berjalan</translation>
+            <translation>Jalankan antrean</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
@@ -6108,7 +6116,11 @@ Tutup dan buka kembali aplikasi.</translation>
             <source>Unlock offline storage to use the transfer queue.</source>
             <translation>Unlock offline storage untuk menggunakan antrian transfer.</translation>
         </message>
-    </context>
+        <message>
+        <source>Pause queue</source>
+        <translation>Jeda antrean</translation>
+    </message>
+</context>
     <context>
         <name>UploadDialog</name>
         <message>

@@ -15,7 +15,7 @@ Dialog {
         Column {
             id: fields
             width: parent.width
-            DialogHeader { title: qsTr("New File Request"); acceptText: qsTr("Create and copy link") }
+            DialogHeader { title: qsTr("New File Request"); acceptText: qsTr("Create") }
             Label {
                 x: Theme.horizontalPageMargin
                 width: parent.width - 2 * x

@@ -568,12 +568,12 @@
             <translation>เชิญไปในโฟลเดอร์</translation>
         </message>
         <message>
-            <source>Open link</source>
-            <translation>เปิดลิงก์</translation>
+            <source>Open</source>
+            <translation>เปิด</translation>
         </message>
         <message>
-            <source>Send invitation</source>
-            <translation>ส่งเชิญ</translation>
+            <source>Send</source>
+            <translation>ส่ง</translation>
         </message>
         <message>
             <source>Public MEGA file or folder link</source>
@@ -717,7 +717,7 @@
         </message>
         <message>
             <source>Recent files</source>
-            <translation>รายงานล่าสุด</translation>
+            <translation>ไฟล์ล่าสุด</translation>
         </message>
         <message>
             <source>Shared</source>
@@ -756,7 +756,7 @@
             <translation>%1 เลือก</translation>
         </message>
         <message>
-            <source>Use this folder</source>
+            <source>Use folder</source>
             <translation>ใช้โฟลเดอร์นี้</translation>
         </message>
         <message>
@@ -801,15 +801,15 @@
         </message>
         <message>
             <source>Incoming</source>
-            <translation>แชร์กับคุณ</translation>
+            <translation>แชร์กับฉัน</translation>
         </message>
         <message>
             <source>Outgoing</source>
-            <translation>คุณแชร์ให้ผู้อื่น</translation>
+            <translation>ฉันแชร์</translation>
         </message>
         <message>
             <source>Links</source>
-            <translation>ผูกพัน</translation>
+            <translation>ลิงก์</translation>
         </message>
         <message>
             <source>File Requests</source>
@@ -873,7 +873,7 @@
         </message>
         <message>
             <source>Load more</source>
-            <translation>โหลดเพิ่ม</translation>
+            <translation>ดูเพิ่ม</translation>
         </message>
     </context>
     <context>
@@ -1015,7 +1015,7 @@
             <translation>เลือกโฟลเดอร์</translation>
         </message>
         <message>
-            <source>Use this folder</source>
+            <source>Use folder</source>
             <translation>ใช้โฟลเดอร์นี้</translation>
         </message>
         <message>
@@ -1160,7 +1160,7 @@
         </message>
         <message>
             <source>Recent files</source>
-            <translation>รายงานล่าสุด</translation>
+            <translation>ไฟล์ล่าสุด</translation>
         </message>
         <message>
             <source>Shared</source>
@@ -1178,7 +1178,15 @@
             <source>Settings</source>
             <translation>การตั้งค่า</translation>
         </message>
-    </context>
+        <message>
+        <source>Bin</source>
+        <translation>ถังขยะ</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>ล่าสุด</translation>
+    </message>
+</context>
     <context>
         <name>EditFileRequestDialog</name>
         <message>
@@ -4147,8 +4155,8 @@
             <translation>คําขอไฟล์ใหม่</translation>
         </message>
         <message>
-            <source>Create and copy link</source>
-            <translation>สร้างและเลียนลิ้ง</translation>
+            <source>Create</source>
+            <translation>สร้าง</translation>
         </message>
         <message>
             <source>Files will be uploaded to %1. Contributors see the display name and request details.</source>
@@ -5011,8 +5019,8 @@
             <translation>โหลดฉบับ</translation>
         </message>
         <message>
-            <source>Save to vault</source>
-            <translation>เก็บไว้ในตู้</translation>
+            <source>Save</source>
+            <translation>บันทึก</translation>
         </message>
         <message>
             <source>Edited file in Downloads</source>
@@ -5276,7 +5284,7 @@
         </message>
         <message>
             <source>All</source>
-            <translation>ทุกคน</translation>
+            <translation>ทั้งหมด</translation>
         </message>
         <message>
             <source>Clear</source>
@@ -6006,7 +6014,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Run queue</source>
-            <translation>รองประชานํา</translation>
+            <translation>เริ่มคิว</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
@@ -6108,7 +6116,11 @@ Close and reopen the app.</source>
             <source>Unlock offline storage to use the transfer queue.</source>
             <translation>เปิดล็อคการเก็บของนอกระบบเพื่อใช้แถวโอน</translation>
         </message>
-    </context>
+        <message>
+        <source>Pause queue</source>
+        <translation>พักคิว</translation>
+    </message>
+</context>
     <context>
         <name>UploadDialog</name>
         <message>

@@ -568,12 +568,12 @@
             <translation>フォルダに招待する</translation>
         </message>
         <message>
-            <source>Open link</source>
-            <translation>リンクを開く</translation>
+            <source>Open</source>
+            <translation>開く</translation>
         </message>
         <message>
-            <source>Send invitation</source>
-            <translation>招待状を送る</translation>
+            <source>Send</source>
+            <translation>送信</translation>
         </message>
         <message>
             <source>Public MEGA file or folder link</source>
@@ -729,7 +729,7 @@
         </message>
         <message>
             <source>Photos</source>
-            <translation>写真は</translation>
+            <translation>写真</translation>
         </message>
         <message>
             <source>Search</source>
@@ -756,8 +756,8 @@
             <translation>%1 選択された</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>このフォルダを使用</translation>
+            <source>Use folder</source>
+            <translation>このフォルダーを使用</translation>
         </message>
         <message>
             <source>Search files</source>
@@ -801,11 +801,11 @@
         </message>
         <message>
             <source>Incoming</source>
-            <translation>自分に共有された項目</translation>
+            <translation>受信</translation>
         </message>
         <message>
             <source>Outgoing</source>
-            <translation>自分が共有した項目</translation>
+            <translation>送信</translation>
         </message>
         <message>
             <source>Links</source>
@@ -873,7 +873,7 @@
         </message>
         <message>
             <source>Load more</source>
-            <translation>追加加装</translation>
+            <translation>もっと見る</translation>
         </message>
     </context>
     <context>
@@ -1015,8 +1015,8 @@
             <translation>フォルダーを選ぶ</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>このフォルダを使用</translation>
+            <source>Use folder</source>
+            <translation>このフォルダーを使用</translation>
         </message>
         <message>
             <source>Up one folder</source>
@@ -1172,13 +1172,21 @@
         </message>
         <message>
             <source>Photos</source>
-            <translation>写真は</translation>
+            <translation>写真</translation>
         </message>
         <message>
             <source>Settings</source>
             <translation>設定</translation>
         </message>
-    </context>
+        <message>
+        <source>Bin</source>
+        <translation>ごみ箱</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>最近</translation>
+    </message>
+</context>
     <context>
         <name>EditFileRequestDialog</name>
         <message>
@@ -4147,8 +4155,8 @@
             <translation>新しいファイル要求</translation>
         </message>
         <message>
-            <source>Create and copy link</source>
-            <translation>リンクを作成しコピーする</translation>
+            <source>Create</source>
+            <translation>作成</translation>
         </message>
         <message>
             <source>Files will be uploaded to %1. Contributors see the display name and request details.</source>
@@ -5011,8 +5019,8 @@
             <translation>ダウンロードバージョン</translation>
         </message>
         <message>
-            <source>Save to vault</source>
-            <translation>保存する</translation>
+            <source>Save</source>
+            <translation>保存</translation>
         </message>
         <message>
             <source>Edited file in Downloads</source>
@@ -5276,7 +5284,7 @@
         </message>
         <message>
             <source>All</source>
-            <translation>どれも</translation>
+            <translation>すべて</translation>
         </message>
         <message>
             <source>Clear</source>
@@ -6006,7 +6014,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Run queue</source>
-            <translation>列を実行する</translation>
+            <translation>キューを開始</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
@@ -6108,7 +6116,11 @@ Close and reopen the app.</source>
             <source>Unlock offline storage to use the transfer queue.</source>
             <translation>転送列を使用するためにオフラインストレージをロックします</translation>
         </message>
-    </context>
+        <message>
+        <source>Pause queue</source>
+        <translation>キューを一時停止</translation>
+    </message>
+</context>
     <context>
         <name>UploadDialog</name>
         <message>

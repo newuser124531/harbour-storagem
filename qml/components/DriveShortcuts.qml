@@ -14,9 +14,9 @@ Column {
         Repeater {
             model: [
                 {kind: "heart", title: qsTr("Favourites"), key: "favourites"},
-                {kind: "history", title: qsTr("Recent files"), key: "recent"},
+                {kind: "history", title: qsTr("Recent"), description: qsTr("Recent files"), key: "recent"},
                 {kind: "people", title: qsTr("Shared"), key: "shared"},
-                {kind: "trash", title: qsTr("Rubbish Bin"), key: "rubbish"},
+                {kind: "trash", title: qsTr("Bin"), description: qsTr("Rubbish Bin"), key: "rubbish"},
                 {kind: "photos", title: qsTr("Photos"), key: "photos"},
                 {kind: "settings", title: qsTr("Settings"), key: "settings"}
             ]
@@ -26,6 +26,7 @@ Column {
                 iconColor: app.accent
                 kind: modelData.kind
                 text: modelData.title
+                Accessible.name: modelData.description || text
                 enabled: shortcuts.available && (modelData.key === "settings" || !liveAccount.busy)
                 onClicked: shortcuts.activated(modelData.key)
             }

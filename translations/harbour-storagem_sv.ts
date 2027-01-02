@@ -568,12 +568,12 @@
             <translation>Inbjuda till mapp</translation>
         </message>
         <message>
-            <source>Open link</source>
-            <translation>Öppna länk</translation>
+            <source>Open</source>
+            <translation>Öppna</translation>
         </message>
         <message>
-            <source>Send invitation</source>
-            <translation>Skicka en inbjudan</translation>
+            <source>Send</source>
+            <translation>Skicka</translation>
         </message>
         <message>
             <source>Public MEGA file or folder link</source>
@@ -717,7 +717,7 @@
         </message>
         <message>
             <source>Recent files</source>
-            <translation>Nyare filer</translation>
+            <translation>Senaste filer</translation>
         </message>
         <message>
             <source>Shared</source>
@@ -729,7 +729,7 @@
         </message>
         <message>
             <source>Photos</source>
-            <translation>Bilder</translation>
+            <translation>Foton</translation>
         </message>
         <message>
             <source>Search</source>
@@ -756,8 +756,8 @@
             <translation>%1 valda</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>Använd den här mappen</translation>
+            <source>Use folder</source>
+            <translation>Använd mapp</translation>
         </message>
         <message>
             <source>Search files</source>
@@ -801,15 +801,15 @@
         </message>
         <message>
             <source>Incoming</source>
-            <translation>Delat med dig</translation>
+            <translation>Med mig</translation>
         </message>
         <message>
             <source>Outgoing</source>
-            <translation>Delat av dig</translation>
+            <translation>Av mig</translation>
         </message>
         <message>
             <source>Links</source>
-            <translation>Links</translation>
+            <translation>Länkar</translation>
         </message>
         <message>
             <source>File Requests</source>
@@ -873,7 +873,7 @@
         </message>
         <message>
             <source>Load more</source>
-            <translation>Ladda mer</translation>
+            <translation>Visa fler</translation>
         </message>
     </context>
     <context>
@@ -1015,8 +1015,8 @@
             <translation>Välj mapp</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>Använd den här mappen</translation>
+            <source>Use folder</source>
+            <translation>Använd mapp</translation>
         </message>
         <message>
             <source>Up one folder</source>
@@ -1160,7 +1160,7 @@
         </message>
         <message>
             <source>Recent files</source>
-            <translation>Nyare filer</translation>
+            <translation>Senaste filer</translation>
         </message>
         <message>
             <source>Shared</source>
@@ -1172,13 +1172,21 @@
         </message>
         <message>
             <source>Photos</source>
-            <translation>Bilder</translation>
+            <translation>Foton</translation>
         </message>
         <message>
             <source>Settings</source>
             <translation>Inställningar</translation>
         </message>
-    </context>
+        <message>
+        <source>Bin</source>
+        <translation>Papperskorg</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>Senaste</translation>
+    </message>
+</context>
     <context>
         <name>EditFileRequestDialog</name>
         <message>
@@ -4154,8 +4162,8 @@
             <translation>Ny filanvändning</translation>
         </message>
         <message>
-            <source>Create and copy link</source>
-            <translation>Skapa och kopiera länken</translation>
+            <source>Create</source>
+            <translation>Skapa</translation>
         </message>
         <message>
             <source>Files will be uploaded to %1. Contributors see the display name and request details.</source>
@@ -5018,8 +5026,8 @@
             <translation>Uppladdning</translation>
         </message>
         <message>
-            <source>Save to vault</source>
-            <translation>Spara till skåpet.</translation>
+            <source>Save</source>
+            <translation>Spara</translation>
         </message>
         <message>
             <source>Edited file in Downloads</source>
@@ -6013,7 +6021,7 @@ Stäng appen och öppna den igen.</translation>
         </message>
         <message>
             <source>Run queue</source>
-            <translation>Längd i kö</translation>
+            <translation>Starta kön</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
@@ -6115,7 +6123,11 @@ Stäng appen och öppna den igen.</translation>
             <source>Unlock offline storage to use the transfer queue.</source>
             <translation>Låsa av offline lagring för att använda överföringslinjen.</translation>
         </message>
-    </context>
+        <message>
+        <source>Pause queue</source>
+        <translation>Pausa kön</translation>
+    </message>
+</context>
     <context>
         <name>UploadDialog</name>
         <message>

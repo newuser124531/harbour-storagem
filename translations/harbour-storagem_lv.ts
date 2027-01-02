@@ -568,12 +568,12 @@
             <translation>Izvainojums uz mapju</translation>
         </message>
         <message>
-            <source>Open link</source>
-            <translation>Atvērt saiti</translation>
+            <source>Open</source>
+            <translation>Atvērt</translation>
         </message>
         <message>
-            <source>Send invitation</source>
-            <translation>Izsūtīt uzaicinājumu</translation>
+            <source>Send</source>
+            <translation>Sūtīt</translation>
         </message>
         <message>
             <source>Public MEGA file or folder link</source>
@@ -717,7 +717,7 @@
         </message>
         <message>
             <source>Recent files</source>
-            <translation>Jaunākie datori</translation>
+            <translation>Nesenie faili</translation>
         </message>
         <message>
             <source>Shared</source>
@@ -729,7 +729,7 @@
         </message>
         <message>
             <source>Photos</source>
-            <translation>Sīkdatnes</translation>
+            <translation>Foto</translation>
         </message>
         <message>
             <source>Search</source>
@@ -756,8 +756,8 @@
             <translation>%1 izvēlēts</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>Izmanto šo mapju</translation>
+            <source>Use folder</source>
+            <translation>Lietot mapi</translation>
         </message>
         <message>
             <source>Search files</source>
@@ -801,15 +801,15 @@
         </message>
         <message>
             <source>Incoming</source>
-            <translation>Kopīgots ar jums</translation>
+            <translation>Ar mani</translation>
         </message>
         <message>
             <source>Outgoing</source>
-            <translation>Jūsu kopīgotais</translation>
+            <translation>No manis</translation>
         </message>
         <message>
             <source>Links</source>
-            <translation>Saistības</translation>
+            <translation>Saites</translation>
         </message>
         <message>
             <source>File Requests</source>
@@ -873,7 +873,7 @@
         </message>
         <message>
             <source>Load more</source>
-            <translation>Uzpildīt vairāk</translation>
+            <translation>Rādīt vairāk</translation>
         </message>
     </context>
     <context>
@@ -1015,8 +1015,8 @@
             <translation>Izvēlēties mapi</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>Izmanto šo mapju</translation>
+            <source>Use folder</source>
+            <translation>Lietot mapi</translation>
         </message>
         <message>
             <source>Up one folder</source>
@@ -1160,7 +1160,7 @@
         </message>
         <message>
             <source>Recent files</source>
-            <translation>Jaunākie datori</translation>
+            <translation>Nesenie faili</translation>
         </message>
         <message>
             <source>Shared</source>
@@ -1172,13 +1172,21 @@
         </message>
         <message>
             <source>Photos</source>
-            <translation>Sīkdatnes</translation>
+            <translation>Foto</translation>
         </message>
         <message>
             <source>Settings</source>
             <translation>Iestatījumi</translation>
         </message>
-    </context>
+        <message>
+        <source>Bin</source>
+        <translation>Atkritne</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>Nesenie</translation>
+    </message>
+</context>
     <context>
         <name>EditFileRequestDialog</name>
         <message>
@@ -4161,8 +4169,8 @@
             <translation>Jaunās failās pieprasījums</translation>
         </message>
         <message>
-            <source>Create and copy link</source>
-            <translation>Kopij un kopījiet saikni</translation>
+            <source>Create</source>
+            <translation>Izveidot</translation>
         </message>
         <message>
             <source>Files will be uploaded to %1. Contributors see the display name and request details.</source>
@@ -5025,8 +5033,8 @@
             <translation>Uzlabojot versiju</translation>
         </message>
         <message>
-            <source>Save to vault</source>
-            <translation>Saving to vault</translation>
+            <source>Save</source>
+            <translation>Saglabāt</translation>
         </message>
         <message>
             <source>Edited file in Downloads</source>
@@ -5290,7 +5298,7 @@
         </message>
         <message>
             <source>All</source>
-            <translation>Viņiem visiem</translation>
+            <translation>Visi</translation>
         </message>
         <message>
             <source>Clear</source>
@@ -6020,7 +6028,7 @@ Aizveriet lietotni un atveriet to vēlreiz.</translation>
         </message>
         <message>
             <source>Run queue</source>
-            <translation>Izvadīt sarunu</translation>
+            <translation>Palaist rindu</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
@@ -6122,7 +6130,11 @@ Aizveriet lietotni un atveriet to vēlreiz.</translation>
             <source>Unlock offline storage to use the transfer queue.</source>
             <translation>Atsludināt neattiecas uzglabāšanas sistēmu, lai izmantotu pārvešanas sargu.</translation>
         </message>
-    </context>
+        <message>
+        <source>Pause queue</source>
+        <translation>Pauzēt rindu</translation>
+    </message>
+</context>
     <context>
         <name>UploadDialog</name>
         <message>

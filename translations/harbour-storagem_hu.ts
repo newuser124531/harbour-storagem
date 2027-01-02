@@ -568,12 +568,12 @@
             <translation>Behívás a mapába</translation>
         </message>
         <message>
-            <source>Open link</source>
-            <translation>Hivatkozás megnyitása</translation>
+            <source>Open</source>
+            <translation>Megnyitás</translation>
         </message>
         <message>
-            <source>Send invitation</source>
-            <translation>Küldj meghívót</translation>
+            <source>Send</source>
+            <translation>Küldés</translation>
         </message>
         <message>
             <source>Public MEGA file or folder link</source>
@@ -717,7 +717,7 @@
         </message>
         <message>
             <source>Recent files</source>
-            <translation>Nemrégiben</translation>
+            <translation>Legutóbbi fájlok</translation>
         </message>
         <message>
             <source>Shared</source>
@@ -729,7 +729,7 @@
         </message>
         <message>
             <source>Photos</source>
-            <translation>A fotók</translation>
+            <translation>Fotók</translation>
         </message>
         <message>
             <source>Search</source>
@@ -756,8 +756,8 @@
             <translation>%1 kiválasztott</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>A következő pultot használd</translation>
+            <source>Use folder</source>
+            <translation>Mappa használata</translation>
         </message>
         <message>
             <source>Search files</source>
@@ -801,15 +801,15 @@
         </message>
         <message>
             <source>Incoming</source>
-            <translation>Velem megosztott</translation>
+            <translation>Velem</translation>
         </message>
         <message>
             <source>Outgoing</source>
-            <translation>Általam megosztott</translation>
+            <translation>Tőlem</translation>
         </message>
         <message>
             <source>Links</source>
-            <translation>Következő linkek</translation>
+            <translation>Hivatkozások</translation>
         </message>
         <message>
             <source>File Requests</source>
@@ -873,7 +873,7 @@
         </message>
         <message>
             <source>Load more</source>
-            <translation>Töltse be még</translation>
+            <translation>Továbbiak</translation>
         </message>
     </context>
     <context>
@@ -1015,8 +1015,8 @@
             <translation>Mappa kiválasztása</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>A következő pultot használd</translation>
+            <source>Use folder</source>
+            <translation>Mappa használata</translation>
         </message>
         <message>
             <source>Up one folder</source>
@@ -1160,7 +1160,7 @@
         </message>
         <message>
             <source>Recent files</source>
-            <translation>Nemrégiben</translation>
+            <translation>Legutóbbi fájlok</translation>
         </message>
         <message>
             <source>Shared</source>
@@ -1172,13 +1172,21 @@
         </message>
         <message>
             <source>Photos</source>
-            <translation>A fotók</translation>
+            <translation>Fotók</translation>
         </message>
         <message>
             <source>Settings</source>
             <translation>Beállítások</translation>
         </message>
-    </context>
+        <message>
+        <source>Bin</source>
+        <translation>Lomtár</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>Legutóbbiak</translation>
+    </message>
+</context>
     <context>
         <name>EditFileRequestDialog</name>
         <message>
@@ -4147,8 +4155,8 @@
             <translation>Új fájlkérés</translation>
         </message>
         <message>
-            <source>Create and copy link</source>
-            <translation>Készítsen és másolja a linket</translation>
+            <source>Create</source>
+            <translation>Létrehozás</translation>
         </message>
         <message>
             <source>Files will be uploaded to %1. Contributors see the display name and request details.</source>
@@ -5011,8 +5019,8 @@
             <translation>Felvesszük a verziót</translation>
         </message>
         <message>
-            <source>Save to vault</source>
-            <translation>A széfhez menteni</translation>
+            <source>Save</source>
+            <translation>Mentés</translation>
         </message>
         <message>
             <source>Edited file in Downloads</source>
@@ -5276,11 +5284,11 @@
         </message>
         <message>
             <source>All</source>
-            <translation>A többiek.</translation>
+            <translation>Mind</translation>
         </message>
         <message>
             <source>Clear</source>
-            <translation>Törlés</translation>
+            <translation>Kijelölés törlése</translation>
         </message>
         <message>
             <source>Actions</source>
@@ -6006,7 +6014,7 @@ Zárja be az alkalmazást, majd nyissa meg újra.</translation>
         </message>
         <message>
             <source>Run queue</source>
-            <translation>A sorban</translation>
+            <translation>Várólista indítása</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
@@ -6108,7 +6116,11 @@ Zárja be az alkalmazást, majd nyissa meg újra.</translation>
             <source>Unlock offline storage to use the transfer queue.</source>
             <translation>Kiszárja a offline tárolót, hogy használja a továbbítási sorot.</translation>
         </message>
-    </context>
+        <message>
+        <source>Pause queue</source>
+        <translation>Várólista szüneteltetése</translation>
+    </message>
+</context>
     <context>
         <name>UploadDialog</name>
         <message>

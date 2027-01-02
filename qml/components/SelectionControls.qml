@@ -9,19 +9,23 @@ Rectangle {
 
     Rectangle { width: parent.width; height: Math.max(1, app.units(1)); color: app.lineColor }
 
-    Row {
+    Flow {
         id: commands
         x: app.units(13)
         y: app.units(6)
         width: parent.width - 2 * x
-        height: Math.max(all.preferredHeight, clear.preferredHeight, actions.preferredHeight)
         spacing: app.units(6)
         readonly property real buttonsWidth: width - exitSelection.width - 3 * spacing
+        readonly property real spareWidth: buttonsWidth - Math.ceil(all.implicitWidth) -
+                                           Math.ceil(clear.implicitWidth) - Math.ceil(actions.implicitWidth)
+        readonly property bool singleRow: spareWidth >= 0
+        readonly property real rowHeight: Math.max(app.controlSize, all.preferredHeight,
+                                                   clear.preferredHeight, actions.preferredHeight)
 
         HeaderAction {
             id: exitSelection
-            anchors.verticalCenter: parent.verticalCenter
             width: Math.max(app.controlSize, Theme.itemSizeSmall)
+            height: commands.rowHeight
             glyphSize: app.iconUnits(25)
             kind: "close"
             description: qsTr("Exit selection")
@@ -30,8 +34,9 @@ Rectangle {
         ActionControl {
             id: all
             quiet: true
-            width: commands.buttonsWidth * 0.26
-            height: commands.height
+            width: commands.singleRow ? Math.ceil(implicitWidth) + Math.floor(commands.spareWidth * 0.26) :
+                                        Math.max(0, commands.width - exitSelection.width - commands.spacing)
+            height: commands.rowHeight
             horizontalPadding: app.units(6)
             text: qsTr("All")
             Accessible.description: controls.browser.selectAllLabel
@@ -41,17 +46,20 @@ Rectangle {
         ActionControl {
             id: clear
             quiet: true
-            width: commands.buttonsWidth * 0.28
-            height: commands.height
+            width: commands.singleRow ? Math.ceil(implicitWidth) + Math.floor(commands.spareWidth * 0.28) :
+                                        Math.max(0, Math.floor((commands.width - commands.spacing) / 2))
+            height: commands.rowHeight
             horizontalPadding: app.units(6)
             text: qsTr("Clear")
+            Accessible.description: qsTranslate("DrivePullDownMenu", "Clear selection")
             enabled: controls.browser.batchIds.length > 0
             onClicked: controls.browser.clearSelection()
         }
         ActionControl {
             id: actions
-            width: commands.buttonsWidth - all.width - clear.width
-            height: commands.height
+            width: commands.singleRow ? commands.buttonsWidth - all.width - clear.width :
+                                        Math.max(0, commands.width - clear.width - commands.spacing)
+            height: commands.rowHeight
             horizontalPadding: app.units(6)
             text: qsTr("Actions")
             primary: true

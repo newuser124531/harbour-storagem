@@ -568,12 +568,12 @@
             <translation>فولڈر میں مدعو کریں</translation>
         </message>
         <message>
-            <source>Open link</source>
-            <translation>لنک کھولیں</translation>
+            <source>Open</source>
+            <translation>کھولیں</translation>
         </message>
         <message>
-            <source>Send invitation</source>
-            <translation>دعوت نامہ بھیجیں</translation>
+            <source>Send</source>
+            <translation>بھیجیں</translation>
         </message>
         <message>
             <source>Public MEGA file or folder link</source>
@@ -721,7 +721,7 @@
         </message>
         <message>
             <source>Shared</source>
-            <translation>مشترکہ</translation>
+            <translation>شیئر کردہ</translation>
         </message>
         <message>
             <source>Rubbish Bin</source>
@@ -756,8 +756,8 @@
             <translation>%1 منتخب</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>اس فولڈر کا استعمال کریں</translation>
+            <source>Use folder</source>
+            <translation>فولڈر استعمال کریں</translation>
         </message>
         <message>
             <source>Search files</source>
@@ -801,15 +801,15 @@
         </message>
         <message>
             <source>Incoming</source>
-            <translation>آپ کے ساتھ شیئر کردہ</translation>
+            <translation>میرے ساتھ</translation>
         </message>
         <message>
             <source>Outgoing</source>
-            <translation>آپ کی طرف سے شیئر کردہ</translation>
+            <translation>میری طرف سے</translation>
         </message>
         <message>
             <source>Links</source>
-            <translation>روابط</translation>
+            <translation>لنکس</translation>
         </message>
         <message>
             <source>File Requests</source>
@@ -873,7 +873,7 @@
         </message>
         <message>
             <source>Load more</source>
-            <translation>مزید لوڈ کریں</translation>
+            <translation>مزید دکھائیں</translation>
         </message>
     </context>
     <context>
@@ -1015,8 +1015,8 @@
             <translation>فولڈر چنیں</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>اس فولڈر کا استعمال کریں</translation>
+            <source>Use folder</source>
+            <translation>فولڈر استعمال کریں</translation>
         </message>
         <message>
             <source>Up one folder</source>
@@ -1164,7 +1164,7 @@
         </message>
         <message>
             <source>Shared</source>
-            <translation>مشترکہ</translation>
+            <translation>شیئر کردہ</translation>
         </message>
         <message>
             <source>Rubbish Bin</source>
@@ -1178,7 +1178,15 @@
             <source>Settings</source>
             <translation>ترتیبات</translation>
         </message>
-    </context>
+        <message>
+        <source>Bin</source>
+        <translation>ردی کی ٹوکری</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>حالیہ</translation>
+    </message>
+</context>
     <context>
         <name>EditFileRequestDialog</name>
         <message>
@@ -4154,8 +4162,8 @@
             <translation>نئی فائل کی درخواست</translation>
         </message>
         <message>
-            <source>Create and copy link</source>
-            <translation>لنک بنائیں اور کاپی کریں</translation>
+            <source>Create</source>
+            <translation>بنائیں</translation>
         </message>
         <message>
             <source>Files will be uploaded to %1. Contributors see the display name and request details.</source>
@@ -5018,8 +5026,8 @@
             <translation>اپ لوڈ ورژن</translation>
         </message>
         <message>
-            <source>Save to vault</source>
-            <translation>محفوظ کریں کے لئے وولٹ</translation>
+            <source>Save</source>
+            <translation>محفوظ کریں</translation>
         </message>
         <message>
             <source>Edited file in Downloads</source>
@@ -6115,7 +6123,11 @@ Close and reopen the app.</source>
             <source>Unlock offline storage to use the transfer queue.</source>
             <translation>منتقلی کی قطار کا استعمال کرنے کے لئے آف لائن اسٹوریج کو غیر مقفل کریں۔</translation>
         </message>
-    </context>
+        <message>
+        <source>Pause queue</source>
+        <translation>قطار روکیں</translation>
+    </message>
+</context>
     <context>
         <name>UploadDialog</name>
         <message>

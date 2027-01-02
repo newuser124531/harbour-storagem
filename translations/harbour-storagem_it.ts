@@ -568,12 +568,12 @@
             <translation>Invita alla cartella</translation>
         </message>
         <message>
-            <source>Open link</source>
-            <translation>Apri il link</translation>
+            <source>Open</source>
+            <translation>Apri</translation>
         </message>
         <message>
-            <source>Send invitation</source>
-            <translation>Invia un invito</translation>
+            <source>Send</source>
+            <translation>Invia</translation>
         </message>
         <message>
             <source>Public MEGA file or folder link</source>
@@ -717,7 +717,7 @@
         </message>
         <message>
             <source>Recent files</source>
-            <translation>Archivi recenti</translation>
+            <translation>File recenti</translation>
         </message>
         <message>
             <source>Shared</source>
@@ -756,8 +756,8 @@
             <translation>%1 selezionato</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>Utilizzare questa cartella</translation>
+            <source>Use folder</source>
+            <translation>Usa cartella</translation>
         </message>
         <message>
             <source>Search files</source>
@@ -801,15 +801,15 @@
         </message>
         <message>
             <source>Incoming</source>
-            <translation>Condivisi con te</translation>
+            <translation>Con me</translation>
         </message>
         <message>
             <source>Outgoing</source>
-            <translation>Condivisi da te</translation>
+            <translation>Da me</translation>
         </message>
         <message>
             <source>Links</source>
-            <translation>Links</translation>
+            <translation>Link</translation>
         </message>
         <message>
             <source>File Requests</source>
@@ -873,7 +873,7 @@
         </message>
         <message>
             <source>Load more</source>
-            <translation>Caricare di più</translation>
+            <translation>Mostra altro</translation>
         </message>
     </context>
     <context>
@@ -1015,8 +1015,8 @@
             <translation>Scegli cartella</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>Utilizzare questa cartella</translation>
+            <source>Use folder</source>
+            <translation>Usa cartella</translation>
         </message>
         <message>
             <source>Up one folder</source>
@@ -1160,7 +1160,7 @@
         </message>
         <message>
             <source>Recent files</source>
-            <translation>Archivi recenti</translation>
+            <translation>File recenti</translation>
         </message>
         <message>
             <source>Shared</source>
@@ -1178,7 +1178,15 @@
             <source>Settings</source>
             <translation>Impostazioni</translation>
         </message>
-    </context>
+        <message>
+        <source>Bin</source>
+        <translation>Cestino</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>Recenti</translation>
+    </message>
+</context>
     <context>
         <name>EditFileRequestDialog</name>
         <message>
@@ -4154,8 +4162,8 @@
             <translation>Richiesta di nuovo file</translation>
         </message>
         <message>
-            <source>Create and copy link</source>
-            <translation>Crea e copia il link</translation>
+            <source>Create</source>
+            <translation>Crea</translation>
         </message>
         <message>
             <source>Files will be uploaded to %1. Contributors see the display name and request details.</source>
@@ -5018,8 +5026,8 @@
             <translation>Caricare la versione</translation>
         </message>
         <message>
-            <source>Save to vault</source>
-            <translation>Salvare al caveau</translation>
+            <source>Save</source>
+            <translation>Salva</translation>
         </message>
         <message>
             <source>Edited file in Downloads</source>
@@ -5283,7 +5291,7 @@
         </message>
         <message>
             <source>All</source>
-            <translation>Tutti</translation>
+            <translation>Tutto</translation>
         </message>
         <message>
             <source>Clear</source>
@@ -6013,7 +6021,7 @@ Chiudi e riapri l'app.</translation>
         </message>
         <message>
             <source>Run queue</source>
-            <translation>Fate la coda</translation>
+            <translation>Avvia coda</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
@@ -6115,7 +6123,11 @@ Chiudi e riapri l'app.</translation>
             <source>Unlock offline storage to use the transfer queue.</source>
             <translation>Sbloccare la memoria offline per utilizzare la coda di trasferimento.</translation>
         </message>
-    </context>
+        <message>
+        <source>Pause queue</source>
+        <translation>Sospendi coda</translation>
+    </message>
+</context>
     <context>
         <name>UploadDialog</name>
         <message>

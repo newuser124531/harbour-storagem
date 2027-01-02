@@ -6,7 +6,7 @@ All messages extracted from Newuser Storage M’s QML and C++ sources are includ
 
 Run `python3 tools/check-translations.py --require-all` from the repository root with Qt Linguist installed. Report mistranslations with the selected language and the screen where the text appears. [Contributing](../CONTRIBUTING.md)
 
-Check the translated strings in their screen context. Use verbs for actions, use consistent terms across related controls, and retain the steps and outcomes in recovery messages. Check short labels at the smallest supported width. The catalogue checker catches selected English fallbacks and identical labels for distinct actions.
+Check the translated strings in their screen context. Use short, direct labels for buttons and tabs. Keep details in the surrounding text or accessible descriptions when the action is already clear. Use consistent terms across related controls, and retain the steps and outcomes in recovery messages. Check controls on a narrow screen at the largest text setting. The catalogue checker catches selected English fallbacks and identical labels for distinct actions.
 
 Keep the app name and input examples such as `YYYY-MM-DDThh:mm:ssZ` and `*.tmp, cache, thumbs-*` unchanged. Check shared labels in their screens so that search, file actions, playback, and account terminology keep the same meaning across the app. In European Portuguese, the search action uses **Pesquisar** and the settings section uses **Aspecto**.
 

@@ -32,7 +32,7 @@ Dialog {
             width: parent.width
             DialogHeader {
                 title: dialog.importing ? qsTr("Import MEGA link") : dialog.addingContact ? qsTr("Invite contact") : qsTr("Invite to folder")
-                acceptText: dialog.importing ? qsTr("Open link") : qsTr("Send invitation")
+                acceptText: dialog.importing ? qsTr("Open") : qsTr("Send")
             }
             Label {
                 x: Theme.horizontalPageMargin

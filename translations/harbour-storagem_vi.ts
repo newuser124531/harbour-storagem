@@ -167,11 +167,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Trước đó</translation>
+            <translation>Trước</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Tiếp theo</translation>
+            <translation>Tiếp</translation>
         </message>
         <message>
             <source>Nothing to show</source>
@@ -346,11 +346,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Trước đó</translation>
+            <translation>Trước</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Tiếp theo</translation>
+            <translation>Tiếp</translation>
         </message>
         <message>
             <source>No albums</source>
@@ -568,12 +568,12 @@
             <translation>Thỉnh cầu vào thư mục</translation>
         </message>
         <message>
-            <source>Open link</source>
-            <translation>Mở liên kết</translation>
+            <source>Open</source>
+            <translation>Mở</translation>
         </message>
         <message>
-            <source>Send invitation</source>
-            <translation>Gửi lời mời</translation>
+            <source>Send</source>
+            <translation>Gửi</translation>
         </message>
         <message>
             <source>Public MEGA file or folder link</source>
@@ -717,11 +717,11 @@
         </message>
         <message>
             <source>Recent files</source>
-            <translation>Dữ liệu gần đây</translation>
+            <translation>Tệp gần đây</translation>
         </message>
         <message>
             <source>Shared</source>
-            <translation>Đã chia sẻ</translation>
+            <translation>Chia sẻ</translation>
         </message>
         <message>
             <source>Rubbish Bin</source>
@@ -729,7 +729,7 @@
         </message>
         <message>
             <source>Photos</source>
-            <translation>Hình ảnh</translation>
+            <translation>Ảnh</translation>
         </message>
         <message>
             <source>Search</source>
@@ -756,8 +756,8 @@
             <translation>%1 được chọn</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>Sử dụng thư mục này</translation>
+            <source>Use folder</source>
+            <translation>Dùng thư mục</translation>
         </message>
         <message>
             <source>Search files</source>
@@ -801,15 +801,15 @@
         </message>
         <message>
             <source>Incoming</source>
-            <translation>Được chia sẻ với bạn</translation>
+            <translation>Với tôi</translation>
         </message>
         <message>
             <source>Outgoing</source>
-            <translation>Do bạn chia sẻ</translation>
+            <translation>Do tôi</translation>
         </message>
         <message>
             <source>Links</source>
-            <translation>Hướng dẫn</translation>
+            <translation>Liên kết</translation>
         </message>
         <message>
             <source>File Requests</source>
@@ -865,15 +865,15 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Trước đó</translation>
+            <translation>Trước</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Tiếp theo</translation>
+            <translation>Tiếp</translation>
         </message>
         <message>
             <source>Load more</source>
-            <translation>Lắp thêm</translation>
+            <translation>Xem thêm</translation>
         </message>
     </context>
     <context>
@@ -949,11 +949,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Trước đó</translation>
+            <translation>Trước</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Tiếp theo</translation>
+            <translation>Tiếp</translation>
         </message>
         <message>
             <source>Device Centre</source>
@@ -1015,8 +1015,8 @@
             <translation>Chọn thư mục</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>Sử dụng thư mục này</translation>
+            <source>Use folder</source>
+            <translation>Dùng thư mục</translation>
         </message>
         <message>
             <source>Up one folder</source>
@@ -1156,15 +1156,15 @@
         <name>DriveShortcuts</name>
         <message>
             <source>Favourites</source>
-            <translation>Mục yêu thích</translation>
+            <translation>Yêu thích</translation>
         </message>
         <message>
             <source>Recent files</source>
-            <translation>Dữ liệu gần đây</translation>
+            <translation>Tệp gần đây</translation>
         </message>
         <message>
             <source>Shared</source>
-            <translation>Đã chia sẻ</translation>
+            <translation>Chia sẻ</translation>
         </message>
         <message>
             <source>Rubbish Bin</source>
@@ -1172,13 +1172,21 @@
         </message>
         <message>
             <source>Photos</source>
-            <translation>Hình ảnh</translation>
+            <translation>Ảnh</translation>
         </message>
         <message>
             <source>Settings</source>
             <translation>Cài đặt</translation>
         </message>
-    </context>
+        <message>
+        <source>Bin</source>
+        <translation>Thùng rác</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>Gần đây</translation>
+    </message>
+</context>
     <context>
         <name>EditFileRequestDialog</name>
         <message>
@@ -1507,11 +1515,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Trước đó</translation>
+            <translation>Trước</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Tiếp theo</translation>
+            <translation>Tiếp</translation>
         </message>
     </context>
     <context>
@@ -4147,8 +4155,8 @@
             <translation>Đơn xin tệp mới</translation>
         </message>
         <message>
-            <source>Create and copy link</source>
-            <translation>Tạo và sao chép liên kết</translation>
+            <source>Create</source>
+            <translation>Tạo</translation>
         </message>
         <message>
             <source>Files will be uploaded to %1. Contributors see the display name and request details.</source>
@@ -4403,11 +4411,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Trước đó</translation>
+            <translation>Trước</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Tiếp theo</translation>
+            <translation>Tiếp</translation>
         </message>
         <message>
             <source>Text preview</source>
@@ -4481,7 +4489,7 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Trước đó</translation>
+            <translation>Trước</translation>
         </message>
         <message>
             <source>%1 of %2</source>
@@ -4489,7 +4497,7 @@
         </message>
         <message>
             <source>Next</source>
-            <translation>Tiếp theo</translation>
+            <translation>Tiếp</translation>
         </message>
         <message>
             <source>Continuous</source>
@@ -4634,11 +4642,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Trước đó</translation>
+            <translation>Trước</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Tiếp theo</translation>
+            <translation>Tiếp</translation>
         </message>
     </context>
     <context>
@@ -5011,8 +5019,8 @@
             <translation>Lên bản tải lên</translation>
         </message>
         <message>
-            <source>Save to vault</source>
-            <translation>Cứ để kho</translation>
+            <source>Save</source>
+            <translation>Lưu</translation>
         </message>
         <message>
             <source>Edited file in Downloads</source>
@@ -5276,11 +5284,11 @@
         </message>
         <message>
             <source>All</source>
-            <translation>Tốt.</translation>
+            <translation>Tất cả</translation>
         </message>
         <message>
             <source>Clear</source>
-            <translation>Xoá chọn</translation>
+            <translation>Bỏ chọn</translation>
         </message>
         <message>
             <source>Actions</source>
@@ -5416,11 +5424,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Trước đó</translation>
+            <translation>Trước</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Tiếp theo</translation>
+            <translation>Tiếp</translation>
         </message>
         <message>
             <source>Discard shared files</source>
@@ -6006,7 +6014,7 @@ Hãy đóng rồi mở lại ứng dụng.</translation>
         </message>
         <message>
             <source>Run queue</source>
-            <translation>Đặt hàng chạy</translation>
+            <translation>Chạy hàng đợi</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
@@ -6108,7 +6116,11 @@ Hãy đóng rồi mở lại ứng dụng.</translation>
             <source>Unlock offline storage to use the transfer queue.</source>
             <translation>Khóa lưu trữ không hoạt động để sử dụng hàng chuyển giao.</translation>
         </message>
-    </context>
+        <message>
+        <source>Pause queue</source>
+        <translation>Tạm dừng hàng đợi</translation>
+    </message>
+</context>
     <context>
         <name>UploadDialog</name>
         <message>
@@ -6220,11 +6232,11 @@ Hãy đóng rồi mở lại ứng dụng.</translation>
         </message>
         <message>
             <source>Previous</source>
-            <translation>Trước đó</translation>
+            <translation>Trước</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Tiếp theo</translation>
+            <translation>Tiếp</translation>
         </message>
     </context>
     <context>

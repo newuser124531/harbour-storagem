@@ -568,12 +568,12 @@
             <translation>Invitar a la carpeta</translation>
         </message>
         <message>
-            <source>Open link</source>
-            <translation>Obre l’enllaç</translation>
+            <source>Open</source>
+            <translation>Obre</translation>
         </message>
         <message>
-            <source>Send invitation</source>
-            <translation>Enviar una invitació</translation>
+            <source>Send</source>
+            <translation>Envia</translation>
         </message>
         <message>
             <source>Public MEGA file or folder link</source>
@@ -717,7 +717,7 @@
         </message>
         <message>
             <source>Recent files</source>
-            <translation>Arxius recents</translation>
+            <translation>Fitxers recents</translation>
         </message>
         <message>
             <source>Shared</source>
@@ -729,7 +729,7 @@
         </message>
         <message>
             <source>Photos</source>
-            <translation>Fotografies</translation>
+            <translation>Fotos</translation>
         </message>
         <message>
             <source>Search</source>
@@ -756,8 +756,8 @@
             <translation>%1 seleccionat</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>Utilitzeu aquesta carpeta</translation>
+            <source>Use folder</source>
+            <translation>Usa la carpeta</translation>
         </message>
         <message>
             <source>Search files</source>
@@ -801,15 +801,15 @@
         </message>
         <message>
             <source>Incoming</source>
-            <translation>Compartits amb tu</translation>
+            <translation>Amb mi</translation>
         </message>
         <message>
             <source>Outgoing</source>
-            <translation>Compartits per tu</translation>
+            <translation>Per mi</translation>
         </message>
         <message>
             <source>Links</source>
-            <translation>Lincs</translation>
+            <translation>Enllaços</translation>
         </message>
         <message>
             <source>File Requests</source>
@@ -873,7 +873,7 @@
         </message>
         <message>
             <source>Load more</source>
-            <translation>Carrega més</translation>
+            <translation>Més</translation>
         </message>
     </context>
     <context>
@@ -1015,8 +1015,8 @@
             <translation>Tria una carpeta</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>Utilitzeu aquesta carpeta</translation>
+            <source>Use folder</source>
+            <translation>Usa la carpeta</translation>
         </message>
         <message>
             <source>Up one folder</source>
@@ -1160,7 +1160,7 @@
         </message>
         <message>
             <source>Recent files</source>
-            <translation>Arxius recents</translation>
+            <translation>Fitxers recents</translation>
         </message>
         <message>
             <source>Shared</source>
@@ -1172,13 +1172,21 @@
         </message>
         <message>
             <source>Photos</source>
-            <translation>Fotografies</translation>
+            <translation>Fotos</translation>
         </message>
         <message>
             <source>Settings</source>
             <translation>Configuració</translation>
         </message>
-    </context>
+        <message>
+        <source>Bin</source>
+        <translation>Paperera</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>Recents</translation>
+    </message>
+</context>
     <context>
         <name>EditFileRequestDialog</name>
         <message>
@@ -4154,8 +4162,8 @@
             <translation>Nova petició de fitxer</translation>
         </message>
         <message>
-            <source>Create and copy link</source>
-            <translation>Crea i copia enllaç</translation>
+            <source>Create</source>
+            <translation>Crea</translation>
         </message>
         <message>
             <source>Files will be uploaded to %1. Contributors see the display name and request details.</source>
@@ -5018,8 +5026,8 @@
             <translation>Carrega versió</translation>
         </message>
         <message>
-            <source>Save to vault</source>
-            <translation>Salvar a la bóveda</translation>
+            <source>Save</source>
+            <translation>Desa</translation>
         </message>
         <message>
             <source>Edited file in Downloads</source>
@@ -5283,7 +5291,7 @@
         </message>
         <message>
             <source>All</source>
-            <translation>Tots ells</translation>
+            <translation>Tot</translation>
         </message>
         <message>
             <source>Clear</source>
@@ -6013,7 +6021,7 @@ Tanqueu l'aplicació i torneu-la a obrir.</translation>
         </message>
         <message>
             <source>Run queue</source>
-            <translation>Reaccionar en fila</translation>
+            <translation>Inicia la cua</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
@@ -6115,7 +6123,11 @@ Tanqueu l'aplicació i torneu-la a obrir.</translation>
             <source>Unlock offline storage to use the transfer queue.</source>
             <translation>Desbloquejar el almacenament offline per utilitzar la fila de transferències.</translation>
         </message>
-    </context>
+        <message>
+        <source>Pause queue</source>
+        <translation>Posa la cua en pausa</translation>
+    </message>
+</context>
     <context>
         <name>UploadDialog</name>
         <message>

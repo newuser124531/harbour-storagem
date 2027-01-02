@@ -517,7 +517,7 @@ Item {
                 }
                 Button {
                     anchors.horizontalCenter: parent.horizontalCenter
-                    text: qsTr("Use this folder")
+                    text: qsTr("Use folder")
                     visible: workspace.pickingFolder
                     enabled: workspace.routeReady && (workspace.moveReturn ? liveAccount.canPlaceSharedMove :
                         workspace.uploadDialog ? liveAccount.canMutate : liveAccount.canSync)
@@ -542,16 +542,20 @@ Item {
                         })
                     }
                 }
-                Row {
+                Flow {
                     id: driveCommands
                     x: app.workspaceMargin
                     width: parent.width - 2*x
                     spacing: app.units(8)
                     visible: workspace.folderListing && !workspace.pickingFolder && !workspace.selecting
+                    readonly property bool sideBySide: upload.visible &&
+                        Math.ceil(searchControl.implicitWidth) + Math.ceil(upload.implicitWidth) + spacing <= width
 
                     ActionControl {
-                        width: driveCommands.width - (upload.visible ? upload.width + driveCommands.spacing : 0)
-                        text: qsTr("Search files")
+                        id: searchControl
+                        width: driveCommands.width - (driveCommands.sideBySide ? upload.width + driveCommands.spacing : 0)
+                        text: qsTr("Search")
+                        Accessible.name: qsTr("Search files")
                         kind: "search"
                         leading: true
                         cornerRadius: app.units(8)
@@ -562,7 +566,7 @@ Item {
                     }
                     ActionControl {
                         id: upload
-                        width: Math.min(implicitWidth, driveCommands.width * 0.38)
+                        width: driveCommands.sideBySide ? Math.ceil(implicitWidth) : driveCommands.width
                         visible: workspace.writableFolder
                         text: qsTr("Upload")
                         kind: "plus"
@@ -790,7 +794,7 @@ Item {
                     spacing: Theme.paddingSmall
                     visible: workspace.routeReady && (workspace.pickingFolder ? liveAccount.hasNext || liveAccount.hasPrevious :
                              liveAccount.canAppendBrowserPage || liveAccount.earlierBrowserWindow)
-                    Button {
+                    ActionControl {
                         width: (parent.width - parent.spacing) / 2
                         text: qsTr("Previous")
                         enabled: (workspace.pickingFolder ? liveAccount.hasPrevious : liveAccount.earlierBrowserWindow) &&
@@ -802,7 +806,7 @@ Item {
                             } else workspace.scrollPage(false)
                         }
                     }
-                    Button {
+                    ActionControl {
                         width: (parent.width - parent.spacing) / 2
                         text: workspace.pickingFolder ? qsTr("Next") : qsTr("Load more")
                         enabled: (workspace.pickingFolder ? liveAccount.hasNext : liveAccount.canAppendBrowserPage) && !liveAccount.busy

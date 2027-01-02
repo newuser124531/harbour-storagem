@@ -135,12 +135,13 @@ Page {
                     detail: qsTr("Check cloud destination")
                     onClicked: forgetCopy.execute(title, function() { liveAccount.resumeFolderCopy(true) })
                 }
-                Button {
+                ActionControl {
                     anchors.horizontalCenter: parent.horizontalCenter
                     width: parent.width - 2 * Theme.horizontalPageMargin
                     visible: page.rows.length > 0 || liveAccount.queueRunning
                     enabled: liveAccount.queueRunning || liveAccount.canSync
-                    text: liveAccount.queueRunning ? qsTr("Pause after active files") : qsTr("Run queue")
+                    text: liveAccount.queueRunning ? qsTr("Pause queue") : qsTr("Run queue")
+                    Accessible.description: liveAccount.queueRunning ? qsTr("Pause after active files") : ""
                     onClicked: {
                         if (liveAccount.queueRunning) liveAccount.pauseTransferQueue()
                         else liveAccount.runTransferQueue()

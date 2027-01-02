@@ -568,12 +568,12 @@
             <translation>Kutsuge üles kaavama</translation>
         </message>
         <message>
-            <source>Open link</source>
-            <translation>Ava link</translation>
+            <source>Open</source>
+            <translation>Ava</translation>
         </message>
         <message>
-            <source>Send invitation</source>
-            <translation>Küsi kutsu</translation>
+            <source>Send</source>
+            <translation>Saada</translation>
         </message>
         <message>
             <source>Public MEGA file or folder link</source>
@@ -729,7 +729,7 @@
         </message>
         <message>
             <source>Photos</source>
-            <translation>Fotoid</translation>
+            <translation>Fotod</translation>
         </message>
         <message>
             <source>Search</source>
@@ -756,8 +756,8 @@
             <translation>%1 valitud</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>Kasuta seda kaarti</translation>
+            <source>Use folder</source>
+            <translation>Kasuta kausta</translation>
         </message>
         <message>
             <source>Search files</source>
@@ -801,15 +801,15 @@
         </message>
         <message>
             <source>Incoming</source>
-            <translation>Sinuga jagatud</translation>
+            <translation>Minuga</translation>
         </message>
         <message>
             <source>Outgoing</source>
-            <translation>Sinu jagatud</translation>
+            <translation>Minult</translation>
         </message>
         <message>
             <source>Links</source>
-            <translation>Võtmed</translation>
+            <translation>Lingid</translation>
         </message>
         <message>
             <source>File Requests</source>
@@ -873,7 +873,7 @@
         </message>
         <message>
             <source>Load more</source>
-            <translation>Lisaseadmine</translation>
+            <translation>Laadi juurde</translation>
         </message>
     </context>
     <context>
@@ -1015,8 +1015,8 @@
             <translation>Vali kaust</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>Kasuta seda kaarti</translation>
+            <source>Use folder</source>
+            <translation>Kasuta kausta</translation>
         </message>
         <message>
             <source>Up one folder</source>
@@ -1172,13 +1172,21 @@
         </message>
         <message>
             <source>Photos</source>
-            <translation>Fotoid</translation>
+            <translation>Fotod</translation>
         </message>
         <message>
             <source>Settings</source>
             <translation>Seaded</translation>
         </message>
-    </context>
+        <message>
+        <source>Bin</source>
+        <translation>Prügikast</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>Hiljutised</translation>
+    </message>
+</context>
     <context>
         <name>EditFileRequestDialog</name>
         <message>
@@ -4154,8 +4162,8 @@
             <translation>Uus faili taotlus</translation>
         </message>
         <message>
-            <source>Create and copy link</source>
-            <translation>Loe ja kopeeri linkit</translation>
+            <source>Create</source>
+            <translation>Loo</translation>
         </message>
         <message>
             <source>Files will be uploaded to %1. Contributors see the display name and request details.</source>
@@ -5018,8 +5026,8 @@
             <translation>Laadige versioon</translation>
         </message>
         <message>
-            <source>Save to vault</source>
-            <translation>Hoidke vaevusesse</translation>
+            <source>Save</source>
+            <translation>Salvesta</translation>
         </message>
         <message>
             <source>Edited file in Downloads</source>
@@ -6013,7 +6021,7 @@ Sulgege rakendus ja avage see uuesti.</translation>
         </message>
         <message>
             <source>Run queue</source>
-            <translation>Käivitada järjekord</translation>
+            <translation>Käivita järjekord</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
@@ -6115,7 +6123,11 @@ Sulgege rakendus ja avage see uuesti.</translation>
             <source>Unlock offline storage to use the transfer queue.</source>
             <translation>Lase lahti offline ladustamine, et kasutada üleandmise järjekorda.</translation>
         </message>
-    </context>
+        <message>
+        <source>Pause queue</source>
+        <translation>Peata järjekord</translation>
+    </message>
+</context>
     <context>
         <name>UploadDialog</name>
         <message>

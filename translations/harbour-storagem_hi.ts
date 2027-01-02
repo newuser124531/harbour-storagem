@@ -568,12 +568,12 @@
             <translation>फ़ोल्डर में आमंत्रण</translation>
         </message>
         <message>
-            <source>Open link</source>
-            <translation>लिंक खोलें</translation>
+            <source>Open</source>
+            <translation>खोलें</translation>
         </message>
         <message>
-            <source>Send invitation</source>
-            <translation>निमंत्रण भेजें</translation>
+            <source>Send</source>
+            <translation>भेजें</translation>
         </message>
         <message>
             <source>Public MEGA file or folder link</source>
@@ -717,7 +717,7 @@
         </message>
         <message>
             <source>Recent files</source>
-            <translation>हालिया फ़ाइलें</translation>
+            <translation>हाल की फ़ाइलें</translation>
         </message>
         <message>
             <source>Shared</source>
@@ -756,8 +756,8 @@
             <translation>%1 चयनित</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>इस फ़ोल्डर का उपयोग करें</translation>
+            <source>Use folder</source>
+            <translation>फ़ोल्डर इस्तेमाल करें</translation>
         </message>
         <message>
             <source>Search files</source>
@@ -801,11 +801,11 @@
         </message>
         <message>
             <source>Incoming</source>
-            <translation>आपके साथ साझा की गई</translation>
+            <translation>मेरे साथ</translation>
         </message>
         <message>
             <source>Outgoing</source>
-            <translation>आपकी साझा की गई</translation>
+            <translation>मेरी ओर से</translation>
         </message>
         <message>
             <source>Links</source>
@@ -873,7 +873,7 @@
         </message>
         <message>
             <source>Load more</source>
-            <translation>अधिक लोड करें</translation>
+            <translation>और दिखाएँ</translation>
         </message>
     </context>
     <context>
@@ -1015,8 +1015,8 @@
             <translation>फ़ोल्डर चुनें</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>इस फ़ोल्डर का उपयोग करें</translation>
+            <source>Use folder</source>
+            <translation>फ़ोल्डर इस्तेमाल करें</translation>
         </message>
         <message>
             <source>Up one folder</source>
@@ -1160,7 +1160,7 @@
         </message>
         <message>
             <source>Recent files</source>
-            <translation>हालिया फ़ाइलें</translation>
+            <translation>हाल की फ़ाइलें</translation>
         </message>
         <message>
             <source>Shared</source>
@@ -1178,7 +1178,15 @@
             <source>Settings</source>
             <translation>सेटिंग्स</translation>
         </message>
-    </context>
+        <message>
+        <source>Bin</source>
+        <translation>कूड़ेदान</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>हाल के</translation>
+    </message>
+</context>
     <context>
         <name>EditFileRequestDialog</name>
         <message>
@@ -4154,8 +4162,8 @@
             <translation>नई फ़ाइल अनुरोध</translation>
         </message>
         <message>
-            <source>Create and copy link</source>
-            <translation>लिंक बनाएं और कॉपी करें</translation>
+            <source>Create</source>
+            <translation>बनाएँ</translation>
         </message>
         <message>
             <source>Files will be uploaded to %1. Contributors see the display name and request details.</source>
@@ -5018,8 +5026,8 @@
             <translation>अपलोड संस्करण</translation>
         </message>
         <message>
-            <source>Save to vault</source>
-            <translation>वॉल्ट में सहेजें</translation>
+            <source>Save</source>
+            <translation>सहेजें</translation>
         </message>
         <message>
             <source>Edited file in Downloads</source>
@@ -5283,15 +5291,15 @@
         </message>
         <message>
             <source>All</source>
-            <translation>सब</translation>
+            <translation>सभी</translation>
         </message>
         <message>
             <source>Clear</source>
-            <translation>हटाएँ</translation>
+            <translation>चयन हटाएँ</translation>
         </message>
         <message>
             <source>Actions</source>
-            <translation>कार्रवाइयाँ</translation>
+            <translation>कार्रवाई</translation>
         </message>
     </context>
     <context>
@@ -6013,7 +6021,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Run queue</source>
-            <translation>कतार चलाएँ</translation>
+            <translation>कतार शुरू करें</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
@@ -6115,7 +6123,11 @@ Close and reopen the app.</source>
             <source>Unlock offline storage to use the transfer queue.</source>
             <translation>स्थानांतरण कतार का उपयोग करने के लिए ऑफ़लाइन भंडारण अनलॉक करें।</translation>
         </message>
-    </context>
+        <message>
+        <source>Pause queue</source>
+        <translation>कतार रोकें</translation>
+    </message>
+</context>
     <context>
         <name>UploadDialog</name>
         <message>

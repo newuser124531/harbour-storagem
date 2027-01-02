@@ -38,10 +38,14 @@ REQUIRE_TRANSLATION = {
     'No matching transfers.', 'Reset default folders', 'Single page', 'Transfer type',
 }
 DISTINCT_ACTIONS = (
+    (('CloudActionDialog', 'Open'), ('CloudActionDialog', 'Send')),
+    (('CloudWorkspace', 'Incoming'), ('CloudWorkspace', 'Outgoing')),
     (('CloudWorkspace', 'Upload'), ('SaveDownloadDialog', 'Download')),
     (('DeviceCentrePage', 'Pause backup'), ('DeviceCentrePage', 'Resume backup')),
     (('FileActionDialog', 'Move to Rubbish Bin'), ('FileActionDialog', 'Delete permanently')),
     (('ItemActionsPage', 'Create public link'), ('ItemActionsPage', 'Remove public link')),
+    (('SelectionControls', 'All'), ('SelectionControls', 'Clear')),
+    (('TransfersPage', 'Pause queue'), ('TransfersPage', 'Run queue')),
     (('UploadDialog', 'Select this folder'), ('UploadDialog', 'Deselect this folder')),
 )
 

@@ -568,12 +568,12 @@
             <translation>Pozvete do složky</translation>
         </message>
         <message>
-            <source>Open link</source>
-            <translation>Otevřít odkaz</translation>
+            <source>Open</source>
+            <translation>Otevřít</translation>
         </message>
         <message>
-            <source>Send invitation</source>
-            <translation>Pošlete pozvánku</translation>
+            <source>Send</source>
+            <translation>Odeslat</translation>
         </message>
         <message>
             <source>Public MEGA file or folder link</source>
@@ -717,7 +717,7 @@
         </message>
         <message>
             <source>Recent files</source>
-            <translation>Nejnovější soubory</translation>
+            <translation>Nedávné soubory</translation>
         </message>
         <message>
             <source>Shared</source>
@@ -729,7 +729,7 @@
         </message>
         <message>
             <source>Photos</source>
-            <translation>Snímky</translation>
+            <translation>Fotky</translation>
         </message>
         <message>
             <source>Search</source>
@@ -756,8 +756,8 @@
             <translation>%1 vybrané</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>Využijte tento složku</translation>
+            <source>Use folder</source>
+            <translation>Použít složku</translation>
         </message>
         <message>
             <source>Search files</source>
@@ -801,15 +801,15 @@
         </message>
         <message>
             <source>Incoming</source>
-            <translation>Sdílené se mnou</translation>
+            <translation>Se mnou</translation>
         </message>
         <message>
             <source>Outgoing</source>
-            <translation>Sdílené mnou</translation>
+            <translation>Ode mě</translation>
         </message>
         <message>
             <source>Links</source>
-            <translation>Vzájemné odkazy</translation>
+            <translation>Odkazy</translation>
         </message>
         <message>
             <source>File Requests</source>
@@ -873,7 +873,7 @@
         </message>
         <message>
             <source>Load more</source>
-            <translation>Vložte další</translation>
+            <translation>Načíst další</translation>
         </message>
     </context>
     <context>
@@ -1015,8 +1015,8 @@
             <translation>Vybrat složku</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>Využijte tento složku</translation>
+            <source>Use folder</source>
+            <translation>Použít složku</translation>
         </message>
         <message>
             <source>Up one folder</source>
@@ -1160,7 +1160,7 @@
         </message>
         <message>
             <source>Recent files</source>
-            <translation>Nejnovější soubory</translation>
+            <translation>Nedávné soubory</translation>
         </message>
         <message>
             <source>Shared</source>
@@ -1172,13 +1172,21 @@
         </message>
         <message>
             <source>Photos</source>
-            <translation>Snímky</translation>
+            <translation>Fotky</translation>
         </message>
         <message>
             <source>Settings</source>
             <translation>Nastavení</translation>
         </message>
-    </context>
+        <message>
+        <source>Bin</source>
+        <translation>Koš</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>Nedávné</translation>
+    </message>
+</context>
     <context>
         <name>EditFileRequestDialog</name>
         <message>
@@ -4161,8 +4169,8 @@
             <translation>Nová žádost o soubor</translation>
         </message>
         <message>
-            <source>Create and copy link</source>
-            <translation>Vytvořte a kopírujte odkaz</translation>
+            <source>Create</source>
+            <translation>Vytvořit</translation>
         </message>
         <message>
             <source>Files will be uploaded to %1. Contributors see the display name and request details.</source>
@@ -5025,8 +5033,8 @@
             <translation>Vložte verze</translation>
         </message>
         <message>
-            <source>Save to vault</source>
-            <translation>Ušetřete do trezoru</translation>
+            <source>Save</source>
+            <translation>Uložit</translation>
         </message>
         <message>
             <source>Edited file in Downloads</source>
@@ -5290,7 +5298,7 @@
         </message>
         <message>
             <source>All</source>
-            <translation>Všem.</translation>
+            <translation>Vše</translation>
         </message>
         <message>
             <source>Clear</source>
@@ -6020,7 +6028,7 @@ Zavřete aplikaci a znovu ji otevřete.</translation>
         </message>
         <message>
             <source>Run queue</source>
-            <translation>Vystupovací řada</translation>
+            <translation>Spustit frontu</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
@@ -6122,7 +6130,11 @@ Zavřete aplikaci a znovu ji otevřete.</translation>
             <source>Unlock offline storage to use the transfer queue.</source>
             <translation>Odemkněte offline ukládání, abyste mohli použít přenosovou řadu.</translation>
         </message>
-    </context>
+        <message>
+        <source>Pause queue</source>
+        <translation>Pozastavit frontu</translation>
+    </message>
+</context>
     <context>
         <name>UploadDialog</name>
         <message>

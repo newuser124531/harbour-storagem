@@ -568,12 +568,12 @@
             <translation>폴더에 초청</translation>
         </message>
         <message>
-            <source>Open link</source>
-            <translation>링크 열기</translation>
+            <source>Open</source>
+            <translation>열기</translation>
         </message>
         <message>
-            <source>Send invitation</source>
-            <translation>초대장을 보내</translation>
+            <source>Send</source>
+            <translation>보내기</translation>
         </message>
         <message>
             <source>Public MEGA file or folder link</source>
@@ -721,7 +721,7 @@
         </message>
         <message>
             <source>Shared</source>
-            <translation>공유됨</translation>
+            <translation>공유</translation>
         </message>
         <message>
             <source>Rubbish Bin</source>
@@ -756,8 +756,8 @@
             <translation>%1 선택</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>이 폴더를 사용</translation>
+            <source>Use folder</source>
+            <translation>이 폴더 사용</translation>
         </message>
         <message>
             <source>Search files</source>
@@ -801,11 +801,11 @@
         </message>
         <message>
             <source>Incoming</source>
-            <translation>나에게 공유됨</translation>
+            <translation>받은 공유</translation>
         </message>
         <message>
             <source>Outgoing</source>
-            <translation>내가 공유함</translation>
+            <translation>보낸 공유</translation>
         </message>
         <message>
             <source>Links</source>
@@ -873,7 +873,7 @@
         </message>
         <message>
             <source>Load more</source>
-            <translation>더 많이 로드</translation>
+            <translation>더 보기</translation>
         </message>
     </context>
     <context>
@@ -1015,8 +1015,8 @@
             <translation>폴더 고르기</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>이 폴더를 사용</translation>
+            <source>Use folder</source>
+            <translation>이 폴더 사용</translation>
         </message>
         <message>
             <source>Up one folder</source>
@@ -1164,7 +1164,7 @@
         </message>
         <message>
             <source>Shared</source>
-            <translation>공유됨</translation>
+            <translation>공유</translation>
         </message>
         <message>
             <source>Rubbish Bin</source>
@@ -1178,7 +1178,15 @@
             <source>Settings</source>
             <translation>설정</translation>
         </message>
-    </context>
+        <message>
+        <source>Bin</source>
+        <translation>휴지통</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>최근</translation>
+    </message>
+</context>
     <context>
         <name>EditFileRequestDialog</name>
         <message>
@@ -4147,8 +4155,8 @@
             <translation>새로운 파일 요청</translation>
         </message>
         <message>
-            <source>Create and copy link</source>
-            <translation>링크를 생성하고 복사</translation>
+            <source>Create</source>
+            <translation>만들기</translation>
         </message>
         <message>
             <source>Files will be uploaded to %1. Contributors see the display name and request details.</source>
@@ -5011,8 +5019,8 @@
             <translation>버전 업로드</translation>
         </message>
         <message>
-            <source>Save to vault</source>
-            <translation>밸브에 저장</translation>
+            <source>Save</source>
+            <translation>저장</translation>
         </message>
         <message>
             <source>Edited file in Downloads</source>
@@ -5276,7 +5284,7 @@
         </message>
         <message>
             <source>All</source>
-            <translation>모두</translation>
+            <translation>전체</translation>
         </message>
         <message>
             <source>Clear</source>
@@ -6006,7 +6014,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Run queue</source>
-            <translation>행렬 실행</translation>
+            <translation>대기열 시작</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
@@ -6108,7 +6116,11 @@ Close and reopen the app.</source>
             <source>Unlock offline storage to use the transfer queue.</source>
             <translation>전송 줄을 사용하기 위해 오프라인 저장소를 잠금 해제합니다.</translation>
         </message>
-    </context>
+        <message>
+        <source>Pause queue</source>
+        <translation>대기열 일시 정지</translation>
+    </message>
+</context>
     <context>
         <name>UploadDialog</name>
         <message>

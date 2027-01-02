@@ -167,11 +167,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Späť</translation>
+            <translation>Predošlé</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Ďalej</translation>
+            <translation>Ďalšie</translation>
         </message>
         <message>
             <source>Nothing to show</source>
@@ -346,11 +346,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Späť</translation>
+            <translation>Predošlé</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Ďalej</translation>
+            <translation>Ďalšie</translation>
         </message>
         <message>
             <source>No albums</source>
@@ -568,12 +568,12 @@
             <translation>Pozvite do priečinku</translation>
         </message>
         <message>
-            <source>Open link</source>
-            <translation>Otvoriť odkaz</translation>
+            <source>Open</source>
+            <translation>Otvoriť</translation>
         </message>
         <message>
-            <source>Send invitation</source>
-            <translation>Pošlite pozvanie</translation>
+            <source>Send</source>
+            <translation>Odoslať</translation>
         </message>
         <message>
             <source>Public MEGA file or folder link</source>
@@ -717,7 +717,7 @@
         </message>
         <message>
             <source>Recent files</source>
-            <translation>Nováhy súbory</translation>
+            <translation>Nedávne súbory</translation>
         </message>
         <message>
             <source>Shared</source>
@@ -729,7 +729,7 @@
         </message>
         <message>
             <source>Photos</source>
-            <translation>Snímky</translation>
+            <translation>Fotky</translation>
         </message>
         <message>
             <source>Search</source>
@@ -756,8 +756,8 @@
             <translation>%1 vybrané</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>Využite tento priebeh</translation>
+            <source>Use folder</source>
+            <translation>Použiť priečinok</translation>
         </message>
         <message>
             <source>Search files</source>
@@ -801,15 +801,15 @@
         </message>
         <message>
             <source>Incoming</source>
-            <translation>Zdieľané so mnou</translation>
+            <translation>So mnou</translation>
         </message>
         <message>
             <source>Outgoing</source>
-            <translation>Zdieľané mnou</translation>
+            <translation>Odo mňa</translation>
         </message>
         <message>
             <source>Links</source>
-            <translation>Vzájomné prepojenia</translation>
+            <translation>Odkazy</translation>
         </message>
         <message>
             <source>File Requests</source>
@@ -865,15 +865,15 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Späť</translation>
+            <translation>Predošlé</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Ďalej</translation>
+            <translation>Ďalšie</translation>
         </message>
         <message>
             <source>Load more</source>
-            <translation>Naložiť viac</translation>
+            <translation>Načítať ďalšie</translation>
         </message>
     </context>
     <context>
@@ -949,11 +949,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Späť</translation>
+            <translation>Predošlé</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Ďalej</translation>
+            <translation>Ďalšie</translation>
         </message>
         <message>
             <source>Device Centre</source>
@@ -1015,8 +1015,8 @@
             <translation>Vybrať priečinok</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>Využite tento priebeh</translation>
+            <source>Use folder</source>
+            <translation>Použiť priečinok</translation>
         </message>
         <message>
             <source>Up one folder</source>
@@ -1160,7 +1160,7 @@
         </message>
         <message>
             <source>Recent files</source>
-            <translation>Nováhy súbory</translation>
+            <translation>Nedávne súbory</translation>
         </message>
         <message>
             <source>Shared</source>
@@ -1172,13 +1172,21 @@
         </message>
         <message>
             <source>Photos</source>
-            <translation>Snímky</translation>
+            <translation>Fotky</translation>
         </message>
         <message>
             <source>Settings</source>
             <translation>Nastavenia</translation>
         </message>
-    </context>
+        <message>
+        <source>Bin</source>
+        <translation>Kôš</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>Nedávne</translation>
+    </message>
+</context>
     <context>
         <name>EditFileRequestDialog</name>
         <message>
@@ -1507,11 +1515,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Späť</translation>
+            <translation>Predošlé</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Ďalej</translation>
+            <translation>Ďalšie</translation>
         </message>
     </context>
     <context>
@@ -4161,8 +4169,8 @@
             <translation>Žiadosť o nový súbor</translation>
         </message>
         <message>
-            <source>Create and copy link</source>
-            <translation>Vytvor a skopírovať odkaz</translation>
+            <source>Create</source>
+            <translation>Vytvoriť</translation>
         </message>
         <message>
             <source>Files will be uploaded to %1. Contributors see the display name and request details.</source>
@@ -4417,11 +4425,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Späť</translation>
+            <translation>Predošlé</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Ďalej</translation>
+            <translation>Ďalšie</translation>
         </message>
         <message>
             <source>Text preview</source>
@@ -4495,7 +4503,7 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Späť</translation>
+            <translation>Predošlé</translation>
         </message>
         <message>
             <source>%1 of %2</source>
@@ -4503,7 +4511,7 @@
         </message>
         <message>
             <source>Next</source>
-            <translation>Ďalej</translation>
+            <translation>Ďalšie</translation>
         </message>
         <message>
             <source>Continuous</source>
@@ -4648,11 +4656,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Späť</translation>
+            <translation>Predošlé</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Ďalej</translation>
+            <translation>Ďalšie</translation>
         </message>
     </context>
     <context>
@@ -5025,8 +5033,8 @@
             <translation>Vložte verziu</translation>
         </message>
         <message>
-            <source>Save to vault</source>
-            <translation>Ušetriť do trezoru</translation>
+            <source>Save</source>
+            <translation>Uložiť</translation>
         </message>
         <message>
             <source>Edited file in Downloads</source>
@@ -5290,7 +5298,7 @@
         </message>
         <message>
             <source>All</source>
-            <translation>Všade</translation>
+            <translation>Všetko</translation>
         </message>
         <message>
             <source>Clear</source>
@@ -5430,11 +5438,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Späť</translation>
+            <translation>Predošlé</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Ďalej</translation>
+            <translation>Ďalšie</translation>
         </message>
         <message>
             <source>Discard shared files</source>
@@ -6020,7 +6028,7 @@ Zatvorte aplikáciu a znova ju otvorte.</translation>
         </message>
         <message>
             <source>Run queue</source>
-            <translation>Vystúpi do čele</translation>
+            <translation>Spustiť front</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
@@ -6122,7 +6130,11 @@ Zatvorte aplikáciu a znova ju otvorte.</translation>
             <source>Unlock offline storage to use the transfer queue.</source>
             <translation>Odblokovať neplánované úložište na použitie prevodovej riadku.</translation>
         </message>
-    </context>
+        <message>
+        <source>Pause queue</source>
+        <translation>Pozastaviť front</translation>
+    </message>
+</context>
     <context>
         <name>UploadDialog</name>
         <message>
@@ -6234,11 +6246,11 @@ Zatvorte aplikáciu a znova ju otvorte.</translation>
         </message>
         <message>
             <source>Previous</source>
-            <translation>Späť</translation>
+            <translation>Predošlé</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Ďalej</translation>
+            <translation>Ďalšie</translation>
         </message>
     </context>
     <context>

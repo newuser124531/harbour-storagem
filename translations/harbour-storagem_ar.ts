@@ -568,12 +568,12 @@
             <translation>دعوة إلى المجلد</translation>
         </message>
         <message>
-            <source>Open link</source>
-            <translation>فتح الرابط</translation>
+            <source>Open</source>
+            <translation>فتح</translation>
         </message>
         <message>
-            <source>Send invitation</source>
-            <translation>أرسل دعوة</translation>
+            <source>Send</source>
+            <translation>إرسال</translation>
         </message>
         <message>
             <source>Public MEGA file or folder link</source>
@@ -717,7 +717,7 @@
         </message>
         <message>
             <source>Recent files</source>
-            <translation>ملفات حديثة</translation>
+            <translation>الملفات الأخيرة</translation>
         </message>
         <message>
             <source>Shared</source>
@@ -756,8 +756,8 @@
             <translation>%1 تم اختيارها</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>استخدم هذا المجلد</translation>
+            <source>Use folder</source>
+            <translation>استخدام المجلد</translation>
         </message>
         <message>
             <source>Search files</source>
@@ -801,11 +801,11 @@
         </message>
         <message>
             <source>Incoming</source>
-            <translation>مشاركة معك</translation>
+            <translation>معي</translation>
         </message>
         <message>
             <source>Outgoing</source>
-            <translation>مشاركة بواسطتك</translation>
+            <translation>منّي</translation>
         </message>
         <message>
             <source>Links</source>
@@ -873,7 +873,7 @@
         </message>
         <message>
             <source>Load more</source>
-            <translation>إضافة المزيد</translation>
+            <translation>تحميل المزيد</translation>
         </message>
     </context>
     <context>
@@ -1015,8 +1015,8 @@
             <translation>اختيار مجلد</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>استخدم هذا المجلد</translation>
+            <source>Use folder</source>
+            <translation>استخدام المجلد</translation>
         </message>
         <message>
             <source>Up one folder</source>
@@ -1156,11 +1156,11 @@
         <name>DriveShortcuts</name>
         <message>
             <source>Favourites</source>
-            <translation>المفضّلة</translation>
+            <translation>المفضلة</translation>
         </message>
         <message>
             <source>Recent files</source>
-            <translation>ملفات حديثة</translation>
+            <translation>الملفات الأخيرة</translation>
         </message>
         <message>
             <source>Shared</source>
@@ -1178,7 +1178,15 @@
             <source>Settings</source>
             <translation>الإعدادات</translation>
         </message>
-    </context>
+        <message>
+        <source>Bin</source>
+        <translation>المحذوفات</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>الأخيرة</translation>
+    </message>
+</context>
     <context>
         <name>EditFileRequestDialog</name>
         <message>
@@ -4182,8 +4190,8 @@
             <translation>طلب ملف جديد</translation>
         </message>
         <message>
-            <source>Create and copy link</source>
-            <translation>إعداد ونسخ الرابط</translation>
+            <source>Create</source>
+            <translation>إنشاء</translation>
         </message>
         <message>
             <source>Files will be uploaded to %1. Contributors see the display name and request details.</source>
@@ -5046,8 +5054,8 @@
             <translation>إصدار تحميل</translation>
         </message>
         <message>
-            <source>Save to vault</source>
-            <translation>إبق في الصندوق</translation>
+            <source>Save</source>
+            <translation>حفظ</translation>
         </message>
         <message>
             <source>Edited file in Downloads</source>
@@ -5311,7 +5319,7 @@
         </message>
         <message>
             <source>All</source>
-            <translation>كلّهم</translation>
+            <translation>الكل</translation>
         </message>
         <message>
             <source>Clear</source>
@@ -5319,7 +5327,7 @@
         </message>
         <message>
             <source>Actions</source>
-            <translation>الإجراءات</translation>
+            <translation>إجراءات</translation>
         </message>
     </context>
     <context>
@@ -6041,7 +6049,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Run queue</source>
-            <translation>أطلقوا صف</translation>
+            <translation>تشغيل القائمة</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
@@ -6143,7 +6151,11 @@ Close and reopen the app.</source>
             <source>Unlock offline storage to use the transfer queue.</source>
             <translation>إفتح التخزين غير المفعول لاستخدام صف النقل</translation>
         </message>
-    </context>
+        <message>
+        <source>Pause queue</source>
+        <translation>إيقاف القائمة مؤقتًا</translation>
+    </message>
+</context>
     <context>
         <name>UploadDialog</name>
         <message>

@@ -568,12 +568,12 @@
             <translation>دعوت به پوشه</translation>
         </message>
         <message>
-            <source>Open link</source>
-            <translation>باز کردن پیوند</translation>
+            <source>Open</source>
+            <translation>باز کردن</translation>
         </message>
         <message>
-            <source>Send invitation</source>
-            <translation>دعوت نامه بفرستید</translation>
+            <source>Send</source>
+            <translation>ارسال</translation>
         </message>
         <message>
             <source>Public MEGA file or folder link</source>
@@ -717,7 +717,7 @@
         </message>
         <message>
             <source>Recent files</source>
-            <translation>فایل های اخیر</translation>
+            <translation>پرونده‌های اخیر</translation>
         </message>
         <message>
             <source>Shared</source>
@@ -729,7 +729,7 @@
         </message>
         <message>
             <source>Photos</source>
-            <translation>عکس ها</translation>
+            <translation>عکس‌ها</translation>
         </message>
         <message>
             <source>Search</source>
@@ -756,8 +756,8 @@
             <translation>%1 انتخاب شده</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>از این پوشه استفاده کنید</translation>
+            <source>Use folder</source>
+            <translation>استفاده از پوشه</translation>
         </message>
         <message>
             <source>Search files</source>
@@ -801,15 +801,15 @@
         </message>
         <message>
             <source>Incoming</source>
-            <translation>با شما به اشتراک گذاشته‌شده</translation>
+            <translation>با من</translation>
         </message>
         <message>
             <source>Outgoing</source>
-            <translation>توسط شما به اشتراک گذاشته‌شده</translation>
+            <translation>از طرف من</translation>
         </message>
         <message>
             <source>Links</source>
-            <translation>لینک ها</translation>
+            <translation>پیوندها</translation>
         </message>
         <message>
             <source>File Requests</source>
@@ -873,7 +873,7 @@
         </message>
         <message>
             <source>Load more</source>
-            <translation>باردار شدن بیشتر</translation>
+            <translation>نمایش بیشتر</translation>
         </message>
     </context>
     <context>
@@ -1015,8 +1015,8 @@
             <translation>انتخاب پوشه</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>از این پوشه استفاده کنید</translation>
+            <source>Use folder</source>
+            <translation>استفاده از پوشه</translation>
         </message>
         <message>
             <source>Up one folder</source>
@@ -1156,11 +1156,11 @@
         <name>DriveShortcuts</name>
         <message>
             <source>Favourites</source>
-            <translation>موارد دلخواه</translation>
+            <translation>علاقه‌مندی‌ها</translation>
         </message>
         <message>
             <source>Recent files</source>
-            <translation>فایل های اخیر</translation>
+            <translation>پرونده‌های اخیر</translation>
         </message>
         <message>
             <source>Shared</source>
@@ -1172,13 +1172,21 @@
         </message>
         <message>
             <source>Photos</source>
-            <translation>عکس ها</translation>
+            <translation>عکس‌ها</translation>
         </message>
         <message>
             <source>Settings</source>
             <translation>تنظیمات</translation>
         </message>
-    </context>
+        <message>
+        <source>Bin</source>
+        <translation>سطل زباله</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>اخیر</translation>
+    </message>
+</context>
     <context>
         <name>EditFileRequestDialog</name>
         <message>
@@ -4147,8 +4155,8 @@
             <translation>درخواست فایل جدید</translation>
         </message>
         <message>
-            <source>Create and copy link</source>
-            <translation>ایجاد و کپی کردن لینک</translation>
+            <source>Create</source>
+            <translation>ایجاد</translation>
         </message>
         <message>
             <source>Files will be uploaded to %1. Contributors see the display name and request details.</source>
@@ -5011,8 +5019,8 @@
             <translation>نسخه اپلوډ</translation>
         </message>
         <message>
-            <source>Save to vault</source>
-            <translation>پس انداز به خزانه</translation>
+            <source>Save</source>
+            <translation>ذخیره</translation>
         </message>
         <message>
             <source>Edited file in Downloads</source>
@@ -5280,7 +5288,7 @@
         </message>
         <message>
             <source>Clear</source>
-            <translation>پاک کردن</translation>
+            <translation>لغو انتخاب</translation>
         </message>
         <message>
             <source>Actions</source>
@@ -6006,7 +6014,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Run queue</source>
-            <translation>قطار اجرا کنید</translation>
+            <translation>اجرای صف</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
@@ -6108,7 +6116,11 @@ Close and reopen the app.</source>
             <source>Unlock offline storage to use the transfer queue.</source>
             <translation>ذخیره سازی غیر فعال را باز کنید تا از صف انتقال استفاده کنید.</translation>
         </message>
-    </context>
+        <message>
+        <source>Pause queue</source>
+        <translation>مکث صف</translation>
+    </message>
+</context>
     <context>
         <name>UploadDialog</name>
         <message>

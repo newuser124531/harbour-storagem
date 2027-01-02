@@ -167,11 +167,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>上一项</translation>
+            <translation>上一页</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>下一项</translation>
+            <translation>下一页</translation>
         </message>
         <message>
             <source>Nothing to show</source>
@@ -346,11 +346,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>上一项</translation>
+            <translation>上一页</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>下一项</translation>
+            <translation>下一页</translation>
         </message>
         <message>
             <source>No albums</source>
@@ -568,12 +568,12 @@
             <translation>邀请到文件夹</translation>
         </message>
         <message>
-            <source>Open link</source>
-            <translation>打开链接</translation>
+            <source>Open</source>
+            <translation>打开</translation>
         </message>
         <message>
-            <source>Send invitation</source>
-            <translation>发送邀请</translation>
+            <source>Send</source>
+            <translation>发送</translation>
         </message>
         <message>
             <source>Public MEGA file or folder link</source>
@@ -756,8 +756,8 @@
             <translation>%1 选择</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>使用这个文件夹</translation>
+            <source>Use folder</source>
+            <translation>使用此文件夹</translation>
         </message>
         <message>
             <source>Search files</source>
@@ -801,11 +801,11 @@
         </message>
         <message>
             <source>Incoming</source>
-            <translation>别人共享给我</translation>
+            <translation>收到的共享</translation>
         </message>
         <message>
             <source>Outgoing</source>
-            <translation>我共享给别人</translation>
+            <translation>发出的共享</translation>
         </message>
         <message>
             <source>Links</source>
@@ -865,11 +865,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>上一项</translation>
+            <translation>上一页</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>下一项</translation>
+            <translation>下一页</translation>
         </message>
         <message>
             <source>Load more</source>
@@ -949,11 +949,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>上一项</translation>
+            <translation>上一页</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>下一项</translation>
+            <translation>下一页</translation>
         </message>
         <message>
             <source>Device Centre</source>
@@ -1015,8 +1015,8 @@
             <translation>选择文件夹</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>使用这个文件夹</translation>
+            <source>Use folder</source>
+            <translation>使用此文件夹</translation>
         </message>
         <message>
             <source>Up one folder</source>
@@ -1178,7 +1178,15 @@
             <source>Settings</source>
             <translation>设置</translation>
         </message>
-    </context>
+        <message>
+        <source>Bin</source>
+        <translation>回收站</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>最近</translation>
+    </message>
+</context>
     <context>
         <name>EditFileRequestDialog</name>
         <message>
@@ -1507,11 +1515,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>上一项</translation>
+            <translation>上一页</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>下一项</translation>
+            <translation>下一页</translation>
         </message>
     </context>
     <context>
@@ -4147,8 +4155,8 @@
             <translation>新文件请求</translation>
         </message>
         <message>
-            <source>Create and copy link</source>
-            <translation>创建和复制链接</translation>
+            <source>Create</source>
+            <translation>创建</translation>
         </message>
         <message>
             <source>Files will be uploaded to %1. Contributors see the display name and request details.</source>
@@ -4403,11 +4411,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>上一项</translation>
+            <translation>上一页</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>下一项</translation>
+            <translation>下一页</translation>
         </message>
         <message>
             <source>Text preview</source>
@@ -4481,7 +4489,7 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>上一项</translation>
+            <translation>上一页</translation>
         </message>
         <message>
             <source>%1 of %2</source>
@@ -4489,7 +4497,7 @@
         </message>
         <message>
             <source>Next</source>
-            <translation>下一项</translation>
+            <translation>下一页</translation>
         </message>
         <message>
             <source>Continuous</source>
@@ -4634,11 +4642,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>上一项</translation>
+            <translation>上一页</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>下一项</translation>
+            <translation>下一页</translation>
         </message>
     </context>
     <context>
@@ -5011,8 +5019,8 @@
             <translation>上传版本</translation>
         </message>
         <message>
-            <source>Save to vault</source>
-            <translation>保存到保险箱</translation>
+            <source>Save</source>
+            <translation>保存</translation>
         </message>
         <message>
             <source>Edited file in Downloads</source>
@@ -5276,7 +5284,7 @@
         </message>
         <message>
             <source>All</source>
-            <translation>所有的</translation>
+            <translation>全选</translation>
         </message>
         <message>
             <source>Clear</source>
@@ -5416,11 +5424,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>上一项</translation>
+            <translation>上一页</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>下一项</translation>
+            <translation>下一页</translation>
         </message>
         <message>
             <source>Discard shared files</source>
@@ -6006,7 +6014,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Run queue</source>
-            <translation>运行排队</translation>
+            <translation>开始传输</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
@@ -6108,7 +6116,11 @@ Close and reopen the app.</source>
             <source>Unlock offline storage to use the transfer queue.</source>
             <translation>开启离线存储器,以使用转移队列.</translation>
         </message>
-    </context>
+        <message>
+        <source>Pause queue</source>
+        <translation>暂停队列</translation>
+    </message>
+</context>
     <context>
         <name>UploadDialog</name>
         <message>
@@ -6220,11 +6232,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Previous</source>
-            <translation>上一项</translation>
+            <translation>上一页</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>下一项</translation>
+            <translation>下一页</translation>
         </message>
     </context>
     <context>

@@ -17,7 +17,7 @@ Dialog {
         width: parent.width
         DialogHeader {
             title: dialog.writeBack ? qsTr("Update cloud file") : qsTr("Save edited copy")
-            acceptText: dialog.writeBack ? qsTr("Upload version") : qsTr("Save to vault")
+            acceptText: dialog.writeBack ? qsTranslate("CloudWorkspace", "Upload") : qsTr("Save")
         }
         TextField {
             id: name

@@ -167,7 +167,7 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Sebelumnya</translation>
+            <translation>Sebelum</translation>
         </message>
         <message>
             <source>Next</source>
@@ -346,7 +346,7 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Sebelumnya</translation>
+            <translation>Sebelum</translation>
         </message>
         <message>
             <source>Next</source>
@@ -568,12 +568,12 @@
             <translation>Undang ke folder</translation>
         </message>
         <message>
-            <source>Open link</source>
-            <translation>Buka pautan</translation>
+            <source>Open</source>
+            <translation>Buka</translation>
         </message>
         <message>
-            <source>Send invitation</source>
-            <translation>Kirim jemputan</translation>
+            <source>Send</source>
+            <translation>Hantar</translation>
         </message>
         <message>
             <source>Public MEGA file or folder link</source>
@@ -717,7 +717,7 @@
         </message>
         <message>
             <source>Recent files</source>
-            <translation>fail terkini</translation>
+            <translation>Fail terkini</translation>
         </message>
         <message>
             <source>Shared</source>
@@ -729,7 +729,7 @@
         </message>
         <message>
             <source>Photos</source>
-            <translation>Potret</translation>
+            <translation>Foto</translation>
         </message>
         <message>
             <source>Search</source>
@@ -756,8 +756,8 @@
             <translation>%1 dipilih</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>Guna folder ini</translation>
+            <source>Use folder</source>
+            <translation>Guna folder</translation>
         </message>
         <message>
             <source>Search files</source>
@@ -801,11 +801,11 @@
         </message>
         <message>
             <source>Incoming</source>
-            <translation>Dikongsi dengan anda</translation>
+            <translation>Dengan saya</translation>
         </message>
         <message>
             <source>Outgoing</source>
-            <translation>Dikongsi oleh anda</translation>
+            <translation>Oleh saya</translation>
         </message>
         <message>
             <source>Links</source>
@@ -865,7 +865,7 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Sebelumnya</translation>
+            <translation>Sebelum</translation>
         </message>
         <message>
             <source>Next</source>
@@ -873,7 +873,7 @@
         </message>
         <message>
             <source>Load more</source>
-            <translation>Bawa lagi</translation>
+            <translation>Muat lebih</translation>
         </message>
     </context>
     <context>
@@ -949,7 +949,7 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Sebelumnya</translation>
+            <translation>Sebelum</translation>
         </message>
         <message>
             <source>Next</source>
@@ -1015,8 +1015,8 @@
             <translation>Pilih folder</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>Guna folder ini</translation>
+            <source>Use folder</source>
+            <translation>Guna folder</translation>
         </message>
         <message>
             <source>Up one folder</source>
@@ -1160,7 +1160,7 @@
         </message>
         <message>
             <source>Recent files</source>
-            <translation>fail terkini</translation>
+            <translation>Fail terkini</translation>
         </message>
         <message>
             <source>Shared</source>
@@ -1172,13 +1172,21 @@
         </message>
         <message>
             <source>Photos</source>
-            <translation>Potret</translation>
+            <translation>Foto</translation>
         </message>
         <message>
             <source>Settings</source>
             <translation>Tetapan</translation>
         </message>
-    </context>
+        <message>
+        <source>Bin</source>
+        <translation>Tong sampah</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>Terkini</translation>
+    </message>
+</context>
     <context>
         <name>EditFileRequestDialog</name>
         <message>
@@ -1507,7 +1515,7 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Sebelumnya</translation>
+            <translation>Sebelum</translation>
         </message>
         <message>
             <source>Next</source>
@@ -4147,8 +4155,8 @@
             <translation>Perintah fail baru</translation>
         </message>
         <message>
-            <source>Create and copy link</source>
-            <translation>Mencipta dan menyalin pautan</translation>
+            <source>Create</source>
+            <translation>Cipta</translation>
         </message>
         <message>
             <source>Files will be uploaded to %1. Contributors see the display name and request details.</source>
@@ -4403,7 +4411,7 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Sebelumnya</translation>
+            <translation>Sebelum</translation>
         </message>
         <message>
             <source>Next</source>
@@ -4481,7 +4489,7 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Sebelumnya</translation>
+            <translation>Sebelum</translation>
         </message>
         <message>
             <source>%1 of %2</source>
@@ -4634,7 +4642,7 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Sebelumnya</translation>
+            <translation>Sebelum</translation>
         </message>
         <message>
             <source>Next</source>
@@ -5011,8 +5019,8 @@
             <translation>Upload versi</translation>
         </message>
         <message>
-            <source>Save to vault</source>
-            <translation>Simpan ke peti ais</translation>
+            <source>Save</source>
+            <translation>Simpan</translation>
         </message>
         <message>
             <source>Edited file in Downloads</source>
@@ -5276,7 +5284,7 @@
         </message>
         <message>
             <source>All</source>
-            <translation>semua</translation>
+            <translation>Semua</translation>
         </message>
         <message>
             <source>Clear</source>
@@ -5416,7 +5424,7 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Sebelumnya</translation>
+            <translation>Sebelum</translation>
         </message>
         <message>
             <source>Next</source>
@@ -6006,7 +6014,7 @@ Tutup dan buka semula aplikasi.</translation>
         </message>
         <message>
             <source>Run queue</source>
-            <translation>Berjalan antrian</translation>
+            <translation>Mulakan baris gilir</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
@@ -6108,7 +6116,11 @@ Tutup dan buka semula aplikasi.</translation>
             <source>Unlock offline storage to use the transfer queue.</source>
             <translation>Membuka storan offline untuk menggunakan barisan pemindahan.</translation>
         </message>
-    </context>
+        <message>
+        <source>Pause queue</source>
+        <translation>Jeda baris gilir</translation>
+    </message>
+</context>
     <context>
         <name>UploadDialog</name>
         <message>
@@ -6220,7 +6232,7 @@ Tutup dan buka semula aplikasi.</translation>
         </message>
         <message>
             <source>Previous</source>
-            <translation>Sebelumnya</translation>
+            <translation>Sebelum</translation>
         </message>
         <message>
             <source>Next</source>

@@ -167,11 +167,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Претходно</translation>
+            <translation>Назад</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Следеће</translation>
+            <translation>Даље</translation>
         </message>
         <message>
             <source>Nothing to show</source>
@@ -346,11 +346,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Претходно</translation>
+            <translation>Назад</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Следеће</translation>
+            <translation>Даље</translation>
         </message>
         <message>
             <source>No albums</source>
@@ -568,12 +568,12 @@
             <translation>Позовите у папку</translation>
         </message>
         <message>
-            <source>Open link</source>
-            <translation>Отвори везу</translation>
+            <source>Open</source>
+            <translation>Отвори</translation>
         </message>
         <message>
-            <source>Send invitation</source>
-            <translation>Пошаљи позив.</translation>
+            <source>Send</source>
+            <translation>Пошаљи</translation>
         </message>
         <message>
             <source>Public MEGA file or folder link</source>
@@ -717,7 +717,7 @@
         </message>
         <message>
             <source>Recent files</source>
-            <translation>Недавни датотеке</translation>
+            <translation>Недавне датотеке</translation>
         </message>
         <message>
             <source>Shared</source>
@@ -729,7 +729,7 @@
         </message>
         <message>
             <source>Photos</source>
-            <translation>Фотографије</translation>
+            <translation>Слике</translation>
         </message>
         <message>
             <source>Search</source>
@@ -756,8 +756,8 @@
             <translation>%1 изабран</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>Користите овај пап</translation>
+            <source>Use folder</source>
+            <translation>Користи фасциклу</translation>
         </message>
         <message>
             <source>Search files</source>
@@ -801,15 +801,15 @@
         </message>
         <message>
             <source>Incoming</source>
-            <translation>Дељено са тобом</translation>
+            <translation>Са мном</translation>
         </message>
         <message>
             <source>Outgoing</source>
-            <translation>Делио/ла си</translation>
+            <translation>Од мене</translation>
         </message>
         <message>
             <source>Links</source>
-            <translation>Везице</translation>
+            <translation>Везе</translation>
         </message>
         <message>
             <source>File Requests</source>
@@ -865,15 +865,15 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Претходно</translation>
+            <translation>Назад</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Следеће</translation>
+            <translation>Даље</translation>
         </message>
         <message>
             <source>Load more</source>
-            <translation>Погрузи још</translation>
+            <translation>Учитај још</translation>
         </message>
     </context>
     <context>
@@ -949,11 +949,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Претходно</translation>
+            <translation>Назад</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Следеће</translation>
+            <translation>Даље</translation>
         </message>
         <message>
             <source>Device Centre</source>
@@ -1015,8 +1015,8 @@
             <translation>Изабери фасциклу</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>Користите овај пап</translation>
+            <source>Use folder</source>
+            <translation>Користи фасциклу</translation>
         </message>
         <message>
             <source>Up one folder</source>
@@ -1160,7 +1160,7 @@
         </message>
         <message>
             <source>Recent files</source>
-            <translation>Недавни датотеке</translation>
+            <translation>Недавне датотеке</translation>
         </message>
         <message>
             <source>Shared</source>
@@ -1172,13 +1172,21 @@
         </message>
         <message>
             <source>Photos</source>
-            <translation>Фотографије</translation>
+            <translation>Слике</translation>
         </message>
         <message>
             <source>Settings</source>
             <translation>Подешавања</translation>
         </message>
-    </context>
+        <message>
+        <source>Bin</source>
+        <translation>Корпа</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>Недавно</translation>
+    </message>
+</context>
     <context>
         <name>EditFileRequestDialog</name>
         <message>
@@ -1507,11 +1515,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Претходно</translation>
+            <translation>Назад</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Следеће</translation>
+            <translation>Даље</translation>
         </message>
     </context>
     <context>
@@ -4161,8 +4169,8 @@
             <translation>Позив за нови фајл</translation>
         </message>
         <message>
-            <source>Create and copy link</source>
-            <translation>Створити и копирати линк</translation>
+            <source>Create</source>
+            <translation>Направи</translation>
         </message>
         <message>
             <source>Files will be uploaded to %1. Contributors see the display name and request details.</source>
@@ -4417,11 +4425,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Претходно</translation>
+            <translation>Назад</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Следеће</translation>
+            <translation>Даље</translation>
         </message>
         <message>
             <source>Text preview</source>
@@ -4495,7 +4503,7 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Претходно</translation>
+            <translation>Назад</translation>
         </message>
         <message>
             <source>%1 of %2</source>
@@ -4503,7 +4511,7 @@
         </message>
         <message>
             <source>Next</source>
-            <translation>Следеће</translation>
+            <translation>Даље</translation>
         </message>
         <message>
             <source>Continuous</source>
@@ -4648,11 +4656,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Претходно</translation>
+            <translation>Назад</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Следеће</translation>
+            <translation>Даље</translation>
         </message>
     </context>
     <context>
@@ -5025,8 +5033,8 @@
             <translation>Верзија за преузимање</translation>
         </message>
         <message>
-            <source>Save to vault</source>
-            <translation>Склањај у трезор</translation>
+            <source>Save</source>
+            <translation>Сачувај</translation>
         </message>
         <message>
             <source>Edited file in Downloads</source>
@@ -5290,7 +5298,7 @@
         </message>
         <message>
             <source>All</source>
-            <translation>Сви су</translation>
+            <translation>Све</translation>
         </message>
         <message>
             <source>Clear</source>
@@ -5430,11 +5438,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Претходно</translation>
+            <translation>Назад</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Следеће</translation>
+            <translation>Даље</translation>
         </message>
         <message>
             <source>Discard shared files</source>
@@ -6020,7 +6028,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Run queue</source>
-            <translation>Изведите очеку</translation>
+            <translation>Покрени ред</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
@@ -6122,7 +6130,11 @@ Close and reopen the app.</source>
             <source>Unlock offline storage to use the transfer queue.</source>
             <translation>Откључи офлајн складиштење за употребу редове преноса.</translation>
         </message>
-    </context>
+        <message>
+        <source>Pause queue</source>
+        <translation>Паузирај ред</translation>
+    </message>
+</context>
     <context>
         <name>UploadDialog</name>
         <message>
@@ -6234,11 +6246,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Previous</source>
-            <translation>Претходно</translation>
+            <translation>Назад</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Следеће</translation>
+            <translation>Даље</translation>
         </message>
     </context>
     <context>

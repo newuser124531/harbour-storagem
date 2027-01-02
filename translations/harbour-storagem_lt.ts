@@ -167,11 +167,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Atgal</translation>
+            <translation>Ankstesnis</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Toliau</translation>
+            <translation>Kitas</translation>
         </message>
         <message>
             <source>Nothing to show</source>
@@ -346,11 +346,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Atgal</translation>
+            <translation>Ankstesnis</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Toliau</translation>
+            <translation>Kitas</translation>
         </message>
         <message>
             <source>No albums</source>
@@ -568,12 +568,12 @@
             <translation>Pakviesti į lentelę</translation>
         </message>
         <message>
-            <source>Open link</source>
-            <translation>Atverti nuorodą</translation>
+            <source>Open</source>
+            <translation>Atverti</translation>
         </message>
         <message>
-            <source>Send invitation</source>
-            <translation>Siųskite kvietimą</translation>
+            <source>Send</source>
+            <translation>Siųsti</translation>
         </message>
         <message>
             <source>Public MEGA file or folder link</source>
@@ -717,7 +717,7 @@
         </message>
         <message>
             <source>Recent files</source>
-            <translation>Paskutiniai failai</translation>
+            <translation>Naujausi failai</translation>
         </message>
         <message>
             <source>Shared</source>
@@ -729,7 +729,7 @@
         </message>
         <message>
             <source>Photos</source>
-            <translation>nuotraukos</translation>
+            <translation>Nuotraukos</translation>
         </message>
         <message>
             <source>Search</source>
@@ -756,8 +756,8 @@
             <translation>%1 pasirinktas</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>Pasinaudokite šiuo laidoje</translation>
+            <source>Use folder</source>
+            <translation>Naudoti aplanką</translation>
         </message>
         <message>
             <source>Search files</source>
@@ -801,15 +801,15 @@
         </message>
         <message>
             <source>Incoming</source>
-            <translation>Bendrinama su jumis</translation>
+            <translation>Su manimi</translation>
         </message>
         <message>
             <source>Outgoing</source>
-            <translation>Bendrinate jūs</translation>
+            <translation>Mano bendrinti</translation>
         </message>
         <message>
             <source>Links</source>
-            <translation>Rinkos</translation>
+            <translation>Nuorodos</translation>
         </message>
         <message>
             <source>File Requests</source>
@@ -865,15 +865,15 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Atgal</translation>
+            <translation>Ankstesnis</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Toliau</translation>
+            <translation>Kitas</translation>
         </message>
         <message>
             <source>Load more</source>
-            <translation>Įkrauti daugiau</translation>
+            <translation>Rodyti daugiau</translation>
         </message>
     </context>
     <context>
@@ -949,11 +949,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Atgal</translation>
+            <translation>Ankstesnis</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Toliau</translation>
+            <translation>Kitas</translation>
         </message>
         <message>
             <source>Device Centre</source>
@@ -1015,8 +1015,8 @@
             <translation>Pasirinkti aplanką</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>Pasinaudokite šiuo laidoje</translation>
+            <source>Use folder</source>
+            <translation>Naudoti aplanką</translation>
         </message>
         <message>
             <source>Up one folder</source>
@@ -1160,7 +1160,7 @@
         </message>
         <message>
             <source>Recent files</source>
-            <translation>Paskutiniai failai</translation>
+            <translation>Naujausi failai</translation>
         </message>
         <message>
             <source>Shared</source>
@@ -1172,13 +1172,21 @@
         </message>
         <message>
             <source>Photos</source>
-            <translation>nuotraukos</translation>
+            <translation>Nuotraukos</translation>
         </message>
         <message>
             <source>Settings</source>
             <translation>Nustatymai</translation>
         </message>
-    </context>
+        <message>
+        <source>Bin</source>
+        <translation>Šiukšlinė</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>Naujausi</translation>
+    </message>
+</context>
     <context>
         <name>EditFileRequestDialog</name>
         <message>
@@ -1507,11 +1515,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Atgal</translation>
+            <translation>Ankstesnis</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Toliau</translation>
+            <translation>Kitas</translation>
         </message>
     </context>
     <context>
@@ -4161,8 +4169,8 @@
             <translation>Naujos failų prašymas</translation>
         </message>
         <message>
-            <source>Create and copy link</source>
-            <translation>Skirti ir kopijuoti nuorodą</translation>
+            <source>Create</source>
+            <translation>Sukurti</translation>
         </message>
         <message>
             <source>Files will be uploaded to %1. Contributors see the display name and request details.</source>
@@ -4417,11 +4425,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Atgal</translation>
+            <translation>Ankstesnis</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Toliau</translation>
+            <translation>Kitas</translation>
         </message>
         <message>
             <source>Text preview</source>
@@ -4495,7 +4503,7 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Atgal</translation>
+            <translation>Ankstesnis</translation>
         </message>
         <message>
             <source>%1 of %2</source>
@@ -4503,7 +4511,7 @@
         </message>
         <message>
             <source>Next</source>
-            <translation>Toliau</translation>
+            <translation>Kitas</translation>
         </message>
         <message>
             <source>Continuous</source>
@@ -4648,11 +4656,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Atgal</translation>
+            <translation>Ankstesnis</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Toliau</translation>
+            <translation>Kitas</translation>
         </message>
     </context>
     <context>
@@ -5025,8 +5033,8 @@
             <translation>Įkelkite versiją</translation>
         </message>
         <message>
-            <source>Save to vault</source>
-            <translation>Išsigelbėti į saugyklą</translation>
+            <source>Save</source>
+            <translation>Išsaugoti</translation>
         </message>
         <message>
             <source>Edited file in Downloads</source>
@@ -5290,11 +5298,11 @@
         </message>
         <message>
             <source>All</source>
-            <translation>Viskas.</translation>
+            <translation>Visi</translation>
         </message>
         <message>
             <source>Clear</source>
-            <translation>Išvalyti</translation>
+            <translation>Atžymėti</translation>
         </message>
         <message>
             <source>Actions</source>
@@ -5430,11 +5438,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Atgal</translation>
+            <translation>Ankstesnis</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Toliau</translation>
+            <translation>Kitas</translation>
         </message>
         <message>
             <source>Discard shared files</source>
@@ -6020,7 +6028,7 @@ Uždarykite programėlę ir vėl ją atidarykite.</translation>
         </message>
         <message>
             <source>Run queue</source>
-            <translation>Įvažiuokite eilę</translation>
+            <translation>Paleisti eilę</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
@@ -6122,7 +6130,11 @@ Uždarykite programėlę ir vėl ją atidarykite.</translation>
             <source>Unlock offline storage to use the transfer queue.</source>
             <translation>Išblokuokite neaktyvią saugyklą, kad galėtumėte naudoti perdavimo eilę.</translation>
         </message>
-    </context>
+        <message>
+        <source>Pause queue</source>
+        <translation>Pristabdyti eilę</translation>
+    </message>
+</context>
     <context>
         <name>UploadDialog</name>
         <message>
@@ -6234,11 +6246,11 @@ Uždarykite programėlę ir vėl ją atidarykite.</translation>
         </message>
         <message>
             <source>Previous</source>
-            <translation>Atgal</translation>
+            <translation>Ankstesnis</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Toliau</translation>
+            <translation>Kitas</translation>
         </message>
     </context>
     <context>

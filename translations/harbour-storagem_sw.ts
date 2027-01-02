@@ -167,11 +167,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Iliyotangulia</translation>
+            <translation>Nyuma</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Inayofuata</translation>
+            <translation>Mbele</translation>
         </message>
         <message>
             <source>Nothing to show</source>
@@ -346,11 +346,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Iliyotangulia</translation>
+            <translation>Nyuma</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Inayofuata</translation>
+            <translation>Mbele</translation>
         </message>
         <message>
             <source>No albums</source>
@@ -568,12 +568,12 @@
             <translation>Kualika kwenye folda</translation>
         </message>
         <message>
-            <source>Open link</source>
-            <translation>Fungua kiungo</translation>
+            <source>Open</source>
+            <translation>Fungua</translation>
         </message>
         <message>
-            <source>Send invitation</source>
-            <translation>Tuma mwaliko</translation>
+            <source>Send</source>
+            <translation>Tuma</translation>
         </message>
         <message>
             <source>Public MEGA file or folder link</source>
@@ -717,7 +717,7 @@
         </message>
         <message>
             <source>Recent files</source>
-            <translation>Faili za hivi karibuni</translation>
+            <translation>Faili za karibuni</translation>
         </message>
         <message>
             <source>Shared</source>
@@ -756,8 +756,8 @@
             <translation>%1 waliochaguliwa</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>Tumia folda hii</translation>
+            <source>Use folder</source>
+            <translation>Tumia folda</translation>
         </message>
         <message>
             <source>Search files</source>
@@ -801,11 +801,11 @@
         </message>
         <message>
             <source>Incoming</source>
-            <translation>Zilizoshirikiwa nawe</translation>
+            <translation>Kwangu</translation>
         </message>
         <message>
             <source>Outgoing</source>
-            <translation>Ulizoshiriki</translation>
+            <translation>Kutoka kwangu</translation>
         </message>
         <message>
             <source>Links</source>
@@ -865,15 +865,15 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Iliyotangulia</translation>
+            <translation>Nyuma</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Inayofuata</translation>
+            <translation>Mbele</translation>
         </message>
         <message>
             <source>Load more</source>
-            <translation>Pakia zaidi</translation>
+            <translation>Onyesha zaidi</translation>
         </message>
     </context>
     <context>
@@ -949,11 +949,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Iliyotangulia</translation>
+            <translation>Nyuma</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Inayofuata</translation>
+            <translation>Mbele</translation>
         </message>
         <message>
             <source>Device Centre</source>
@@ -1015,8 +1015,8 @@
             <translation>Chagua folda</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>Tumia folda hii</translation>
+            <source>Use folder</source>
+            <translation>Tumia folda</translation>
         </message>
         <message>
             <source>Up one folder</source>
@@ -1156,11 +1156,11 @@
         <name>DriveShortcuts</name>
         <message>
             <source>Favourites</source>
-            <translation>Vipendwa</translation>
+            <translation>Pendwa</translation>
         </message>
         <message>
             <source>Recent files</source>
-            <translation>Faili za hivi karibuni</translation>
+            <translation>Faili za karibuni</translation>
         </message>
         <message>
             <source>Shared</source>
@@ -1178,7 +1178,15 @@
             <source>Settings</source>
             <translation>Mipangilio</translation>
         </message>
-    </context>
+        <message>
+        <source>Bin</source>
+        <translation>Taka</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>Za karibuni</translation>
+    </message>
+</context>
     <context>
         <name>EditFileRequestDialog</name>
         <message>
@@ -1507,11 +1515,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Iliyotangulia</translation>
+            <translation>Nyuma</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Inayofuata</translation>
+            <translation>Mbele</translation>
         </message>
     </context>
     <context>
@@ -4154,8 +4162,8 @@
             <translation>Maombi ya Faili Mpya</translation>
         </message>
         <message>
-            <source>Create and copy link</source>
-            <translation>Unda na kunakili kiungo</translation>
+            <source>Create</source>
+            <translation>Unda</translation>
         </message>
         <message>
             <source>Files will be uploaded to %1. Contributors see the display name and request details.</source>
@@ -4410,11 +4418,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Iliyotangulia</translation>
+            <translation>Nyuma</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Inayofuata</translation>
+            <translation>Mbele</translation>
         </message>
         <message>
             <source>Text preview</source>
@@ -4488,7 +4496,7 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Iliyotangulia</translation>
+            <translation>Nyuma</translation>
         </message>
         <message>
             <source>%1 of %2</source>
@@ -4496,7 +4504,7 @@
         </message>
         <message>
             <source>Next</source>
-            <translation>Inayofuata</translation>
+            <translation>Mbele</translation>
         </message>
         <message>
             <source>Continuous</source>
@@ -4641,11 +4649,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Iliyotangulia</translation>
+            <translation>Nyuma</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Inayofuata</translation>
+            <translation>Mbele</translation>
         </message>
     </context>
     <context>
@@ -5018,8 +5026,8 @@
             <translation>Pakia toleo</translation>
         </message>
         <message>
-            <source>Save to vault</source>
-            <translation>Save kwa hifadhi</translation>
+            <source>Save</source>
+            <translation>Hifadhi</translation>
         </message>
         <message>
             <source>Edited file in Downloads</source>
@@ -5283,7 +5291,7 @@
         </message>
         <message>
             <source>All</source>
-            <translation>Wote</translation>
+            <translation>Zote</translation>
         </message>
         <message>
             <source>Clear</source>
@@ -5423,11 +5431,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Iliyotangulia</translation>
+            <translation>Nyuma</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Inayofuata</translation>
+            <translation>Mbele</translation>
         </message>
         <message>
             <source>Discard shared files</source>
@@ -6013,7 +6021,7 @@ Funga programu kisha uifungue tena.</translation>
         </message>
         <message>
             <source>Run queue</source>
-            <translation>Kuendesha mstari</translation>
+            <translation>Anzisha foleni</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
@@ -6115,7 +6123,11 @@ Funga programu kisha uifungue tena.</translation>
             <source>Unlock offline storage to use the transfer queue.</source>
             <translation>Kufungua kuhifadhi nje ya mtandao kutumia mstari wa uhamisho.</translation>
         </message>
-    </context>
+        <message>
+        <source>Pause queue</source>
+        <translation>Sitisha foleni</translation>
+    </message>
+</context>
     <context>
         <name>UploadDialog</name>
         <message>
@@ -6227,11 +6239,11 @@ Funga programu kisha uifungue tena.</translation>
         </message>
         <message>
             <source>Previous</source>
-            <translation>Iliyotangulia</translation>
+            <translation>Nyuma</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Inayofuata</translation>
+            <translation>Mbele</translation>
         </message>
     </context>
     <context>

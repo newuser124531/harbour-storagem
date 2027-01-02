@@ -167,11 +167,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>上一個</translation>
+            <translation>上一頁</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>下一個</translation>
+            <translation>下一頁</translation>
         </message>
         <message>
             <source>Nothing to show</source>
@@ -346,11 +346,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>上一個</translation>
+            <translation>上一頁</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>下一個</translation>
+            <translation>下一頁</translation>
         </message>
         <message>
             <source>No albums</source>
@@ -568,12 +568,12 @@
             <translation>請到資料夾</translation>
         </message>
         <message>
-            <source>Open link</source>
-            <translation>開連結</translation>
+            <source>Open</source>
+            <translation>開啟</translation>
         </message>
         <message>
-            <source>Send invitation</source>
-            <translation>發送邀請</translation>
+            <source>Send</source>
+            <translation>傳送</translation>
         </message>
         <message>
             <source>Public MEGA file or folder link</source>
@@ -729,11 +729,11 @@
         </message>
         <message>
             <source>Photos</source>
-            <translation>照片</translation>
+            <translation>相片</translation>
         </message>
         <message>
             <source>Search</source>
-            <translation>搵</translation>
+            <translation>搜尋</translation>
         </message>
         <message>
             <source>Cloud drive</source>
@@ -756,8 +756,8 @@
             <translation>%1 選擇</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>使用呢個資料夾</translation>
+            <source>Use folder</source>
+            <translation>用呢個資料夾</translation>
         </message>
         <message>
             <source>Search files</source>
@@ -801,15 +801,15 @@
         </message>
         <message>
             <source>Incoming</source>
-            <translation>人哋共享畀我</translation>
+            <translation>對方共享</translation>
         </message>
         <message>
             <source>Outgoing</source>
-            <translation>我共享畀人哋</translation>
+            <translation>我嘅共享</translation>
         </message>
         <message>
             <source>Links</source>
-            <translation>聯絡方式</translation>
+            <translation>連結</translation>
         </message>
         <message>
             <source>File Requests</source>
@@ -865,15 +865,15 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>上一個</translation>
+            <translation>上一頁</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>下一個</translation>
+            <translation>下一頁</translation>
         </message>
         <message>
             <source>Load more</source>
-            <translation>加上更多</translation>
+            <translation>載入更多</translation>
         </message>
     </context>
     <context>
@@ -949,11 +949,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>上一個</translation>
+            <translation>上一頁</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>下一個</translation>
+            <translation>下一頁</translation>
         </message>
         <message>
             <source>Device Centre</source>
@@ -1015,8 +1015,8 @@
             <translation>揀資料夾</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>使用呢個資料夾</translation>
+            <source>Use folder</source>
+            <translation>用呢個資料夾</translation>
         </message>
         <message>
             <source>Up one folder</source>
@@ -1172,13 +1172,21 @@
         </message>
         <message>
             <source>Photos</source>
-            <translation>照片</translation>
+            <translation>相片</translation>
         </message>
         <message>
             <source>Settings</source>
             <translation>設定</translation>
         </message>
-    </context>
+        <message>
+        <source>Bin</source>
+        <translation>垃圾桶</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>最近</translation>
+    </message>
+</context>
     <context>
         <name>EditFileRequestDialog</name>
         <message>
@@ -1507,11 +1515,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>上一個</translation>
+            <translation>上一頁</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>下一個</translation>
+            <translation>下一頁</translation>
         </message>
     </context>
     <context>
@@ -4147,8 +4155,8 @@
             <translation>新文件要求</translation>
         </message>
         <message>
-            <source>Create and copy link</source>
-            <translation>建立同複製連結</translation>
+            <source>Create</source>
+            <translation>建立</translation>
         </message>
         <message>
             <source>Files will be uploaded to %1. Contributors see the display name and request details.</source>
@@ -4403,11 +4411,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>上一個</translation>
+            <translation>上一頁</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>下一個</translation>
+            <translation>下一頁</translation>
         </message>
         <message>
             <source>Text preview</source>
@@ -4481,7 +4489,7 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>上一個</translation>
+            <translation>上一頁</translation>
         </message>
         <message>
             <source>%1 of %2</source>
@@ -4489,7 +4497,7 @@
         </message>
         <message>
             <source>Next</source>
-            <translation>下一個</translation>
+            <translation>下一頁</translation>
         </message>
         <message>
             <source>Continuous</source>
@@ -4634,11 +4642,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>上一個</translation>
+            <translation>上一頁</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>下一個</translation>
+            <translation>下一頁</translation>
         </message>
     </context>
     <context>
@@ -5011,8 +5019,8 @@
             <translation>上傳版本</translation>
         </message>
         <message>
-            <source>Save to vault</source>
-            <translation>保存到保险箱</translation>
+            <source>Save</source>
+            <translation>儲存</translation>
         </message>
         <message>
             <source>Edited file in Downloads</source>
@@ -5276,7 +5284,7 @@
         </message>
         <message>
             <source>All</source>
-            <translation>所有嘅</translation>
+            <translation>全部</translation>
         </message>
         <message>
             <source>Clear</source>
@@ -5416,11 +5424,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>上一個</translation>
+            <translation>上一頁</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>下一個</translation>
+            <translation>下一頁</translation>
         </message>
         <message>
             <source>Discard shared files</source>
@@ -6006,7 +6014,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Run queue</source>
-            <translation>排行</translation>
+            <translation>開始傳輸</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
@@ -6108,7 +6116,11 @@ Close and reopen the app.</source>
             <source>Unlock offline storage to use the transfer queue.</source>
             <translation>要用傳輸佇列，請先解鎖離線儲存。</translation>
         </message>
-    </context>
+        <message>
+        <source>Pause queue</source>
+        <translation>暫停傳輸</translation>
+    </message>
+</context>
     <context>
         <name>UploadDialog</name>
         <message>
@@ -6220,11 +6232,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Previous</source>
-            <translation>上一個</translation>
+            <translation>上一頁</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>下一個</translation>
+            <translation>下一頁</translation>
         </message>
     </context>
     <context>

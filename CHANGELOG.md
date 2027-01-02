@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.11
+
+- Shorten Drive shortcuts, sharing tabs, selection actions, dialog buttons, and paging labels across all 47 languages.
+- Let the Drive toolbar and selection bar use an extra row when longer labels or larger text need it. Allow paging and queue buttons to wrap.
+
 ## 1.0.10
 
 - Revise file selection, transfer, sharing, account, and backup wording in all 46 translated catalogues. Translate previously English-only controls and messages, including the file picker and transfer filters.

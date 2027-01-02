@@ -568,12 +568,12 @@
             <translation>Пригласить в папку</translation>
         </message>
         <message>
-            <source>Open link</source>
-            <translation>Открыть ссылку</translation>
+            <source>Open</source>
+            <translation>Открыть</translation>
         </message>
         <message>
-            <source>Send invitation</source>
-            <translation>Пошлите приглашение</translation>
+            <source>Send</source>
+            <translation>Отправить</translation>
         </message>
         <message>
             <source>Public MEGA file or folder link</source>
@@ -721,7 +721,7 @@
         </message>
         <message>
             <source>Shared</source>
-            <translation>Общие</translation>
+            <translation>Общий доступ</translation>
         </message>
         <message>
             <source>Rubbish Bin</source>
@@ -729,7 +729,7 @@
         </message>
         <message>
             <source>Photos</source>
-            <translation>Фотографии</translation>
+            <translation>Фото</translation>
         </message>
         <message>
             <source>Search</source>
@@ -756,8 +756,8 @@
             <translation>%1 выбран</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>Используйте эту папку</translation>
+            <source>Use folder</source>
+            <translation>Выбрать папку</translation>
         </message>
         <message>
             <source>Search files</source>
@@ -801,11 +801,11 @@
         </message>
         <message>
             <source>Incoming</source>
-            <translation>Доступные вам</translation>
+            <translation>Со мной</translation>
         </message>
         <message>
             <source>Outgoing</source>
-            <translation>Доступные от вас</translation>
+            <translation>Мной</translation>
         </message>
         <message>
             <source>Links</source>
@@ -873,7 +873,7 @@
         </message>
         <message>
             <source>Load more</source>
-            <translation>Загрузить больше</translation>
+            <translation>Показать ещё</translation>
         </message>
     </context>
     <context>
@@ -1015,8 +1015,8 @@
             <translation>Выбрать папку</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>Используйте эту папку</translation>
+            <source>Use folder</source>
+            <translation>Выбрать папку</translation>
         </message>
         <message>
             <source>Up one folder</source>
@@ -1164,7 +1164,7 @@
         </message>
         <message>
             <source>Shared</source>
-            <translation>Общие</translation>
+            <translation>Общий доступ</translation>
         </message>
         <message>
             <source>Rubbish Bin</source>
@@ -1172,13 +1172,21 @@
         </message>
         <message>
             <source>Photos</source>
-            <translation>Фотографии</translation>
+            <translation>Фото</translation>
         </message>
         <message>
             <source>Settings</source>
             <translation>Настройки</translation>
         </message>
-    </context>
+        <message>
+        <source>Bin</source>
+        <translation>Корзина</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>Недавние</translation>
+    </message>
+</context>
     <context>
         <name>EditFileRequestDialog</name>
         <message>
@@ -4161,8 +4169,8 @@
             <translation>Запрос на новый файл</translation>
         </message>
         <message>
-            <source>Create and copy link</source>
-            <translation>Создать и скопировать ссылку</translation>
+            <source>Create</source>
+            <translation>Создать</translation>
         </message>
         <message>
             <source>Files will be uploaded to %1. Contributors see the display name and request details.</source>
@@ -5025,8 +5033,8 @@
             <translation>Загрузка версии</translation>
         </message>
         <message>
-            <source>Save to vault</source>
-            <translation>Сберечь в хранилище</translation>
+            <source>Save</source>
+            <translation>Сохранить</translation>
         </message>
         <message>
             <source>Edited file in Downloads</source>
@@ -6020,7 +6028,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Run queue</source>
-            <translation>Запуск очереди</translation>
+            <translation>Запустить очередь</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
@@ -6122,7 +6130,11 @@ Close and reopen the app.</source>
             <source>Unlock offline storage to use the transfer queue.</source>
             <translation>Отключить неаккумулируемое хранилище для использования переводной очереди.</translation>
         </message>
-    </context>
+        <message>
+        <source>Pause queue</source>
+        <translation>Приостановить очередь</translation>
+    </message>
+</context>
     <context>
         <name>UploadDialog</name>
         <message>

@@ -568,12 +568,12 @@
             <translation>Convidar para a pasta</translation>
         </message>
         <message>
-            <source>Open link</source>
-            <translation>Abrir ligação</translation>
+            <source>Open</source>
+            <translation>Abrir</translation>
         </message>
         <message>
-            <source>Send invitation</source>
-            <translation>Enviar convite</translation>
+            <source>Send</source>
+            <translation>Enviar</translation>
         </message>
         <message>
             <source>Public MEGA file or folder link</source>
@@ -729,7 +729,7 @@
         </message>
         <message>
             <source>Photos</source>
-            <translation>Fotografias</translation>
+            <translation>Fotos</translation>
         </message>
         <message>
             <source>Search</source>
@@ -756,8 +756,8 @@
             <translation>Selecção: %1</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>Usar esta pasta</translation>
+            <source>Use folder</source>
+            <translation>Usar pasta</translation>
         </message>
         <message>
             <source>Search files</source>
@@ -801,11 +801,11 @@
         </message>
         <message>
             <source>Incoming</source>
-            <translation>Partilhadas consigo</translation>
+            <translation>Comigo</translation>
         </message>
         <message>
             <source>Outgoing</source>
-            <translation>Partilhadas por si</translation>
+            <translation>Por mim</translation>
         </message>
         <message>
             <source>Links</source>
@@ -873,7 +873,7 @@
         </message>
         <message>
             <source>Load more</source>
-            <translation>Carregar mais</translation>
+            <translation>Ver mais</translation>
         </message>
     </context>
     <context>
@@ -1015,8 +1015,8 @@
             <translation>Escolher pasta</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>Usar esta pasta</translation>
+            <source>Use folder</source>
+            <translation>Usar pasta</translation>
         </message>
         <message>
             <source>Up one folder</source>
@@ -1172,13 +1172,21 @@
         </message>
         <message>
             <source>Photos</source>
-            <translation>Fotografias</translation>
+            <translation>Fotos</translation>
         </message>
         <message>
             <source>Settings</source>
             <translation>Definições</translation>
         </message>
-    </context>
+        <message>
+        <source>Bin</source>
+        <translation>Lixo</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>Recentes</translation>
+    </message>
+</context>
     <context>
         <name>EditFileRequestDialog</name>
         <message>
@@ -4154,8 +4162,8 @@
             <translation>Novo pedido de ficheiros</translation>
         </message>
         <message>
-            <source>Create and copy link</source>
-            <translation>Criar e copiar a ligação</translation>
+            <source>Create</source>
+            <translation>Criar</translation>
         </message>
         <message>
             <source>Files will be uploaded to %1. Contributors see the display name and request details.</source>
@@ -5018,8 +5026,8 @@
             <translation>Carregar nova versão</translation>
         </message>
         <message>
-            <source>Save to vault</source>
-            <translation>Guardar no cofre</translation>
+            <source>Save</source>
+            <translation>Guardar</translation>
         </message>
         <message>
             <source>Edited file in Downloads</source>
@@ -5283,7 +5291,7 @@
         </message>
         <message>
             <source>All</source>
-            <translation>Tudo</translation>
+            <translation>Todos</translation>
         </message>
         <message>
             <source>Clear</source>
@@ -6115,7 +6123,11 @@ Feche e volte a abrir a aplicação.</translation>
             <source>Unlock offline storage to use the transfer queue.</source>
             <translation>Desbloqueie o armazenamento de cópias locais para usar a fila de transferências.</translation>
         </message>
-    </context>
+        <message>
+        <source>Pause queue</source>
+        <translation>Pausar fila</translation>
+    </message>
+</context>
     <context>
         <name>UploadDialog</name>
         <message>

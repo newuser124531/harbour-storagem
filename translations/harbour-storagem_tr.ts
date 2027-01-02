@@ -568,12 +568,12 @@
             <translation>klasörüne davet</translation>
         </message>
         <message>
-            <source>Open link</source>
-            <translation>Bağlantıyı aç</translation>
+            <source>Open</source>
+            <translation>Aç</translation>
         </message>
         <message>
-            <source>Send invitation</source>
-            <translation>Davet gönder</translation>
+            <source>Send</source>
+            <translation>Gönder</translation>
         </message>
         <message>
             <source>Public MEGA file or folder link</source>
@@ -729,7 +729,7 @@
         </message>
         <message>
             <source>Photos</source>
-            <translation>Resimler</translation>
+            <translation>Fotoğraflar</translation>
         </message>
         <message>
             <source>Search</source>
@@ -756,8 +756,8 @@
             <translation>%1 seçili</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>Bu klasörü kullan</translation>
+            <source>Use folder</source>
+            <translation>Klasörü kullan</translation>
         </message>
         <message>
             <source>Search files</source>
@@ -801,15 +801,15 @@
         </message>
         <message>
             <source>Incoming</source>
-            <translation>Sizinle paylaşılanlar</translation>
+            <translation>Benimle</translation>
         </message>
         <message>
             <source>Outgoing</source>
-            <translation>Sizin paylaştıklarınız</translation>
+            <translation>Benden</translation>
         </message>
         <message>
             <source>Links</source>
-            <translation>İletişim</translation>
+            <translation>Bağlantılar</translation>
         </message>
         <message>
             <source>File Requests</source>
@@ -873,7 +873,7 @@
         </message>
         <message>
             <source>Load more</source>
-            <translation>Yükle</translation>
+            <translation>Daha fazla yükle</translation>
         </message>
     </context>
     <context>
@@ -1015,8 +1015,8 @@
             <translation>Klasör seç</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>Bu klasörü kullan</translation>
+            <source>Use folder</source>
+            <translation>Klasörü kullan</translation>
         </message>
         <message>
             <source>Up one folder</source>
@@ -1172,13 +1172,21 @@
         </message>
         <message>
             <source>Photos</source>
-            <translation>Resimler</translation>
+            <translation>Fotoğraflar</translation>
         </message>
         <message>
             <source>Settings</source>
             <translation>Ayarlar</translation>
         </message>
-    </context>
+        <message>
+        <source>Bin</source>
+        <translation>Çöp Kutusu</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>Son dosyalar</translation>
+    </message>
+</context>
     <context>
         <name>EditFileRequestDialog</name>
         <message>
@@ -4147,8 +4155,8 @@
             <translation>yeni dosya talebi</translation>
         </message>
         <message>
-            <source>Create and copy link</source>
-            <translation>İletiği oluştur ve kopyalan</translation>
+            <source>Create</source>
+            <translation>Oluştur</translation>
         </message>
         <message>
             <source>Files will be uploaded to %1. Contributors see the display name and request details.</source>
@@ -5011,8 +5019,8 @@
             <translation>Versiyon yükle</translation>
         </message>
         <message>
-            <source>Save to vault</source>
-            <translation>Kaydet .</translation>
+            <source>Save</source>
+            <translation>Kaydet</translation>
         </message>
         <message>
             <source>Edited file in Downloads</source>
@@ -5276,7 +5284,7 @@
         </message>
         <message>
             <source>All</source>
-            <translation>Hepsi</translation>
+            <translation>Tümü</translation>
         </message>
         <message>
             <source>Clear</source>
@@ -6006,7 +6014,7 @@ Uygulamayı kapatıp yeniden açın.</translation>
         </message>
         <message>
             <source>Run queue</source>
-            <translation>Çekil sırası</translation>
+            <translation>Kuyruğu başlat</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
@@ -6108,7 +6116,11 @@ Uygulamayı kapatıp yeniden açın.</translation>
             <source>Unlock offline storage to use the transfer queue.</source>
             <translation>Değişiklik sırasını kullanmak için çevrimdışı depolama kilidini aç.</translation>
         </message>
-    </context>
+        <message>
+        <source>Pause queue</source>
+        <translation>Kuyruğu duraklat</translation>
+    </message>
+</context>
     <context>
         <name>UploadDialog</name>
         <message>

@@ -171,7 +171,7 @@
         </message>
         <message>
             <source>Next</source>
-            <translation>পরবর্তী</translation>
+            <translation>পরের</translation>
         </message>
         <message>
             <source>Nothing to show</source>
@@ -350,7 +350,7 @@
         </message>
         <message>
             <source>Next</source>
-            <translation>পরবর্তী</translation>
+            <translation>পরের</translation>
         </message>
         <message>
             <source>No albums</source>
@@ -568,12 +568,12 @@
             <translation>ফোল্ডারে আমন্ত্রণ</translation>
         </message>
         <message>
-            <source>Open link</source>
-            <translation>লিঙ্ক খুলুন</translation>
+            <source>Open</source>
+            <translation>খুলুন</translation>
         </message>
         <message>
-            <source>Send invitation</source>
-            <translation>আমন্ত্রণ পাঠান</translation>
+            <source>Send</source>
+            <translation>পাঠান</translation>
         </message>
         <message>
             <source>Public MEGA file or folder link</source>
@@ -756,8 +756,8 @@
             <translation>%1 নির্বাচন করা হয়েছে</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>এই ফোল্ডারটি ব্যবহার করুন</translation>
+            <source>Use folder</source>
+            <translation>ফোল্ডারটি ব্যবহার করুন</translation>
         </message>
         <message>
             <source>Search files</source>
@@ -801,15 +801,15 @@
         </message>
         <message>
             <source>Incoming</source>
-            <translation>আপনার সঙ্গে শেয়ার করা</translation>
+            <translation>আমার সঙ্গে</translation>
         </message>
         <message>
             <source>Outgoing</source>
-            <translation>আপনার শেয়ার করা</translation>
+            <translation>আমার শেয়ার</translation>
         </message>
         <message>
             <source>Links</source>
-            <translation>লিঙ্ক</translation>
+            <translation>লিংক</translation>
         </message>
         <message>
             <source>File Requests</source>
@@ -869,11 +869,11 @@
         </message>
         <message>
             <source>Next</source>
-            <translation>পরবর্তী</translation>
+            <translation>পরের</translation>
         </message>
         <message>
             <source>Load more</source>
-            <translation>আরো লোড করুন</translation>
+            <translation>আরও দেখুন</translation>
         </message>
     </context>
     <context>
@@ -953,7 +953,7 @@
         </message>
         <message>
             <source>Next</source>
-            <translation>পরবর্তী</translation>
+            <translation>পরের</translation>
         </message>
         <message>
             <source>Device Centre</source>
@@ -1015,8 +1015,8 @@
             <translation>ফোল্ডার বেছে নিন</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>এই ফোল্ডারটি ব্যবহার করুন</translation>
+            <source>Use folder</source>
+            <translation>ফোল্ডারটি ব্যবহার করুন</translation>
         </message>
         <message>
             <source>Up one folder</source>
@@ -1156,7 +1156,7 @@
         <name>DriveShortcuts</name>
         <message>
             <source>Favourites</source>
-            <translation>পছন্দের</translation>
+            <translation>প্রিয়</translation>
         </message>
         <message>
             <source>Recent files</source>
@@ -1178,7 +1178,15 @@
             <source>Settings</source>
             <translation>সেটিংস</translation>
         </message>
-    </context>
+        <message>
+        <source>Bin</source>
+        <translation>ট্র্যাশ</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>সাম্প্রতিক</translation>
+    </message>
+</context>
     <context>
         <name>EditFileRequestDialog</name>
         <message>
@@ -1511,7 +1519,7 @@
         </message>
         <message>
             <source>Next</source>
-            <translation>পরবর্তী</translation>
+            <translation>পরের</translation>
         </message>
     </context>
     <context>
@@ -4154,8 +4162,8 @@
             <translation>নতুন ফাইল অনুরোধ</translation>
         </message>
         <message>
-            <source>Create and copy link</source>
-            <translation>লিঙ্ক তৈরি এবং অনুলিপি করুন</translation>
+            <source>Create</source>
+            <translation>তৈরি করুন</translation>
         </message>
         <message>
             <source>Files will be uploaded to %1. Contributors see the display name and request details.</source>
@@ -4414,7 +4422,7 @@
         </message>
         <message>
             <source>Next</source>
-            <translation>পরবর্তী</translation>
+            <translation>পরের</translation>
         </message>
         <message>
             <source>Text preview</source>
@@ -4496,7 +4504,7 @@
         </message>
         <message>
             <source>Next</source>
-            <translation>পরবর্তী</translation>
+            <translation>পরের</translation>
         </message>
         <message>
             <source>Continuous</source>
@@ -4645,7 +4653,7 @@
         </message>
         <message>
             <source>Next</source>
-            <translation>পরবর্তী</translation>
+            <translation>পরের</translation>
         </message>
     </context>
     <context>
@@ -5018,8 +5026,8 @@
             <translation>আপলোড সংস্করণ</translation>
         </message>
         <message>
-            <source>Save to vault</source>
-            <translation>সঞ্চয় করুন ভল্টে</translation>
+            <source>Save</source>
+            <translation>সংরক্ষণ</translation>
         </message>
         <message>
             <source>Edited file in Downloads</source>
@@ -5283,15 +5291,15 @@
         </message>
         <message>
             <source>All</source>
-            <translation>সকল</translation>
+            <translation>সব</translation>
         </message>
         <message>
             <source>Clear</source>
-            <translation>বাতিল</translation>
+            <translation>নির্বাচন বাতিল</translation>
         </message>
         <message>
             <source>Actions</source>
-            <translation>করণীয়</translation>
+            <translation>কাজ</translation>
         </message>
     </context>
     <context>
@@ -5427,7 +5435,7 @@
         </message>
         <message>
             <source>Next</source>
-            <translation>পরবর্তী</translation>
+            <translation>পরের</translation>
         </message>
         <message>
             <source>Discard shared files</source>
@@ -6013,7 +6021,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Run queue</source>
-            <translation>রান ক্যু</translation>
+            <translation>তালিকা চালু করুন</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
@@ -6115,7 +6123,11 @@ Close and reopen the app.</source>
             <source>Unlock offline storage to use the transfer queue.</source>
             <translation>ট্রান্সফার কায়ায় ব্যবহার করার জন্য অফলাইন স্টোরেজ আনলক করুন।</translation>
         </message>
-    </context>
+        <message>
+        <source>Pause queue</source>
+        <translation>তালিকা থামান</translation>
+    </message>
+</context>
     <context>
         <name>UploadDialog</name>
         <message>
@@ -6231,7 +6243,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Next</source>
-            <translation>পরবর্তী</translation>
+            <translation>পরের</translation>
         </message>
     </context>
     <context>

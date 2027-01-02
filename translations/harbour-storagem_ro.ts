@@ -167,11 +167,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Anteriorul</translation>
+            <translation>Anterior</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Următorul</translation>
+            <translation>Următor</translation>
         </message>
         <message>
             <source>Nothing to show</source>
@@ -346,11 +346,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Anteriorul</translation>
+            <translation>Anterior</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Următorul</translation>
+            <translation>Următor</translation>
         </message>
         <message>
             <source>No albums</source>
@@ -568,12 +568,12 @@
             <translation>Invitaţi în dosar</translation>
         </message>
         <message>
-            <source>Open link</source>
-            <translation>Deschide linkul</translation>
+            <source>Open</source>
+            <translation>Deschide</translation>
         </message>
         <message>
-            <source>Send invitation</source>
-            <translation>Trimite invitaţie</translation>
+            <source>Send</source>
+            <translation>Trimite</translation>
         </message>
         <message>
             <source>Public MEGA file or folder link</source>
@@ -729,7 +729,7 @@
         </message>
         <message>
             <source>Photos</source>
-            <translation>Fotonele</translation>
+            <translation>Poze</translation>
         </message>
         <message>
             <source>Search</source>
@@ -756,8 +756,8 @@
             <translation>%1 selectat</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>Fă- o folderă</translation>
+            <source>Use folder</source>
+            <translation>Folosește dosarul</translation>
         </message>
         <message>
             <source>Search files</source>
@@ -801,15 +801,15 @@
         </message>
         <message>
             <source>Incoming</source>
-            <translation>Partajate cu tine</translation>
+            <translation>Cu mine</translation>
         </message>
         <message>
             <source>Outgoing</source>
-            <translation>Partajate de tine</translation>
+            <translation>De mine</translation>
         </message>
         <message>
             <source>Links</source>
-            <translation>Înversiuni</translation>
+            <translation>Linkuri</translation>
         </message>
         <message>
             <source>File Requests</source>
@@ -865,15 +865,15 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Anteriorul</translation>
+            <translation>Anterior</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Următorul</translation>
+            <translation>Următor</translation>
         </message>
         <message>
             <source>Load more</source>
-            <translation>încărcătură</translation>
+            <translation>Mai multe</translation>
         </message>
     </context>
     <context>
@@ -949,11 +949,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Anteriorul</translation>
+            <translation>Anterior</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Următorul</translation>
+            <translation>Următor</translation>
         </message>
         <message>
             <source>Device Centre</source>
@@ -1015,8 +1015,8 @@
             <translation>Alege un dosar</translation>
         </message>
         <message>
-            <source>Use this folder</source>
-            <translation>Fă- o folderă</translation>
+            <source>Use folder</source>
+            <translation>Folosește dosarul</translation>
         </message>
         <message>
             <source>Up one folder</source>
@@ -1156,7 +1156,7 @@
         <name>DriveShortcuts</name>
         <message>
             <source>Favourites</source>
-            <translation>Favorite</translation>
+            <translation>Preferate</translation>
         </message>
         <message>
             <source>Recent files</source>
@@ -1172,13 +1172,21 @@
         </message>
         <message>
             <source>Photos</source>
-            <translation>Fotonele</translation>
+            <translation>Poze</translation>
         </message>
         <message>
             <source>Settings</source>
             <translation>Setări</translation>
         </message>
-    </context>
+        <message>
+        <source>Bin</source>
+        <translation>Coș</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>Recente</translation>
+    </message>
+</context>
     <context>
         <name>EditFileRequestDialog</name>
         <message>
@@ -1507,11 +1515,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Anteriorul</translation>
+            <translation>Anterior</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Următorul</translation>
+            <translation>Următor</translation>
         </message>
     </context>
     <context>
@@ -4161,8 +4169,8 @@
             <translation>Solicitare de fişiere</translation>
         </message>
         <message>
-            <source>Create and copy link</source>
-            <translation>Creaza si copia link-ul</translation>
+            <source>Create</source>
+            <translation>Creează</translation>
         </message>
         <message>
             <source>Files will be uploaded to %1. Contributors see the display name and request details.</source>
@@ -4417,11 +4425,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Anteriorul</translation>
+            <translation>Anterior</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Următorul</translation>
+            <translation>Următor</translation>
         </message>
         <message>
             <source>Text preview</source>
@@ -4495,7 +4503,7 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Anteriorul</translation>
+            <translation>Anterior</translation>
         </message>
         <message>
             <source>%1 of %2</source>
@@ -4503,7 +4511,7 @@
         </message>
         <message>
             <source>Next</source>
-            <translation>Următorul</translation>
+            <translation>Următor</translation>
         </message>
         <message>
             <source>Continuous</source>
@@ -4648,11 +4656,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Anteriorul</translation>
+            <translation>Anterior</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Următorul</translation>
+            <translation>Următor</translation>
         </message>
     </context>
     <context>
@@ -5025,8 +5033,8 @@
             <translation>Descărcați versiunea</translation>
         </message>
         <message>
-            <source>Save to vault</source>
-            <translation>Salvaţi-vă la seif .</translation>
+            <source>Save</source>
+            <translation>Salvează</translation>
         </message>
         <message>
             <source>Edited file in Downloads</source>
@@ -5290,11 +5298,11 @@
         </message>
         <message>
             <source>All</source>
-            <translation>Toţi</translation>
+            <translation>Toate</translation>
         </message>
         <message>
             <source>Clear</source>
-            <translation>Anulează</translation>
+            <translation>Deselectează</translation>
         </message>
         <message>
             <source>Actions</source>
@@ -5430,11 +5438,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Anteriorul</translation>
+            <translation>Anterior</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Următorul</translation>
+            <translation>Următor</translation>
         </message>
         <message>
             <source>Discard shared files</source>
@@ -6020,7 +6028,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Run queue</source>
-            <translation>Fă coadă</translation>
+            <translation>Pornește coada</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
@@ -6122,7 +6130,11 @@ Close and reopen the app.</source>
             <source>Unlock offline storage to use the transfer queue.</source>
             <translation>Desblochează stocarea offline pentru a utiliza coada de transfer.</translation>
         </message>
-    </context>
+        <message>
+        <source>Pause queue</source>
+        <translation>Pune coada pe pauză</translation>
+    </message>
+</context>
     <context>
         <name>UploadDialog</name>
         <message>
@@ -6234,11 +6246,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Previous</source>
-            <translation>Anteriorul</translation>
+            <translation>Anterior</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Următorul</translation>
+            <translation>Următor</translation>
         </message>
     </context>
     <context>
