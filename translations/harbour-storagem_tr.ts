@@ -76,11 +76,11 @@
         </message>
         <message>
             <source>Reset password</source>
-            <translation>Şifreyi yeniden ayarlayın</translation>
+            <translation>Parolayı sıfırla</translation>
         </message>
         <message>
             <source>Confirm account</source>
-            <translation>Bilgiyi onaylayın</translation>
+            <translation>Hesabı doğrula</translation>
         </message>
         <message>
             <source>Continue on MEGA website</source>
@@ -99,7 +99,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Fırtına</translation>
+            <translation>Yenile</translation>
         </message>
         <message>
             <source>Contacts and notifications</source>
@@ -127,7 +127,7 @@
         </message>
         <message>
             <source>Verify fingerprint</source>
-            <translation>Parmak izi kontrolü</translation>
+            <translation>Parmak izini doğrula</translation>
         </message>
         <message>
             <source>Remove contact</source>
@@ -171,7 +171,7 @@
         </message>
         <message>
             <source>Next</source>
-            <translation>Sonrası</translation>
+            <translation>Sonraki</translation>
         </message>
         <message>
             <source>Nothing to show</source>
@@ -186,7 +186,7 @@
         </message>
         <message>
             <source>My account</source>
-            <translation>- Kayıtım .</translation>
+            <translation>Kayıtım .</translation>
         </message>
         <message>
             <source>Account details unavailable</source>
@@ -201,7 +201,7 @@
         <name>AccountSecurityPage</name>
         <message>
             <source>Account security</source>
-            <translation>Hesaba güvenliği</translation>
+            <translation>Hesap güvenliği</translation>
         </message>
         <message>
             <source>Two-factor authentication</source>
@@ -264,7 +264,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Fırtına</translation>
+            <translation>Yenile</translation>
         </message>
         <message>
             <source>Sign out this session</source>
@@ -291,7 +291,7 @@
         </message>
         <message>
             <source>Rename</source>
-            <translation>Adını değiştir</translation>
+            <translation>Yeniden adlandır</translation>
         </message>
         <message>
             <source>Create</source>
@@ -318,7 +318,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Fırtına</translation>
+            <translation>Yenile</translation>
         </message>
         <message>
             <source>Deleting album</source>
@@ -326,7 +326,7 @@
         </message>
         <message>
             <source>Rename</source>
-            <translation>Adını değiştir</translation>
+            <translation>Yeniden adlandır</translation>
         </message>
         <message>
             <source>Share public album link</source>
@@ -350,11 +350,11 @@
         </message>
         <message>
             <source>Next</source>
-            <translation>Sonrası</translation>
+            <translation>Sonraki</translation>
         </message>
         <message>
             <source>No albums</source>
-            <translation>- Albom yok .</translation>
+            <translation>Albom yok .</translation>
         </message>
         <message>
             <source>Pull down to create an album.</source>
@@ -396,7 +396,7 @@
         <name>AppUnlock</name>
         <message>
             <source>Unlock Newuser Storage M</source>
-            <translation>"Newuser Storage M"i Aç</translation>
+            <translation>Newuser Storage M kilidini aç</translation>
         </message>
         <message>
             <source>App passcode</source>
@@ -411,7 +411,7 @@
         <name>AppearancePage</name>
         <message>
             <source>Appearance</source>
-            <translation>Görevi</translation>
+            <translation>Görünüm</translation>
         </message>
         <message>
             <source>Preview</source>
@@ -423,7 +423,7 @@
         </message>
         <message>
             <source>Folder</source>
-            <translation>Dizi</translation>
+            <translation>Klasör</translation>
         </message>
         <message>
             <source>Background</source>
@@ -431,11 +431,11 @@
         </message>
         <message>
             <source>Sailfish Ambience</source>
-            <translation>Çekimbalığı ortamı</translation>
+            <translation>Sailfish ambiyansı</translation>
         </message>
         <message>
             <source>Plain</source>
-            <translation>- Düzgün</translation>
+            <translation>Düz renk</translation>
         </message>
         <message>
             <source>List density</source>
@@ -487,7 +487,7 @@
         </message>
         <message>
             <source>Files</source>
-            <translation>dosyalar</translation>
+            <translation>Dosyalar</translation>
         </message>
         <message>
             <source>Grid view in Drive</source>
@@ -502,7 +502,7 @@
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Kayıt etmeyi unutma .</translation>
+            <translation>Oturumu hatırla</translation>
         </message>
         <message>
             <source>Saved on this device</source>
@@ -526,7 +526,7 @@
         </message>
         <message>
             <source>Sign out</source>
-            <translation>İmzalayın .</translation>
+            <translation>Oturumu kapat</translation>
         </message>
         <message>
             <source>MEGA Account and Security</source>
@@ -569,7 +569,7 @@
         </message>
         <message>
             <source>Open link</source>
-            <translation>Açık bağlantı</translation>
+            <translation>Bağlantıyı aç</translation>
         </message>
         <message>
             <source>Send invitation</source>
@@ -589,7 +589,7 @@
         </message>
         <message>
             <source>Link password</source>
-            <translation>İletişim Şifre</translation>
+            <translation>Bağlantı parolası</translation>
         </message>
         <message>
             <source>Access</source>
@@ -597,7 +597,7 @@
         </message>
         <message>
             <source>Read only</source>
-            <translation>- Okuyabilir</translation>
+            <translation>Okuyabilir</translation>
         </message>
         <message>
             <source>Read and write</source>
@@ -612,7 +612,7 @@
         <name>CloudBrowserPage</name>
         <message>
             <source>Cloud drive</source>
-            <translation>Kımıldayan bulut</translation>
+            <translation>Bulut sürücüsü</translation>
         </message>
     </context>
     <context>
@@ -627,11 +627,11 @@
         </message>
         <message>
             <source>Folder access</source>
-            <translation>klasör erişim</translation>
+            <translation>Klasör erişimi</translation>
         </message>
         <message>
             <source>Open public link</source>
-            <translation>Açık kamu bağlantısı</translation>
+            <translation>Herkese açık bağlantıyı aç</translation>
         </message>
         <message>
             <source>Details</source>
@@ -639,11 +639,11 @@
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>Çevrimiçi kopyayı görüntüle</translation>
+            <translation>Çevrimdışı kopyayı görüntüle</translation>
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>Çevrimiçi olarak kullanılabilir hale getirin</translation>
+            <translation>Çevrimdışı kullanılabilir yap</translation>
         </message>
         <message>
             <source>MEGA link</source>
@@ -655,7 +655,7 @@
         </message>
         <message>
             <source>Available offline</source>
-            <translation>Çevrimiçi olarak kullanılabilir</translation>
+            <translation>Çevrimdışı kullanılabilir</translation>
         </message>
         <message>
             <source>%1 · Offline</source>
@@ -682,11 +682,11 @@
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>Çevrimiçi kopyayı görüntüle</translation>
+            <translation>Çevrimdışı kopyayı görüntüle</translation>
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>Çevrimiçi olarak kullanılabilir hale getirin</translation>
+            <translation>Çevrimdışı kullanılabilir yap</translation>
         </message>
         <message>
             <source>More actions</source>
@@ -698,7 +698,7 @@
         </message>
         <message>
             <source>Available offline</source>
-            <translation>Çevrimiçi olarak kullanılabilir</translation>
+            <translation>Çevrimdışı kullanılabilir</translation>
         </message>
     </context>
     <context>
@@ -713,7 +713,7 @@
         </message>
         <message>
             <source>Favourites</source>
-            <translation>Favori</translation>
+            <translation>Favoriler</translation>
         </message>
         <message>
             <source>Recent files</source>
@@ -721,7 +721,7 @@
         </message>
         <message>
             <source>Shared</source>
-            <translation>paylaşılan</translation>
+            <translation>Paylaşılanlar</translation>
         </message>
         <message>
             <source>Rubbish Bin</source>
@@ -733,11 +733,11 @@
         </message>
         <message>
             <source>Search</source>
-            <translation>Arama</translation>
+            <translation>Ara</translation>
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>Kımıldayan bulut</translation>
+            <translation>Bulut sürücüsü</translation>
         </message>
         <message>
             <source>Move within shared folder</source>
@@ -761,7 +761,7 @@
         </message>
         <message>
             <source>Search files</source>
-            <translation>Arama dosyaları</translation>
+            <translation>Dosyaları ara</translation>
         </message>
         <message>
             <source>Upload</source>
@@ -769,7 +769,7 @@
         </message>
         <message>
             <source>Offline</source>
-            <translation>İletişimden uzak</translation>
+            <translation>Çevrimdışı</translation>
         </message>
         <message>
             <source>Select items</source>
@@ -777,7 +777,7 @@
         </message>
         <message>
             <source>Search cloud drive</source>
-            <translation>Kımıldayan bulut sürücüsünü arama</translation>
+            <translation>Bulut sürücüsünde ara</translation>
         </message>
         <message>
             <source>All</source>
@@ -785,15 +785,15 @@
         </message>
         <message>
             <source>Files</source>
-            <translation>dosyalar</translation>
+            <translation>Dosyalar</translation>
         </message>
         <message>
             <source>Folders</source>
-            <translation>Düzenleyici</translation>
+            <translation>Klasörler</translation>
         </message>
         <message>
             <source>Filters</source>
-            <translation>Filters</translation>
+            <translation>Filtreler</translation>
         </message>
         <message>
             <source>Videos</source>
@@ -801,11 +801,11 @@
         </message>
         <message>
             <source>Incoming</source>
-            <translation>Gelirken</translation>
+            <translation>Sizinle paylaşılanlar</translation>
         </message>
         <message>
             <source>Outgoing</source>
-            <translation>Çıkış</translation>
+            <translation>Sizin paylaştıklarınız</translation>
         </message>
         <message>
             <source>Links</source>
@@ -813,7 +813,7 @@
         </message>
         <message>
             <source>File Requests</source>
-            <translation>dosya talepleri</translation>
+            <translation>Dosya istekleri</translation>
         </message>
         <message>
             <source>Open a different destination folder.</source>
@@ -821,11 +821,11 @@
         </message>
         <message>
             <source>Copy here</source>
-            <translation>- Bu da .</translation>
+            <translation>Buraya kopyala</translation>
         </message>
         <message>
             <source>Move here</source>
-            <translation>- Gelin buraya.</translation>
+            <translation>Buraya taşı</translation>
         </message>
         <message>
             <source>Cancel copy or move</source>
@@ -841,11 +841,11 @@
         </message>
         <message>
             <source>No matching files</source>
-            <translation>Eşleşen dosyalar yok .</translation>
+            <translation>Eşleşen dosya yok</translation>
         </message>
         <message>
             <source>No folders shared with you.</source>
-            <translation>- Senle paylaştığım klasör yok.</translation>
+            <translation>Senle paylaştığım klasör yok.</translation>
         </message>
         <message>
             <source>You haven’t shared any folders.</source>
@@ -857,11 +857,11 @@
         </message>
         <message>
             <source>Nothing here yet.</source>
-            <translation>- Hâlâ bir şey yok.</translation>
+            <translation>Hâlâ bir şey yok.</translation>
         </message>
         <message>
             <source>Pull down to retry.</source>
-            <translation>- Bir daha denemek için aşağı çek.</translation>
+            <translation>Yeniden denemek için aşağı çek.</translation>
         </message>
         <message>
             <source>Previous</source>
@@ -869,11 +869,11 @@
         </message>
         <message>
             <source>Next</source>
-            <translation>Sonrası</translation>
+            <translation>Sonraki</translation>
         </message>
         <message>
             <source>Load more</source>
-            <translation>- Yükle</translation>
+            <translation>Yükle</translation>
         </message>
     </context>
     <context>
@@ -903,7 +903,7 @@
         <name>CoverPage</name>
         <message>
             <source>Sync and backup</source>
-            <translation>Senkronize ve yedekleme</translation>
+            <translation>Eşitleme ve yedekleme</translation>
         </message>
         <message>
             <source>Downloading</source>
@@ -915,7 +915,7 @@
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>Kımıldayan bulut</translation>
+            <translation>Bulut sürücüsü</translation>
         </message>
     </context>
     <context>
@@ -930,7 +930,7 @@
         </message>
         <message>
             <source>Upload file</source>
-            <translation>dosya yükle</translation>
+            <translation>Dosya yükle</translation>
         </message>
     </context>
     <context>
@@ -945,7 +945,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Fırtına</translation>
+            <translation>Yenile</translation>
         </message>
         <message>
             <source>Previous</source>
@@ -953,7 +953,7 @@
         </message>
         <message>
             <source>Next</source>
-            <translation>Sonrası</translation>
+            <translation>Sonraki</translation>
         </message>
         <message>
             <source>Device Centre</source>
@@ -961,11 +961,11 @@
         </message>
         <message>
             <source>Pause backup</source>
-            <translation>Desteği durdur</translation>
+            <translation>Yedeklemeyi duraklat</translation>
         </message>
         <message>
             <source>Resume backup</source>
-            <translation>Devamlı destek</translation>
+            <translation>Yedeklemeyi sürdür</translation>
         </message>
         <message>
             <source>Not initialized</source>
@@ -989,7 +989,7 @@
         </message>
         <message>
             <source>Uploads paused</source>
-            <translation>Yükleme durdu</translation>
+            <translation>Yüklemeler duraklatıldı</translation>
         </message>
         <message>
             <source>Downloads paused</source>
@@ -1012,7 +1012,7 @@
         <name>DeviceFolderPage</name>
         <message>
             <source>Choose folder</source>
-            <translation>Choose folder</translation>
+            <translation>Klasör seç</translation>
         </message>
         <message>
             <source>Use this folder</source>
@@ -1031,7 +1031,7 @@
         </message>
         <message>
             <source>Downloads</source>
-            <translation>İndirme</translation>
+            <translation>İndirmeler</translation>
         </message>
         <message>
             <source>Documents</source>
@@ -1051,15 +1051,15 @@
         </message>
         <message>
             <source>Memory card</source>
-            <translation>Memory card</translation>
+            <translation>Bellek kartı</translation>
         </message>
         <message>
             <source>Internal storage</source>
-            <translation>Internal storage</translation>
+            <translation>Dâhili depolama</translation>
         </message>
         <message>
             <source>Public</source>
-            <translation>Public</translation>
+            <translation>Ortak klasör</translation>
         </message>
     </context>
     <context>
@@ -1086,11 +1086,11 @@
         </message>
         <message>
             <source>Sync now</source>
-            <translation>Senkronize şimdi</translation>
+            <translation>Şimdi eşitle</translation>
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>- İndirme için sadece senkronize</translation>
+            <translation>Yalnızca indirme ile eşitleme</translation>
         </message>
         <message>
             <source>Choose cloud folder</source>
@@ -1117,7 +1117,7 @@
         </message>
         <message>
             <source>Search shared files</source>
-            <translation>paylaşılan dosyaları aramak</translation>
+            <translation>Paylaşılan dosyaları ara</translation>
         </message>
         <message>
             <source>Upload to shared folder</source>
@@ -1137,15 +1137,15 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Fırtına</translation>
+            <translation>Yenile</translation>
         </message>
         <message>
             <source>Clear selection</source>
-            <translation>Açık seçim</translation>
+            <translation>Seçimi temizle</translation>
         </message>
         <message>
             <source>Actions</source>
-            <translation>Eylemler</translation>
+            <translation>İşlemler</translation>
         </message>
         <message>
             <source>Exit selection</source>
@@ -1156,7 +1156,7 @@
         <name>DriveShortcuts</name>
         <message>
             <source>Favourites</source>
-            <translation>Favori</translation>
+            <translation>Favoriler</translation>
         </message>
         <message>
             <source>Recent files</source>
@@ -1164,7 +1164,7 @@
         </message>
         <message>
             <source>Shared</source>
-            <translation>paylaşılan</translation>
+            <translation>Paylaşılanlar</translation>
         </message>
         <message>
             <source>Rubbish Bin</source>
@@ -1215,7 +1215,7 @@
         </message>
         <message>
             <source>Accept files only</source>
-            <translation>- Bilgiler kabul edilir.</translation>
+            <translation>Bilgiler kabul edilir.</translation>
         </message>
     </context>
     <context>
@@ -1234,7 +1234,7 @@
         </message>
         <message>
             <source>None</source>
-            <translation>- Bir tane bile .</translation>
+            <translation>Bir tane bile .</translation>
         </message>
         <message>
             <source>Red</source>
@@ -1262,7 +1262,7 @@
         </message>
         <message>
             <source>Grey</source>
-            <translation>- Kırmızı</translation>
+            <translation>Kırmızı</translation>
         </message>
     </context>
     <context>
@@ -1273,7 +1273,7 @@
         </message>
         <message>
             <source>Rename</source>
-            <translation>Adını değiştir</translation>
+            <translation>Yeniden adlandır</translation>
         </message>
         <message>
             <source>Move within shared folder</source>
@@ -1301,7 +1301,7 @@
         </message>
         <message>
             <source>Cancel transfer</source>
-            <translation>Değişimi iptal et</translation>
+            <translation>Aktarımı iptal et</translation>
         </message>
         <message>
             <source>Empty Rubbish Bin</source>
@@ -1329,7 +1329,7 @@
         </message>
         <message>
             <source>Confirm</source>
-            <translation>- Bildirme.</translation>
+            <translation>Bildirme.</translation>
         </message>
         <message>
             <source>Name</source>
@@ -1341,11 +1341,11 @@
         </message>
         <message>
             <source>Name A–Z</source>
-            <translation>Adı A ⁇ Z</translation>
+            <translation>Adı A–Z</translation>
         </message>
         <message>
             <source>Name Z–A</source>
-            <translation>Adı Z ⁇ A</translation>
+            <translation>Adı Z–A</translation>
         </message>
         <message>
             <source>Size</source>
@@ -1393,7 +1393,7 @@
         </message>
         <message>
             <source>Stop the active file transfer?</source>
-            <translation>- Aktif dosya aktarımını durdurmak mı?</translation>
+            <translation>Aktif dosya aktarımını durdurmak mı?</translation>
         </message>
         <message>
             <source>Permanently delete every item in Rubbish Bin, including items on other pages?</source>
@@ -1424,7 +1424,7 @@
         <name>FileRequestsPage</name>
         <message>
             <source>File Requests</source>
-            <translation>dosya talepleri</translation>
+            <translation>Dosya istekleri</translation>
         </message>
         <message>
             <source>Tap a request to check and copy its upload link.</source>
@@ -1471,15 +1471,15 @@
         </message>
         <message>
             <source>Read only</source>
-            <translation>- Okuyabilir</translation>
+            <translation>Okuyabilir</translation>
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Fırtına</translation>
+            <translation>Yenile</translation>
         </message>
         <message>
             <source>Folder access</source>
-            <translation>klasör erişim</translation>
+            <translation>Klasör erişimi</translation>
         </message>
         <message>
             <source>Invite someone</source>
@@ -1491,7 +1491,7 @@
         </message>
         <message>
             <source>Loading access…</source>
-            <translation>- Yükleme erişimi...</translation>
+            <translation>Yükleme erişimi...</translation>
         </message>
         <message>
             <source>No invitations or direct access.</source>
@@ -1511,7 +1511,7 @@
         </message>
         <message>
             <source>Next</source>
-            <translation>Sonrası</translation>
+            <translation>Sonraki</translation>
         </message>
     </context>
     <context>
@@ -1534,7 +1534,7 @@
         </message>
         <message>
             <source>Read only</source>
-            <translation>- Okuyabilir</translation>
+            <translation>Okuyabilir</translation>
         </message>
         <message>
             <source>Read and write</source>
@@ -1561,11 +1561,11 @@
         </message>
         <message>
             <source>Make folder available offline</source>
-            <translation>klasörün çevrimdışı olarak kullanılabilir olmasını sağlayın</translation>
+            <translation>Klasörü çevrimdışı kullanılabilir yap</translation>
         </message>
         <message>
             <source>Unlock encrypted offline storage first</source>
-            <translation>Şifreli çevrimdışı depolama ilk olarak kilitlenir</translation>
+            <translation>Önce şifreli çevrimdışı depolamanın kilidini aç</translation>
         </message>
         <message>
             <source>Download folder</source>
@@ -1577,7 +1577,7 @@
         </message>
         <message>
             <source>File Requests</source>
-            <translation>dosya talepleri</translation>
+            <translation>Dosya istekleri</translation>
         </message>
         <message>
             <source>Import MEGA link</source>
@@ -1620,7 +1620,7 @@
         </message>
         <message>
             <source>Downloads</source>
-            <translation>İndirme</translation>
+            <translation>İndirmeler</translation>
         </message>
         <message>
             <source>Newuser Storage M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
@@ -1631,7 +1631,7 @@
         <name>ItemActionsPage</name>
         <message>
             <source>Actions</source>
-            <translation>Eylemler</translation>
+            <translation>İşlemler</translation>
         </message>
         <message>
             <source>Details</source>
@@ -1663,19 +1663,19 @@
         </message>
         <message>
             <source>Open with…</source>
-            <translation>Şununla aç…</translation>
+            <translation>Birlikte aç…</translation>
         </message>
         <message>
             <source>Add to transfer queue</source>
-            <translation>Değiştirme sırasını ekle</translation>
+            <translation>Aktarım kuyruğuna ekle</translation>
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>Çevrimiçi kopyayı görüntüle</translation>
+            <translation>Çevrimdışı kopyayı görüntüle</translation>
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>Çevrimiçi olarak kullanılabilir hale getirin</translation>
+            <translation>Çevrimdışı kullanılabilir yap</translation>
         </message>
         <message>
             <source>Requires a remembered sign-in with offline storage</source>
@@ -1691,7 +1691,7 @@
         </message>
         <message>
             <source>Version history</source>
-            <translation>Versiyon tarihi</translation>
+            <translation>Sürüm geçmişi</translation>
         </message>
         <message>
             <source>Add to album</source>
@@ -1711,7 +1711,7 @@
         </message>
         <message>
             <source>Folder access</source>
-            <translation>klasör erişim</translation>
+            <translation>Klasör erişimi</translation>
         </message>
         <message>
             <source>Share file…</source>
@@ -1719,7 +1719,7 @@
         </message>
         <message>
             <source>Open public link</source>
-            <translation>Açık kamu bağlantısı</translation>
+            <translation>Herkese açık bağlantıyı aç</translation>
         </message>
         <message>
             <source>Create public link</source>
@@ -1727,11 +1727,11 @@
         </message>
         <message>
             <source>Remove public link</source>
-            <translation>İctima linkini kaldır</translation>
+            <translation>Herkese açık bağlantıyı kaldır</translation>
         </message>
         <message>
             <source>Rename</source>
-            <translation>Adını değiştir</translation>
+            <translation>Yeniden adlandır</translation>
         </message>
         <message>
             <source>Move within shared folder</source>
@@ -1743,11 +1743,11 @@
         </message>
         <message>
             <source>Move to…</source>
-            <translation>- Gidin...</translation>
+            <translation>Gidin...</translation>
         </message>
         <message>
             <source>Copy to…</source>
-            <translation>- İzle...</translation>
+            <translation>İzle...</translation>
         </message>
         <message>
             <source>Select item</source>
@@ -1763,7 +1763,7 @@
         </message>
         <message>
             <source>Restore to original folder</source>
-            <translation>Orijinal klasörüne geri yükle</translation>
+            <translation>Özgün klasöre geri yükle</translation>
         </message>
         <message>
             <source>Restore to cloud root</source>
@@ -1794,7 +1794,7 @@
         </message>
         <message>
             <source>Folder</source>
-            <translation>Dizi</translation>
+            <translation>Klasör</translation>
         </message>
         <message>
             <source>File</source>
@@ -1818,7 +1818,7 @@
         </message>
         <message>
             <source>Owned by you</source>
-            <translation>- Sen varsın.</translation>
+            <translation>Sen varsın.</translation>
         </message>
         <message>
             <source>Full access</source>
@@ -1830,7 +1830,7 @@
         </message>
         <message>
             <source>Read only</source>
-            <translation>- Okuyabilir</translation>
+            <translation>Okuyabilir</translation>
         </message>
         <message>
             <source>Public link</source>
@@ -1866,7 +1866,7 @@
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>Çevrimiçi kopyayı görüntüle</translation>
+            <translation>Çevrimdışı kopyayı görüntüle</translation>
         </message>
     </context>
     <context>
@@ -1877,7 +1877,7 @@
         </message>
         <message>
             <source>Close and reopen Newuser Storage M to apply a new language.</source>
-            <translation>Bir yeni dil uygulamak için Newuser Storage M'i kapat ve yeniden aç.</translation>
+            <translation>Yeni dili uygulamak için Newuser Storage M uygulamasını kapatıp yeniden aç.</translation>
         </message>
         <message>
             <source>Follow Sailfish language</source>
@@ -1888,7 +1888,7 @@
         <name>LinkDialog</name>
         <message>
             <source>Remove public link</source>
-            <translation>İctima linkini kaldır</translation>
+            <translation>Herkese açık bağlantıyı kaldır</translation>
         </message>
         <message>
             <source>Share a public link</source>
@@ -1978,7 +1978,7 @@
         </message>
         <message>
             <source>Open Newuser Storage M</source>
-            <translation>Açık mega balık</translation>
+            <translation>Newuser Storage M uygulamasını aç</translation>
         </message>
         <message>
             <source>Cannot disable core dumps (errno %1). No login attempted.</source>
@@ -1990,7 +1990,7 @@
         </message>
         <message>
             <source>No private writable RAM-backed cache available. No login attempted.</source>
-            <translation>- Bu yüzden, bu kadar çok şey var.</translation>
+            <translation>Bu yüzden, bu kadar çok şey var.</translation>
         </message>
         <message>
             <source>Worker process error %1.</source>
@@ -2046,15 +2046,15 @@
         </message>
         <message>
             <source>Downloading selected file. Keep Newuser Storage M open.</source>
-            <translation>Seçilirken dosyayı indirmek.</translation>
+            <translation>Seçilen dosya indiriliyor. Newuser Storage M uygulamasını açık tut.</translation>
         </message>
         <message>
             <source>Downloading…</source>
-            <translation>- İndiriyorum...</translation>
+            <translation>İndiriyorum...</translation>
         </message>
         <message>
             <source>Transfer cancelled.</source>
-            <translation>- Depolama iptal edildi.</translation>
+            <translation>Depolama iptal edildi.</translation>
         </message>
         <message>
             <source>Could not resume the download. Check the file and destination before trying again.</source>
@@ -2098,7 +2098,7 @@
         </message>
         <message>
             <source>Could not clear private upload staging.</source>
-            <translation>- özel yükleme aşamasını temizleyemedim.</translation>
+            <translation>özel yükleme aşamasını temizleyemedim.</translation>
         </message>
         <message>
             <source>Cannot prepare transfer progress storage.</source>
@@ -2106,7 +2106,7 @@
         </message>
         <message>
             <source>Uploading selected file to the displayed folder. Keep Newuser Storage M open.</source>
-            <translation>Seçilmiş dosyayı görüntülenen klasöre yükle.</translation>
+            <translation>Seçilen dosya görüntülenen klasöre yükleniyor. Newuser Storage M uygulamasını açık tut.</translation>
         </message>
         <message>
             <source>Uploading…</source>
@@ -2118,11 +2118,11 @@
         </message>
         <message>
             <source>Creating folder. Keep Newuser Storage M open.</source>
-            <translation>- Bu dosyayı oluşturmak için.</translation>
+            <translation>Klasör oluşturuluyor. Newuser Storage M uygulamasını açık tut.</translation>
         </message>
         <message>
             <source>Updating cloud item. Keep Newuser Storage M open.</source>
-            <translation>- Newuser Storage M'i açık tut.</translation>
+            <translation>Bulut öğesi güncelleniyor. Newuser Storage M uygulamasını açık tut.</translation>
         </message>
         <message>
             <source>Enter a valid new name.</source>
@@ -2138,7 +2138,7 @@
         </message>
         <message>
             <source>Cancelling transfer…</source>
-            <translation>- Değişimi iptal ediyorum...</translation>
+            <translation>Değişimi iptal ediyorum...</translation>
         </message>
         <message>
             <source>Session ended.</source>
@@ -2154,11 +2154,11 @@
         </message>
         <message>
             <source>Preparing transfer…</source>
-            <translation>- Değişime hazırlanıyorum...</translation>
+            <translation>Değişime hazırlanıyorum...</translation>
         </message>
         <message>
             <source>Stopping after verification…</source>
-            <translation>- Dayanmadan sonra durmak...</translation>
+            <translation>Dayanmadan sonra durmak...</translation>
         </message>
         <message>
             <source>Verifying downloaded file…</source>
@@ -2174,7 +2174,7 @@
         </message>
         <message>
             <source>Resuming…</source>
-            <translation>- Devam ediyorum.</translation>
+            <translation>Devam ediyorum.</translation>
         </message>
         <message>
             <source>Copying %1 / %2 MiB</source>
@@ -2194,11 +2194,11 @@
         </message>
         <message>
             <source>Unexpected download reply.</source>
-            <translation>- Bir beklenmedik indirme cevabı.</translation>
+            <translation>Bir beklenmedik indirme cevabı.</translation>
         </message>
         <message>
             <source>Cloud change not confirmed.</source>
-            <translation>- Kölge değişimi onaylanmadı.</translation>
+            <translation>Kölge değişimi onaylanmadı.</translation>
         </message>
         <message>
             <source>Invalid shared move reply.</source>
@@ -2218,7 +2218,7 @@
         </message>
         <message>
             <source>Unexpected paste reply.</source>
-            <translation>- Bir beklenmedik cevap.</translation>
+            <translation>Bir beklenmedik cevap.</translation>
         </message>
         <message>
             <source>Invalid completed item count.</source>
@@ -2230,7 +2230,7 @@
         </message>
         <message>
             <source>Unexpected cloud mutation reply.</source>
-            <translation>- beklenmedik bulut mutasyonu cevabı.</translation>
+            <translation>beklenmedik bulut mutasyonu cevabı.</translation>
         </message>
         <message>
             <source>Login or node fetch not confirmed.</source>
@@ -2246,7 +2246,7 @@
         </message>
         <message>
             <source>Unexpected login reply.</source>
-            <translation>- Bir beklenmedik giriş cevabı.</translation>
+            <translation>Bir beklenmedik giriş cevabı.</translation>
         </message>
         <message>
             <source>Unexpected worker reply.</source>
@@ -2318,7 +2318,7 @@
         </message>
         <message>
             <source>Could not clear private download staging.</source>
-            <translation>- İçeri indirme aşamasını temizleyemedim.</translation>
+            <translation>İçeri indirme aşamasını temizleyemedim.</translation>
         </message>
         <message>
             <source>Saved in Downloads.</source>
@@ -2338,7 +2338,7 @@
         </message>
         <message>
             <source>Could not save</source>
-            <translation>- Kaydetemedim.</translation>
+            <translation>Kaydetemedim.</translation>
         </message>
         <message>
             <source>Unable to save the completed file. Check the folder and available space.</source>
@@ -2400,7 +2400,7 @@
         </message>
         <message>
             <source>Copied.</source>
-            <translation>- Taklit edilmiş.</translation>
+            <translation>Taklit edilmiş.</translation>
         </message>
         <message>
             <source>Favourites updated.</source>
@@ -2408,7 +2408,7 @@
         </message>
         <message>
             <source>Restored.</source>
-            <translation>- Düzeltildi.</translation>
+            <translation>Düzeltildi.</translation>
         </message>
         <message>
             <source>Moved to Rubbish Bin.</source>
@@ -2428,15 +2428,15 @@
         </message>
         <message>
             <source>%1–%2 · more results</source>
-            <translation>%1  ⁇ %2 · daha fazla sonuç</translation>
+            <translation>%1–%2 · daha fazla sonuç</translation>
         </message>
         <message>
             <source>%1–%2 of %3 items</source>
-            <translation>%3 maddeye göre %1 ⁇ %2</translation>
+            <translation>%3 maddeye göre %1–%2</translation>
         </message>
         <message>
             <source>Folder</source>
-            <translation>Dizi</translation>
+            <translation>Klasör</translation>
         </message>
         <message>
             <source>%1 MiB</source>
@@ -2464,11 +2464,11 @@
         </message>
         <message>
             <source>Read only</source>
-            <translation>- Okuyabilir</translation>
+            <translation>Okuyabilir</translation>
         </message>
         <message>
             <source>Updating selected cloud item(s). Keep Newuser Storage M open.</source>
-            <translation>Seçilim bulut öğelerini güncelleyelim.</translation>
+            <translation>Seçilen bulut öğeleri güncelleniyor. Newuser Storage M uygulamasını açık tut.</translation>
         </message>
         <message>
             <source>Name Z-A</source>
@@ -2588,7 +2588,7 @@
         </message>
         <message>
             <source>Reconnect the memory card or restore the offline storage folder.</source>
-            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
+            <translation>Bellek kartını yeniden takın veya çevrimdışı depolama klasörünü geri yükleyin.</translation>
         </message>
         <message>
             <source>Encrypted copies are stored on this device.</source>
@@ -2636,7 +2636,7 @@
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>Kaydedilen girişleri kaldır</translation>
+            <translation>Kaydedilen oturumu kaldır</translation>
         </message>
         <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
@@ -2800,11 +2800,11 @@
         </message>
         <message>
             <source>Offline storage limit updated.</source>
-            <translation>- Oturum sınırları güncellenmiş.</translation>
+            <translation>Oturum sınırları güncellenmiş.</translation>
         </message>
         <message>
             <source>Offline copy removed.</source>
-            <translation>- Olay kopyası kaldırıldı.</translation>
+            <translation>Çevrimdışı kopya kaldırıldı.</translation>
         </message>
         <message>
             <source>Could not remove the offline copy.</source>
@@ -2820,7 +2820,7 @@
         </message>
         <message>
             <source>Could not authenticate and open the offline copy.</source>
-            <translation>Çevrimiçi kopyayı doğrulayamadı ve açamadım.</translation>
+            <translation>Çevrimdışı kopyanın doğruluğu teyit edilemedi ve kopya açılamadı.</translation>
         </message>
         <message>
             <source>Offline copy exported to Downloads.</source>
@@ -2872,7 +2872,7 @@
         </message>
         <message>
             <source>Could not clear private edit staging.</source>
-            <translation>- Scening'i temizleyemedim.</translation>
+            <translation>Scening'i temizleyemedim.</translation>
         </message>
         <message>
             <source>Could not prepare the edited file.</source>
@@ -2920,7 +2920,7 @@
         </message>
         <message>
             <source>Sync paused. Reopen Newuser Storage M to retry.</source>
-            <translation>Senkronizasyon durdu, tekrar denemek için megafiş'i yeniden aç.</translation>
+            <translation>Eşitleme duraklatıldı. Yeniden denemek için Newuser Storage M uygulamasını tekrar aç.</translation>
         </message>
         <message>
             <source>Could not prepare the encrypted file.</source>
@@ -2932,11 +2932,11 @@
         </message>
         <message>
             <source>The cloud file could not be found. The previous offline copy is kept.</source>
-            <translation>bulut dosyası bulunamadı. Önceki kopyası çevrimdışı olarak saklanıyor.</translation>
+            <translation>Dosya bulutta bulunamadı. Önceki çevrimdışı kopya korundu.</translation>
         </message>
         <message>
             <source>Offline copy up to date.</source>
-            <translation>- Olaylar güncel.</translation>
+            <translation>Çevrimdışı kopya güncel.</translation>
         </message>
         <message>
             <source>Could not save the encrypted offline copy.</source>
@@ -3004,7 +3004,7 @@
         </message>
         <message>
             <source>Choose readable files or folders with distinct names.</source>
-            <translation>Choose readable files or folders with distinct names.</translation>
+            <translation>Okunabilen ve adları birbirinden farklı dosya veya klasörler seçin.</translation>
         </message>
         <message>
             <source>Resume or remove the interrupted folder copy in Transfers.</source>
@@ -3012,11 +3012,11 @@
         </message>
         <message>
             <source>Upload selection complete.</source>
-            <translation>Upload selection complete.</translation>
+            <translation>Seçili öğelerin yüklenmesi tamamlandı.</translation>
         </message>
         <message>
             <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
-            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
+            <translation>Yükleme durdu. Daha önce yüklenen öğeler korundu. Yeniden denemek için kalan öğeleri seçin.</translation>
         </message>
         <message>
             <source>Sailfish Share opened Newuser Storage M without delivering a file. Try sharing from Documents or Downloads.</source>
@@ -3100,7 +3100,7 @@
         </message>
         <message>
             <source>Could not clear thumbnail staging.</source>
-            <translation>- Olayları temizleyemedim.</translation>
+            <translation>Olayları temizleyemedim.</translation>
         </message>
         <message>
             <source>Private RAM storage is unavailable.</source>
@@ -3108,7 +3108,7 @@
         </message>
         <message>
             <source>Could not clear the private comparison preview.</source>
-            <translation>- Karşılaştırma ön görüşünü temizleyemedim.</translation>
+            <translation>Karşılaştırma ön görüşünü temizleyemedim.</translation>
         </message>
         <message>
             <source>Not enough private preview space.</source>
@@ -3116,11 +3116,11 @@
         </message>
         <message>
             <source>Could not authenticate the offline copy.</source>
-            <translation>- Ofenalı kopyayı doğrulayamadım.</translation>
+            <translation>Ofenalı kopyayı doğrulayamadım.</translation>
         </message>
         <message>
             <source>Could not prepare a private preview.</source>
-            <translation>- özel bir ön izleme hazırlayamadım.</translation>
+            <translation>özel bir ön izleme hazırlayamadım.</translation>
         </message>
         <message>
             <source>Preview unavailable</source>
@@ -3128,7 +3128,7 @@
         </message>
         <message>
             <source>Could not clear private preview staging.</source>
-            <translation>- özel ön izleme sahnesini temizleyemedim.</translation>
+            <translation>özel ön izleme sahnesini temizleyemedim.</translation>
         </message>
         <message>
             <source>Connect to Wi-Fi to download this preview.</source>
@@ -3144,7 +3144,7 @@
         </message>
         <message>
             <source>Could not remove the private preview staging file.</source>
-            <translation>- Önizleme dosyasını kaldıramadım.</translation>
+            <translation>Önizleme dosyasını kaldıramadım.</translation>
         </message>
         <message>
             <source>Cloud Drive</source>
@@ -3196,7 +3196,7 @@
         </message>
         <message>
             <source>Could not save the camera backup destination.</source>
-            <translation>- Kameranın yedekleme hedefini kaydetemedim.</translation>
+            <translation>Kameranın yedekleme hedefini kaydetemedim.</translation>
         </message>
         <message>
             <source>Connect to Wi-Fi to start copying this folder.</source>
@@ -3212,7 +3212,7 @@
         </message>
         <message>
             <source>Creating the destination folder…</source>
-            <translation>- Hedef klasörünü oluşturmak...</translation>
+            <translation>Hedef klasörünü oluşturmak...</translation>
         </message>
         <message>
             <source>Could not create the local folder. Check for an existing folder with the same name.</source>
@@ -3252,7 +3252,7 @@
         </message>
         <message>
             <source>Checking the camera roll…</source>
-            <translation>- Kameranın rollini kontrol ediyorum...</translation>
+            <translation>Kameranın rollini kontrol ediyorum...</translation>
         </message>
         <message>
             <source>Comparing the local and cloud folders…</source>
@@ -3260,7 +3260,7 @@
         </message>
         <message>
             <source>Sync paused. Reopen Newuser Storage M to try again.</source>
-            <translation>Senkronizasyon durdu, tekrar denemek için Newuser Storage M'i yeniden aç.</translation>
+            <translation>Eşitleme duraklatıldı. Yeniden denemek için Newuser Storage M uygulamasını tekrar aç.</translation>
         </message>
         <message>
             <source>Folder copy finished. %1 file(s) transferred, %2 item(s) need review.</source>
@@ -3308,7 +3308,7 @@
         </message>
         <message>
             <source>Could not clear private sync download staging.</source>
-            <translation>- Sinefrenleme indirimi aşamasını temizleyemedim.</translation>
+            <translation>Sinefrenleme indirimi aşamasını temizleyemedim.</translation>
         </message>
         <message>
             <source>Could not create the cloud folder. Check for an existing item with the same name.</source>
@@ -3320,19 +3320,19 @@
         </message>
         <message>
             <source>Could not clear private sync upload staging.</source>
-            <translation>- Sinefrenleme yüklemesini temizleyemedim.</translation>
+            <translation>Sinefrenleme yüklemesini temizleyemedim.</translation>
         </message>
         <message>
             <source>Unexpected queued upload reply.</source>
-            <translation>- beklenmedik bir kuyruk yükleme cevabı.</translation>
+            <translation>beklenmedik bir kuyruk yükleme cevabı.</translation>
         </message>
         <message>
             <source>Unexpected sync reply.</source>
-            <translation>- Önceden beklenmedik bir senkronizasyon cevabı.</translation>
+            <translation>Önceden beklenmedik bir senkronizasyon cevabı.</translation>
         </message>
         <message>
             <source>Cloud sync change could not be confirmed. Inspect both copies before retrying.</source>
-            <translation>- Bu değişiklik doğrulanamadı.</translation>
+            <translation>Bu değişiklik doğrulanamadı.</translation>
         </message>
         <message>
             <source>Could not save the sync checkpoint and history.</source>
@@ -3352,7 +3352,7 @@
         </message>
         <message>
             <source>Restoring version…</source>
-            <translation>- Düzeltme sürümü...</translation>
+            <translation>Düzeltme sürümü...</translation>
         </message>
         <message>
             <source>Connect to Wi-Fi to download this version.</source>
@@ -3368,7 +3368,7 @@
         </message>
         <message>
             <source>Sending folder invitation…</source>
-            <translation>- Bir kartın daveti gönderiyorum...</translation>
+            <translation>Bir kartın daveti gönderiyorum...</translation>
         </message>
         <message>
             <source>Enter the password for this MEGA link.</source>
@@ -3392,11 +3392,11 @@
         </message>
         <message>
             <source>Importing selected public item…</source>
-            <translation>- Seçilim bir kamu ürünü...</translation>
+            <translation>Seçilim bir kamu ürünü...</translation>
         </message>
         <message>
             <source>Loading folder access…</source>
-            <translation>- Bu dosya erişimini yükle...</translation>
+            <translation>Bu dosya erişimini yükle...</translation>
         </message>
         <message>
             <source>Removing folder access…</source>
@@ -3408,7 +3408,7 @@
         </message>
         <message>
             <source>Loading account activity…</source>
-            <translation>- Kayıt etkinliği...</translation>
+            <translation>Kayıt etkinliği...</translation>
         </message>
         <message>
             <source>Enter a valid contact email address.</source>
@@ -3416,11 +3416,11 @@
         </message>
         <message>
             <source>Updating account activity…</source>
-            <translation>- Hesaba aktivitesini güncelleme...</translation>
+            <translation>Hesaba aktivitesini güncelleme...</translation>
         </message>
         <message>
             <source>Loading account security…</source>
-            <translation>- Yükleme hesabı güvenliği...</translation>
+            <translation>Yükleme hesabı güvenliği...</translation>
         </message>
         <message>
             <source>Getting authenticator key…</source>
@@ -3428,7 +3428,7 @@
         </message>
         <message>
             <source>Updating two-factor authentication…</source>
-            <translation>- Çift faktörlü kimlik doğrulama güncelleştirmek...</translation>
+            <translation>Çift faktörlü kimlik doğrulama güncelleştirmek...</translation>
         </message>
         <message>
             <source>Enter both passwords using at most 1,024 UTF-8 bytes each.</source>
@@ -3452,11 +3452,11 @@
         </message>
         <message>
             <source>Loading contact fingerprint…</source>
-            <translation>- İletişim parmak izi yükleniyor...</translation>
+            <translation>İletişim parmak izi yükleniyor...</translation>
         </message>
         <message>
             <source>Verifying contact…</source>
-            <translation>- İletişim doğrulama...</translation>
+            <translation>İletişim doğrulama...</translation>
         </message>
         <message>
             <source>Loading albums…</source>
@@ -3468,11 +3468,11 @@
         </message>
         <message>
             <source>Unexpected cloud action reply.</source>
-            <translation>- beklenmedik bulut hareketi cevabı.</translation>
+            <translation>beklenmedik bulut hareketi cevabı.</translation>
         </message>
         <message>
             <source>The cloud change could not be confirmed. Check the destination before retrying.</source>
-            <translation>- Son bulut değişikliğini doğrulayamadım.</translation>
+            <translation>Son bulut değişikliğini doğrulayamadım.</translation>
         </message>
         <message>
             <source>MEGA plans are temporarily unavailable.</source>
@@ -3500,7 +3500,7 @@
         </message>
         <message>
             <source>File details are unavailable.</source>
-            <translation>- Kayıt detayları mevcut değil.</translation>
+            <translation>Kayıt detayları mevcut değil.</translation>
         </message>
         <message>
             <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
@@ -3594,7 +3594,7 @@
         </message>
         <message>
             <source>Public link expiry updated.</source>
-            <translation>İctimaiyet bağlantısı süresi güncellenmiş.</translation>
+            <translation>Herkese açık bağlantının sona erme tarihi güncellendi.</translation>
         </message>
         <message>
             <source>Folder access granted or invitation sent.</source>
@@ -3614,7 +3614,7 @@
         </message>
         <message>
             <source>The default download folder is unavailable.</source>
-            <translation>The default download folder is unavailable.</translation>
+            <translation>Varsayılan indirme klasörü kullanılamıyor.</translation>
         </message>
         <message>
             <source>The protected queue holds up to %1 items. Reduce the selection or run the queue.</source>
@@ -3668,7 +3668,7 @@
         </message>
         <message>
             <source>Queue run finished. Failed files remain in the queue.</source>
-            <translation>- Çözüm işlemi bitti.</translation>
+            <translation>Çözüm işlemi bitti.</translation>
         </message>
         <message>
             <source>The queue will continue when Wi-Fi reconnects.</source>
@@ -3708,11 +3708,11 @@
         </message>
         <message>
             <source>The queued download folder is unavailable.</source>
-            <translation>The queued download folder is unavailable.</translation>
+            <translation>Kuyruktaki indirmenin hedef klasörü kullanılamıyor.</translation>
         </message>
         <message>
             <source>Could not prepare the queued download in its destination folder.</source>
-            <translation>Could not prepare the queued download in its destination folder.</translation>
+            <translation>Kuyruktaki indirme hedef klasörde hazırlanamadı.</translation>
         </message>
         <message>
             <source>Could not prepare the queued download.</source>
@@ -3720,11 +3720,11 @@
         </message>
         <message>
             <source>Uploading queued file…</source>
-            <translation>- Çeviri dosyasını yükle...</translation>
+            <translation>Çeviri dosyasını yükle...</translation>
         </message>
         <message>
             <source>Downloading queued file…</source>
-            <translation>- Çekilme dosyasını indirmek...</translation>
+            <translation>Çekilme dosyasını indirmek...</translation>
         </message>
         <message numerus="yes">
             <source>%n queued upload(s)</source>
@@ -3740,11 +3740,11 @@
         </message>
         <message>
             <source>Uploading queued files…</source>
-            <translation>- Çeviri dosyaları yükle...</translation>
+            <translation>Çeviri dosyaları yükle...</translation>
         </message>
         <message>
             <source>Downloading queued files…</source>
-            <translation>- Çeviri dosyalarını indirmek...</translation>
+            <translation>Çeviri dosyalarını indirmek...</translation>
         </message>
         <message>
             <source>Queued transfers could not be confirmed.</source>
@@ -3756,7 +3756,7 @@
         </message>
         <message>
             <source>Saved in the destination folder</source>
-            <translation>Saved in the destination folder</translation>
+            <translation>Hedef klasöre kaydedildi</translation>
         </message>
         <message>
             <source>The transfer stopped or could not be saved.</source>
@@ -3780,11 +3780,11 @@
         </message>
         <message>
             <source>Could not save the file in the destination folder.</source>
-            <translation>Could not save the file in the destination folder.</translation>
+            <translation>Dosya hedef klasöre kaydedilemedi.</translation>
         </message>
         <message>
             <source>Could not clear private transfer staging.</source>
-            <translation>- özel transferleri temizleyemiyorum.</translation>
+            <translation>özel transferleri temizleyemiyorum.</translation>
         </message>
         <message>
             <source>The file transferred but the queue could not be saved. Check the destination before retrying.</source>
@@ -3816,7 +3816,7 @@
         </message>
         <message>
             <source>Could not clear private media staging.</source>
-            <translation>- özel medya sahnelerini temizleyemedim.</translation>
+            <translation>özel medya sahnelerini temizleyemedim.</translation>
         </message>
         <message>
             <source>Link ending in %1</source>
@@ -3828,11 +3828,11 @@
         </message>
         <message>
             <source>Loading File Requests…</source>
-            <translation>- Kayıt istekleri yükleniyor...</translation>
+            <translation>Kayıt istekleri yükleniyor...</translation>
         </message>
         <message>
             <source>Checking the File Request…</source>
-            <translation>- Kayıt talebini kontrol ediyorum...</translation>
+            <translation>Kayıt talebini kontrol ediyorum...</translation>
         </message>
         <message>
             <source>Use an expiry in UTC and a file limit in whole bytes.</source>
@@ -3844,7 +3844,7 @@
         </message>
         <message>
             <source>Saving the File Request…</source>
-            <translation>- Kaydetme dosyası...</translation>
+            <translation>Kaydetme dosyası...</translation>
         </message>
         <message>
             <source>File Request outcome could not be confirmed.</source>
@@ -3876,11 +3876,11 @@
         </message>
         <message>
             <source>Creating an upload-only link…</source>
-            <translation>- Yükleme bağlantısı oluşturmak...</translation>
+            <translation>Yükleme bağlantısı oluşturmak...</translation>
         </message>
         <message>
             <source>Stopping file request…</source>
-            <translation>- Kayıt talebini durdurmak...</translation>
+            <translation>Kayıt talebini durdurmak...</translation>
         </message>
         <message>
             <source>Checking upload link…</source>
@@ -3936,7 +3936,7 @@
         </message>
         <message>
             <source>Incorrect app passcode.</source>
-            <translation>- Yalanlı uygulama şifre.</translation>
+            <translation>Yalanlı uygulama şifre.</translation>
         </message>
         <message>
             <source>Use 8 to 32 digits for the app passcode.</source>
@@ -3952,7 +3952,7 @@
         </message>
         <message>
             <source>Newuser Storage M is locked.</source>
-            <translation>-Newuser Storage M kilitli.</translation>
+            <translation>Newuser Storage M kilitli.</translation>
         </message>
         <message>
             <source>Loading your MEGA file tree timed out. Try again.</source>
@@ -3979,7 +3979,7 @@
         <name>LiveAccountPage</name>
         <message>
             <source>Cloud drive</source>
-            <translation>Kımıldayan bulut</translation>
+            <translation>Bulut sürücüsü</translation>
         </message>
         <message>
             <source>Create MEGA account</source>
@@ -4003,7 +4003,7 @@
         </message>
         <message>
             <source>Newuser Storage M</source>
-            <translation>Megabalık</translation>
+            <translation>Newuser Storage M</translation>
         </message>
         <message>
             <source>Sign in to upload your shared files.</source>
@@ -4011,7 +4011,7 @@
         </message>
         <message>
             <source>Retry saved sign-in</source>
-            <translation>Kaydetmiş giriş yeniden deneyin</translation>
+            <translation>Kayıtlı oturumla yeniden dene</translation>
         </message>
         <message>
             <source>Use password instead</source>
@@ -4019,11 +4019,11 @@
         </message>
         <message>
             <source>Use saved sign-in</source>
-            <translation>Kaydedilen giriş kullan</translation>
+            <translation>Kayıtlı oturumu kullan</translation>
         </message>
         <message>
             <source>Sign in with password</source>
-            <translation>Şifre ile giriş yap</translation>
+            <translation>Parolayla oturum aç</translation>
         </message>
         <message>
             <source>Email address</source>
@@ -4035,11 +4035,11 @@
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Kayıt etmeyi unutma .</translation>
+            <translation>Oturumu hatırla</translation>
         </message>
         <message>
             <source>Sign in</source>
-            <translation>Kayıt edin .</translation>
+            <translation>Oturum aç</translation>
         </message>
         <message>
             <source>Authentication code</source>
@@ -4055,7 +4055,7 @@
         </message>
         <message>
             <source>Clean up saved profile</source>
-            <translation>Kayıtlı profili temizle</translation>
+            <translation>Kayıtlı profili kaldır</translation>
         </message>
         <message>
             <source>Start a fresh sign-in</source>
@@ -4063,7 +4063,7 @@
         </message>
         <message>
             <source>Offline files</source>
-            <translation>Çevrimiçi dosyalar</translation>
+            <translation>Çevrimdışı dosyalar</translation>
         </message>
         <message>
             <source>MEGA accounts</source>
@@ -4071,11 +4071,11 @@
         </message>
         <message>
             <source>The cloud drive could not load.</source>
-            <translation>- Bölüm sürücüsü yüklenemedi.</translation>
+            <translation>Bölüm sürücüsü yüklenemedi.</translation>
         </message>
         <message>
             <source>Sign out</source>
-            <translation>İmzalayın .</translation>
+            <translation>Oturumu kapat</translation>
         </message>
     </context>
     <context>
@@ -4094,11 +4094,11 @@
         </message>
         <message>
             <source>Pause</source>
-            <translation>Bir durak</translation>
+            <translation>Duraklat</translation>
         </message>
         <message>
             <source>Play</source>
-            <translation>Oynayın</translation>
+            <translation>Oynat</translation>
         </message>
         <message>
             <source>Forward 15 seconds</source>
@@ -4113,11 +4113,11 @@
         </message>
         <message>
             <source>Video</source>
-            <translation>- video</translation>
+            <translation>video</translation>
         </message>
         <message>
             <source>Audio</source>
-            <translation>- sesli</translation>
+            <translation>sesli</translation>
         </message>
         <message>
             <source>Preview closed.</source>
@@ -4129,7 +4129,7 @@
         </message>
         <message>
             <source>This video could not be played here. Try opening it in Sailfish.</source>
-            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
+            <translation>Bu video burada oynatılamadı. Sailfish’te açmayı deneyin.</translation>
         </message>
         <message>
             <source>This file could not be opened in Newuser Storage M.</source>
@@ -4137,7 +4137,7 @@
         </message>
         <message>
             <source>Open with…</source>
-            <translation>Şununla aç…</translation>
+            <translation>Birlikte aç…</translation>
         </message>
     </context>
     <context>
@@ -4198,23 +4198,23 @@
         </message>
         <message>
             <source>Actions</source>
-            <translation>Eylemler</translation>
+            <translation>İşlemler</translation>
         </message>
         <message>
             <source>Preview in Newuser Storage M</source>
-            <translation>"Newuser Storage M" için ön izleme</translation>
+            <translation>Newuser Storage M ile önizle</translation>
         </message>
         <message>
             <source>Open with…</source>
-            <translation>Şununla aç…</translation>
+            <translation>Birlikte aç…</translation>
         </message>
         <message>
             <source>Save a copy</source>
-            <translation>Bir kopyası kaydet</translation>
+            <translation>Bir kopya kaydet</translation>
         </message>
         <message>
             <source>Export and share</source>
-            <translation>İhracat ve pay</translation>
+            <translation>Dışa aktar ve paylaş</translation>
         </message>
         <message>
             <source>Save edited copy to vault</source>
@@ -4226,7 +4226,7 @@
         </message>
         <message>
             <source>Sync now</source>
-            <translation>Senkronize şimdi</translation>
+            <translation>Şimdi eşitle</translation>
         </message>
         <message>
             <source>Export folder to Downloads</source>
@@ -4234,22 +4234,22 @@
         </message>
         <message>
             <source>Exporting offline folder</source>
-            <translation>Çevrimdışı klasör ihraç</translation>
+            <translation>Çevrimdışı klasör dışa aktarılıyor</translation>
         </message>
         <message>
             <source>Remove offline copy</source>
-            <translation>Çevirilmiş kopyayı kaldır</translation>
+            <translation>Çevrimdışı kopyayı kaldır</translation>
         </message>
         <message>
             <source>Removing offline copy</source>
-            <translation>Çevirilmiş kopyanın kaldırılması</translation>
+            <translation>Çevrimdışı kopya kaldırılıyor</translation>
         </message>
     </context>
     <context>
         <name>OfflineLimitDialog</name>
         <message>
             <source>Offline storage</source>
-            <translation>Çevrimiçi depolama</translation>
+            <translation>Çevrimdışı depolama</translation>
         </message>
         <message>
             <source>Save</source>
@@ -4265,11 +4265,11 @@
         </message>
         <message>
             <source>Choose a storage folder</source>
-            <translation>Choose a storage folder</translation>
+            <translation>Depolama klasörü seç</translation>
         </message>
         <message>
             <source>Internal storage</source>
-            <translation>Internal storage</translation>
+            <translation>Dâhili depolama</translation>
         </message>
         <message>
             <source>Maximum saved data</source>
@@ -4285,7 +4285,7 @@
         </message>
         <message>
             <source>Saved offline</source>
-            <translation>Çevrimdışı kaydedildi</translation>
+            <translation>Çevrimdışı erişim için kaydedildi</translation>
         </message>
         <message>
             <source>Available on %1</source>
@@ -4296,7 +4296,7 @@
         <name>OfflinePage</name>
         <message>
             <source>All files</source>
-            <translation>All files</translation>
+            <translation>Tüm dosyalar</translation>
         </message>
         <message>
             <source>Photos</source>
@@ -4308,7 +4308,7 @@
         </message>
         <message>
             <source>Audio</source>
-            <translation>- sesli</translation>
+            <translation>sesli</translation>
         </message>
         <message>
             <source>Documents</source>
@@ -4328,7 +4328,7 @@
         </message>
         <message>
             <source>Search offline files</source>
-            <translation>Çevrimdışı dosyaları aramak</translation>
+            <translation>Çevrimdışı dosyaları ara</translation>
         </message>
         <message>
             <source>Clear search</source>
@@ -4336,7 +4336,7 @@
         </message>
         <message>
             <source>Sync now</source>
-            <translation>Senkronize şimdi</translation>
+            <translation>Şimdi eşitle</translation>
         </message>
         <message>
             <source>Export folder to Downloads</source>
@@ -4344,23 +4344,23 @@
         </message>
         <message>
             <source>Exporting offline folder</source>
-            <translation>Çevrimdışı klasör ihraç</translation>
+            <translation>Çevrimdışı klasör dışa aktarılıyor</translation>
         </message>
         <message>
             <source>Remove offline copy</source>
-            <translation>Çevirilmiş kopyayı kaldır</translation>
+            <translation>Çevrimdışı kopyayı kaldır</translation>
         </message>
         <message>
             <source>Removing offline copy</source>
-            <translation>Çevirilmiş kopyanın kaldırılması</translation>
+            <translation>Çevrimdışı kopya kaldırılıyor</translation>
         </message>
         <message>
             <source>Copy diagnostic report</source>
-            <translation>Tıbbi rapor kopyası</translation>
+            <translation>Tanılama raporunu kopyala</translation>
         </message>
         <message>
             <source>Offline</source>
-            <translation>İletişimden uzak</translation>
+            <translation>Çevrimdışı</translation>
         </message>
         <message>
             <source>Transfers</source>
@@ -4368,19 +4368,19 @@
         </message>
         <message>
             <source>Sync and backup</source>
-            <translation>Senkronize ve yedekleme</translation>
+            <translation>Eşitleme ve yedekleme</translation>
         </message>
         <message>
             <source>Offline storage</source>
-            <translation>Çevrimiçi depolama</translation>
+            <translation>Çevrimdışı depolama</translation>
         </message>
         <message>
             <source>Unlock offline storage</source>
-            <translation>OFFLINE depolama kilidini aç</translation>
+            <translation>Çevrimdışı depolamanın kilidini aç</translation>
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Kayıt etmeyi unutma .</translation>
+            <translation>Oturumu hatırla</translation>
         </message>
         <message>
             <source>File type</source>
@@ -4388,11 +4388,11 @@
         </message>
         <message>
             <source>No matching offline files.</source>
-            <translation>- Ofen bağlantı dosyaları yok.</translation>
+            <translation>Eşleşen çevrimdışı dosya yok.</translation>
         </message>
         <message>
             <source>Nothing here yet.</source>
-            <translation>- Hâlâ bir şey yok.</translation>
+            <translation>Hâlâ bir şey yok.</translation>
         </message>
     </context>
     <context>
@@ -4407,7 +4407,7 @@
         </message>
         <message>
             <source>Next</source>
-            <translation>Sonrası</translation>
+            <translation>Sonraki</translation>
         </message>
         <message>
             <source>Text preview</source>
@@ -4422,11 +4422,11 @@
         <name>PasteDialog</name>
         <message>
             <source>Copy here</source>
-            <translation>- Bu da .</translation>
+            <translation>Buraya kopyala</translation>
         </message>
         <message>
             <source>Move here</source>
-            <translation>- Gelin buraya.</translation>
+            <translation>Buraya taşı</translation>
         </message>
         <message>
             <source>If a name already exists</source>
@@ -4434,7 +4434,7 @@
         </message>
         <message>
             <source>Stop</source>
-            <translation>- Bırakın.</translation>
+            <translation>Bırakın.</translation>
         </message>
         <message>
             <source>Skip matching names</source>
@@ -4458,7 +4458,7 @@
         </message>
         <message>
             <source>New name</source>
-            <translation>- yeni isim</translation>
+            <translation>yeni isim</translation>
         </message>
         <message>
             <source>The previous file stays here under a numbered name.</source>
@@ -4489,15 +4489,15 @@
         </message>
         <message>
             <source>Next</source>
-            <translation>Sonrası</translation>
+            <translation>Sonraki</translation>
         </message>
         <message>
             <source>Continuous</source>
-            <translation>Continuous</translation>
+            <translation>Sürekli kaydırma</translation>
         </message>
         <message>
             <source>Single page</source>
-            <translation>Single page</translation>
+            <translation>Tek sayfa</translation>
         </message>
     </context>
     <context>
@@ -4544,7 +4544,7 @@
         </message>
         <message>
             <source>Trial</source>
-            <translation>Deneme</translation>
+            <translation>Deneme süresi</translation>
         </message>
         <message>
             <source>Manage on Google Play</source>
@@ -4579,7 +4579,7 @@
         <name>ProfileCleanupDialog</name>
         <message>
             <source>Clean up saved profile</source>
-            <translation>Kayıtlı profili temizle</translation>
+            <translation>Kayıtlı profili kaldır</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -4591,7 +4591,7 @@
         </message>
         <message>
             <source>Delete encrypted offline copies</source>
-            <translation>Şifrelenmiş çevrimdışı kopyaları sil</translation>
+            <translation>Şifreli çevrimdışı kopyaları sil</translation>
         </message>
         <message>
             <source>Removing the offline key makes any remaining copies unreadable.</source>
@@ -4610,7 +4610,7 @@
         </message>
         <message>
             <source>Parent folder</source>
-            <translation>Ana kartı</translation>
+            <translation>Üst klasör</translation>
         </message>
         <message>
             <source>Public MEGA link</source>
@@ -4630,7 +4630,7 @@
         </message>
         <message>
             <source>Folder</source>
-            <translation>Dizi</translation>
+            <translation>Klasör</translation>
         </message>
         <message>
             <source>Previous</source>
@@ -4638,7 +4638,7 @@
         </message>
         <message>
             <source>Next</source>
-            <translation>Sonrası</translation>
+            <translation>Sonraki</translation>
         </message>
     </context>
     <context>
@@ -4657,31 +4657,31 @@
         </message>
         <message>
             <source>Pro III</source>
-            <translation>Pro II</translation>
+            <translation>Pro III</translation>
         </message>
         <message>
             <source>Lite</source>
-            <translation>- Az</translation>
+            <translation>Lite</translation>
         </message>
         <message>
             <source>Starter</source>
-            <translation>Açılış</translation>
+            <translation>Starter</translation>
         </message>
         <message>
             <source>Basic</source>
-            <translation>Basik</translation>
+            <translation>Basic</translation>
         </message>
         <message>
             <source>Essential</source>
-            <translation>Önemli</translation>
+            <translation>Essential</translation>
         </message>
         <message>
             <source>Business</source>
-            <translation>İşletme</translation>
+            <translation>Business</translation>
         </message>
         <message>
             <source>Pro Flexi</source>
-            <translation>Pro Flex</translation>
+            <translation>Pro Flexi</translation>
         </message>
         <message>
             <source>Plan %1</source>
@@ -4704,19 +4704,19 @@
         </message>
         <message>
             <source>From</source>
-            <translation>- ...</translation>
+            <translation>...</translation>
         </message>
         <message>
             <source>Downloads</source>
-            <translation>İndirme</translation>
+            <translation>İndirmeler</translation>
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>Kımıldayan bulut</translation>
+            <translation>Bulut sürücüsü</translation>
         </message>
         <message>
             <source>To</source>
-            <translation>To</translation>
+            <translation>Hedef</translation>
         </message>
         <message>
             <source>Status</source>
@@ -4732,7 +4732,7 @@
         </message>
         <message>
             <source>Queued</source>
-            <translation>Çizgi</translation>
+            <translation>Kuyrukta</translation>
         </message>
         <message>
             <source>Discard saved download progress</source>
@@ -4748,7 +4748,7 @@
         </message>
         <message>
             <source>Retry now</source>
-            <translation>- Bir daha dene.</translation>
+            <translation>Bir daha dene.</translation>
         </message>
         <message>
             <source>Run this transfer next</source>
@@ -4907,7 +4907,7 @@
         </message>
         <message>
             <source>Secure storage continuation expired. Reopen Newuser Storage M to retry or recover.</source>
-            <translation>- Devamlı depolama süresi sona erdi.</translation>
+            <translation>Devamlı depolama süresi sona erdi.</translation>
         </message>
         <message>
             <source>Unlock interrupted. Try again with Newuser Storage M open and the screen unlocked.</source>
@@ -4918,11 +4918,11 @@
         <name>RememberedSignInPage</name>
         <message>
             <source>Unlock offline storage</source>
-            <translation>OFFLINE depolama kilidini aç</translation>
+            <translation>Çevrimdışı depolamanın kilidini aç</translation>
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Kayıt etmeyi unutma .</translation>
+            <translation>Oturumu hatırla</translation>
         </message>
         <message>
             <source>Secure storage is unavailable.</source>
@@ -4942,7 +4942,7 @@
         </message>
         <message>
             <source>Open Offline files</source>
-            <translation>Çevrimiçi dosyaları aç</translation>
+            <translation>Çevrimdışı dosyaları aç</translation>
         </message>
         <message>
             <source>Reconnect to MEGA</source>
@@ -4954,7 +4954,7 @@
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>Kaydedilen girişleri kaldır</translation>
+            <translation>Kaydedilen oturumu kaldır</translation>
         </message>
     </context>
     <context>
@@ -4969,7 +4969,7 @@
         </message>
         <message>
             <source>Save a copy</source>
-            <translation>Bir kopyası kaydet</translation>
+            <translation>Bir kopya kaydet</translation>
         </message>
         <message>
             <source>Download</source>
@@ -4989,7 +4989,7 @@
         </message>
         <message>
             <source>Downloads</source>
-            <translation>İndirme</translation>
+            <translation>İndirmeler</translation>
         </message>
         <message>
             <source>Use default folder</source>
@@ -5012,7 +5012,7 @@
         </message>
         <message>
             <source>Save to vault</source>
-            <translation>- Kaydet .</translation>
+            <translation>Kaydet .</translation>
         </message>
         <message>
             <source>Edited file in Downloads</source>
@@ -5082,7 +5082,7 @@
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>Kımıldayan bulut</translation>
+            <translation>Bulut sürücüsü</translation>
         </message>
         <message>
             <source>Incoming shares</source>
@@ -5110,7 +5110,7 @@
         </message>
         <message>
             <source>Audio</source>
-            <translation>- sesli</translation>
+            <translation>sesli</translation>
         </message>
         <message>
             <source>Documents</source>
@@ -5146,7 +5146,7 @@
         </message>
         <message>
             <source>Last year</source>
-            <translation>- Son yıl</translation>
+            <translation>Son yıl</translation>
         </message>
         <message>
             <source>Minimum size</source>
@@ -5206,7 +5206,7 @@
         </message>
         <message>
             <source>Grey</source>
-            <translation>- Kırmızı</translation>
+            <translation>Kırmızı</translation>
         </message>
         <message>
             <source>Search descriptions</source>
@@ -5221,11 +5221,11 @@
         </message>
         <message>
             <source>Copy to…</source>
-            <translation>- İzle...</translation>
+            <translation>İzle...</translation>
         </message>
         <message>
             <source>Move to…</source>
-            <translation>- Gidin...</translation>
+            <translation>Gidin...</translation>
         </message>
         <message>
             <source>Queue downloads</source>
@@ -5237,7 +5237,7 @@
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>Çevrimiçi olarak kullanılabilir hale getirin</translation>
+            <translation>Çevrimdışı kullanılabilir yap</translation>
         </message>
         <message>
             <source>Add to favourites</source>
@@ -5280,11 +5280,11 @@
         </message>
         <message>
             <source>Clear</source>
-            <translation>Clear</translation>
+            <translation>Temizle</translation>
         </message>
         <message>
             <source>Actions</source>
-            <translation>Eylemler</translation>
+            <translation>İşlemler</translation>
         </message>
     </context>
     <context>
@@ -5295,19 +5295,19 @@
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Kayıt etmeyi unutma .</translation>
+            <translation>Oturumu hatırla</translation>
         </message>
         <message>
             <source>Sign out</source>
-            <translation>İmzalayın .</translation>
+            <translation>Oturumu kapat</translation>
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>Kaydedilen girişleri kaldır</translation>
+            <translation>Kaydedilen oturumu kaldır</translation>
         </message>
         <message>
             <source>Confirm</source>
-            <translation>- Bildirme.</translation>
+            <translation>Bildirme.</translation>
         </message>
         <message>
             <source>Remove the saved credential and offline key from this phone. The remote MEGA session stays active.</source>
@@ -5318,7 +5318,7 @@
         <name>SettingsPage</name>
         <message>
             <source>About</source>
-            <translation>- Bu konuda</translation>
+            <translation>Bu konuda</translation>
         </message>
         <message>
             <source>Newuser Storage M %1</source>
@@ -5326,7 +5326,7 @@
         </message>
         <message>
             <source>Copy diagnostic report</source>
-            <translation>Tıbbi rapor kopyası</translation>
+            <translation>Tanılama raporunu kopyala</translation>
         </message>
         <message>
             <source>Settings</source>
@@ -5334,7 +5334,7 @@
         </message>
         <message>
             <source>Appearance</source>
-            <translation>Görevi</translation>
+            <translation>Görünüm</translation>
         </message>
         <message>
             <source>Storage</source>
@@ -5361,7 +5361,7 @@
         </message>
         <message>
             <source>Copy link</source>
-            <translation>Nüshaneler bağlantısı</translation>
+            <translation>Bağlantıyı kopyala</translation>
         </message>
         <message>
             <source>Share link</source>
@@ -5408,7 +5408,7 @@
         </message>
         <message>
             <source>Parent folder</source>
-            <translation>Ana kartı</translation>
+            <translation>Üst klasör</translation>
         </message>
         <message>
             <source>Retry loading the folder</source>
@@ -5420,7 +5420,7 @@
         </message>
         <message>
             <source>Next</source>
-            <translation>Sonrası</translation>
+            <translation>Sonraki</translation>
         </message>
         <message>
             <source>Discard shared files</source>
@@ -5446,15 +5446,15 @@ Uygulamayı kapatıp yeniden açın.</translation>
         </message>
         <message>
             <source>Default download folder</source>
-            <translation>Default download folder</translation>
+            <translation>Varsayılan indirme klasörü</translation>
         </message>
         <message>
             <source>Downloads</source>
-            <translation>İndirme</translation>
+            <translation>İndirmeler</translation>
         </message>
         <message>
             <source>Default sync folder</source>
-            <translation>Default sync folder</translation>
+            <translation>Varsayılan eşitleme klasörü</translation>
         </message>
         <message>
             <source>Documents/Newuser Storage M</source>
@@ -5462,15 +5462,15 @@ Uygulamayı kapatıp yeniden açın.</translation>
         </message>
         <message>
             <source>Reset default folders</source>
-            <translation>Reset default folders</translation>
+            <translation>Varsayılan klasörleri geri yükle</translation>
         </message>
         <message>
             <source>Offline storage</source>
-            <translation>Çevrimiçi depolama</translation>
+            <translation>Çevrimdışı depolama</translation>
         </message>
         <message>
             <source>Unlock offline storage</source>
-            <translation>OFFLINE depolama kilidini aç</translation>
+            <translation>Çevrimdışı depolamanın kilidini aç</translation>
         </message>
         <message>
             <source>Transfers</source>
@@ -5482,7 +5482,7 @@ Uygulamayı kapatıp yeniden açın.</translation>
         </message>
         <message>
             <source>Manual transfers on Wi-Fi only</source>
-            <translation>- Yönlü transferler sadece Wi-Fi üzerinden</translation>
+            <translation>Yönlü transferler sadece Wi-Fi üzerinden</translation>
         </message>
         <message>
             <source>Continue queue after a failed transfer</source>
@@ -5524,7 +5524,7 @@ Uygulamayı kapatıp yeniden açın.</translation>
         <name>SyncConfigDialog</name>
         <message>
             <source>Camera backup</source>
-            <translation>Kameranın yedekliği</translation>
+            <translation>Kamera yedeklemesi</translation>
         </message>
         <message>
             <source>Set up sync</source>
@@ -5540,7 +5540,7 @@ Uygulamayı kapatıp yeniden açın.</translation>
         </message>
         <message>
             <source>Two-way sync</source>
-            <translation>İkisiyle sinkronleştirme</translation>
+            <translation>Çift yönlü eşitleme</translation>
         </message>
         <message>
             <source>Upload-only folder backup</source>
@@ -5548,11 +5548,11 @@ Uygulamayı kapatıp yeniden açın.</translation>
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>- İndirme için sadece senkronize</translation>
+            <translation>Yalnızca indirme ile eşitleme</translation>
         </message>
         <message>
             <source>Choose device or memory card folder</source>
-            <translation>Choose device or memory card folder</translation>
+            <translation>Cihazdaki veya bellek kartındaki bir klasörü seç</translation>
         </message>
         <message>
             <source>Camera roll</source>
@@ -5678,7 +5678,7 @@ Uygulamayı kapatıp yeniden açın.</translation>
         </message>
         <message>
             <source>Already backed up</source>
-            <translation>- Zaten desteklenmiş.</translation>
+            <translation>Zaten desteklenmiş.</translation>
         </message>
         <message>
             <source>Local-only item kept</source>
@@ -5722,7 +5722,7 @@ Uygulamayı kapatıp yeniden açın.</translation>
         </message>
         <message>
             <source>Stopped</source>
-            <translation>- Bırak .</translation>
+            <translation>Bırak .</translation>
         </message>
         <message>
             <source>%1 transferred · %2 need review</source>
@@ -5745,7 +5745,7 @@ Uygulamayı kapatıp yeniden açın.</translation>
         </message>
         <message>
             <source>5–1440 minutes</source>
-            <translation>5  ⁇ 1440 dakika</translation>
+            <translation>5–1440 dakika</translation>
         </message>
         <message>
             <source>Wi-Fi only for automatic runs</source>
@@ -5757,7 +5757,7 @@ Uygulamayı kapatıp yeniden açın.</translation>
         </message>
         <message>
             <source>*.tmp, cache, thumbs-*</source>
-            <translation>* Tmp, önbölüm, parmaklar-*</translation>
+            <translation>*.tmp, cache, thumbs-*</translation>
         </message>
         <message>
             <source>Camera backup only while charging</source>
@@ -5773,7 +5773,7 @@ Uygulamayı kapatıp yeniden açın.</translation>
         </message>
         <message>
             <source>Photos only</source>
-            <translation>- Şekiller</translation>
+            <translation>Şekiller</translation>
         </message>
         <message>
             <source>Videos only</source>
@@ -5807,7 +5807,7 @@ Uygulamayı kapatıp yeniden açın.</translation>
         <name>SyncSettingsPage</name>
         <message>
             <source>Sync and backup</source>
-            <translation>Senkronize ve yedekleme</translation>
+            <translation>Eşitleme ve yedekleme</translation>
         </message>
         <message>
             <source>Automatic sync</source>
@@ -5850,11 +5850,11 @@ Uygulamayı kapatıp yeniden açın.</translation>
         </message>
         <message>
             <source>Camera backup</source>
-            <translation>Kameranın yedekliği</translation>
+            <translation>Kamera yedeklemesi</translation>
         </message>
         <message>
             <source>Sync and backup</source>
-            <translation>Senkronize ve yedekleme</translation>
+            <translation>Eşitleme ve yedekleme</translation>
         </message>
         <message>
             <source>Browse Drive from Files</source>
@@ -5862,7 +5862,7 @@ Uygulamayı kapatıp yeniden açın.</translation>
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>- İndirme için sadece senkronize</translation>
+            <translation>Yalnızca indirme ile eşitleme</translation>
         </message>
         <message>
             <source>%1 conflicts to review</source>
@@ -5874,15 +5874,15 @@ Uygulamayı kapatıp yeniden açın.</translation>
         </message>
         <message>
             <source>Upload-only backup</source>
-            <translation>- Yükleme için yedek</translation>
+            <translation>Yükleme için yedek</translation>
         </message>
         <message>
             <source>Two-way sync</source>
-            <translation>İkisiyle sinkronleştirme</translation>
+            <translation>Çift yönlü eşitleme</translation>
         </message>
         <message>
             <source>Sync now</source>
-            <translation>Senkronize şimdi</translation>
+            <translation>Şimdi eşitle</translation>
         </message>
         <message>
             <source>Open local folder</source>
@@ -5890,7 +5890,7 @@ Uygulamayı kapatıp yeniden açın.</translation>
         </message>
         <message>
             <source>Open cloud folder</source>
-            <translation>Kımıldayan dosya aç</translation>
+            <translation>Bulut klasörünü aç</translation>
         </message>
         <message>
             <source>Camera backup options</source>
@@ -6010,7 +6010,7 @@ Uygulamayı kapatıp yeniden açın.</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
-            <translation>Açık aktarım tarihi</translation>
+            <translation>Aktarım geçmişini temizle</translation>
         </message>
         <message>
             <source>Clearing transfer history</source>
@@ -6022,31 +6022,31 @@ Uygulamayı kapatıp yeniden açın.</translation>
         </message>
         <message>
             <source>Queue</source>
-            <translation>Çevre</translation>
+            <translation>Kuyruk</translation>
         </message>
         <message>
             <source>History</source>
-            <translation>Öykü</translation>
+            <translation>Geçmiş</translation>
         </message>
         <message>
             <source>Transfer type</source>
-            <translation>Transfer type</translation>
+            <translation>Aktarım türü</translation>
         </message>
         <message>
             <source>All transfers</source>
-            <translation>All transfers</translation>
+            <translation>Tüm aktarımlar</translation>
         </message>
         <message>
             <source>Downloads</source>
-            <translation>İndirme</translation>
+            <translation>İndirmeler</translation>
         </message>
         <message>
             <source>Uploads</source>
-            <translation>Uploads</translation>
+            <translation>Yüklemeler</translation>
         </message>
         <message>
             <source>Filter by filename</source>
-            <translation>Filter by filename</translation>
+            <translation>Dosya adına göre filtrele</translation>
         </message>
         <message>
             <source>Current transfer</source>
@@ -6062,7 +6062,7 @@ Uygulamayı kapatıp yeniden açın.</translation>
         </message>
         <message>
             <source>Cancel transfer</source>
-            <translation>Değişimi iptal et</translation>
+            <translation>Aktarımı iptal et</translation>
         </message>
         <message>
             <source>The download will continue when the connection returns.</source>
@@ -6090,11 +6090,11 @@ Uygulamayı kapatıp yeniden açın.</translation>
         </message>
         <message>
             <source>Queued</source>
-            <translation>Çizgi</translation>
+            <translation>Kuyrukta</translation>
         </message>
         <message>
             <source>No matching transfers.</source>
-            <translation>No matching transfers.</translation>
+            <translation>Filtreyle eşleşen aktarım yok.</translation>
         </message>
         <message>
             <source>Finished transfers appear here.</source>
@@ -6102,7 +6102,7 @@ Uygulamayı kapatıp yeniden açın.</translation>
         </message>
         <message>
             <source>No files in the queue.</source>
-            <translation>- Silahda dosya yok.</translation>
+            <translation>Kuyrukta dosya yok.</translation>
         </message>
         <message>
             <source>Unlock offline storage to use the transfer queue.</source>
@@ -6121,7 +6121,7 @@ Uygulamayı kapatıp yeniden açın.</translation>
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Fırtına</translation>
+            <translation>Yenile</translation>
         </message>
         <message>
             <source>Upload to shared folder</source>
@@ -6149,11 +6149,11 @@ Uygulamayı kapatıp yeniden açın.</translation>
         </message>
         <message>
             <source>Deselect this folder</source>
-            <translation>Deselect this folder</translation>
+            <translation>Bu klasörün seçimini kaldır</translation>
         </message>
         <message>
             <source>Select this folder</source>
-            <translation>Select this folder</translation>
+            <translation>Bu klasörü seç</translation>
         </message>
         <message>
             <source>Files and folders</source>
@@ -6161,15 +6161,15 @@ Uygulamayı kapatıp yeniden açın.</translation>
         </message>
         <message>
             <source>No eligible files here.</source>
-            <translation>- Bu kayıtlara uygun bir dosya yok.</translation>
+            <translation>Bu kayıtlara uygun bir dosya yok.</translation>
         </message>
         <message>
             <source>Select a file up to 8 GiB.</source>
-            <translation>Select a file up to 8 GiB.</translation>
+            <translation>En fazla 8 GiB boyutunda bir dosya seçin.</translation>
         </message>
         <message>
             <source>Open a folder to browse it, or tap its selection icon.</source>
-            <translation>Open a folder to browse it, or tap its selection icon.</translation>
+            <translation>İçeriğini görmek için klasörü açın veya klasörü seçmek için seçim simgesine dokunun.</translation>
         </message>
         <message>
             <source>Clear %1 selected</source>
@@ -6181,18 +6181,18 @@ Uygulamayı kapatıp yeniden açın.</translation>
         </message>
         <message>
             <source>Deselect folder</source>
-            <translation>Deselect folder</translation>
+            <translation>Klasör seçimini kaldır</translation>
         </message>
         <message>
             <source>Select folder</source>
-            <translation>Select folder</translation>
+            <translation>Klasörü seç</translation>
         </message>
     </context>
     <context>
         <name>VersionsPage</name>
         <message>
             <source>Version history</source>
-            <translation>Versiyon tarihi</translation>
+            <translation>Sürüm geçmişi</translation>
         </message>
         <message>
             <source>Preview earlier version</source>
@@ -6224,7 +6224,7 @@ Uygulamayı kapatıp yeniden açın.</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Sonrası</translation>
+            <translation>Sonraki</translation>
         </message>
     </context>
     <context>

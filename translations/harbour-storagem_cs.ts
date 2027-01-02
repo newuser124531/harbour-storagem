@@ -76,11 +76,11 @@
         </message>
         <message>
             <source>Reset password</source>
-            <translation>Přenesení hesla</translation>
+            <translation>Obnovit heslo</translation>
         </message>
         <message>
             <source>Confirm account</source>
-            <translation>Potvrzení účtu</translation>
+            <translation>Potvrdit účet</translation>
         </message>
         <message>
             <source>Continue on MEGA website</source>
@@ -99,7 +99,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Oživení</translation>
+            <translation>Obnovit</translation>
         </message>
         <message>
             <source>Contacts and notifications</source>
@@ -127,7 +127,7 @@
         </message>
         <message>
             <source>Verify fingerprint</source>
-            <translation>Ověřte otisky prstů</translation>
+            <translation>Ověřit otisk</translation>
         </message>
         <message>
             <source>Remove contact</source>
@@ -167,15 +167,15 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>V minulosti</translation>
+            <translation>Předchozí</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Následující</translation>
+            <translation>Další</translation>
         </message>
         <message>
             <source>Nothing to show</source>
-            <translation>- Nemá co ukázat.</translation>
+            <translation>Nemá co ukázat.</translation>
         </message>
     </context>
     <context>
@@ -201,7 +201,7 @@
         <name>AccountSecurityPage</name>
         <message>
             <source>Account security</source>
-            <translation>Účetní zabezpečení</translation>
+            <translation>Zabezpečení účtu</translation>
         </message>
         <message>
             <source>Two-factor authentication</source>
@@ -264,7 +264,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Oživení</translation>
+            <translation>Obnovit</translation>
         </message>
         <message>
             <source>Sign out this session</source>
@@ -291,7 +291,7 @@
         </message>
         <message>
             <source>Rename</source>
-            <translation>Přejmenování</translation>
+            <translation>Přejmenovat</translation>
         </message>
         <message>
             <source>Create</source>
@@ -318,7 +318,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Oživení</translation>
+            <translation>Obnovit</translation>
         </message>
         <message>
             <source>Deleting album</source>
@@ -326,7 +326,7 @@
         </message>
         <message>
             <source>Rename</source>
-            <translation>Přejmenování</translation>
+            <translation>Přejmenovat</translation>
         </message>
         <message>
             <source>Share public album link</source>
@@ -346,11 +346,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>V minulosti</translation>
+            <translation>Předchozí</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Následující</translation>
+            <translation>Další</translation>
         </message>
         <message>
             <source>No albums</source>
@@ -396,7 +396,7 @@
         <name>AppUnlock</name>
         <message>
             <source>Unlock Newuser Storage M</source>
-            <translation>Odemkněte Newuser Storage M</translation>
+            <translation>Odemknout Newuser Storage M</translation>
         </message>
         <message>
             <source>App passcode</source>
@@ -411,7 +411,7 @@
         <name>AppearancePage</name>
         <message>
             <source>Appearance</source>
-            <translation>Výsledek</translation>
+            <translation>Vzhled</translation>
         </message>
         <message>
             <source>Preview</source>
@@ -427,15 +427,15 @@
         </message>
         <message>
             <source>Background</source>
-            <translation>Zpátky</translation>
+            <translation>Pozadí</translation>
         </message>
         <message>
             <source>Sailfish Ambience</source>
-            <translation>Oblast plachty</translation>
+            <translation>Prostředí Sailfish</translation>
         </message>
         <message>
             <source>Plain</source>
-            <translation>- Vyrovnaný</translation>
+            <translation>Jednobarevné</translation>
         </message>
         <message>
             <source>List density</source>
@@ -451,7 +451,7 @@
         </message>
         <message>
             <source>Comfortable</source>
-            <translation>- Je mi pohodlné.</translation>
+            <translation>Je mi pohodlné.</translation>
         </message>
         <message>
             <source>Text size</source>
@@ -487,7 +487,7 @@
         </message>
         <message>
             <source>Files</source>
-            <translation>Údaje</translation>
+            <translation>Soubory</translation>
         </message>
         <message>
             <source>Grid view in Drive</source>
@@ -502,7 +502,7 @@
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Pamatujte se na přihlášku.</translation>
+            <translation>Zapamatovat přihlášení</translation>
         </message>
         <message>
             <source>Saved on this device</source>
@@ -514,7 +514,7 @@
         </message>
         <message>
             <source>Device Centre</source>
-            <translation>Strojový středisko</translation>
+            <translation>Centrum zařízení</translation>
         </message>
         <message>
             <source>Password and two-factor authentication</source>
@@ -526,7 +526,7 @@
         </message>
         <message>
             <source>Sign out</source>
-            <translation>Přihlásit se</translation>
+            <translation>Odhlásit se</translation>
         </message>
         <message>
             <source>MEGA Account and Security</source>
@@ -534,7 +534,7 @@
         </message>
         <message>
             <source>MEGA accounts</source>
-            <translation>Účetní závěry</translation>
+            <translation>Účty MEGA</translation>
         </message>
         <message>
             <source>Not saved</source>
@@ -569,7 +569,7 @@
         </message>
         <message>
             <source>Open link</source>
-            <translation>Otevřený odkaz</translation>
+            <translation>Otevřít odkaz</translation>
         </message>
         <message>
             <source>Send invitation</source>
@@ -589,7 +589,7 @@
         </message>
         <message>
             <source>Link password</source>
-            <translation>Spojovací heslo</translation>
+            <translation>Heslo odkazu</translation>
         </message>
         <message>
             <source>Access</source>
@@ -612,7 +612,7 @@
         <name>CloudBrowserPage</name>
         <message>
             <source>Cloud drive</source>
-            <translation>Oblakový pohon</translation>
+            <translation>Cloudový disk</translation>
         </message>
     </context>
     <context>
@@ -627,11 +627,11 @@
         </message>
         <message>
             <source>Folder access</source>
-            <translation>Přihlášení do složek</translation>
+            <translation>Přístup ke složce</translation>
         </message>
         <message>
             <source>Open public link</source>
-            <translation>Otevřená veřejná odkaza</translation>
+            <translation>Otevřít veřejný odkaz</translation>
         </message>
         <message>
             <source>Details</source>
@@ -639,11 +639,11 @@
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>Přehled offline kopie</translation>
+            <translation>Zobrazit kopii offline</translation>
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>Připravte offline</translation>
+            <translation>Zpřístupnit offline</translation>
         </message>
         <message>
             <source>MEGA link</source>
@@ -655,11 +655,11 @@
         </message>
         <message>
             <source>Available offline</source>
-            <translation>K dispozici offline</translation>
+            <translation>Dostupné offline</translation>
         </message>
         <message>
             <source>%1 · Offline</source>
-            <translation>%1 · Nepořadí</translation>
+            <translation>%1 · Offline</translation>
         </message>
         <message>
             <source>Actions for %1</source>
@@ -682,11 +682,11 @@
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>Přehled offline kopie</translation>
+            <translation>Zobrazit kopii offline</translation>
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>Připravte offline</translation>
+            <translation>Zpřístupnit offline</translation>
         </message>
         <message>
             <source>More actions</source>
@@ -698,7 +698,7 @@
         </message>
         <message>
             <source>Available offline</source>
-            <translation>K dispozici offline</translation>
+            <translation>Dostupné offline</translation>
         </message>
     </context>
     <context>
@@ -721,7 +721,7 @@
         </message>
         <message>
             <source>Shared</source>
-            <translation>Podíl</translation>
+            <translation>Sdílené</translation>
         </message>
         <message>
             <source>Rubbish Bin</source>
@@ -733,11 +733,11 @@
         </message>
         <message>
             <source>Search</source>
-            <translation>Hledání</translation>
+            <translation>Hledat</translation>
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>Oblakový pohon</translation>
+            <translation>Cloudový disk</translation>
         </message>
         <message>
             <source>Move within shared folder</source>
@@ -761,7 +761,7 @@
         </message>
         <message>
             <source>Search files</source>
-            <translation>Hledání souborů</translation>
+            <translation>Hledat soubory</translation>
         </message>
         <message>
             <source>Upload</source>
@@ -769,7 +769,7 @@
         </message>
         <message>
             <source>Offline</source>
-            <translation>Nepořadová</translation>
+            <translation>Offline</translation>
         </message>
         <message>
             <source>Select items</source>
@@ -777,15 +777,15 @@
         </message>
         <message>
             <source>Search cloud drive</source>
-            <translation>Hledání cloudu</translation>
+            <translation>Hledat na cloudovém disku</translation>
         </message>
         <message>
             <source>All</source>
-            <translation>- Všem.</translation>
+            <translation>Všem.</translation>
         </message>
         <message>
             <source>Files</source>
-            <translation>Údaje</translation>
+            <translation>Soubory</translation>
         </message>
         <message>
             <source>Folders</source>
@@ -793,7 +793,7 @@
         </message>
         <message>
             <source>Filters</source>
-            <translation>Filters</translation>
+            <translation>Filtry</translation>
         </message>
         <message>
             <source>Videos</source>
@@ -801,11 +801,11 @@
         </message>
         <message>
             <source>Incoming</source>
-            <translation>Vstup</translation>
+            <translation>Sdílené se mnou</translation>
         </message>
         <message>
             <source>Outgoing</source>
-            <translation>Odchod</translation>
+            <translation>Sdílené mnou</translation>
         </message>
         <message>
             <source>Links</source>
@@ -813,7 +813,7 @@
         </message>
         <message>
             <source>File Requests</source>
-            <translation>Požadavky na soubor</translation>
+            <translation>Žádosti o soubory</translation>
         </message>
         <message>
             <source>Open a different destination folder.</source>
@@ -821,11 +821,11 @@
         </message>
         <message>
             <source>Copy here</source>
-            <translation>- Zkopírovat tady.</translation>
+            <translation>Zkopírovat sem</translation>
         </message>
         <message>
             <source>Move here</source>
-            <translation>Přesun se sem.</translation>
+            <translation>Přesunout sem</translation>
         </message>
         <message>
             <source>Cancel copy or move</source>
@@ -841,11 +841,11 @@
         </message>
         <message>
             <source>No matching files</source>
-            <translation>Nejsou to soubory.</translation>
+            <translation>Žádné odpovídající soubory</translation>
         </message>
         <message>
             <source>No folders shared with you.</source>
-            <translation>- Nezděloval jsem s vámi žádné složky.</translation>
+            <translation>Nezděloval jsem s vámi žádné složky.</translation>
         </message>
         <message>
             <source>You haven’t shared any folders.</source>
@@ -857,19 +857,19 @@
         </message>
         <message>
             <source>Nothing here yet.</source>
-            <translation>- Zůstává tu nic.</translation>
+            <translation>Zůstává tu nic.</translation>
         </message>
         <message>
             <source>Pull down to retry.</source>
-            <translation>Zastavte se a zkuste to znovu.</translation>
+            <translation>Tažením dolů to zkusíte znovu.</translation>
         </message>
         <message>
             <source>Previous</source>
-            <translation>V minulosti</translation>
+            <translation>Předchozí</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Následující</translation>
+            <translation>Další</translation>
         </message>
         <message>
             <source>Load more</source>
@@ -915,7 +915,7 @@
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>Oblakový pohon</translation>
+            <translation>Cloudový disk</translation>
         </message>
     </context>
     <context>
@@ -930,7 +930,7 @@
         </message>
         <message>
             <source>Upload file</source>
-            <translation>Přepínat soubor</translation>
+            <translation>Nahrát soubor</translation>
         </message>
     </context>
     <context>
@@ -945,27 +945,27 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Oživení</translation>
+            <translation>Obnovit</translation>
         </message>
         <message>
             <source>Previous</source>
-            <translation>V minulosti</translation>
+            <translation>Předchozí</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Následující</translation>
+            <translation>Další</translation>
         </message>
         <message>
             <source>Device Centre</source>
-            <translation>Strojový středisko</translation>
+            <translation>Centrum zařízení</translation>
         </message>
         <message>
             <source>Pause backup</source>
-            <translation>Zastavte zálohu .</translation>
+            <translation>Pozastavit zálohování</translation>
         </message>
         <message>
             <source>Resume backup</source>
-            <translation>Způsob obnovy</translation>
+            <translation>Pokračovat v zálohování</translation>
         </message>
         <message>
             <source>Not initialized</source>
@@ -989,7 +989,7 @@
         </message>
         <message>
             <source>Uploads paused</source>
-            <translation>Přeprava zastavena</translation>
+            <translation>Nahrávání pozastaveno</translation>
         </message>
         <message>
             <source>Downloads paused</source>
@@ -1012,7 +1012,7 @@
         <name>DeviceFolderPage</name>
         <message>
             <source>Choose folder</source>
-            <translation>Choose folder</translation>
+            <translation>Vybrat složku</translation>
         </message>
         <message>
             <source>Use this folder</source>
@@ -1031,7 +1031,7 @@
         </message>
         <message>
             <source>Downloads</source>
-            <translation>Snížení</translation>
+            <translation>Stahování</translation>
         </message>
         <message>
             <source>Documents</source>
@@ -1051,15 +1051,15 @@
         </message>
         <message>
             <source>Memory card</source>
-            <translation>Memory card</translation>
+            <translation>Paměťová karta</translation>
         </message>
         <message>
             <source>Internal storage</source>
-            <translation>Internal storage</translation>
+            <translation>Interní úložiště</translation>
         </message>
         <message>
             <source>Public</source>
-            <translation>Public</translation>
+            <translation>Veřejná složka</translation>
         </message>
     </context>
     <context>
@@ -1082,15 +1082,15 @@
         </message>
         <message>
             <source>Open local folder</source>
-            <translation>Otevřete místní složku</translation>
+            <translation>Otevřít místní složku</translation>
         </message>
         <message>
             <source>Sync now</source>
-            <translation>Synchronizujte nyní</translation>
+            <translation>Synchronizovat nyní</translation>
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>Synchronizace pouze pro stahování</translation>
+            <translation>Synchronizace pouze stahováním</translation>
         </message>
         <message>
             <source>Choose cloud folder</source>
@@ -1117,7 +1117,7 @@
         </message>
         <message>
             <source>Search shared files</source>
-            <translation>Vyhledávání sdílených souborů</translation>
+            <translation>Hledat sdílené soubory</translation>
         </message>
         <message>
             <source>Upload to shared folder</source>
@@ -1137,11 +1137,11 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Oživení</translation>
+            <translation>Obnovit</translation>
         </message>
         <message>
             <source>Clear selection</source>
-            <translation>Čistá výběr</translation>
+            <translation>Zrušit výběr</translation>
         </message>
         <message>
             <source>Actions</source>
@@ -1164,7 +1164,7 @@
         </message>
         <message>
             <source>Shared</source>
-            <translation>Podíl</translation>
+            <translation>Sdílené</translation>
         </message>
         <message>
             <source>Rubbish Bin</source>
@@ -1176,7 +1176,7 @@
         </message>
         <message>
             <source>Settings</source>
-            <translation>Nařízení</translation>
+            <translation>Nastavení</translation>
         </message>
     </context>
     <context>
@@ -1203,7 +1203,7 @@
         </message>
         <message>
             <source>YYYY-MM-DDThh:mm:ssZ</source>
-            <translation>YYY-MM-DDThh:mm:ssZ</translation>
+            <translation>YYYY-MM-DDThh:mm:ssZ</translation>
         </message>
         <message>
             <source>Maximum file size in bytes</source>
@@ -1234,7 +1234,7 @@
         </message>
         <message>
             <source>None</source>
-            <translation>- Ne .</translation>
+            <translation>Ne .</translation>
         </message>
         <message>
             <source>Red</source>
@@ -1273,7 +1273,7 @@
         </message>
         <message>
             <source>Rename</source>
-            <translation>Přejmenování</translation>
+            <translation>Přejmenovat</translation>
         </message>
         <message>
             <source>Move within shared folder</source>
@@ -1341,11 +1341,11 @@
         </message>
         <message>
             <source>Name A–Z</source>
-            <translation>Jméno A ⁇ Z</translation>
+            <translation>Jméno A–Z</translation>
         </message>
         <message>
             <source>Name Z–A</source>
-            <translation>Jméno Z ⁇ A</translation>
+            <translation>Jméno Z–A</translation>
         </message>
         <message>
             <source>Size</source>
@@ -1424,7 +1424,7 @@
         <name>FileRequestsPage</name>
         <message>
             <source>File Requests</source>
-            <translation>Požadavky na soubor</translation>
+            <translation>Žádosti o soubory</translation>
         </message>
         <message>
             <source>Tap a request to check and copy its upload link.</source>
@@ -1475,11 +1475,11 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Oživení</translation>
+            <translation>Obnovit</translation>
         </message>
         <message>
             <source>Folder access</source>
-            <translation>Přihlášení do složek</translation>
+            <translation>Přístup ke složce</translation>
         </message>
         <message>
             <source>Invite someone</source>
@@ -1507,11 +1507,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>V minulosti</translation>
+            <translation>Předchozí</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Následující</translation>
+            <translation>Další</translation>
         </message>
     </context>
     <context>
@@ -1561,11 +1561,11 @@
         </message>
         <message>
             <source>Make folder available offline</source>
-            <translation>Uvolnit složku offline</translation>
+            <translation>Zpřístupnit složku offline</translation>
         </message>
         <message>
             <source>Unlock encrypted offline storage first</source>
-            <translation>Nejdřív odemkněte šifrované offline úložiště .</translation>
+            <translation>Nejdříve odemkněte zašifrované úložiště offline</translation>
         </message>
         <message>
             <source>Download folder</source>
@@ -1577,7 +1577,7 @@
         </message>
         <message>
             <source>File Requests</source>
-            <translation>Požadavky na soubor</translation>
+            <translation>Žádosti o soubory</translation>
         </message>
         <message>
             <source>Import MEGA link</source>
@@ -1620,7 +1620,7 @@
         </message>
         <message>
             <source>Downloads</source>
-            <translation>Snížení</translation>
+            <translation>Stahování</translation>
         </message>
         <message>
             <source>Newuser Storage M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
@@ -1651,7 +1651,7 @@
         </message>
         <message>
             <source>Open local folder</source>
-            <translation>Otevřete místní složku</translation>
+            <translation>Otevřít místní složku</translation>
         </message>
         <message>
             <source>Preview</source>
@@ -1667,15 +1667,15 @@
         </message>
         <message>
             <source>Add to transfer queue</source>
-            <translation>Přidání do přenosové řady</translation>
+            <translation>Přidat do fronty přenosů</translation>
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>Přehled offline kopie</translation>
+            <translation>Zobrazit kopii offline</translation>
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>Připravte offline</translation>
+            <translation>Zpřístupnit offline</translation>
         </message>
         <message>
             <source>Requires a remembered sign-in with offline storage</source>
@@ -1711,7 +1711,7 @@
         </message>
         <message>
             <source>Folder access</source>
-            <translation>Přihlášení do složek</translation>
+            <translation>Přístup ke složce</translation>
         </message>
         <message>
             <source>Share file…</source>
@@ -1719,7 +1719,7 @@
         </message>
         <message>
             <source>Open public link</source>
-            <translation>Otevřená veřejná odkaza</translation>
+            <translation>Otevřít veřejný odkaz</translation>
         </message>
         <message>
             <source>Create public link</source>
@@ -1727,11 +1727,11 @@
         </message>
         <message>
             <source>Remove public link</source>
-            <translation>Odstraňte veřejný odkaz</translation>
+            <translation>Odstranit veřejný odkaz</translation>
         </message>
         <message>
             <source>Rename</source>
-            <translation>Přejmenování</translation>
+            <translation>Přejmenovat</translation>
         </message>
         <message>
             <source>Move within shared folder</source>
@@ -1747,7 +1747,7 @@
         </message>
         <message>
             <source>Copy to…</source>
-            <translation>- Sdílená...</translation>
+            <translation>Sdílená...</translation>
         </message>
         <message>
             <source>Select item</source>
@@ -1763,7 +1763,7 @@
         </message>
         <message>
             <source>Restore to original folder</source>
-            <translation>Vrátit do původního složky</translation>
+            <translation>Obnovit do původní složky</translation>
         </message>
         <message>
             <source>Restore to cloud root</source>
@@ -1850,7 +1850,7 @@
         </message>
         <message>
             <source>Offline copy</source>
-            <translation>Kopeř offline</translation>
+            <translation>Kopie offline</translation>
         </message>
         <message>
             <source>Storage locked</source>
@@ -1866,7 +1866,7 @@
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>Přehled offline kopie</translation>
+            <translation>Zobrazit kopii offline</translation>
         </message>
     </context>
     <context>
@@ -1877,7 +1877,7 @@
         </message>
         <message>
             <source>Close and reopen Newuser Storage M to apply a new language.</source>
-            <translation>Zaprvé a znovu otevřete Newuser Storage M, abyste použili nový jazyk.</translation>
+            <translation>Nový jazyk se použije po zavření a opětovném otevření aplikace Newuser Storage M.</translation>
         </message>
         <message>
             <source>Follow Sailfish language</source>
@@ -1888,7 +1888,7 @@
         <name>LinkDialog</name>
         <message>
             <source>Remove public link</source>
-            <translation>Odstraňte veřejný odkaz</translation>
+            <translation>Odstranit veřejný odkaz</translation>
         </message>
         <message>
             <source>Share a public link</source>
@@ -1943,7 +1943,7 @@
         </message>
         <message>
             <source>One week</source>
-            <translation>- V jeden týden.</translation>
+            <translation>V jeden týden.</translation>
         </message>
         <message>
             <source>30 days</source>
@@ -1962,7 +1962,7 @@
         </message>
         <message>
             <source>Moved.</source>
-            <translation>- Přesun.</translation>
+            <translation>Přesun.</translation>
         </message>
         <message>
             <source>Could not move the offline vault.</source>
@@ -1978,7 +1978,7 @@
         </message>
         <message>
             <source>Open Newuser Storage M</source>
-            <translation>Otevřete Newuser Storage M</translation>
+            <translation>Otevřít Newuser Storage M</translation>
         </message>
         <message>
             <source>Cannot disable core dumps (errno %1). No login attempted.</source>
@@ -2010,7 +2010,7 @@
         </message>
         <message>
             <source>Pipe write failed.</source>
-            <translation>- Píše se to.</translation>
+            <translation>Píše se to.</translation>
         </message>
         <message>
             <source>Use Unlock saved sign-in or choose Sign in with password.</source>
@@ -2046,7 +2046,7 @@
         </message>
         <message>
             <source>Downloading selected file. Keep Newuser Storage M open.</source>
-            <translation>Stahujte vybraný soubor.</translation>
+            <translation>Stahuje se vybraný soubor. Nechte aplikaci Newuser Storage M otevřenou.</translation>
         </message>
         <message>
             <source>Downloading…</source>
@@ -2102,15 +2102,15 @@
         </message>
         <message>
             <source>Cannot prepare transfer progress storage.</source>
-            <translation>- Ne, ne. - Ne, ne.</translation>
+            <translation>Ne, ne. - Ne, ne.</translation>
         </message>
         <message>
             <source>Uploading selected file to the displayed folder. Keep Newuser Storage M open.</source>
-            <translation>Přenesení vybraného souboru do zobrazené složky.</translation>
+            <translation>Vybraný soubor se nahrává do zobrazené složky. Nechte aplikaci Newuser Storage M otevřenou.</translation>
         </message>
         <message>
             <source>Uploading…</source>
-            <translation>- Vytáhl...</translation>
+            <translation>Vytáhl...</translation>
         </message>
         <message>
             <source>Enter a valid new folder name.</source>
@@ -2118,11 +2118,11 @@
         </message>
         <message>
             <source>Creating folder. Keep Newuser Storage M open.</source>
-            <translation>Vytvářejte složku, udržujte otevřenou.</translation>
+            <translation>Vytváří se složka. Nechte aplikaci Newuser Storage M otevřenou.</translation>
         </message>
         <message>
             <source>Updating cloud item. Keep Newuser Storage M open.</source>
-            <translation>Nechte Newuser Storage M otevřený.</translation>
+            <translation>Aktualizuje se položka v cloudu. Nechte aplikaci Newuser Storage M otevřenou.</translation>
         </message>
         <message>
             <source>Enter a valid new name.</source>
@@ -2402,7 +2402,7 @@
         </message>
         <message>
             <source>Copied.</source>
-            <translation>- Přepsaný.</translation>
+            <translation>Přepsaný.</translation>
         </message>
         <message>
             <source>Favourites updated.</source>
@@ -2430,11 +2430,11 @@
         </message>
         <message>
             <source>%1–%2 · more results</source>
-            <translation>%1 ⁇ %2 · více výsledků</translation>
+            <translation>%1–%2 · více výsledků</translation>
         </message>
         <message>
             <source>%1–%2 of %3 items</source>
-            <translation>%1 ⁇ %2 z %3 položek</translation>
+            <translation>%1–%2 z %3 položek</translation>
         </message>
         <message>
             <source>Folder</source>
@@ -2470,7 +2470,7 @@
         </message>
         <message>
             <source>Updating selected cloud item(s). Keep Newuser Storage M open.</source>
-            <translation>Zopracování vybraných položek cloudů.</translation>
+            <translation>Aktualizují se vybrané položky v cloudu. Nechte aplikaci Newuser Storage M otevřenou.</translation>
         </message>
         <message>
             <source>Name Z-A</source>
@@ -2546,7 +2546,7 @@
         </message>
         <message>
             <source>Screen locked.</source>
-            <translation>- Zámek obrazovky.</translation>
+            <translation>Zámek obrazovky.</translation>
         </message>
         <message>
             <source>Sign-in interrupted.</source>
@@ -2570,7 +2570,7 @@
         </message>
         <message>
             <source>Could not save this account label.</source>
-            <translation>- To jméno účtu jsem nemohl ušetřit.</translation>
+            <translation>To jméno účtu jsem nemohl ušetřit.</translation>
         </message>
         <message>
             <source>Open a saved account with a sync pair before enabling unattended sync.</source>
@@ -2594,7 +2594,7 @@
         </message>
         <message>
             <source>Reconnect the memory card or restore the offline storage folder.</source>
-            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
+            <translation>Znovu připojte paměťovou kartu nebo obnovte složku úložiště bez připojení.</translation>
         </message>
         <message>
             <source>Encrypted copies are stored on this device.</source>
@@ -2642,7 +2642,7 @@
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>Odstraňte uloženou registraci</translation>
+            <translation>Odstranit uložené přihlášení</translation>
         </message>
         <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
@@ -2770,7 +2770,7 @@
         </message>
         <message>
             <source>Contacting MEGA…</source>
-            <translation>- Zkontaktovat MEGA...</translation>
+            <translation>Zkontaktovat MEGA...</translation>
         </message>
         <message>
             <source>MEGA could not confirm the account operation. Check your email before retrying.</source>
@@ -2810,7 +2810,7 @@
         </message>
         <message>
             <source>Offline copy removed.</source>
-            <translation>Odstraňujeme kopii offline.</translation>
+            <translation>Kopie offline byla odebrána.</translation>
         </message>
         <message>
             <source>Could not remove the offline copy.</source>
@@ -2926,7 +2926,7 @@
         </message>
         <message>
             <source>Sync paused. Reopen Newuser Storage M to retry.</source>
-            <translation>Zastavte synchronizaci, znovu otevřete Newuser Storage M.</translation>
+            <translation>Synchronizace je pozastavena. Zkuste to znovu po otevření aplikace Newuser Storage M.</translation>
         </message>
         <message>
             <source>Could not prepare the encrypted file.</source>
@@ -2938,11 +2938,11 @@
         </message>
         <message>
             <source>The cloud file could not be found. The previous offline copy is kept.</source>
-            <translation>Oblakový soubor nebyl nalezen.</translation>
+            <translation>Soubor se v cloudu nenašel. Předchozí kopie pro použití bez připojení zůstala zachována.</translation>
         </message>
         <message>
             <source>Offline copy up to date.</source>
-            <translation>Neplánovaná kopie aktuální.</translation>
+            <translation>Kopie offline je aktuální.</translation>
         </message>
         <message>
             <source>Could not save the encrypted offline copy.</source>
@@ -3010,7 +3010,7 @@
         </message>
         <message>
             <source>Choose readable files or folders with distinct names.</source>
-            <translation>Choose readable files or folders with distinct names.</translation>
+            <translation>Vyberte čitelné soubory nebo složky s různými názvy.</translation>
         </message>
         <message>
             <source>Resume or remove the interrupted folder copy in Transfers.</source>
@@ -3018,11 +3018,11 @@
         </message>
         <message>
             <source>Upload selection complete.</source>
-            <translation>Upload selection complete.</translation>
+            <translation>Vybrané položky byly nahrány.</translation>
         </message>
         <message>
             <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
-            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
+            <translation>Nahrávání bylo zastaveno. Již nahrané položky zůstaly zachovány. Chcete-li to zkusit znovu, vyberte zbývající položky.</translation>
         </message>
         <message>
             <source>Sailfish Share opened Newuser Storage M without delivering a file. Try sharing from Documents or Downloads.</source>
@@ -3266,7 +3266,7 @@
         </message>
         <message>
             <source>Sync paused. Reopen Newuser Storage M to try again.</source>
-            <translation>Zastavte synchronizaci, znovu otevřete Newuser Storage M.</translation>
+            <translation>Synchronizace je pozastavena. Zkuste to znovu po otevření aplikace Newuser Storage M.</translation>
         </message>
         <message>
             <source>Folder copy finished. %1 file(s) transferred, %2 item(s) need review.</source>
@@ -3322,7 +3322,7 @@
         </message>
         <message>
             <source>Copying the folder to MEGA…</source>
-            <translation>- Kopírovat složku do MEGA...</translation>
+            <translation>Kopírovat složku do MEGA...</translation>
         </message>
         <message>
             <source>Could not clear private sync upload staging.</source>
@@ -3394,7 +3394,7 @@
         </message>
         <message>
             <source>Importing public link…</source>
-            <translation>- Importuji veřejný odkaz...</translation>
+            <translation>Importuji veřejný odkaz...</translation>
         </message>
         <message>
             <source>Importing selected public item…</source>
@@ -3426,7 +3426,7 @@
         </message>
         <message>
             <source>Loading account security…</source>
-            <translation>- Údržba zajištění...</translation>
+            <translation>Údržba zajištění...</translation>
         </message>
         <message>
             <source>Getting authenticator key…</source>
@@ -3602,7 +3602,7 @@
         </message>
         <message>
             <source>Public link expiry updated.</source>
-            <translation>Obecná linka updatována.</translation>
+            <translation>Platnost veřejného odkazu byla aktualizována.</translation>
         </message>
         <message>
             <source>Folder access granted or invitation sent.</source>
@@ -3622,7 +3622,7 @@
         </message>
         <message>
             <source>The default download folder is unavailable.</source>
-            <translation>The default download folder is unavailable.</translation>
+            <translation>Výchozí složka pro stahování není dostupná.</translation>
         </message>
         <message>
             <source>The protected queue holds up to %1 items. Reduce the selection or run the queue.</source>
@@ -3718,11 +3718,11 @@
         </message>
         <message>
             <source>The queued download folder is unavailable.</source>
-            <translation>The queued download folder is unavailable.</translation>
+            <translation>Cílová složka stahování ve frontě není dostupná.</translation>
         </message>
         <message>
             <source>Could not prepare the queued download in its destination folder.</source>
-            <translation>Could not prepare the queued download in its destination folder.</translation>
+            <translation>Stahování z fronty se nepodařilo připravit v cílové složce.</translation>
         </message>
         <message>
             <source>Could not prepare the queued download.</source>
@@ -3770,7 +3770,7 @@
         </message>
         <message>
             <source>Saved in the destination folder</source>
-            <translation>Saved in the destination folder</translation>
+            <translation>Uloženo do cílové složky</translation>
         </message>
         <message>
             <source>The transfer stopped or could not be saved.</source>
@@ -3794,7 +3794,7 @@
         </message>
         <message>
             <source>Could not save the file in the destination folder.</source>
-            <translation>Could not save the file in the destination folder.</translation>
+            <translation>Soubor se nepodařilo uložit do cílové složky.</translation>
         </message>
         <message>
             <source>Could not clear private transfer staging.</source>
@@ -3966,7 +3966,7 @@
         </message>
         <message>
             <source>Newuser Storage M is locked.</source>
-            <translation>-Newuser Storage M je zamčený.</translation>
+            <translation>Newuser Storage M je uzamčen.</translation>
         </message>
         <message>
             <source>Loading your MEGA file tree timed out. Try again.</source>
@@ -3993,7 +3993,7 @@
         <name>LiveAccountPage</name>
         <message>
             <source>Cloud drive</source>
-            <translation>Oblakový pohon</translation>
+            <translation>Cloudový disk</translation>
         </message>
         <message>
             <source>Create MEGA account</source>
@@ -4017,7 +4017,7 @@
         </message>
         <message>
             <source>Newuser Storage M</source>
-            <translation>Rybíky</translation>
+            <translation>Newuser Storage M</translation>
         </message>
         <message>
             <source>Sign in to upload your shared files.</source>
@@ -4025,7 +4025,7 @@
         </message>
         <message>
             <source>Retry saved sign-in</source>
-            <translation>Zkuste znovu uložit zápis</translation>
+            <translation>Zkusit znovu uložené přihlášení</translation>
         </message>
         <message>
             <source>Use password instead</source>
@@ -4033,11 +4033,11 @@
         </message>
         <message>
             <source>Use saved sign-in</source>
-            <translation>Využijte uloženou přihlášku</translation>
+            <translation>Použít uložené přihlášení</translation>
         </message>
         <message>
             <source>Sign in with password</source>
-            <translation>Vstupte se heslem</translation>
+            <translation>Přihlásit se heslem</translation>
         </message>
         <message>
             <source>Email address</source>
@@ -4049,7 +4049,7 @@
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Pamatujte se na přihlášku.</translation>
+            <translation>Zapamatovat přihlášení</translation>
         </message>
         <message>
             <source>Sign in</source>
@@ -4069,7 +4069,7 @@
         </message>
         <message>
             <source>Clean up saved profile</source>
-            <translation>Vyčistit uložený profil</translation>
+            <translation>Odstranit uložený profil</translation>
         </message>
         <message>
             <source>Start a fresh sign-in</source>
@@ -4077,11 +4077,11 @@
         </message>
         <message>
             <source>Offline files</source>
-            <translation>Údaje offline</translation>
+            <translation>Soubory offline</translation>
         </message>
         <message>
             <source>MEGA accounts</source>
-            <translation>Účetní závěry</translation>
+            <translation>Účty MEGA</translation>
         </message>
         <message>
             <source>The cloud drive could not load.</source>
@@ -4089,7 +4089,7 @@
         </message>
         <message>
             <source>Sign out</source>
-            <translation>Přihlásit se</translation>
+            <translation>Odhlásit se</translation>
         </message>
     </context>
     <context>
@@ -4108,11 +4108,11 @@
         </message>
         <message>
             <source>Pause</source>
-            <translation>Zastavba</translation>
+            <translation>Pozastavit</translation>
         </message>
         <message>
             <source>Play</source>
-            <translation>Hrajte</translation>
+            <translation>Přehrát</translation>
         </message>
         <message>
             <source>Forward 15 seconds</source>
@@ -4143,7 +4143,7 @@
         </message>
         <message>
             <source>This video could not be played here. Try opening it in Sailfish.</source>
-            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
+            <translation>Video zde nelze přehrát. Zkuste je otevřít v systému Sailfish.</translation>
         </message>
         <message>
             <source>This file could not be opened in Newuser Storage M.</source>
@@ -4216,7 +4216,7 @@
         </message>
         <message>
             <source>Preview in Newuser Storage M</source>
-            <translation>Přehled v programu "Newuser Storage M"</translation>
+            <translation>Zobrazit náhled v aplikaci Newuser Storage M</translation>
         </message>
         <message>
             <source>Open with…</source>
@@ -4224,11 +4224,11 @@
         </message>
         <message>
             <source>Save a copy</source>
-            <translation>Uložte kopii</translation>
+            <translation>Uložit kopii</translation>
         </message>
         <message>
             <source>Export and share</source>
-            <translation>Vývoz a podíl</translation>
+            <translation>Exportovat a sdílet</translation>
         </message>
         <message>
             <source>Save edited copy to vault</source>
@@ -4240,7 +4240,7 @@
         </message>
         <message>
             <source>Sync now</source>
-            <translation>Synchronizujte nyní</translation>
+            <translation>Synchronizovat nyní</translation>
         </message>
         <message>
             <source>Export folder to Downloads</source>
@@ -4248,22 +4248,22 @@
         </message>
         <message>
             <source>Exporting offline folder</source>
-            <translation>Vývoz offline složky</translation>
+            <translation>Exportuje se složka offline</translation>
         </message>
         <message>
             <source>Remove offline copy</source>
-            <translation>Odstraňte offline kopii</translation>
+            <translation>Odebrat kopii offline</translation>
         </message>
         <message>
             <source>Removing offline copy</source>
-            <translation>Odstraňování offline kopie</translation>
+            <translation>Odebírá se kopie offline</translation>
         </message>
     </context>
     <context>
         <name>OfflineLimitDialog</name>
         <message>
             <source>Offline storage</source>
-            <translation>Úložení mimo internet</translation>
+            <translation>Úložiště offline</translation>
         </message>
         <message>
             <source>Save</source>
@@ -4279,11 +4279,11 @@
         </message>
         <message>
             <source>Choose a storage folder</source>
-            <translation>Choose a storage folder</translation>
+            <translation>Vybrat složku úložiště</translation>
         </message>
         <message>
             <source>Internal storage</source>
-            <translation>Internal storage</translation>
+            <translation>Interní úložiště</translation>
         </message>
         <message>
             <source>Maximum saved data</source>
@@ -4299,7 +4299,7 @@
         </message>
         <message>
             <source>Saved offline</source>
-            <translation>Uloženo offline</translation>
+            <translation>Uloženo pro přístup offline</translation>
         </message>
         <message>
             <source>Available on %1</source>
@@ -4310,7 +4310,7 @@
         <name>OfflinePage</name>
         <message>
             <source>All files</source>
-            <translation>All files</translation>
+            <translation>Všechny soubory</translation>
         </message>
         <message>
             <source>Photos</source>
@@ -4342,7 +4342,7 @@
         </message>
         <message>
             <source>Search offline files</source>
-            <translation>Vyhledávání offline souborů</translation>
+            <translation>Hledat soubory offline</translation>
         </message>
         <message>
             <source>Clear search</source>
@@ -4350,7 +4350,7 @@
         </message>
         <message>
             <source>Sync now</source>
-            <translation>Synchronizujte nyní</translation>
+            <translation>Synchronizovat nyní</translation>
         </message>
         <message>
             <source>Export folder to Downloads</source>
@@ -4358,23 +4358,23 @@
         </message>
         <message>
             <source>Exporting offline folder</source>
-            <translation>Vývoz offline složky</translation>
+            <translation>Exportuje se složka offline</translation>
         </message>
         <message>
             <source>Remove offline copy</source>
-            <translation>Odstraňte offline kopii</translation>
+            <translation>Odebrat kopii offline</translation>
         </message>
         <message>
             <source>Removing offline copy</source>
-            <translation>Odstraňování offline kopie</translation>
+            <translation>Odebírá se kopie offline</translation>
         </message>
         <message>
             <source>Copy diagnostic report</source>
-            <translation>Odkopíru diagnostické zprávy</translation>
+            <translation>Zkopírovat diagnostickou zprávu</translation>
         </message>
         <message>
             <source>Offline</source>
-            <translation>Nepořadová</translation>
+            <translation>Offline</translation>
         </message>
         <message>
             <source>Transfers</source>
@@ -4386,15 +4386,15 @@
         </message>
         <message>
             <source>Offline storage</source>
-            <translation>Úložení mimo internet</translation>
+            <translation>Úložiště offline</translation>
         </message>
         <message>
             <source>Unlock offline storage</source>
-            <translation>Odemknout offline ukládání</translation>
+            <translation>Odemknout úložiště offline</translation>
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Pamatujte se na přihlášku.</translation>
+            <translation>Zapamatovat přihlášení</translation>
         </message>
         <message>
             <source>File type</source>
@@ -4402,11 +4402,11 @@
         </message>
         <message>
             <source>No matching offline files.</source>
-            <translation>Nejsou to soubory offline.</translation>
+            <translation>Nebyly nalezeny žádné odpovídající soubory offline.</translation>
         </message>
         <message>
             <source>Nothing here yet.</source>
-            <translation>- Zůstává tu nic.</translation>
+            <translation>Zůstává tu nic.</translation>
         </message>
     </context>
     <context>
@@ -4417,11 +4417,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>V minulosti</translation>
+            <translation>Předchozí</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Následující</translation>
+            <translation>Další</translation>
         </message>
         <message>
             <source>Text preview</source>
@@ -4436,11 +4436,11 @@
         <name>PasteDialog</name>
         <message>
             <source>Copy here</source>
-            <translation>- Zkopírovat tady.</translation>
+            <translation>Zkopírovat sem</translation>
         </message>
         <message>
             <source>Move here</source>
-            <translation>Přesun se sem.</translation>
+            <translation>Přesunout sem</translation>
         </message>
         <message>
             <source>If a name already exists</source>
@@ -4495,7 +4495,7 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>V minulosti</translation>
+            <translation>Předchozí</translation>
         </message>
         <message>
             <source>%1 of %2</source>
@@ -4503,15 +4503,15 @@
         </message>
         <message>
             <source>Next</source>
-            <translation>Následující</translation>
+            <translation>Další</translation>
         </message>
         <message>
             <source>Continuous</source>
-            <translation>Continuous</translation>
+            <translation>Plynulé posouvání</translation>
         </message>
         <message>
             <source>Single page</source>
-            <translation>Single page</translation>
+            <translation>Jedna stránka</translation>
         </message>
     </context>
     <context>
@@ -4558,7 +4558,7 @@
         </message>
         <message>
             <source>Trial</source>
-            <translation>Zkouška</translation>
+            <translation>Zkušební období</translation>
         </message>
         <message>
             <source>Manage on Google Play</source>
@@ -4593,7 +4593,7 @@
         <name>ProfileCleanupDialog</name>
         <message>
             <source>Clean up saved profile</source>
-            <translation>Vyčistit uložený profil</translation>
+            <translation>Odstranit uložený profil</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -4605,7 +4605,7 @@
         </message>
         <message>
             <source>Delete encrypted offline copies</source>
-            <translation>Smazat šifrované offline kopie</translation>
+            <translation>Odstranit zašifrované kopie offline</translation>
         </message>
         <message>
             <source>Removing the offline key makes any remaining copies unreadable.</source>
@@ -4624,7 +4624,7 @@
         </message>
         <message>
             <source>Parent folder</source>
-            <translation>Účetní složka</translation>
+            <translation>Nadřazená složka</translation>
         </message>
         <message>
             <source>Public MEGA link</source>
@@ -4648,11 +4648,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>V minulosti</translation>
+            <translation>Předchozí</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Následující</translation>
+            <translation>Další</translation>
         </message>
     </context>
     <context>
@@ -4671,31 +4671,31 @@
         </message>
         <message>
             <source>Pro III</source>
-            <translation>Pro II</translation>
+            <translation>Pro III</translation>
         </message>
         <message>
             <source>Lite</source>
-            <translation>- Malé</translation>
+            <translation>Lite</translation>
         </message>
         <message>
             <source>Starter</source>
-            <translation>Vypínání</translation>
+            <translation>Starter</translation>
         </message>
         <message>
             <source>Basic</source>
-            <translation>Základní</translation>
+            <translation>Basic</translation>
         </message>
         <message>
             <source>Essential</source>
-            <translation>Základní</translation>
+            <translation>Essential</translation>
         </message>
         <message>
             <source>Business</source>
-            <translation>Obchodní</translation>
+            <translation>Business</translation>
         </message>
         <message>
             <source>Pro Flexi</source>
-            <translation>Pro flex</translation>
+            <translation>Pro Flexi</translation>
         </message>
         <message>
             <source>Plan %1</source>
@@ -4722,15 +4722,15 @@
         </message>
         <message>
             <source>Downloads</source>
-            <translation>Snížení</translation>
+            <translation>Stahování</translation>
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>Oblakový pohon</translation>
+            <translation>Cloudový disk</translation>
         </message>
         <message>
             <source>To</source>
-            <translation>To</translation>
+            <translation>Cíl</translation>
         </message>
         <message>
             <source>Status</source>
@@ -4746,7 +4746,7 @@
         </message>
         <message>
             <source>Queued</source>
-            <translation>V řadě</translation>
+            <translation>Ve frontě</translation>
         </message>
         <message>
             <source>Discard saved download progress</source>
@@ -4825,7 +4825,7 @@
         </message>
         <message>
             <source>Secure storage did not respond. Try the saved sign-in again.</source>
-            <translation>- Neodpověděl, zkus znovu zapsaný log-in.</translation>
+            <translation>Neodpověděl, zkus znovu zapsaný log-in.</translation>
         </message>
         <message>
             <source>Secure storage request refused.</source>
@@ -4861,7 +4861,7 @@
         </message>
         <message>
             <source>Cannot create protected storage.</source>
-            <translation>- Neumím vytvořit chráněné skladování.</translation>
+            <translation>Neumím vytvořit chráněné skladování.</translation>
         </message>
         <message>
             <source>Preparing protected session storage…</source>
@@ -4932,11 +4932,11 @@
         <name>RememberedSignInPage</name>
         <message>
             <source>Unlock offline storage</source>
-            <translation>Odemknout offline ukládání</translation>
+            <translation>Odemknout úložiště offline</translation>
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Pamatujte se na přihlášku.</translation>
+            <translation>Zapamatovat přihlášení</translation>
         </message>
         <message>
             <source>Secure storage is unavailable.</source>
@@ -4956,7 +4956,7 @@
         </message>
         <message>
             <source>Open Offline files</source>
-            <translation>Otevřete offline soubory</translation>
+            <translation>Otevřít soubory offline</translation>
         </message>
         <message>
             <source>Reconnect to MEGA</source>
@@ -4968,7 +4968,7 @@
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>Odstraňte uloženou registraci</translation>
+            <translation>Odstranit uložené přihlášení</translation>
         </message>
     </context>
     <context>
@@ -4983,7 +4983,7 @@
         </message>
         <message>
             <source>Save a copy</source>
-            <translation>Uložte kopii</translation>
+            <translation>Uložit kopii</translation>
         </message>
         <message>
             <source>Download</source>
@@ -5003,7 +5003,7 @@
         </message>
         <message>
             <source>Downloads</source>
-            <translation>Snížení</translation>
+            <translation>Stahování</translation>
         </message>
         <message>
             <source>Use default folder</source>
@@ -5049,7 +5049,7 @@
         <name>SavedAccountsPage</name>
         <message>
             <source>MEGA accounts</source>
-            <translation>Účetní závěry</translation>
+            <translation>Účty MEGA</translation>
         </message>
         <message>
             <source>Sign in to another account</source>
@@ -5084,7 +5084,7 @@
         <name>SearchOptionsDialog</name>
         <message>
             <source>Search options</source>
-            <translation>Výběr vyhledávání</translation>
+            <translation>Možnosti hledání</translation>
         </message>
         <message>
             <source>Apply</source>
@@ -5096,7 +5096,7 @@
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>Oblakový pohon</translation>
+            <translation>Cloudový disk</translation>
         </message>
         <message>
             <source>Incoming shares</source>
@@ -5148,7 +5148,7 @@
         </message>
         <message>
             <source>Any time</source>
-            <translation>- V každém okamžiku.</translation>
+            <translation>V každém okamžiku.</translation>
         </message>
         <message>
             <source>Last seven days</source>
@@ -5235,7 +5235,7 @@
         </message>
         <message>
             <source>Copy to…</source>
-            <translation>- Sdílená...</translation>
+            <translation>Sdílená...</translation>
         </message>
         <message>
             <source>Move to…</source>
@@ -5251,7 +5251,7 @@
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>Připravte offline</translation>
+            <translation>Zpřístupnit offline</translation>
         </message>
         <message>
             <source>Add to favourites</source>
@@ -5290,11 +5290,11 @@
         </message>
         <message>
             <source>All</source>
-            <translation>- Všem.</translation>
+            <translation>Všem.</translation>
         </message>
         <message>
             <source>Clear</source>
-            <translation>Clear</translation>
+            <translation>Zrušit</translation>
         </message>
         <message>
             <source>Actions</source>
@@ -5309,15 +5309,15 @@
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Pamatujte se na přihlášku.</translation>
+            <translation>Zapamatovat přihlášení</translation>
         </message>
         <message>
             <source>Sign out</source>
-            <translation>Přihlásit se</translation>
+            <translation>Odhlásit se</translation>
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>Odstraňte uloženou registraci</translation>
+            <translation>Odstranit uložené přihlášení</translation>
         </message>
         <message>
             <source>Confirm</source>
@@ -5340,15 +5340,15 @@
         </message>
         <message>
             <source>Copy diagnostic report</source>
-            <translation>Odkopíru diagnostické zprávy</translation>
+            <translation>Zkopírovat diagnostickou zprávu</translation>
         </message>
         <message>
             <source>Settings</source>
-            <translation>Nařízení</translation>
+            <translation>Nastavení</translation>
         </message>
         <message>
             <source>Appearance</source>
-            <translation>Výsledek</translation>
+            <translation>Vzhled</translation>
         </message>
         <message>
             <source>Storage</source>
@@ -5375,7 +5375,7 @@
         </message>
         <message>
             <source>Copy link</source>
-            <translation>Spojka kopírovat</translation>
+            <translation>Zkopírovat odkaz</translation>
         </message>
         <message>
             <source>Share link</source>
@@ -5422,7 +5422,7 @@
         </message>
         <message>
             <source>Parent folder</source>
-            <translation>Účetní složka</translation>
+            <translation>Nadřazená složka</translation>
         </message>
         <message>
             <source>Retry loading the folder</source>
@@ -5430,11 +5430,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>V minulosti</translation>
+            <translation>Předchozí</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Následující</translation>
+            <translation>Další</translation>
         </message>
         <message>
             <source>Discard shared files</source>
@@ -5460,15 +5460,15 @@ Zavřete aplikaci a znovu ji otevřete.</translation>
         </message>
         <message>
             <source>Default download folder</source>
-            <translation>Default download folder</translation>
+            <translation>Výchozí složka pro stahování</translation>
         </message>
         <message>
             <source>Downloads</source>
-            <translation>Snížení</translation>
+            <translation>Stahování</translation>
         </message>
         <message>
             <source>Default sync folder</source>
-            <translation>Default sync folder</translation>
+            <translation>Výchozí složka pro synchronizaci</translation>
         </message>
         <message>
             <source>Documents/Newuser Storage M</source>
@@ -5476,15 +5476,15 @@ Zavřete aplikaci a znovu ji otevřete.</translation>
         </message>
         <message>
             <source>Reset default folders</source>
-            <translation>Reset default folders</translation>
+            <translation>Obnovit výchozí složky</translation>
         </message>
         <message>
             <source>Offline storage</source>
-            <translation>Úložení mimo internet</translation>
+            <translation>Úložiště offline</translation>
         </message>
         <message>
             <source>Unlock offline storage</source>
-            <translation>Odemknout offline ukládání</translation>
+            <translation>Odemknout úložiště offline</translation>
         </message>
         <message>
             <source>Transfers</source>
@@ -5538,7 +5538,7 @@ Zavřete aplikaci a znovu ji otevřete.</translation>
         <name>SyncConfigDialog</name>
         <message>
             <source>Camera backup</source>
-            <translation>Zrušení kamer</translation>
+            <translation>Zálohování fotoaparátu</translation>
         </message>
         <message>
             <source>Set up sync</source>
@@ -5554,7 +5554,7 @@ Zavřete aplikaci a znovu ji otevřete.</translation>
         </message>
         <message>
             <source>Two-way sync</source>
-            <translation>Dvouboční synchronizace</translation>
+            <translation>Obousměrná synchronizace</translation>
         </message>
         <message>
             <source>Upload-only folder backup</source>
@@ -5562,11 +5562,11 @@ Zavřete aplikaci a znovu ji otevřete.</translation>
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>Synchronizace pouze pro stahování</translation>
+            <translation>Synchronizace pouze stahováním</translation>
         </message>
         <message>
             <source>Choose device or memory card folder</source>
-            <translation>Choose device or memory card folder</translation>
+            <translation>Vybrat složku v zařízení nebo na paměťové kartě</translation>
         </message>
         <message>
             <source>Camera roll</source>
@@ -5759,7 +5759,7 @@ Zavřete aplikaci a znovu ji otevřete.</translation>
         </message>
         <message>
             <source>5–1440 minutes</source>
-            <translation>5 ⁇ 1440 minut</translation>
+            <translation>5–1440 minut</translation>
         </message>
         <message>
             <source>Wi-Fi only for automatic runs</source>
@@ -5771,7 +5771,7 @@ Zavřete aplikaci a znovu ji otevřete.</translation>
         </message>
         <message>
             <source>*.tmp, cache, thumbs-*</source>
-            <translation>*Tmp, cache, palce-*</translation>
+            <translation>*.tmp, cache, thumbs-*</translation>
         </message>
         <message>
             <source>Camera backup only while charging</source>
@@ -5864,7 +5864,7 @@ Zavřete aplikaci a znovu ji otevřete.</translation>
         </message>
         <message>
             <source>Camera backup</source>
-            <translation>Zrušení kamer</translation>
+            <translation>Zálohování fotoaparátu</translation>
         </message>
         <message>
             <source>Sync and backup</source>
@@ -5876,7 +5876,7 @@ Zavřete aplikaci a znovu ji otevřete.</translation>
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>Synchronizace pouze pro stahování</translation>
+            <translation>Synchronizace pouze stahováním</translation>
         </message>
         <message>
             <source>%1 conflicts to review</source>
@@ -5892,19 +5892,19 @@ Zavřete aplikaci a znovu ji otevřete.</translation>
         </message>
         <message>
             <source>Two-way sync</source>
-            <translation>Dvouboční synchronizace</translation>
+            <translation>Obousměrná synchronizace</translation>
         </message>
         <message>
             <source>Sync now</source>
-            <translation>Synchronizujte nyní</translation>
+            <translation>Synchronizovat nyní</translation>
         </message>
         <message>
             <source>Open local folder</source>
-            <translation>Otevřete místní složku</translation>
+            <translation>Otevřít místní složku</translation>
         </message>
         <message>
             <source>Open cloud folder</source>
-            <translation>Otevřete složku v cloudu</translation>
+            <translation>Otevřít složku v cloudu</translation>
         </message>
         <message>
             <source>Camera backup options</source>
@@ -6024,7 +6024,7 @@ Zavřete aplikaci a znovu ji otevřete.</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
-            <translation>Čistá historie přenosu</translation>
+            <translation>Vymazat historii přenosů</translation>
         </message>
         <message>
             <source>Clearing transfer history</source>
@@ -6036,31 +6036,31 @@ Zavřete aplikaci a znovu ji otevřete.</translation>
         </message>
         <message>
             <source>Queue</source>
-            <translation>V řadě</translation>
+            <translation>Fronta</translation>
         </message>
         <message>
             <source>History</source>
-            <translation>Dějiny</translation>
+            <translation>Historie</translation>
         </message>
         <message>
             <source>Transfer type</source>
-            <translation>Transfer type</translation>
+            <translation>Typ přenosu</translation>
         </message>
         <message>
             <source>All transfers</source>
-            <translation>All transfers</translation>
+            <translation>Všechny přenosy</translation>
         </message>
         <message>
             <source>Downloads</source>
-            <translation>Snížení</translation>
+            <translation>Stahování</translation>
         </message>
         <message>
             <source>Uploads</source>
-            <translation>Uploads</translation>
+            <translation>Nahrávání</translation>
         </message>
         <message>
             <source>Filter by filename</source>
-            <translation>Filter by filename</translation>
+            <translation>Filtrovat podle názvu souboru</translation>
         </message>
         <message>
             <source>Current transfer</source>
@@ -6104,11 +6104,11 @@ Zavřete aplikaci a znovu ji otevřete.</translation>
         </message>
         <message>
             <source>Queued</source>
-            <translation>V řadě</translation>
+            <translation>Ve frontě</translation>
         </message>
         <message>
             <source>No matching transfers.</source>
-            <translation>No matching transfers.</translation>
+            <translation>Žádné odpovídající přenosy.</translation>
         </message>
         <message>
             <source>Finished transfers appear here.</source>
@@ -6116,7 +6116,7 @@ Zavřete aplikaci a znovu ji otevřete.</translation>
         </message>
         <message>
             <source>No files in the queue.</source>
-            <translation>V frontě nejsou žádné složky.</translation>
+            <translation>Ve frontě nejsou žádné soubory.</translation>
         </message>
         <message>
             <source>Unlock offline storage to use the transfer queue.</source>
@@ -6135,7 +6135,7 @@ Zavřete aplikaci a znovu ji otevřete.</translation>
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Oživení</translation>
+            <translation>Obnovit</translation>
         </message>
         <message>
             <source>Upload to shared folder</source>
@@ -6163,11 +6163,11 @@ Zavřete aplikaci a znovu ji otevřete.</translation>
         </message>
         <message>
             <source>Deselect this folder</source>
-            <translation>Deselect this folder</translation>
+            <translation>Zrušit výběr této složky</translation>
         </message>
         <message>
             <source>Select this folder</source>
-            <translation>Select this folder</translation>
+            <translation>Vybrat tuto složku</translation>
         </message>
         <message>
             <source>Files and folders</source>
@@ -6175,15 +6175,15 @@ Zavřete aplikaci a znovu ji otevřete.</translation>
         </message>
         <message>
             <source>No eligible files here.</source>
-            <translation>- Zde nejsou žádná soubory.</translation>
+            <translation>Zde nejsou žádná soubory.</translation>
         </message>
         <message>
             <source>Select a file up to 8 GiB.</source>
-            <translation>Select a file up to 8 GiB.</translation>
+            <translation>Vyberte soubor o velikosti nejvýše 8 GiB.</translation>
         </message>
         <message>
             <source>Open a folder to browse it, or tap its selection icon.</source>
-            <translation>Open a folder to browse it, or tap its selection icon.</translation>
+            <translation>Otevřete složku a prohlédněte si její obsah. Chcete-li ji vybrat, klepněte na ikonu výběru.</translation>
         </message>
         <message>
             <source>Clear %1 selected</source>
@@ -6195,11 +6195,11 @@ Zavřete aplikaci a znovu ji otevřete.</translation>
         </message>
         <message>
             <source>Deselect folder</source>
-            <translation>Deselect folder</translation>
+            <translation>Zrušit výběr složky</translation>
         </message>
         <message>
             <source>Select folder</source>
-            <translation>Select folder</translation>
+            <translation>Vybrat složku</translation>
         </message>
     </context>
     <context>
@@ -6234,11 +6234,11 @@ Zavřete aplikaci a znovu ji otevřete.</translation>
         </message>
         <message>
             <source>Previous</source>
-            <translation>V minulosti</translation>
+            <translation>Předchozí</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Následující</translation>
+            <translation>Další</translation>
         </message>
     </context>
     <context>

@@ -76,7 +76,7 @@
         </message>
         <message>
             <source>Reset password</source>
-            <translation>Ανασυστολή κωδικού πρόσβασης</translation>
+            <translation>Επαναφορά κωδικού πρόσβασης</translation>
         </message>
         <message>
             <source>Confirm account</source>
@@ -99,7 +99,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Αναζωογονητικά</translation>
+            <translation>Ανανέωση</translation>
         </message>
         <message>
             <source>Contacts and notifications</source>
@@ -127,7 +127,7 @@
         </message>
         <message>
             <source>Verify fingerprint</source>
-            <translation>Ελέγχοντας τα αποτυπώματα δακτύλων</translation>
+            <translation>Επαλήθευση αποτυπώματος</translation>
         </message>
         <message>
             <source>Remove contact</source>
@@ -264,7 +264,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Αναζωογονητικά</translation>
+            <translation>Ανανέωση</translation>
         </message>
         <message>
             <source>Sign out this session</source>
@@ -291,7 +291,7 @@
         </message>
         <message>
             <source>Rename</source>
-            <translation>Μετανόηση</translation>
+            <translation>Μετονομασία</translation>
         </message>
         <message>
             <source>Create</source>
@@ -318,7 +318,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Αναζωογονητικά</translation>
+            <translation>Ανανέωση</translation>
         </message>
         <message>
             <source>Deleting album</source>
@@ -326,7 +326,7 @@
         </message>
         <message>
             <source>Rename</source>
-            <translation>Μετανόηση</translation>
+            <translation>Μετονομασία</translation>
         </message>
         <message>
             <source>Share public album link</source>
@@ -396,7 +396,7 @@
         <name>AppUnlock</name>
         <message>
             <source>Unlock Newuser Storage M</source>
-            <translation>Ανοίξτε το Μεγαφαλίκι</translation>
+            <translation>Ξεκλείδωμα του Newuser Storage M</translation>
         </message>
         <message>
             <source>App passcode</source>
@@ -423,19 +423,19 @@
         </message>
         <message>
             <source>Folder</source>
-            <translation>Σελίδα</translation>
+            <translation>Φάκελος</translation>
         </message>
         <message>
             <source>Background</source>
-            <translation>Πίσω</translation>
+            <translation>Φόντο</translation>
         </message>
         <message>
             <source>Sailfish Ambience</source>
-            <translation>Περιβάλλον των σαλιγκάνων</translation>
+            <translation>Ατμόσφαιρα Sailfish</translation>
         </message>
         <message>
             <source>Plain</source>
-            <translation>Επικίνδυνη</translation>
+            <translation>Μονόχρωμο</translation>
         </message>
         <message>
             <source>List density</source>
@@ -451,7 +451,7 @@
         </message>
         <message>
             <source>Comfortable</source>
-            <translation>- Καλό .</translation>
+            <translation>Καλό .</translation>
         </message>
         <message>
             <source>Text size</source>
@@ -487,7 +487,7 @@
         </message>
         <message>
             <source>Files</source>
-            <translation>Φάκελα</translation>
+            <translation>Αρχεία</translation>
         </message>
         <message>
             <source>Grid view in Drive</source>
@@ -502,7 +502,7 @@
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Θυμηθείτε να εγγραφείτε.</translation>
+            <translation>Απομνημόνευση σύνδεσης</translation>
         </message>
         <message>
             <source>Saved on this device</source>
@@ -526,7 +526,7 @@
         </message>
         <message>
             <source>Sign out</source>
-            <translation>Υπογράψτε .</translation>
+            <translation>Αποσύνδεση</translation>
         </message>
         <message>
             <source>MEGA Account and Security</source>
@@ -569,7 +569,7 @@
         </message>
         <message>
             <source>Open link</source>
-            <translation>Ανοίξτε σύνδεση</translation>
+            <translation>Άνοιγμα συνδέσμου</translation>
         </message>
         <message>
             <source>Send invitation</source>
@@ -589,7 +589,7 @@
         </message>
         <message>
             <source>Link password</source>
-            <translation>Κωδικός σύνδεσης</translation>
+            <translation>Κωδικός πρόσβασης συνδέσμου</translation>
         </message>
         <message>
             <source>Access</source>
@@ -612,7 +612,7 @@
         <name>CloudBrowserPage</name>
         <message>
             <source>Cloud drive</source>
-            <translation>Συνήθως</translation>
+            <translation>Δίσκος cloud</translation>
         </message>
     </context>
     <context>
@@ -631,7 +631,7 @@
         </message>
         <message>
             <source>Open public link</source>
-            <translation>Ανοιχτό δημόσιο σύνδεσμο</translation>
+            <translation>Άνοιγμα δημόσιου συνδέσμου</translation>
         </message>
         <message>
             <source>Details</source>
@@ -639,11 +639,11 @@
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>Δείτε αντίγραφο εκτός σύνδεσης</translation>
+            <translation>Προβολή αντιγράφου εκτός σύνδεσης</translation>
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>Διαθέσιμο εκτός σύνδεσης</translation>
+            <translation>Διάθεση εκτός σύνδεσης</translation>
         </message>
         <message>
             <source>MEGA link</source>
@@ -659,7 +659,7 @@
         </message>
         <message>
             <source>%1 · Offline</source>
-            <translation>%1 · Απαλλαγμένο</translation>
+            <translation>%1 · Εκτός σύνδεσης</translation>
         </message>
         <message>
             <source>Actions for %1</source>
@@ -682,11 +682,11 @@
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>Δείτε αντίγραφο εκτός σύνδεσης</translation>
+            <translation>Προβολή αντιγράφου εκτός σύνδεσης</translation>
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>Διαθέσιμο εκτός σύνδεσης</translation>
+            <translation>Διάθεση εκτός σύνδεσης</translation>
         </message>
         <message>
             <source>More actions</source>
@@ -713,7 +713,7 @@
         </message>
         <message>
             <source>Favourites</source>
-            <translation>Φαβέρτες</translation>
+            <translation>Αγαπημένα</translation>
         </message>
         <message>
             <source>Recent files</source>
@@ -721,11 +721,11 @@
         </message>
         <message>
             <source>Shared</source>
-            <translation>Συμμετοχή</translation>
+            <translation>Κοινόχρηστα</translation>
         </message>
         <message>
             <source>Rubbish Bin</source>
-            <translation>Τράπουλα σκουπιδιών</translation>
+            <translation>Κάδος</translation>
         </message>
         <message>
             <source>Photos</source>
@@ -737,7 +737,7 @@
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>Συνήθως</translation>
+            <translation>Δίσκος cloud</translation>
         </message>
         <message>
             <source>Move within shared folder</source>
@@ -761,15 +761,15 @@
         </message>
         <message>
             <source>Search files</source>
-            <translation>Ψάξε αρχεία</translation>
+            <translation>Αναζήτηση αρχείων</translation>
         </message>
         <message>
             <source>Upload</source>
-            <translation>Εφορτώστε</translation>
+            <translation>Μεταφόρτωση</translation>
         </message>
         <message>
             <source>Offline</source>
-            <translation>Απαλλαγή</translation>
+            <translation>Εκτός σύνδεσης</translation>
         </message>
         <message>
             <source>Select items</source>
@@ -777,7 +777,7 @@
         </message>
         <message>
             <source>Search cloud drive</source>
-            <translation>Ψάξτε το δίσκο σύννεφου</translation>
+            <translation>Αναζήτηση στον δίσκο cloud</translation>
         </message>
         <message>
             <source>All</source>
@@ -785,15 +785,15 @@
         </message>
         <message>
             <source>Files</source>
-            <translation>Φάκελα</translation>
+            <translation>Αρχεία</translation>
         </message>
         <message>
             <source>Folders</source>
-            <translation>Σφαιρίδια</translation>
+            <translation>Φάκελοι</translation>
         </message>
         <message>
             <source>Filters</source>
-            <translation>Filters</translation>
+            <translation>Φίλτρα</translation>
         </message>
         <message>
             <source>Videos</source>
@@ -801,11 +801,11 @@
         </message>
         <message>
             <source>Incoming</source>
-            <translation>Ερχόμενη</translation>
+            <translation>Κοινόχρηστα με εσάς</translation>
         </message>
         <message>
             <source>Outgoing</source>
-            <translation>Εξαφανισμένοι</translation>
+            <translation>Κοινόχρηστα από εσάς</translation>
         </message>
         <message>
             <source>Links</source>
@@ -813,7 +813,7 @@
         </message>
         <message>
             <source>File Requests</source>
-            <translation>Ζητήσεις αρχείου</translation>
+            <translation>Αιτήματα αρχείων</translation>
         </message>
         <message>
             <source>Open a different destination folder.</source>
@@ -821,11 +821,11 @@
         </message>
         <message>
             <source>Copy here</source>
-            <translation>Αντίγραφο εδώ</translation>
+            <translation>Αντιγραφή εδώ</translation>
         </message>
         <message>
             <source>Move here</source>
-            <translation>Κουνήσου εδώ.</translation>
+            <translation>Μετακίνηση εδώ</translation>
         </message>
         <message>
             <source>Cancel copy or move</source>
@@ -841,7 +841,7 @@
         </message>
         <message>
             <source>No matching files</source>
-            <translation>Κανένας παρόμοιος φάκελος</translation>
+            <translation>Δεν βρέθηκαν αρχεία που να ταιριάζουν</translation>
         </message>
         <message>
             <source>No folders shared with you.</source>
@@ -861,7 +861,7 @@
         </message>
         <message>
             <source>Pull down to retry.</source>
-            <translation>Κάντε πίσω για να ξαναπροσπαθήσουμε.</translation>
+            <translation>Σύρετε προς τα κάτω για να δοκιμάσετε ξανά.</translation>
         </message>
         <message>
             <source>Previous</source>
@@ -903,7 +903,7 @@
         <name>CoverPage</name>
         <message>
             <source>Sync and backup</source>
-            <translation>Συγχρονισμός και υποστήριξη</translation>
+            <translation>Συγχρονισμός και αντίγραφα ασφαλείας</translation>
         </message>
         <message>
             <source>Downloading</source>
@@ -915,7 +915,7 @@
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>Συνήθως</translation>
+            <translation>Δίσκος cloud</translation>
         </message>
     </context>
     <context>
@@ -930,7 +930,7 @@
         </message>
         <message>
             <source>Upload file</source>
-            <translation>Εφορτώστε αρχείο</translation>
+            <translation>Μεταφόρτωση αρχείου</translation>
         </message>
     </context>
     <context>
@@ -945,7 +945,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Αναζωογονητικά</translation>
+            <translation>Ανανέωση</translation>
         </message>
         <message>
             <source>Previous</source>
@@ -961,11 +961,11 @@
         </message>
         <message>
             <source>Pause backup</source>
-            <translation>Παύση υποστήριξης</translation>
+            <translation>Παύση δημιουργίας αντιγράφων ασφαλείας</translation>
         </message>
         <message>
             <source>Resume backup</source>
-            <translation>Επαναλαμβάνετε την υποστήριξη</translation>
+            <translation>Συνέχιση δημιουργίας αντιγράφων ασφαλείας</translation>
         </message>
         <message>
             <source>Not initialized</source>
@@ -989,7 +989,7 @@
         </message>
         <message>
             <source>Uploads paused</source>
-            <translation>Παύση των μεταφορών</translation>
+            <translation>Οι μεταφορτώσεις έχουν τεθεί σε παύση</translation>
         </message>
         <message>
             <source>Downloads paused</source>
@@ -1012,7 +1012,7 @@
         <name>DeviceFolderPage</name>
         <message>
             <source>Choose folder</source>
-            <translation>Choose folder</translation>
+            <translation>Επιλογή φακέλου</translation>
         </message>
         <message>
             <source>Use this folder</source>
@@ -1031,7 +1031,7 @@
         </message>
         <message>
             <source>Downloads</source>
-            <translation>Κατεβάσεις</translation>
+            <translation>Λήψεις</translation>
         </message>
         <message>
             <source>Documents</source>
@@ -1051,15 +1051,15 @@
         </message>
         <message>
             <source>Memory card</source>
-            <translation>Memory card</translation>
+            <translation>Κάρτα μνήμης</translation>
         </message>
         <message>
             <source>Internal storage</source>
-            <translation>Internal storage</translation>
+            <translation>Εσωτερικός χώρος αποθήκευσης</translation>
         </message>
         <message>
             <source>Public</source>
-            <translation>Public</translation>
+            <translation>Δημόσιος φάκελος</translation>
         </message>
     </context>
     <context>
@@ -1082,7 +1082,7 @@
         </message>
         <message>
             <source>Open local folder</source>
-            <translation>Ανοίξτε τοπικό φάκελο</translation>
+            <translation>Άνοιγμα τοπικού φακέλου</translation>
         </message>
         <message>
             <source>Sync now</source>
@@ -1090,7 +1090,7 @@
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>Συγχρονισμός μόνο για λήψη</translation>
+            <translation>Συγχρονισμός μόνο με λήψη</translation>
         </message>
         <message>
             <source>Choose cloud folder</source>
@@ -1117,7 +1117,7 @@
         </message>
         <message>
             <source>Search shared files</source>
-            <translation>Αναζήτηση κοινού αρχείων</translation>
+            <translation>Αναζήτηση κοινόχρηστων αρχείων</translation>
         </message>
         <message>
             <source>Upload to shared folder</source>
@@ -1137,15 +1137,15 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Αναζωογονητικά</translation>
+            <translation>Ανανέωση</translation>
         </message>
         <message>
             <source>Clear selection</source>
-            <translation>Διαφάνεια επιλογής</translation>
+            <translation>Κατάργηση επιλογής</translation>
         </message>
         <message>
             <source>Actions</source>
-            <translation>Δράσεις</translation>
+            <translation>Ενέργειες</translation>
         </message>
         <message>
             <source>Exit selection</source>
@@ -1156,7 +1156,7 @@
         <name>DriveShortcuts</name>
         <message>
             <source>Favourites</source>
-            <translation>Φαβέρτες</translation>
+            <translation>Αγαπημένα</translation>
         </message>
         <message>
             <source>Recent files</source>
@@ -1164,11 +1164,11 @@
         </message>
         <message>
             <source>Shared</source>
-            <translation>Συμμετοχή</translation>
+            <translation>Κοινόχρηστα</translation>
         </message>
         <message>
             <source>Rubbish Bin</source>
-            <translation>Τράπουλα σκουπιδιών</translation>
+            <translation>Κάδος</translation>
         </message>
         <message>
             <source>Photos</source>
@@ -1203,7 +1203,7 @@
         </message>
         <message>
             <source>YYYY-MM-DDThh:mm:ssZ</source>
-            <translation>ΕΓΓΓΓΓΓΓΓΓΓΓΓΓΓΓΓΓΓΓΓΓΓΓΓΓΓΓΓΓ</translation>
+            <translation>YYYY-MM-DDThh:mm:ssZ</translation>
         </message>
         <message>
             <source>Maximum file size in bytes</source>
@@ -1273,7 +1273,7 @@
         </message>
         <message>
             <source>Rename</source>
-            <translation>Μετανόηση</translation>
+            <translation>Μετονομασία</translation>
         </message>
         <message>
             <source>Move within shared folder</source>
@@ -1309,7 +1309,7 @@
         </message>
         <message>
             <source>Delete permanently</source>
-            <translation>Διαλείψτε μόνιμα</translation>
+            <translation>Οριστική διαγραφή</translation>
         </message>
         <message>
             <source>Restore selected items</source>
@@ -1317,7 +1317,7 @@
         </message>
         <message>
             <source>Move to Rubbish Bin</source>
-            <translation>Μετακομίστε στο σκουπιδοκιβώτιο</translation>
+            <translation>Μετακίνηση στον κάδο</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -1325,7 +1325,7 @@
         </message>
         <message>
             <source>Download</source>
-            <translation>Κατεβάστε</translation>
+            <translation>Λήψη</translation>
         </message>
         <message>
             <source>Confirm</source>
@@ -1341,11 +1341,11 @@
         </message>
         <message>
             <source>Name A–Z</source>
-            <translation>Όνομα Α ⁇ Z</translation>
+            <translation>Όνομα Α–Z</translation>
         </message>
         <message>
             <source>Name Z–A</source>
-            <translation>Όνομα Z ⁇ A</translation>
+            <translation>Όνομα Z–A</translation>
         </message>
         <message>
             <source>Size</source>
@@ -1424,7 +1424,7 @@
         <name>FileRequestsPage</name>
         <message>
             <source>File Requests</source>
-            <translation>Ζητήσεις αρχείου</translation>
+            <translation>Αιτήματα αρχείων</translation>
         </message>
         <message>
             <source>Tap a request to check and copy its upload link.</source>
@@ -1475,7 +1475,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Αναζωογονητικά</translation>
+            <translation>Ανανέωση</translation>
         </message>
         <message>
             <source>Folder access</source>
@@ -1491,7 +1491,7 @@
         </message>
         <message>
             <source>Loading access…</source>
-            <translation>- Εύκτημα φορτίου...</translation>
+            <translation>Εύκτημα φορτίου...</translation>
         </message>
         <message>
             <source>No invitations or direct access.</source>
@@ -1561,11 +1561,11 @@
         </message>
         <message>
             <source>Make folder available offline</source>
-            <translation>Κάντε το φάκελο διαθέσιμο εκτός σύνδεσης</translation>
+            <translation>Διάθεση φακέλου εκτός σύνδεσης</translation>
         </message>
         <message>
             <source>Unlock encrypted offline storage first</source>
-            <translation>Ανοίξτε πρώτα την κρυπτογραφημένη αποθήκευση εκτός σύνδεσης</translation>
+            <translation>Ξεκλειδώστε πρώτα τον κρυπτογραφημένο χώρο αποθήκευσης εκτός σύνδεσης</translation>
         </message>
         <message>
             <source>Download folder</source>
@@ -1577,7 +1577,7 @@
         </message>
         <message>
             <source>File Requests</source>
-            <translation>Ζητήσεις αρχείου</translation>
+            <translation>Αιτήματα αρχείων</translation>
         </message>
         <message>
             <source>Import MEGA link</source>
@@ -1596,11 +1596,11 @@
         </message>
         <message>
             <source>Upload</source>
-            <translation>Εφορτώστε</translation>
+            <translation>Μεταφόρτωση</translation>
         </message>
         <message>
             <source>Download</source>
-            <translation>Κατεβάστε</translation>
+            <translation>Λήψη</translation>
         </message>
         <message>
             <source>MEGA destination</source>
@@ -1620,7 +1620,7 @@
         </message>
         <message>
             <source>Downloads</source>
-            <translation>Κατεβάσεις</translation>
+            <translation>Λήψεις</translation>
         </message>
         <message>
             <source>Newuser Storage M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
@@ -1631,7 +1631,7 @@
         <name>ItemActionsPage</name>
         <message>
             <source>Actions</source>
-            <translation>Δράσεις</translation>
+            <translation>Ενέργειες</translation>
         </message>
         <message>
             <source>Details</source>
@@ -1651,7 +1651,7 @@
         </message>
         <message>
             <source>Open local folder</source>
-            <translation>Ανοίξτε τοπικό φάκελο</translation>
+            <translation>Άνοιγμα τοπικού φακέλου</translation>
         </message>
         <message>
             <source>Preview</source>
@@ -1663,19 +1663,19 @@
         </message>
         <message>
             <source>Open with…</source>
-            <translation>Ανοίξτε με...</translation>
+            <translation>Άνοιγμα με…</translation>
         </message>
         <message>
             <source>Add to transfer queue</source>
-            <translation>Προσθέστε στη σειρά μεταφοράς</translation>
+            <translation>Προσθήκη στην ουρά μεταφορών</translation>
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>Δείτε αντίγραφο εκτός σύνδεσης</translation>
+            <translation>Προβολή αντιγράφου εκτός σύνδεσης</translation>
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>Διαθέσιμο εκτός σύνδεσης</translation>
+            <translation>Διάθεση εκτός σύνδεσης</translation>
         </message>
         <message>
             <source>Requires a remembered sign-in with offline storage</source>
@@ -1719,7 +1719,7 @@
         </message>
         <message>
             <source>Open public link</source>
-            <translation>Ανοιχτό δημόσιο σύνδεσμο</translation>
+            <translation>Άνοιγμα δημόσιου συνδέσμου</translation>
         </message>
         <message>
             <source>Create public link</source>
@@ -1727,11 +1727,11 @@
         </message>
         <message>
             <source>Remove public link</source>
-            <translation>Απομακρύνετε τη δημόσια σύνδεση</translation>
+            <translation>Κατάργηση δημόσιου συνδέσμου</translation>
         </message>
         <message>
             <source>Rename</source>
-            <translation>Μετανόηση</translation>
+            <translation>Μετονομασία</translation>
         </message>
         <message>
             <source>Move within shared folder</source>
@@ -1755,7 +1755,7 @@
         </message>
         <message>
             <source>Move to Rubbish Bin</source>
-            <translation>Μετακομίστε στο σκουπιδοκιβώτιο</translation>
+            <translation>Μετακίνηση στον κάδο</translation>
         </message>
         <message>
             <source>Moving to Rubbish Bin</source>
@@ -1763,7 +1763,7 @@
         </message>
         <message>
             <source>Restore to original folder</source>
-            <translation>Επιστροφή στο αρχικό φάκελο</translation>
+            <translation>Επαναφορά στον αρχικό φάκελο</translation>
         </message>
         <message>
             <source>Restore to cloud root</source>
@@ -1771,7 +1771,7 @@
         </message>
         <message>
             <source>Delete permanently</source>
-            <translation>Διαλείψτε μόνιμα</translation>
+            <translation>Οριστική διαγραφή</translation>
         </message>
     </context>
     <context>
@@ -1794,7 +1794,7 @@
         </message>
         <message>
             <source>Folder</source>
-            <translation>Σελίδα</translation>
+            <translation>Φάκελος</translation>
         </message>
         <message>
             <source>File</source>
@@ -1818,7 +1818,7 @@
         </message>
         <message>
             <source>Owned by you</source>
-            <translation>- Είναι δική σου.</translation>
+            <translation>Είναι δική σου.</translation>
         </message>
         <message>
             <source>Full access</source>
@@ -1866,7 +1866,7 @@
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>Δείτε αντίγραφο εκτός σύνδεσης</translation>
+            <translation>Προβολή αντιγράφου εκτός σύνδεσης</translation>
         </message>
     </context>
     <context>
@@ -1877,7 +1877,7 @@
         </message>
         <message>
             <source>Close and reopen Newuser Storage M to apply a new language.</source>
-            <translation>Κλείστε και ανοίξτε ξανά το Μεγαφαλίκι για να εφαρμόσετε μια νέα γλώσσα.</translation>
+            <translation>Κλείστε και ανοίξτε ξανά το Newuser Storage M για να εφαρμοστεί η νέα γλώσσα.</translation>
         </message>
         <message>
             <source>Follow Sailfish language</source>
@@ -1888,7 +1888,7 @@
         <name>LinkDialog</name>
         <message>
             <source>Remove public link</source>
-            <translation>Απομακρύνετε τη δημόσια σύνδεση</translation>
+            <translation>Κατάργηση δημόσιου συνδέσμου</translation>
         </message>
         <message>
             <source>Share a public link</source>
@@ -1962,7 +1962,7 @@
         </message>
         <message>
             <source>Moved.</source>
-            <translation>- Κουνήθηκε.</translation>
+            <translation>Κουνήθηκε.</translation>
         </message>
         <message>
             <source>Could not move the offline vault.</source>
@@ -1978,7 +1978,7 @@
         </message>
         <message>
             <source>Open Newuser Storage M</source>
-            <translation>Ανοίξτε Μεγαψαρά</translation>
+            <translation>Άνοιγμα του Newuser Storage M</translation>
         </message>
         <message>
             <source>Cannot disable core dumps (errno %1). No login attempted.</source>
@@ -2046,7 +2046,7 @@
         </message>
         <message>
             <source>Downloading selected file. Keep Newuser Storage M open.</source>
-            <translation>Κατεβάζοντας επιλεγμένο αρχείο.</translation>
+            <translation>Γίνεται λήψη του επιλεγμένου αρχείου. Κρατήστε ανοιχτό το Newuser Storage M.</translation>
         </message>
         <message>
             <source>Downloading…</source>
@@ -2106,7 +2106,7 @@
         </message>
         <message>
             <source>Uploading selected file to the displayed folder. Keep Newuser Storage M open.</source>
-            <translation>Εφορτώντας επιλεγμένο αρχείο στο φακέλιο που εμφανίζεται. Κρατήστε το ΜεγαΦίσς ανοιχτό.</translation>
+            <translation>Το επιλεγμένο αρχείο μεταφορτώνεται στον εμφανιζόμενο φάκελο. Κρατήστε ανοιχτό το Newuser Storage M.</translation>
         </message>
         <message>
             <source>Uploading…</source>
@@ -2118,11 +2118,11 @@
         </message>
         <message>
             <source>Creating folder. Keep Newuser Storage M open.</source>
-            <translation>Κρατήστε το "Μεγάλο Ψαράκι" ανοιχτό.</translation>
+            <translation>Δημιουργείται ο φάκελος. Κρατήστε ανοιχτό το Newuser Storage M.</translation>
         </message>
         <message>
             <source>Updating cloud item. Keep Newuser Storage M open.</source>
-            <translation>Κρατήστε το Μεγαφαλίκι ανοιχτό.</translation>
+            <translation>Ενημερώνεται το στοιχείο στο cloud. Κρατήστε ανοιχτό το Newuser Storage M.</translation>
         </message>
         <message>
             <source>Enter a valid new name.</source>
@@ -2166,7 +2166,7 @@
         </message>
         <message>
             <source>Pausing…</source>
-            <translation>- Κλείνοντας...</translation>
+            <translation>Κλείνοντας...</translation>
         </message>
         <message>
             <source>Paused</source>
@@ -2429,15 +2429,15 @@
         </message>
         <message>
             <source>%1–%2 · more results</source>
-            <translation>%1 ⁇ %2 · περισσότερα αποτελέσματα</translation>
+            <translation>%1–%2 · περισσότερα αποτελέσματα</translation>
         </message>
         <message>
             <source>%1–%2 of %3 items</source>
-            <translation>%1 ⁇ %2 από τα %3 στοιχεία</translation>
+            <translation>%1–%2 από τα %3 στοιχεία</translation>
         </message>
         <message>
             <source>Folder</source>
-            <translation>Σελίδα</translation>
+            <translation>Φάκελος</translation>
         </message>
         <message>
             <source>%1 MiB</source>
@@ -2469,7 +2469,7 @@
         </message>
         <message>
             <source>Updating selected cloud item(s). Keep Newuser Storage M open.</source>
-            <translation>Ενημερώνει επιλεγμένα στοιχεία σύννεφου. Κρατήστε το ΜεγαΦίσς ανοιχτό.</translation>
+            <translation>Ενημερώνονται τα επιλεγμένα στοιχεία στο cloud. Κρατήστε ανοιχτό το Newuser Storage M.</translation>
         </message>
         <message>
             <source>Name Z-A</source>
@@ -2591,7 +2591,7 @@
         </message>
         <message>
             <source>Reconnect the memory card or restore the offline storage folder.</source>
-            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
+            <translation>Συνδέστε ξανά την κάρτα μνήμης ή επαναφέρετε τον φάκελο αποθήκευσης εκτός σύνδεσης.</translation>
         </message>
         <message>
             <source>Encrypted copies are stored on this device.</source>
@@ -2639,7 +2639,7 @@
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>Αποσύρουμε την αποθηκευμένη σύνδεση</translation>
+            <translation>Κατάργηση αποθηκευμένης σύνδεσης</translation>
         </message>
         <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
@@ -2807,7 +2807,7 @@
         </message>
         <message>
             <source>Offline copy removed.</source>
-            <translation>Αφαίρεσε το αντίγραφο εκτός σύνδεσης.</translation>
+            <translation>Το αντίγραφο εκτός σύνδεσης καταργήθηκε.</translation>
         </message>
         <message>
             <source>Could not remove the offline copy.</source>
@@ -2923,7 +2923,7 @@
         </message>
         <message>
             <source>Sync paused. Reopen Newuser Storage M to retry.</source>
-            <translation>Η συγχρονιστική στάση, ξανανοίξτε το Μεγαφίς για να δοκιμάσετε ξανά.</translation>
+            <translation>Ο συγχρονισμός έχει τεθεί σε παύση. Ανοίξτε ξανά το Newuser Storage M για νέα προσπάθεια.</translation>
         </message>
         <message>
             <source>Could not prepare the encrypted file.</source>
@@ -2935,11 +2935,11 @@
         </message>
         <message>
             <source>The cloud file could not be found. The previous offline copy is kept.</source>
-            <translation>Το αρχείο του σύννεφου δεν βρέθηκε.</translation>
+            <translation>Το αρχείο δεν βρέθηκε στο cloud. Το προηγούμενο αντίγραφο εκτός σύνδεσης διατηρήθηκε.</translation>
         </message>
         <message>
             <source>Offline copy up to date.</source>
-            <translation>Ανεβαίωση εκτός σύνδεσης.</translation>
+            <translation>Το αντίγραφο εκτός σύνδεσης είναι ενημερωμένο.</translation>
         </message>
         <message>
             <source>Could not save the encrypted offline copy.</source>
@@ -3007,7 +3007,7 @@
         </message>
         <message>
             <source>Choose readable files or folders with distinct names.</source>
-            <translation>Choose readable files or folders with distinct names.</translation>
+            <translation>Επιλέξτε αναγνώσιμα αρχεία ή φακέλους με διαφορετικά ονόματα.</translation>
         </message>
         <message>
             <source>Resume or remove the interrupted folder copy in Transfers.</source>
@@ -3015,11 +3015,11 @@
         </message>
         <message>
             <source>Upload selection complete.</source>
-            <translation>Upload selection complete.</translation>
+            <translation>Η μεταφόρτωση των επιλεγμένων στοιχείων ολοκληρώθηκε.</translation>
         </message>
         <message>
             <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
-            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
+            <translation>Η μεταφόρτωση σταμάτησε. Τα στοιχεία που είχαν ήδη μεταφορτωθεί διατηρήθηκαν. Επιλέξτε τα υπόλοιπα στοιχεία για να δοκιμάσετε ξανά.</translation>
         </message>
         <message>
             <source>Sailfish Share opened Newuser Storage M without delivering a file. Try sharing from Documents or Downloads.</source>
@@ -3263,7 +3263,7 @@
         </message>
         <message>
             <source>Sync paused. Reopen Newuser Storage M to try again.</source>
-            <translation>Η συγχρονιστική στάση, ξανανοίξτε το Μεγαφαλίκι για να δοκιμάσετε ξανά.</translation>
+            <translation>Ο συγχρονισμός έχει τεθεί σε παύση. Ανοίξτε ξανά το Newuser Storage M για νέα προσπάθεια.</translation>
         </message>
         <message>
             <source>Folder copy finished. %1 file(s) transferred, %2 item(s) need review.</source>
@@ -3463,7 +3463,7 @@
         </message>
         <message>
             <source>Loading albums…</source>
-            <translation>- Τροφοδοτώντας δίσκους...</translation>
+            <translation>Τροφοδοτώντας δίσκους...</translation>
         </message>
         <message>
             <source>Updating album…</source>
@@ -3618,7 +3618,7 @@
         </message>
         <message>
             <source>The default download folder is unavailable.</source>
-            <translation>The default download folder is unavailable.</translation>
+            <translation>Ο προεπιλεγμένος φάκελος λήψεων δεν είναι διαθέσιμος.</translation>
         </message>
         <message>
             <source>The protected queue holds up to %1 items. Reduce the selection or run the queue.</source>
@@ -3713,11 +3713,11 @@
         </message>
         <message>
             <source>The queued download folder is unavailable.</source>
-            <translation>The queued download folder is unavailable.</translation>
+            <translation>Ο φάκελος προορισμού της λήψης σε αναμονή δεν είναι διαθέσιμος.</translation>
         </message>
         <message>
             <source>Could not prepare the queued download in its destination folder.</source>
-            <translation>Could not prepare the queued download in its destination folder.</translation>
+            <translation>Δεν ήταν δυνατή η προετοιμασία της λήψης σε αναμονή στον φάκελο προορισμού.</translation>
         </message>
         <message>
             <source>Could not prepare the queued download.</source>
@@ -3763,7 +3763,7 @@
         </message>
         <message>
             <source>Saved in the destination folder</source>
-            <translation>Saved in the destination folder</translation>
+            <translation>Αποθηκεύτηκε στον φάκελο προορισμού</translation>
         </message>
         <message>
             <source>The transfer stopped or could not be saved.</source>
@@ -3787,7 +3787,7 @@
         </message>
         <message>
             <source>Could not save the file in the destination folder.</source>
-            <translation>Could not save the file in the destination folder.</translation>
+            <translation>Δεν ήταν δυνατή η αποθήκευση του αρχείου στον φάκελο προορισμού.</translation>
         </message>
         <message>
             <source>Could not clear private transfer staging.</source>
@@ -3959,7 +3959,7 @@
         </message>
         <message>
             <source>Newuser Storage M is locked.</source>
-            <translation>Το Μεγαφαλίκι είναι κλειδωμένο.</translation>
+            <translation>Το Newuser Storage M είναι κλειδωμένο.</translation>
         </message>
         <message>
             <source>Loading your MEGA file tree timed out. Try again.</source>
@@ -3986,7 +3986,7 @@
         <name>LiveAccountPage</name>
         <message>
             <source>Cloud drive</source>
-            <translation>Συνήθως</translation>
+            <translation>Δίσκος cloud</translation>
         </message>
         <message>
             <source>Create MEGA account</source>
@@ -4010,7 +4010,7 @@
         </message>
         <message>
             <source>Newuser Storage M</source>
-            <translation>Μεγαψαρά</translation>
+            <translation>Newuser Storage M</translation>
         </message>
         <message>
             <source>Sign in to upload your shared files.</source>
@@ -4018,7 +4018,7 @@
         </message>
         <message>
             <source>Retry saved sign-in</source>
-            <translation>Επαναλάβετε την αποθηκευμένη σύνδεση</translation>
+            <translation>Νέα προσπάθεια με την αποθηκευμένη σύνδεση</translation>
         </message>
         <message>
             <source>Use password instead</source>
@@ -4026,11 +4026,11 @@
         </message>
         <message>
             <source>Use saved sign-in</source>
-            <translation>Χρησιμοποιήστε τη διατηρημένη σύνδεση</translation>
+            <translation>Χρήση αποθηκευμένης σύνδεσης</translation>
         </message>
         <message>
             <source>Sign in with password</source>
-            <translation>Εισαγωγή με κωδικό πρόσβασης</translation>
+            <translation>Σύνδεση με κωδικό πρόσβασης</translation>
         </message>
         <message>
             <source>Email address</source>
@@ -4042,11 +4042,11 @@
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Θυμηθείτε να εγγραφείτε.</translation>
+            <translation>Απομνημόνευση σύνδεσης</translation>
         </message>
         <message>
             <source>Sign in</source>
-            <translation>Εισαγγελέψτε</translation>
+            <translation>Σύνδεση</translation>
         </message>
         <message>
             <source>Authentication code</source>
@@ -4062,7 +4062,7 @@
         </message>
         <message>
             <source>Clean up saved profile</source>
-            <translation>Καθαρισμός αποθηκευμένου προφίλ</translation>
+            <translation>Κατάργηση αποθηκευμένου προφίλ</translation>
         </message>
         <message>
             <source>Start a fresh sign-in</source>
@@ -4070,7 +4070,7 @@
         </message>
         <message>
             <source>Offline files</source>
-            <translation>Φάκελα εκτός σύνδεσης</translation>
+            <translation>Αρχεία εκτός σύνδεσης</translation>
         </message>
         <message>
             <source>MEGA accounts</source>
@@ -4082,7 +4082,7 @@
         </message>
         <message>
             <source>Sign out</source>
-            <translation>Υπογράψτε .</translation>
+            <translation>Αποσύνδεση</translation>
         </message>
     </context>
     <context>
@@ -4105,7 +4105,7 @@
         </message>
         <message>
             <source>Play</source>
-            <translation>Παίξτε</translation>
+            <translation>Αναπαραγωγή</translation>
         </message>
         <message>
             <source>Forward 15 seconds</source>
@@ -4136,7 +4136,7 @@
         </message>
         <message>
             <source>This video could not be played here. Try opening it in Sailfish.</source>
-            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
+            <translation>Δεν ήταν δυνατή η αναπαραγωγή αυτού του βίντεο εδώ. Δοκιμάστε να το ανοίξετε στο Sailfish.</translation>
         </message>
         <message>
             <source>This file could not be opened in Newuser Storage M.</source>
@@ -4144,7 +4144,7 @@
         </message>
         <message>
             <source>Open with…</source>
-            <translation>Ανοίξτε με...</translation>
+            <translation>Άνοιγμα με…</translation>
         </message>
     </context>
     <context>
@@ -4205,23 +4205,23 @@
         </message>
         <message>
             <source>Actions</source>
-            <translation>Δράσεις</translation>
+            <translation>Ενέργειες</translation>
         </message>
         <message>
             <source>Preview in Newuser Storage M</source>
-            <translation>Επισκόπηση στο Μεγαφαλίκι</translation>
+            <translation>Προεπισκόπηση στο Newuser Storage M</translation>
         </message>
         <message>
             <source>Open with…</source>
-            <translation>Ανοίξτε με...</translation>
+            <translation>Άνοιγμα με…</translation>
         </message>
         <message>
             <source>Save a copy</source>
-            <translation>Κράτα αντίγραφο</translation>
+            <translation>Αποθήκευση αντιγράφου</translation>
         </message>
         <message>
             <source>Export and share</source>
-            <translation>Εξαγωγές και καταμερισμός</translation>
+            <translation>Εξαγωγή και κοινοποίηση</translation>
         </message>
         <message>
             <source>Save edited copy to vault</source>
@@ -4241,15 +4241,15 @@
         </message>
         <message>
             <source>Exporting offline folder</source>
-            <translation>Εξαγωγή εκτός σύνδεσης φακέλου</translation>
+            <translation>Εξαγωγή φακέλου εκτός σύνδεσης</translation>
         </message>
         <message>
             <source>Remove offline copy</source>
-            <translation>Αποσύρουν εκτός σύνδεσης αντίγραφο</translation>
+            <translation>Κατάργηση αντιγράφου εκτός σύνδεσης</translation>
         </message>
         <message>
             <source>Removing offline copy</source>
-            <translation>Αφαίρεση εκτός σύνδεσης αντίγραφα</translation>
+            <translation>Γίνεται κατάργηση του αντιγράφου εκτός σύνδεσης</translation>
         </message>
     </context>
     <context>
@@ -4272,11 +4272,11 @@
         </message>
         <message>
             <source>Choose a storage folder</source>
-            <translation>Choose a storage folder</translation>
+            <translation>Επιλογή φακέλου αποθήκευσης</translation>
         </message>
         <message>
             <source>Internal storage</source>
-            <translation>Internal storage</translation>
+            <translation>Εσωτερικός χώρος αποθήκευσης</translation>
         </message>
         <message>
             <source>Maximum saved data</source>
@@ -4292,7 +4292,7 @@
         </message>
         <message>
             <source>Saved offline</source>
-            <translation>Αποθηκεύτηκε εκτός σύνδεσης</translation>
+            <translation>Αποθηκεύτηκε για πρόσβαση εκτός σύνδεσης</translation>
         </message>
         <message>
             <source>Available on %1</source>
@@ -4303,7 +4303,7 @@
         <name>OfflinePage</name>
         <message>
             <source>All files</source>
-            <translation>All files</translation>
+            <translation>Όλα τα αρχεία</translation>
         </message>
         <message>
             <source>Photos</source>
@@ -4335,7 +4335,7 @@
         </message>
         <message>
             <source>Search offline files</source>
-            <translation>Αναζήτηση εκτός σύνδεσης αρχείων</translation>
+            <translation>Αναζήτηση αρχείων εκτός σύνδεσης</translation>
         </message>
         <message>
             <source>Clear search</source>
@@ -4351,23 +4351,23 @@
         </message>
         <message>
             <source>Exporting offline folder</source>
-            <translation>Εξαγωγή εκτός σύνδεσης φακέλου</translation>
+            <translation>Εξαγωγή φακέλου εκτός σύνδεσης</translation>
         </message>
         <message>
             <source>Remove offline copy</source>
-            <translation>Αποσύρουν εκτός σύνδεσης αντίγραφο</translation>
+            <translation>Κατάργηση αντιγράφου εκτός σύνδεσης</translation>
         </message>
         <message>
             <source>Removing offline copy</source>
-            <translation>Αφαίρεση εκτός σύνδεσης αντίγραφα</translation>
+            <translation>Γίνεται κατάργηση του αντιγράφου εκτός σύνδεσης</translation>
         </message>
         <message>
             <source>Copy diagnostic report</source>
-            <translation>Αντίγραφο της αναφοράς διάγνωσης</translation>
+            <translation>Αντιγραφή αναφοράς διαγνωστικών</translation>
         </message>
         <message>
             <source>Offline</source>
-            <translation>Απαλλαγή</translation>
+            <translation>Εκτός σύνδεσης</translation>
         </message>
         <message>
             <source>Transfers</source>
@@ -4375,7 +4375,7 @@
         </message>
         <message>
             <source>Sync and backup</source>
-            <translation>Συγχρονισμός και υποστήριξη</translation>
+            <translation>Συγχρονισμός και αντίγραφα ασφαλείας</translation>
         </message>
         <message>
             <source>Offline storage</source>
@@ -4383,11 +4383,11 @@
         </message>
         <message>
             <source>Unlock offline storage</source>
-            <translation>Ανοίξτε την αποθήκευση εκτός σύνδεσης</translation>
+            <translation>Ξεκλείδωμα χώρου αποθήκευσης εκτός σύνδεσης</translation>
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Θυμηθείτε να εγγραφείτε.</translation>
+            <translation>Απομνημόνευση σύνδεσης</translation>
         </message>
         <message>
             <source>File type</source>
@@ -4395,7 +4395,7 @@
         </message>
         <message>
             <source>No matching offline files.</source>
-            <translation>Δεν υπάρχουν ταιριάζουν εκτός σύνδεσης αρχεία.</translation>
+            <translation>Δεν βρέθηκαν αντίστοιχα αρχεία εκτός σύνδεσης.</translation>
         </message>
         <message>
             <source>Nothing here yet.</source>
@@ -4429,11 +4429,11 @@
         <name>PasteDialog</name>
         <message>
             <source>Copy here</source>
-            <translation>Αντίγραφο εδώ</translation>
+            <translation>Αντιγραφή εδώ</translation>
         </message>
         <message>
             <source>Move here</source>
-            <translation>Κουνήσου εδώ.</translation>
+            <translation>Μετακίνηση εδώ</translation>
         </message>
         <message>
             <source>If a name already exists</source>
@@ -4500,11 +4500,11 @@
         </message>
         <message>
             <source>Continuous</source>
-            <translation>Continuous</translation>
+            <translation>Συνεχής κύλιση</translation>
         </message>
         <message>
             <source>Single page</source>
-            <translation>Single page</translation>
+            <translation>Μία σελίδα</translation>
         </message>
     </context>
     <context>
@@ -4551,7 +4551,7 @@
         </message>
         <message>
             <source>Trial</source>
-            <translation>Δοκιμασία</translation>
+            <translation>Δοκιμαστική περίοδος</translation>
         </message>
         <message>
             <source>Manage on Google Play</source>
@@ -4586,7 +4586,7 @@
         <name>ProfileCleanupDialog</name>
         <message>
             <source>Clean up saved profile</source>
-            <translation>Καθαρισμός αποθηκευμένου προφίλ</translation>
+            <translation>Κατάργηση αποθηκευμένου προφίλ</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -4617,7 +4617,7 @@
         </message>
         <message>
             <source>Parent folder</source>
-            <translation>Παρενάδελφος</translation>
+            <translation>Γονικός φάκελος</translation>
         </message>
         <message>
             <source>Public MEGA link</source>
@@ -4637,7 +4637,7 @@
         </message>
         <message>
             <source>Folder</source>
-            <translation>Σελίδα</translation>
+            <translation>Φάκελος</translation>
         </message>
         <message>
             <source>Previous</source>
@@ -4656,39 +4656,39 @@
         </message>
         <message>
             <source>Pro I</source>
-            <translation>Ειδικό</translation>
+            <translation>Pro I</translation>
         </message>
         <message>
             <source>Pro II</source>
-            <translation>Προβλήματα II</translation>
+            <translation>Pro II</translation>
         </message>
         <message>
             <source>Pro III</source>
-            <translation>Προϊστάμενος III</translation>
+            <translation>Pro III</translation>
         </message>
         <message>
             <source>Lite</source>
-            <translation>Λίγο</translation>
+            <translation>Lite</translation>
         </message>
         <message>
             <source>Starter</source>
-            <translation>Αρχική</translation>
+            <translation>Starter</translation>
         </message>
         <message>
             <source>Basic</source>
-            <translation>Βασικές</translation>
+            <translation>Basic</translation>
         </message>
         <message>
             <source>Essential</source>
-            <translation>Απαραίτητο</translation>
+            <translation>Essential</translation>
         </message>
         <message>
             <source>Business</source>
-            <translation>Εργασία</translation>
+            <translation>Business</translation>
         </message>
         <message>
             <source>Pro Flexi</source>
-            <translation>Προ Φλέξι</translation>
+            <translation>Pro Flexi</translation>
         </message>
         <message>
             <source>Plan %1</source>
@@ -4715,15 +4715,15 @@
         </message>
         <message>
             <source>Downloads</source>
-            <translation>Κατεβάσεις</translation>
+            <translation>Λήψεις</translation>
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>Συνήθως</translation>
+            <translation>Δίσκος cloud</translation>
         </message>
         <message>
             <source>To</source>
-            <translation>To</translation>
+            <translation>Προς</translation>
         </message>
         <message>
             <source>Status</source>
@@ -4739,7 +4739,7 @@
         </message>
         <message>
             <source>Queued</source>
-            <translation>Στάση</translation>
+            <translation>Στην ουρά</translation>
         </message>
         <message>
             <source>Discard saved download progress</source>
@@ -4925,11 +4925,11 @@
         <name>RememberedSignInPage</name>
         <message>
             <source>Unlock offline storage</source>
-            <translation>Ανοίξτε την αποθήκευση εκτός σύνδεσης</translation>
+            <translation>Ξεκλείδωμα χώρου αποθήκευσης εκτός σύνδεσης</translation>
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Θυμηθείτε να εγγραφείτε.</translation>
+            <translation>Απομνημόνευση σύνδεσης</translation>
         </message>
         <message>
             <source>Secure storage is unavailable.</source>
@@ -4949,7 +4949,7 @@
         </message>
         <message>
             <source>Open Offline files</source>
-            <translation>Ανοίξτε αρχεία εκτός σύνδεσης</translation>
+            <translation>Άνοιγμα αρχείων εκτός σύνδεσης</translation>
         </message>
         <message>
             <source>Reconnect to MEGA</source>
@@ -4961,7 +4961,7 @@
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>Αποσύρουμε την αποθηκευμένη σύνδεση</translation>
+            <translation>Κατάργηση αποθηκευμένης σύνδεσης</translation>
         </message>
     </context>
     <context>
@@ -4976,11 +4976,11 @@
         </message>
         <message>
             <source>Save a copy</source>
-            <translation>Κράτα αντίγραφο</translation>
+            <translation>Αποθήκευση αντιγράφου</translation>
         </message>
         <message>
             <source>Download</source>
-            <translation>Κατεβάστε</translation>
+            <translation>Λήψη</translation>
         </message>
         <message>
             <source>Filename</source>
@@ -4996,7 +4996,7 @@
         </message>
         <message>
             <source>Downloads</source>
-            <translation>Κατεβάσεις</translation>
+            <translation>Λήψεις</translation>
         </message>
         <message>
             <source>Use default folder</source>
@@ -5089,7 +5089,7 @@
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>Συνήθως</translation>
+            <translation>Δίσκος cloud</translation>
         </message>
         <message>
             <source>Incoming shares</source>
@@ -5165,15 +5165,15 @@
         </message>
         <message>
             <source>1 MiB</source>
-            <translation>1 ΜΙΒ</translation>
+            <translation>1 MiB</translation>
         </message>
         <message>
             <source>10 MiB</source>
-            <translation>10 ΜΙΒ</translation>
+            <translation>10 MiB</translation>
         </message>
         <message>
             <source>100 MiB</source>
-            <translation>100 ΜΜ</translation>
+            <translation>100 MiB</translation>
         </message>
         <message>
             <source>1 GiB</source>
@@ -5244,7 +5244,7 @@
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>Διαθέσιμο εκτός σύνδεσης</translation>
+            <translation>Διάθεση εκτός σύνδεσης</translation>
         </message>
         <message>
             <source>Add to favourites</source>
@@ -5256,7 +5256,7 @@
         </message>
         <message>
             <source>Move to Rubbish Bin</source>
-            <translation>Μετακομίστε στο σκουπιδοκιβώτιο</translation>
+            <translation>Μετακίνηση στον κάδο</translation>
         </message>
         <message>
             <source>Restore to original folders</source>
@@ -5268,7 +5268,7 @@
         </message>
         <message>
             <source>Delete permanently</source>
-            <translation>Διαλείψτε μόνιμα</translation>
+            <translation>Οριστική διαγραφή</translation>
         </message>
         <message>
             <source>Items</source>
@@ -5287,11 +5287,11 @@
         </message>
         <message>
             <source>Clear</source>
-            <translation>Clear</translation>
+            <translation>Εκκαθάριση</translation>
         </message>
         <message>
             <source>Actions</source>
-            <translation>Δράσεις</translation>
+            <translation>Ενέργειες</translation>
         </message>
     </context>
     <context>
@@ -5302,15 +5302,15 @@
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Θυμηθείτε να εγγραφείτε.</translation>
+            <translation>Απομνημόνευση σύνδεσης</translation>
         </message>
         <message>
             <source>Sign out</source>
-            <translation>Υπογράψτε .</translation>
+            <translation>Αποσύνδεση</translation>
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>Αποσύρουμε την αποθηκευμένη σύνδεση</translation>
+            <translation>Κατάργηση αποθηκευμένης σύνδεσης</translation>
         </message>
         <message>
             <source>Confirm</source>
@@ -5333,7 +5333,7 @@
         </message>
         <message>
             <source>Copy diagnostic report</source>
-            <translation>Αντίγραφο της αναφοράς διάγνωσης</translation>
+            <translation>Αντιγραφή αναφοράς διαγνωστικών</translation>
         </message>
         <message>
             <source>Settings</source>
@@ -5368,7 +5368,7 @@
         </message>
         <message>
             <source>Copy link</source>
-            <translation>Αντιγραφή σύνδεσης</translation>
+            <translation>Αντιγραφή συνδέσμου</translation>
         </message>
         <message>
             <source>Share link</source>
@@ -5415,7 +5415,7 @@
         </message>
         <message>
             <source>Parent folder</source>
-            <translation>Παρενάδελφος</translation>
+            <translation>Γονικός φάκελος</translation>
         </message>
         <message>
             <source>Retry loading the folder</source>
@@ -5453,15 +5453,15 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Default download folder</source>
-            <translation>Default download folder</translation>
+            <translation>Προεπιλεγμένος φάκελος λήψεων</translation>
         </message>
         <message>
             <source>Downloads</source>
-            <translation>Κατεβάσεις</translation>
+            <translation>Λήψεις</translation>
         </message>
         <message>
             <source>Default sync folder</source>
-            <translation>Default sync folder</translation>
+            <translation>Προεπιλεγμένος φάκελος συγχρονισμού</translation>
         </message>
         <message>
             <source>Documents/Newuser Storage M</source>
@@ -5469,7 +5469,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Reset default folders</source>
-            <translation>Reset default folders</translation>
+            <translation>Επαναφορά προεπιλεγμένων φακέλων</translation>
         </message>
         <message>
             <source>Offline storage</source>
@@ -5477,7 +5477,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Unlock offline storage</source>
-            <translation>Ανοίξτε την αποθήκευση εκτός σύνδεσης</translation>
+            <translation>Ξεκλείδωμα χώρου αποθήκευσης εκτός σύνδεσης</translation>
         </message>
         <message>
             <source>Transfers</source>
@@ -5531,7 +5531,7 @@ Close and reopen the app.</source>
         <name>SyncConfigDialog</name>
         <message>
             <source>Camera backup</source>
-            <translation>Υποστήριξη κάμερας</translation>
+            <translation>Αντίγραφα ασφαλείας κάμερας</translation>
         </message>
         <message>
             <source>Set up sync</source>
@@ -5547,7 +5547,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Two-way sync</source>
-            <translation>Δυοπύλη συγχρονισμός</translation>
+            <translation>Αμφίδρομος συγχρονισμός</translation>
         </message>
         <message>
             <source>Upload-only folder backup</source>
@@ -5555,11 +5555,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>Συγχρονισμός μόνο για λήψη</translation>
+            <translation>Συγχρονισμός μόνο με λήψη</translation>
         </message>
         <message>
             <source>Choose device or memory card folder</source>
-            <translation>Choose device or memory card folder</translation>
+            <translation>Επιλογή φακέλου στη συσκευή ή στην κάρτα μνήμης</translation>
         </message>
         <message>
             <source>Camera roll</source>
@@ -5752,7 +5752,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>5–1440 minutes</source>
-            <translation>5 ⁇ 1440 λεπτά</translation>
+            <translation>5–1440 λεπτά</translation>
         </message>
         <message>
             <source>Wi-Fi only for automatic runs</source>
@@ -5764,7 +5764,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>*.tmp, cache, thumbs-*</source>
-            <translation>* Tmp, μνήμη, αντίχειρες-*</translation>
+            <translation>*.tmp, cache, thumbs-*</translation>
         </message>
         <message>
             <source>Camera backup only while charging</source>
@@ -5814,7 +5814,7 @@ Close and reopen the app.</source>
         <name>SyncSettingsPage</name>
         <message>
             <source>Sync and backup</source>
-            <translation>Συγχρονισμός και υποστήριξη</translation>
+            <translation>Συγχρονισμός και αντίγραφα ασφαλείας</translation>
         </message>
         <message>
             <source>Automatic sync</source>
@@ -5857,11 +5857,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Camera backup</source>
-            <translation>Υποστήριξη κάμερας</translation>
+            <translation>Αντίγραφα ασφαλείας κάμερας</translation>
         </message>
         <message>
             <source>Sync and backup</source>
-            <translation>Συγχρονισμός και υποστήριξη</translation>
+            <translation>Συγχρονισμός και αντίγραφα ασφαλείας</translation>
         </message>
         <message>
             <source>Browse Drive from Files</source>
@@ -5869,7 +5869,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>Συγχρονισμός μόνο για λήψη</translation>
+            <translation>Συγχρονισμός μόνο με λήψη</translation>
         </message>
         <message>
             <source>%1 conflicts to review</source>
@@ -5885,7 +5885,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Two-way sync</source>
-            <translation>Δυοπύλη συγχρονισμός</translation>
+            <translation>Αμφίδρομος συγχρονισμός</translation>
         </message>
         <message>
             <source>Sync now</source>
@@ -5893,11 +5893,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Open local folder</source>
-            <translation>Ανοίξτε τοπικό φάκελο</translation>
+            <translation>Άνοιγμα τοπικού φακέλου</translation>
         </message>
         <message>
             <source>Open cloud folder</source>
-            <translation>Ανοίξτε τη φάκελο σύννεφου</translation>
+            <translation>Άνοιγμα φακέλου στο cloud</translation>
         </message>
         <message>
             <source>Camera backup options</source>
@@ -5948,11 +5948,11 @@ Close and reopen the app.</source>
         <name>TransferDetailsPage</name>
         <message>
             <source>Download</source>
-            <translation>Κατεβάστε</translation>
+            <translation>Λήψη</translation>
         </message>
         <message>
             <source>Upload</source>
-            <translation>Εφορτώστε</translation>
+            <translation>Μεταφόρτωση</translation>
         </message>
         <message>
             <source>Open downloaded file</source>
@@ -6017,7 +6017,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Clear transfer history</source>
-            <translation>Λάθος μεταφοράς</translation>
+            <translation>Εκκαθάριση ιστορικού μεταφορών</translation>
         </message>
         <message>
             <source>Clearing transfer history</source>
@@ -6029,31 +6029,31 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Queue</source>
-            <translation>Τρίχη</translation>
+            <translation>Ουρά</translation>
         </message>
         <message>
             <source>History</source>
-            <translation>Ιστορία</translation>
+            <translation>Ιστορικό</translation>
         </message>
         <message>
             <source>Transfer type</source>
-            <translation>Transfer type</translation>
+            <translation>Τύπος μεταφοράς</translation>
         </message>
         <message>
             <source>All transfers</source>
-            <translation>All transfers</translation>
+            <translation>Όλες οι μεταφορές</translation>
         </message>
         <message>
             <source>Downloads</source>
-            <translation>Κατεβάσεις</translation>
+            <translation>Λήψεις</translation>
         </message>
         <message>
             <source>Uploads</source>
-            <translation>Uploads</translation>
+            <translation>Μεταφορτώσεις</translation>
         </message>
         <message>
             <source>Filter by filename</source>
-            <translation>Filter by filename</translation>
+            <translation>Φιλτράρισμα κατά όνομα αρχείου</translation>
         </message>
         <message>
             <source>Current transfer</source>
@@ -6097,11 +6097,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Queued</source>
-            <translation>Στάση</translation>
+            <translation>Στην ουρά</translation>
         </message>
         <message>
             <source>No matching transfers.</source>
-            <translation>No matching transfers.</translation>
+            <translation>Δεν βρέθηκαν μεταφορές που να ταιριάζουν.</translation>
         </message>
         <message>
             <source>Finished transfers appear here.</source>
@@ -6128,7 +6128,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Αναζωογονητικά</translation>
+            <translation>Ανανέωση</translation>
         </message>
         <message>
             <source>Upload to shared folder</source>
@@ -6136,7 +6136,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Upload</source>
-            <translation>Εφορτώστε</translation>
+            <translation>Μεταφόρτωση</translation>
         </message>
         <message>
             <source>Upload %1</source>
@@ -6156,11 +6156,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Deselect this folder</source>
-            <translation>Deselect this folder</translation>
+            <translation>Κατάργηση επιλογής αυτού του φακέλου</translation>
         </message>
         <message>
             <source>Select this folder</source>
-            <translation>Select this folder</translation>
+            <translation>Επιλογή αυτού του φακέλου</translation>
         </message>
         <message>
             <source>Files and folders</source>
@@ -6172,11 +6172,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Select a file up to 8 GiB.</source>
-            <translation>Select a file up to 8 GiB.</translation>
+            <translation>Επιλέξτε αρχείο έως 8 GiB.</translation>
         </message>
         <message>
             <source>Open a folder to browse it, or tap its selection icon.</source>
-            <translation>Open a folder to browse it, or tap its selection icon.</translation>
+            <translation>Ανοίξτε έναν φάκελο για να δείτε τα περιεχόμενά του ή πατήστε το εικονίδιο επιλογής.</translation>
         </message>
         <message>
             <source>Clear %1 selected</source>
@@ -6188,11 +6188,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Deselect folder</source>
-            <translation>Deselect folder</translation>
+            <translation>Κατάργηση επιλογής φακέλου</translation>
         </message>
         <message>
             <source>Select folder</source>
-            <translation>Select folder</translation>
+            <translation>Επιλογή φακέλου</translation>
         </message>
     </context>
     <context>

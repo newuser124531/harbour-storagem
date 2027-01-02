@@ -76,11 +76,11 @@
         </message>
         <message>
             <source>Reset password</source>
-            <translation>Reset de contrasenya</translation>
+            <translation>Restableix la contrasenya</translation>
         </message>
         <message>
             <source>Confirm account</source>
-            <translation>Confirma la conta</translation>
+            <translation>Confirma el compte</translation>
         </message>
         <message>
             <source>Continue on MEGA website</source>
@@ -99,7 +99,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Refrescar</translation>
+            <translation>Actualitza</translation>
         </message>
         <message>
             <source>Contacts and notifications</source>
@@ -127,7 +127,7 @@
         </message>
         <message>
             <source>Verify fingerprint</source>
-            <translation>Verificar les impressons digitales</translation>
+            <translation>Verifica l’empremta digital</translation>
         </message>
         <message>
             <source>Remove contact</source>
@@ -171,7 +171,7 @@
         </message>
         <message>
             <source>Next</source>
-            <translation>Seguint</translation>
+            <translation>Següent</translation>
         </message>
         <message>
             <source>Nothing to show</source>
@@ -201,7 +201,7 @@
         <name>AccountSecurityPage</name>
         <message>
             <source>Account security</source>
-            <translation>Seguretat de compte</translation>
+            <translation>Seguretat del compte</translation>
         </message>
         <message>
             <source>Two-factor authentication</source>
@@ -264,7 +264,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Refrescar</translation>
+            <translation>Actualitza</translation>
         </message>
         <message>
             <source>Sign out this session</source>
@@ -291,7 +291,7 @@
         </message>
         <message>
             <source>Rename</source>
-            <translation>Renomenar</translation>
+            <translation>Canvia el nom</translation>
         </message>
         <message>
             <source>Create</source>
@@ -318,7 +318,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Refrescar</translation>
+            <translation>Actualitza</translation>
         </message>
         <message>
             <source>Deleting album</source>
@@ -326,7 +326,7 @@
         </message>
         <message>
             <source>Rename</source>
-            <translation>Renomenar</translation>
+            <translation>Canvia el nom</translation>
         </message>
         <message>
             <source>Share public album link</source>
@@ -350,7 +350,7 @@
         </message>
         <message>
             <source>Next</source>
-            <translation>Seguint</translation>
+            <translation>Següent</translation>
         </message>
         <message>
             <source>No albums</source>
@@ -396,7 +396,7 @@
         <name>AppUnlock</name>
         <message>
             <source>Unlock Newuser Storage M</source>
-            <translation>Desbloquejar Newuser Storage M</translation>
+            <translation>Desbloca Newuser Storage M</translation>
         </message>
         <message>
             <source>App passcode</source>
@@ -411,7 +411,7 @@
         <name>AppearancePage</name>
         <message>
             <source>Appearance</source>
-            <translation>Aparició</translation>
+            <translation>Aparença</translation>
         </message>
         <message>
             <source>Preview</source>
@@ -423,19 +423,19 @@
         </message>
         <message>
             <source>Folder</source>
-            <translation>Carregador</translation>
+            <translation>Carpeta</translation>
         </message>
         <message>
             <source>Background</source>
-            <translation>El seu antecedent</translation>
+            <translation>Fons</translation>
         </message>
         <message>
             <source>Sailfish Ambience</source>
-            <translation>Ambient de la maresca</translation>
+            <translation>Ambient de Sailfish</translation>
         </message>
         <message>
             <source>Plain</source>
-            <translation>Pla</translation>
+            <translation>Llis</translation>
         </message>
         <message>
             <source>List density</source>
@@ -487,7 +487,7 @@
         </message>
         <message>
             <source>Files</source>
-            <translation>Arxius</translation>
+            <translation>Fitxers</translation>
         </message>
         <message>
             <source>Grid view in Drive</source>
@@ -502,7 +502,7 @@
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Recorda la inscripció</translation>
+            <translation>Recorda l’inici de sessió</translation>
         </message>
         <message>
             <source>Saved on this device</source>
@@ -514,7 +514,7 @@
         </message>
         <message>
             <source>Device Centre</source>
-            <translation>Centre d'aparells</translation>
+            <translation>Centre de dispositius</translation>
         </message>
         <message>
             <source>Password and two-factor authentication</source>
@@ -526,7 +526,7 @@
         </message>
         <message>
             <source>Sign out</source>
-            <translation>Sorteix</translation>
+            <translation>Tanca la sessió</translation>
         </message>
         <message>
             <source>MEGA Account and Security</source>
@@ -534,7 +534,7 @@
         </message>
         <message>
             <source>MEGA accounts</source>
-            <translation>Contes MEGA</translation>
+            <translation>Comptes de MEGA</translation>
         </message>
         <message>
             <source>Not saved</source>
@@ -569,7 +569,7 @@
         </message>
         <message>
             <source>Open link</source>
-            <translation>Enllaç obert</translation>
+            <translation>Obre l’enllaç</translation>
         </message>
         <message>
             <source>Send invitation</source>
@@ -589,7 +589,7 @@
         </message>
         <message>
             <source>Link password</source>
-            <translation>Password de enllaç</translation>
+            <translation>Contrasenya de l’enllaç</translation>
         </message>
         <message>
             <source>Access</source>
@@ -612,7 +612,7 @@
         <name>CloudBrowserPage</name>
         <message>
             <source>Cloud drive</source>
-            <translation>Drive en nuvol</translation>
+            <translation>Unitat al núvol</translation>
         </message>
     </context>
     <context>
@@ -627,11 +627,11 @@
         </message>
         <message>
             <source>Folder access</source>
-            <translation>Accès a les carpetes</translation>
+            <translation>Accés a la carpeta</translation>
         </message>
         <message>
             <source>Open public link</source>
-            <translation>Enllaç públic obert</translation>
+            <translation>Obre l’enllaç públic</translation>
         </message>
         <message>
             <source>Details</source>
@@ -639,11 +639,11 @@
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>Visualizació de còpia fora d'internet</translation>
+            <translation>Mostra la còpia fora de línia</translation>
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>Disponible fora de línia</translation>
+            <translation>Fes que estigui disponible fora de línia</translation>
         </message>
         <message>
             <source>MEGA link</source>
@@ -659,7 +659,7 @@
         </message>
         <message>
             <source>%1 · Offline</source>
-            <translation>%1 · Offline</translation>
+            <translation>%1 · Fora de línia</translation>
         </message>
         <message>
             <source>Actions for %1</source>
@@ -682,11 +682,11 @@
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>Visualizació de còpia fora d'internet</translation>
+            <translation>Mostra la còpia fora de línia</translation>
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>Disponible fora de línia</translation>
+            <translation>Fes que estigui disponible fora de línia</translation>
         </message>
         <message>
             <source>More actions</source>
@@ -713,7 +713,7 @@
         </message>
         <message>
             <source>Favourites</source>
-            <translation>Favorits</translation>
+            <translation>Preferits</translation>
         </message>
         <message>
             <source>Recent files</source>
@@ -721,7 +721,7 @@
         </message>
         <message>
             <source>Shared</source>
-            <translation>Compartit</translation>
+            <translation>Compartits</translation>
         </message>
         <message>
             <source>Rubbish Bin</source>
@@ -733,11 +733,11 @@
         </message>
         <message>
             <source>Search</source>
-            <translation>Buscar</translation>
+            <translation>Cerca</translation>
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>Drive en nuvol</translation>
+            <translation>Unitat al núvol</translation>
         </message>
         <message>
             <source>Move within shared folder</source>
@@ -761,15 +761,15 @@
         </message>
         <message>
             <source>Search files</source>
-            <translation>Arxius de cerca</translation>
+            <translation>Cerca fitxers</translation>
         </message>
         <message>
             <source>Upload</source>
-            <translation>Carrega</translation>
+            <translation>Puja</translation>
         </message>
         <message>
             <source>Offline</source>
-            <translation>Offline</translation>
+            <translation>Fora de línia</translation>
         </message>
         <message>
             <source>Select items</source>
@@ -777,7 +777,7 @@
         </message>
         <message>
             <source>Search cloud drive</source>
-            <translation>Buscar en un disc de nuvem</translation>
+            <translation>Cerca a la unitat al núvol</translation>
         </message>
         <message>
             <source>All</source>
@@ -785,15 +785,15 @@
         </message>
         <message>
             <source>Files</source>
-            <translation>Arxius</translation>
+            <translation>Fitxers</translation>
         </message>
         <message>
             <source>Folders</source>
-            <translation>Carregadisses</translation>
+            <translation>Carpetes</translation>
         </message>
         <message>
             <source>Filters</source>
-            <translation>Filters</translation>
+            <translation>Filtres</translation>
         </message>
         <message>
             <source>Videos</source>
@@ -801,11 +801,11 @@
         </message>
         <message>
             <source>Incoming</source>
-            <translation>Entrant</translation>
+            <translation>Compartits amb tu</translation>
         </message>
         <message>
             <source>Outgoing</source>
-            <translation>En sortir</translation>
+            <translation>Compartits per tu</translation>
         </message>
         <message>
             <source>Links</source>
@@ -813,7 +813,7 @@
         </message>
         <message>
             <source>File Requests</source>
-            <translation>Solicitations de fitxers</translation>
+            <translation>Sol·licituds de fitxers</translation>
         </message>
         <message>
             <source>Open a different destination folder.</source>
@@ -825,7 +825,7 @@
         </message>
         <message>
             <source>Move here</source>
-            <translation>Mova-te aquí.</translation>
+            <translation>Mou aquí</translation>
         </message>
         <message>
             <source>Cancel copy or move</source>
@@ -841,7 +841,7 @@
         </message>
         <message>
             <source>No matching files</source>
-            <translation>No hi ha fitxers corresponents</translation>
+            <translation>No hi ha cap fitxer que coincideixi</translation>
         </message>
         <message>
             <source>No folders shared with you.</source>
@@ -861,7 +861,7 @@
         </message>
         <message>
             <source>Pull down to retry.</source>
-            <translation>Després per intentar-ho de nou.</translation>
+            <translation>Llisca cap avall per tornar-ho a provar.</translation>
         </message>
         <message>
             <source>Previous</source>
@@ -869,7 +869,7 @@
         </message>
         <message>
             <source>Next</source>
-            <translation>Seguint</translation>
+            <translation>Següent</translation>
         </message>
         <message>
             <source>Load more</source>
@@ -903,7 +903,7 @@
         <name>CoverPage</name>
         <message>
             <source>Sync and backup</source>
-            <translation>Sincronizació i respaldi</translation>
+            <translation>Sincronització i còpia de seguretat</translation>
         </message>
         <message>
             <source>Downloading</source>
@@ -915,7 +915,7 @@
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>Drive en nuvol</translation>
+            <translation>Unitat al núvol</translation>
         </message>
     </context>
     <context>
@@ -930,7 +930,7 @@
         </message>
         <message>
             <source>Upload file</source>
-            <translation>Carregat de ficher</translation>
+            <translation>Puja un fitxer</translation>
         </message>
     </context>
     <context>
@@ -945,7 +945,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Refrescar</translation>
+            <translation>Actualitza</translation>
         </message>
         <message>
             <source>Previous</source>
@@ -953,19 +953,19 @@
         </message>
         <message>
             <source>Next</source>
-            <translation>Seguint</translation>
+            <translation>Següent</translation>
         </message>
         <message>
             <source>Device Centre</source>
-            <translation>Centre d'aparells</translation>
+            <translation>Centre de dispositius</translation>
         </message>
         <message>
             <source>Pause backup</source>
-            <translation>Pausa de recolza</translation>
+            <translation>Posa en pausa la còpia de seguretat</translation>
         </message>
         <message>
             <source>Resume backup</source>
-            <translation>Reviure l'acompanyament</translation>
+            <translation>Reprèn la còpia de seguretat</translation>
         </message>
         <message>
             <source>Not initialized</source>
@@ -989,7 +989,7 @@
         </message>
         <message>
             <source>Uploads paused</source>
-            <translation>Carregaments pausat</translation>
+            <translation>Pujades en pausa</translation>
         </message>
         <message>
             <source>Downloads paused</source>
@@ -1012,7 +1012,7 @@
         <name>DeviceFolderPage</name>
         <message>
             <source>Choose folder</source>
-            <translation>Choose folder</translation>
+            <translation>Tria una carpeta</translation>
         </message>
         <message>
             <source>Use this folder</source>
@@ -1031,7 +1031,7 @@
         </message>
         <message>
             <source>Downloads</source>
-            <translation>Descargues</translation>
+            <translation>Baixades</translation>
         </message>
         <message>
             <source>Documents</source>
@@ -1051,15 +1051,15 @@
         </message>
         <message>
             <source>Memory card</source>
-            <translation>Memory card</translation>
+            <translation>Targeta de memòria</translation>
         </message>
         <message>
             <source>Internal storage</source>
-            <translation>Internal storage</translation>
+            <translation>Emmagatzematge intern</translation>
         </message>
         <message>
             <source>Public</source>
-            <translation>Public</translation>
+            <translation>Carpeta pública</translation>
         </message>
     </context>
     <context>
@@ -1086,11 +1086,11 @@
         </message>
         <message>
             <source>Sync now</source>
-            <translation>Sincroniza ara</translation>
+            <translation>Sincronitza ara</translation>
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>Sincronizació només per descarregar</translation>
+            <translation>Sincronització només de baixada</translation>
         </message>
         <message>
             <source>Choose cloud folder</source>
@@ -1117,7 +1117,7 @@
         </message>
         <message>
             <source>Search shared files</source>
-            <translation>Buscar arxius compartits</translation>
+            <translation>Cerca fitxers compartits</translation>
         </message>
         <message>
             <source>Upload to shared folder</source>
@@ -1137,11 +1137,11 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Refrescar</translation>
+            <translation>Actualitza</translation>
         </message>
         <message>
             <source>Clear selection</source>
-            <translation>Selecció clara</translation>
+            <translation>Desfés la selecció</translation>
         </message>
         <message>
             <source>Actions</source>
@@ -1156,7 +1156,7 @@
         <name>DriveShortcuts</name>
         <message>
             <source>Favourites</source>
-            <translation>Favorits</translation>
+            <translation>Preferits</translation>
         </message>
         <message>
             <source>Recent files</source>
@@ -1164,7 +1164,7 @@
         </message>
         <message>
             <source>Shared</source>
-            <translation>Compartit</translation>
+            <translation>Compartits</translation>
         </message>
         <message>
             <source>Rubbish Bin</source>
@@ -1176,7 +1176,7 @@
         </message>
         <message>
             <source>Settings</source>
-            <translation>Configuracions</translation>
+            <translation>Configuració</translation>
         </message>
     </context>
     <context>
@@ -1203,7 +1203,7 @@
         </message>
         <message>
             <source>YYYY-MM-DDThh:mm:ssZ</source>
-            <translation>YYY-MM-DDThh:mm:ssZ</translation>
+            <translation>YYYY-MM-DDThh:mm:ssZ</translation>
         </message>
         <message>
             <source>Maximum file size in bytes</source>
@@ -1273,7 +1273,7 @@
         </message>
         <message>
             <source>Rename</source>
-            <translation>Renomenar</translation>
+            <translation>Canvia el nom</translation>
         </message>
         <message>
             <source>Move within shared folder</source>
@@ -1301,7 +1301,7 @@
         </message>
         <message>
             <source>Cancel transfer</source>
-            <translation>Cancel·lar la transferència</translation>
+            <translation>Cancel·la la transferència</translation>
         </message>
         <message>
             <source>Empty Rubbish Bin</source>
@@ -1325,7 +1325,7 @@
         </message>
         <message>
             <source>Download</source>
-            <translation>Descargar</translation>
+            <translation>Baixa</translation>
         </message>
         <message>
             <source>Confirm</source>
@@ -1341,11 +1341,11 @@
         </message>
         <message>
             <source>Name A–Z</source>
-            <translation>Nom A ⁇ Z</translation>
+            <translation>Nom A–Z</translation>
         </message>
         <message>
             <source>Name Z–A</source>
-            <translation>Nom Z ⁇ A</translation>
+            <translation>Nom Z–A</translation>
         </message>
         <message>
             <source>Size</source>
@@ -1424,7 +1424,7 @@
         <name>FileRequestsPage</name>
         <message>
             <source>File Requests</source>
-            <translation>Solicitations de fitxers</translation>
+            <translation>Sol·licituds de fitxers</translation>
         </message>
         <message>
             <source>Tap a request to check and copy its upload link.</source>
@@ -1475,11 +1475,11 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Refrescar</translation>
+            <translation>Actualitza</translation>
         </message>
         <message>
             <source>Folder access</source>
-            <translation>Accès a les carpetes</translation>
+            <translation>Accés a la carpeta</translation>
         </message>
         <message>
             <source>Invite someone</source>
@@ -1511,7 +1511,7 @@
         </message>
         <message>
             <source>Next</source>
-            <translation>Seguint</translation>
+            <translation>Següent</translation>
         </message>
     </context>
     <context>
@@ -1561,11 +1561,11 @@
         </message>
         <message>
             <source>Make folder available offline</source>
-            <translation>Fer disponible la carpeta fora de línia</translation>
+            <translation>Fes que la carpeta estigui disponible fora de línia</translation>
         </message>
         <message>
             <source>Unlock encrypted offline storage first</source>
-            <translation>Desbloquejar l'emmagatzematge en línia criptat primer</translation>
+            <translation>Desbloca primer l’emmagatzematge xifrat fora de línia</translation>
         </message>
         <message>
             <source>Download folder</source>
@@ -1577,7 +1577,7 @@
         </message>
         <message>
             <source>File Requests</source>
-            <translation>Solicitations de fitxers</translation>
+            <translation>Sol·licituds de fitxers</translation>
         </message>
         <message>
             <source>Import MEGA link</source>
@@ -1596,11 +1596,11 @@
         </message>
         <message>
             <source>Upload</source>
-            <translation>Carrega</translation>
+            <translation>Puja</translation>
         </message>
         <message>
             <source>Download</source>
-            <translation>Descargar</translation>
+            <translation>Baixa</translation>
         </message>
         <message>
             <source>MEGA destination</source>
@@ -1620,7 +1620,7 @@
         </message>
         <message>
             <source>Downloads</source>
-            <translation>Descargues</translation>
+            <translation>Baixades</translation>
         </message>
         <message>
             <source>Newuser Storage M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
@@ -1667,15 +1667,15 @@
         </message>
         <message>
             <source>Add to transfer queue</source>
-            <translation>Ajuda a transferir fila</translation>
+            <translation>Afegeix a la cua de transferències</translation>
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>Visualizació de còpia fora d'internet</translation>
+            <translation>Mostra la còpia fora de línia</translation>
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>Disponible fora de línia</translation>
+            <translation>Fes que estigui disponible fora de línia</translation>
         </message>
         <message>
             <source>Requires a remembered sign-in with offline storage</source>
@@ -1711,7 +1711,7 @@
         </message>
         <message>
             <source>Folder access</source>
-            <translation>Accès a les carpetes</translation>
+            <translation>Accés a la carpeta</translation>
         </message>
         <message>
             <source>Share file…</source>
@@ -1719,7 +1719,7 @@
         </message>
         <message>
             <source>Open public link</source>
-            <translation>Enllaç públic obert</translation>
+            <translation>Obre l’enllaç públic</translation>
         </message>
         <message>
             <source>Create public link</source>
@@ -1727,11 +1727,11 @@
         </message>
         <message>
             <source>Remove public link</source>
-            <translation>Eliminar el enllaç públic</translation>
+            <translation>Suprimeix l’enllaç públic</translation>
         </message>
         <message>
             <source>Rename</source>
-            <translation>Renomenar</translation>
+            <translation>Canvia el nom</translation>
         </message>
         <message>
             <source>Move within shared folder</source>
@@ -1763,7 +1763,7 @@
         </message>
         <message>
             <source>Restore to original folder</source>
-            <translation>Restaurar a la carpeta original</translation>
+            <translation>Restaura a la carpeta original</translation>
         </message>
         <message>
             <source>Restore to cloud root</source>
@@ -1794,7 +1794,7 @@
         </message>
         <message>
             <source>Folder</source>
-            <translation>Carregador</translation>
+            <translation>Carpeta</translation>
         </message>
         <message>
             <source>File</source>
@@ -1850,7 +1850,7 @@
         </message>
         <message>
             <source>Offline copy</source>
-            <translation>Copia offline</translation>
+            <translation>Còpia fora de línia</translation>
         </message>
         <message>
             <source>Storage locked</source>
@@ -1866,7 +1866,7 @@
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>Visualizació de còpia fora d'internet</translation>
+            <translation>Mostra la còpia fora de línia</translation>
         </message>
     </context>
     <context>
@@ -1877,7 +1877,7 @@
         </message>
         <message>
             <source>Close and reopen Newuser Storage M to apply a new language.</source>
-            <translation>Tancar i tornar a obrir Newuser Storage M per aplicar un nou llenguatge.</translation>
+            <translation>Tanca i torna a obrir Newuser Storage M per aplicar l’idioma nou.</translation>
         </message>
         <message>
             <source>Follow Sailfish language</source>
@@ -1888,7 +1888,7 @@
         <name>LinkDialog</name>
         <message>
             <source>Remove public link</source>
-            <translation>Eliminar el enllaç públic</translation>
+            <translation>Suprimeix l’enllaç públic</translation>
         </message>
         <message>
             <source>Share a public link</source>
@@ -1978,7 +1978,7 @@
         </message>
         <message>
             <source>Open Newuser Storage M</source>
-            <translation>Desfer Newuser Storage M</translation>
+            <translation>Obre Newuser Storage M</translation>
         </message>
         <message>
             <source>Cannot disable core dumps (errno %1). No login attempted.</source>
@@ -2046,7 +2046,7 @@
         </message>
         <message>
             <source>Downloading selected file. Keep Newuser Storage M open.</source>
-            <translation>Descargar el fitxer seleccionat.</translation>
+            <translation>S’està baixant el fitxer seleccionat. Mantén Newuser Storage M obert.</translation>
         </message>
         <message>
             <source>Downloading…</source>
@@ -2106,7 +2106,7 @@
         </message>
         <message>
             <source>Uploading selected file to the displayed folder. Keep Newuser Storage M open.</source>
-            <translation>Carregant el fitxer seleccionat a la carpeta visualitzada. Manting Newuser Storage M obert.</translation>
+            <translation>S’està pujant el fitxer seleccionat a la carpeta que es mostra. Mantén Newuser Storage M obert.</translation>
         </message>
         <message>
             <source>Uploading…</source>
@@ -2118,11 +2118,11 @@
         </message>
         <message>
             <source>Creating folder. Keep Newuser Storage M open.</source>
-            <translation>Creant carpeta.</translation>
+            <translation>S’està creant la carpeta. Mantén Newuser Storage M obert.</translation>
         </message>
         <message>
             <source>Updating cloud item. Keep Newuser Storage M open.</source>
-            <translation>Actualitzant el producte de nube.</translation>
+            <translation>S’està actualitzant l’element al núvol. Mantén Newuser Storage M obert.</translation>
         </message>
         <message>
             <source>Enter a valid new name.</source>
@@ -2397,11 +2397,11 @@
         </message>
         <message>
             <source>Renamed.</source>
-            <translation>- Renomenat.</translation>
+            <translation>Renomenat.</translation>
         </message>
         <message>
             <source>Copied.</source>
-            <translation>- Es va copiar.</translation>
+            <translation>Es va copiar.</translation>
         </message>
         <message>
             <source>Favourites updated.</source>
@@ -2429,15 +2429,15 @@
         </message>
         <message>
             <source>%1–%2 · more results</source>
-            <translation>%1 ⁇ %2 · més resultats</translation>
+            <translation>%1–%2 · més resultats</translation>
         </message>
         <message>
             <source>%1–%2 of %3 items</source>
-            <translation>%1 ⁇ %2 de %3 items</translation>
+            <translation>%1–%2 de %3 items</translation>
         </message>
         <message>
             <source>Folder</source>
-            <translation>Carregador</translation>
+            <translation>Carpeta</translation>
         </message>
         <message>
             <source>%1 MiB</source>
@@ -2469,7 +2469,7 @@
         </message>
         <message>
             <source>Updating selected cloud item(s). Keep Newuser Storage M open.</source>
-            <translation>Actualització de l'element nuvol seleccionat. Manting Newuser Storage M obert.</translation>
+            <translation>S’estan actualitzant els elements seleccionats al núvol. Mantén Newuser Storage M obert.</translation>
         </message>
         <message>
             <source>Name Z-A</source>
@@ -2591,7 +2591,7 @@
         </message>
         <message>
             <source>Reconnect the memory card or restore the offline storage folder.</source>
-            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
+            <translation>Torna a connectar la targeta de memòria o restaura la carpeta d’emmagatzematge fora de línia.</translation>
         </message>
         <message>
             <source>Encrypted copies are stored on this device.</source>
@@ -2631,7 +2631,7 @@
         </message>
         <message>
             <source>Encrypted offline storage unlocked.</source>
-            <translation>Emmagatzematge desblocat en línia codificat.</translation>
+            <translation>S’ha desbloquejat l’emmagatzematge xifrat fora de línia.</translation>
         </message>
         <message>
             <source>Device security code was not verified.</source>
@@ -2639,7 +2639,7 @@
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>Eliminar la segnatura salvat</translation>
+            <translation>Elimina la sessió desada</translation>
         </message>
         <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
@@ -2807,7 +2807,7 @@
         </message>
         <message>
             <source>Offline copy removed.</source>
-            <translation>Copia fora de línia eliminat.</translation>
+            <translation>Còpia fora de línia suprimida.</translation>
         </message>
         <message>
             <source>Could not remove the offline copy.</source>
@@ -2923,7 +2923,7 @@
         </message>
         <message>
             <source>Sync paused. Reopen Newuser Storage M to retry.</source>
-            <translation>La sincronització s'ha pausat, torna a obrir Newuser Storage M per intentar-ho.</translation>
+            <translation>Sincronització en pausa. Torna a obrir Newuser Storage M per tornar-ho a provar.</translation>
         </message>
         <message>
             <source>Could not prepare the encrypted file.</source>
@@ -2935,11 +2935,11 @@
         </message>
         <message>
             <source>The cloud file could not be found. The previous offline copy is kept.</source>
-            <translation>El fichier de nuvola no es va trobar.</translation>
+            <translation>No s’ha trobat el fitxer al núvol. S’ha conservat la còpia anterior fora de línia.</translation>
         </message>
         <message>
             <source>Offline copy up to date.</source>
-            <translation>Copia desaccesada.</translation>
+            <translation>Còpia fora de línia actualitzada.</translation>
         </message>
         <message>
             <source>Could not save the encrypted offline copy.</source>
@@ -3007,7 +3007,7 @@
         </message>
         <message>
             <source>Choose readable files or folders with distinct names.</source>
-            <translation>Choose readable files or folders with distinct names.</translation>
+            <translation>Tria fitxers o carpetes que es puguin llegir i que tinguin noms diferents.</translation>
         </message>
         <message>
             <source>Resume or remove the interrupted folder copy in Transfers.</source>
@@ -3015,11 +3015,11 @@
         </message>
         <message>
             <source>Upload selection complete.</source>
-            <translation>Upload selection complete.</translation>
+            <translation>S’han pujat els elements seleccionats.</translation>
         </message>
         <message>
             <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
-            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
+            <translation>S’ha aturat la pujada. S’han conservat els elements que ja s’havien pujat. Selecciona els que queden per tornar-ho a provar.</translation>
         </message>
         <message>
             <source>Sailfish Share opened Newuser Storage M without delivering a file. Try sharing from Documents or Downloads.</source>
@@ -3263,7 +3263,7 @@
         </message>
         <message>
             <source>Sync paused. Reopen Newuser Storage M to try again.</source>
-            <translation>La sincronització s'ha pausat, reobrir Newuser Storage M per intentar-ho de nou.</translation>
+            <translation>Sincronització en pausa. Torna a obrir Newuser Storage M per tornar-ho a provar.</translation>
         </message>
         <message>
             <source>Folder copy finished. %1 file(s) transferred, %2 item(s) need review.</source>
@@ -3598,7 +3598,7 @@
         </message>
         <message>
             <source>Public link expiry updated.</source>
-            <translation>L'expirat del enllaç públic actualitzat.</translation>
+            <translation>S’ha actualitzat la data de caducitat de l’enllaç públic.</translation>
         </message>
         <message>
             <source>Folder access granted or invitation sent.</source>
@@ -3618,7 +3618,7 @@
         </message>
         <message>
             <source>The default download folder is unavailable.</source>
-            <translation>The default download folder is unavailable.</translation>
+            <translation>La carpeta de baixades per defecte no està disponible.</translation>
         </message>
         <message>
             <source>The protected queue holds up to %1 items. Reduce the selection or run the queue.</source>
@@ -3713,11 +3713,11 @@
         </message>
         <message>
             <source>The queued download folder is unavailable.</source>
-            <translation>The queued download folder is unavailable.</translation>
+            <translation>La carpeta de la baixada en cua no està disponible.</translation>
         </message>
         <message>
             <source>Could not prepare the queued download in its destination folder.</source>
-            <translation>Could not prepare the queued download in its destination folder.</translation>
+            <translation>No s’ha pogut preparar la baixada en cua a la carpeta de destinació.</translation>
         </message>
         <message>
             <source>Could not prepare the queued download.</source>
@@ -3763,7 +3763,7 @@
         </message>
         <message>
             <source>Saved in the destination folder</source>
-            <translation>Saved in the destination folder</translation>
+            <translation>S’ha desat a la carpeta de destinació</translation>
         </message>
         <message>
             <source>The transfer stopped or could not be saved.</source>
@@ -3787,7 +3787,7 @@
         </message>
         <message>
             <source>Could not save the file in the destination folder.</source>
-            <translation>Could not save the file in the destination folder.</translation>
+            <translation>No s’ha pogut desar el fitxer a la carpeta de destinació.</translation>
         </message>
         <message>
             <source>Could not clear private transfer staging.</source>
@@ -3959,7 +3959,7 @@
         </message>
         <message>
             <source>Newuser Storage M is locked.</source>
-            <translation>Newuser Storage M està tancat.</translation>
+            <translation>Newuser Storage M està blocat.</translation>
         </message>
         <message>
             <source>Loading your MEGA file tree timed out. Try again.</source>
@@ -3986,7 +3986,7 @@
         <name>LiveAccountPage</name>
         <message>
             <source>Cloud drive</source>
-            <translation>Drive en nuvol</translation>
+            <translation>Unitat al núvol</translation>
         </message>
         <message>
             <source>Create MEGA account</source>
@@ -4010,7 +4010,7 @@
         </message>
         <message>
             <source>Newuser Storage M</source>
-            <translation>Megapesc</translation>
+            <translation>Newuser Storage M</translation>
         </message>
         <message>
             <source>Sign in to upload your shared files.</source>
@@ -4018,7 +4018,7 @@
         </message>
         <message>
             <source>Retry saved sign-in</source>
-            <translation>Retrovar enregistrat de connexió</translation>
+            <translation>Torna-ho a provar amb la sessió desada</translation>
         </message>
         <message>
             <source>Use password instead</source>
@@ -4026,11 +4026,11 @@
         </message>
         <message>
             <source>Use saved sign-in</source>
-            <translation>Utilitzar registrament guardat</translation>
+            <translation>Fes servir la sessió desada</translation>
         </message>
         <message>
             <source>Sign in with password</source>
-            <translation>Inscriure-se amb contrasenya</translation>
+            <translation>Inicia la sessió amb contrasenya</translation>
         </message>
         <message>
             <source>Email address</source>
@@ -4042,11 +4042,11 @@
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Recorda la inscripció</translation>
+            <translation>Recorda l’inici de sessió</translation>
         </message>
         <message>
             <source>Sign in</source>
-            <translation>Inscriure-se</translation>
+            <translation>Inicia la sessió</translation>
         </message>
         <message>
             <source>Authentication code</source>
@@ -4062,7 +4062,7 @@
         </message>
         <message>
             <source>Clean up saved profile</source>
-            <translation>Neteja el perfil desat</translation>
+            <translation>Suprimeix el perfil desat</translation>
         </message>
         <message>
             <source>Start a fresh sign-in</source>
@@ -4070,11 +4070,11 @@
         </message>
         <message>
             <source>Offline files</source>
-            <translation>Arxius fora de línia</translation>
+            <translation>Fitxers fora de línia</translation>
         </message>
         <message>
             <source>MEGA accounts</source>
-            <translation>Contes MEGA</translation>
+            <translation>Comptes de MEGA</translation>
         </message>
         <message>
             <source>The cloud drive could not load.</source>
@@ -4082,7 +4082,7 @@
         </message>
         <message>
             <source>Sign out</source>
-            <translation>Sorteix</translation>
+            <translation>Tanca la sessió</translation>
         </message>
     </context>
     <context>
@@ -4101,11 +4101,11 @@
         </message>
         <message>
             <source>Pause</source>
-            <translation>Pausa</translation>
+            <translation>Posa en pausa</translation>
         </message>
         <message>
             <source>Play</source>
-            <translation>Jugar</translation>
+            <translation>Reprodueix</translation>
         </message>
         <message>
             <source>Forward 15 seconds</source>
@@ -4136,7 +4136,7 @@
         </message>
         <message>
             <source>This video could not be played here. Try opening it in Sailfish.</source>
-            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
+            <translation>No s’ha pogut reproduir el vídeo aquí. Prova d’obrir-lo amb Sailfish.</translation>
         </message>
         <message>
             <source>This file could not be opened in Newuser Storage M.</source>
@@ -4209,7 +4209,7 @@
         </message>
         <message>
             <source>Preview in Newuser Storage M</source>
-            <translation>Preview en Newuser Storage M</translation>
+            <translation>Previsualitza a Newuser Storage M</translation>
         </message>
         <message>
             <source>Open with…</source>
@@ -4217,11 +4217,11 @@
         </message>
         <message>
             <source>Save a copy</source>
-            <translation>Guarda una còpia</translation>
+            <translation>Desa’n una còpia</translation>
         </message>
         <message>
             <source>Export and share</source>
-            <translation>Exportació i repartiment</translation>
+            <translation>Exporta i comparteix</translation>
         </message>
         <message>
             <source>Save edited copy to vault</source>
@@ -4233,7 +4233,7 @@
         </message>
         <message>
             <source>Sync now</source>
-            <translation>Sincroniza ara</translation>
+            <translation>Sincronitza ara</translation>
         </message>
         <message>
             <source>Export folder to Downloads</source>
@@ -4241,22 +4241,22 @@
         </message>
         <message>
             <source>Exporting offline folder</source>
-            <translation>Exportar carpeta fora de línia</translation>
+            <translation>S’està exportant la carpeta fora de línia</translation>
         </message>
         <message>
             <source>Remove offline copy</source>
-            <translation>Eliminar còpia fora de línia</translation>
+            <translation>Suprimeix la còpia fora de línia</translation>
         </message>
         <message>
             <source>Removing offline copy</source>
-            <translation>Retirar còpia fora de línia</translation>
+            <translation>S’està suprimint la còpia fora de línia</translation>
         </message>
     </context>
     <context>
         <name>OfflineLimitDialog</name>
         <message>
             <source>Offline storage</source>
-            <translation>Emmagatzematge a la xarxa</translation>
+            <translation>Emmagatzematge fora de línia</translation>
         </message>
         <message>
             <source>Save</source>
@@ -4272,11 +4272,11 @@
         </message>
         <message>
             <source>Choose a storage folder</source>
-            <translation>Choose a storage folder</translation>
+            <translation>Tria una carpeta d’emmagatzematge</translation>
         </message>
         <message>
             <source>Internal storage</source>
-            <translation>Internal storage</translation>
+            <translation>Emmagatzematge intern</translation>
         </message>
         <message>
             <source>Maximum saved data</source>
@@ -4292,7 +4292,7 @@
         </message>
         <message>
             <source>Saved offline</source>
-            <translation>Desat per a ús fora de línia</translation>
+            <translation>Desat per accedir-hi fora de línia</translation>
         </message>
         <message>
             <source>Available on %1</source>
@@ -4303,7 +4303,7 @@
         <name>OfflinePage</name>
         <message>
             <source>All files</source>
-            <translation>All files</translation>
+            <translation>Tots els fitxers</translation>
         </message>
         <message>
             <source>Photos</source>
@@ -4335,7 +4335,7 @@
         </message>
         <message>
             <source>Search offline files</source>
-            <translation>Buscar arxius fora de línia</translation>
+            <translation>Cerca fitxers fora de línia</translation>
         </message>
         <message>
             <source>Clear search</source>
@@ -4343,7 +4343,7 @@
         </message>
         <message>
             <source>Sync now</source>
-            <translation>Sincroniza ara</translation>
+            <translation>Sincronitza ara</translation>
         </message>
         <message>
             <source>Export folder to Downloads</source>
@@ -4351,23 +4351,23 @@
         </message>
         <message>
             <source>Exporting offline folder</source>
-            <translation>Exportar carpeta fora de línia</translation>
+            <translation>S’està exportant la carpeta fora de línia</translation>
         </message>
         <message>
             <source>Remove offline copy</source>
-            <translation>Eliminar còpia fora de línia</translation>
+            <translation>Suprimeix la còpia fora de línia</translation>
         </message>
         <message>
             <source>Removing offline copy</source>
-            <translation>Retirar còpia fora de línia</translation>
+            <translation>S’està suprimint la còpia fora de línia</translation>
         </message>
         <message>
             <source>Copy diagnostic report</source>
-            <translation>Copia del informe de diagnòstic</translation>
+            <translation>Copia l’informe de diagnòstic</translation>
         </message>
         <message>
             <source>Offline</source>
-            <translation>Offline</translation>
+            <translation>Fora de línia</translation>
         </message>
         <message>
             <source>Transfers</source>
@@ -4375,19 +4375,19 @@
         </message>
         <message>
             <source>Sync and backup</source>
-            <translation>Sincronizació i respaldi</translation>
+            <translation>Sincronització i còpia de seguretat</translation>
         </message>
         <message>
             <source>Offline storage</source>
-            <translation>Emmagatzematge a la xarxa</translation>
+            <translation>Emmagatzematge fora de línia</translation>
         </message>
         <message>
             <source>Unlock offline storage</source>
-            <translation>Desbloquejar el almacenament offline</translation>
+            <translation>Desbloca l’emmagatzematge fora de línia</translation>
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Recorda la inscripció</translation>
+            <translation>Recorda l’inici de sessió</translation>
         </message>
         <message>
             <source>File type</source>
@@ -4395,7 +4395,7 @@
         </message>
         <message>
             <source>No matching offline files.</source>
-            <translation>No hi ha fitxers coincidents.</translation>
+            <translation>No hi ha cap fitxer fora de línia que coincideixi amb la cerca.</translation>
         </message>
         <message>
             <source>Nothing here yet.</source>
@@ -4414,7 +4414,7 @@
         </message>
         <message>
             <source>Next</source>
-            <translation>Seguint</translation>
+            <translation>Següent</translation>
         </message>
         <message>
             <source>Text preview</source>
@@ -4433,7 +4433,7 @@
         </message>
         <message>
             <source>Move here</source>
-            <translation>Mova-te aquí.</translation>
+            <translation>Mou aquí</translation>
         </message>
         <message>
             <source>If a name already exists</source>
@@ -4441,7 +4441,7 @@
         </message>
         <message>
             <source>Stop</source>
-            <translation>- Parem.</translation>
+            <translation>Parem.</translation>
         </message>
         <message>
             <source>Skip matching names</source>
@@ -4496,15 +4496,15 @@
         </message>
         <message>
             <source>Next</source>
-            <translation>Seguint</translation>
+            <translation>Següent</translation>
         </message>
         <message>
             <source>Continuous</source>
-            <translation>Continuous</translation>
+            <translation>Desplaçament continu</translation>
         </message>
         <message>
             <source>Single page</source>
-            <translation>Single page</translation>
+            <translation>Una sola pàgina</translation>
         </message>
     </context>
     <context>
@@ -4551,7 +4551,7 @@
         </message>
         <message>
             <source>Trial</source>
-            <translation>L'avaluació</translation>
+            <translation>Període de prova</translation>
         </message>
         <message>
             <source>Manage on Google Play</source>
@@ -4586,7 +4586,7 @@
         <name>ProfileCleanupDialog</name>
         <message>
             <source>Clean up saved profile</source>
-            <translation>Neteja el perfil desat</translation>
+            <translation>Suprimeix el perfil desat</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -4617,7 +4617,7 @@
         </message>
         <message>
             <source>Parent folder</source>
-            <translation>Carregador parent</translation>
+            <translation>Carpeta superior</translation>
         </message>
         <message>
             <source>Public MEGA link</source>
@@ -4637,7 +4637,7 @@
         </message>
         <message>
             <source>Folder</source>
-            <translation>Carregador</translation>
+            <translation>Carpeta</translation>
         </message>
         <message>
             <source>Previous</source>
@@ -4645,7 +4645,7 @@
         </message>
         <message>
             <source>Next</source>
-            <translation>Seguint</translation>
+            <translation>Següent</translation>
         </message>
     </context>
     <context>
@@ -4668,23 +4668,23 @@
         </message>
         <message>
             <source>Lite</source>
-            <translation>L'import</translation>
+            <translation>Lite</translation>
         </message>
         <message>
             <source>Starter</source>
-            <translation>Inici</translation>
+            <translation>Starter</translation>
         </message>
         <message>
             <source>Basic</source>
-            <translation>Basics</translation>
+            <translation>Basic</translation>
         </message>
         <message>
             <source>Essential</source>
-            <translation>Essència</translation>
+            <translation>Essential</translation>
         </message>
         <message>
             <source>Business</source>
-            <translation>Negocis</translation>
+            <translation>Business</translation>
         </message>
         <message>
             <source>Pro Flexi</source>
@@ -4715,15 +4715,15 @@
         </message>
         <message>
             <source>Downloads</source>
-            <translation>Descargues</translation>
+            <translation>Baixades</translation>
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>Drive en nuvol</translation>
+            <translation>Unitat al núvol</translation>
         </message>
         <message>
             <source>To</source>
-            <translation>To</translation>
+            <translation>Destinació</translation>
         </message>
         <message>
             <source>Status</source>
@@ -4739,7 +4739,7 @@
         </message>
         <message>
             <source>Queued</source>
-            <translation>En fila</translation>
+            <translation>En cua</translation>
         </message>
         <message>
             <source>Discard saved download progress</source>
@@ -4925,11 +4925,11 @@
         <name>RememberedSignInPage</name>
         <message>
             <source>Unlock offline storage</source>
-            <translation>Desbloquejar el almacenament offline</translation>
+            <translation>Desbloca l’emmagatzematge fora de línia</translation>
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Recorda la inscripció</translation>
+            <translation>Recorda l’inici de sessió</translation>
         </message>
         <message>
             <source>Secure storage is unavailable.</source>
@@ -4949,7 +4949,7 @@
         </message>
         <message>
             <source>Open Offline files</source>
-            <translation>Obre arxius fora de línia</translation>
+            <translation>Obre Fitxers fora de línia</translation>
         </message>
         <message>
             <source>Reconnect to MEGA</source>
@@ -4961,7 +4961,7 @@
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>Eliminar la segnatura salvat</translation>
+            <translation>Elimina la sessió desada</translation>
         </message>
     </context>
     <context>
@@ -4976,11 +4976,11 @@
         </message>
         <message>
             <source>Save a copy</source>
-            <translation>Guarda una còpia</translation>
+            <translation>Desa’n una còpia</translation>
         </message>
         <message>
             <source>Download</source>
-            <translation>Descargar</translation>
+            <translation>Baixa</translation>
         </message>
         <message>
             <source>Filename</source>
@@ -4996,7 +4996,7 @@
         </message>
         <message>
             <source>Downloads</source>
-            <translation>Descargues</translation>
+            <translation>Baixades</translation>
         </message>
         <message>
             <source>Use default folder</source>
@@ -5042,7 +5042,7 @@
         <name>SavedAccountsPage</name>
         <message>
             <source>MEGA accounts</source>
-            <translation>Contes MEGA</translation>
+            <translation>Comptes de MEGA</translation>
         </message>
         <message>
             <source>Sign in to another account</source>
@@ -5089,7 +5089,7 @@
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>Drive en nuvol</translation>
+            <translation>Unitat al núvol</translation>
         </message>
         <message>
             <source>Incoming shares</source>
@@ -5244,7 +5244,7 @@
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>Disponible fora de línia</translation>
+            <translation>Fes que estigui disponible fora de línia</translation>
         </message>
         <message>
             <source>Add to favourites</source>
@@ -5287,7 +5287,7 @@
         </message>
         <message>
             <source>Clear</source>
-            <translation>Clear</translation>
+            <translation>Desfés</translation>
         </message>
         <message>
             <source>Actions</source>
@@ -5302,15 +5302,15 @@
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Recorda la inscripció</translation>
+            <translation>Recorda l’inici de sessió</translation>
         </message>
         <message>
             <source>Sign out</source>
-            <translation>Sorteix</translation>
+            <translation>Tanca la sessió</translation>
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>Eliminar la segnatura salvat</translation>
+            <translation>Elimina la sessió desada</translation>
         </message>
         <message>
             <source>Confirm</source>
@@ -5333,15 +5333,15 @@
         </message>
         <message>
             <source>Copy diagnostic report</source>
-            <translation>Copia del informe de diagnòstic</translation>
+            <translation>Copia l’informe de diagnòstic</translation>
         </message>
         <message>
             <source>Settings</source>
-            <translation>Configuracions</translation>
+            <translation>Configuració</translation>
         </message>
         <message>
             <source>Appearance</source>
-            <translation>Aparició</translation>
+            <translation>Aparença</translation>
         </message>
         <message>
             <source>Storage</source>
@@ -5368,7 +5368,7 @@
         </message>
         <message>
             <source>Copy link</source>
-            <translation>Enllaç de còpia</translation>
+            <translation>Copia l’enllaç</translation>
         </message>
         <message>
             <source>Share link</source>
@@ -5415,7 +5415,7 @@
         </message>
         <message>
             <source>Parent folder</source>
-            <translation>Carregador parent</translation>
+            <translation>Carpeta superior</translation>
         </message>
         <message>
             <source>Retry loading the folder</source>
@@ -5427,7 +5427,7 @@
         </message>
         <message>
             <source>Next</source>
-            <translation>Seguint</translation>
+            <translation>Següent</translation>
         </message>
         <message>
             <source>Discard shared files</source>
@@ -5453,15 +5453,15 @@ Tanqueu l'aplicació i torneu-la a obrir.</translation>
         </message>
         <message>
             <source>Default download folder</source>
-            <translation>Default download folder</translation>
+            <translation>Carpeta de baixades per defecte</translation>
         </message>
         <message>
             <source>Downloads</source>
-            <translation>Descargues</translation>
+            <translation>Baixades</translation>
         </message>
         <message>
             <source>Default sync folder</source>
-            <translation>Default sync folder</translation>
+            <translation>Carpeta de sincronització per defecte</translation>
         </message>
         <message>
             <source>Documents/Newuser Storage M</source>
@@ -5469,15 +5469,15 @@ Tanqueu l'aplicació i torneu-la a obrir.</translation>
         </message>
         <message>
             <source>Reset default folders</source>
-            <translation>Reset default folders</translation>
+            <translation>Restableix les carpetes per defecte</translation>
         </message>
         <message>
             <source>Offline storage</source>
-            <translation>Emmagatzematge a la xarxa</translation>
+            <translation>Emmagatzematge fora de línia</translation>
         </message>
         <message>
             <source>Unlock offline storage</source>
-            <translation>Desbloquejar el almacenament offline</translation>
+            <translation>Desbloca l’emmagatzematge fora de línia</translation>
         </message>
         <message>
             <source>Transfers</source>
@@ -5531,7 +5531,7 @@ Tanqueu l'aplicació i torneu-la a obrir.</translation>
         <name>SyncConfigDialog</name>
         <message>
             <source>Camera backup</source>
-            <translation>Càmera de seguretat</translation>
+            <translation>Còpia de seguretat de la càmera</translation>
         </message>
         <message>
             <source>Set up sync</source>
@@ -5547,7 +5547,7 @@ Tanqueu l'aplicació i torneu-la a obrir.</translation>
         </message>
         <message>
             <source>Two-way sync</source>
-            <translation>Sincronizació bidireccional</translation>
+            <translation>Sincronització bidireccional</translation>
         </message>
         <message>
             <source>Upload-only folder backup</source>
@@ -5555,11 +5555,11 @@ Tanqueu l'aplicació i torneu-la a obrir.</translation>
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>Sincronizació només per descarregar</translation>
+            <translation>Sincronització només de baixada</translation>
         </message>
         <message>
             <source>Choose device or memory card folder</source>
-            <translation>Choose device or memory card folder</translation>
+            <translation>Tria una carpeta del dispositiu o de la targeta de memòria</translation>
         </message>
         <message>
             <source>Camera roll</source>
@@ -5752,7 +5752,7 @@ Tanqueu l'aplicació i torneu-la a obrir.</translation>
         </message>
         <message>
             <source>5–1440 minutes</source>
-            <translation>5 ⁇ 1440 minuts</translation>
+            <translation>5–1440 minuts</translation>
         </message>
         <message>
             <source>Wi-Fi only for automatic runs</source>
@@ -5764,7 +5764,7 @@ Tanqueu l'aplicació i torneu-la a obrir.</translation>
         </message>
         <message>
             <source>*.tmp, cache, thumbs-*</source>
-            <translation>*Tmp, cache, dits-*</translation>
+            <translation>*.tmp, cache, thumbs-*</translation>
         </message>
         <message>
             <source>Camera backup only while charging</source>
@@ -5814,7 +5814,7 @@ Tanqueu l'aplicació i torneu-la a obrir.</translation>
         <name>SyncSettingsPage</name>
         <message>
             <source>Sync and backup</source>
-            <translation>Sincronizació i respaldi</translation>
+            <translation>Sincronització i còpia de seguretat</translation>
         </message>
         <message>
             <source>Automatic sync</source>
@@ -5857,11 +5857,11 @@ Tanqueu l'aplicació i torneu-la a obrir.</translation>
         </message>
         <message>
             <source>Camera backup</source>
-            <translation>Càmera de seguretat</translation>
+            <translation>Còpia de seguretat de la càmera</translation>
         </message>
         <message>
             <source>Sync and backup</source>
-            <translation>Sincronizació i respaldi</translation>
+            <translation>Sincronització i còpia de seguretat</translation>
         </message>
         <message>
             <source>Browse Drive from Files</source>
@@ -5869,7 +5869,7 @@ Tanqueu l'aplicació i torneu-la a obrir.</translation>
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>Sincronizació només per descarregar</translation>
+            <translation>Sincronització només de baixada</translation>
         </message>
         <message>
             <source>%1 conflicts to review</source>
@@ -5885,11 +5885,11 @@ Tanqueu l'aplicació i torneu-la a obrir.</translation>
         </message>
         <message>
             <source>Two-way sync</source>
-            <translation>Sincronizació bidireccional</translation>
+            <translation>Sincronització bidireccional</translation>
         </message>
         <message>
             <source>Sync now</source>
-            <translation>Sincroniza ara</translation>
+            <translation>Sincronitza ara</translation>
         </message>
         <message>
             <source>Open local folder</source>
@@ -5897,7 +5897,7 @@ Tanqueu l'aplicació i torneu-la a obrir.</translation>
         </message>
         <message>
             <source>Open cloud folder</source>
-            <translation>Obri la carpeta de nuvol</translation>
+            <translation>Obre la carpeta al núvol</translation>
         </message>
         <message>
             <source>Camera backup options</source>
@@ -5948,11 +5948,11 @@ Tanqueu l'aplicació i torneu-la a obrir.</translation>
         <name>TransferDetailsPage</name>
         <message>
             <source>Download</source>
-            <translation>Descargar</translation>
+            <translation>Baixa</translation>
         </message>
         <message>
             <source>Upload</source>
-            <translation>Carrega</translation>
+            <translation>Puja</translation>
         </message>
         <message>
             <source>Open downloaded file</source>
@@ -6017,7 +6017,7 @@ Tanqueu l'aplicació i torneu-la a obrir.</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
-            <translation>Història clara de transferències</translation>
+            <translation>Esborra l’historial de transferències</translation>
         </message>
         <message>
             <source>Clearing transfer history</source>
@@ -6029,31 +6029,31 @@ Tanqueu l'aplicació i torneu-la a obrir.</translation>
         </message>
         <message>
             <source>Queue</source>
-            <translation>L'alçada</translation>
+            <translation>Cua</translation>
         </message>
         <message>
             <source>History</source>
-            <translation>Història</translation>
+            <translation>Historial</translation>
         </message>
         <message>
             <source>Transfer type</source>
-            <translation>Transfer type</translation>
+            <translation>Tipus de transferència</translation>
         </message>
         <message>
             <source>All transfers</source>
-            <translation>All transfers</translation>
+            <translation>Totes les transferències</translation>
         </message>
         <message>
             <source>Downloads</source>
-            <translation>Descargues</translation>
+            <translation>Baixades</translation>
         </message>
         <message>
             <source>Uploads</source>
-            <translation>Uploads</translation>
+            <translation>Pujades</translation>
         </message>
         <message>
             <source>Filter by filename</source>
-            <translation>Filter by filename</translation>
+            <translation>Filtra per nom de fitxer</translation>
         </message>
         <message>
             <source>Current transfer</source>
@@ -6069,7 +6069,7 @@ Tanqueu l'aplicació i torneu-la a obrir.</translation>
         </message>
         <message>
             <source>Cancel transfer</source>
-            <translation>Cancel·lar la transferència</translation>
+            <translation>Cancel·la la transferència</translation>
         </message>
         <message>
             <source>The download will continue when the connection returns.</source>
@@ -6097,11 +6097,11 @@ Tanqueu l'aplicació i torneu-la a obrir.</translation>
         </message>
         <message>
             <source>Queued</source>
-            <translation>En fila</translation>
+            <translation>En cua</translation>
         </message>
         <message>
             <source>No matching transfers.</source>
-            <translation>No matching transfers.</translation>
+            <translation>No hi ha cap transferència que coincideixi.</translation>
         </message>
         <message>
             <source>Finished transfers appear here.</source>
@@ -6109,7 +6109,7 @@ Tanqueu l'aplicació i torneu-la a obrir.</translation>
         </message>
         <message>
             <source>No files in the queue.</source>
-            <translation>No hi ha fitxers a la fila.</translation>
+            <translation>No hi ha fitxers a la cua.</translation>
         </message>
         <message>
             <source>Unlock offline storage to use the transfer queue.</source>
@@ -6128,7 +6128,7 @@ Tanqueu l'aplicació i torneu-la a obrir.</translation>
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Refrescar</translation>
+            <translation>Actualitza</translation>
         </message>
         <message>
             <source>Upload to shared folder</source>
@@ -6136,7 +6136,7 @@ Tanqueu l'aplicació i torneu-la a obrir.</translation>
         </message>
         <message>
             <source>Upload</source>
-            <translation>Carrega</translation>
+            <translation>Puja</translation>
         </message>
         <message>
             <source>Upload %1</source>
@@ -6156,11 +6156,11 @@ Tanqueu l'aplicació i torneu-la a obrir.</translation>
         </message>
         <message>
             <source>Deselect this folder</source>
-            <translation>Deselect this folder</translation>
+            <translation>Desselecciona aquesta carpeta</translation>
         </message>
         <message>
             <source>Select this folder</source>
-            <translation>Select this folder</translation>
+            <translation>Selecciona aquesta carpeta</translation>
         </message>
         <message>
             <source>Files and folders</source>
@@ -6172,11 +6172,11 @@ Tanqueu l'aplicació i torneu-la a obrir.</translation>
         </message>
         <message>
             <source>Select a file up to 8 GiB.</source>
-            <translation>Select a file up to 8 GiB.</translation>
+            <translation>Selecciona un fitxer de fins a 8 GiB.</translation>
         </message>
         <message>
             <source>Open a folder to browse it, or tap its selection icon.</source>
-            <translation>Open a folder to browse it, or tap its selection icon.</translation>
+            <translation>Obre una carpeta per veure’n el contingut o toca la icona de selecció.</translation>
         </message>
         <message>
             <source>Clear %1 selected</source>
@@ -6188,11 +6188,11 @@ Tanqueu l'aplicació i torneu-la a obrir.</translation>
         </message>
         <message>
             <source>Deselect folder</source>
-            <translation>Deselect folder</translation>
+            <translation>Desselecciona la carpeta</translation>
         </message>
         <message>
             <source>Select folder</source>
-            <translation>Select folder</translation>
+            <translation>Selecciona la carpeta</translation>
         </message>
     </context>
     <context>
@@ -6231,7 +6231,7 @@ Tanqueu l'aplicació i torneu-la a obrir.</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Seguint</translation>
+            <translation>Següent</translation>
         </message>
     </context>
     <context>

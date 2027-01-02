@@ -1,8 +1,10 @@
 # Newuser Storage M feature tracker
 
-Release version `1.0.7`
+Release version `1.0.10`
 
-Reviewed on **2 January 2027** against the **Newuser Storage M 1.0.7** candidate. Feature numbers follow the original 0.13.0 list. Streaming (#40) is optional. Chat and calls (#89) remain excluded. [Changelog](../CHANGELOG.md) · [Jolla release checks](RELEASE-CHECKLIST.md)
+Reviewed on **2 January 2027** against **Newuser Storage M 1.0.10**. Feature numbers follow the original 0.13.0 list. Streaming (#40) is optional. Chat and calls (#89) remain excluded. [Changelog](../CHANGELOG.md) · [Jolla release checks](RELEASE-CHECKLIST.md)
+
+The localisation update retains all 47 catalogues. It revises the file picker, transfer queue, sharing, account, and backup text, including interruptions and recovery messages. Check the wording and fit of the revised controls on a Jolla before release.
 
 Newuser Storage M’s platform integration covers native Sailfish link handling and sharing. Confirm both paths with the app closed and running on the Jolla before the public release.
 

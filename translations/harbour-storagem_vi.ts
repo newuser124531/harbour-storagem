@@ -80,7 +80,7 @@
         </message>
         <message>
             <source>Confirm account</source>
-            <translation>Confirm tài khoản</translation>
+            <translation>Xác nhận tài khoản</translation>
         </message>
         <message>
             <source>Continue on MEGA website</source>
@@ -99,7 +99,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Tới lỏng</translation>
+            <translation>Làm mới</translation>
         </message>
         <message>
             <source>Contacts and notifications</source>
@@ -127,7 +127,7 @@
         </message>
         <message>
             <source>Verify fingerprint</source>
-            <translation>Kiểm tra dấu vân tay</translation>
+            <translation>Xác minh dấu vân tay số</translation>
         </message>
         <message>
             <source>Remove contact</source>
@@ -167,7 +167,7 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Tương tự</translation>
+            <translation>Trước đó</translation>
         </message>
         <message>
             <source>Next</source>
@@ -186,7 +186,7 @@
         </message>
         <message>
             <source>My account</source>
-            <translation>- Hồ sơ của tôi.</translation>
+            <translation>Hồ sơ của tôi.</translation>
         </message>
         <message>
             <source>Account details unavailable</source>
@@ -201,7 +201,7 @@
         <name>AccountSecurityPage</name>
         <message>
             <source>Account security</source>
-            <translation>An ninh tài khoản</translation>
+            <translation>Bảo mật tài khoản</translation>
         </message>
         <message>
             <source>Two-factor authentication</source>
@@ -264,7 +264,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Tới lỏng</translation>
+            <translation>Làm mới</translation>
         </message>
         <message>
             <source>Sign out this session</source>
@@ -291,7 +291,7 @@
         </message>
         <message>
             <source>Rename</source>
-            <translation>Tái tên</translation>
+            <translation>Đổi tên</translation>
         </message>
         <message>
             <source>Create</source>
@@ -318,7 +318,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Tới lỏng</translation>
+            <translation>Làm mới</translation>
         </message>
         <message>
             <source>Deleting album</source>
@@ -326,7 +326,7 @@
         </message>
         <message>
             <source>Rename</source>
-            <translation>Tái tên</translation>
+            <translation>Đổi tên</translation>
         </message>
         <message>
             <source>Share public album link</source>
@@ -346,7 +346,7 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Tương tự</translation>
+            <translation>Trước đó</translation>
         </message>
         <message>
             <source>Next</source>
@@ -354,7 +354,7 @@
         </message>
         <message>
             <source>No albums</source>
-            <translation>- Chưa có album</translation>
+            <translation>Chưa có album</translation>
         </message>
         <message>
             <source>Pull down to create an album.</source>
@@ -396,7 +396,7 @@
         <name>AppUnlock</name>
         <message>
             <source>Unlock Newuser Storage M</source>
-            <translation>Mở khóa Newuser Storage M</translation>
+            <translation>Mở khoá Newuser Storage M</translation>
         </message>
         <message>
             <source>App passcode</source>
@@ -411,7 +411,7 @@
         <name>AppearancePage</name>
         <message>
             <source>Appearance</source>
-            <translation>Nhìn ra</translation>
+            <translation>Giao diện</translation>
         </message>
         <message>
             <source>Preview</source>
@@ -423,19 +423,19 @@
         </message>
         <message>
             <source>Folder</source>
-            <translation>Dữ liệu</translation>
+            <translation>Thư mục</translation>
         </message>
         <message>
             <source>Background</source>
-            <translation>Lịch sử</translation>
+            <translation>Nền</translation>
         </message>
         <message>
             <source>Sailfish Ambience</source>
-            <translation>Môi trường của cá thủy tinh</translation>
+            <translation>Chủ đề Sailfish</translation>
         </message>
         <message>
             <source>Plain</source>
-            <translation>Đơn giản</translation>
+            <translation>Màu đơn</translation>
         </message>
         <message>
             <source>List density</source>
@@ -487,7 +487,7 @@
         </message>
         <message>
             <source>Files</source>
-            <translation>Dữ liệu</translation>
+            <translation>Tệp</translation>
         </message>
         <message>
             <source>Grid view in Drive</source>
@@ -502,7 +502,7 @@
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Nhớ đăng nhập</translation>
+            <translation>Ghi nhớ đăng nhập</translation>
         </message>
         <message>
             <source>Saved on this device</source>
@@ -514,7 +514,7 @@
         </message>
         <message>
             <source>Device Centre</source>
-            <translation>Trung thiết bị</translation>
+            <translation>Trung tâm thiết bị</translation>
         </message>
         <message>
             <source>Password and two-factor authentication</source>
@@ -526,7 +526,7 @@
         </message>
         <message>
             <source>Sign out</source>
-            <translation>Đăng ký ra</translation>
+            <translation>Đăng xuất</translation>
         </message>
         <message>
             <source>MEGA Account and Security</source>
@@ -534,11 +534,11 @@
         </message>
         <message>
             <source>MEGA accounts</source>
-            <translation>Số tiền của MEGA</translation>
+            <translation>Tài khoản MEGA</translation>
         </message>
         <message>
             <source>Not saved</source>
-            <translation>- không được lưu</translation>
+            <translation>không được lưu</translation>
         </message>
         <message>
             <source>App passcode</source>
@@ -569,7 +569,7 @@
         </message>
         <message>
             <source>Open link</source>
-            <translation>Mối liên kết mở</translation>
+            <translation>Mở liên kết</translation>
         </message>
         <message>
             <source>Send invitation</source>
@@ -589,7 +589,7 @@
         </message>
         <message>
             <source>Link password</source>
-            <translation>Mật khẩu liên kết</translation>
+            <translation>Mật khẩu của liên kết</translation>
         </message>
         <message>
             <source>Access</source>
@@ -612,7 +612,7 @@
         <name>CloudBrowserPage</name>
         <message>
             <source>Cloud drive</source>
-            <translation>Động drive đám mây</translation>
+            <translation>Ổ đĩa đám mây</translation>
         </message>
     </context>
     <context>
@@ -627,11 +627,11 @@
         </message>
         <message>
             <source>Folder access</source>
-            <translation>Nhập thư mục</translation>
+            <translation>Quyền truy cập thư mục</translation>
         </message>
         <message>
             <source>Open public link</source>
-            <translation>Mối liên kết công khai mở</translation>
+            <translation>Mở liên kết công khai</translation>
         </message>
         <message>
             <source>Details</source>
@@ -639,11 +639,11 @@
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>xem bản sao không có sẵn</translation>
+            <translation>Xem bản sao ngoại tuyến</translation>
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>Đưa ra ngoài mạng</translation>
+            <translation>Lưu để truy cập ngoại tuyến</translation>
         </message>
         <message>
             <source>MEGA link</source>
@@ -655,11 +655,11 @@
         </message>
         <message>
             <source>Available offline</source>
-            <translation>Có sẵn ngoài khơi</translation>
+            <translation>Có thể truy cập ngoại tuyến</translation>
         </message>
         <message>
             <source>%1 · Offline</source>
-            <translation>%1 · Phía</translation>
+            <translation>%1 · Ngoại tuyến</translation>
         </message>
         <message>
             <source>Actions for %1</source>
@@ -682,11 +682,11 @@
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>xem bản sao không có sẵn</translation>
+            <translation>Xem bản sao ngoại tuyến</translation>
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>Đưa ra ngoài mạng</translation>
+            <translation>Lưu để truy cập ngoại tuyến</translation>
         </message>
         <message>
             <source>More actions</source>
@@ -698,7 +698,7 @@
         </message>
         <message>
             <source>Available offline</source>
-            <translation>Có sẵn ngoài khơi</translation>
+            <translation>Có thể truy cập ngoại tuyến</translation>
         </message>
     </context>
     <context>
@@ -713,7 +713,7 @@
         </message>
         <message>
             <source>Favourites</source>
-            <translation>Ưu tiên</translation>
+            <translation>Mục yêu thích</translation>
         </message>
         <message>
             <source>Recent files</source>
@@ -721,7 +721,7 @@
         </message>
         <message>
             <source>Shared</source>
-            <translation>Thêm</translation>
+            <translation>Đã chia sẻ</translation>
         </message>
         <message>
             <source>Rubbish Bin</source>
@@ -733,11 +733,11 @@
         </message>
         <message>
             <source>Search</source>
-            <translation>Hình tìm kiếm</translation>
+            <translation>Tìm kiếm</translation>
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>Động drive đám mây</translation>
+            <translation>Ổ đĩa đám mây</translation>
         </message>
         <message>
             <source>Move within shared folder</source>
@@ -761,7 +761,7 @@
         </message>
         <message>
             <source>Search files</source>
-            <translation>Hình dung các tệp</translation>
+            <translation>Tìm tệp</translation>
         </message>
         <message>
             <source>Upload</source>
@@ -769,7 +769,7 @@
         </message>
         <message>
             <source>Offline</source>
-            <translation>Tự động</translation>
+            <translation>Ngoại tuyến</translation>
         </message>
         <message>
             <source>Select items</source>
@@ -777,23 +777,23 @@
         </message>
         <message>
             <source>Search cloud drive</source>
-            <translation>Hình dung ổ đĩa đám mây</translation>
+            <translation>Tìm trong ổ đĩa đám mây</translation>
         </message>
         <message>
             <source>All</source>
-            <translation>- Tốt.</translation>
+            <translation>Tốt.</translation>
         </message>
         <message>
             <source>Files</source>
-            <translation>Dữ liệu</translation>
+            <translation>Tệp</translation>
         </message>
         <message>
             <source>Folders</source>
-            <translation>Dữ liệu</translation>
+            <translation>Thư mục</translation>
         </message>
         <message>
             <source>Filters</source>
-            <translation>Filters</translation>
+            <translation>Bộ lọc</translation>
         </message>
         <message>
             <source>Videos</source>
@@ -801,11 +801,11 @@
         </message>
         <message>
             <source>Incoming</source>
-            <translation>Tiếp đến</translation>
+            <translation>Được chia sẻ với bạn</translation>
         </message>
         <message>
             <source>Outgoing</source>
-            <translation>Tới ra ngoài</translation>
+            <translation>Do bạn chia sẻ</translation>
         </message>
         <message>
             <source>Links</source>
@@ -813,7 +813,7 @@
         </message>
         <message>
             <source>File Requests</source>
-            <translation>Yêu cầu tập tin</translation>
+            <translation>Yêu cầu tệp</translation>
         </message>
         <message>
             <source>Open a different destination folder.</source>
@@ -821,11 +821,11 @@
         </message>
         <message>
             <source>Copy here</source>
-            <translation>Tải lại đây</translation>
+            <translation>Sao chép vào đây</translation>
         </message>
         <message>
             <source>Move here</source>
-            <translation>Đi đây đi.</translation>
+            <translation>Di chuyển vào đây</translation>
         </message>
         <message>
             <source>Cancel copy or move</source>
@@ -841,7 +841,7 @@
         </message>
         <message>
             <source>No matching files</source>
-            <translation>- không có file nào tương ứng</translation>
+            <translation>Không tìm thấy tệp phù hợp</translation>
         </message>
         <message>
             <source>No folders shared with you.</source>
@@ -861,11 +861,11 @@
         </message>
         <message>
             <source>Pull down to retry.</source>
-            <translation>Chạy xuống để thử lại.</translation>
+            <translation>Kéo xuống để thử lại.</translation>
         </message>
         <message>
             <source>Previous</source>
-            <translation>Tương tự</translation>
+            <translation>Trước đó</translation>
         </message>
         <message>
             <source>Next</source>
@@ -903,7 +903,7 @@
         <name>CoverPage</name>
         <message>
             <source>Sync and backup</source>
-            <translation>Tích hợp và sao lưu</translation>
+            <translation>Đồng bộ và sao lưu</translation>
         </message>
         <message>
             <source>Downloading</source>
@@ -915,7 +915,7 @@
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>Động drive đám mây</translation>
+            <translation>Ổ đĩa đám mây</translation>
         </message>
     </context>
     <context>
@@ -930,7 +930,7 @@
         </message>
         <message>
             <source>Upload file</source>
-            <translation>Lắp đặt file</translation>
+            <translation>Tải tệp lên</translation>
         </message>
     </context>
     <context>
@@ -945,11 +945,11 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Tới lỏng</translation>
+            <translation>Làm mới</translation>
         </message>
         <message>
             <source>Previous</source>
-            <translation>Tương tự</translation>
+            <translation>Trước đó</translation>
         </message>
         <message>
             <source>Next</source>
@@ -957,19 +957,19 @@
         </message>
         <message>
             <source>Device Centre</source>
-            <translation>Trung thiết bị</translation>
+            <translation>Trung tâm thiết bị</translation>
         </message>
         <message>
             <source>Pause backup</source>
-            <translation>Hỗng hỗ trợ</translation>
+            <translation>Tạm dừng sao lưu</translation>
         </message>
         <message>
             <source>Resume backup</source>
-            <translation>Đánh lại hỗ trợ</translation>
+            <translation>Tiếp tục sao lưu</translation>
         </message>
         <message>
             <source>Not initialized</source>
-            <translation>- không khởi tạo</translation>
+            <translation>không khởi tạo</translation>
         </message>
         <message>
             <source>Active</source>
@@ -989,7 +989,7 @@
         </message>
         <message>
             <source>Uploads paused</source>
-            <translation>Lắp đặt dừng lại</translation>
+            <translation>Đã tạm dừng tải lên</translation>
         </message>
         <message>
             <source>Downloads paused</source>
@@ -1012,7 +1012,7 @@
         <name>DeviceFolderPage</name>
         <message>
             <source>Choose folder</source>
-            <translation>Choose folder</translation>
+            <translation>Chọn thư mục</translation>
         </message>
         <message>
             <source>Use this folder</source>
@@ -1051,15 +1051,15 @@
         </message>
         <message>
             <source>Memory card</source>
-            <translation>Memory card</translation>
+            <translation>Thẻ nhớ</translation>
         </message>
         <message>
             <source>Internal storage</source>
-            <translation>Internal storage</translation>
+            <translation>Bộ nhớ trong</translation>
         </message>
         <message>
             <source>Public</source>
-            <translation>Public</translation>
+            <translation>Thư mục công khai</translation>
         </message>
     </context>
     <context>
@@ -1082,15 +1082,15 @@
         </message>
         <message>
             <source>Open local folder</source>
-            <translation>Mở thư mục địa phương</translation>
+            <translation>Mở thư mục cục bộ</translation>
         </message>
         <message>
             <source>Sync now</source>
-            <translation>Tích hợp ngay</translation>
+            <translation>Đồng bộ ngay</translation>
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>Tích hợp chỉ tải xuống</translation>
+            <translation>Đồng bộ chỉ tải xuống</translation>
         </message>
         <message>
             <source>Choose cloud folder</source>
@@ -1117,7 +1117,7 @@
         </message>
         <message>
             <source>Search shared files</source>
-            <translation>Hình tìm các tệp chia sẻ</translation>
+            <translation>Tìm tệp được chia sẻ</translation>
         </message>
         <message>
             <source>Upload to shared folder</source>
@@ -1137,15 +1137,15 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Tới lỏng</translation>
+            <translation>Làm mới</translation>
         </message>
         <message>
             <source>Clear selection</source>
-            <translation>Sự lựa chọn rõ ràng</translation>
+            <translation>Bỏ chọn tất cả</translation>
         </message>
         <message>
             <source>Actions</source>
-            <translation>Hành động</translation>
+            <translation>Thao tác</translation>
         </message>
         <message>
             <source>Exit selection</source>
@@ -1156,7 +1156,7 @@
         <name>DriveShortcuts</name>
         <message>
             <source>Favourites</source>
-            <translation>Ưu tiên</translation>
+            <translation>Mục yêu thích</translation>
         </message>
         <message>
             <source>Recent files</source>
@@ -1164,7 +1164,7 @@
         </message>
         <message>
             <source>Shared</source>
-            <translation>Thêm</translation>
+            <translation>Đã chia sẻ</translation>
         </message>
         <message>
             <source>Rubbish Bin</source>
@@ -1203,7 +1203,7 @@
         </message>
         <message>
             <source>YYYY-MM-DDThh:mm:ssZ</source>
-            <translation>YYY-MM-DDThh:mm:ssZ</translation>
+            <translation>YYYY-MM-DDThh:mm:ssZ</translation>
         </message>
         <message>
             <source>Maximum file size in bytes</source>
@@ -1273,7 +1273,7 @@
         </message>
         <message>
             <source>Rename</source>
-            <translation>Tái tên</translation>
+            <translation>Đổi tên</translation>
         </message>
         <message>
             <source>Move within shared folder</source>
@@ -1301,7 +1301,7 @@
         </message>
         <message>
             <source>Cancel transfer</source>
-            <translation>Tháo lại chuyển nhượng</translation>
+            <translation>Huỷ truyền tệp</translation>
         </message>
         <message>
             <source>Empty Rubbish Bin</source>
@@ -1309,7 +1309,7 @@
         </message>
         <message>
             <source>Delete permanently</source>
-            <translation>Xóa vĩnh viễn</translation>
+            <translation>Xoá vĩnh viễn</translation>
         </message>
         <message>
             <source>Restore selected items</source>
@@ -1317,7 +1317,7 @@
         </message>
         <message>
             <source>Move to Rubbish Bin</source>
-            <translation>Chuyển vào thùng rác</translation>
+            <translation>Chuyển vào Thùng rác</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -1345,7 +1345,7 @@
         </message>
         <message>
             <source>Name Z–A</source>
-            <translation>Hình thức Z ⁇ A</translation>
+            <translation>Hình thức Z–A</translation>
         </message>
         <message>
             <source>Size</source>
@@ -1424,7 +1424,7 @@
         <name>FileRequestsPage</name>
         <message>
             <source>File Requests</source>
-            <translation>Yêu cầu tập tin</translation>
+            <translation>Yêu cầu tệp</translation>
         </message>
         <message>
             <source>Tap a request to check and copy its upload link.</source>
@@ -1475,11 +1475,11 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Tới lỏng</translation>
+            <translation>Làm mới</translation>
         </message>
         <message>
             <source>Folder access</source>
-            <translation>Nhập thư mục</translation>
+            <translation>Quyền truy cập thư mục</translation>
         </message>
         <message>
             <source>Invite someone</source>
@@ -1507,7 +1507,7 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Tương tự</translation>
+            <translation>Trước đó</translation>
         </message>
         <message>
             <source>Next</source>
@@ -1526,7 +1526,7 @@
         </message>
         <message>
             <source>Save</source>
-            <translation>- Cứu lại</translation>
+            <translation>Cứu lại</translation>
         </message>
         <message>
             <source>Access</source>
@@ -1561,11 +1561,11 @@
         </message>
         <message>
             <source>Make folder available offline</source>
-            <translation>Đưa thư mục ra ngoài mạng</translation>
+            <translation>Lưu thư mục để truy cập ngoại tuyến</translation>
         </message>
         <message>
             <source>Unlock encrypted offline storage first</source>
-            <translation>Khóa khóa lưu trữ không dây đầu tiên</translation>
+            <translation>Trước tiên hãy mở khoá bộ nhớ ngoại tuyến đã mã hoá</translation>
         </message>
         <message>
             <source>Download folder</source>
@@ -1577,7 +1577,7 @@
         </message>
         <message>
             <source>File Requests</source>
-            <translation>Yêu cầu tập tin</translation>
+            <translation>Yêu cầu tệp</translation>
         </message>
         <message>
             <source>Import MEGA link</source>
@@ -1631,7 +1631,7 @@
         <name>ItemActionsPage</name>
         <message>
             <source>Actions</source>
-            <translation>Hành động</translation>
+            <translation>Thao tác</translation>
         </message>
         <message>
             <source>Details</source>
@@ -1651,7 +1651,7 @@
         </message>
         <message>
             <source>Open local folder</source>
-            <translation>Mở thư mục địa phương</translation>
+            <translation>Mở thư mục cục bộ</translation>
         </message>
         <message>
             <source>Preview</source>
@@ -1667,15 +1667,15 @@
         </message>
         <message>
             <source>Add to transfer queue</source>
-            <translation>Thêm để chuyển hàng</translation>
+            <translation>Thêm vào hàng đợi truyền tệp</translation>
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>xem bản sao không có sẵn</translation>
+            <translation>Xem bản sao ngoại tuyến</translation>
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>Đưa ra ngoài mạng</translation>
+            <translation>Lưu để truy cập ngoại tuyến</translation>
         </message>
         <message>
             <source>Requires a remembered sign-in with offline storage</source>
@@ -1711,7 +1711,7 @@
         </message>
         <message>
             <source>Folder access</source>
-            <translation>Nhập thư mục</translation>
+            <translation>Quyền truy cập thư mục</translation>
         </message>
         <message>
             <source>Share file…</source>
@@ -1719,7 +1719,7 @@
         </message>
         <message>
             <source>Open public link</source>
-            <translation>Mối liên kết công khai mở</translation>
+            <translation>Mở liên kết công khai</translation>
         </message>
         <message>
             <source>Create public link</source>
@@ -1727,11 +1727,11 @@
         </message>
         <message>
             <source>Remove public link</source>
-            <translation>Xóa liên kết công cộng</translation>
+            <translation>Gỡ liên kết công khai</translation>
         </message>
         <message>
             <source>Rename</source>
-            <translation>Tái tên</translation>
+            <translation>Đổi tên</translation>
         </message>
         <message>
             <source>Move within shared folder</source>
@@ -1747,7 +1747,7 @@
         </message>
         <message>
             <source>Copy to…</source>
-            <translation>- Tái bản sao...</translation>
+            <translation>Tái bản sao...</translation>
         </message>
         <message>
             <source>Select item</source>
@@ -1755,7 +1755,7 @@
         </message>
         <message>
             <source>Move to Rubbish Bin</source>
-            <translation>Chuyển vào thùng rác</translation>
+            <translation>Chuyển vào Thùng rác</translation>
         </message>
         <message>
             <source>Moving to Rubbish Bin</source>
@@ -1763,7 +1763,7 @@
         </message>
         <message>
             <source>Restore to original folder</source>
-            <translation>Khôi phục lại thư mục gốc</translation>
+            <translation>Khôi phục về thư mục gốc</translation>
         </message>
         <message>
             <source>Restore to cloud root</source>
@@ -1771,7 +1771,7 @@
         </message>
         <message>
             <source>Delete permanently</source>
-            <translation>Xóa vĩnh viễn</translation>
+            <translation>Xoá vĩnh viễn</translation>
         </message>
     </context>
     <context>
@@ -1794,7 +1794,7 @@
         </message>
         <message>
             <source>Folder</source>
-            <translation>Dữ liệu</translation>
+            <translation>Thư mục</translation>
         </message>
         <message>
             <source>File</source>
@@ -1850,7 +1850,7 @@
         </message>
         <message>
             <source>Offline copy</source>
-            <translation>Tác phẩm không có sẵn</translation>
+            <translation>Bản sao ngoại tuyến</translation>
         </message>
         <message>
             <source>Storage locked</source>
@@ -1866,7 +1866,7 @@
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>xem bản sao không có sẵn</translation>
+            <translation>Xem bản sao ngoại tuyến</translation>
         </message>
     </context>
     <context>
@@ -1877,7 +1877,7 @@
         </message>
         <message>
             <source>Close and reopen Newuser Storage M to apply a new language.</source>
-            <translation>Đóng và mở lại "Newuser Storage M" để áp dụng một ngôn ngữ mới.</translation>
+            <translation>Đóng rồi mở lại Newuser Storage M để áp dụng ngôn ngữ mới.</translation>
         </message>
         <message>
             <source>Follow Sailfish language</source>
@@ -1888,7 +1888,7 @@
         <name>LinkDialog</name>
         <message>
             <source>Remove public link</source>
-            <translation>Xóa liên kết công cộng</translation>
+            <translation>Gỡ liên kết công khai</translation>
         </message>
         <message>
             <source>Share a public link</source>
@@ -1974,11 +1974,11 @@
         </message>
         <message>
             <source>Could not apply transfer speed settings.</source>
-            <translation>- Chưa có thể áp dụng cài đặt tốc độ chuyển.</translation>
+            <translation>Chưa có thể áp dụng cài đặt tốc độ chuyển.</translation>
         </message>
         <message>
             <source>Open Newuser Storage M</source>
-            <translation>Mở mở Newuser Storage M</translation>
+            <translation>Mở Newuser Storage M</translation>
         </message>
         <message>
             <source>Cannot disable core dumps (errno %1). No login attempted.</source>
@@ -2006,7 +2006,7 @@
         </message>
         <message>
             <source>Worker not ready.</source>
-            <translation>- Thợ không sẵn sàng.</translation>
+            <translation>Thợ không sẵn sàng.</translation>
         </message>
         <message>
             <source>Pipe write failed.</source>
@@ -2046,11 +2046,11 @@
         </message>
         <message>
             <source>Downloading selected file. Keep Newuser Storage M open.</source>
-            <translation>Tải xuống tập tin được chọn.</translation>
+            <translation>Đang tải xuống tệp đã chọn. Giữ Newuser Storage M mở.</translation>
         </message>
         <message>
             <source>Downloading…</source>
-            <translation>- Tải xuống...</translation>
+            <translation>Tải xuống...</translation>
         </message>
         <message>
             <source>Transfer cancelled.</source>
@@ -2098,7 +2098,7 @@
         </message>
         <message>
             <source>Could not clear private upload staging.</source>
-            <translation>- Chưa thể xóa được việc tải lên riêng tư.</translation>
+            <translation>Chưa thể xóa được việc tải lên riêng tư.</translation>
         </message>
         <message>
             <source>Cannot prepare transfer progress storage.</source>
@@ -2106,7 +2106,7 @@
         </message>
         <message>
             <source>Uploading selected file to the displayed folder. Keep Newuser Storage M open.</source>
-            <translation>Lắp đặt tập tin được chọn vào thư mục hiển thị.</translation>
+            <translation>Đang tải tệp đã chọn lên thư mục đang hiển thị. Giữ Newuser Storage M mở.</translation>
         </message>
         <message>
             <source>Uploading…</source>
@@ -2118,11 +2118,11 @@
         </message>
         <message>
             <source>Creating folder. Keep Newuser Storage M open.</source>
-            <translation>Tạo thư mục, giữ cho Newuser Storage M mở.</translation>
+            <translation>Đang tạo thư mục. Giữ Newuser Storage M mở.</translation>
         </message>
         <message>
             <source>Updating cloud item. Keep Newuser Storage M open.</source>
-            <translation>Tốt hơn, giữ cho Newuser Storage M mở.</translation>
+            <translation>Đang cập nhật mục trên đám mây. Giữ Newuser Storage M mở.</translation>
         </message>
         <message>
             <source>Enter a valid new name.</source>
@@ -2130,7 +2130,7 @@
         </message>
         <message>
             <source>Could not change the transfer pause state.</source>
-            <translation>- Chưa thể thay đổi trạng thái tạm dừng chuyển.</translation>
+            <translation>Chưa thể thay đổi trạng thái tạm dừng chuyển.</translation>
         </message>
         <message>
             <source>Could not request cancellation.</source>
@@ -2158,7 +2158,7 @@
         </message>
         <message>
             <source>Stopping after verification…</source>
-            <translation>- Đứng ngay sau khi xác minh...</translation>
+            <translation>Đứng ngay sau khi xác minh...</translation>
         </message>
         <message>
             <source>Verifying downloaded file…</source>
@@ -2242,7 +2242,7 @@
         </message>
         <message>
             <source>Could not reconnect to MEGA. Check your connection and retry.</source>
-            <translation>- Chú ý kết nối và thử lại.</translation>
+            <translation>Chú ý kết nối và thử lại.</translation>
         </message>
         <message>
             <source>Unexpected login reply.</source>
@@ -2338,7 +2338,7 @@
         </message>
         <message>
             <source>Could not save</source>
-            <translation>- Chưa cứu được.</translation>
+            <translation>Chưa cứu được.</translation>
         </message>
         <message>
             <source>Unable to save the completed file. Check the folder and available space.</source>
@@ -2386,7 +2386,7 @@
         </message>
         <message>
             <source>Selected items restored.</source>
-            <translation>- Vài mục đã được khôi phục.</translation>
+            <translation>Vài mục đã được khôi phục.</translation>
         </message>
         <message numerus="yes">
             <source>%n item(s) placed in this folder.</source>
@@ -2396,7 +2396,7 @@
         </message>
         <message>
             <source>Renamed.</source>
-            <translation>- Đổi tên.</translation>
+            <translation>Đổi tên.</translation>
         </message>
         <message>
             <source>Copied.</source>
@@ -2408,11 +2408,11 @@
         </message>
         <message>
             <source>Restored.</source>
-            <translation>- Tái phục hồi.</translation>
+            <translation>Tái phục hồi.</translation>
         </message>
         <message>
             <source>Moved to Rubbish Bin.</source>
-            <translation>- Trở về thùng rác.</translation>
+            <translation>Trở về thùng rác.</translation>
         </message>
         <message>
             <source>Cloud change refused: name collision, changed item, or unavailable destination.</source>
@@ -2428,15 +2428,15 @@
         </message>
         <message>
             <source>%1–%2 · more results</source>
-            <translation>%1 ⁇ %2 · nhiều kết quả hơn</translation>
+            <translation>%1–%2 · nhiều kết quả hơn</translation>
         </message>
         <message>
             <source>%1–%2 of %3 items</source>
-            <translation>%1 ⁇ %2 trong số %3 mục</translation>
+            <translation>%1–%2 trong số %3 mục</translation>
         </message>
         <message>
             <source>Folder</source>
-            <translation>Dữ liệu</translation>
+            <translation>Thư mục</translation>
         </message>
         <message>
             <source>%1 MiB</source>
@@ -2468,7 +2468,7 @@
         </message>
         <message>
             <source>Updating selected cloud item(s). Keep Newuser Storage M open.</source>
-            <translation>Tắc cập các mục đám mây được chọn.</translation>
+            <translation>Đang cập nhật các mục đã chọn trên đám mây. Giữ Newuser Storage M mở.</translation>
         </message>
         <message>
             <source>Name Z-A</source>
@@ -2536,7 +2536,7 @@
         </message>
         <message>
             <source>Lock state unavailable.</source>
-            <translation>- Khóa không sẵn sàng.</translation>
+            <translation>Khóa không sẵn sàng.</translation>
         </message>
         <message>
             <source>Screen locked.</source>
@@ -2556,7 +2556,7 @@
         </message>
         <message>
             <source>Changing MEGA account.</source>
-            <translation>- Chị đổi tài khoản MEGA.</translation>
+            <translation>Chị đổi tài khoản MEGA.</translation>
         </message>
         <message>
             <source>Switching MEGA account…</source>
@@ -2572,7 +2572,7 @@
         </message>
         <message>
             <source>Could not update unattended sync for this account.</source>
-            <translation>- Thì không thể cập nhật đồng bộ không giám sát cho tài khoản này.</translation>
+            <translation>Thì không thể cập nhật đồng bộ không giám sát cho tài khoản này.</translation>
         </message>
         <message>
             <source>Reconnect cancelled. You can retry or sign in with your password.</source>
@@ -2580,7 +2580,7 @@
         </message>
         <message>
             <source>Cannot protect memory before unlocking saved sign-in.</source>
-            <translation>- Chưa bảo vệ bộ nhớ trước khi mở khóa đăng nhập được lưu.</translation>
+            <translation>Chưa bảo vệ bộ nhớ trước khi mở khóa đăng nhập được lưu.</translation>
         </message>
         <message>
             <source>Moving encrypted offline storage…</source>
@@ -2588,7 +2588,7 @@
         </message>
         <message>
             <source>Reconnect the memory card or restore the offline storage folder.</source>
-            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
+            <translation>Kết nối lại thẻ nhớ hoặc khôi phục thư mục lưu trữ ngoại tuyến.</translation>
         </message>
         <message>
             <source>Encrypted copies are stored on this device.</source>
@@ -2636,7 +2636,7 @@
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>Xóa đăng nhập được lưu</translation>
+            <translation>Xoá thông tin đăng nhập đã lưu</translation>
         </message>
         <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
@@ -2804,7 +2804,7 @@
         </message>
         <message>
             <source>Offline copy removed.</source>
-            <translation>Tác phẩm không có sẵn đã bị xóa.</translation>
+            <translation>Đã gỡ bản sao ngoại tuyến.</translation>
         </message>
         <message>
             <source>Could not remove the offline copy.</source>
@@ -2820,7 +2820,7 @@
         </message>
         <message>
             <source>Could not authenticate and open the offline copy.</source>
-            <translation>- Chưa xác minh và mở bản sao không có liên kết.</translation>
+            <translation>Chưa xác minh và mở bản sao không có liên kết.</translation>
         </message>
         <message>
             <source>Offline copy exported to Downloads.</source>
@@ -2836,7 +2836,7 @@
         </message>
         <message>
             <source>Could not export to Downloads.</source>
-            <translation>- Chưa thể xuất sang download.</translation>
+            <translation>Chưa thể xuất sang download.</translation>
         </message>
         <message>
             <source>That folder already exists in Downloads.</source>
@@ -2920,7 +2920,7 @@
         </message>
         <message>
             <source>Sync paused. Reopen Newuser Storage M to retry.</source>
-            <translation>Tiêu chuẩn dừng lại, mở lại "Newuser Storage M" để thử lại.</translation>
+            <translation>Đã tạm dừng đồng bộ. Mở lại Newuser Storage M để thử lại.</translation>
         </message>
         <message>
             <source>Could not prepare the encrypted file.</source>
@@ -2932,11 +2932,11 @@
         </message>
         <message>
             <source>The cloud file could not be found. The previous offline copy is kept.</source>
-            <translation>Dữ liệu đám mây không thể tìm thấy.</translation>
+            <translation>Không tìm thấy tệp trên đám mây. Bản sao ngoại tuyến trước đó vẫn được giữ lại.</translation>
         </message>
         <message>
             <source>Offline copy up to date.</source>
-            <translation>Tác phẩm không có sẵn.</translation>
+            <translation>Bản sao ngoại tuyến đã được cập nhật.</translation>
         </message>
         <message>
             <source>Could not save the encrypted offline copy.</source>
@@ -3004,7 +3004,7 @@
         </message>
         <message>
             <source>Choose readable files or folders with distinct names.</source>
-            <translation>Choose readable files or folders with distinct names.</translation>
+            <translation>Chọn các tệp hoặc thư mục đọc được và có tên khác nhau.</translation>
         </message>
         <message>
             <source>Resume or remove the interrupted folder copy in Transfers.</source>
@@ -3012,11 +3012,11 @@
         </message>
         <message>
             <source>Upload selection complete.</source>
-            <translation>Upload selection complete.</translation>
+            <translation>Đã tải lên các mục đã chọn.</translation>
         </message>
         <message>
             <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
-            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
+            <translation>Quá trình tải lên đã dừng. Các mục đã tải lên vẫn được giữ lại. Chọn các mục còn lại để thử lại.</translation>
         </message>
         <message>
             <source>Sailfish Share opened Newuser Storage M without delivering a file. Try sharing from Documents or Downloads.</source>
@@ -3048,7 +3048,7 @@
         </message>
         <message>
             <source>Could not save the protected upload queue.</source>
-            <translation>- Chưa thể lưu xếp hàng tải lên được bảo vệ.</translation>
+            <translation>Chưa thể lưu xếp hàng tải lên được bảo vệ.</translation>
         </message>
         <message>
             <source>Uploading shared files…</source>
@@ -3064,7 +3064,7 @@
         </message>
         <message>
             <source>Could not clear the protected upload queue.</source>
-            <translation>- Chưa thể xóa hàng tải được bảo vệ.</translation>
+            <translation>Chưa thể xóa hàng tải được bảo vệ.</translation>
         </message>
         <message>
             <source>Shared upload discarded.</source>
@@ -3084,7 +3084,7 @@
         </message>
         <message>
             <source>Public link removed.</source>
-            <translation>- Tấm liên kết công cộng bị xóa.</translation>
+            <translation>Tấm liên kết công cộng bị xóa.</translation>
         </message>
         <message>
             <source>The public link could not be changed.</source>
@@ -3116,7 +3116,7 @@
         </message>
         <message>
             <source>Could not authenticate the offline copy.</source>
-            <translation>- Chưa xác minh bản sao không hợp pháp.</translation>
+            <translation>Chưa xác minh bản sao không hợp pháp.</translation>
         </message>
         <message>
             <source>Could not prepare a private preview.</source>
@@ -3140,11 +3140,11 @@
         </message>
         <message>
             <source>Could not download the preview.</source>
-            <translation>- Chưa thể tải xuống bản xem trước.</translation>
+            <translation>Chưa thể tải xuống bản xem trước.</translation>
         </message>
         <message>
             <source>Could not remove the private preview staging file.</source>
-            <translation>- Chưa thể xóa tập tin dự kiến riêng.</translation>
+            <translation>Chưa thể xóa tập tin dự kiến riêng.</translation>
         </message>
         <message>
             <source>Cloud Drive</source>
@@ -3184,7 +3184,7 @@
         </message>
         <message>
             <source>Could not save sync settings.</source>
-            <translation>- Chưa thể lưu cài đặt đồng bộ hóa.</translation>
+            <translation>Chưa thể lưu cài đặt đồng bộ hóa.</translation>
         </message>
         <message>
             <source>This cloud folder already has a camera backup.</source>
@@ -3228,7 +3228,7 @@
         </message>
         <message>
             <source>Sync enabled.</source>
-            <translation>- Tích hoạt đồng bộ.</translation>
+            <translation>Tích hoạt đồng bộ.</translation>
         </message>
         <message>
             <source>Could not update the sync pair.</source>
@@ -3252,7 +3252,7 @@
         </message>
         <message>
             <source>Checking the camera roll…</source>
-            <translation>- Đánh giá máy ảnh...</translation>
+            <translation>Đánh giá máy ảnh...</translation>
         </message>
         <message>
             <source>Comparing the local and cloud folders…</source>
@@ -3260,7 +3260,7 @@
         </message>
         <message>
             <source>Sync paused. Reopen Newuser Storage M to try again.</source>
-            <translation>Tự đồng bộ dừng lại, mở lại "Newuser Storage M" để thử lại.</translation>
+            <translation>Đã tạm dừng đồng bộ. Mở lại Newuser Storage M để thử lại.</translation>
         </message>
         <message>
             <source>Folder copy finished. %1 file(s) transferred, %2 item(s) need review.</source>
@@ -3304,11 +3304,11 @@
         </message>
         <message>
             <source>Could not clear sync staging.</source>
-            <translation>- Chưa thể xóa sự đồng bộ hóa.</translation>
+            <translation>Chưa thể xóa sự đồng bộ hóa.</translation>
         </message>
         <message>
             <source>Could not clear private sync download staging.</source>
-            <translation>- Chưa thể xóa phần download đồng bộ hóa riêng.</translation>
+            <translation>Chưa thể xóa phần download đồng bộ hóa riêng.</translation>
         </message>
         <message>
             <source>Could not create the cloud folder. Check for an existing item with the same name.</source>
@@ -3320,7 +3320,7 @@
         </message>
         <message>
             <source>Could not clear private sync upload staging.</source>
-            <translation>- Chưa thể xóa việc chuyển đổi bản cập nhật.</translation>
+            <translation>Chưa thể xóa việc chuyển đổi bản cập nhật.</translation>
         </message>
         <message>
             <source>Unexpected queued upload reply.</source>
@@ -3456,7 +3456,7 @@
         </message>
         <message>
             <source>Verifying contact…</source>
-            <translation>- Đảm bảo liên lạc...</translation>
+            <translation>Đảm bảo liên lạc...</translation>
         </message>
         <message>
             <source>Loading albums…</source>
@@ -3488,7 +3488,7 @@
         </message>
         <message>
             <source>Albums are unavailable.</source>
-            <translation>- Đĩa album không có.</translation>
+            <translation>Đĩa album không có.</translation>
         </message>
         <message>
             <source>Version history is unavailable.</source>
@@ -3566,7 +3566,7 @@
         </message>
         <message>
             <source>Date unavailable</source>
-            <translation>- ngày không có sẵn</translation>
+            <translation>ngày không có sẵn</translation>
         </message>
         <message>
             <source>This file has no earlier versions.</source>
@@ -3594,7 +3594,7 @@
         </message>
         <message>
             <source>Public link expiry updated.</source>
-            <translation>Tờ kết nối công cộng hết hạn được cập nhật.</translation>
+            <translation>Đã cập nhật thời hạn của liên kết công khai.</translation>
         </message>
         <message>
             <source>Folder access granted or invitation sent.</source>
@@ -3614,7 +3614,7 @@
         </message>
         <message>
             <source>The default download folder is unavailable.</source>
-            <translation>The default download folder is unavailable.</translation>
+            <translation>Không dùng được thư mục tải xuống mặc định.</translation>
         </message>
         <message>
             <source>The protected queue holds up to %1 items. Reduce the selection or run the queue.</source>
@@ -3704,15 +3704,15 @@
         </message>
         <message>
             <source>The queued download is unavailable.</source>
-            <translation>- Quá trình tải xuống không có sẵn.</translation>
+            <translation>Quá trình tải xuống không có sẵn.</translation>
         </message>
         <message>
             <source>The queued download folder is unavailable.</source>
-            <translation>The queued download folder is unavailable.</translation>
+            <translation>Không dùng được thư mục đích của lượt tải xuống đang chờ.</translation>
         </message>
         <message>
             <source>Could not prepare the queued download in its destination folder.</source>
-            <translation>Could not prepare the queued download in its destination folder.</translation>
+            <translation>Không thể chuẩn bị lượt tải xuống đang chờ trong thư mục đích.</translation>
         </message>
         <message>
             <source>Could not prepare the queued download.</source>
@@ -3756,7 +3756,7 @@
         </message>
         <message>
             <source>Saved in the destination folder</source>
-            <translation>Saved in the destination folder</translation>
+            <translation>Đã lưu trong thư mục đích</translation>
         </message>
         <message>
             <source>The transfer stopped or could not be saved.</source>
@@ -3780,7 +3780,7 @@
         </message>
         <message>
             <source>Could not save the file in the destination folder.</source>
-            <translation>Could not save the file in the destination folder.</translation>
+            <translation>Không thể lưu tệp vào thư mục đích.</translation>
         </message>
         <message>
             <source>Could not clear private transfer staging.</source>
@@ -3812,7 +3812,7 @@
         </message>
         <message>
             <source>Could not start the local media stream.</source>
-            <translation>- Chưa có thể bắt đầu truyền thông địa phương.</translation>
+            <translation>Chưa có thể bắt đầu truyền thông địa phương.</translation>
         </message>
         <message>
             <source>Could not clear private media staging.</source>
@@ -3844,7 +3844,7 @@
         </message>
         <message>
             <source>Saving the File Request…</source>
-            <translation>- Cứu lại yêu cầu tập tin...</translation>
+            <translation>Cứu lại yêu cầu tập tin...</translation>
         </message>
         <message>
             <source>File Request outcome could not be confirmed.</source>
@@ -3884,7 +3884,7 @@
         </message>
         <message>
             <source>Checking upload link…</source>
-            <translation>- Đánh giá liên kết tải lên...</translation>
+            <translation>Đánh giá liên kết tải lên...</translation>
         </message>
         <message>
             <source>Sailfish could not open MEGA in the browser.</source>
@@ -3948,11 +3948,11 @@
         </message>
         <message>
             <source>Could not save the app passcode setting.</source>
-            <translation>- Chưa thể lưu cài đặt mật khẩu ứng dụng.</translation>
+            <translation>Chưa thể lưu cài đặt mật khẩu ứng dụng.</translation>
         </message>
         <message>
             <source>Newuser Storage M is locked.</source>
-            <translation>- Newuser Storage M bị khóa rồi.</translation>
+            <translation>Newuser Storage M đang bị khoá.</translation>
         </message>
         <message>
             <source>Loading your MEGA file tree timed out. Try again.</source>
@@ -3979,7 +3979,7 @@
         <name>LiveAccountPage</name>
         <message>
             <source>Cloud drive</source>
-            <translation>Động drive đám mây</translation>
+            <translation>Ổ đĩa đám mây</translation>
         </message>
         <message>
             <source>Create MEGA account</source>
@@ -4003,7 +4003,7 @@
         </message>
         <message>
             <source>Newuser Storage M</source>
-            <translation>Cá lớn</translation>
+            <translation>Newuser Storage M</translation>
         </message>
         <message>
             <source>Sign in to upload your shared files.</source>
@@ -4011,7 +4011,7 @@
         </message>
         <message>
             <source>Retry saved sign-in</source>
-            <translation>Lại thử đăng nhập lưu</translation>
+            <translation>Thử lại bằng thông tin đăng nhập đã lưu</translation>
         </message>
         <message>
             <source>Use password instead</source>
@@ -4019,11 +4019,11 @@
         </message>
         <message>
             <source>Use saved sign-in</source>
-            <translation>Sử dụng đăng nhập lưu</translation>
+            <translation>Dùng thông tin đăng nhập đã lưu</translation>
         </message>
         <message>
             <source>Sign in with password</source>
-            <translation>Nhập vào bằng mật khẩu</translation>
+            <translation>Đăng nhập bằng mật khẩu</translation>
         </message>
         <message>
             <source>Email address</source>
@@ -4035,7 +4035,7 @@
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Nhớ đăng nhập</translation>
+            <translation>Ghi nhớ đăng nhập</translation>
         </message>
         <message>
             <source>Sign in</source>
@@ -4055,7 +4055,7 @@
         </message>
         <message>
             <source>Clean up saved profile</source>
-            <translation>Dọn dẹp hồ sơ đã lưu</translation>
+            <translation>Xoá hồ sơ đã lưu</translation>
         </message>
         <message>
             <source>Start a fresh sign-in</source>
@@ -4063,11 +4063,11 @@
         </message>
         <message>
             <source>Offline files</source>
-            <translation>Dữ liệu không liên kết</translation>
+            <translation>Tệp ngoại tuyến</translation>
         </message>
         <message>
             <source>MEGA accounts</source>
-            <translation>Số tiền của MEGA</translation>
+            <translation>Tài khoản MEGA</translation>
         </message>
         <message>
             <source>The cloud drive could not load.</source>
@@ -4075,7 +4075,7 @@
         </message>
         <message>
             <source>Sign out</source>
-            <translation>Đăng ký ra</translation>
+            <translation>Đăng xuất</translation>
         </message>
     </context>
     <context>
@@ -4094,11 +4094,11 @@
         </message>
         <message>
             <source>Pause</source>
-            <translation>Hỗng</translation>
+            <translation>Tạm dừng</translation>
         </message>
         <message>
             <source>Play</source>
-            <translation>Chơi</translation>
+            <translation>Phát</translation>
         </message>
         <message>
             <source>Forward 15 seconds</source>
@@ -4129,7 +4129,7 @@
         </message>
         <message>
             <source>This video could not be played here. Try opening it in Sailfish.</source>
-            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
+            <translation>Không phát được video này tại đây. Hãy thử mở trong Sailfish.</translation>
         </message>
         <message>
             <source>This file could not be opened in Newuser Storage M.</source>
@@ -4198,11 +4198,11 @@
         </message>
         <message>
             <source>Actions</source>
-            <translation>Hành động</translation>
+            <translation>Thao tác</translation>
         </message>
         <message>
             <source>Preview in Newuser Storage M</source>
-            <translation>Preview trong "Newuser Storage M"</translation>
+            <translation>Xem trước trong Newuser Storage M</translation>
         </message>
         <message>
             <source>Open with…</source>
@@ -4210,11 +4210,11 @@
         </message>
         <message>
             <source>Save a copy</source>
-            <translation>Chữ lại một bản sao</translation>
+            <translation>Lưu bản sao</translation>
         </message>
         <message>
             <source>Export and share</source>
-            <translation>Xuất khẩu và chia sẻ</translation>
+            <translation>Xuất và chia sẻ</translation>
         </message>
         <message>
             <source>Save edited copy to vault</source>
@@ -4226,7 +4226,7 @@
         </message>
         <message>
             <source>Sync now</source>
-            <translation>Tích hợp ngay</translation>
+            <translation>Đồng bộ ngay</translation>
         </message>
         <message>
             <source>Export folder to Downloads</source>
@@ -4234,26 +4234,26 @@
         </message>
         <message>
             <source>Exporting offline folder</source>
-            <translation>Xuất khẩu thư mục ngoài khớp</translation>
+            <translation>Đang xuất thư mục ngoại tuyến</translation>
         </message>
         <message>
             <source>Remove offline copy</source>
-            <translation>Tắt bản sao không hoạt động</translation>
+            <translation>Gỡ bản sao ngoại tuyến</translation>
         </message>
         <message>
             <source>Removing offline copy</source>
-            <translation>Xóa bản sao không hoạt động</translation>
+            <translation>Đang gỡ bản sao ngoại tuyến</translation>
         </message>
     </context>
     <context>
         <name>OfflineLimitDialog</name>
         <message>
             <source>Offline storage</source>
-            <translation>Tải nội thất</translation>
+            <translation>Bộ nhớ ngoại tuyến</translation>
         </message>
         <message>
             <source>Save</source>
-            <translation>- Cứu lại</translation>
+            <translation>Cứu lại</translation>
         </message>
         <message>
             <source>Move</source>
@@ -4265,11 +4265,11 @@
         </message>
         <message>
             <source>Choose a storage folder</source>
-            <translation>Choose a storage folder</translation>
+            <translation>Chọn thư mục lưu trữ</translation>
         </message>
         <message>
             <source>Internal storage</source>
-            <translation>Internal storage</translation>
+            <translation>Bộ nhớ trong</translation>
         </message>
         <message>
             <source>Maximum saved data</source>
@@ -4285,7 +4285,7 @@
         </message>
         <message>
             <source>Saved offline</source>
-            <translation>Đã lưu ngoại tuyến</translation>
+            <translation>Đã lưu để truy cập ngoại tuyến</translation>
         </message>
         <message>
             <source>Available on %1</source>
@@ -4296,7 +4296,7 @@
         <name>OfflinePage</name>
         <message>
             <source>All files</source>
-            <translation>All files</translation>
+            <translation>Tất cả tệp</translation>
         </message>
         <message>
             <source>Photos</source>
@@ -4328,15 +4328,15 @@
         </message>
         <message>
             <source>Search offline files</source>
-            <translation>Hình tìm các tệp ngoài khơi</translation>
+            <translation>Tìm tệp ngoại tuyến</translation>
         </message>
         <message>
             <source>Clear search</source>
-            <translation>Xoá tìm kiếm</translation>
+            <translation>Xoá nội dung tìm kiếm</translation>
         </message>
         <message>
             <source>Sync now</source>
-            <translation>Tích hợp ngay</translation>
+            <translation>Đồng bộ ngay</translation>
         </message>
         <message>
             <source>Export folder to Downloads</source>
@@ -4344,23 +4344,23 @@
         </message>
         <message>
             <source>Exporting offline folder</source>
-            <translation>Xuất khẩu thư mục ngoài khớp</translation>
+            <translation>Đang xuất thư mục ngoại tuyến</translation>
         </message>
         <message>
             <source>Remove offline copy</source>
-            <translation>Tắt bản sao không hoạt động</translation>
+            <translation>Gỡ bản sao ngoại tuyến</translation>
         </message>
         <message>
             <source>Removing offline copy</source>
-            <translation>Xóa bản sao không hoạt động</translation>
+            <translation>Đang gỡ bản sao ngoại tuyến</translation>
         </message>
         <message>
             <source>Copy diagnostic report</source>
-            <translation>Tác giả báo cáo chẩn đoán</translation>
+            <translation>Sao chép báo cáo chẩn đoán</translation>
         </message>
         <message>
             <source>Offline</source>
-            <translation>Tự động</translation>
+            <translation>Ngoại tuyến</translation>
         </message>
         <message>
             <source>Transfers</source>
@@ -4368,19 +4368,19 @@
         </message>
         <message>
             <source>Sync and backup</source>
-            <translation>Tích hợp và sao lưu</translation>
+            <translation>Đồng bộ và sao lưu</translation>
         </message>
         <message>
             <source>Offline storage</source>
-            <translation>Tải nội thất</translation>
+            <translation>Bộ nhớ ngoại tuyến</translation>
         </message>
         <message>
             <source>Unlock offline storage</source>
-            <translation>Khóa kho không hoạt động</translation>
+            <translation>Mở khoá bộ nhớ ngoại tuyến</translation>
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Nhớ đăng nhập</translation>
+            <translation>Ghi nhớ đăng nhập</translation>
         </message>
         <message>
             <source>File type</source>
@@ -4388,7 +4388,7 @@
         </message>
         <message>
             <source>No matching offline files.</source>
-            <translation>Chưa có file nào kết hợp.</translation>
+            <translation>Không tìm thấy tệp ngoại tuyến phù hợp.</translation>
         </message>
         <message>
             <source>Nothing here yet.</source>
@@ -4403,7 +4403,7 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Tương tự</translation>
+            <translation>Trước đó</translation>
         </message>
         <message>
             <source>Next</source>
@@ -4422,15 +4422,15 @@
         <name>PasteDialog</name>
         <message>
             <source>Copy here</source>
-            <translation>Tải lại đây</translation>
+            <translation>Sao chép vào đây</translation>
         </message>
         <message>
             <source>Move here</source>
-            <translation>Đi đây đi.</translation>
+            <translation>Di chuyển vào đây</translation>
         </message>
         <message>
             <source>If a name already exists</source>
-            <translation>- Có tên nào đó</translation>
+            <translation>Có tên nào đó</translation>
         </message>
         <message>
             <source>Stop</source>
@@ -4481,7 +4481,7 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Tương tự</translation>
+            <translation>Trước đó</translation>
         </message>
         <message>
             <source>%1 of %2</source>
@@ -4493,11 +4493,11 @@
         </message>
         <message>
             <source>Continuous</source>
-            <translation>Continuous</translation>
+            <translation>Cuộn liên tục</translation>
         </message>
         <message>
             <source>Single page</source>
-            <translation>Single page</translation>
+            <translation>Một trang</translation>
         </message>
     </context>
     <context>
@@ -4544,7 +4544,7 @@
         </message>
         <message>
             <source>Trial</source>
-            <translation>Thử nghiệm</translation>
+            <translation>Thời gian dùng thử</translation>
         </message>
         <message>
             <source>Manage on Google Play</source>
@@ -4579,7 +4579,7 @@
         <name>ProfileCleanupDialog</name>
         <message>
             <source>Clean up saved profile</source>
-            <translation>Dọn dẹp hồ sơ đã lưu</translation>
+            <translation>Xoá hồ sơ đã lưu</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -4591,7 +4591,7 @@
         </message>
         <message>
             <source>Delete encrypted offline copies</source>
-            <translation>Xóa các bản sao ngoại tuyến đã mã hóa</translation>
+            <translation>Xoá bản sao ngoại tuyến đã mã hoá</translation>
         </message>
         <message>
             <source>Removing the offline key makes any remaining copies unreadable.</source>
@@ -4610,7 +4610,7 @@
         </message>
         <message>
             <source>Parent folder</source>
-            <translation>Dữ liệu phụ huynh</translation>
+            <translation>Thư mục cấp trên</translation>
         </message>
         <message>
             <source>Public MEGA link</source>
@@ -4630,11 +4630,11 @@
         </message>
         <message>
             <source>Folder</source>
-            <translation>Dữ liệu</translation>
+            <translation>Thư mục</translation>
         </message>
         <message>
             <source>Previous</source>
-            <translation>Tương tự</translation>
+            <translation>Trước đó</translation>
         </message>
         <message>
             <source>Next</source>
@@ -4657,31 +4657,31 @@
         </message>
         <message>
             <source>Pro III</source>
-            <translation>Pro II</translation>
+            <translation>Pro III</translation>
         </message>
         <message>
             <source>Lite</source>
-            <translation>Tự nhiên</translation>
+            <translation>Lite</translation>
         </message>
         <message>
             <source>Starter</source>
-            <translation>Đánh giá</translation>
+            <translation>Starter</translation>
         </message>
         <message>
             <source>Basic</source>
-            <translation>Cơ bản</translation>
+            <translation>Basic</translation>
         </message>
         <message>
             <source>Essential</source>
-            <translation>Tốt yếu</translation>
+            <translation>Essential</translation>
         </message>
         <message>
             <source>Business</source>
-            <translation>Doanh nghiệp</translation>
+            <translation>Business</translation>
         </message>
         <message>
             <source>Pro Flexi</source>
-            <translation>Pro Flex</translation>
+            <translation>Pro Flexi</translation>
         </message>
         <message>
             <source>Plan %1</source>
@@ -4712,11 +4712,11 @@
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>Động drive đám mây</translation>
+            <translation>Ổ đĩa đám mây</translation>
         </message>
         <message>
             <source>To</source>
-            <translation>To</translation>
+            <translation>Đích</translation>
         </message>
         <message>
             <source>Status</source>
@@ -4732,7 +4732,7 @@
         </message>
         <message>
             <source>Queued</source>
-            <translation>Đường xếp</translation>
+            <translation>Đang chờ</translation>
         </message>
         <message>
             <source>Discard saved download progress</source>
@@ -4815,7 +4815,7 @@
         </message>
         <message>
             <source>Secure storage request refused.</source>
-            <translation>- Đơn xin lưu trữ an toàn bị từ chối.</translation>
+            <translation>Đơn xin lưu trữ an toàn bị từ chối.</translation>
         </message>
         <message>
             <source>This saved profile belongs to a different app identity.</source>
@@ -4843,11 +4843,11 @@
         </message>
         <message>
             <source>Cannot remember this sign-in. A remote session may remain; revoke it in the official client.</source>
-            <translation>- Thư ký này không được nhớ.</translation>
+            <translation>Thư ký này không được nhớ.</translation>
         </message>
         <message>
             <source>Cannot create protected storage.</source>
-            <translation>- Chưa tạo được kho bảo vệ.</translation>
+            <translation>Chưa tạo được kho bảo vệ.</translation>
         </message>
         <message>
             <source>Preparing protected session storage…</source>
@@ -4859,7 +4859,7 @@
         </message>
         <message>
             <source>Could not update the saved sign-in. Unlock the existing offline storage first.</source>
-            <translation>- Thôi được. không thể cập nhật đăng nhập lưu trữ.</translation>
+            <translation>Thôi được. không thể cập nhật đăng nhập lưu trữ.</translation>
         </message>
         <message>
             <source>Updating the saved sign-in…</source>
@@ -4918,11 +4918,11 @@
         <name>RememberedSignInPage</name>
         <message>
             <source>Unlock offline storage</source>
-            <translation>Khóa kho không hoạt động</translation>
+            <translation>Mở khoá bộ nhớ ngoại tuyến</translation>
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Nhớ đăng nhập</translation>
+            <translation>Ghi nhớ đăng nhập</translation>
         </message>
         <message>
             <source>Secure storage is unavailable.</source>
@@ -4938,11 +4938,11 @@
         </message>
         <message>
             <source>Save this sign-in</source>
-            <translation>- Cứ lưu lại chữ đăng nhập này.</translation>
+            <translation>Cứ lưu lại chữ đăng nhập này.</translation>
         </message>
         <message>
             <source>Open Offline files</source>
-            <translation>Mở các tệp ngoài khớp</translation>
+            <translation>Mở Tệp ngoại tuyến</translation>
         </message>
         <message>
             <source>Reconnect to MEGA</source>
@@ -4954,7 +4954,7 @@
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>Xóa đăng nhập được lưu</translation>
+            <translation>Xoá thông tin đăng nhập đã lưu</translation>
         </message>
     </context>
     <context>
@@ -4969,7 +4969,7 @@
         </message>
         <message>
             <source>Save a copy</source>
-            <translation>Chữ lại một bản sao</translation>
+            <translation>Lưu bản sao</translation>
         </message>
         <message>
             <source>Download</source>
@@ -5035,7 +5035,7 @@
         <name>SavedAccountsPage</name>
         <message>
             <source>MEGA accounts</source>
-            <translation>Số tiền của MEGA</translation>
+            <translation>Tài khoản MEGA</translation>
         </message>
         <message>
             <source>Sign in to another account</source>
@@ -5051,7 +5051,7 @@
         </message>
         <message>
             <source>No saved accounts</source>
-            <translation>- không có tài khoản được lưu</translation>
+            <translation>không có tài khoản được lưu</translation>
         </message>
         <message>
             <source>Save a sign-in to switch between accounts on this phone.</source>
@@ -5059,7 +5059,7 @@
         </message>
         <message>
             <source>Account name on this phone</source>
-            <translation>- Hình danh tài khoản trên điện thoại này.</translation>
+            <translation>Hình danh tài khoản trên điện thoại này.</translation>
         </message>
         <message>
             <source>Account name</source>
@@ -5070,7 +5070,7 @@
         <name>SearchOptionsDialog</name>
         <message>
             <source>Search options</source>
-            <translation>Tùy chọn tìm kiếm</translation>
+            <translation>Tuỳ chọn tìm kiếm</translation>
         </message>
         <message>
             <source>Apply</source>
@@ -5082,7 +5082,7 @@
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>Động drive đám mây</translation>
+            <translation>Ổ đĩa đám mây</translation>
         </message>
         <message>
             <source>Incoming shares</source>
@@ -5098,7 +5098,7 @@
         </message>
         <message>
             <source>Any type</source>
-            <translation>- bất kỳ loại nào</translation>
+            <translation>bất kỳ loại nào</translation>
         </message>
         <message>
             <source>Photos</source>
@@ -5134,7 +5134,7 @@
         </message>
         <message>
             <source>Any time</source>
-            <translation>- bất cứ lúc nào.</translation>
+            <translation>bất cứ lúc nào.</translation>
         </message>
         <message>
             <source>Last seven days</source>
@@ -5146,7 +5146,7 @@
         </message>
         <message>
             <source>Last year</source>
-            <translation>- năm ngoái.</translation>
+            <translation>năm ngoái.</translation>
         </message>
         <message>
             <source>Minimum size</source>
@@ -5154,7 +5154,7 @@
         </message>
         <message>
             <source>Any size</source>
-            <translation>- Có kích thước nào</translation>
+            <translation>Có kích thước nào</translation>
         </message>
         <message>
             <source>1 MiB</source>
@@ -5221,7 +5221,7 @@
         </message>
         <message>
             <source>Copy to…</source>
-            <translation>- Tái bản sao...</translation>
+            <translation>Tái bản sao...</translation>
         </message>
         <message>
             <source>Move to…</source>
@@ -5237,7 +5237,7 @@
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>Đưa ra ngoài mạng</translation>
+            <translation>Lưu để truy cập ngoại tuyến</translation>
         </message>
         <message>
             <source>Add to favourites</source>
@@ -5249,7 +5249,7 @@
         </message>
         <message>
             <source>Move to Rubbish Bin</source>
-            <translation>Chuyển vào thùng rác</translation>
+            <translation>Chuyển vào Thùng rác</translation>
         </message>
         <message>
             <source>Restore to original folders</source>
@@ -5261,7 +5261,7 @@
         </message>
         <message>
             <source>Delete permanently</source>
-            <translation>Xóa vĩnh viễn</translation>
+            <translation>Xoá vĩnh viễn</translation>
         </message>
         <message>
             <source>Items</source>
@@ -5276,15 +5276,15 @@
         </message>
         <message>
             <source>All</source>
-            <translation>- Tốt.</translation>
+            <translation>Tốt.</translation>
         </message>
         <message>
             <source>Clear</source>
-            <translation>Clear</translation>
+            <translation>Xoá chọn</translation>
         </message>
         <message>
             <source>Actions</source>
-            <translation>Hành động</translation>
+            <translation>Thao tác</translation>
         </message>
     </context>
     <context>
@@ -5295,15 +5295,15 @@
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Nhớ đăng nhập</translation>
+            <translation>Ghi nhớ đăng nhập</translation>
         </message>
         <message>
             <source>Sign out</source>
-            <translation>Đăng ký ra</translation>
+            <translation>Đăng xuất</translation>
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>Xóa đăng nhập được lưu</translation>
+            <translation>Xoá thông tin đăng nhập đã lưu</translation>
         </message>
         <message>
             <source>Confirm</source>
@@ -5326,7 +5326,7 @@
         </message>
         <message>
             <source>Copy diagnostic report</source>
-            <translation>Tác giả báo cáo chẩn đoán</translation>
+            <translation>Sao chép báo cáo chẩn đoán</translation>
         </message>
         <message>
             <source>Settings</source>
@@ -5334,7 +5334,7 @@
         </message>
         <message>
             <source>Appearance</source>
-            <translation>Nhìn ra</translation>
+            <translation>Giao diện</translation>
         </message>
         <message>
             <source>Storage</source>
@@ -5361,7 +5361,7 @@
         </message>
         <message>
             <source>Copy link</source>
-            <translation>Tải lại liên kết</translation>
+            <translation>Sao chép liên kết</translation>
         </message>
         <message>
             <source>Share link</source>
@@ -5408,7 +5408,7 @@
         </message>
         <message>
             <source>Parent folder</source>
-            <translation>Dữ liệu phụ huynh</translation>
+            <translation>Thư mục cấp trên</translation>
         </message>
         <message>
             <source>Retry loading the folder</source>
@@ -5416,7 +5416,7 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Tương tự</translation>
+            <translation>Trước đó</translation>
         </message>
         <message>
             <source>Next</source>
@@ -5446,7 +5446,7 @@ Hãy đóng rồi mở lại ứng dụng.</translation>
         </message>
         <message>
             <source>Default download folder</source>
-            <translation>Default download folder</translation>
+            <translation>Thư mục tải xuống mặc định</translation>
         </message>
         <message>
             <source>Downloads</source>
@@ -5454,7 +5454,7 @@ Hãy đóng rồi mở lại ứng dụng.</translation>
         </message>
         <message>
             <source>Default sync folder</source>
-            <translation>Default sync folder</translation>
+            <translation>Thư mục đồng bộ mặc định</translation>
         </message>
         <message>
             <source>Documents/Newuser Storage M</source>
@@ -5462,15 +5462,15 @@ Hãy đóng rồi mở lại ứng dụng.</translation>
         </message>
         <message>
             <source>Reset default folders</source>
-            <translation>Reset default folders</translation>
+            <translation>Khôi phục thư mục mặc định</translation>
         </message>
         <message>
             <source>Offline storage</source>
-            <translation>Tải nội thất</translation>
+            <translation>Bộ nhớ ngoại tuyến</translation>
         </message>
         <message>
             <source>Unlock offline storage</source>
-            <translation>Khóa kho không hoạt động</translation>
+            <translation>Mở khoá bộ nhớ ngoại tuyến</translation>
         </message>
         <message>
             <source>Transfers</source>
@@ -5524,7 +5524,7 @@ Hãy đóng rồi mở lại ứng dụng.</translation>
         <name>SyncConfigDialog</name>
         <message>
             <source>Camera backup</source>
-            <translation>Hỗ trợ quay lại</translation>
+            <translation>Sao lưu máy ảnh</translation>
         </message>
         <message>
             <source>Set up sync</source>
@@ -5540,7 +5540,7 @@ Hãy đóng rồi mở lại ứng dụng.</translation>
         </message>
         <message>
             <source>Two-way sync</source>
-            <translation>Tự đồng bộ hai chiều</translation>
+            <translation>Đồng bộ hai chiều</translation>
         </message>
         <message>
             <source>Upload-only folder backup</source>
@@ -5548,11 +5548,11 @@ Hãy đóng rồi mở lại ứng dụng.</translation>
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>Tích hợp chỉ tải xuống</translation>
+            <translation>Đồng bộ chỉ tải xuống</translation>
         </message>
         <message>
             <source>Choose device or memory card folder</source>
-            <translation>Choose device or memory card folder</translation>
+            <translation>Chọn thư mục trên thiết bị hoặc thẻ nhớ</translation>
         </message>
         <message>
             <source>Camera roll</source>
@@ -5714,7 +5714,7 @@ Hãy đóng rồi mở lại ứng dụng.</translation>
         </message>
         <message>
             <source>No recorded sync runs.</source>
-            <translation>- Chưa có bản ghi đồng bộ.</translation>
+            <translation>Chưa có bản ghi đồng bộ.</translation>
         </message>
         <message>
             <source>Finished</source>
@@ -5745,7 +5745,7 @@ Hãy đóng rồi mở lại ứng dụng.</translation>
         </message>
         <message>
             <source>5–1440 minutes</source>
-            <translation>5 ⁇ 1440 phút</translation>
+            <translation>5–1440 phút</translation>
         </message>
         <message>
             <source>Wi-Fi only for automatic runs</source>
@@ -5757,7 +5757,7 @@ Hãy đóng rồi mở lại ứng dụng.</translation>
         </message>
         <message>
             <source>*.tmp, cache, thumbs-*</source>
-            <translation>*tmp, cache, thumbs-*</translation>
+            <translation>*.tmp, cache, thumbs-*</translation>
         </message>
         <message>
             <source>Camera backup only while charging</source>
@@ -5807,7 +5807,7 @@ Hãy đóng rồi mở lại ứng dụng.</translation>
         <name>SyncSettingsPage</name>
         <message>
             <source>Sync and backup</source>
-            <translation>Tích hợp và sao lưu</translation>
+            <translation>Đồng bộ và sao lưu</translation>
         </message>
         <message>
             <source>Automatic sync</source>
@@ -5850,11 +5850,11 @@ Hãy đóng rồi mở lại ứng dụng.</translation>
         </message>
         <message>
             <source>Camera backup</source>
-            <translation>Hỗ trợ quay lại</translation>
+            <translation>Sao lưu máy ảnh</translation>
         </message>
         <message>
             <source>Sync and backup</source>
-            <translation>Tích hợp và sao lưu</translation>
+            <translation>Đồng bộ và sao lưu</translation>
         </message>
         <message>
             <source>Browse Drive from Files</source>
@@ -5862,7 +5862,7 @@ Hãy đóng rồi mở lại ứng dụng.</translation>
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>Tích hợp chỉ tải xuống</translation>
+            <translation>Đồng bộ chỉ tải xuống</translation>
         </message>
         <message>
             <source>%1 conflicts to review</source>
@@ -5878,19 +5878,19 @@ Hãy đóng rồi mở lại ứng dụng.</translation>
         </message>
         <message>
             <source>Two-way sync</source>
-            <translation>Tự đồng bộ hai chiều</translation>
+            <translation>Đồng bộ hai chiều</translation>
         </message>
         <message>
             <source>Sync now</source>
-            <translation>Tích hợp ngay</translation>
+            <translation>Đồng bộ ngay</translation>
         </message>
         <message>
             <source>Open local folder</source>
-            <translation>Mở thư mục địa phương</translation>
+            <translation>Mở thư mục cục bộ</translation>
         </message>
         <message>
             <source>Open cloud folder</source>
-            <translation>Mở thư mục đám mây</translation>
+            <translation>Mở thư mục trên đám mây</translation>
         </message>
         <message>
             <source>Camera backup options</source>
@@ -5964,7 +5964,7 @@ Hãy đóng rồi mở lại ứng dụng.</translation>
         </message>
         <message>
             <source>Save</source>
-            <translation>- Cứu lại</translation>
+            <translation>Cứu lại</translation>
         </message>
         <message>
             <source>Download limit (KiB/s)</source>
@@ -6010,7 +6010,7 @@ Hãy đóng rồi mở lại ứng dụng.</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
-            <translation>Lịch sử chuyển nhượng rõ ràng</translation>
+            <translation>Xoá lịch sử truyền tệp</translation>
         </message>
         <message>
             <source>Clearing transfer history</source>
@@ -6022,7 +6022,7 @@ Hãy đóng rồi mở lại ứng dụng.</translation>
         </message>
         <message>
             <source>Queue</source>
-            <translation>Đường xếp</translation>
+            <translation>Hàng đợi</translation>
         </message>
         <message>
             <source>History</source>
@@ -6030,11 +6030,11 @@ Hãy đóng rồi mở lại ứng dụng.</translation>
         </message>
         <message>
             <source>Transfer type</source>
-            <translation>Transfer type</translation>
+            <translation>Loại truyền tệp</translation>
         </message>
         <message>
             <source>All transfers</source>
-            <translation>All transfers</translation>
+            <translation>Tất cả lượt truyền tệp</translation>
         </message>
         <message>
             <source>Downloads</source>
@@ -6042,11 +6042,11 @@ Hãy đóng rồi mở lại ứng dụng.</translation>
         </message>
         <message>
             <source>Uploads</source>
-            <translation>Uploads</translation>
+            <translation>Tải lên</translation>
         </message>
         <message>
             <source>Filter by filename</source>
-            <translation>Filter by filename</translation>
+            <translation>Lọc theo tên tệp</translation>
         </message>
         <message>
             <source>Current transfer</source>
@@ -6062,7 +6062,7 @@ Hãy đóng rồi mở lại ứng dụng.</translation>
         </message>
         <message>
             <source>Cancel transfer</source>
-            <translation>Tháo lại chuyển nhượng</translation>
+            <translation>Huỷ truyền tệp</translation>
         </message>
         <message>
             <source>The download will continue when the connection returns.</source>
@@ -6090,11 +6090,11 @@ Hãy đóng rồi mở lại ứng dụng.</translation>
         </message>
         <message>
             <source>Queued</source>
-            <translation>Đường xếp</translation>
+            <translation>Đang chờ</translation>
         </message>
         <message>
             <source>No matching transfers.</source>
-            <translation>No matching transfers.</translation>
+            <translation>Không có lượt truyền nào khớp với bộ lọc.</translation>
         </message>
         <message>
             <source>Finished transfers appear here.</source>
@@ -6102,7 +6102,7 @@ Hãy đóng rồi mở lại ứng dụng.</translation>
         </message>
         <message>
             <source>No files in the queue.</source>
-            <translation>- Chưa có hồ sơ trong hàng.</translation>
+            <translation>Không có tệp nào trong hàng đợi.</translation>
         </message>
         <message>
             <source>Unlock offline storage to use the transfer queue.</source>
@@ -6121,7 +6121,7 @@ Hãy đóng rồi mở lại ứng dụng.</translation>
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Tới lỏng</translation>
+            <translation>Làm mới</translation>
         </message>
         <message>
             <source>Upload to shared folder</source>
@@ -6149,11 +6149,11 @@ Hãy đóng rồi mở lại ứng dụng.</translation>
         </message>
         <message>
             <source>Deselect this folder</source>
-            <translation>Deselect this folder</translation>
+            <translation>Bỏ chọn thư mục này</translation>
         </message>
         <message>
             <source>Select this folder</source>
-            <translation>Select this folder</translation>
+            <translation>Chọn thư mục này</translation>
         </message>
         <message>
             <source>Files and folders</source>
@@ -6165,11 +6165,11 @@ Hãy đóng rồi mở lại ứng dụng.</translation>
         </message>
         <message>
             <source>Select a file up to 8 GiB.</source>
-            <translation>Select a file up to 8 GiB.</translation>
+            <translation>Chọn tệp có kích thước tối đa 8 GiB.</translation>
         </message>
         <message>
             <source>Open a folder to browse it, or tap its selection icon.</source>
-            <translation>Open a folder to browse it, or tap its selection icon.</translation>
+            <translation>Mở thư mục để xem nội dung hoặc chạm vào biểu tượng chọn của thư mục.</translation>
         </message>
         <message>
             <source>Clear %1 selected</source>
@@ -6181,11 +6181,11 @@ Hãy đóng rồi mở lại ứng dụng.</translation>
         </message>
         <message>
             <source>Deselect folder</source>
-            <translation>Deselect folder</translation>
+            <translation>Bỏ chọn thư mục</translation>
         </message>
         <message>
             <source>Select folder</source>
-            <translation>Select folder</translation>
+            <translation>Chọn thư mục</translation>
         </message>
     </context>
     <context>
@@ -6220,7 +6220,7 @@ Hãy đóng rồi mở lại ứng dụng.</translation>
         </message>
         <message>
             <source>Previous</source>
-            <translation>Tương tự</translation>
+            <translation>Trước đó</translation>
         </message>
         <message>
             <source>Next</source>

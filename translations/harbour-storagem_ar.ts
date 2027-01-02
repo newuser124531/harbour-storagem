@@ -80,7 +80,7 @@
         </message>
         <message>
             <source>Confirm account</source>
-            <translation>حساب تأكيد</translation>
+            <translation>تأكيد الحساب</translation>
         </message>
         <message>
             <source>Continue on MEGA website</source>
@@ -99,7 +99,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>التجديد</translation>
+            <translation>تحديث</translation>
         </message>
         <message>
             <source>Contacts and notifications</source>
@@ -127,7 +127,7 @@
         </message>
         <message>
             <source>Verify fingerprint</source>
-            <translation>التحقق من بصمة الأصابع</translation>
+            <translation>التحقق من البصمة الرقمية</translation>
         </message>
         <message>
             <source>Remove contact</source>
@@ -201,7 +201,7 @@
         <name>AccountSecurityPage</name>
         <message>
             <source>Account security</source>
-            <translation>أمن الحساب</translation>
+            <translation>أمان الحساب</translation>
         </message>
         <message>
             <source>Two-factor authentication</source>
@@ -264,7 +264,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>التجديد</translation>
+            <translation>تحديث</translation>
         </message>
         <message>
             <source>Sign out this session</source>
@@ -291,7 +291,7 @@
         </message>
         <message>
             <source>Rename</source>
-            <translation>إعادة الإسم</translation>
+            <translation>إعادة تسمية</translation>
         </message>
         <message>
             <source>Create</source>
@@ -318,7 +318,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>التجديد</translation>
+            <translation>تحديث</translation>
         </message>
         <message>
             <source>Deleting album</source>
@@ -326,7 +326,7 @@
         </message>
         <message>
             <source>Rename</source>
-            <translation>إعادة الإسم</translation>
+            <translation>إعادة تسمية</translation>
         </message>
         <message>
             <source>Share public album link</source>
@@ -396,7 +396,7 @@
         <name>AppUnlock</name>
         <message>
             <source>Unlock Newuser Storage M</source>
-            <translation>إفتح " ميغا فيش "</translation>
+            <translation>فتح قفل Newuser Storage M</translation>
         </message>
         <message>
             <source>App passcode</source>
@@ -423,7 +423,7 @@
         </message>
         <message>
             <source>Folder</source>
-            <translation>المجلد</translation>
+            <translation>مجلد</translation>
         </message>
         <message>
             <source>Background</source>
@@ -431,11 +431,11 @@
         </message>
         <message>
             <source>Sailfish Ambience</source>
-            <translation>بيئة السمك البحري</translation>
+            <translation>طابع Sailfish</translation>
         </message>
         <message>
             <source>Plain</source>
-            <translation>- لا</translation>
+            <translation>لون موحّد</translation>
         </message>
         <message>
             <source>List density</source>
@@ -487,7 +487,7 @@
         </message>
         <message>
             <source>Files</source>
-            <translation>الملفات</translation>
+            <translation>ملفات</translation>
         </message>
         <message>
             <source>Grid view in Drive</source>
@@ -502,7 +502,7 @@
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>تذكر التسجيل</translation>
+            <translation>تذكّر تسجيل الدخول</translation>
         </message>
         <message>
             <source>Saved on this device</source>
@@ -526,7 +526,7 @@
         </message>
         <message>
             <source>Sign out</source>
-            <translation>إبرم الإشارة</translation>
+            <translation>تسجيل الخروج</translation>
         </message>
         <message>
             <source>MEGA Account and Security</source>
@@ -569,7 +569,7 @@
         </message>
         <message>
             <source>Open link</source>
-            <translation>الرابط المفتوح</translation>
+            <translation>فتح الرابط</translation>
         </message>
         <message>
             <source>Send invitation</source>
@@ -589,7 +589,7 @@
         </message>
         <message>
             <source>Link password</source>
-            <translation>كلمة المرور</translation>
+            <translation>كلمة مرور الرابط</translation>
         </message>
         <message>
             <source>Access</source>
@@ -612,7 +612,7 @@
         <name>CloudBrowserPage</name>
         <message>
             <source>Cloud drive</source>
-            <translation>محرك السحابة</translation>
+            <translation>وحدة التخزين السحابية</translation>
         </message>
     </context>
     <context>
@@ -627,11 +627,11 @@
         </message>
         <message>
             <source>Folder access</source>
-            <translation>الوصول إلى المجلد</translation>
+            <translation>صلاحيات الوصول إلى المجلد</translation>
         </message>
         <message>
             <source>Open public link</source>
-            <translation>الرابط العام المفتوح</translation>
+            <translation>فتح الرابط العام</translation>
         </message>
         <message>
             <source>Details</source>
@@ -639,11 +639,11 @@
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>عرض نسخة خارج الاتصال</translation>
+            <translation>عرض النسخة المتاحة دون اتصال</translation>
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>إتاحة خارج الاتصال</translation>
+            <translation>إتاحته دون اتصال</translation>
         </message>
         <message>
             <source>MEGA link</source>
@@ -655,11 +655,11 @@
         </message>
         <message>
             <source>Available offline</source>
-            <translation>متاح خارج الاتصال</translation>
+            <translation>متاح دون اتصال</translation>
         </message>
         <message>
             <source>%1 · Offline</source>
-            <translation>%1 · خارج الإنترنت</translation>
+            <translation>%1 · دون اتصال</translation>
         </message>
         <message>
             <source>Actions for %1</source>
@@ -682,11 +682,11 @@
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>عرض نسخة خارج الاتصال</translation>
+            <translation>عرض النسخة المتاحة دون اتصال</translation>
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>إتاحة خارج الاتصال</translation>
+            <translation>إتاحته دون اتصال</translation>
         </message>
         <message>
             <source>More actions</source>
@@ -698,7 +698,7 @@
         </message>
         <message>
             <source>Available offline</source>
-            <translation>متاح خارج الاتصال</translation>
+            <translation>متاح دون اتصال</translation>
         </message>
     </context>
     <context>
@@ -713,7 +713,7 @@
         </message>
         <message>
             <source>Favourites</source>
-            <translation>المفضلة</translation>
+            <translation>المفضّلة</translation>
         </message>
         <message>
             <source>Recent files</source>
@@ -721,11 +721,11 @@
         </message>
         <message>
             <source>Shared</source>
-            <translation>المشاركة</translation>
+            <translation>المشتركة</translation>
         </message>
         <message>
             <source>Rubbish Bin</source>
-            <translation>سلة المحذوفات</translation>
+            <translation>سلّة المحذوفات</translation>
         </message>
         <message>
             <source>Photos</source>
@@ -733,11 +733,11 @@
         </message>
         <message>
             <source>Search</source>
-            <translation>البحث</translation>
+            <translation>بحث</translation>
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>محرك السحابة</translation>
+            <translation>وحدة التخزين السحابية</translation>
         </message>
         <message>
             <source>Move within shared folder</source>
@@ -769,7 +769,7 @@
         </message>
         <message>
             <source>Offline</source>
-            <translation>خارج الإنترنت</translation>
+            <translation>دون اتصال</translation>
         </message>
         <message>
             <source>Select items</source>
@@ -777,7 +777,7 @@
         </message>
         <message>
             <source>Search cloud drive</source>
-            <translation>بحث محرك السحابة</translation>
+            <translation>البحث في وحدة التخزين السحابية</translation>
         </message>
         <message>
             <source>All</source>
@@ -785,15 +785,15 @@
         </message>
         <message>
             <source>Files</source>
-            <translation>الملفات</translation>
+            <translation>ملفات</translation>
         </message>
         <message>
             <source>Folders</source>
-            <translation>المجلدات</translation>
+            <translation>مجلدات</translation>
         </message>
         <message>
             <source>Filters</source>
-            <translation>Filters</translation>
+            <translation>عوامل التصفية</translation>
         </message>
         <message>
             <source>Videos</source>
@@ -801,11 +801,11 @@
         </message>
         <message>
             <source>Incoming</source>
-            <translation>المقبل</translation>
+            <translation>مشاركة معك</translation>
         </message>
         <message>
             <source>Outgoing</source>
-            <translation>الخروج</translation>
+            <translation>مشاركة بواسطتك</translation>
         </message>
         <message>
             <source>Links</source>
@@ -813,7 +813,7 @@
         </message>
         <message>
             <source>File Requests</source>
-            <translation>طلبات الملف</translation>
+            <translation>طلبات الملفات</translation>
         </message>
         <message>
             <source>Open a different destination folder.</source>
@@ -821,11 +821,11 @@
         </message>
         <message>
             <source>Copy here</source>
-            <translation>نسخة هنا</translation>
+            <translation>نسخ إلى هنا</translation>
         </message>
         <message>
             <source>Move here</source>
-            <translation>انتقل هنا</translation>
+            <translation>نقل إلى هنا</translation>
         </message>
         <message>
             <source>Cancel copy or move</source>
@@ -841,7 +841,7 @@
         </message>
         <message>
             <source>No matching files</source>
-            <translation>لا توجد ملفات متطابقة</translation>
+            <translation>لا توجد ملفات مطابقة</translation>
         </message>
         <message>
             <source>No folders shared with you.</source>
@@ -861,7 +861,7 @@
         </message>
         <message>
             <source>Pull down to retry.</source>
-            <translation>انزلوا لتجربوا مرة أخرى</translation>
+            <translation>اسحب للأسفل لإعادة المحاولة.</translation>
         </message>
         <message>
             <source>Previous</source>
@@ -903,7 +903,7 @@
         <name>CoverPage</name>
         <message>
             <source>Sync and backup</source>
-            <translation>المزامنة والنسخة الاحتياطية</translation>
+            <translation>المزامنة والنسخ الاحتياطي</translation>
         </message>
         <message>
             <source>Downloading</source>
@@ -915,7 +915,7 @@
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>محرك السحابة</translation>
+            <translation>وحدة التخزين السحابية</translation>
         </message>
     </context>
     <context>
@@ -930,7 +930,7 @@
         </message>
         <message>
             <source>Upload file</source>
-            <translation>تحميل الملف</translation>
+            <translation>رفع ملف</translation>
         </message>
     </context>
     <context>
@@ -945,7 +945,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>التجديد</translation>
+            <translation>تحديث</translation>
         </message>
         <message>
             <source>Previous</source>
@@ -961,11 +961,11 @@
         </message>
         <message>
             <source>Pause backup</source>
-            <translation>توقف دعم</translation>
+            <translation>إيقاف النسخ الاحتياطي مؤقتًا</translation>
         </message>
         <message>
             <source>Resume backup</source>
-            <translation>استئناف دعم</translation>
+            <translation>استئناف النسخ الاحتياطي</translation>
         </message>
         <message>
             <source>Not initialized</source>
@@ -989,7 +989,7 @@
         </message>
         <message>
             <source>Uploads paused</source>
-            <translation>تم إيقاف تحميلات</translation>
+            <translation>الرفع متوقف مؤقتًا</translation>
         </message>
         <message>
             <source>Downloads paused</source>
@@ -1012,7 +1012,7 @@
         <name>DeviceFolderPage</name>
         <message>
             <source>Choose folder</source>
-            <translation>Choose folder</translation>
+            <translation>اختيار مجلد</translation>
         </message>
         <message>
             <source>Use this folder</source>
@@ -1031,7 +1031,7 @@
         </message>
         <message>
             <source>Downloads</source>
-            <translation>التنزيل</translation>
+            <translation>التنزيلات</translation>
         </message>
         <message>
             <source>Documents</source>
@@ -1051,15 +1051,15 @@
         </message>
         <message>
             <source>Memory card</source>
-            <translation>Memory card</translation>
+            <translation>بطاقة الذاكرة</translation>
         </message>
         <message>
             <source>Internal storage</source>
-            <translation>Internal storage</translation>
+            <translation>وحدة التخزين الداخلية</translation>
         </message>
         <message>
             <source>Public</source>
-            <translation>Public</translation>
+            <translation>المجلد العام</translation>
         </message>
     </context>
     <context>
@@ -1082,7 +1082,7 @@
         </message>
         <message>
             <source>Open local folder</source>
-            <translation>افتح المجلد المحلي</translation>
+            <translation>فتح المجلد المحلي</translation>
         </message>
         <message>
             <source>Sync now</source>
@@ -1090,7 +1090,7 @@
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>التزام المزامن فقط للتحميل</translation>
+            <translation>مزامنة بالتنزيل فقط</translation>
         </message>
         <message>
             <source>Choose cloud folder</source>
@@ -1137,11 +1137,11 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>التجديد</translation>
+            <translation>تحديث</translation>
         </message>
         <message>
             <source>Clear selection</source>
-            <translation>اختيار واضح</translation>
+            <translation>إلغاء التحديد</translation>
         </message>
         <message>
             <source>Actions</source>
@@ -1156,7 +1156,7 @@
         <name>DriveShortcuts</name>
         <message>
             <source>Favourites</source>
-            <translation>المفضلة</translation>
+            <translation>المفضّلة</translation>
         </message>
         <message>
             <source>Recent files</source>
@@ -1164,11 +1164,11 @@
         </message>
         <message>
             <source>Shared</source>
-            <translation>المشاركة</translation>
+            <translation>المشتركة</translation>
         </message>
         <message>
             <source>Rubbish Bin</source>
-            <translation>سلة المحذوفات</translation>
+            <translation>سلّة المحذوفات</translation>
         </message>
         <message>
             <source>Photos</source>
@@ -1203,7 +1203,7 @@
         </message>
         <message>
             <source>YYYY-MM-DDThh:mm:ssZ</source>
-            <translation>يـيـيـيـيـيـيـيـيـيـيـيـيـ</translation>
+            <translation>YYYY-MM-DDThh:mm:ssZ</translation>
         </message>
         <message>
             <source>Maximum file size in bytes</source>
@@ -1273,7 +1273,7 @@
         </message>
         <message>
             <source>Rename</source>
-            <translation>إعادة الإسم</translation>
+            <translation>إعادة تسمية</translation>
         </message>
         <message>
             <source>Move within shared folder</source>
@@ -1317,7 +1317,7 @@
         </message>
         <message>
             <source>Move to Rubbish Bin</source>
-            <translation>نقل إلى سلة المحذوفات</translation>
+            <translation>نقل إلى سلّة المحذوفات</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -1341,11 +1341,11 @@
         </message>
         <message>
             <source>Name A–Z</source>
-            <translation>الاسم A ⁇ Z</translation>
+            <translation>الاسم A–Z</translation>
         </message>
         <message>
             <source>Name Z–A</source>
-            <translation>الاسم Z ⁇ A</translation>
+            <translation>الاسم Z–A</translation>
         </message>
         <message>
             <source>Size</source>
@@ -1424,7 +1424,7 @@
         <name>FileRequestsPage</name>
         <message>
             <source>File Requests</source>
-            <translation>طلبات الملف</translation>
+            <translation>طلبات الملفات</translation>
         </message>
         <message>
             <source>Tap a request to check and copy its upload link.</source>
@@ -1475,11 +1475,11 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>التجديد</translation>
+            <translation>تحديث</translation>
         </message>
         <message>
             <source>Folder access</source>
-            <translation>الوصول إلى المجلد</translation>
+            <translation>صلاحيات الوصول إلى المجلد</translation>
         </message>
         <message>
             <source>Invite someone</source>
@@ -1561,11 +1561,11 @@
         </message>
         <message>
             <source>Make folder available offline</source>
-            <translation>اجعل المجلد متاح خارج الاتصال</translation>
+            <translation>إتاحة المجلد دون اتصال</translation>
         </message>
         <message>
             <source>Unlock encrypted offline storage first</source>
-            <translation>قم بإفتاح التخزين المشفر خارج الاتصال أولاً</translation>
+            <translation>ألغِ أولًا قفل التخزين المشفّر المتاح دون اتصال</translation>
         </message>
         <message>
             <source>Download folder</source>
@@ -1577,7 +1577,7 @@
         </message>
         <message>
             <source>File Requests</source>
-            <translation>طلبات الملف</translation>
+            <translation>طلبات الملفات</translation>
         </message>
         <message>
             <source>Import MEGA link</source>
@@ -1620,7 +1620,7 @@
         </message>
         <message>
             <source>Downloads</source>
-            <translation>التنزيل</translation>
+            <translation>التنزيلات</translation>
         </message>
         <message>
             <source>Newuser Storage M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
@@ -1651,7 +1651,7 @@
         </message>
         <message>
             <source>Open local folder</source>
-            <translation>افتح المجلد المحلي</translation>
+            <translation>فتح المجلد المحلي</translation>
         </message>
         <message>
             <source>Preview</source>
@@ -1667,15 +1667,15 @@
         </message>
         <message>
             <source>Add to transfer queue</source>
-            <translation>إضافة إلى صف نقل</translation>
+            <translation>إضافة إلى قائمة انتظار النقل</translation>
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>عرض نسخة خارج الاتصال</translation>
+            <translation>عرض النسخة المتاحة دون اتصال</translation>
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>إتاحة خارج الاتصال</translation>
+            <translation>إتاحته دون اتصال</translation>
         </message>
         <message>
             <source>Requires a remembered sign-in with offline storage</source>
@@ -1711,7 +1711,7 @@
         </message>
         <message>
             <source>Folder access</source>
-            <translation>الوصول إلى المجلد</translation>
+            <translation>صلاحيات الوصول إلى المجلد</translation>
         </message>
         <message>
             <source>Share file…</source>
@@ -1719,7 +1719,7 @@
         </message>
         <message>
             <source>Open public link</source>
-            <translation>الرابط العام المفتوح</translation>
+            <translation>فتح الرابط العام</translation>
         </message>
         <message>
             <source>Create public link</source>
@@ -1731,7 +1731,7 @@
         </message>
         <message>
             <source>Rename</source>
-            <translation>إعادة الإسم</translation>
+            <translation>إعادة تسمية</translation>
         </message>
         <message>
             <source>Move within shared folder</source>
@@ -1755,7 +1755,7 @@
         </message>
         <message>
             <source>Move to Rubbish Bin</source>
-            <translation>نقل إلى سلة المحذوفات</translation>
+            <translation>نقل إلى سلّة المحذوفات</translation>
         </message>
         <message>
             <source>Moving to Rubbish Bin</source>
@@ -1763,7 +1763,7 @@
         </message>
         <message>
             <source>Restore to original folder</source>
-            <translation>استعادة المجلد الأصلي</translation>
+            <translation>استعادة إلى المجلد الأصلي</translation>
         </message>
         <message>
             <source>Restore to cloud root</source>
@@ -1794,7 +1794,7 @@
         </message>
         <message>
             <source>Folder</source>
-            <translation>المجلد</translation>
+            <translation>مجلد</translation>
         </message>
         <message>
             <source>File</source>
@@ -1850,7 +1850,7 @@
         </message>
         <message>
             <source>Offline copy</source>
-            <translation>نسخة خارج الإنترنت</translation>
+            <translation>نسخة متاحة دون اتصال</translation>
         </message>
         <message>
             <source>Storage locked</source>
@@ -1866,7 +1866,7 @@
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>عرض نسخة خارج الاتصال</translation>
+            <translation>عرض النسخة المتاحة دون اتصال</translation>
         </message>
     </context>
     <context>
@@ -1877,7 +1877,7 @@
         </message>
         <message>
             <source>Close and reopen Newuser Storage M to apply a new language.</source>
-            <translation>إغلاق وإعادة فتح "ميغافيش" لتطبيق لغة جديدة.</translation>
+            <translation>أغلق Newuser Storage M وافتحه مجددًا لتطبيق اللغة الجديدة.</translation>
         </message>
         <message>
             <source>Follow Sailfish language</source>
@@ -1978,7 +1978,7 @@
         </message>
         <message>
             <source>Open Newuser Storage M</source>
-            <translation>فتح سمك ميغا</translation>
+            <translation>فتح Newuser Storage M</translation>
         </message>
         <message>
             <source>Cannot disable core dumps (errno %1). No login attempted.</source>
@@ -2046,7 +2046,7 @@
         </message>
         <message>
             <source>Downloading selected file. Keep Newuser Storage M open.</source>
-            <translation>تحميل الملف المختار، أبقي "ميغافيش" مفتوحة</translation>
+            <translation>جارٍ تنزيل الملف المحدد. أبقِ Newuser Storage M مفتوحًا.</translation>
         </message>
         <message>
             <source>Downloading…</source>
@@ -2106,7 +2106,7 @@
         </message>
         <message>
             <source>Uploading selected file to the displayed folder. Keep Newuser Storage M open.</source>
-            <translation>تحميل الملف المحدد إلى المجلد المعروض. أبقي ميكافيش مفتوحاً</translation>
+            <translation>جارٍ رفع الملف المحدد إلى المجلد المعروض. أبقِ Newuser Storage M مفتوحًا.</translation>
         </message>
         <message>
             <source>Uploading…</source>
@@ -2118,11 +2118,11 @@
         </message>
         <message>
             <source>Creating folder. Keep Newuser Storage M open.</source>
-            <translation>إنشاء مجلد، أبقي "ميغافيش" مفتوحة</translation>
+            <translation>جارٍ إنشاء المجلد. أبقِ Newuser Storage M مفتوحًا.</translation>
         </message>
         <message>
             <source>Updating cloud item. Keep Newuser Storage M open.</source>
-            <translation>تحديث عنصر السحابة، أبقي "ميغافيش" مفتوحة</translation>
+            <translation>جارٍ تحديث العنصر في السحابة. أبقِ Newuser Storage M مفتوحًا.</translation>
         </message>
         <message>
             <source>Enter a valid new name.</source>
@@ -2433,15 +2433,15 @@
         </message>
         <message>
             <source>%1–%2 · more results</source>
-            <translation>%1 ⁇ %2 · المزيد من النتائج</translation>
+            <translation>%1–%2 · المزيد من النتائج</translation>
         </message>
         <message>
             <source>%1–%2 of %3 items</source>
-            <translation>%1 ⁇ %2 من %3 البند</translation>
+            <translation>%1–%2 من %3 البند</translation>
         </message>
         <message>
             <source>Folder</source>
-            <translation>المجلد</translation>
+            <translation>مجلد</translation>
         </message>
         <message>
             <source>%1 MiB</source>
@@ -2473,7 +2473,7 @@
         </message>
         <message>
             <source>Updating selected cloud item(s). Keep Newuser Storage M open.</source>
-            <translation>تحديث عناصر السحابة المختارة) أبقي "ميغافيش" مفتوحة.</translation>
+            <translation>جارٍ تحديث العناصر المحددة في السحابة. أبقِ Newuser Storage M مفتوحًا.</translation>
         </message>
         <message>
             <source>Name Z-A</source>
@@ -2603,7 +2603,7 @@
         </message>
         <message>
             <source>Reconnect the memory card or restore the offline storage folder.</source>
-            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
+            <translation>أعد توصيل بطاقة الذاكرة أو استعد مجلد التخزين دون اتصال.</translation>
         </message>
         <message>
             <source>Encrypted copies are stored on this device.</source>
@@ -2651,7 +2651,7 @@
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>إزالة تسجيل الدخول المُحفوظ</translation>
+            <translation>إزالة تسجيل الدخول المحفوظ</translation>
         </message>
         <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
@@ -2819,7 +2819,7 @@
         </message>
         <message>
             <source>Offline copy removed.</source>
-            <translation>تم إزالة النسخة خارج الاتصال</translation>
+            <translation>أُزيلت النسخة المتاحة دون اتصال.</translation>
         </message>
         <message>
             <source>Could not remove the offline copy.</source>
@@ -2935,7 +2935,7 @@
         </message>
         <message>
             <source>Sync paused. Reopen Newuser Storage M to retry.</source>
-            <translation>التزامن توقف إعادة فتح "ميغافيش" لمحاولة أخرى</translation>
+            <translation>توقفت المزامنة مؤقتًا. أعد فتح Newuser Storage M للمحاولة مجددًا.</translation>
         </message>
         <message>
             <source>Could not prepare the encrypted file.</source>
@@ -2947,11 +2947,11 @@
         </message>
         <message>
             <source>The cloud file could not be found. The previous offline copy is kept.</source>
-            <translation>لم يتم العثور على ملف السحابة، النسخة السابقة خارج الاتصال تحتفظ بها.</translation>
+            <translation>لم يُعثر على الملف في السحابة. احتُفظ بالنسخة السابقة المتاحة دون اتصال.</translation>
         </message>
         <message>
             <source>Offline copy up to date.</source>
-            <translation>نسخة خارج الاتصال حتى الآن.</translation>
+            <translation>النسخة المتاحة دون اتصال محدّثة.</translation>
         </message>
         <message>
             <source>Could not save the encrypted offline copy.</source>
@@ -3019,7 +3019,7 @@
         </message>
         <message>
             <source>Choose readable files or folders with distinct names.</source>
-            <translation>Choose readable files or folders with distinct names.</translation>
+            <translation>اختر ملفات أو مجلدات يمكن قراءتها وتحمل أسماء مختلفة.</translation>
         </message>
         <message>
             <source>Resume or remove the interrupted folder copy in Transfers.</source>
@@ -3027,11 +3027,11 @@
         </message>
         <message>
             <source>Upload selection complete.</source>
-            <translation>Upload selection complete.</translation>
+            <translation>اكتمل رفع العناصر المحددة.</translation>
         </message>
         <message>
             <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
-            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
+            <translation>توقف الرفع. احتُفظ بالعناصر التي رُفعت. حدد العناصر المتبقية للمحاولة مجددًا.</translation>
         </message>
         <message>
             <source>Sailfish Share opened Newuser Storage M without delivering a file. Try sharing from Documents or Downloads.</source>
@@ -3275,7 +3275,7 @@
         </message>
         <message>
             <source>Sync paused. Reopen Newuser Storage M to try again.</source>
-            <translation>التزامن توقف، أعد فتح "ميغافيش" لمحاولة ثانية</translation>
+            <translation>توقفت المزامنة مؤقتًا. أعد فتح Newuser Storage M للمحاولة مجددًا.</translation>
         </message>
         <message>
             <source>Folder copy finished. %1 file(s) transferred, %2 item(s) need review.</source>
@@ -3614,7 +3614,7 @@
         </message>
         <message>
             <source>Public link expiry updated.</source>
-            <translation>تم تحديث انتهاء صلاحية الرابط العام</translation>
+            <translation>تم تحديث تاريخ انتهاء صلاحية الرابط العام.</translation>
         </message>
         <message>
             <source>Folder access granted or invitation sent.</source>
@@ -3634,7 +3634,7 @@
         </message>
         <message>
             <source>The default download folder is unavailable.</source>
-            <translation>The default download folder is unavailable.</translation>
+            <translation>مجلد التنزيل الافتراضي غير متاح.</translation>
         </message>
         <message>
             <source>The protected queue holds up to %1 items. Reduce the selection or run the queue.</source>
@@ -3733,11 +3733,11 @@
         </message>
         <message>
             <source>The queued download folder is unavailable.</source>
-            <translation>The queued download folder is unavailable.</translation>
+            <translation>مجلد التنزيل المحدد للعملية في قائمة الانتظار غير متاح.</translation>
         </message>
         <message>
             <source>Could not prepare the queued download in its destination folder.</source>
-            <translation>Could not prepare the queued download in its destination folder.</translation>
+            <translation>تعذّر تجهيز التنزيل في المجلد المستهدف.</translation>
         </message>
         <message>
             <source>Could not prepare the queued download.</source>
@@ -3791,7 +3791,7 @@
         </message>
         <message>
             <source>Saved in the destination folder</source>
-            <translation>Saved in the destination folder</translation>
+            <translation>تم الحفظ في المجلد المستهدف</translation>
         </message>
         <message>
             <source>The transfer stopped or could not be saved.</source>
@@ -3815,7 +3815,7 @@
         </message>
         <message>
             <source>Could not save the file in the destination folder.</source>
-            <translation>Could not save the file in the destination folder.</translation>
+            <translation>تعذّر حفظ الملف في المجلد المستهدف.</translation>
         </message>
         <message>
             <source>Could not clear private transfer staging.</source>
@@ -3987,7 +3987,7 @@
         </message>
         <message>
             <source>Newuser Storage M is locked.</source>
-            <translation>(ميغافيش) مغلق</translation>
+            <translation>Newuser Storage M مقفل.</translation>
         </message>
         <message>
             <source>Loading your MEGA file tree timed out. Try again.</source>
@@ -4014,7 +4014,7 @@
         <name>LiveAccountPage</name>
         <message>
             <source>Cloud drive</source>
-            <translation>محرك السحابة</translation>
+            <translation>وحدة التخزين السحابية</translation>
         </message>
         <message>
             <source>Create MEGA account</source>
@@ -4038,7 +4038,7 @@
         </message>
         <message>
             <source>Newuser Storage M</source>
-            <translation>سمك الكبيرة</translation>
+            <translation>Newuser Storage M</translation>
         </message>
         <message>
             <source>Sign in to upload your shared files.</source>
@@ -4046,7 +4046,7 @@
         </message>
         <message>
             <source>Retry saved sign-in</source>
-            <translation>حاول مرة أخرى تسجيل الدخول</translation>
+            <translation>إعادة المحاولة ببيانات الدخول المحفوظة</translation>
         </message>
         <message>
             <source>Use password instead</source>
@@ -4054,11 +4054,11 @@
         </message>
         <message>
             <source>Use saved sign-in</source>
-            <translation>استخدم تسجيل الدخول المُحفوظ</translation>
+            <translation>استخدام بيانات الدخول المحفوظة</translation>
         </message>
         <message>
             <source>Sign in with password</source>
-            <translation>تسجيل الدخول باستخدام كلمة المرور</translation>
+            <translation>تسجيل الدخول بكلمة المرور</translation>
         </message>
         <message>
             <source>Email address</source>
@@ -4070,7 +4070,7 @@
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>تذكر التسجيل</translation>
+            <translation>تذكّر تسجيل الدخول</translation>
         </message>
         <message>
             <source>Sign in</source>
@@ -4090,7 +4090,7 @@
         </message>
         <message>
             <source>Clean up saved profile</source>
-            <translation>تنظيف الملف الشخصي المحفوظ</translation>
+            <translation>إزالة الملف الشخصي المحفوظ</translation>
         </message>
         <message>
             <source>Start a fresh sign-in</source>
@@ -4098,7 +4098,7 @@
         </message>
         <message>
             <source>Offline files</source>
-            <translation>ملفات خارج الاتصال</translation>
+            <translation>ملفات متاحة دون اتصال</translation>
         </message>
         <message>
             <source>MEGA accounts</source>
@@ -4110,7 +4110,7 @@
         </message>
         <message>
             <source>Sign out</source>
-            <translation>إبرم الإشارة</translation>
+            <translation>تسجيل الخروج</translation>
         </message>
     </context>
     <context>
@@ -4129,11 +4129,11 @@
         </message>
         <message>
             <source>Pause</source>
-            <translation>توقف</translation>
+            <translation>إيقاف مؤقت</translation>
         </message>
         <message>
             <source>Play</source>
-            <translation>ألعبي</translation>
+            <translation>تشغيل</translation>
         </message>
         <message>
             <source>Forward 15 seconds</source>
@@ -4164,7 +4164,7 @@
         </message>
         <message>
             <source>This video could not be played here. Try opening it in Sailfish.</source>
-            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
+            <translation>تعذّر تشغيل الفيديو هنا. جرّب فتحه في تطبيق Sailfish.</translation>
         </message>
         <message>
             <source>This file could not be opened in Newuser Storage M.</source>
@@ -4237,7 +4237,7 @@
         </message>
         <message>
             <source>Preview in Newuser Storage M</source>
-            <translation>عرض مسبق في "ميغافيش"</translation>
+            <translation>معاينة في Newuser Storage M</translation>
         </message>
         <message>
             <source>Open with…</source>
@@ -4245,11 +4245,11 @@
         </message>
         <message>
             <source>Save a copy</source>
-            <translation>احتفظ بنسخة</translation>
+            <translation>حفظ نسخة</translation>
         </message>
         <message>
             <source>Export and share</source>
-            <translation>الصادرات والشاركة</translation>
+            <translation>تصدير ومشاركة</translation>
         </message>
         <message>
             <source>Save edited copy to vault</source>
@@ -4269,22 +4269,22 @@
         </message>
         <message>
             <source>Exporting offline folder</source>
-            <translation>تصدير المجلد خارج الاتصال</translation>
+            <translation>جارٍ تصدير المجلد المحفوظ للوصول دون اتصال</translation>
         </message>
         <message>
             <source>Remove offline copy</source>
-            <translation>إزالة النسخة غير متصلة</translation>
+            <translation>إزالة النسخة المتاحة دون اتصال</translation>
         </message>
         <message>
             <source>Removing offline copy</source>
-            <translation>إزالة النسخة غير متصلة</translation>
+            <translation>جارٍ إزالة النسخة المتاحة دون اتصال</translation>
         </message>
     </context>
     <context>
         <name>OfflineLimitDialog</name>
         <message>
             <source>Offline storage</source>
-            <translation>تخزين خارج الإنترنت</translation>
+            <translation>التخزين دون اتصال</translation>
         </message>
         <message>
             <source>Save</source>
@@ -4300,11 +4300,11 @@
         </message>
         <message>
             <source>Choose a storage folder</source>
-            <translation>Choose a storage folder</translation>
+            <translation>اختيار مجلد للتخزين</translation>
         </message>
         <message>
             <source>Internal storage</source>
-            <translation>Internal storage</translation>
+            <translation>وحدة التخزين الداخلية</translation>
         </message>
         <message>
             <source>Maximum saved data</source>
@@ -4320,7 +4320,7 @@
         </message>
         <message>
             <source>Saved offline</source>
-            <translation>محفوظ بلا اتصال</translation>
+            <translation>محفوظ للوصول دون اتصال</translation>
         </message>
         <message>
             <source>Available on %1</source>
@@ -4331,7 +4331,7 @@
         <name>OfflinePage</name>
         <message>
             <source>All files</source>
-            <translation>All files</translation>
+            <translation>كل الملفات</translation>
         </message>
         <message>
             <source>Photos</source>
@@ -4363,7 +4363,7 @@
         </message>
         <message>
             <source>Search offline files</source>
-            <translation>ابحث عن ملفات خارج الاتصال</translation>
+            <translation>البحث عن الملفات المتاحة دون اتصال</translation>
         </message>
         <message>
             <source>Clear search</source>
@@ -4379,23 +4379,23 @@
         </message>
         <message>
             <source>Exporting offline folder</source>
-            <translation>تصدير المجلد خارج الاتصال</translation>
+            <translation>جارٍ تصدير المجلد المحفوظ للوصول دون اتصال</translation>
         </message>
         <message>
             <source>Remove offline copy</source>
-            <translation>إزالة النسخة غير متصلة</translation>
+            <translation>إزالة النسخة المتاحة دون اتصال</translation>
         </message>
         <message>
             <source>Removing offline copy</source>
-            <translation>إزالة النسخة غير متصلة</translation>
+            <translation>جارٍ إزالة النسخة المتاحة دون اتصال</translation>
         </message>
         <message>
             <source>Copy diagnostic report</source>
-            <translation>نسخة من تقرير التشخيص</translation>
+            <translation>نسخ تقرير التشخيص</translation>
         </message>
         <message>
             <source>Offline</source>
-            <translation>خارج الإنترنت</translation>
+            <translation>دون اتصال</translation>
         </message>
         <message>
             <source>Transfers</source>
@@ -4403,19 +4403,19 @@
         </message>
         <message>
             <source>Sync and backup</source>
-            <translation>المزامنة والنسخة الاحتياطية</translation>
+            <translation>المزامنة والنسخ الاحتياطي</translation>
         </message>
         <message>
             <source>Offline storage</source>
-            <translation>تخزين خارج الإنترنت</translation>
+            <translation>التخزين دون اتصال</translation>
         </message>
         <message>
             <source>Unlock offline storage</source>
-            <translation>إفتح التخزين خارج الاتصال</translation>
+            <translation>إلغاء قفل التخزين دون اتصال</translation>
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>تذكر التسجيل</translation>
+            <translation>تذكّر تسجيل الدخول</translation>
         </message>
         <message>
             <source>File type</source>
@@ -4423,7 +4423,7 @@
         </message>
         <message>
             <source>No matching offline files.</source>
-            <translation>لا توجد ملفات متطابقة خارج الاتصال</translation>
+            <translation>لا توجد ملفات متاحة دون اتصال تطابق البحث.</translation>
         </message>
         <message>
             <source>Nothing here yet.</source>
@@ -4457,11 +4457,11 @@
         <name>PasteDialog</name>
         <message>
             <source>Copy here</source>
-            <translation>نسخة هنا</translation>
+            <translation>نسخ إلى هنا</translation>
         </message>
         <message>
             <source>Move here</source>
-            <translation>انتقل هنا</translation>
+            <translation>نقل إلى هنا</translation>
         </message>
         <message>
             <source>If a name already exists</source>
@@ -4528,11 +4528,11 @@
         </message>
         <message>
             <source>Continuous</source>
-            <translation>Continuous</translation>
+            <translation>تمرير متواصل</translation>
         </message>
         <message>
             <source>Single page</source>
-            <translation>Single page</translation>
+            <translation>صفحة واحدة</translation>
         </message>
     </context>
     <context>
@@ -4579,7 +4579,7 @@
         </message>
         <message>
             <source>Trial</source>
-            <translation>المحاكمة</translation>
+            <translation>فترة تجريبية</translation>
         </message>
         <message>
             <source>Manage on Google Play</source>
@@ -4614,7 +4614,7 @@
         <name>ProfileCleanupDialog</name>
         <message>
             <source>Clean up saved profile</source>
-            <translation>تنظيف الملف الشخصي المحفوظ</translation>
+            <translation>إزالة الملف الشخصي المحفوظ</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -4626,7 +4626,7 @@
         </message>
         <message>
             <source>Delete encrypted offline copies</source>
-            <translation>حذف النسخ المشفّرة المتاحة بلا اتصال</translation>
+            <translation>حذف النسخ المشفّرة المتاحة دون اتصال</translation>
         </message>
         <message>
             <source>Removing the offline key makes any remaining copies unreadable.</source>
@@ -4645,7 +4645,7 @@
         </message>
         <message>
             <source>Parent folder</source>
-            <translation>المجلد الأم</translation>
+            <translation>المجلد الأصل</translation>
         </message>
         <message>
             <source>Public MEGA link</source>
@@ -4665,7 +4665,7 @@
         </message>
         <message>
             <source>Folder</source>
-            <translation>المجلد</translation>
+            <translation>مجلد</translation>
         </message>
         <message>
             <source>Previous</source>
@@ -4684,39 +4684,39 @@
         </message>
         <message>
             <source>Pro I</source>
-            <translation>المشاركة</translation>
+            <translation>Pro I</translation>
         </message>
         <message>
             <source>Pro II</source>
-            <translation>الموافقة الثانية</translation>
+            <translation>Pro II</translation>
         </message>
         <message>
             <source>Pro III</source>
-            <translation>المشاركة الثالثة</translation>
+            <translation>Pro III</translation>
         </message>
         <message>
             <source>Lite</source>
-            <translation>قليلاً</translation>
+            <translation>Lite</translation>
         </message>
         <message>
             <source>Starter</source>
-            <translation>البداية</translation>
+            <translation>Starter</translation>
         </message>
         <message>
             <source>Basic</source>
-            <translation>الأساسية</translation>
+            <translation>Basic</translation>
         </message>
         <message>
             <source>Essential</source>
-            <translation>ضرورية</translation>
+            <translation>Essential</translation>
         </message>
         <message>
             <source>Business</source>
-            <translation>العمل</translation>
+            <translation>Business</translation>
         </message>
         <message>
             <source>Pro Flexi</source>
-            <translation>الموافقة على التكامل</translation>
+            <translation>Pro Flexi</translation>
         </message>
         <message>
             <source>Plan %1</source>
@@ -4743,15 +4743,15 @@
         </message>
         <message>
             <source>Downloads</source>
-            <translation>التنزيل</translation>
+            <translation>التنزيلات</translation>
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>محرك السحابة</translation>
+            <translation>وحدة التخزين السحابية</translation>
         </message>
         <message>
             <source>To</source>
-            <translation>To</translation>
+            <translation>إلى</translation>
         </message>
         <message>
             <source>Status</source>
@@ -4767,7 +4767,7 @@
         </message>
         <message>
             <source>Queued</source>
-            <translation>في الصف</translation>
+            <translation>في قائمة الانتظار</translation>
         </message>
         <message>
             <source>Discard saved download progress</source>
@@ -4953,11 +4953,11 @@
         <name>RememberedSignInPage</name>
         <message>
             <source>Unlock offline storage</source>
-            <translation>إفتح التخزين خارج الاتصال</translation>
+            <translation>إلغاء قفل التخزين دون اتصال</translation>
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>تذكر التسجيل</translation>
+            <translation>تذكّر تسجيل الدخول</translation>
         </message>
         <message>
             <source>Secure storage is unavailable.</source>
@@ -4977,7 +4977,7 @@
         </message>
         <message>
             <source>Open Offline files</source>
-            <translation>افتح الملفات خارج الاتصال</translation>
+            <translation>فتح الملفات المتاحة دون اتصال</translation>
         </message>
         <message>
             <source>Reconnect to MEGA</source>
@@ -4989,7 +4989,7 @@
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>إزالة تسجيل الدخول المُحفوظ</translation>
+            <translation>إزالة تسجيل الدخول المحفوظ</translation>
         </message>
     </context>
     <context>
@@ -5004,7 +5004,7 @@
         </message>
         <message>
             <source>Save a copy</source>
-            <translation>احتفظ بنسخة</translation>
+            <translation>حفظ نسخة</translation>
         </message>
         <message>
             <source>Download</source>
@@ -5024,7 +5024,7 @@
         </message>
         <message>
             <source>Downloads</source>
-            <translation>التنزيل</translation>
+            <translation>التنزيلات</translation>
         </message>
         <message>
             <source>Use default folder</source>
@@ -5117,7 +5117,7 @@
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>محرك السحابة</translation>
+            <translation>وحدة التخزين السحابية</translation>
         </message>
         <message>
             <source>Incoming shares</source>
@@ -5193,19 +5193,19 @@
         </message>
         <message>
             <source>1 MiB</source>
-            <translation>1 مي بي</translation>
+            <translation>1 MiB</translation>
         </message>
         <message>
             <source>10 MiB</source>
-            <translation>10 ميجا</translation>
+            <translation>10 MiB</translation>
         </message>
         <message>
             <source>100 MiB</source>
-            <translation>100 ميجا</translation>
+            <translation>100 MiB</translation>
         </message>
         <message>
             <source>1 GiB</source>
-            <translation>1 جي بي</translation>
+            <translation>1 GiB</translation>
         </message>
         <message>
             <source>Colour label</source>
@@ -5272,7 +5272,7 @@
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>إتاحة خارج الاتصال</translation>
+            <translation>إتاحته دون اتصال</translation>
         </message>
         <message>
             <source>Add to favourites</source>
@@ -5284,7 +5284,7 @@
         </message>
         <message>
             <source>Move to Rubbish Bin</source>
-            <translation>نقل إلى سلة المحذوفات</translation>
+            <translation>نقل إلى سلّة المحذوفات</translation>
         </message>
         <message>
             <source>Restore to original folders</source>
@@ -5315,7 +5315,7 @@
         </message>
         <message>
             <source>Clear</source>
-            <translation>Clear</translation>
+            <translation>مسح</translation>
         </message>
         <message>
             <source>Actions</source>
@@ -5330,15 +5330,15 @@
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>تذكر التسجيل</translation>
+            <translation>تذكّر تسجيل الدخول</translation>
         </message>
         <message>
             <source>Sign out</source>
-            <translation>إبرم الإشارة</translation>
+            <translation>تسجيل الخروج</translation>
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>إزالة تسجيل الدخول المُحفوظ</translation>
+            <translation>إزالة تسجيل الدخول المحفوظ</translation>
         </message>
         <message>
             <source>Confirm</source>
@@ -5361,7 +5361,7 @@
         </message>
         <message>
             <source>Copy diagnostic report</source>
-            <translation>نسخة من تقرير التشخيص</translation>
+            <translation>نسخ تقرير التشخيص</translation>
         </message>
         <message>
             <source>Settings</source>
@@ -5396,7 +5396,7 @@
         </message>
         <message>
             <source>Copy link</source>
-            <translation>رابط نسخ</translation>
+            <translation>نسخ الرابط</translation>
         </message>
         <message>
             <source>Share link</source>
@@ -5443,7 +5443,7 @@
         </message>
         <message>
             <source>Parent folder</source>
-            <translation>المجلد الأم</translation>
+            <translation>المجلد الأصل</translation>
         </message>
         <message>
             <source>Retry loading the folder</source>
@@ -5481,15 +5481,15 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Default download folder</source>
-            <translation>Default download folder</translation>
+            <translation>مجلد التنزيل الافتراضي</translation>
         </message>
         <message>
             <source>Downloads</source>
-            <translation>التنزيل</translation>
+            <translation>التنزيلات</translation>
         </message>
         <message>
             <source>Default sync folder</source>
-            <translation>Default sync folder</translation>
+            <translation>مجلد المزامنة الافتراضي</translation>
         </message>
         <message>
             <source>Documents/Newuser Storage M</source>
@@ -5497,15 +5497,15 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Reset default folders</source>
-            <translation>Reset default folders</translation>
+            <translation>إعادة ضبط المجلدات الافتراضية</translation>
         </message>
         <message>
             <source>Offline storage</source>
-            <translation>تخزين خارج الإنترنت</translation>
+            <translation>التخزين دون اتصال</translation>
         </message>
         <message>
             <source>Unlock offline storage</source>
-            <translation>إفتح التخزين خارج الاتصال</translation>
+            <translation>إلغاء قفل التخزين دون اتصال</translation>
         </message>
         <message>
             <source>Transfers</source>
@@ -5559,7 +5559,7 @@ Close and reopen the app.</source>
         <name>SyncConfigDialog</name>
         <message>
             <source>Camera backup</source>
-            <translation>-كاميرا احتياطية</translation>
+            <translation>النسخ الاحتياطي للكاميرا</translation>
         </message>
         <message>
             <source>Set up sync</source>
@@ -5575,7 +5575,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Two-way sync</source>
-            <translation>التزامن في الاتجاهين</translation>
+            <translation>مزامنة ثنائية الاتجاه</translation>
         </message>
         <message>
             <source>Upload-only folder backup</source>
@@ -5583,11 +5583,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>التزام المزامن فقط للتحميل</translation>
+            <translation>مزامنة بالتنزيل فقط</translation>
         </message>
         <message>
             <source>Choose device or memory card folder</source>
-            <translation>Choose device or memory card folder</translation>
+            <translation>اختيار مجلد على الجهاز أو بطاقة الذاكرة</translation>
         </message>
         <message>
             <source>Camera roll</source>
@@ -5780,7 +5780,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>5–1440 minutes</source>
-            <translation>5 ⁇ 1440 دقيقة</translation>
+            <translation>5–1440 دقيقة</translation>
         </message>
         <message>
             <source>Wi-Fi only for automatic runs</source>
@@ -5792,7 +5792,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>*.tmp, cache, thumbs-*</source>
-            <translation>*إلى التلفاز، الجهاز المحمول، الإبهام*</translation>
+            <translation>*.tmp, cache, thumbs-*</translation>
         </message>
         <message>
             <source>Camera backup only while charging</source>
@@ -5842,7 +5842,7 @@ Close and reopen the app.</source>
         <name>SyncSettingsPage</name>
         <message>
             <source>Sync and backup</source>
-            <translation>المزامنة والنسخة الاحتياطية</translation>
+            <translation>المزامنة والنسخ الاحتياطي</translation>
         </message>
         <message>
             <source>Automatic sync</source>
@@ -5885,11 +5885,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Camera backup</source>
-            <translation>-كاميرا احتياطية</translation>
+            <translation>النسخ الاحتياطي للكاميرا</translation>
         </message>
         <message>
             <source>Sync and backup</source>
-            <translation>المزامنة والنسخة الاحتياطية</translation>
+            <translation>المزامنة والنسخ الاحتياطي</translation>
         </message>
         <message>
             <source>Browse Drive from Files</source>
@@ -5897,7 +5897,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>التزام المزامن فقط للتحميل</translation>
+            <translation>مزامنة بالتنزيل فقط</translation>
         </message>
         <message>
             <source>%1 conflicts to review</source>
@@ -5913,7 +5913,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Two-way sync</source>
-            <translation>التزامن في الاتجاهين</translation>
+            <translation>مزامنة ثنائية الاتجاه</translation>
         </message>
         <message>
             <source>Sync now</source>
@@ -5921,11 +5921,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Open local folder</source>
-            <translation>افتح المجلد المحلي</translation>
+            <translation>فتح المجلد المحلي</translation>
         </message>
         <message>
             <source>Open cloud folder</source>
-            <translation>فتح مجلد السحابة</translation>
+            <translation>فتح المجلد في السحابة</translation>
         </message>
         <message>
             <source>Camera backup options</source>
@@ -6045,7 +6045,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Clear transfer history</source>
-            <translation>تاريخ نقل واضح</translation>
+            <translation>مسح سجلّ عمليات النقل</translation>
         </message>
         <message>
             <source>Clearing transfer history</source>
@@ -6057,31 +6057,31 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Queue</source>
-            <translation>الصف</translation>
+            <translation>قائمة الانتظار</translation>
         </message>
         <message>
             <source>History</source>
-            <translation>التاريخ</translation>
+            <translation>السجلّ</translation>
         </message>
         <message>
             <source>Transfer type</source>
-            <translation>Transfer type</translation>
+            <translation>نوع النقل</translation>
         </message>
         <message>
             <source>All transfers</source>
-            <translation>All transfers</translation>
+            <translation>كل عمليات النقل</translation>
         </message>
         <message>
             <source>Downloads</source>
-            <translation>التنزيل</translation>
+            <translation>التنزيلات</translation>
         </message>
         <message>
             <source>Uploads</source>
-            <translation>Uploads</translation>
+            <translation>الملفات المرفوعة</translation>
         </message>
         <message>
             <source>Filter by filename</source>
-            <translation>Filter by filename</translation>
+            <translation>تصفية حسب اسم الملف</translation>
         </message>
         <message>
             <source>Current transfer</source>
@@ -6125,11 +6125,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Queued</source>
-            <translation>في الصف</translation>
+            <translation>في قائمة الانتظار</translation>
         </message>
         <message>
             <source>No matching transfers.</source>
-            <translation>No matching transfers.</translation>
+            <translation>لا توجد عمليات نقل مطابقة.</translation>
         </message>
         <message>
             <source>Finished transfers appear here.</source>
@@ -6137,7 +6137,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>No files in the queue.</source>
-            <translation>لا توجد ملفات في الصف</translation>
+            <translation>لا توجد ملفات في قائمة الانتظار.</translation>
         </message>
         <message>
             <source>Unlock offline storage to use the transfer queue.</source>
@@ -6156,7 +6156,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Refresh</source>
-            <translation>التجديد</translation>
+            <translation>تحديث</translation>
         </message>
         <message>
             <source>Upload to shared folder</source>
@@ -6184,11 +6184,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Deselect this folder</source>
-            <translation>Deselect this folder</translation>
+            <translation>إلغاء تحديد هذا المجلد</translation>
         </message>
         <message>
             <source>Select this folder</source>
-            <translation>Select this folder</translation>
+            <translation>تحديد هذا المجلد</translation>
         </message>
         <message>
             <source>Files and folders</source>
@@ -6200,11 +6200,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Select a file up to 8 GiB.</source>
-            <translation>Select a file up to 8 GiB.</translation>
+            <translation>اختر ملفًا لا يتجاوز حجمه 8 GiB.</translation>
         </message>
         <message>
             <source>Open a folder to browse it, or tap its selection icon.</source>
-            <translation>Open a folder to browse it, or tap its selection icon.</translation>
+            <translation>افتح المجلد لتصفحه، أو اضغط على أيقونة التحديد لاختياره.</translation>
         </message>
         <message>
             <source>Clear %1 selected</source>
@@ -6216,11 +6216,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Deselect folder</source>
-            <translation>Deselect folder</translation>
+            <translation>إلغاء تحديد المجلد</translation>
         </message>
         <message>
             <source>Select folder</source>
-            <translation>Select folder</translation>
+            <translation>تحديد المجلد</translation>
         </message>
     </context>
     <context>

@@ -76,11 +76,11 @@
         </message>
         <message>
             <source>Reset password</source>
-            <translation>Jártson vissza a jelszót</translation>
+            <translation>Jelszó visszaállítása</translation>
         </message>
         <message>
             <source>Confirm account</source>
-            <translation>A számla megerősítése</translation>
+            <translation>Fiók megerősítése</translation>
         </message>
         <message>
             <source>Continue on MEGA website</source>
@@ -167,7 +167,7 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Az előző</translation>
+            <translation>Előző</translation>
         </message>
         <message>
             <source>Next</source>
@@ -201,7 +201,7 @@
         <name>AccountSecurityPage</name>
         <message>
             <source>Account security</source>
-            <translation>Számlabiztonság</translation>
+            <translation>Fiókbiztonság</translation>
         </message>
         <message>
             <source>Two-factor authentication</source>
@@ -291,7 +291,7 @@
         </message>
         <message>
             <source>Rename</source>
-            <translation>A névváltozás</translation>
+            <translation>Átnevezés</translation>
         </message>
         <message>
             <source>Create</source>
@@ -326,7 +326,7 @@
         </message>
         <message>
             <source>Rename</source>
-            <translation>A névváltozás</translation>
+            <translation>Átnevezés</translation>
         </message>
         <message>
             <source>Share public album link</source>
@@ -346,7 +346,7 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Az előző</translation>
+            <translation>Előző</translation>
         </message>
         <message>
             <source>Next</source>
@@ -396,7 +396,7 @@
         <name>AppUnlock</name>
         <message>
             <source>Unlock Newuser Storage M</source>
-            <translation>Nyissa ki a Newuser Storage M-t</translation>
+            <translation>Newuser Storage M feloldása</translation>
         </message>
         <message>
             <source>App passcode</source>
@@ -411,7 +411,7 @@
         <name>AppearancePage</name>
         <message>
             <source>Appearance</source>
-            <translation>A megjelenés</translation>
+            <translation>Megjelenés</translation>
         </message>
         <message>
             <source>Preview</source>
@@ -423,19 +423,19 @@
         </message>
         <message>
             <source>Folder</source>
-            <translation>Foldár</translation>
+            <translation>Mappa</translation>
         </message>
         <message>
             <source>Background</source>
-            <translation>A háttér</translation>
+            <translation>Háttér</translation>
         </message>
         <message>
             <source>Sailfish Ambience</source>
-            <translation>A hajóhajó környezet</translation>
+            <translation>Sailfish-hangulat</translation>
         </message>
         <message>
             <source>Plain</source>
-            <translation>Egyetlen</translation>
+            <translation>Egyszínű</translation>
         </message>
         <message>
             <source>List density</source>
@@ -487,7 +487,7 @@
         </message>
         <message>
             <source>Files</source>
-            <translation>Dátékok</translation>
+            <translation>Fájlok</translation>
         </message>
         <message>
             <source>Grid view in Drive</source>
@@ -502,7 +502,7 @@
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Ne felejtsétek be a bejelentkezést!</translation>
+            <translation>Bejelentkezés megjegyzése</translation>
         </message>
         <message>
             <source>Saved on this device</source>
@@ -514,7 +514,7 @@
         </message>
         <message>
             <source>Device Centre</source>
-            <translation>Felszerelési központ</translation>
+            <translation>Eszközközpont</translation>
         </message>
         <message>
             <source>Password and two-factor authentication</source>
@@ -526,7 +526,7 @@
         </message>
         <message>
             <source>Sign out</source>
-            <translation>Írja ki!</translation>
+            <translation>Kijelentkezés</translation>
         </message>
         <message>
             <source>MEGA Account and Security</source>
@@ -534,7 +534,7 @@
         </message>
         <message>
             <source>MEGA accounts</source>
-            <translation>MEGA-számlák</translation>
+            <translation>MEGA-fiókok</translation>
         </message>
         <message>
             <source>Not saved</source>
@@ -569,7 +569,7 @@
         </message>
         <message>
             <source>Open link</source>
-            <translation>Nyitott link</translation>
+            <translation>Hivatkozás megnyitása</translation>
         </message>
         <message>
             <source>Send invitation</source>
@@ -589,7 +589,7 @@
         </message>
         <message>
             <source>Link password</source>
-            <translation>A link jelszó</translation>
+            <translation>Hivatkozás jelszava</translation>
         </message>
         <message>
             <source>Access</source>
@@ -612,7 +612,7 @@
         <name>CloudBrowserPage</name>
         <message>
             <source>Cloud drive</source>
-            <translation>A felhőhajtó</translation>
+            <translation>Felhőmeghajtó</translation>
         </message>
     </context>
     <context>
@@ -627,11 +627,11 @@
         </message>
         <message>
             <source>Folder access</source>
-            <translation>Hordathoz való hozzáférés</translation>
+            <translation>Mappahozzáférés</translation>
         </message>
         <message>
             <source>Open public link</source>
-            <translation>Nyitott nyilvános kapcsolat</translation>
+            <translation>Nyilvános hivatkozás megnyitása</translation>
         </message>
         <message>
             <source>Details</source>
@@ -639,11 +639,11 @@
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>Képes megjelenítés</translation>
+            <translation>Kapcsolat nélküli másolat megtekintése</translation>
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>Készítsen offline</translation>
+            <translation>Elérhetővé tétel kapcsolat nélkül</translation>
         </message>
         <message>
             <source>MEGA link</source>
@@ -655,11 +655,11 @@
         </message>
         <message>
             <source>Available offline</source>
-            <translation>Kész offline</translation>
+            <translation>Kapcsolat nélkül elérhető</translation>
         </message>
         <message>
             <source>%1 · Offline</source>
-            <translation>%1 · Hívás</translation>
+            <translation>%1 · Kapcsolat nélkül</translation>
         </message>
         <message>
             <source>Actions for %1</source>
@@ -682,11 +682,11 @@
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>Képes megjelenítés</translation>
+            <translation>Kapcsolat nélküli másolat megtekintése</translation>
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>Készítsen offline</translation>
+            <translation>Elérhetővé tétel kapcsolat nélkül</translation>
         </message>
         <message>
             <source>More actions</source>
@@ -698,7 +698,7 @@
         </message>
         <message>
             <source>Available offline</source>
-            <translation>Kész offline</translation>
+            <translation>Kapcsolat nélkül elérhető</translation>
         </message>
     </context>
     <context>
@@ -713,7 +713,7 @@
         </message>
         <message>
             <source>Favourites</source>
-            <translation>A kedvenc</translation>
+            <translation>Kedvencek</translation>
         </message>
         <message>
             <source>Recent files</source>
@@ -721,7 +721,7 @@
         </message>
         <message>
             <source>Shared</source>
-            <translation>A közös</translation>
+            <translation>Megosztott</translation>
         </message>
         <message>
             <source>Rubbish Bin</source>
@@ -733,11 +733,11 @@
         </message>
         <message>
             <source>Search</source>
-            <translation>Keressük</translation>
+            <translation>Keresés</translation>
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>A felhőhajtó</translation>
+            <translation>Felhőmeghajtó</translation>
         </message>
         <message>
             <source>Move within shared folder</source>
@@ -761,7 +761,7 @@
         </message>
         <message>
             <source>Search files</source>
-            <translation>Keress fájlok</translation>
+            <translation>Fájlok keresése</translation>
         </message>
         <message>
             <source>Upload</source>
@@ -769,7 +769,7 @@
         </message>
         <message>
             <source>Offline</source>
-            <translation>A hálózaton kívül</translation>
+            <translation>Kapcsolat nélkül</translation>
         </message>
         <message>
             <source>Select items</source>
@@ -777,23 +777,23 @@
         </message>
         <message>
             <source>Search cloud drive</source>
-            <translation>Keress felhőmeghajtót</translation>
+            <translation>Keresés a felhőmeghajtón</translation>
         </message>
         <message>
             <source>All</source>
-            <translation>- A többiek.</translation>
+            <translation>A többiek.</translation>
         </message>
         <message>
             <source>Files</source>
-            <translation>Dátékok</translation>
+            <translation>Fájlok</translation>
         </message>
         <message>
             <source>Folders</source>
-            <translation>Foldárok</translation>
+            <translation>Mappák</translation>
         </message>
         <message>
             <source>Filters</source>
-            <translation>Filters</translation>
+            <translation>Szűrők</translation>
         </message>
         <message>
             <source>Videos</source>
@@ -801,11 +801,11 @@
         </message>
         <message>
             <source>Incoming</source>
-            <translation>A bejutó</translation>
+            <translation>Velem megosztott</translation>
         </message>
         <message>
             <source>Outgoing</source>
-            <translation>A kifelé</translation>
+            <translation>Általam megosztott</translation>
         </message>
         <message>
             <source>Links</source>
@@ -813,7 +813,7 @@
         </message>
         <message>
             <source>File Requests</source>
-            <translation>Adatkezelési kérelmek</translation>
+            <translation>Fájlkérések</translation>
         </message>
         <message>
             <source>Open a different destination folder.</source>
@@ -821,11 +821,11 @@
         </message>
         <message>
             <source>Copy here</source>
-            <translation>- A nyomtatás itt.</translation>
+            <translation>Másolás ide</translation>
         </message>
         <message>
             <source>Move here</source>
-            <translation>Gyere ide!</translation>
+            <translation>Áthelyezés ide</translation>
         </message>
         <message>
             <source>Cancel copy or move</source>
@@ -841,7 +841,7 @@
         </message>
         <message>
             <source>No matching files</source>
-            <translation>Nem egyező fájlok</translation>
+            <translation>Nincsenek a keresésnek megfelelő fájlok</translation>
         </message>
         <message>
             <source>No folders shared with you.</source>
@@ -857,15 +857,15 @@
         </message>
         <message>
             <source>Nothing here yet.</source>
-            <translation>- Semmi sem.</translation>
+            <translation>Semmi sem.</translation>
         </message>
         <message>
             <source>Pull down to retry.</source>
-            <translation>Állj le, próbáld meg újra.</translation>
+            <translation>Húzza lefelé az újrapróbálkozáshoz.</translation>
         </message>
         <message>
             <source>Previous</source>
-            <translation>Az előző</translation>
+            <translation>Előző</translation>
         </message>
         <message>
             <source>Next</source>
@@ -915,7 +915,7 @@
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>A felhőhajtó</translation>
+            <translation>Felhőmeghajtó</translation>
         </message>
     </context>
     <context>
@@ -930,7 +930,7 @@
         </message>
         <message>
             <source>Upload file</source>
-            <translation>Felvesszük a fájlt</translation>
+            <translation>Fájl feltöltése</translation>
         </message>
     </context>
     <context>
@@ -949,7 +949,7 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Az előző</translation>
+            <translation>Előző</translation>
         </message>
         <message>
             <source>Next</source>
@@ -957,15 +957,15 @@
         </message>
         <message>
             <source>Device Centre</source>
-            <translation>Felszerelési központ</translation>
+            <translation>Eszközközpont</translation>
         </message>
         <message>
             <source>Pause backup</source>
-            <translation>Szünet a segélytérítésre</translation>
+            <translation>Biztonsági mentés szüneteltetése</translation>
         </message>
         <message>
             <source>Resume backup</source>
-            <translation>Átkezte a segélyt</translation>
+            <translation>Biztonsági mentés folytatása</translation>
         </message>
         <message>
             <source>Not initialized</source>
@@ -989,7 +989,7 @@
         </message>
         <message>
             <source>Uploads paused</source>
-            <translation>A feltöltések szünetbe kerültek</translation>
+            <translation>A feltöltések szünetelnek</translation>
         </message>
         <message>
             <source>Downloads paused</source>
@@ -1012,7 +1012,7 @@
         <name>DeviceFolderPage</name>
         <message>
             <source>Choose folder</source>
-            <translation>Choose folder</translation>
+            <translation>Mappa kiválasztása</translation>
         </message>
         <message>
             <source>Use this folder</source>
@@ -1051,15 +1051,15 @@
         </message>
         <message>
             <source>Memory card</source>
-            <translation>Memory card</translation>
+            <translation>Memóriakártya</translation>
         </message>
         <message>
             <source>Internal storage</source>
-            <translation>Internal storage</translation>
+            <translation>Belső tárhely</translation>
         </message>
         <message>
             <source>Public</source>
-            <translation>Public</translation>
+            <translation>Nyilvános mappa</translation>
         </message>
     </context>
     <context>
@@ -1082,15 +1082,15 @@
         </message>
         <message>
             <source>Open local folder</source>
-            <translation>Nyissa ki a helyi mapát</translation>
+            <translation>Helyi mappa megnyitása</translation>
         </message>
         <message>
             <source>Sync now</source>
-            <translation>Szinkronizáljuk most</translation>
+            <translation>Szinkronizálás most</translation>
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>A letöltéshez való szinkronizálás</translation>
+            <translation>Szinkronizálás csak letöltéssel</translation>
         </message>
         <message>
             <source>Choose cloud folder</source>
@@ -1117,7 +1117,7 @@
         </message>
         <message>
             <source>Search shared files</source>
-            <translation>Keress megosztott fájlok</translation>
+            <translation>Megosztott fájlok keresése</translation>
         </message>
         <message>
             <source>Upload to shared folder</source>
@@ -1141,11 +1141,11 @@
         </message>
         <message>
             <source>Clear selection</source>
-            <translation>Nyilvános kiválasztás</translation>
+            <translation>Kijelölés törlése</translation>
         </message>
         <message>
             <source>Actions</source>
-            <translation>A cselekmények</translation>
+            <translation>Műveletek</translation>
         </message>
         <message>
             <source>Exit selection</source>
@@ -1156,7 +1156,7 @@
         <name>DriveShortcuts</name>
         <message>
             <source>Favourites</source>
-            <translation>A kedvenc</translation>
+            <translation>Kedvencek</translation>
         </message>
         <message>
             <source>Recent files</source>
@@ -1164,7 +1164,7 @@
         </message>
         <message>
             <source>Shared</source>
-            <translation>A közös</translation>
+            <translation>Megosztott</translation>
         </message>
         <message>
             <source>Rubbish Bin</source>
@@ -1203,7 +1203,7 @@
         </message>
         <message>
             <source>YYYY-MM-DDThh:mm:ssZ</source>
-            <translation>A következők:</translation>
+            <translation>YYYY-MM-DDThh:mm:ssZ</translation>
         </message>
         <message>
             <source>Maximum file size in bytes</source>
@@ -1273,7 +1273,7 @@
         </message>
         <message>
             <source>Rename</source>
-            <translation>A névváltozás</translation>
+            <translation>Átnevezés</translation>
         </message>
         <message>
             <source>Move within shared folder</source>
@@ -1301,7 +1301,7 @@
         </message>
         <message>
             <source>Cancel transfer</source>
-            <translation>A transfer törlésére</translation>
+            <translation>Átvitel megszakítása</translation>
         </message>
         <message>
             <source>Empty Rubbish Bin</source>
@@ -1329,7 +1329,7 @@
         </message>
         <message>
             <source>Confirm</source>
-            <translation>- Biztosan.</translation>
+            <translation>Biztosan.</translation>
         </message>
         <message>
             <source>Name</source>
@@ -1345,7 +1345,7 @@
         </message>
         <message>
             <source>Name Z–A</source>
-            <translation>Z ⁇ A név</translation>
+            <translation>Z–A név</translation>
         </message>
         <message>
             <source>Size</source>
@@ -1381,11 +1381,11 @@
         </message>
         <message>
             <source>Permanently delete this item for everyone with access to the share?</source>
-            <translation>- Feltörölje ezt a tétet mindenkinek, aki hozzáfér az akcióhoz?</translation>
+            <translation>Feltörölje ezt a tétet mindenkinek, aki hozzáfér az akcióhoz?</translation>
         </message>
         <message>
             <source>Restore this item to its original folder?</source>
-            <translation>- Helyettesítsük ezt az elemet az eredeti tárolójába?</translation>
+            <translation>Helyettesítsük ezt az elemet az eredeti tárolójába?</translation>
         </message>
         <message>
             <source>Restore this item to the top level of your cloud drive?</source>
@@ -1424,7 +1424,7 @@
         <name>FileRequestsPage</name>
         <message>
             <source>File Requests</source>
-            <translation>Adatkezelési kérelmek</translation>
+            <translation>Fájlkérések</translation>
         </message>
         <message>
             <source>Tap a request to check and copy its upload link.</source>
@@ -1479,7 +1479,7 @@
         </message>
         <message>
             <source>Folder access</source>
-            <translation>Hordathoz való hozzáférés</translation>
+            <translation>Mappahozzáférés</translation>
         </message>
         <message>
             <source>Invite someone</source>
@@ -1507,7 +1507,7 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Az előző</translation>
+            <translation>Előző</translation>
         </message>
         <message>
             <source>Next</source>
@@ -1526,7 +1526,7 @@
         </message>
         <message>
             <source>Save</source>
-            <translation>- A mentés</translation>
+            <translation>A mentés</translation>
         </message>
         <message>
             <source>Access</source>
@@ -1561,11 +1561,11 @@
         </message>
         <message>
             <source>Make folder available offline</source>
-            <translation>Készítsen a lepedőt offline</translation>
+            <translation>Mappa elérhetővé tétele kapcsolat nélkül</translation>
         </message>
         <message>
             <source>Unlock encrypted offline storage first</source>
-            <translation>Az első betűtlenített offline tárolás</translation>
+            <translation>Előbb oldja fel a titkosított, kapcsolat nélküli tárhelyet</translation>
         </message>
         <message>
             <source>Download folder</source>
@@ -1577,7 +1577,7 @@
         </message>
         <message>
             <source>File Requests</source>
-            <translation>Adatkezelési kérelmek</translation>
+            <translation>Fájlkérések</translation>
         </message>
         <message>
             <source>Import MEGA link</source>
@@ -1631,7 +1631,7 @@
         <name>ItemActionsPage</name>
         <message>
             <source>Actions</source>
-            <translation>A cselekmények</translation>
+            <translation>Műveletek</translation>
         </message>
         <message>
             <source>Details</source>
@@ -1651,7 +1651,7 @@
         </message>
         <message>
             <source>Open local folder</source>
-            <translation>Nyissa ki a helyi mapát</translation>
+            <translation>Helyi mappa megnyitása</translation>
         </message>
         <message>
             <source>Preview</source>
@@ -1667,15 +1667,15 @@
         </message>
         <message>
             <source>Add to transfer queue</source>
-            <translation>Adja hozzá a továbbítási sor</translation>
+            <translation>Hozzáadás az átviteli várólistához</translation>
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>Képes megjelenítés</translation>
+            <translation>Kapcsolat nélküli másolat megtekintése</translation>
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>Készítsen offline</translation>
+            <translation>Elérhetővé tétel kapcsolat nélkül</translation>
         </message>
         <message>
             <source>Requires a remembered sign-in with offline storage</source>
@@ -1711,7 +1711,7 @@
         </message>
         <message>
             <source>Folder access</source>
-            <translation>Hordathoz való hozzáférés</translation>
+            <translation>Mappahozzáférés</translation>
         </message>
         <message>
             <source>Share file…</source>
@@ -1719,7 +1719,7 @@
         </message>
         <message>
             <source>Open public link</source>
-            <translation>Nyitott nyilvános kapcsolat</translation>
+            <translation>Nyilvános hivatkozás megnyitása</translation>
         </message>
         <message>
             <source>Create public link</source>
@@ -1727,11 +1727,11 @@
         </message>
         <message>
             <source>Remove public link</source>
-            <translation>A nyilvános link eltávolítása</translation>
+            <translation>Nyilvános hivatkozás eltávolítása</translation>
         </message>
         <message>
             <source>Rename</source>
-            <translation>A névváltozás</translation>
+            <translation>Átnevezés</translation>
         </message>
         <message>
             <source>Move within shared folder</source>
@@ -1743,11 +1743,11 @@
         </message>
         <message>
             <source>Move to…</source>
-            <translation>- Menj a...</translation>
+            <translation>Menj a...</translation>
         </message>
         <message>
             <source>Copy to…</source>
-            <translation>- A...</translation>
+            <translation>A...</translation>
         </message>
         <message>
             <source>Select item</source>
@@ -1763,7 +1763,7 @@
         </message>
         <message>
             <source>Restore to original folder</source>
-            <translation>Térképezni az eredeti tárolóba</translation>
+            <translation>Visszaállítás az eredeti mappába</translation>
         </message>
         <message>
             <source>Restore to cloud root</source>
@@ -1794,7 +1794,7 @@
         </message>
         <message>
             <source>Folder</source>
-            <translation>Foldár</translation>
+            <translation>Mappa</translation>
         </message>
         <message>
             <source>File</source>
@@ -1850,7 +1850,7 @@
         </message>
         <message>
             <source>Offline copy</source>
-            <translation>Kép offline</translation>
+            <translation>Kapcsolat nélküli másolat</translation>
         </message>
         <message>
             <source>Storage locked</source>
@@ -1866,7 +1866,7 @@
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>Képes megjelenítés</translation>
+            <translation>Kapcsolat nélküli másolat megtekintése</translation>
         </message>
     </context>
     <context>
@@ -1877,7 +1877,7 @@
         </message>
         <message>
             <source>Close and reopen Newuser Storage M to apply a new language.</source>
-            <translation>Zárja és nyitja meg újra a DriveFishot, hogy új nyelvet alkalmazjon.</translation>
+            <translation>Zárja be, majd nyissa meg újra a(z) Newuser Storage M alkalmazást az új nyelv alkalmazásához.</translation>
         </message>
         <message>
             <source>Follow Sailfish language</source>
@@ -1888,7 +1888,7 @@
         <name>LinkDialog</name>
         <message>
             <source>Remove public link</source>
-            <translation>A nyilvános link eltávolítása</translation>
+            <translation>Nyilvános hivatkozás eltávolítása</translation>
         </message>
         <message>
             <source>Share a public link</source>
@@ -1900,7 +1900,7 @@
         </message>
         <message>
             <source>Continue</source>
-            <translation>- Állj tovább!</translation>
+            <translation>Állj tovább!</translation>
         </message>
         <message>
             <source>Anyone using the existing link will lose access.</source>
@@ -1951,7 +1951,7 @@
         </message>
         <message>
             <source>Never</source>
-            <translation>- Sose.</translation>
+            <translation>Sose.</translation>
         </message>
     </context>
     <context>
@@ -1962,7 +1962,7 @@
         </message>
         <message>
             <source>Moved.</source>
-            <translation>- Elmozdult.</translation>
+            <translation>Elmozdult.</translation>
         </message>
         <message>
             <source>Could not move the offline vault.</source>
@@ -1978,7 +1978,7 @@
         </message>
         <message>
             <source>Open Newuser Storage M</source>
-            <translation>Nyissa meg a megahalot</translation>
+            <translation>Newuser Storage M megnyitása</translation>
         </message>
         <message>
             <source>Cannot disable core dumps (errno %1). No login attempted.</source>
@@ -2002,7 +2002,7 @@
         </message>
         <message>
             <source>Preparing secure connection…</source>
-            <translation>- A biztonságos kapcsolat felkészítése...</translation>
+            <translation>A biztonságos kapcsolat felkészítése...</translation>
         </message>
         <message>
             <source>Worker not ready.</source>
@@ -2046,7 +2046,7 @@
         </message>
         <message>
             <source>Downloading selected file. Keep Newuser Storage M open.</source>
-            <translation>Letöltött fájlt, megtartsa a Newuser Storage M-t nyitva.</translation>
+            <translation>A kijelölt fájl letöltése folyamatban van. Hagyja nyitva a(z) Newuser Storage M alkalmazást.</translation>
         </message>
         <message>
             <source>Downloading…</source>
@@ -2090,7 +2090,7 @@
         </message>
         <message>
             <source>Preparing large upload…</source>
-            <translation>- Készítek nagy feloldást...</translation>
+            <translation>Készítek nagy feloldást...</translation>
         </message>
         <message>
             <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
@@ -2106,7 +2106,7 @@
         </message>
         <message>
             <source>Uploading selected file to the displayed folder. Keep Newuser Storage M open.</source>
-            <translation>A kiválasztott fájlt feltöltjük a megjelenített tárolóba.</translation>
+            <translation>A kijelölt fájl feltöltése a megjelenített mappába. Hagyja nyitva a(z) Newuser Storage M alkalmazást.</translation>
         </message>
         <message>
             <source>Uploading…</source>
@@ -2118,11 +2118,11 @@
         </message>
         <message>
             <source>Creating folder. Keep Newuser Storage M open.</source>
-            <translation>Felvessük a Newuser Storage M-t.</translation>
+            <translation>A mappa létrehozása folyamatban van. Hagyja nyitva a(z) Newuser Storage M alkalmazást.</translation>
         </message>
         <message>
             <source>Updating cloud item. Keep Newuser Storage M open.</source>
-            <translation>A felhőre vonatkozó elemeket frissítjük.</translation>
+            <translation>A felhőbeli elem frissítése folyamatban van. Hagyja nyitva a(z) Newuser Storage M alkalmazást.</translation>
         </message>
         <message>
             <source>Enter a valid new name.</source>
@@ -2138,7 +2138,7 @@
         </message>
         <message>
             <source>Cancelling transfer…</source>
-            <translation>- A transfer törlését...</translation>
+            <translation>A transfer törlését...</translation>
         </message>
         <message>
             <source>Session ended.</source>
@@ -2154,7 +2154,7 @@
         </message>
         <message>
             <source>Preparing transfer…</source>
-            <translation>- Készítek átvitelezésre...</translation>
+            <translation>Készítek átvitelezésre...</translation>
         </message>
         <message>
             <source>Stopping after verification…</source>
@@ -2166,7 +2166,7 @@
         </message>
         <message>
             <source>Pausing…</source>
-            <translation>- Pálz...</translation>
+            <translation>Pálz...</translation>
         </message>
         <message>
             <source>Paused</source>
@@ -2174,7 +2174,7 @@
         </message>
         <message>
             <source>Resuming…</source>
-            <translation>- Újra folytatom...</translation>
+            <translation>Újra folytatom...</translation>
         </message>
         <message>
             <source>Copying %1 / %2 MiB</source>
@@ -2194,7 +2194,7 @@
         </message>
         <message>
             <source>Unexpected download reply.</source>
-            <translation>- Kicsit váratlan letöltés.</translation>
+            <translation>Kicsit váratlan letöltés.</translation>
         </message>
         <message>
             <source>Cloud change not confirmed.</source>
@@ -2218,7 +2218,7 @@
         </message>
         <message>
             <source>Unexpected paste reply.</source>
-            <translation>- Egy váratlan válasz.</translation>
+            <translation>Egy váratlan válasz.</translation>
         </message>
         <message>
             <source>Invalid completed item count.</source>
@@ -2246,7 +2246,7 @@
         </message>
         <message>
             <source>Unexpected login reply.</source>
-            <translation>- Egy váratlan bejelentkezési válasz.</translation>
+            <translation>Egy váratlan bejelentkezési válasz.</translation>
         </message>
         <message>
             <source>Unexpected worker reply.</source>
@@ -2400,7 +2400,7 @@
         </message>
         <message>
             <source>Copied.</source>
-            <translation>- Koppírozták.</translation>
+            <translation>Koppírozták.</translation>
         </message>
         <message>
             <source>Favourites updated.</source>
@@ -2408,7 +2408,7 @@
         </message>
         <message>
             <source>Restored.</source>
-            <translation>- Újra helyreállított.</translation>
+            <translation>Újra helyreállított.</translation>
         </message>
         <message>
             <source>Moved to Rubbish Bin.</source>
@@ -2428,7 +2428,7 @@
         </message>
         <message>
             <source>%1–%2 · more results</source>
-            <translation>%1 ⁇ %2 · több eredmény</translation>
+            <translation>%1–%2 · több eredmény</translation>
         </message>
         <message>
             <source>%1–%2 of %3 items</source>
@@ -2436,7 +2436,7 @@
         </message>
         <message>
             <source>Folder</source>
-            <translation>Foldár</translation>
+            <translation>Mappa</translation>
         </message>
         <message>
             <source>%1 MiB</source>
@@ -2468,7 +2468,7 @@
         </message>
         <message>
             <source>Updating selected cloud item(s). Keep Newuser Storage M open.</source>
-            <translation>A kiválasztott felhőponttágyak frissítése.</translation>
+            <translation>A kijelölt felhőbeli elemek frissítése folyamatban van. Hagyja nyitva a(z) Newuser Storage M alkalmazást.</translation>
         </message>
         <message>
             <source>Name Z-A</source>
@@ -2588,7 +2588,7 @@
         </message>
         <message>
             <source>Reconnect the memory card or restore the offline storage folder.</source>
-            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
+            <translation>Helyezze be újra a memóriakártyát, vagy állítsa vissza a kapcsolat nélküli tárolás mappáját.</translation>
         </message>
         <message>
             <source>Encrypted copies are stored on this device.</source>
@@ -2608,7 +2608,7 @@
         </message>
         <message>
             <source>Checking which MEGA account is signed in…</source>
-            <translation>- A MEGA fiókban, hogy melyikben van bejelentkezve...</translation>
+            <translation>A MEGA fiókban, hogy melyikben van bejelentkezve...</translation>
         </message>
         <message>
             <source>The vault is open. Verify the signed-in MEGA account to access its copies.</source>
@@ -2636,7 +2636,7 @@
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>A mentett bejelentkezés eltávolítása</translation>
+            <translation>Mentett bejelentkezés eltávolítása</translation>
         </message>
         <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
@@ -2764,7 +2764,7 @@
         </message>
         <message>
             <source>Contacting MEGA…</source>
-            <translation>- A MEGA-val kapcsolatba léptem.</translation>
+            <translation>A MEGA-val kapcsolatba léptem.</translation>
         </message>
         <message>
             <source>MEGA could not confirm the account operation. Check your email before retrying.</source>
@@ -2804,7 +2804,7 @@
         </message>
         <message>
             <source>Offline copy removed.</source>
-            <translation>A offline másolat eltávolítva.</translation>
+            <translation>A kapcsolat nélküli másolat eltávolítva.</translation>
         </message>
         <message>
             <source>Could not remove the offline copy.</source>
@@ -2920,7 +2920,7 @@
         </message>
         <message>
             <source>Sync paused. Reopen Newuser Storage M to retry.</source>
-            <translation>Szinkronizáció leállt, újra megnyitjuk a Newuser Storage M-et.</translation>
+            <translation>A szinkronizálás szünetel. Nyissa meg újra a(z) Newuser Storage M alkalmazást az újrapróbálkozáshoz.</translation>
         </message>
         <message>
             <source>Could not prepare the encrypted file.</source>
@@ -2932,11 +2932,11 @@
         </message>
         <message>
             <source>The cloud file could not be found. The previous offline copy is kept.</source>
-            <translation>A felhő fájlt nem találták, a korábbi offline másolatot megőrizték.</translation>
+            <translation>A fájl nem található a felhőben. A korábbi offline példány megmaradt.</translation>
         </message>
         <message>
             <source>Offline copy up to date.</source>
-            <translation>A offline másolat naprakész.</translation>
+            <translation>A kapcsolat nélküli másolat naprakész.</translation>
         </message>
         <message>
             <source>Could not save the encrypted offline copy.</source>
@@ -3004,7 +3004,7 @@
         </message>
         <message>
             <source>Choose readable files or folders with distinct names.</source>
-            <translation>Choose readable files or folders with distinct names.</translation>
+            <translation>Válasszon különböző nevű, olvasható fájlokat vagy mappákat.</translation>
         </message>
         <message>
             <source>Resume or remove the interrupted folder copy in Transfers.</source>
@@ -3012,11 +3012,11 @@
         </message>
         <message>
             <source>Upload selection complete.</source>
-            <translation>Upload selection complete.</translation>
+            <translation>A kijelölt elemek feltöltése befejeződött.</translation>
         </message>
         <message>
             <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
-            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
+            <translation>A feltöltés leállt. A már feltöltött elemek megmaradtak. Az újrapróbálkozáshoz válassza ki a többi elemet.</translation>
         </message>
         <message>
             <source>Sailfish Share opened Newuser Storage M without delivering a file. Try sharing from Documents or Downloads.</source>
@@ -3040,7 +3040,7 @@
         </message>
         <message>
             <source>Wait for the destination folder to load, then try again.</source>
-            <translation>- A céllap beköltözését várja, majd próbáljon meg újra.</translation>
+            <translation>A céllap beköltözését várja, majd próbáljon meg újra.</translation>
         </message>
         <message>
             <source>Open the original destination folder to resume this upload.</source>
@@ -3052,7 +3052,7 @@
         </message>
         <message>
             <source>Uploading shared files…</source>
-            <translation>- A megosztott fájlok feltöltése...</translation>
+            <translation>A megosztott fájlok feltöltése...</translation>
         </message>
         <message>
             <source>Upload paused. Open the destination and tap Upload here to continue.</source>
@@ -3252,7 +3252,7 @@
         </message>
         <message>
             <source>Checking the camera roll…</source>
-            <translation>- A kamerát ellenőriztem...</translation>
+            <translation>A kamerát ellenőriztem...</translation>
         </message>
         <message>
             <source>Comparing the local and cloud folders…</source>
@@ -3260,7 +3260,7 @@
         </message>
         <message>
             <source>Sync paused. Reopen Newuser Storage M to try again.</source>
-            <translation>Szinkronizáció állt, újra megnyitjuk a Newuser Storage M-t.</translation>
+            <translation>A szinkronizálás szünetel. Nyissa meg újra a(z) Newuser Storage M alkalmazást az újrapróbálkozáshoz.</translation>
         </message>
         <message>
             <source>Folder copy finished. %1 file(s) transferred, %2 item(s) need review.</source>
@@ -3328,7 +3328,7 @@
         </message>
         <message>
             <source>Unexpected sync reply.</source>
-            <translation>- Egy váratlan szinkronizációs válasz.</translation>
+            <translation>Egy váratlan szinkronizációs válasz.</translation>
         </message>
         <message>
             <source>Cloud sync change could not be confirmed. Inspect both copies before retrying.</source>
@@ -3352,7 +3352,7 @@
         </message>
         <message>
             <source>Restoring version…</source>
-            <translation>- A helyreállító verzió...</translation>
+            <translation>A helyreállító verzió...</translation>
         </message>
         <message>
             <source>Connect to Wi-Fi to download this version.</source>
@@ -3424,7 +3424,7 @@
         </message>
         <message>
             <source>Getting authenticator key…</source>
-            <translation>- A hitelesítő kulcsot...</translation>
+            <translation>A hitelesítő kulcsot...</translation>
         </message>
         <message>
             <source>Updating two-factor authentication…</source>
@@ -3440,7 +3440,7 @@
         </message>
         <message>
             <source>Loading MEGA plans…</source>
-            <translation>- A mega-tervek feltöltése...</translation>
+            <translation>A mega-tervek feltöltése...</translation>
         </message>
         <message>
             <source>Loading device backups…</source>
@@ -3456,11 +3456,11 @@
         </message>
         <message>
             <source>Verifying contact…</source>
-            <translation>- A kapcsolat ellenőrzése...</translation>
+            <translation>A kapcsolat ellenőrzése...</translation>
         </message>
         <message>
             <source>Loading albums…</source>
-            <translation>- A lemeztermelés...</translation>
+            <translation>A lemeztermelés...</translation>
         </message>
         <message>
             <source>Updating album…</source>
@@ -3594,7 +3594,7 @@
         </message>
         <message>
             <source>Public link expiry updated.</source>
-            <translation>A nyilvános link lejárt.</translation>
+            <translation>A nyilvános hivatkozás lejárati ideje módosult.</translation>
         </message>
         <message>
             <source>Folder access granted or invitation sent.</source>
@@ -3614,7 +3614,7 @@
         </message>
         <message>
             <source>The default download folder is unavailable.</source>
-            <translation>The default download folder is unavailable.</translation>
+            <translation>Az alapértelmezett letöltési mappa nem érhető el.</translation>
         </message>
         <message>
             <source>The protected queue holds up to %1 items. Reduce the selection or run the queue.</source>
@@ -3708,11 +3708,11 @@
         </message>
         <message>
             <source>The queued download folder is unavailable.</source>
-            <translation>The queued download folder is unavailable.</translation>
+            <translation>A várólistán lévő letöltés célmappája nem érhető el.</translation>
         </message>
         <message>
             <source>Could not prepare the queued download in its destination folder.</source>
-            <translation>Could not prepare the queued download in its destination folder.</translation>
+            <translation>A várólistán lévő letöltést nem sikerült előkészíteni a célmappában.</translation>
         </message>
         <message>
             <source>Could not prepare the queued download.</source>
@@ -3744,7 +3744,7 @@
         </message>
         <message>
             <source>Downloading queued files…</source>
-            <translation>- A sorban álló fájlok letöltése...</translation>
+            <translation>A sorban álló fájlok letöltése...</translation>
         </message>
         <message>
             <source>Queued transfers could not be confirmed.</source>
@@ -3756,7 +3756,7 @@
         </message>
         <message>
             <source>Saved in the destination folder</source>
-            <translation>Saved in the destination folder</translation>
+            <translation>Mentve a célmappába</translation>
         </message>
         <message>
             <source>The transfer stopped or could not be saved.</source>
@@ -3780,7 +3780,7 @@
         </message>
         <message>
             <source>Could not save the file in the destination folder.</source>
-            <translation>Could not save the file in the destination folder.</translation>
+            <translation>A fájl nem menthető a célmappába.</translation>
         </message>
         <message>
             <source>Could not clear private transfer staging.</source>
@@ -3876,7 +3876,7 @@
         </message>
         <message>
             <source>Creating an upload-only link…</source>
-            <translation>- Egy feltöltéshez szükséges linket hoztam létre...</translation>
+            <translation>Egy feltöltéshez szükséges linket hoztam létre...</translation>
         </message>
         <message>
             <source>Stopping file request…</source>
@@ -3884,7 +3884,7 @@
         </message>
         <message>
             <source>Checking upload link…</source>
-            <translation>- A feltöltés linkét ellenőriztem...</translation>
+            <translation>A feltöltés linkét ellenőriztem...</translation>
         </message>
         <message>
             <source>Sailfish could not open MEGA in the browser.</source>
@@ -3932,7 +3932,7 @@
         </message>
         <message>
             <source>Wait a moment before trying again.</source>
-            <translation>- Egy pillanatig, mielőtt újra megpróbálod.</translation>
+            <translation>Egy pillanatig, mielőtt újra megpróbálod.</translation>
         </message>
         <message>
             <source>Incorrect app passcode.</source>
@@ -3952,7 +3952,7 @@
         </message>
         <message>
             <source>Newuser Storage M is locked.</source>
-            <translation>A Newuser Storage M bezárva van.</translation>
+            <translation>A(z) Newuser Storage M zárolva van.</translation>
         </message>
         <message>
             <source>Loading your MEGA file tree timed out. Try again.</source>
@@ -3979,7 +3979,7 @@
         <name>LiveAccountPage</name>
         <message>
             <source>Cloud drive</source>
-            <translation>A felhőhajtó</translation>
+            <translation>Felhőmeghajtó</translation>
         </message>
         <message>
             <source>Create MEGA account</source>
@@ -4003,7 +4003,7 @@
         </message>
         <message>
             <source>Newuser Storage M</source>
-            <translation>A nagyhal</translation>
+            <translation>Newuser Storage M</translation>
         </message>
         <message>
             <source>Sign in to upload your shared files.</source>
@@ -4011,7 +4011,7 @@
         </message>
         <message>
             <source>Retry saved sign-in</source>
-            <translation>Újra próbáld meg a mentett bejelentkezés</translation>
+            <translation>Mentett bejelentkezés újrapróbálása</translation>
         </message>
         <message>
             <source>Use password instead</source>
@@ -4019,11 +4019,11 @@
         </message>
         <message>
             <source>Use saved sign-in</source>
-            <translation>A mentett bejelentkezés használatával</translation>
+            <translation>Mentett bejelentkezés használata</translation>
         </message>
         <message>
             <source>Sign in with password</source>
-            <translation>Járjon be jelszóval</translation>
+            <translation>Bejelentkezés jelszóval</translation>
         </message>
         <message>
             <source>Email address</source>
@@ -4035,11 +4035,11 @@
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Ne felejtsétek be a bejelentkezést!</translation>
+            <translation>Bejelentkezés megjegyzése</translation>
         </message>
         <message>
             <source>Sign in</source>
-            <translation>Bejelentkezz!</translation>
+            <translation>Bejelentkezés</translation>
         </message>
         <message>
             <source>Authentication code</source>
@@ -4055,7 +4055,7 @@
         </message>
         <message>
             <source>Clean up saved profile</source>
-            <translation>Mentett profil törlése</translation>
+            <translation>Mentett profil eltávolítása</translation>
         </message>
         <message>
             <source>Start a fresh sign-in</source>
@@ -4063,11 +4063,11 @@
         </message>
         <message>
             <source>Offline files</source>
-            <translation>Hívás</translation>
+            <translation>Kapcsolat nélküli fájlok</translation>
         </message>
         <message>
             <source>MEGA accounts</source>
-            <translation>MEGA-számlák</translation>
+            <translation>MEGA-fiókok</translation>
         </message>
         <message>
             <source>The cloud drive could not load.</source>
@@ -4075,7 +4075,7 @@
         </message>
         <message>
             <source>Sign out</source>
-            <translation>Írja ki!</translation>
+            <translation>Kijelentkezés</translation>
         </message>
     </context>
     <context>
@@ -4094,11 +4094,11 @@
         </message>
         <message>
             <source>Pause</source>
-            <translation>Szünet</translation>
+            <translation>Szüneteltetés</translation>
         </message>
         <message>
             <source>Play</source>
-            <translation>Játssz!</translation>
+            <translation>Lejátszás</translation>
         </message>
         <message>
             <source>Forward 15 seconds</source>
@@ -4129,7 +4129,7 @@
         </message>
         <message>
             <source>This video could not be played here. Try opening it in Sailfish.</source>
-            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
+            <translation>A videót itt nem sikerült lejátszani. Próbálja meg megnyitni a Sailfish rendszerben.</translation>
         </message>
         <message>
             <source>This file could not be opened in Newuser Storage M.</source>
@@ -4198,11 +4198,11 @@
         </message>
         <message>
             <source>Actions</source>
-            <translation>A cselekmények</translation>
+            <translation>Műveletek</translation>
         </message>
         <message>
             <source>Preview in Newuser Storage M</source>
-            <translation>A megtisztított Newuser Storage M</translation>
+            <translation>Előnézet a(z) Newuser Storage M alkalmazásban</translation>
         </message>
         <message>
             <source>Open with…</source>
@@ -4210,11 +4210,11 @@
         </message>
         <message>
             <source>Save a copy</source>
-            <translation>Takarítsd meg egy példányt</translation>
+            <translation>Másolat mentése</translation>
         </message>
         <message>
             <source>Export and share</source>
-            <translation>Kivitel és részesedés</translation>
+            <translation>Exportálás és megosztás</translation>
         </message>
         <message>
             <source>Save edited copy to vault</source>
@@ -4226,7 +4226,7 @@
         </message>
         <message>
             <source>Sync now</source>
-            <translation>Szinkronizáljuk most</translation>
+            <translation>Szinkronizálás most</translation>
         </message>
         <message>
             <source>Export folder to Downloads</source>
@@ -4234,26 +4234,26 @@
         </message>
         <message>
             <source>Exporting offline folder</source>
-            <translation>A offline tároló kivitel</translation>
+            <translation>Kapcsolat nélküli mappa exportálása</translation>
         </message>
         <message>
             <source>Remove offline copy</source>
-            <translation>A kikapcsolás után</translation>
+            <translation>Kapcsolat nélküli másolat eltávolítása</translation>
         </message>
         <message>
             <source>Removing offline copy</source>
-            <translation>A offline másolat eltávolítása</translation>
+            <translation>Kapcsolat nélküli másolat eltávolítása folyamatban</translation>
         </message>
     </context>
     <context>
         <name>OfflineLimitDialog</name>
         <message>
             <source>Offline storage</source>
-            <translation>A tárolás offline</translation>
+            <translation>Kapcsolat nélküli tárhely</translation>
         </message>
         <message>
             <source>Save</source>
-            <translation>- A mentés</translation>
+            <translation>A mentés</translation>
         </message>
         <message>
             <source>Move</source>
@@ -4265,11 +4265,11 @@
         </message>
         <message>
             <source>Choose a storage folder</source>
-            <translation>Choose a storage folder</translation>
+            <translation>Tárolómappa kiválasztása</translation>
         </message>
         <message>
             <source>Internal storage</source>
-            <translation>Internal storage</translation>
+            <translation>Belső tárhely</translation>
         </message>
         <message>
             <source>Maximum saved data</source>
@@ -4285,7 +4285,7 @@
         </message>
         <message>
             <source>Saved offline</source>
-            <translation>Offline mentve</translation>
+            <translation>Mentve kapcsolat nélküli használatra</translation>
         </message>
         <message>
             <source>Available on %1</source>
@@ -4296,7 +4296,7 @@
         <name>OfflinePage</name>
         <message>
             <source>All files</source>
-            <translation>All files</translation>
+            <translation>Összes fájl</translation>
         </message>
         <message>
             <source>Photos</source>
@@ -4328,7 +4328,7 @@
         </message>
         <message>
             <source>Search offline files</source>
-            <translation>Kihívás offline fájlok</translation>
+            <translation>Kapcsolat nélküli fájlok keresése</translation>
         </message>
         <message>
             <source>Clear search</source>
@@ -4336,7 +4336,7 @@
         </message>
         <message>
             <source>Sync now</source>
-            <translation>Szinkronizáljuk most</translation>
+            <translation>Szinkronizálás most</translation>
         </message>
         <message>
             <source>Export folder to Downloads</source>
@@ -4344,23 +4344,23 @@
         </message>
         <message>
             <source>Exporting offline folder</source>
-            <translation>A offline tároló kivitel</translation>
+            <translation>Kapcsolat nélküli mappa exportálása</translation>
         </message>
         <message>
             <source>Remove offline copy</source>
-            <translation>A kikapcsolás után</translation>
+            <translation>Kapcsolat nélküli másolat eltávolítása</translation>
         </message>
         <message>
             <source>Removing offline copy</source>
-            <translation>A offline másolat eltávolítása</translation>
+            <translation>Kapcsolat nélküli másolat eltávolítása folyamatban</translation>
         </message>
         <message>
             <source>Copy diagnostic report</source>
-            <translation>Képes diagnosztikai jelentés</translation>
+            <translation>Diagnosztikai jelentés másolása</translation>
         </message>
         <message>
             <source>Offline</source>
-            <translation>A hálózaton kívül</translation>
+            <translation>Kapcsolat nélkül</translation>
         </message>
         <message>
             <source>Transfers</source>
@@ -4372,15 +4372,15 @@
         </message>
         <message>
             <source>Offline storage</source>
-            <translation>A tárolás offline</translation>
+            <translation>Kapcsolat nélküli tárhely</translation>
         </message>
         <message>
             <source>Unlock offline storage</source>
-            <translation>Kiszárulása offline tárolás</translation>
+            <translation>Kapcsolat nélküli tárhely feloldása</translation>
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Ne felejtsétek be a bejelentkezést!</translation>
+            <translation>Bejelentkezés megjegyzése</translation>
         </message>
         <message>
             <source>File type</source>
@@ -4388,11 +4388,11 @@
         </message>
         <message>
             <source>No matching offline files.</source>
-            <translation>Nem egyeznek offline fájlok.</translation>
+            <translation>Nincs egyező, kapcsolat nélkül elérhető fájl.</translation>
         </message>
         <message>
             <source>Nothing here yet.</source>
-            <translation>- Semmi sem.</translation>
+            <translation>Semmi sem.</translation>
         </message>
     </context>
     <context>
@@ -4403,7 +4403,7 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Az előző</translation>
+            <translation>Előző</translation>
         </message>
         <message>
             <source>Next</source>
@@ -4422,11 +4422,11 @@
         <name>PasteDialog</name>
         <message>
             <source>Copy here</source>
-            <translation>- A nyomtatás itt.</translation>
+            <translation>Másolás ide</translation>
         </message>
         <message>
             <source>Move here</source>
-            <translation>Gyere ide!</translation>
+            <translation>Áthelyezés ide</translation>
         </message>
         <message>
             <source>If a name already exists</source>
@@ -4481,7 +4481,7 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Az előző</translation>
+            <translation>Előző</translation>
         </message>
         <message>
             <source>%1 of %2</source>
@@ -4493,11 +4493,11 @@
         </message>
         <message>
             <source>Continuous</source>
-            <translation>Continuous</translation>
+            <translation>Folyamatos görgetés</translation>
         </message>
         <message>
             <source>Single page</source>
-            <translation>Single page</translation>
+            <translation>Egy oldal</translation>
         </message>
     </context>
     <context>
@@ -4544,7 +4544,7 @@
         </message>
         <message>
             <source>Trial</source>
-            <translation>A tárgyalás</translation>
+            <translation>Próbaidőszak</translation>
         </message>
         <message>
             <source>Manage on Google Play</source>
@@ -4579,11 +4579,11 @@
         <name>ProfileCleanupDialog</name>
         <message>
             <source>Clean up saved profile</source>
-            <translation>Mentett profil törlése</translation>
+            <translation>Mentett profil eltávolítása</translation>
         </message>
         <message>
             <source>Continue</source>
-            <translation>- Állj tovább!</translation>
+            <translation>Állj tovább!</translation>
         </message>
         <message>
             <source>Remove %1 from this phone?</source>
@@ -4591,7 +4591,7 @@
         </message>
         <message>
             <source>Delete encrypted offline copies</source>
-            <translation>Titkosított offline másolatok törlése</translation>
+            <translation>Titkosított, kapcsolat nélküli másolatok törlése</translation>
         </message>
         <message>
             <source>Removing the offline key makes any remaining copies unreadable.</source>
@@ -4610,7 +4610,7 @@
         </message>
         <message>
             <source>Parent folder</source>
-            <translation>A szülőfolda</translation>
+            <translation>Szülőmappa</translation>
         </message>
         <message>
             <source>Public MEGA link</source>
@@ -4630,11 +4630,11 @@
         </message>
         <message>
             <source>Folder</source>
-            <translation>Foldár</translation>
+            <translation>Mappa</translation>
         </message>
         <message>
             <source>Previous</source>
-            <translation>Az előző</translation>
+            <translation>Előző</translation>
         </message>
         <message>
             <source>Next</source>
@@ -4657,31 +4657,31 @@
         </message>
         <message>
             <source>Pro III</source>
-            <translation>Pro II</translation>
+            <translation>Pro III</translation>
         </message>
         <message>
             <source>Lite</source>
-            <translation>A kis</translation>
+            <translation>Lite</translation>
         </message>
         <message>
             <source>Starter</source>
-            <translation>Kezdő</translation>
+            <translation>Starter</translation>
         </message>
         <message>
             <source>Basic</source>
-            <translation>Alapvető</translation>
+            <translation>Basic</translation>
         </message>
         <message>
             <source>Essential</source>
-            <translation>Fontos</translation>
+            <translation>Essential</translation>
         </message>
         <message>
             <source>Business</source>
-            <translation>Üzleti tevékenység</translation>
+            <translation>Business</translation>
         </message>
         <message>
             <source>Pro Flexi</source>
-            <translation>Pro flex</translation>
+            <translation>Pro Flexi</translation>
         </message>
         <message>
             <source>Plan %1</source>
@@ -4712,11 +4712,11 @@
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>A felhőhajtó</translation>
+            <translation>Felhőmeghajtó</translation>
         </message>
         <message>
             <source>To</source>
-            <translation>To</translation>
+            <translation>Cél</translation>
         </message>
         <message>
             <source>Status</source>
@@ -4732,7 +4732,7 @@
         </message>
         <message>
             <source>Queued</source>
-            <translation>A sorban</translation>
+            <translation>Várólistán</translation>
         </message>
         <message>
             <source>Discard saved download progress</source>
@@ -4851,7 +4851,7 @@
         </message>
         <message>
             <source>Preparing protected session storage…</source>
-            <translation>- A védett ütem tárolását készítjük...</translation>
+            <translation>A védett ütem tárolását készítjük...</translation>
         </message>
         <message>
             <source>Storage creation interrupted. Remove the incomplete collection and revoke the remote session in the official client.</source>
@@ -4875,7 +4875,7 @@
         </message>
         <message>
             <source>Sign-in remembered.</source>
-            <translation>- A bejelentkezésre emlékszem.</translation>
+            <translation>A bejelentkezésre emlékszem.</translation>
         </message>
         <message>
             <source>Opening secure storage. Complete the device prompt if asked.</source>
@@ -4918,11 +4918,11 @@
         <name>RememberedSignInPage</name>
         <message>
             <source>Unlock offline storage</source>
-            <translation>Kiszárulása offline tárolás</translation>
+            <translation>Kapcsolat nélküli tárhely feloldása</translation>
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Ne felejtsétek be a bejelentkezést!</translation>
+            <translation>Bejelentkezés megjegyzése</translation>
         </message>
         <message>
             <source>Secure storage is unavailable.</source>
@@ -4930,7 +4930,7 @@
         </message>
         <message>
             <source>Sign in to MEGA first, then return here.</source>
-            <translation>- Ne már! - Nem, nem.</translation>
+            <translation>Ne már! - Nem, nem.</translation>
         </message>
         <message>
             <source>Update saved sign-in</source>
@@ -4942,7 +4942,7 @@
         </message>
         <message>
             <source>Open Offline files</source>
-            <translation>Nyissa ki az offline fájlokat</translation>
+            <translation>Kapcsolat nélküli fájlok megnyitása</translation>
         </message>
         <message>
             <source>Reconnect to MEGA</source>
@@ -4954,7 +4954,7 @@
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>A mentett bejelentkezés eltávolítása</translation>
+            <translation>Mentett bejelentkezés eltávolítása</translation>
         </message>
     </context>
     <context>
@@ -4969,7 +4969,7 @@
         </message>
         <message>
             <source>Save a copy</source>
-            <translation>Takarítsd meg egy példányt</translation>
+            <translation>Másolat mentése</translation>
         </message>
         <message>
             <source>Download</source>
@@ -5035,7 +5035,7 @@
         <name>SavedAccountsPage</name>
         <message>
             <source>MEGA accounts</source>
-            <translation>MEGA-számlák</translation>
+            <translation>MEGA-fiókok</translation>
         </message>
         <message>
             <source>Sign in to another account</source>
@@ -5070,7 +5070,7 @@
         <name>SearchOptionsDialog</name>
         <message>
             <source>Search options</source>
-            <translation>A keresési lehetőségek</translation>
+            <translation>Keresési beállítások</translation>
         </message>
         <message>
             <source>Apply</source>
@@ -5082,7 +5082,7 @@
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>A felhőhajtó</translation>
+            <translation>Felhőmeghajtó</translation>
         </message>
         <message>
             <source>Incoming shares</source>
@@ -5098,7 +5098,7 @@
         </message>
         <message>
             <source>Any type</source>
-            <translation>- Egyébként</translation>
+            <translation>Egyébként</translation>
         </message>
         <message>
             <source>Photos</source>
@@ -5134,7 +5134,7 @@
         </message>
         <message>
             <source>Any time</source>
-            <translation>- Akármikor.</translation>
+            <translation>Akármikor.</translation>
         </message>
         <message>
             <source>Last seven days</source>
@@ -5221,11 +5221,11 @@
         </message>
         <message>
             <source>Copy to…</source>
-            <translation>- A...</translation>
+            <translation>A...</translation>
         </message>
         <message>
             <source>Move to…</source>
-            <translation>- Menj a...</translation>
+            <translation>Menj a...</translation>
         </message>
         <message>
             <source>Queue downloads</source>
@@ -5237,7 +5237,7 @@
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>Készítsen offline</translation>
+            <translation>Elérhetővé tétel kapcsolat nélkül</translation>
         </message>
         <message>
             <source>Add to favourites</source>
@@ -5276,15 +5276,15 @@
         </message>
         <message>
             <source>All</source>
-            <translation>- A többiek.</translation>
+            <translation>A többiek.</translation>
         </message>
         <message>
             <source>Clear</source>
-            <translation>Clear</translation>
+            <translation>Törlés</translation>
         </message>
         <message>
             <source>Actions</source>
-            <translation>A cselekmények</translation>
+            <translation>Műveletek</translation>
         </message>
     </context>
     <context>
@@ -5295,19 +5295,19 @@
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Ne felejtsétek be a bejelentkezést!</translation>
+            <translation>Bejelentkezés megjegyzése</translation>
         </message>
         <message>
             <source>Sign out</source>
-            <translation>Írja ki!</translation>
+            <translation>Kijelentkezés</translation>
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>A mentett bejelentkezés eltávolítása</translation>
+            <translation>Mentett bejelentkezés eltávolítása</translation>
         </message>
         <message>
             <source>Confirm</source>
-            <translation>- Biztosan.</translation>
+            <translation>Biztosan.</translation>
         </message>
         <message>
             <source>Remove the saved credential and offline key from this phone. The remote MEGA session stays active.</source>
@@ -5326,7 +5326,7 @@
         </message>
         <message>
             <source>Copy diagnostic report</source>
-            <translation>Képes diagnosztikai jelentés</translation>
+            <translation>Diagnosztikai jelentés másolása</translation>
         </message>
         <message>
             <source>Settings</source>
@@ -5334,7 +5334,7 @@
         </message>
         <message>
             <source>Appearance</source>
-            <translation>A megjelenés</translation>
+            <translation>Megjelenés</translation>
         </message>
         <message>
             <source>Storage</source>
@@ -5361,7 +5361,7 @@
         </message>
         <message>
             <source>Copy link</source>
-            <translation>Könyvkötő</translation>
+            <translation>Hivatkozás másolása</translation>
         </message>
         <message>
             <source>Share link</source>
@@ -5408,7 +5408,7 @@
         </message>
         <message>
             <source>Parent folder</source>
-            <translation>A szülőfolda</translation>
+            <translation>Szülőmappa</translation>
         </message>
         <message>
             <source>Retry loading the folder</source>
@@ -5416,7 +5416,7 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Az előző</translation>
+            <translation>Előző</translation>
         </message>
         <message>
             <source>Next</source>
@@ -5446,7 +5446,7 @@ Zárja be az alkalmazást, majd nyissa meg újra.</translation>
         </message>
         <message>
             <source>Default download folder</source>
-            <translation>Default download folder</translation>
+            <translation>Alapértelmezett letöltési mappa</translation>
         </message>
         <message>
             <source>Downloads</source>
@@ -5454,7 +5454,7 @@ Zárja be az alkalmazást, majd nyissa meg újra.</translation>
         </message>
         <message>
             <source>Default sync folder</source>
-            <translation>Default sync folder</translation>
+            <translation>Alapértelmezett szinkronizálási mappa</translation>
         </message>
         <message>
             <source>Documents/Newuser Storage M</source>
@@ -5462,15 +5462,15 @@ Zárja be az alkalmazást, majd nyissa meg újra.</translation>
         </message>
         <message>
             <source>Reset default folders</source>
-            <translation>Reset default folders</translation>
+            <translation>Alapértelmezett mappák visszaállítása</translation>
         </message>
         <message>
             <source>Offline storage</source>
-            <translation>A tárolás offline</translation>
+            <translation>Kapcsolat nélküli tárhely</translation>
         </message>
         <message>
             <source>Unlock offline storage</source>
-            <translation>Kiszárulása offline tárolás</translation>
+            <translation>Kapcsolat nélküli tárhely feloldása</translation>
         </message>
         <message>
             <source>Transfers</source>
@@ -5524,7 +5524,7 @@ Zárja be az alkalmazást, majd nyissa meg újra.</translation>
         <name>SyncConfigDialog</name>
         <message>
             <source>Camera backup</source>
-            <translation>A kamerák biztonsági mentése</translation>
+            <translation>Kamera biztonsági mentése</translation>
         </message>
         <message>
             <source>Set up sync</source>
@@ -5540,7 +5540,7 @@ Zárja be az alkalmazást, majd nyissa meg újra.</translation>
         </message>
         <message>
             <source>Two-way sync</source>
-            <translation>A kétoldalú szinkronizáció</translation>
+            <translation>Kétirányú szinkronizálás</translation>
         </message>
         <message>
             <source>Upload-only folder backup</source>
@@ -5548,11 +5548,11 @@ Zárja be az alkalmazást, majd nyissa meg újra.</translation>
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>A letöltéshez való szinkronizálás</translation>
+            <translation>Szinkronizálás csak letöltéssel</translation>
         </message>
         <message>
             <source>Choose device or memory card folder</source>
-            <translation>Choose device or memory card folder</translation>
+            <translation>Mappa kiválasztása az eszközön vagy a memóriakártyán</translation>
         </message>
         <message>
             <source>Camera roll</source>
@@ -5678,7 +5678,7 @@ Zárja be az alkalmazást, majd nyissa meg újra.</translation>
         </message>
         <message>
             <source>Already backed up</source>
-            <translation>- A hátsó.</translation>
+            <translation>A hátsó.</translation>
         </message>
         <message>
             <source>Local-only item kept</source>
@@ -5745,7 +5745,7 @@ Zárja be az alkalmazást, majd nyissa meg újra.</translation>
         </message>
         <message>
             <source>5–1440 minutes</source>
-            <translation>5 ⁇ 1440 perc</translation>
+            <translation>5–1440 perc</translation>
         </message>
         <message>
             <source>Wi-Fi only for automatic runs</source>
@@ -5757,7 +5757,7 @@ Zárja be az alkalmazást, majd nyissa meg újra.</translation>
         </message>
         <message>
             <source>*.tmp, cache, thumbs-*</source>
-            <translation>*Tmp, cache, hüvelykujjak*</translation>
+            <translation>*.tmp, cache, thumbs-*</translation>
         </message>
         <message>
             <source>Camera backup only while charging</source>
@@ -5850,7 +5850,7 @@ Zárja be az alkalmazást, majd nyissa meg újra.</translation>
         </message>
         <message>
             <source>Camera backup</source>
-            <translation>A kamerák biztonsági mentése</translation>
+            <translation>Kamera biztonsági mentése</translation>
         </message>
         <message>
             <source>Sync and backup</source>
@@ -5862,7 +5862,7 @@ Zárja be az alkalmazást, majd nyissa meg újra.</translation>
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>A letöltéshez való szinkronizálás</translation>
+            <translation>Szinkronizálás csak letöltéssel</translation>
         </message>
         <message>
             <source>%1 conflicts to review</source>
@@ -5878,19 +5878,19 @@ Zárja be az alkalmazást, majd nyissa meg újra.</translation>
         </message>
         <message>
             <source>Two-way sync</source>
-            <translation>A kétoldalú szinkronizáció</translation>
+            <translation>Kétirányú szinkronizálás</translation>
         </message>
         <message>
             <source>Sync now</source>
-            <translation>Szinkronizáljuk most</translation>
+            <translation>Szinkronizálás most</translation>
         </message>
         <message>
             <source>Open local folder</source>
-            <translation>Nyissa ki a helyi mapát</translation>
+            <translation>Helyi mappa megnyitása</translation>
         </message>
         <message>
             <source>Open cloud folder</source>
-            <translation>Nyissa ki a felhőpultot</translation>
+            <translation>Felhőmappa megnyitása</translation>
         </message>
         <message>
             <source>Camera backup options</source>
@@ -5964,7 +5964,7 @@ Zárja be az alkalmazást, majd nyissa meg újra.</translation>
         </message>
         <message>
             <source>Save</source>
-            <translation>- A mentés</translation>
+            <translation>A mentés</translation>
         </message>
         <message>
             <source>Download limit (KiB/s)</source>
@@ -6010,7 +6010,7 @@ Zárja be az alkalmazást, majd nyissa meg újra.</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
-            <translation>Nyilvános átviteli történelem</translation>
+            <translation>Átviteli előzmények törlése</translation>
         </message>
         <message>
             <source>Clearing transfer history</source>
@@ -6022,19 +6022,19 @@ Zárja be az alkalmazást, majd nyissa meg újra.</translation>
         </message>
         <message>
             <source>Queue</source>
-            <translation>A sor</translation>
+            <translation>Várólista</translation>
         </message>
         <message>
             <source>History</source>
-            <translation>A történelem</translation>
+            <translation>Előzmények</translation>
         </message>
         <message>
             <source>Transfer type</source>
-            <translation>Transfer type</translation>
+            <translation>Átvitel típusa</translation>
         </message>
         <message>
             <source>All transfers</source>
-            <translation>All transfers</translation>
+            <translation>Összes átvitel</translation>
         </message>
         <message>
             <source>Downloads</source>
@@ -6042,11 +6042,11 @@ Zárja be az alkalmazást, majd nyissa meg újra.</translation>
         </message>
         <message>
             <source>Uploads</source>
-            <translation>Uploads</translation>
+            <translation>Feltöltések</translation>
         </message>
         <message>
             <source>Filter by filename</source>
-            <translation>Filter by filename</translation>
+            <translation>Szűrés fájlnév szerint</translation>
         </message>
         <message>
             <source>Current transfer</source>
@@ -6062,7 +6062,7 @@ Zárja be az alkalmazást, majd nyissa meg újra.</translation>
         </message>
         <message>
             <source>Cancel transfer</source>
-            <translation>A transfer törlésére</translation>
+            <translation>Átvitel megszakítása</translation>
         </message>
         <message>
             <source>The download will continue when the connection returns.</source>
@@ -6090,11 +6090,11 @@ Zárja be az alkalmazást, majd nyissa meg újra.</translation>
         </message>
         <message>
             <source>Queued</source>
-            <translation>A sorban</translation>
+            <translation>Várólistán</translation>
         </message>
         <message>
             <source>No matching transfers.</source>
-            <translation>No matching transfers.</translation>
+            <translation>Nincs a szűrésnek megfelelő átvitel.</translation>
         </message>
         <message>
             <source>Finished transfers appear here.</source>
@@ -6102,7 +6102,7 @@ Zárja be az alkalmazást, majd nyissa meg újra.</translation>
         </message>
         <message>
             <source>No files in the queue.</source>
-            <translation>- Nem van aktát a sorban.</translation>
+            <translation>Nincsenek fájlok a várólistán.</translation>
         </message>
         <message>
             <source>Unlock offline storage to use the transfer queue.</source>
@@ -6149,11 +6149,11 @@ Zárja be az alkalmazást, majd nyissa meg újra.</translation>
         </message>
         <message>
             <source>Deselect this folder</source>
-            <translation>Deselect this folder</translation>
+            <translation>E mappa kijelölésének törlése</translation>
         </message>
         <message>
             <source>Select this folder</source>
-            <translation>Select this folder</translation>
+            <translation>E mappa kijelölése</translation>
         </message>
         <message>
             <source>Files and folders</source>
@@ -6165,11 +6165,11 @@ Zárja be az alkalmazást, majd nyissa meg újra.</translation>
         </message>
         <message>
             <source>Select a file up to 8 GiB.</source>
-            <translation>Select a file up to 8 GiB.</translation>
+            <translation>Válasszon legfeljebb 8 GiB méretű fájlt.</translation>
         </message>
         <message>
             <source>Open a folder to browse it, or tap its selection icon.</source>
-            <translation>Open a folder to browse it, or tap its selection icon.</translation>
+            <translation>A mappa tartalmának megtekintéséhez nyissa meg, a kijelöléséhez koppintson a kijelölés ikonjára.</translation>
         </message>
         <message>
             <source>Clear %1 selected</source>
@@ -6181,11 +6181,11 @@ Zárja be az alkalmazást, majd nyissa meg újra.</translation>
         </message>
         <message>
             <source>Deselect folder</source>
-            <translation>Deselect folder</translation>
+            <translation>Mappa kijelölésének törlése</translation>
         </message>
         <message>
             <source>Select folder</source>
-            <translation>Select folder</translation>
+            <translation>Mappa kijelölése</translation>
         </message>
     </context>
     <context>
@@ -6220,7 +6220,7 @@ Zárja be az alkalmazást, majd nyissa meg újra.</translation>
         </message>
         <message>
             <source>Previous</source>
-            <translation>Az előző</translation>
+            <translation>Előző</translation>
         </message>
         <message>
             <source>Next</source>

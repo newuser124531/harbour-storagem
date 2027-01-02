@@ -1,5 +1,20 @@
 # Changelog
 
+## 1.0.10
+
+- Revise file selection, transfer, sharing, account, and backup wording in all 46 translated catalogues. Translate previously English-only controls and messages, including the file picker and transfer filters.
+- Check that related actions have distinct labels and commonly used interface text is translated.
+
+## 1.0.9
+
+- Label encrypted copies **No dispositivo** in European Portuguese. Use **Guardar na aplicação** for retaining a copy, **Carregar** for uploads, and **Descarregar** for downloads.
+- Correct labels and status messages for offline files and folders across the translated catalogues, including messages that incorrectly described access as online.
+
+## 1.0.8
+
+- Correct search, file actions, playback, account, and synchronisation terminology across the language catalogues. Expand the European Portuguese review across interface labels and status messages.
+- Fix corrupted characters and preserve the app name, date syntax, and file-exclusion examples in every language.
+
 ## 1.0.7
 
 - Restore the preview pulley for PDFs, Office files, photos, text, and audio and video. It provides the usual Open with, download or export, and share actions where available.

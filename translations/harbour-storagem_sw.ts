@@ -76,11 +76,11 @@
         </message>
         <message>
             <source>Reset password</source>
-            <translation>Reset password</translation>
+            <translation>Weka upya nenosiri</translation>
         </message>
         <message>
             <source>Confirm account</source>
-            <translation>Tathmini ya akaunti</translation>
+            <translation>Thibitisha akaunti</translation>
         </message>
         <message>
             <source>Continue on MEGA website</source>
@@ -99,7 +99,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Kufurahisha</translation>
+            <translation>Onyesha upya</translation>
         </message>
         <message>
             <source>Contacts and notifications</source>
@@ -127,7 +127,7 @@
         </message>
         <message>
             <source>Verify fingerprint</source>
-            <translation>Kudhibitisha alama za vidole</translation>
+            <translation>Thibitisha alama ya kidijitali</translation>
         </message>
         <message>
             <source>Remove contact</source>
@@ -167,11 +167,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Zamani</translation>
+            <translation>Iliyotangulia</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Yafuatayo</translation>
+            <translation>Inayofuata</translation>
         </message>
         <message>
             <source>Nothing to show</source>
@@ -264,7 +264,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Kufurahisha</translation>
+            <translation>Onyesha upya</translation>
         </message>
         <message>
             <source>Sign out this session</source>
@@ -291,7 +291,7 @@
         </message>
         <message>
             <source>Rename</source>
-            <translation>Jina jipya</translation>
+            <translation>Badilisha jina</translation>
         </message>
         <message>
             <source>Create</source>
@@ -318,7 +318,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Kufurahisha</translation>
+            <translation>Onyesha upya</translation>
         </message>
         <message>
             <source>Deleting album</source>
@@ -326,7 +326,7 @@
         </message>
         <message>
             <source>Rename</source>
-            <translation>Jina jipya</translation>
+            <translation>Badilisha jina</translation>
         </message>
         <message>
             <source>Share public album link</source>
@@ -346,11 +346,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Zamani</translation>
+            <translation>Iliyotangulia</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Yafuatayo</translation>
+            <translation>Inayofuata</translation>
         </message>
         <message>
             <source>No albums</source>
@@ -396,7 +396,7 @@
         <name>AppUnlock</name>
         <message>
             <source>Unlock Newuser Storage M</source>
-            <translation>Kufungua Newuser Storage M</translation>
+            <translation>Fungua kufuli la Newuser Storage M</translation>
         </message>
         <message>
             <source>App passcode</source>
@@ -411,7 +411,7 @@
         <name>AppearancePage</name>
         <message>
             <source>Appearance</source>
-            <translation>Kuonekana</translation>
+            <translation>Mwonekano</translation>
         </message>
         <message>
             <source>Preview</source>
@@ -427,15 +427,15 @@
         </message>
         <message>
             <source>Background</source>
-            <translation>Historia</translation>
+            <translation>Mandharinyuma</translation>
         </message>
         <message>
             <source>Sailfish Ambience</source>
-            <translation>Mazingira ya Sailfish</translation>
+            <translation>Mandhari ya Sailfish</translation>
         </message>
         <message>
             <source>Plain</source>
-            <translation>Msaada wa kawaida</translation>
+            <translation>Rangi moja</translation>
         </message>
         <message>
             <source>List density</source>
@@ -526,7 +526,7 @@
         </message>
         <message>
             <source>Sign out</source>
-            <translation>Kujiandikisha</translation>
+            <translation>Ondoka</translation>
         </message>
         <message>
             <source>MEGA Account and Security</source>
@@ -569,7 +569,7 @@
         </message>
         <message>
             <source>Open link</source>
-            <translation>Kiungo wazi</translation>
+            <translation>Fungua kiungo</translation>
         </message>
         <message>
             <source>Send invitation</source>
@@ -589,7 +589,7 @@
         </message>
         <message>
             <source>Link password</source>
-            <translation>Link password</translation>
+            <translation>Nenosiri la kiungo</translation>
         </message>
         <message>
             <source>Access</source>
@@ -612,7 +612,7 @@
         <name>CloudBrowserPage</name>
         <message>
             <source>Cloud drive</source>
-            <translation>Cloud Drive</translation>
+            <translation>Hifadhi ya wingu</translation>
         </message>
     </context>
     <context>
@@ -627,11 +627,11 @@
         </message>
         <message>
             <source>Folder access</source>
-            <translation>Ufikiaji wa folda</translation>
+            <translation>Ruhusa za folda</translation>
         </message>
         <message>
             <source>Open public link</source>
-            <translation>Kiungo wazi kwa umma</translation>
+            <translation>Fungua kiungo cha umma</translation>
         </message>
         <message>
             <source>Details</source>
@@ -639,11 +639,11 @@
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>Tazama nakala nje ya mtandao</translation>
+            <translation>Tazama nakala ya nje ya mtandao</translation>
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>Fanya iwezekane bila ya kutumia</translation>
+            <translation>Hifadhi ili ipatikane nje ya mtandao</translation>
         </message>
         <message>
             <source>MEGA link</source>
@@ -682,11 +682,11 @@
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>Tazama nakala nje ya mtandao</translation>
+            <translation>Tazama nakala ya nje ya mtandao</translation>
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>Fanya iwezekane bila ya kutumia</translation>
+            <translation>Hifadhi ili ipatikane nje ya mtandao</translation>
         </message>
         <message>
             <source>More actions</source>
@@ -713,7 +713,7 @@
         </message>
         <message>
             <source>Favourites</source>
-            <translation>Vichwa</translation>
+            <translation>Vipendwa</translation>
         </message>
         <message>
             <source>Recent files</source>
@@ -721,11 +721,11 @@
         </message>
         <message>
             <source>Shared</source>
-            <translation>Kushiriki</translation>
+            <translation>Zilizoshirikiwa</translation>
         </message>
         <message>
             <source>Rubbish Bin</source>
-            <translation>Takataka za Takataka</translation>
+            <translation>Pipa la taka</translation>
         </message>
         <message>
             <source>Photos</source>
@@ -733,11 +733,11 @@
         </message>
         <message>
             <source>Search</source>
-            <translation>Kutafuta</translation>
+            <translation>Tafuta</translation>
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>Cloud Drive</translation>
+            <translation>Hifadhi ya wingu</translation>
         </message>
         <message>
             <source>Move within shared folder</source>
@@ -765,7 +765,7 @@
         </message>
         <message>
             <source>Upload</source>
-            <translation>Upload</translation>
+            <translation>Pakia</translation>
         </message>
         <message>
             <source>Offline</source>
@@ -777,7 +777,7 @@
         </message>
         <message>
             <source>Search cloud drive</source>
-            <translation>Tafuta gari la wingu</translation>
+            <translation>Tafuta katika hifadhi ya wingu</translation>
         </message>
         <message>
             <source>All</source>
@@ -793,7 +793,7 @@
         </message>
         <message>
             <source>Filters</source>
-            <translation>Filters</translation>
+            <translation>Vichujio</translation>
         </message>
         <message>
             <source>Videos</source>
@@ -801,11 +801,11 @@
         </message>
         <message>
             <source>Incoming</source>
-            <translation>Kuingia</translation>
+            <translation>Zilizoshirikiwa nawe</translation>
         </message>
         <message>
             <source>Outgoing</source>
-            <translation>Kuondoka</translation>
+            <translation>Ulizoshiriki</translation>
         </message>
         <message>
             <source>Links</source>
@@ -813,7 +813,7 @@
         </message>
         <message>
             <source>File Requests</source>
-            <translation>Maombi ya Faili</translation>
+            <translation>Maombi ya faili</translation>
         </message>
         <message>
             <source>Open a different destination folder.</source>
@@ -821,11 +821,11 @@
         </message>
         <message>
             <source>Copy here</source>
-            <translation>Copy hapa</translation>
+            <translation>Nakili hapa</translation>
         </message>
         <message>
             <source>Move here</source>
-            <translation>Kuhamia hapa</translation>
+            <translation>Hamishia hapa</translation>
         </message>
         <message>
             <source>Cancel copy or move</source>
@@ -841,7 +841,7 @@
         </message>
         <message>
             <source>No matching files</source>
-            <translation>Hakuna faili zinazofanana</translation>
+            <translation>Hakuna faili zinazolingana</translation>
         </message>
         <message>
             <source>No folders shared with you.</source>
@@ -861,15 +861,15 @@
         </message>
         <message>
             <source>Pull down to retry.</source>
-            <translation>Chukua chini kujaribu tena.</translation>
+            <translation>Vuta chini ili ujaribu tena.</translation>
         </message>
         <message>
             <source>Previous</source>
-            <translation>Zamani</translation>
+            <translation>Iliyotangulia</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Yafuatayo</translation>
+            <translation>Inayofuata</translation>
         </message>
         <message>
             <source>Load more</source>
@@ -903,7 +903,7 @@
         <name>CoverPage</name>
         <message>
             <source>Sync and backup</source>
-            <translation>Sync na Backup</translation>
+            <translation>Usawazishaji na nakala rudufu</translation>
         </message>
         <message>
             <source>Downloading</source>
@@ -915,7 +915,7 @@
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>Cloud Drive</translation>
+            <translation>Hifadhi ya wingu</translation>
         </message>
     </context>
     <context>
@@ -945,15 +945,15 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Kufurahisha</translation>
+            <translation>Onyesha upya</translation>
         </message>
         <message>
             <source>Previous</source>
-            <translation>Zamani</translation>
+            <translation>Iliyotangulia</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Yafuatayo</translation>
+            <translation>Inayofuata</translation>
         </message>
         <message>
             <source>Device Centre</source>
@@ -961,11 +961,11 @@
         </message>
         <message>
             <source>Pause backup</source>
-            <translation>Kuzuia msaada</translation>
+            <translation>Sitisha uhifadhi wa nakala rudufu</translation>
         </message>
         <message>
             <source>Resume backup</source>
-            <translation>Kuanzisha upya msaada</translation>
+            <translation>Endelea kuhifadhi nakala rudufu</translation>
         </message>
         <message>
             <source>Not initialized</source>
@@ -989,7 +989,7 @@
         </message>
         <message>
             <source>Uploads paused</source>
-            <translation>Uploads paused</translation>
+            <translation>Upakiaji umesitishwa</translation>
         </message>
         <message>
             <source>Downloads paused</source>
@@ -1012,7 +1012,7 @@
         <name>DeviceFolderPage</name>
         <message>
             <source>Choose folder</source>
-            <translation>Choose folder</translation>
+            <translation>Chagua folda</translation>
         </message>
         <message>
             <source>Use this folder</source>
@@ -1031,7 +1031,7 @@
         </message>
         <message>
             <source>Downloads</source>
-            <translation>Kupakua</translation>
+            <translation>Vipakuliwa</translation>
         </message>
         <message>
             <source>Documents</source>
@@ -1051,15 +1051,15 @@
         </message>
         <message>
             <source>Memory card</source>
-            <translation>Memory card</translation>
+            <translation>Kadi ya kumbukumbu</translation>
         </message>
         <message>
             <source>Internal storage</source>
-            <translation>Internal storage</translation>
+            <translation>Hifadhi ya ndani</translation>
         </message>
         <message>
             <source>Public</source>
-            <translation>Public</translation>
+            <translation>Folda ya umma</translation>
         </message>
     </context>
     <context>
@@ -1082,15 +1082,15 @@
         </message>
         <message>
             <source>Open local folder</source>
-            <translation>Fungua folda ya ndani</translation>
+            <translation>Fungua folda kwenye kifaa</translation>
         </message>
         <message>
             <source>Sync now</source>
-            <translation>Sync sasa</translation>
+            <translation>Sawazisha sasa</translation>
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>Download-tu sync</translation>
+            <translation>Usawazishaji wa kupakua pekee</translation>
         </message>
         <message>
             <source>Choose cloud folder</source>
@@ -1137,15 +1137,15 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Kufurahisha</translation>
+            <translation>Onyesha upya</translation>
         </message>
         <message>
             <source>Clear selection</source>
-            <translation>Uchaguzi wazi</translation>
+            <translation>Ondoa uteuzi</translation>
         </message>
         <message>
             <source>Actions</source>
-            <translation>Hatua</translation>
+            <translation>Vitendo</translation>
         </message>
         <message>
             <source>Exit selection</source>
@@ -1156,7 +1156,7 @@
         <name>DriveShortcuts</name>
         <message>
             <source>Favourites</source>
-            <translation>Vichwa</translation>
+            <translation>Vipendwa</translation>
         </message>
         <message>
             <source>Recent files</source>
@@ -1164,11 +1164,11 @@
         </message>
         <message>
             <source>Shared</source>
-            <translation>Kushiriki</translation>
+            <translation>Zilizoshirikiwa</translation>
         </message>
         <message>
             <source>Rubbish Bin</source>
-            <translation>Takataka za Takataka</translation>
+            <translation>Pipa la taka</translation>
         </message>
         <message>
             <source>Photos</source>
@@ -1203,7 +1203,7 @@
         </message>
         <message>
             <source>YYYY-MM-DDThh:mm:ssZ</source>
-            <translation>YYY-MM-DDThh:mm:ssZ</translation>
+            <translation>YYYY-MM-DDThh:mm:ssZ</translation>
         </message>
         <message>
             <source>Maximum file size in bytes</source>
@@ -1273,7 +1273,7 @@
         </message>
         <message>
             <source>Rename</source>
-            <translation>Jina jipya</translation>
+            <translation>Badilisha jina</translation>
         </message>
         <message>
             <source>Move within shared folder</source>
@@ -1301,7 +1301,7 @@
         </message>
         <message>
             <source>Cancel transfer</source>
-            <translation>Kufuta uhamisho</translation>
+            <translation>Ghairi uhamishaji</translation>
         </message>
         <message>
             <source>Empty Rubbish Bin</source>
@@ -1309,7 +1309,7 @@
         </message>
         <message>
             <source>Delete permanently</source>
-            <translation>Kufuta kabisa</translation>
+            <translation>Futa kabisa</translation>
         </message>
         <message>
             <source>Restore selected items</source>
@@ -1317,7 +1317,7 @@
         </message>
         <message>
             <source>Move to Rubbish Bin</source>
-            <translation>Husafiri Kwenye Takataka</translation>
+            <translation>Hamisha kwenye pipa la taka</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -1341,11 +1341,11 @@
         </message>
         <message>
             <source>Name A–Z</source>
-            <translation>Jina A ⁇ Z</translation>
+            <translation>Jina A–Z</translation>
         </message>
         <message>
             <source>Name Z–A</source>
-            <translation>Jina Z ⁇ A</translation>
+            <translation>Jina Z–A</translation>
         </message>
         <message>
             <source>Size</source>
@@ -1424,7 +1424,7 @@
         <name>FileRequestsPage</name>
         <message>
             <source>File Requests</source>
-            <translation>Maombi ya Faili</translation>
+            <translation>Maombi ya faili</translation>
         </message>
         <message>
             <source>Tap a request to check and copy its upload link.</source>
@@ -1475,11 +1475,11 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Kufurahisha</translation>
+            <translation>Onyesha upya</translation>
         </message>
         <message>
             <source>Folder access</source>
-            <translation>Ufikiaji wa folda</translation>
+            <translation>Ruhusa za folda</translation>
         </message>
         <message>
             <source>Invite someone</source>
@@ -1507,11 +1507,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Zamani</translation>
+            <translation>Iliyotangulia</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Yafuatayo</translation>
+            <translation>Inayofuata</translation>
         </message>
     </context>
     <context>
@@ -1561,11 +1561,11 @@
         </message>
         <message>
             <source>Make folder available offline</source>
-            <translation>Fanya folda iwepo bila ya mtandao</translation>
+            <translation>Hifadhi folda ili ipatikane nje ya mtandao</translation>
         </message>
         <message>
             <source>Unlock encrypted offline storage first</source>
-            <translation>Kufungua kuhifadhi nje ya mtandao kwanza</translation>
+            <translation>Fungua kwanza hifadhi iliyosimbwa ya nje ya mtandao</translation>
         </message>
         <message>
             <source>Download folder</source>
@@ -1577,7 +1577,7 @@
         </message>
         <message>
             <source>File Requests</source>
-            <translation>Maombi ya Faili</translation>
+            <translation>Maombi ya faili</translation>
         </message>
         <message>
             <source>Import MEGA link</source>
@@ -1596,7 +1596,7 @@
         </message>
         <message>
             <source>Upload</source>
-            <translation>Upload</translation>
+            <translation>Pakia</translation>
         </message>
         <message>
             <source>Download</source>
@@ -1620,7 +1620,7 @@
         </message>
         <message>
             <source>Downloads</source>
-            <translation>Kupakua</translation>
+            <translation>Vipakuliwa</translation>
         </message>
         <message>
             <source>Newuser Storage M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
@@ -1631,7 +1631,7 @@
         <name>ItemActionsPage</name>
         <message>
             <source>Actions</source>
-            <translation>Hatua</translation>
+            <translation>Vitendo</translation>
         </message>
         <message>
             <source>Details</source>
@@ -1651,7 +1651,7 @@
         </message>
         <message>
             <source>Open local folder</source>
-            <translation>Fungua folda ya ndani</translation>
+            <translation>Fungua folda kwenye kifaa</translation>
         </message>
         <message>
             <source>Preview</source>
@@ -1663,19 +1663,19 @@
         </message>
         <message>
             <source>Open with…</source>
-            <translation>Fungua na...</translation>
+            <translation>Fungua kwa…</translation>
         </message>
         <message>
             <source>Add to transfer queue</source>
-            <translation>Ongeza kwa kuhamisha mstari</translation>
+            <translation>Ongeza kwenye foleni ya uhamishaji</translation>
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>Tazama nakala nje ya mtandao</translation>
+            <translation>Tazama nakala ya nje ya mtandao</translation>
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>Fanya iwezekane bila ya kutumia</translation>
+            <translation>Hifadhi ili ipatikane nje ya mtandao</translation>
         </message>
         <message>
             <source>Requires a remembered sign-in with offline storage</source>
@@ -1711,7 +1711,7 @@
         </message>
         <message>
             <source>Folder access</source>
-            <translation>Ufikiaji wa folda</translation>
+            <translation>Ruhusa za folda</translation>
         </message>
         <message>
             <source>Share file…</source>
@@ -1719,7 +1719,7 @@
         </message>
         <message>
             <source>Open public link</source>
-            <translation>Kiungo wazi kwa umma</translation>
+            <translation>Fungua kiungo cha umma</translation>
         </message>
         <message>
             <source>Create public link</source>
@@ -1731,7 +1731,7 @@
         </message>
         <message>
             <source>Rename</source>
-            <translation>Jina jipya</translation>
+            <translation>Badilisha jina</translation>
         </message>
         <message>
             <source>Move within shared folder</source>
@@ -1755,7 +1755,7 @@
         </message>
         <message>
             <source>Move to Rubbish Bin</source>
-            <translation>Husafiri Kwenye Takataka</translation>
+            <translation>Hamisha kwenye pipa la taka</translation>
         </message>
         <message>
             <source>Moving to Rubbish Bin</source>
@@ -1763,7 +1763,7 @@
         </message>
         <message>
             <source>Restore to original folder</source>
-            <translation>Rudi kwenye folda ya awali</translation>
+            <translation>Rejesha katika folda ya awali</translation>
         </message>
         <message>
             <source>Restore to cloud root</source>
@@ -1771,7 +1771,7 @@
         </message>
         <message>
             <source>Delete permanently</source>
-            <translation>Kufuta kabisa</translation>
+            <translation>Futa kabisa</translation>
         </message>
     </context>
     <context>
@@ -1866,7 +1866,7 @@
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>Tazama nakala nje ya mtandao</translation>
+            <translation>Tazama nakala ya nje ya mtandao</translation>
         </message>
     </context>
     <context>
@@ -1877,7 +1877,7 @@
         </message>
         <message>
             <source>Close and reopen Newuser Storage M to apply a new language.</source>
-            <translation>Funga na ufungue tena Newuser Storage M ili kutumia lugha mpya.</translation>
+            <translation>Funga na ufungue Newuser Storage M tena ili kutumia lugha mpya.</translation>
         </message>
         <message>
             <source>Follow Sailfish language</source>
@@ -1978,7 +1978,7 @@
         </message>
         <message>
             <source>Open Newuser Storage M</source>
-            <translation>Open Newuser Storage M</translation>
+            <translation>Fungua Newuser Storage M</translation>
         </message>
         <message>
             <source>Cannot disable core dumps (errno %1). No login attempted.</source>
@@ -2046,7 +2046,7 @@
         </message>
         <message>
             <source>Downloading selected file. Keep Newuser Storage M open.</source>
-            <translation>Kupakua faili ya kuchagua.</translation>
+            <translation>Inapakua faili iliyochaguliwa. Wacha Newuser Storage M ikiwa wazi.</translation>
         </message>
         <message>
             <source>Downloading…</source>
@@ -2106,7 +2106,7 @@
         </message>
         <message>
             <source>Uploading selected file to the displayed folder. Keep Newuser Storage M open.</source>
-            <translation>Uploading faili ya kuchagua kwenye folda kuonyeshwa. Kuweka Newuser Storage M wazi.</translation>
+            <translation>Inapakia faili iliyochaguliwa kwenye folda iliyoonyeshwa. Wacha Newuser Storage M ikiwa wazi.</translation>
         </message>
         <message>
             <source>Uploading…</source>
@@ -2118,11 +2118,11 @@
         </message>
         <message>
             <source>Creating folder. Keep Newuser Storage M open.</source>
-            <translation>Kujenga folda. kuweka Newuser Storage M wazi.</translation>
+            <translation>Inaunda folda. Wacha Newuser Storage M ikiwa wazi.</translation>
         </message>
         <message>
             <source>Updating cloud item. Keep Newuser Storage M open.</source>
-            <translation>Updating wingu kipengele.</translation>
+            <translation>Inasasisha kipengee kwenye wingu. Wacha Newuser Storage M ikiwa wazi.</translation>
         </message>
         <message>
             <source>Enter a valid new name.</source>
@@ -2429,11 +2429,11 @@
         </message>
         <message>
             <source>%1–%2 · more results</source>
-            <translation>%1 ⁇ %2 · zaidi matokeo</translation>
+            <translation>%1–%2 · zaidi matokeo</translation>
         </message>
         <message>
             <source>%1–%2 of %3 items</source>
-            <translation>%1 ⁇ %2 ya vifungu %3</translation>
+            <translation>%1–%2 ya vifungu %3</translation>
         </message>
         <message>
             <source>Folder</source>
@@ -2469,7 +2469,7 @@
         </message>
         <message>
             <source>Updating selected cloud item(s). Keep Newuser Storage M open.</source>
-            <translation>Kusasisha kuchagua wingu kipengele ((s). Kuweka Newuser Storage M wazi.</translation>
+            <translation>Inasasisha vipengee vilivyochaguliwa kwenye wingu. Wacha Newuser Storage M ikiwa wazi.</translation>
         </message>
         <message>
             <source>Name Z-A</source>
@@ -2591,7 +2591,7 @@
         </message>
         <message>
             <source>Reconnect the memory card or restore the offline storage folder.</source>
-            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
+            <translation>Unganisha kadi ya kumbukumbu tena au rejesha folda ya hifadhi ya nje ya mtandao.</translation>
         </message>
         <message>
             <source>Encrypted copies are stored on this device.</source>
@@ -2639,7 +2639,7 @@
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>Ondoa kuingia kuhifadhiwa</translation>
+            <translation>Ondoa taarifa za kuingia zilizohifadhiwa</translation>
         </message>
         <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
@@ -2923,7 +2923,7 @@
         </message>
         <message>
             <source>Sync paused. Reopen Newuser Storage M to retry.</source>
-            <translation>Sync imeacha, fungua tena Newuser Storage M ili ujaribu tena.</translation>
+            <translation>Usawazishaji umesitishwa. Fungua Newuser Storage M tena ili kujaribu tena.</translation>
         </message>
         <message>
             <source>Could not prepare the encrypted file.</source>
@@ -2935,11 +2935,11 @@
         </message>
         <message>
             <source>The cloud file could not be found. The previous offline copy is kept.</source>
-            <translation>Faili ya wingu haikuweza kupatikana. nakala ya awali offline ni kuhifadhiwa.</translation>
+            <translation>Faili haikupatikana kwenye hifadhi ya wingu. Nakala ya awali ya kutumia nje ya mtandao imehifadhiwa.</translation>
         </message>
         <message>
             <source>Offline copy up to date.</source>
-            <translation>Uandishi wa nje ya mtandao hadi sasa.</translation>
+            <translation>Nakala ya nje ya mtandao imesasishwa.</translation>
         </message>
         <message>
             <source>Could not save the encrypted offline copy.</source>
@@ -3007,7 +3007,7 @@
         </message>
         <message>
             <source>Choose readable files or folders with distinct names.</source>
-            <translation>Choose readable files or folders with distinct names.</translation>
+            <translation>Chagua faili au folda zinazoweza kusomwa na zenye majina tofauti.</translation>
         </message>
         <message>
             <source>Resume or remove the interrupted folder copy in Transfers.</source>
@@ -3015,11 +3015,11 @@
         </message>
         <message>
             <source>Upload selection complete.</source>
-            <translation>Upload selection complete.</translation>
+            <translation>Vipengee vilivyoteuliwa vimepakiwa.</translation>
         </message>
         <message>
             <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
-            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
+            <translation>Upakiaji umesimama. Vipengee vilivyokuwa tayari vimepakiwa vimehifadhiwa. Teua vilivyosalia ili ujaribu tena.</translation>
         </message>
         <message>
             <source>Sailfish Share opened Newuser Storage M without delivering a file. Try sharing from Documents or Downloads.</source>
@@ -3263,7 +3263,7 @@
         </message>
         <message>
             <source>Sync paused. Reopen Newuser Storage M to try again.</source>
-            <translation>Sync imefungwa, fungua tena Newuser Storage M ili ujaribu tena.</translation>
+            <translation>Usawazishaji umesitishwa. Fungua Newuser Storage M tena ili kujaribu tena.</translation>
         </message>
         <message>
             <source>Folder copy finished. %1 file(s) transferred, %2 item(s) need review.</source>
@@ -3598,7 +3598,7 @@
         </message>
         <message>
             <source>Public link expiry updated.</source>
-            <translation>Kiungo cha umma updated.</translation>
+            <translation>Muda wa kuisha kwa kiungo cha umma umesasishwa.</translation>
         </message>
         <message>
             <source>Folder access granted or invitation sent.</source>
@@ -3618,7 +3618,7 @@
         </message>
         <message>
             <source>The default download folder is unavailable.</source>
-            <translation>The default download folder is unavailable.</translation>
+            <translation>Folda chaguomsingi ya vipakuliwa haipatikani.</translation>
         </message>
         <message>
             <source>The protected queue holds up to %1 items. Reduce the selection or run the queue.</source>
@@ -3713,11 +3713,11 @@
         </message>
         <message>
             <source>The queued download folder is unavailable.</source>
-            <translation>The queued download folder is unavailable.</translation>
+            <translation>Folda lengwa ya upakuaji ulio kwenye foleni haipatikani.</translation>
         </message>
         <message>
             <source>Could not prepare the queued download in its destination folder.</source>
-            <translation>Could not prepare the queued download in its destination folder.</translation>
+            <translation>Haikuwezekana kuandaa upakuaji ulio kwenye foleni katika folda lengwa.</translation>
         </message>
         <message>
             <source>Could not prepare the queued download.</source>
@@ -3763,7 +3763,7 @@
         </message>
         <message>
             <source>Saved in the destination folder</source>
-            <translation>Saved in the destination folder</translation>
+            <translation>Imehifadhiwa katika folda lengwa</translation>
         </message>
         <message>
             <source>The transfer stopped or could not be saved.</source>
@@ -3787,7 +3787,7 @@
         </message>
         <message>
             <source>Could not save the file in the destination folder.</source>
-            <translation>Could not save the file in the destination folder.</translation>
+            <translation>Faili haikuweza kuhifadhiwa katika folda lengwa.</translation>
         </message>
         <message>
             <source>Could not clear private transfer staging.</source>
@@ -3959,7 +3959,7 @@
         </message>
         <message>
             <source>Newuser Storage M is locked.</source>
-            <translation>Newuser Storage M ni kufungwa.</translation>
+            <translation>Newuser Storage M imefungwa kwa kufuli.</translation>
         </message>
         <message>
             <source>Loading your MEGA file tree timed out. Try again.</source>
@@ -3986,7 +3986,7 @@
         <name>LiveAccountPage</name>
         <message>
             <source>Cloud drive</source>
-            <translation>Cloud Drive</translation>
+            <translation>Hifadhi ya wingu</translation>
         </message>
         <message>
             <source>Create MEGA account</source>
@@ -4010,7 +4010,7 @@
         </message>
         <message>
             <source>Newuser Storage M</source>
-            <translation>Samaki wa juu</translation>
+            <translation>Newuser Storage M</translation>
         </message>
         <message>
             <source>Sign in to upload your shared files.</source>
@@ -4018,7 +4018,7 @@
         </message>
         <message>
             <source>Retry saved sign-in</source>
-            <translation>Jaribu tena kuingia salama</translation>
+            <translation>Jaribu tena kwa taarifa zilizohifadhiwa za kuingia</translation>
         </message>
         <message>
             <source>Use password instead</source>
@@ -4026,11 +4026,11 @@
         </message>
         <message>
             <source>Use saved sign-in</source>
-            <translation>Tumia kuingia kwa kuhifadhiwa</translation>
+            <translation>Tumia taarifa za kuingia zilizohifadhiwa</translation>
         </message>
         <message>
             <source>Sign in with password</source>
-            <translation>Ingia kwa kutumia password</translation>
+            <translation>Ingia kwa nenosiri</translation>
         </message>
         <message>
             <source>Email address</source>
@@ -4046,7 +4046,7 @@
         </message>
         <message>
             <source>Sign in</source>
-            <translation>Saini katika</translation>
+            <translation>Ingia</translation>
         </message>
         <message>
             <source>Authentication code</source>
@@ -4062,7 +4062,7 @@
         </message>
         <message>
             <source>Clean up saved profile</source>
-            <translation>Safisha wasifu uliohifadhiwa</translation>
+            <translation>Ondoa wasifu uliohifadhiwa</translation>
         </message>
         <message>
             <source>Start a fresh sign-in</source>
@@ -4070,7 +4070,7 @@
         </message>
         <message>
             <source>Offline files</source>
-            <translation>Faili nje ya mtandao</translation>
+            <translation>Faili za nje ya mtandao</translation>
         </message>
         <message>
             <source>MEGA accounts</source>
@@ -4082,7 +4082,7 @@
         </message>
         <message>
             <source>Sign out</source>
-            <translation>Kujiandikisha</translation>
+            <translation>Ondoka</translation>
         </message>
     </context>
     <context>
@@ -4101,11 +4101,11 @@
         </message>
         <message>
             <source>Pause</source>
-            <translation>Kupumzika</translation>
+            <translation>Sitisha kwa muda</translation>
         </message>
         <message>
             <source>Play</source>
-            <translation>Kucheza</translation>
+            <translation>Cheza</translation>
         </message>
         <message>
             <source>Forward 15 seconds</source>
@@ -4136,7 +4136,7 @@
         </message>
         <message>
             <source>This video could not be played here. Try opening it in Sailfish.</source>
-            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
+            <translation>Video hii haikuweza kuchezwa hapa. Jaribu kuifungua katika Sailfish.</translation>
         </message>
         <message>
             <source>This file could not be opened in Newuser Storage M.</source>
@@ -4144,7 +4144,7 @@
         </message>
         <message>
             <source>Open with…</source>
-            <translation>Fungua na...</translation>
+            <translation>Fungua kwa…</translation>
         </message>
     </context>
     <context>
@@ -4205,15 +4205,15 @@
         </message>
         <message>
             <source>Actions</source>
-            <translation>Hatua</translation>
+            <translation>Vitendo</translation>
         </message>
         <message>
             <source>Preview in Newuser Storage M</source>
-            <translation>Maoni ya awali katika Newuser Storage M</translation>
+            <translation>Hakiki katika Newuser Storage M</translation>
         </message>
         <message>
             <source>Open with…</source>
-            <translation>Fungua na...</translation>
+            <translation>Fungua kwa…</translation>
         </message>
         <message>
             <source>Save a copy</source>
@@ -4221,7 +4221,7 @@
         </message>
         <message>
             <source>Export and share</source>
-            <translation>Uuzaji na ushiriki</translation>
+            <translation>Hamisha na shiriki</translation>
         </message>
         <message>
             <source>Save edited copy to vault</source>
@@ -4233,7 +4233,7 @@
         </message>
         <message>
             <source>Sync now</source>
-            <translation>Sync sasa</translation>
+            <translation>Sawazisha sasa</translation>
         </message>
         <message>
             <source>Export folder to Downloads</source>
@@ -4241,22 +4241,22 @@
         </message>
         <message>
             <source>Exporting offline folder</source>
-            <translation>Kupeleka nje folda nje ya mtandao</translation>
+            <translation>Inahamisha folda ya nje ya mtandao</translation>
         </message>
         <message>
             <source>Remove offline copy</source>
-            <translation>Ondoa nakala bila ya mtandao</translation>
+            <translation>Ondoa nakala ya nje ya mtandao</translation>
         </message>
         <message>
             <source>Removing offline copy</source>
-            <translation>Kuondoa nakala nje ya mtandao</translation>
+            <translation>Inaondoa nakala ya nje ya mtandao</translation>
         </message>
     </context>
     <context>
         <name>OfflineLimitDialog</name>
         <message>
             <source>Offline storage</source>
-            <translation>Uhifadhi nje ya mtandao</translation>
+            <translation>Hifadhi ya nje ya mtandao</translation>
         </message>
         <message>
             <source>Save</source>
@@ -4272,11 +4272,11 @@
         </message>
         <message>
             <source>Choose a storage folder</source>
-            <translation>Choose a storage folder</translation>
+            <translation>Chagua folda ya kuhifadhi</translation>
         </message>
         <message>
             <source>Internal storage</source>
-            <translation>Internal storage</translation>
+            <translation>Hifadhi ya ndani</translation>
         </message>
         <message>
             <source>Maximum saved data</source>
@@ -4292,7 +4292,7 @@
         </message>
         <message>
             <source>Saved offline</source>
-            <translation>Imehifadhiwa nje ya mtandao</translation>
+            <translation>Imehifadhiwa kwa matumizi nje ya mtandao</translation>
         </message>
         <message>
             <source>Available on %1</source>
@@ -4303,7 +4303,7 @@
         <name>OfflinePage</name>
         <message>
             <source>All files</source>
-            <translation>All files</translation>
+            <translation>Faili zote</translation>
         </message>
         <message>
             <source>Photos</source>
@@ -4335,7 +4335,7 @@
         </message>
         <message>
             <source>Search offline files</source>
-            <translation>Tafuta faili nje ya mtandao</translation>
+            <translation>Tafuta faili za nje ya mtandao</translation>
         </message>
         <message>
             <source>Clear search</source>
@@ -4343,7 +4343,7 @@
         </message>
         <message>
             <source>Sync now</source>
-            <translation>Sync sasa</translation>
+            <translation>Sawazisha sasa</translation>
         </message>
         <message>
             <source>Export folder to Downloads</source>
@@ -4351,19 +4351,19 @@
         </message>
         <message>
             <source>Exporting offline folder</source>
-            <translation>Kupeleka nje folda nje ya mtandao</translation>
+            <translation>Inahamisha folda ya nje ya mtandao</translation>
         </message>
         <message>
             <source>Remove offline copy</source>
-            <translation>Ondoa nakala bila ya mtandao</translation>
+            <translation>Ondoa nakala ya nje ya mtandao</translation>
         </message>
         <message>
             <source>Removing offline copy</source>
-            <translation>Kuondoa nakala nje ya mtandao</translation>
+            <translation>Inaondoa nakala ya nje ya mtandao</translation>
         </message>
         <message>
             <source>Copy diagnostic report</source>
-            <translation>Nakili ya ripoti ya utambuzi</translation>
+            <translation>Nakili ripoti ya uchunguzi</translation>
         </message>
         <message>
             <source>Offline</source>
@@ -4375,15 +4375,15 @@
         </message>
         <message>
             <source>Sync and backup</source>
-            <translation>Sync na Backup</translation>
+            <translation>Usawazishaji na nakala rudufu</translation>
         </message>
         <message>
             <source>Offline storage</source>
-            <translation>Uhifadhi nje ya mtandao</translation>
+            <translation>Hifadhi ya nje ya mtandao</translation>
         </message>
         <message>
             <source>Unlock offline storage</source>
-            <translation>Kufungua uhifadhi nje ya mtandao</translation>
+            <translation>Fungua hifadhi ya nje ya mtandao</translation>
         </message>
         <message>
             <source>Remember sign-in</source>
@@ -4395,7 +4395,7 @@
         </message>
         <message>
             <source>No matching offline files.</source>
-            <translation>Hakuna faili zinazofanana nje ya mtandao.</translation>
+            <translation>Hakuna faili za nje ya mtandao zinazolingana na utafutaji.</translation>
         </message>
         <message>
             <source>Nothing here yet.</source>
@@ -4410,11 +4410,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Zamani</translation>
+            <translation>Iliyotangulia</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Yafuatayo</translation>
+            <translation>Inayofuata</translation>
         </message>
         <message>
             <source>Text preview</source>
@@ -4429,11 +4429,11 @@
         <name>PasteDialog</name>
         <message>
             <source>Copy here</source>
-            <translation>Copy hapa</translation>
+            <translation>Nakili hapa</translation>
         </message>
         <message>
             <source>Move here</source>
-            <translation>Kuhamia hapa</translation>
+            <translation>Hamishia hapa</translation>
         </message>
         <message>
             <source>If a name already exists</source>
@@ -4488,7 +4488,7 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Zamani</translation>
+            <translation>Iliyotangulia</translation>
         </message>
         <message>
             <source>%1 of %2</source>
@@ -4496,15 +4496,15 @@
         </message>
         <message>
             <source>Next</source>
-            <translation>Yafuatayo</translation>
+            <translation>Inayofuata</translation>
         </message>
         <message>
             <source>Continuous</source>
-            <translation>Continuous</translation>
+            <translation>Kusogeza mfululizo</translation>
         </message>
         <message>
             <source>Single page</source>
-            <translation>Single page</translation>
+            <translation>Ukurasa mmoja</translation>
         </message>
     </context>
     <context>
@@ -4551,7 +4551,7 @@
         </message>
         <message>
             <source>Trial</source>
-            <translation>Majaribio</translation>
+            <translation>Kipindi cha majaribio</translation>
         </message>
         <message>
             <source>Manage on Google Play</source>
@@ -4586,7 +4586,7 @@
         <name>ProfileCleanupDialog</name>
         <message>
             <source>Clean up saved profile</source>
-            <translation>Safisha wasifu uliohifadhiwa</translation>
+            <translation>Ondoa wasifu uliohifadhiwa</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -4617,7 +4617,7 @@
         </message>
         <message>
             <source>Parent folder</source>
-            <translation>Folda mzazi</translation>
+            <translation>Folda ya ngazi ya juu</translation>
         </message>
         <message>
             <source>Public MEGA link</source>
@@ -4641,11 +4641,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Zamani</translation>
+            <translation>Iliyotangulia</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Yafuatayo</translation>
+            <translation>Inayofuata</translation>
         </message>
     </context>
     <context>
@@ -4668,23 +4668,23 @@
         </message>
         <message>
             <source>Lite</source>
-            <translation>Kiasi kidogo</translation>
+            <translation>Lite</translation>
         </message>
         <message>
             <source>Starter</source>
-            <translation>Kuanza</translation>
+            <translation>Starter</translation>
         </message>
         <message>
             <source>Basic</source>
-            <translation>Msingi</translation>
+            <translation>Basic</translation>
         </message>
         <message>
             <source>Essential</source>
-            <translation>Muhimu</translation>
+            <translation>Essential</translation>
         </message>
         <message>
             <source>Business</source>
-            <translation>Biashara</translation>
+            <translation>Business</translation>
         </message>
         <message>
             <source>Pro Flexi</source>
@@ -4715,15 +4715,15 @@
         </message>
         <message>
             <source>Downloads</source>
-            <translation>Kupakua</translation>
+            <translation>Vipakuliwa</translation>
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>Cloud Drive</translation>
+            <translation>Hifadhi ya wingu</translation>
         </message>
         <message>
             <source>To</source>
-            <translation>To</translation>
+            <translation>Inaenda</translation>
         </message>
         <message>
             <source>Status</source>
@@ -4739,7 +4739,7 @@
         </message>
         <message>
             <source>Queued</source>
-            <translation>Kuandamana</translation>
+            <translation>Kwenye foleni</translation>
         </message>
         <message>
             <source>Discard saved download progress</source>
@@ -4925,7 +4925,7 @@
         <name>RememberedSignInPage</name>
         <message>
             <source>Unlock offline storage</source>
-            <translation>Kufungua uhifadhi nje ya mtandao</translation>
+            <translation>Fungua hifadhi ya nje ya mtandao</translation>
         </message>
         <message>
             <source>Remember sign-in</source>
@@ -4949,7 +4949,7 @@
         </message>
         <message>
             <source>Open Offline files</source>
-            <translation>Fungua faili nje ya mtandao</translation>
+            <translation>Fungua faili za nje ya mtandao</translation>
         </message>
         <message>
             <source>Reconnect to MEGA</source>
@@ -4961,7 +4961,7 @@
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>Ondoa kuingia kuhifadhiwa</translation>
+            <translation>Ondoa taarifa za kuingia zilizohifadhiwa</translation>
         </message>
     </context>
     <context>
@@ -4996,7 +4996,7 @@
         </message>
         <message>
             <source>Downloads</source>
-            <translation>Kupakua</translation>
+            <translation>Vipakuliwa</translation>
         </message>
         <message>
             <source>Use default folder</source>
@@ -5077,7 +5077,7 @@
         <name>SearchOptionsDialog</name>
         <message>
             <source>Search options</source>
-            <translation>Chaguzi za utafutaji</translation>
+            <translation>Chaguo za utafutaji</translation>
         </message>
         <message>
             <source>Apply</source>
@@ -5089,7 +5089,7 @@
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>Cloud Drive</translation>
+            <translation>Hifadhi ya wingu</translation>
         </message>
         <message>
             <source>Incoming shares</source>
@@ -5244,7 +5244,7 @@
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>Fanya iwezekane bila ya kutumia</translation>
+            <translation>Hifadhi ili ipatikane nje ya mtandao</translation>
         </message>
         <message>
             <source>Add to favourites</source>
@@ -5256,7 +5256,7 @@
         </message>
         <message>
             <source>Move to Rubbish Bin</source>
-            <translation>Husafiri Kwenye Takataka</translation>
+            <translation>Hamisha kwenye pipa la taka</translation>
         </message>
         <message>
             <source>Restore to original folders</source>
@@ -5268,7 +5268,7 @@
         </message>
         <message>
             <source>Delete permanently</source>
-            <translation>Kufuta kabisa</translation>
+            <translation>Futa kabisa</translation>
         </message>
         <message>
             <source>Items</source>
@@ -5287,11 +5287,11 @@
         </message>
         <message>
             <source>Clear</source>
-            <translation>Clear</translation>
+            <translation>Ondoa</translation>
         </message>
         <message>
             <source>Actions</source>
-            <translation>Hatua</translation>
+            <translation>Vitendo</translation>
         </message>
     </context>
     <context>
@@ -5306,11 +5306,11 @@
         </message>
         <message>
             <source>Sign out</source>
-            <translation>Kujiandikisha</translation>
+            <translation>Ondoka</translation>
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>Ondoa kuingia kuhifadhiwa</translation>
+            <translation>Ondoa taarifa za kuingia zilizohifadhiwa</translation>
         </message>
         <message>
             <source>Confirm</source>
@@ -5333,7 +5333,7 @@
         </message>
         <message>
             <source>Copy diagnostic report</source>
-            <translation>Nakili ya ripoti ya utambuzi</translation>
+            <translation>Nakili ripoti ya uchunguzi</translation>
         </message>
         <message>
             <source>Settings</source>
@@ -5341,7 +5341,7 @@
         </message>
         <message>
             <source>Appearance</source>
-            <translation>Kuonekana</translation>
+            <translation>Mwonekano</translation>
         </message>
         <message>
             <source>Storage</source>
@@ -5368,7 +5368,7 @@
         </message>
         <message>
             <source>Copy link</source>
-            <translation>Kiungo nakala</translation>
+            <translation>Nakili kiungo</translation>
         </message>
         <message>
             <source>Share link</source>
@@ -5415,7 +5415,7 @@
         </message>
         <message>
             <source>Parent folder</source>
-            <translation>Folda mzazi</translation>
+            <translation>Folda ya ngazi ya juu</translation>
         </message>
         <message>
             <source>Retry loading the folder</source>
@@ -5423,11 +5423,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Zamani</translation>
+            <translation>Iliyotangulia</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Yafuatayo</translation>
+            <translation>Inayofuata</translation>
         </message>
         <message>
             <source>Discard shared files</source>
@@ -5453,15 +5453,15 @@ Funga programu kisha uifungue tena.</translation>
         </message>
         <message>
             <source>Default download folder</source>
-            <translation>Default download folder</translation>
+            <translation>Folda chaguomsingi ya vipakuliwa</translation>
         </message>
         <message>
             <source>Downloads</source>
-            <translation>Kupakua</translation>
+            <translation>Vipakuliwa</translation>
         </message>
         <message>
             <source>Default sync folder</source>
-            <translation>Default sync folder</translation>
+            <translation>Folda chaguomsingi ya kusawazisha</translation>
         </message>
         <message>
             <source>Documents/Newuser Storage M</source>
@@ -5469,15 +5469,15 @@ Funga programu kisha uifungue tena.</translation>
         </message>
         <message>
             <source>Reset default folders</source>
-            <translation>Reset default folders</translation>
+            <translation>Rejesha folda chaguomsingi</translation>
         </message>
         <message>
             <source>Offline storage</source>
-            <translation>Uhifadhi nje ya mtandao</translation>
+            <translation>Hifadhi ya nje ya mtandao</translation>
         </message>
         <message>
             <source>Unlock offline storage</source>
-            <translation>Kufungua uhifadhi nje ya mtandao</translation>
+            <translation>Fungua hifadhi ya nje ya mtandao</translation>
         </message>
         <message>
             <source>Transfers</source>
@@ -5531,7 +5531,7 @@ Funga programu kisha uifungue tena.</translation>
         <name>SyncConfigDialog</name>
         <message>
             <source>Camera backup</source>
-            <translation>Kamera ya usaidizi</translation>
+            <translation>Nakala rudufu ya kamera</translation>
         </message>
         <message>
             <source>Set up sync</source>
@@ -5547,7 +5547,7 @@ Funga programu kisha uifungue tena.</translation>
         </message>
         <message>
             <source>Two-way sync</source>
-            <translation>Uhariri wa pande mbili</translation>
+            <translation>Usawazishaji wa pande mbili</translation>
         </message>
         <message>
             <source>Upload-only folder backup</source>
@@ -5555,11 +5555,11 @@ Funga programu kisha uifungue tena.</translation>
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>Download-tu sync</translation>
+            <translation>Usawazishaji wa kupakua pekee</translation>
         </message>
         <message>
             <source>Choose device or memory card folder</source>
-            <translation>Choose device or memory card folder</translation>
+            <translation>Chagua folda kwenye kifaa au kadi ya kumbukumbu</translation>
         </message>
         <message>
             <source>Camera roll</source>
@@ -5752,7 +5752,7 @@ Funga programu kisha uifungue tena.</translation>
         </message>
         <message>
             <source>5–1440 minutes</source>
-            <translation>5 ⁇ 1440 dakika</translation>
+            <translation>5–1440 dakika</translation>
         </message>
         <message>
             <source>Wi-Fi only for automatic runs</source>
@@ -5764,7 +5764,7 @@ Funga programu kisha uifungue tena.</translation>
         </message>
         <message>
             <source>*.tmp, cache, thumbs-*</source>
-            <translation>*Tmp, cache, vidole-*</translation>
+            <translation>*.tmp, cache, thumbs-*</translation>
         </message>
         <message>
             <source>Camera backup only while charging</source>
@@ -5814,7 +5814,7 @@ Funga programu kisha uifungue tena.</translation>
         <name>SyncSettingsPage</name>
         <message>
             <source>Sync and backup</source>
-            <translation>Sync na Backup</translation>
+            <translation>Usawazishaji na nakala rudufu</translation>
         </message>
         <message>
             <source>Automatic sync</source>
@@ -5857,11 +5857,11 @@ Funga programu kisha uifungue tena.</translation>
         </message>
         <message>
             <source>Camera backup</source>
-            <translation>Kamera ya usaidizi</translation>
+            <translation>Nakala rudufu ya kamera</translation>
         </message>
         <message>
             <source>Sync and backup</source>
-            <translation>Sync na Backup</translation>
+            <translation>Usawazishaji na nakala rudufu</translation>
         </message>
         <message>
             <source>Browse Drive from Files</source>
@@ -5869,7 +5869,7 @@ Funga programu kisha uifungue tena.</translation>
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>Download-tu sync</translation>
+            <translation>Usawazishaji wa kupakua pekee</translation>
         </message>
         <message>
             <source>%1 conflicts to review</source>
@@ -5885,19 +5885,19 @@ Funga programu kisha uifungue tena.</translation>
         </message>
         <message>
             <source>Two-way sync</source>
-            <translation>Uhariri wa pande mbili</translation>
+            <translation>Usawazishaji wa pande mbili</translation>
         </message>
         <message>
             <source>Sync now</source>
-            <translation>Sync sasa</translation>
+            <translation>Sawazisha sasa</translation>
         </message>
         <message>
             <source>Open local folder</source>
-            <translation>Fungua folda ya ndani</translation>
+            <translation>Fungua folda kwenye kifaa</translation>
         </message>
         <message>
             <source>Open cloud folder</source>
-            <translation>Fungua folda ya wingu</translation>
+            <translation>Fungua folda kwenye wingu</translation>
         </message>
         <message>
             <source>Camera backup options</source>
@@ -5952,7 +5952,7 @@ Funga programu kisha uifungue tena.</translation>
         </message>
         <message>
             <source>Upload</source>
-            <translation>Upload</translation>
+            <translation>Pakia</translation>
         </message>
         <message>
             <source>Open downloaded file</source>
@@ -6017,7 +6017,7 @@ Funga programu kisha uifungue tena.</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
-            <translation>Historia ya uhamisho wazi</translation>
+            <translation>Futa historia ya uhamishaji wa faili</translation>
         </message>
         <message>
             <source>Clearing transfer history</source>
@@ -6029,7 +6029,7 @@ Funga programu kisha uifungue tena.</translation>
         </message>
         <message>
             <source>Queue</source>
-            <translation>Mstari</translation>
+            <translation>Foleni</translation>
         </message>
         <message>
             <source>History</source>
@@ -6037,23 +6037,23 @@ Funga programu kisha uifungue tena.</translation>
         </message>
         <message>
             <source>Transfer type</source>
-            <translation>Transfer type</translation>
+            <translation>Aina ya uhamishaji</translation>
         </message>
         <message>
             <source>All transfers</source>
-            <translation>All transfers</translation>
+            <translation>Uhamishaji wote</translation>
         </message>
         <message>
             <source>Downloads</source>
-            <translation>Kupakua</translation>
+            <translation>Vipakuliwa</translation>
         </message>
         <message>
             <source>Uploads</source>
-            <translation>Uploads</translation>
+            <translation>Upakiaji</translation>
         </message>
         <message>
             <source>Filter by filename</source>
-            <translation>Filter by filename</translation>
+            <translation>Chuja kwa jina la faili</translation>
         </message>
         <message>
             <source>Current transfer</source>
@@ -6069,7 +6069,7 @@ Funga programu kisha uifungue tena.</translation>
         </message>
         <message>
             <source>Cancel transfer</source>
-            <translation>Kufuta uhamisho</translation>
+            <translation>Ghairi uhamishaji</translation>
         </message>
         <message>
             <source>The download will continue when the connection returns.</source>
@@ -6097,11 +6097,11 @@ Funga programu kisha uifungue tena.</translation>
         </message>
         <message>
             <source>Queued</source>
-            <translation>Kuandamana</translation>
+            <translation>Kwenye foleni</translation>
         </message>
         <message>
             <source>No matching transfers.</source>
-            <translation>No matching transfers.</translation>
+            <translation>Hakuna uhamishaji unaolingana na kichujio.</translation>
         </message>
         <message>
             <source>Finished transfers appear here.</source>
@@ -6109,7 +6109,7 @@ Funga programu kisha uifungue tena.</translation>
         </message>
         <message>
             <source>No files in the queue.</source>
-            <translation>Hakuna faili katika foleni.</translation>
+            <translation>Hakuna faili kwenye foleni.</translation>
         </message>
         <message>
             <source>Unlock offline storage to use the transfer queue.</source>
@@ -6128,7 +6128,7 @@ Funga programu kisha uifungue tena.</translation>
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Kufurahisha</translation>
+            <translation>Onyesha upya</translation>
         </message>
         <message>
             <source>Upload to shared folder</source>
@@ -6136,7 +6136,7 @@ Funga programu kisha uifungue tena.</translation>
         </message>
         <message>
             <source>Upload</source>
-            <translation>Upload</translation>
+            <translation>Pakia</translation>
         </message>
         <message>
             <source>Upload %1</source>
@@ -6156,11 +6156,11 @@ Funga programu kisha uifungue tena.</translation>
         </message>
         <message>
             <source>Deselect this folder</source>
-            <translation>Deselect this folder</translation>
+            <translation>Ondoa folda hii kwenye uteuzi</translation>
         </message>
         <message>
             <source>Select this folder</source>
-            <translation>Select this folder</translation>
+            <translation>Teua folda hii</translation>
         </message>
         <message>
             <source>Files and folders</source>
@@ -6172,11 +6172,11 @@ Funga programu kisha uifungue tena.</translation>
         </message>
         <message>
             <source>Select a file up to 8 GiB.</source>
-            <translation>Select a file up to 8 GiB.</translation>
+            <translation>Teua faili yenye ukubwa usiozidi 8 GiB.</translation>
         </message>
         <message>
             <source>Open a folder to browse it, or tap its selection icon.</source>
-            <translation>Open a folder to browse it, or tap its selection icon.</translation>
+            <translation>Fungua folda ili kuona yaliyomo, au gusa aikoni yake ya uteuzi.</translation>
         </message>
         <message>
             <source>Clear %1 selected</source>
@@ -6188,11 +6188,11 @@ Funga programu kisha uifungue tena.</translation>
         </message>
         <message>
             <source>Deselect folder</source>
-            <translation>Deselect folder</translation>
+            <translation>Ondoa folda kwenye uteuzi</translation>
         </message>
         <message>
             <source>Select folder</source>
-            <translation>Select folder</translation>
+            <translation>Teua folda</translation>
         </message>
     </context>
     <context>
@@ -6227,11 +6227,11 @@ Funga programu kisha uifungue tena.</translation>
         </message>
         <message>
             <source>Previous</source>
-            <translation>Zamani</translation>
+            <translation>Iliyotangulia</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Yafuatayo</translation>
+            <translation>Inayofuata</translation>
         </message>
     </context>
     <context>

@@ -76,7 +76,7 @@
         </message>
         <message>
             <source>Reset password</source>
-            <translation>Pasal ulang</translation>
+            <translation>Atur ulang kata sandi</translation>
         </message>
         <message>
             <source>Confirm account</source>
@@ -99,7 +99,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Pembersihan</translation>
+            <translation>Segarkan</translation>
         </message>
         <message>
             <source>Contacts and notifications</source>
@@ -127,7 +127,7 @@
         </message>
         <message>
             <source>Verify fingerprint</source>
-            <translation>Periksa sidik jari</translation>
+            <translation>Verifikasi sidik jari</translation>
         </message>
         <message>
             <source>Remove contact</source>
@@ -151,7 +151,7 @@
         </message>
         <message>
             <source>Ignore</source>
-            <translation>- Aku tidak peduli.</translation>
+            <translation>Aku tidak peduli.</translation>
         </message>
         <message>
             <source>Send reminder</source>
@@ -167,11 +167,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Terdahulu</translation>
+            <translation>Sebelumnya</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Seterusnya</translation>
+            <translation>Berikutnya</translation>
         </message>
         <message>
             <source>Nothing to show</source>
@@ -264,7 +264,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Pembersihan</translation>
+            <translation>Segarkan</translation>
         </message>
         <message>
             <source>Sign out this session</source>
@@ -291,7 +291,7 @@
         </message>
         <message>
             <source>Rename</source>
-            <translation>Menulis nama</translation>
+            <translation>Ubah nama</translation>
         </message>
         <message>
             <source>Create</source>
@@ -318,7 +318,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Pembersihan</translation>
+            <translation>Segarkan</translation>
         </message>
         <message>
             <source>Deleting album</source>
@@ -326,7 +326,7 @@
         </message>
         <message>
             <source>Rename</source>
-            <translation>Menulis nama</translation>
+            <translation>Ubah nama</translation>
         </message>
         <message>
             <source>Share public album link</source>
@@ -346,11 +346,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Terdahulu</translation>
+            <translation>Sebelumnya</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Seterusnya</translation>
+            <translation>Berikutnya</translation>
         </message>
         <message>
             <source>No albums</source>
@@ -396,7 +396,7 @@
         <name>AppUnlock</name>
         <message>
             <source>Unlock Newuser Storage M</source>
-            <translation>Unlock Newuser Storage M</translation>
+            <translation>Buka kunci Newuser Storage M</translation>
         </message>
         <message>
             <source>App passcode</source>
@@ -411,7 +411,7 @@
         <name>AppearancePage</name>
         <message>
             <source>Appearance</source>
-            <translation>Penampilan</translation>
+            <translation>Tampilan</translation>
         </message>
         <message>
             <source>Preview</source>
@@ -423,7 +423,7 @@
         </message>
         <message>
             <source>Folder</source>
-            <translation>Pemasang</translation>
+            <translation>Folder</translation>
         </message>
         <message>
             <source>Background</source>
@@ -431,11 +431,11 @@
         </message>
         <message>
             <source>Sailfish Ambience</source>
-            <translation>Suhu ikan sail</translation>
+            <translation>Ambience Sailfish</translation>
         </message>
         <message>
             <source>Plain</source>
-            <translation>Tanah</translation>
+            <translation>Warna polos</translation>
         </message>
         <message>
             <source>List density</source>
@@ -502,7 +502,7 @@
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>ingat sign-in</translation>
+            <translation>Ingat info masuk</translation>
         </message>
         <message>
             <source>Saved on this device</source>
@@ -514,7 +514,7 @@
         </message>
         <message>
             <source>Device Centre</source>
-            <translation>Papan perangkat</translation>
+            <translation>Pusat perangkat</translation>
         </message>
         <message>
             <source>Password and two-factor authentication</source>
@@ -526,7 +526,7 @@
         </message>
         <message>
             <source>Sign out</source>
-            <translation>Tuliskan keluar</translation>
+            <translation>Keluar</translation>
         </message>
         <message>
             <source>MEGA Account and Security</source>
@@ -534,7 +534,7 @@
         </message>
         <message>
             <source>MEGA accounts</source>
-            <translation>MEGA akun</translation>
+            <translation>Akun MEGA</translation>
         </message>
         <message>
             <source>Not saved</source>
@@ -569,7 +569,7 @@
         </message>
         <message>
             <source>Open link</source>
-            <translation>Terbuka link</translation>
+            <translation>Buka tautan</translation>
         </message>
         <message>
             <source>Send invitation</source>
@@ -589,7 +589,7 @@
         </message>
         <message>
             <source>Link password</source>
-            <translation>Tumbuh kata sandi</translation>
+            <translation>Kata sandi tautan</translation>
         </message>
         <message>
             <source>Access</source>
@@ -612,7 +612,7 @@
         <name>CloudBrowserPage</name>
         <message>
             <source>Cloud drive</source>
-            <translation>Panduan awan</translation>
+            <translation>Penyimpanan awan</translation>
         </message>
     </context>
     <context>
@@ -627,11 +627,11 @@
         </message>
         <message>
             <source>Folder access</source>
-            <translation>akses folder</translation>
+            <translation>Akses folder</translation>
         </message>
         <message>
             <source>Open public link</source>
-            <translation>Terbuka link publik</translation>
+            <translation>Buka tautan publik</translation>
         </message>
         <message>
             <source>Details</source>
@@ -639,11 +639,11 @@
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>Tonton salinan offline</translation>
+            <translation>Lihat salinan luring</translation>
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>Mempunyai akses offline</translation>
+            <translation>Sediakan secara luring</translation>
         </message>
         <message>
             <source>MEGA link</source>
@@ -655,11 +655,11 @@
         </message>
         <message>
             <source>Available offline</source>
-            <translation>Berkas offline</translation>
+            <translation>Tersedia secara luring</translation>
         </message>
         <message>
             <source>%1 · Offline</source>
-            <translation>%1 · Di luar jaringan</translation>
+            <translation>%1 · Luring</translation>
         </message>
         <message>
             <source>Actions for %1</source>
@@ -682,11 +682,11 @@
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>Tonton salinan offline</translation>
+            <translation>Lihat salinan luring</translation>
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>Mempunyai akses offline</translation>
+            <translation>Sediakan secara luring</translation>
         </message>
         <message>
             <source>More actions</source>
@@ -698,7 +698,7 @@
         </message>
         <message>
             <source>Available offline</source>
-            <translation>Berkas offline</translation>
+            <translation>Tersedia secara luring</translation>
         </message>
     </context>
     <context>
@@ -713,7 +713,7 @@
         </message>
         <message>
             <source>Favourites</source>
-            <translation>Keinginan</translation>
+            <translation>Favorit</translation>
         </message>
         <message>
             <source>Recent files</source>
@@ -721,7 +721,7 @@
         </message>
         <message>
             <source>Shared</source>
-            <translation>Berbagi</translation>
+            <translation>Dibagikan</translation>
         </message>
         <message>
             <source>Rubbish Bin</source>
@@ -733,11 +733,11 @@
         </message>
         <message>
             <source>Search</source>
-            <translation>Pencarian</translation>
+            <translation>Cari</translation>
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>Panduan awan</translation>
+            <translation>Penyimpanan awan</translation>
         </message>
         <message>
             <source>Move within shared folder</source>
@@ -761,15 +761,15 @@
         </message>
         <message>
             <source>Search files</source>
-            <translation>Mencari file</translation>
+            <translation>Cari berkas</translation>
         </message>
         <message>
             <source>Upload</source>
-            <translation>Upload</translation>
+            <translation>Unggah</translation>
         </message>
         <message>
             <source>Offline</source>
-            <translation>Di luar jaringan</translation>
+            <translation>Luring</translation>
         </message>
         <message>
             <source>Select items</source>
@@ -777,11 +777,11 @@
         </message>
         <message>
             <source>Search cloud drive</source>
-            <translation>Pencarian cloud drive</translation>
+            <translation>Cari di penyimpanan awan</translation>
         </message>
         <message>
             <source>All</source>
-            <translation>- semua</translation>
+            <translation>semua</translation>
         </message>
         <message>
             <source>Files</source>
@@ -789,11 +789,11 @@
         </message>
         <message>
             <source>Folders</source>
-            <translation>Pemasang</translation>
+            <translation>Folder</translation>
         </message>
         <message>
             <source>Filters</source>
-            <translation>Filters</translation>
+            <translation>Filter</translation>
         </message>
         <message>
             <source>Videos</source>
@@ -801,11 +801,11 @@
         </message>
         <message>
             <source>Incoming</source>
-            <translation>Peningkatan</translation>
+            <translation>Dibagikan kepada Anda</translation>
         </message>
         <message>
             <source>Outgoing</source>
-            <translation>Perjalanan keluar</translation>
+            <translation>Dibagikan oleh Anda</translation>
         </message>
         <message>
             <source>Links</source>
@@ -813,7 +813,7 @@
         </message>
         <message>
             <source>File Requests</source>
-            <translation>Permit berkas</translation>
+            <translation>Permintaan Berkas</translation>
         </message>
         <message>
             <source>Open a different destination folder.</source>
@@ -821,11 +821,11 @@
         </message>
         <message>
             <source>Copy here</source>
-            <translation>Kunjungi di sini</translation>
+            <translation>Salin ke sini</translation>
         </message>
         <message>
             <source>Move here</source>
-            <translation>Pindah ke sini</translation>
+            <translation>Pindahkan ke sini</translation>
         </message>
         <message>
             <source>Cancel copy or move</source>
@@ -841,7 +841,7 @@
         </message>
         <message>
             <source>No matching files</source>
-            <translation>Tak ada file yang cocok</translation>
+            <translation>Tidak ada berkas yang cocok</translation>
         </message>
         <message>
             <source>No folders shared with you.</source>
@@ -861,15 +861,15 @@
         </message>
         <message>
             <source>Pull down to retry.</source>
-            <translation>Berhenti untuk mencoba lagi.</translation>
+            <translation>Tarik ke bawah untuk mencoba lagi.</translation>
         </message>
         <message>
             <source>Previous</source>
-            <translation>Terdahulu</translation>
+            <translation>Sebelumnya</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Seterusnya</translation>
+            <translation>Berikutnya</translation>
         </message>
         <message>
             <source>Load more</source>
@@ -915,7 +915,7 @@
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>Panduan awan</translation>
+            <translation>Penyimpanan awan</translation>
         </message>
     </context>
     <context>
@@ -930,7 +930,7 @@
         </message>
         <message>
             <source>Upload file</source>
-            <translation>Upload file</translation>
+            <translation>Unggah berkas</translation>
         </message>
     </context>
     <context>
@@ -945,27 +945,27 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Pembersihan</translation>
+            <translation>Segarkan</translation>
         </message>
         <message>
             <source>Previous</source>
-            <translation>Terdahulu</translation>
+            <translation>Sebelumnya</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Seterusnya</translation>
+            <translation>Berikutnya</translation>
         </message>
         <message>
             <source>Device Centre</source>
-            <translation>Papan perangkat</translation>
+            <translation>Pusat perangkat</translation>
         </message>
         <message>
             <source>Pause backup</source>
-            <translation>Hentikan backup</translation>
+            <translation>Jeda pencadangan</translation>
         </message>
         <message>
             <source>Resume backup</source>
-            <translation>Keluar kembali backup</translation>
+            <translation>Lanjutkan pencadangan</translation>
         </message>
         <message>
             <source>Not initialized</source>
@@ -989,7 +989,7 @@
         </message>
         <message>
             <source>Uploads paused</source>
-            <translation>Uploads dihentikan</translation>
+            <translation>Unggahan dijeda</translation>
         </message>
         <message>
             <source>Downloads paused</source>
@@ -1012,7 +1012,7 @@
         <name>DeviceFolderPage</name>
         <message>
             <source>Choose folder</source>
-            <translation>Choose folder</translation>
+            <translation>Pilih folder</translation>
         </message>
         <message>
             <source>Use this folder</source>
@@ -1031,7 +1031,7 @@
         </message>
         <message>
             <source>Downloads</source>
-            <translation>Unduh</translation>
+            <translation>Unduhan</translation>
         </message>
         <message>
             <source>Documents</source>
@@ -1051,15 +1051,15 @@
         </message>
         <message>
             <source>Memory card</source>
-            <translation>Memory card</translation>
+            <translation>Kartu memori</translation>
         </message>
         <message>
             <source>Internal storage</source>
-            <translation>Internal storage</translation>
+            <translation>Penyimpanan internal</translation>
         </message>
         <message>
             <source>Public</source>
-            <translation>Public</translation>
+            <translation>Folder publik</translation>
         </message>
     </context>
     <context>
@@ -1082,15 +1082,15 @@
         </message>
         <message>
             <source>Open local folder</source>
-            <translation>Membuka folder lokal</translation>
+            <translation>Buka folder lokal</translation>
         </message>
         <message>
             <source>Sync now</source>
-            <translation>Sinkronisasi sekarang</translation>
+            <translation>Sinkronkan sekarang</translation>
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>Sinkronisasi hanya untuk download</translation>
+            <translation>Sinkronisasi hanya unduh</translation>
         </message>
         <message>
             <source>Choose cloud folder</source>
@@ -1117,7 +1117,7 @@
         </message>
         <message>
             <source>Search shared files</source>
-            <translation>Mencari file yang dibagikan</translation>
+            <translation>Cari berkas yang dibagikan</translation>
         </message>
         <message>
             <source>Upload to shared folder</source>
@@ -1137,15 +1137,15 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Pembersihan</translation>
+            <translation>Segarkan</translation>
         </message>
         <message>
             <source>Clear selection</source>
-            <translation>Penjelasan yang jelas</translation>
+            <translation>Hapus pilihan</translation>
         </message>
         <message>
             <source>Actions</source>
-            <translation>Aksi</translation>
+            <translation>Tindakan</translation>
         </message>
         <message>
             <source>Exit selection</source>
@@ -1156,7 +1156,7 @@
         <name>DriveShortcuts</name>
         <message>
             <source>Favourites</source>
-            <translation>Keinginan</translation>
+            <translation>Favorit</translation>
         </message>
         <message>
             <source>Recent files</source>
@@ -1164,7 +1164,7 @@
         </message>
         <message>
             <source>Shared</source>
-            <translation>Berbagi</translation>
+            <translation>Dibagikan</translation>
         </message>
         <message>
             <source>Rubbish Bin</source>
@@ -1176,7 +1176,7 @@
         </message>
         <message>
             <source>Settings</source>
-            <translation>Setelan</translation>
+            <translation>Pengaturan</translation>
         </message>
     </context>
     <context>
@@ -1203,7 +1203,7 @@
         </message>
         <message>
             <source>YYYY-MM-DDThh:mm:ssZ</source>
-            <translation>YYY-MM-DDThh:mm:ssZ</translation>
+            <translation>YYYY-MM-DDThh:mm:ssZ</translation>
         </message>
         <message>
             <source>Maximum file size in bytes</source>
@@ -1273,7 +1273,7 @@
         </message>
         <message>
             <source>Rename</source>
-            <translation>Menulis nama</translation>
+            <translation>Ubah nama</translation>
         </message>
         <message>
             <source>Move within shared folder</source>
@@ -1341,11 +1341,11 @@
         </message>
         <message>
             <source>Name A–Z</source>
-            <translation>nama A ⁇ Z</translation>
+            <translation>nama A–Z</translation>
         </message>
         <message>
             <source>Name Z–A</source>
-            <translation>nama Z ⁇ A</translation>
+            <translation>nama Z–A</translation>
         </message>
         <message>
             <source>Size</source>
@@ -1424,7 +1424,7 @@
         <name>FileRequestsPage</name>
         <message>
             <source>File Requests</source>
-            <translation>Permit berkas</translation>
+            <translation>Permintaan Berkas</translation>
         </message>
         <message>
             <source>Tap a request to check and copy its upload link.</source>
@@ -1475,11 +1475,11 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Pembersihan</translation>
+            <translation>Segarkan</translation>
         </message>
         <message>
             <source>Folder access</source>
-            <translation>akses folder</translation>
+            <translation>Akses folder</translation>
         </message>
         <message>
             <source>Invite someone</source>
@@ -1507,11 +1507,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Terdahulu</translation>
+            <translation>Sebelumnya</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Seterusnya</translation>
+            <translation>Berikutnya</translation>
         </message>
     </context>
     <context>
@@ -1561,11 +1561,11 @@
         </message>
         <message>
             <source>Make folder available offline</source>
-            <translation>Membuang folder tersedia offline</translation>
+            <translation>Sediakan folder secara luring</translation>
         </message>
         <message>
             <source>Unlock encrypted offline storage first</source>
-            <translation>Unlock penyimpanan offline terenkripsi terlebih dahulu</translation>
+            <translation>Buka kunci penyimpanan luring terenkripsi terlebih dahulu</translation>
         </message>
         <message>
             <source>Download folder</source>
@@ -1577,7 +1577,7 @@
         </message>
         <message>
             <source>File Requests</source>
-            <translation>Permit berkas</translation>
+            <translation>Permintaan Berkas</translation>
         </message>
         <message>
             <source>Import MEGA link</source>
@@ -1596,7 +1596,7 @@
         </message>
         <message>
             <source>Upload</source>
-            <translation>Upload</translation>
+            <translation>Unggah</translation>
         </message>
         <message>
             <source>Download</source>
@@ -1620,7 +1620,7 @@
         </message>
         <message>
             <source>Downloads</source>
-            <translation>Unduh</translation>
+            <translation>Unduhan</translation>
         </message>
         <message>
             <source>Newuser Storage M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
@@ -1631,7 +1631,7 @@
         <name>ItemActionsPage</name>
         <message>
             <source>Actions</source>
-            <translation>Aksi</translation>
+            <translation>Tindakan</translation>
         </message>
         <message>
             <source>Details</source>
@@ -1651,7 +1651,7 @@
         </message>
         <message>
             <source>Open local folder</source>
-            <translation>Membuka folder lokal</translation>
+            <translation>Buka folder lokal</translation>
         </message>
         <message>
             <source>Preview</source>
@@ -1667,15 +1667,15 @@
         </message>
         <message>
             <source>Add to transfer queue</source>
-            <translation>Tambahkan untuk mentransfer antrian</translation>
+            <translation>Tambahkan ke antrean transfer</translation>
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>Tonton salinan offline</translation>
+            <translation>Lihat salinan luring</translation>
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>Mempunyai akses offline</translation>
+            <translation>Sediakan secara luring</translation>
         </message>
         <message>
             <source>Requires a remembered sign-in with offline storage</source>
@@ -1711,7 +1711,7 @@
         </message>
         <message>
             <source>Folder access</source>
-            <translation>akses folder</translation>
+            <translation>Akses folder</translation>
         </message>
         <message>
             <source>Share file…</source>
@@ -1719,7 +1719,7 @@
         </message>
         <message>
             <source>Open public link</source>
-            <translation>Terbuka link publik</translation>
+            <translation>Buka tautan publik</translation>
         </message>
         <message>
             <source>Create public link</source>
@@ -1727,11 +1727,11 @@
         </message>
         <message>
             <source>Remove public link</source>
-            <translation>Pindahkan link publik</translation>
+            <translation>Hapus tautan publik</translation>
         </message>
         <message>
             <source>Rename</source>
-            <translation>Menulis nama</translation>
+            <translation>Ubah nama</translation>
         </message>
         <message>
             <source>Move within shared folder</source>
@@ -1747,7 +1747,7 @@
         </message>
         <message>
             <source>Copy to…</source>
-            <translation>- Aku mau...</translation>
+            <translation>Aku mau...</translation>
         </message>
         <message>
             <source>Select item</source>
@@ -1763,7 +1763,7 @@
         </message>
         <message>
             <source>Restore to original folder</source>
-            <translation>Mempunyai kembali folder asli</translation>
+            <translation>Pulihkan ke folder asal</translation>
         </message>
         <message>
             <source>Restore to cloud root</source>
@@ -1794,7 +1794,7 @@
         </message>
         <message>
             <source>Folder</source>
-            <translation>Pemasang</translation>
+            <translation>Folder</translation>
         </message>
         <message>
             <source>File</source>
@@ -1850,7 +1850,7 @@
         </message>
         <message>
             <source>Offline copy</source>
-            <translation>Salin offline</translation>
+            <translation>Salinan luring</translation>
         </message>
         <message>
             <source>Storage locked</source>
@@ -1866,7 +1866,7 @@
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>Tonton salinan offline</translation>
+            <translation>Lihat salinan luring</translation>
         </message>
     </context>
     <context>
@@ -1877,7 +1877,7 @@
         </message>
         <message>
             <source>Close and reopen Newuser Storage M to apply a new language.</source>
-            <translation>Kunci dan buka kembali Newuser Storage M untuk menerapkan bahasa baru.</translation>
+            <translation>Tutup dan buka kembali Newuser Storage M untuk menerapkan bahasa baru.</translation>
         </message>
         <message>
             <source>Follow Sailfish language</source>
@@ -1888,7 +1888,7 @@
         <name>LinkDialog</name>
         <message>
             <source>Remove public link</source>
-            <translation>Pindahkan link publik</translation>
+            <translation>Hapus tautan publik</translation>
         </message>
         <message>
             <source>Share a public link</source>
@@ -1962,7 +1962,7 @@
         </message>
         <message>
             <source>Moved.</source>
-            <translation>- Aku bergerak.</translation>
+            <translation>Aku bergerak.</translation>
         </message>
         <message>
             <source>Could not move the offline vault.</source>
@@ -1978,7 +1978,7 @@
         </message>
         <message>
             <source>Open Newuser Storage M</source>
-            <translation>Membuka megafisik</translation>
+            <translation>Buka Newuser Storage M</translation>
         </message>
         <message>
             <source>Cannot disable core dumps (errno %1). No login attempted.</source>
@@ -2046,7 +2046,7 @@
         </message>
         <message>
             <source>Downloading selected file. Keep Newuser Storage M open.</source>
-            <translation>Men-download file yang dipilih.</translation>
+            <translation>Sedang mengunduh berkas yang dipilih. Biarkan Newuser Storage M tetap terbuka.</translation>
         </message>
         <message>
             <source>Downloading…</source>
@@ -2106,7 +2106,7 @@
         </message>
         <message>
             <source>Uploading selected file to the displayed folder. Keep Newuser Storage M open.</source>
-            <translation>Upload file yang dipilih ke folder yang ditampilkan.</translation>
+            <translation>Sedang mengunggah berkas yang dipilih ke folder yang ditampilkan. Biarkan Newuser Storage M tetap terbuka.</translation>
         </message>
         <message>
             <source>Uploading…</source>
@@ -2118,11 +2118,11 @@
         </message>
         <message>
             <source>Creating folder. Keep Newuser Storage M open.</source>
-            <translation>Menciptakan folder.</translation>
+            <translation>Sedang membuat folder. Biarkan Newuser Storage M tetap terbuka.</translation>
         </message>
         <message>
             <source>Updating cloud item. Keep Newuser Storage M open.</source>
-            <translation>Aku memperbarui item awan.</translation>
+            <translation>Sedang memperbarui item di awan. Biarkan Newuser Storage M tetap terbuka.</translation>
         </message>
         <message>
             <source>Enter a valid new name.</source>
@@ -2396,7 +2396,7 @@
         </message>
         <message>
             <source>Renamed.</source>
-            <translation>- Berganti nama.</translation>
+            <translation>Berganti nama.</translation>
         </message>
         <message>
             <source>Copied.</source>
@@ -2428,15 +2428,15 @@
         </message>
         <message>
             <source>%1–%2 · more results</source>
-            <translation>%1 ⁇ %2 · lebih banyak hasil</translation>
+            <translation>%1–%2 · lebih banyak hasil</translation>
         </message>
         <message>
             <source>%1–%2 of %3 items</source>
-            <translation>%1 ⁇ %2 dari %3 item</translation>
+            <translation>%1–%2 dari %3 item</translation>
         </message>
         <message>
             <source>Folder</source>
-            <translation>Pemasang</translation>
+            <translation>Folder</translation>
         </message>
         <message>
             <source>%1 MiB</source>
@@ -2468,7 +2468,7 @@
         </message>
         <message>
             <source>Updating selected cloud item(s). Keep Newuser Storage M open.</source>
-            <translation>Pemecikan item cloud yang dipilih.</translation>
+            <translation>Sedang memperbarui item yang dipilih di awan. Biarkan Newuser Storage M tetap terbuka.</translation>
         </message>
         <message>
             <source>Name Z-A</source>
@@ -2588,7 +2588,7 @@
         </message>
         <message>
             <source>Reconnect the memory card or restore the offline storage folder.</source>
-            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
+            <translation>Pasang kembali kartu memori atau pulihkan folder penyimpanan luring.</translation>
         </message>
         <message>
             <source>Encrypted copies are stored on this device.</source>
@@ -2636,7 +2636,7 @@
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>Pindahkan log masuk yang disimpan</translation>
+            <translation>Hapus info masuk tersimpan</translation>
         </message>
         <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
@@ -2804,7 +2804,7 @@
         </message>
         <message>
             <source>Offline copy removed.</source>
-            <translation>Salinan offline dihapus.</translation>
+            <translation>Salinan luring dihapus.</translation>
         </message>
         <message>
             <source>Could not remove the offline copy.</source>
@@ -2920,7 +2920,7 @@
         </message>
         <message>
             <source>Sync paused. Reopen Newuser Storage M to retry.</source>
-            <translation>Simkram berhenti, buka kembali Newuser Storage M untuk mencoba lagi.</translation>
+            <translation>Sinkronisasi dijeda. Buka kembali Newuser Storage M untuk mencoba lagi.</translation>
         </message>
         <message>
             <source>Could not prepare the encrypted file.</source>
@@ -2932,11 +2932,11 @@
         </message>
         <message>
             <source>The cloud file could not be found. The previous offline copy is kept.</source>
-            <translation>Berkas awan tidak bisa ditemukan. salinan sebelumnya offline disimpan.</translation>
+            <translation>Berkas tidak ditemukan di penyimpanan awan. Salinan luring sebelumnya tetap tersimpan.</translation>
         </message>
         <message>
             <source>Offline copy up to date.</source>
-            <translation>Salin offline up to date.</translation>
+            <translation>Salinan luring sudah mutakhir.</translation>
         </message>
         <message>
             <source>Could not save the encrypted offline copy.</source>
@@ -3004,7 +3004,7 @@
         </message>
         <message>
             <source>Choose readable files or folders with distinct names.</source>
-            <translation>Choose readable files or folders with distinct names.</translation>
+            <translation>Pilih berkas atau folder yang dapat dibaca dan memiliki nama berbeda.</translation>
         </message>
         <message>
             <source>Resume or remove the interrupted folder copy in Transfers.</source>
@@ -3012,11 +3012,11 @@
         </message>
         <message>
             <source>Upload selection complete.</source>
-            <translation>Upload selection complete.</translation>
+            <translation>Pengunggahan item yang dipilih selesai.</translation>
         </message>
         <message>
             <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
-            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
+            <translation>Pengunggahan terhenti. Item yang sudah diunggah tetap tersimpan. Pilih item yang tersisa untuk mencoba lagi.</translation>
         </message>
         <message>
             <source>Sailfish Share opened Newuser Storage M without delivering a file. Try sharing from Documents or Downloads.</source>
@@ -3260,11 +3260,11 @@
         </message>
         <message>
             <source>Sync paused. Reopen Newuser Storage M to try again.</source>
-            <translation>Simkres berhenti, buka kembali Newuser Storage M untuk mencoba lagi.</translation>
+            <translation>Sinkronisasi dijeda. Buka kembali Newuser Storage M untuk mencoba lagi.</translation>
         </message>
         <message>
             <source>Folder copy finished. %1 file(s) transferred, %2 item(s) need review.</source>
-            <translation>Salinan folder selesai. %1 file  ⁇ s ditransfer, %2 item  ⁇ s perlu ditinjau.</translation>
+            <translation>Penyalinan folder selesai. %1 berkas ditransfer, %2 item perlu ditinjau.</translation>
         </message>
         <message>
             <source>Sync finished. %1 item(s) need review.</source>
@@ -3272,7 +3272,7 @@
         </message>
         <message>
             <source>Sync complete. %1 file(s) transferred.</source>
-            <translation>Sinkronisasi selesai. %1 file  ⁇ ) ditransfer.</translation>
+            <translation>Sinkronisasi selesai. %1 berkas ditransfer.</translation>
         </message>
         <message>
             <source>Sync stopped at the folder or depth limit.</source>
@@ -3594,7 +3594,7 @@
         </message>
         <message>
             <source>Public link expiry updated.</source>
-            <translation>Pemberhentian link publik diperbarui.</translation>
+            <translation>Masa berlaku tautan publik telah diperbarui.</translation>
         </message>
         <message>
             <source>Folder access granted or invitation sent.</source>
@@ -3614,7 +3614,7 @@
         </message>
         <message>
             <source>The default download folder is unavailable.</source>
-            <translation>The default download folder is unavailable.</translation>
+            <translation>Folder unduhan bawaan tidak tersedia.</translation>
         </message>
         <message>
             <source>The protected queue holds up to %1 items. Reduce the selection or run the queue.</source>
@@ -3708,11 +3708,11 @@
         </message>
         <message>
             <source>The queued download folder is unavailable.</source>
-            <translation>The queued download folder is unavailable.</translation>
+            <translation>Folder tujuan untuk unduhan dalam antrean tidak tersedia.</translation>
         </message>
         <message>
             <source>Could not prepare the queued download in its destination folder.</source>
-            <translation>Could not prepare the queued download in its destination folder.</translation>
+            <translation>Unduhan dalam antrean tidak dapat disiapkan di folder tujuan.</translation>
         </message>
         <message>
             <source>Could not prepare the queued download.</source>
@@ -3756,7 +3756,7 @@
         </message>
         <message>
             <source>Saved in the destination folder</source>
-            <translation>Saved in the destination folder</translation>
+            <translation>Disimpan di folder tujuan</translation>
         </message>
         <message>
             <source>The transfer stopped or could not be saved.</source>
@@ -3780,7 +3780,7 @@
         </message>
         <message>
             <source>Could not save the file in the destination folder.</source>
-            <translation>Could not save the file in the destination folder.</translation>
+            <translation>Berkas tidak dapat disimpan di folder tujuan.</translation>
         </message>
         <message>
             <source>Could not clear private transfer staging.</source>
@@ -3952,7 +3952,7 @@
         </message>
         <message>
             <source>Newuser Storage M is locked.</source>
-            <translation>"Newuser Storage M" sudah terkunci.</translation>
+            <translation>Newuser Storage M terkunci.</translation>
         </message>
         <message>
             <source>Loading your MEGA file tree timed out. Try again.</source>
@@ -3979,7 +3979,7 @@
         <name>LiveAccountPage</name>
         <message>
             <source>Cloud drive</source>
-            <translation>Panduan awan</translation>
+            <translation>Penyimpanan awan</translation>
         </message>
         <message>
             <source>Create MEGA account</source>
@@ -4003,7 +4003,7 @@
         </message>
         <message>
             <source>Newuser Storage M</source>
-            <translation>Ikan mega</translation>
+            <translation>Newuser Storage M</translation>
         </message>
         <message>
             <source>Sign in to upload your shared files.</source>
@@ -4011,7 +4011,7 @@
         </message>
         <message>
             <source>Retry saved sign-in</source>
-            <translation>Usahakan kembali login yang disimpan</translation>
+            <translation>Coba lagi dengan info masuk tersimpan</translation>
         </message>
         <message>
             <source>Use password instead</source>
@@ -4019,7 +4019,7 @@
         </message>
         <message>
             <source>Use saved sign-in</source>
-            <translation>Memanfaatkan log masuk yang disimpan</translation>
+            <translation>Gunakan info masuk tersimpan</translation>
         </message>
         <message>
             <source>Sign in with password</source>
@@ -4035,11 +4035,11 @@
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>ingat sign-in</translation>
+            <translation>Ingat info masuk</translation>
         </message>
         <message>
             <source>Sign in</source>
-            <translation>Tuliskan</translation>
+            <translation>Masuk</translation>
         </message>
         <message>
             <source>Authentication code</source>
@@ -4055,7 +4055,7 @@
         </message>
         <message>
             <source>Clean up saved profile</source>
-            <translation>Bersihkan profil tersimpan</translation>
+            <translation>Hapus profil tersimpan</translation>
         </message>
         <message>
             <source>Start a fresh sign-in</source>
@@ -4063,11 +4063,11 @@
         </message>
         <message>
             <source>Offline files</source>
-            <translation>Berkas offline</translation>
+            <translation>Berkas luring</translation>
         </message>
         <message>
             <source>MEGA accounts</source>
-            <translation>MEGA akun</translation>
+            <translation>Akun MEGA</translation>
         </message>
         <message>
             <source>The cloud drive could not load.</source>
@@ -4075,7 +4075,7 @@
         </message>
         <message>
             <source>Sign out</source>
-            <translation>Tuliskan keluar</translation>
+            <translation>Keluar</translation>
         </message>
     </context>
     <context>
@@ -4094,11 +4094,11 @@
         </message>
         <message>
             <source>Pause</source>
-            <translation>Berhenti</translation>
+            <translation>Jeda</translation>
         </message>
         <message>
             <source>Play</source>
-            <translation>Bermain</translation>
+            <translation>Putar</translation>
         </message>
         <message>
             <source>Forward 15 seconds</source>
@@ -4129,7 +4129,7 @@
         </message>
         <message>
             <source>This video could not be played here. Try opening it in Sailfish.</source>
-            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
+            <translation>Video ini tidak dapat diputar di sini. Coba buka di Sailfish.</translation>
         </message>
         <message>
             <source>This file could not be opened in Newuser Storage M.</source>
@@ -4198,7 +4198,7 @@
         </message>
         <message>
             <source>Actions</source>
-            <translation>Aksi</translation>
+            <translation>Tindakan</translation>
         </message>
         <message>
             <source>Preview in Newuser Storage M</source>
@@ -4214,7 +4214,7 @@
         </message>
         <message>
             <source>Export and share</source>
-            <translation>ekspor dan pembagian</translation>
+            <translation>Ekspor dan bagikan</translation>
         </message>
         <message>
             <source>Save edited copy to vault</source>
@@ -4226,7 +4226,7 @@
         </message>
         <message>
             <source>Sync now</source>
-            <translation>Sinkronisasi sekarang</translation>
+            <translation>Sinkronkan sekarang</translation>
         </message>
         <message>
             <source>Export folder to Downloads</source>
@@ -4234,22 +4234,22 @@
         </message>
         <message>
             <source>Exporting offline folder</source>
-            <translation>Meluaskan folder offline</translation>
+            <translation>Sedang mengekspor folder luring</translation>
         </message>
         <message>
             <source>Remove offline copy</source>
-            <translation>Pindahkan salinan offline</translation>
+            <translation>Hapus salinan luring</translation>
         </message>
         <message>
             <source>Removing offline copy</source>
-            <translation>Menhapus salinan offline</translation>
+            <translation>Sedang menghapus salinan luring</translation>
         </message>
     </context>
     <context>
         <name>OfflineLimitDialog</name>
         <message>
             <source>Offline storage</source>
-            <translation>penyimpanan offline</translation>
+            <translation>Penyimpanan luring</translation>
         </message>
         <message>
             <source>Save</source>
@@ -4265,11 +4265,11 @@
         </message>
         <message>
             <source>Choose a storage folder</source>
-            <translation>Choose a storage folder</translation>
+            <translation>Pilih folder penyimpanan</translation>
         </message>
         <message>
             <source>Internal storage</source>
-            <translation>Internal storage</translation>
+            <translation>Penyimpanan internal</translation>
         </message>
         <message>
             <source>Maximum saved data</source>
@@ -4285,7 +4285,7 @@
         </message>
         <message>
             <source>Saved offline</source>
-            <translation>Disimpan luring</translation>
+            <translation>Disimpan untuk akses luring</translation>
         </message>
         <message>
             <source>Available on %1</source>
@@ -4296,7 +4296,7 @@
         <name>OfflinePage</name>
         <message>
             <source>All files</source>
-            <translation>All files</translation>
+            <translation>Semua berkas</translation>
         </message>
         <message>
             <source>Photos</source>
@@ -4328,7 +4328,7 @@
         </message>
         <message>
             <source>Search offline files</source>
-            <translation>Mencari file offline</translation>
+            <translation>Cari berkas luring</translation>
         </message>
         <message>
             <source>Clear search</source>
@@ -4336,7 +4336,7 @@
         </message>
         <message>
             <source>Sync now</source>
-            <translation>Sinkronisasi sekarang</translation>
+            <translation>Sinkronkan sekarang</translation>
         </message>
         <message>
             <source>Export folder to Downloads</source>
@@ -4344,15 +4344,15 @@
         </message>
         <message>
             <source>Exporting offline folder</source>
-            <translation>Meluaskan folder offline</translation>
+            <translation>Sedang mengekspor folder luring</translation>
         </message>
         <message>
             <source>Remove offline copy</source>
-            <translation>Pindahkan salinan offline</translation>
+            <translation>Hapus salinan luring</translation>
         </message>
         <message>
             <source>Removing offline copy</source>
-            <translation>Menhapus salinan offline</translation>
+            <translation>Sedang menghapus salinan luring</translation>
         </message>
         <message>
             <source>Copy diagnostic report</source>
@@ -4360,7 +4360,7 @@
         </message>
         <message>
             <source>Offline</source>
-            <translation>Di luar jaringan</translation>
+            <translation>Luring</translation>
         </message>
         <message>
             <source>Transfers</source>
@@ -4372,15 +4372,15 @@
         </message>
         <message>
             <source>Offline storage</source>
-            <translation>penyimpanan offline</translation>
+            <translation>Penyimpanan luring</translation>
         </message>
         <message>
             <source>Unlock offline storage</source>
-            <translation>Unlock storage offline</translation>
+            <translation>Buka kunci penyimpanan luring</translation>
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>ingat sign-in</translation>
+            <translation>Ingat info masuk</translation>
         </message>
         <message>
             <source>File type</source>
@@ -4388,7 +4388,7 @@
         </message>
         <message>
             <source>No matching offline files.</source>
-            <translation>Tak ada file offline yang cocok.</translation>
+            <translation>Tidak ada berkas luring yang cocok.</translation>
         </message>
         <message>
             <source>Nothing here yet.</source>
@@ -4403,11 +4403,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Terdahulu</translation>
+            <translation>Sebelumnya</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Seterusnya</translation>
+            <translation>Berikutnya</translation>
         </message>
         <message>
             <source>Text preview</source>
@@ -4422,11 +4422,11 @@
         <name>PasteDialog</name>
         <message>
             <source>Copy here</source>
-            <translation>Kunjungi di sini</translation>
+            <translation>Salin ke sini</translation>
         </message>
         <message>
             <source>Move here</source>
-            <translation>Pindah ke sini</translation>
+            <translation>Pindahkan ke sini</translation>
         </message>
         <message>
             <source>If a name already exists</source>
@@ -4481,7 +4481,7 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Terdahulu</translation>
+            <translation>Sebelumnya</translation>
         </message>
         <message>
             <source>%1 of %2</source>
@@ -4489,15 +4489,15 @@
         </message>
         <message>
             <source>Next</source>
-            <translation>Seterusnya</translation>
+            <translation>Berikutnya</translation>
         </message>
         <message>
             <source>Continuous</source>
-            <translation>Continuous</translation>
+            <translation>Gulir berkelanjutan</translation>
         </message>
         <message>
             <source>Single page</source>
-            <translation>Single page</translation>
+            <translation>Satu halaman</translation>
         </message>
     </context>
     <context>
@@ -4544,7 +4544,7 @@
         </message>
         <message>
             <source>Trial</source>
-            <translation>Percobaan</translation>
+            <translation>Masa uji coba</translation>
         </message>
         <message>
             <source>Manage on Google Play</source>
@@ -4579,7 +4579,7 @@
         <name>ProfileCleanupDialog</name>
         <message>
             <source>Clean up saved profile</source>
-            <translation>Bersihkan profil tersimpan</translation>
+            <translation>Hapus profil tersimpan</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -4610,7 +4610,7 @@
         </message>
         <message>
             <source>Parent folder</source>
-            <translation>folder orang tua</translation>
+            <translation>Folder induk</translation>
         </message>
         <message>
             <source>Public MEGA link</source>
@@ -4630,15 +4630,15 @@
         </message>
         <message>
             <source>Folder</source>
-            <translation>Pemasang</translation>
+            <translation>Folder</translation>
         </message>
         <message>
             <source>Previous</source>
-            <translation>Terdahulu</translation>
+            <translation>Sebelumnya</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Seterusnya</translation>
+            <translation>Berikutnya</translation>
         </message>
     </context>
     <context>
@@ -4657,31 +4657,31 @@
         </message>
         <message>
             <source>Pro III</source>
-            <translation>Pro II</translation>
+            <translation>Pro III</translation>
         </message>
         <message>
             <source>Lite</source>
-            <translation>Berkurang</translation>
+            <translation>Lite</translation>
         </message>
         <message>
             <source>Starter</source>
-            <translation>Pelancaran</translation>
+            <translation>Starter</translation>
         </message>
         <message>
             <source>Basic</source>
-            <translation>Dasar</translation>
+            <translation>Basic</translation>
         </message>
         <message>
             <source>Essential</source>
-            <translation>Peningkatan</translation>
+            <translation>Essential</translation>
         </message>
         <message>
             <source>Business</source>
-            <translation>Perusahaan</translation>
+            <translation>Business</translation>
         </message>
         <message>
             <source>Pro Flexi</source>
-            <translation>Pro Fleksi</translation>
+            <translation>Pro Flexi</translation>
         </message>
         <message>
             <source>Plan %1</source>
@@ -4708,15 +4708,15 @@
         </message>
         <message>
             <source>Downloads</source>
-            <translation>Unduh</translation>
+            <translation>Unduhan</translation>
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>Panduan awan</translation>
+            <translation>Penyimpanan awan</translation>
         </message>
         <message>
             <source>To</source>
-            <translation>To</translation>
+            <translation>Tujuan</translation>
         </message>
         <message>
             <source>Status</source>
@@ -4732,7 +4732,7 @@
         </message>
         <message>
             <source>Queued</source>
-            <translation>Berantakan</translation>
+            <translation>Dalam antrean</translation>
         </message>
         <message>
             <source>Discard saved download progress</source>
@@ -4918,11 +4918,11 @@
         <name>RememberedSignInPage</name>
         <message>
             <source>Unlock offline storage</source>
-            <translation>Unlock storage offline</translation>
+            <translation>Buka kunci penyimpanan luring</translation>
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>ingat sign-in</translation>
+            <translation>Ingat info masuk</translation>
         </message>
         <message>
             <source>Secure storage is unavailable.</source>
@@ -4942,7 +4942,7 @@
         </message>
         <message>
             <source>Open Offline files</source>
-            <translation>Membuka file offline</translation>
+            <translation>Buka Berkas luring</translation>
         </message>
         <message>
             <source>Reconnect to MEGA</source>
@@ -4954,7 +4954,7 @@
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>Pindahkan log masuk yang disimpan</translation>
+            <translation>Hapus info masuk tersimpan</translation>
         </message>
     </context>
     <context>
@@ -4989,7 +4989,7 @@
         </message>
         <message>
             <source>Downloads</source>
-            <translation>Unduh</translation>
+            <translation>Unduhan</translation>
         </message>
         <message>
             <source>Use default folder</source>
@@ -5035,7 +5035,7 @@
         <name>SavedAccountsPage</name>
         <message>
             <source>MEGA accounts</source>
-            <translation>MEGA akun</translation>
+            <translation>Akun MEGA</translation>
         </message>
         <message>
             <source>Sign in to another account</source>
@@ -5082,7 +5082,7 @@
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>Panduan awan</translation>
+            <translation>Penyimpanan awan</translation>
         </message>
         <message>
             <source>Incoming shares</source>
@@ -5221,7 +5221,7 @@
         </message>
         <message>
             <source>Copy to…</source>
-            <translation>- Aku mau...</translation>
+            <translation>Aku mau...</translation>
         </message>
         <message>
             <source>Move to…</source>
@@ -5237,7 +5237,7 @@
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>Mempunyai akses offline</translation>
+            <translation>Sediakan secara luring</translation>
         </message>
         <message>
             <source>Add to favourites</source>
@@ -5276,15 +5276,15 @@
         </message>
         <message>
             <source>All</source>
-            <translation>- semua</translation>
+            <translation>semua</translation>
         </message>
         <message>
             <source>Clear</source>
-            <translation>Clear</translation>
+            <translation>Hapus</translation>
         </message>
         <message>
             <source>Actions</source>
-            <translation>Aksi</translation>
+            <translation>Tindakan</translation>
         </message>
     </context>
     <context>
@@ -5295,15 +5295,15 @@
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>ingat sign-in</translation>
+            <translation>Ingat info masuk</translation>
         </message>
         <message>
             <source>Sign out</source>
-            <translation>Tuliskan keluar</translation>
+            <translation>Keluar</translation>
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>Pindahkan log masuk yang disimpan</translation>
+            <translation>Hapus info masuk tersimpan</translation>
         </message>
         <message>
             <source>Confirm</source>
@@ -5330,11 +5330,11 @@
         </message>
         <message>
             <source>Settings</source>
-            <translation>Setelan</translation>
+            <translation>Pengaturan</translation>
         </message>
         <message>
             <source>Appearance</source>
-            <translation>Penampilan</translation>
+            <translation>Tampilan</translation>
         </message>
         <message>
             <source>Storage</source>
@@ -5361,7 +5361,7 @@
         </message>
         <message>
             <source>Copy link</source>
-            <translation>Salin link</translation>
+            <translation>Salin tautan</translation>
         </message>
         <message>
             <source>Share link</source>
@@ -5408,7 +5408,7 @@
         </message>
         <message>
             <source>Parent folder</source>
-            <translation>folder orang tua</translation>
+            <translation>Folder induk</translation>
         </message>
         <message>
             <source>Retry loading the folder</source>
@@ -5416,11 +5416,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Terdahulu</translation>
+            <translation>Sebelumnya</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Seterusnya</translation>
+            <translation>Berikutnya</translation>
         </message>
         <message>
             <source>Discard shared files</source>
@@ -5446,15 +5446,15 @@ Tutup dan buka kembali aplikasi.</translation>
         </message>
         <message>
             <source>Default download folder</source>
-            <translation>Default download folder</translation>
+            <translation>Folder unduhan bawaan</translation>
         </message>
         <message>
             <source>Downloads</source>
-            <translation>Unduh</translation>
+            <translation>Unduhan</translation>
         </message>
         <message>
             <source>Default sync folder</source>
-            <translation>Default sync folder</translation>
+            <translation>Folder sinkronisasi bawaan</translation>
         </message>
         <message>
             <source>Documents/Newuser Storage M</source>
@@ -5462,15 +5462,15 @@ Tutup dan buka kembali aplikasi.</translation>
         </message>
         <message>
             <source>Reset default folders</source>
-            <translation>Reset default folders</translation>
+            <translation>Pulihkan folder bawaan</translation>
         </message>
         <message>
             <source>Offline storage</source>
-            <translation>penyimpanan offline</translation>
+            <translation>Penyimpanan luring</translation>
         </message>
         <message>
             <source>Unlock offline storage</source>
-            <translation>Unlock storage offline</translation>
+            <translation>Buka kunci penyimpanan luring</translation>
         </message>
         <message>
             <source>Transfers</source>
@@ -5524,7 +5524,7 @@ Tutup dan buka kembali aplikasi.</translation>
         <name>SyncConfigDialog</name>
         <message>
             <source>Camera backup</source>
-            <translation>Kompres cadangan</translation>
+            <translation>Cadangan kamera</translation>
         </message>
         <message>
             <source>Set up sync</source>
@@ -5548,11 +5548,11 @@ Tutup dan buka kembali aplikasi.</translation>
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>Sinkronisasi hanya untuk download</translation>
+            <translation>Sinkronisasi hanya unduh</translation>
         </message>
         <message>
             <source>Choose device or memory card folder</source>
-            <translation>Choose device or memory card folder</translation>
+            <translation>Pilih folder di perangkat atau kartu memori</translation>
         </message>
         <message>
             <source>Camera roll</source>
@@ -5745,7 +5745,7 @@ Tutup dan buka kembali aplikasi.</translation>
         </message>
         <message>
             <source>5–1440 minutes</source>
-            <translation>5 ⁇ 1440 menit</translation>
+            <translation>5–1440 menit</translation>
         </message>
         <message>
             <source>Wi-Fi only for automatic runs</source>
@@ -5757,7 +5757,7 @@ Tutup dan buka kembali aplikasi.</translation>
         </message>
         <message>
             <source>*.tmp, cache, thumbs-*</source>
-            <translation>* Tmp, cache, jempol-*</translation>
+            <translation>*.tmp, cache, thumbs-*</translation>
         </message>
         <message>
             <source>Camera backup only while charging</source>
@@ -5777,7 +5777,7 @@ Tutup dan buka kembali aplikasi.</translation>
         </message>
         <message>
             <source>Videos only</source>
-            <translation>- hanya video</translation>
+            <translation>hanya video</translation>
         </message>
         <message>
             <source>Choose source folder</source>
@@ -5850,7 +5850,7 @@ Tutup dan buka kembali aplikasi.</translation>
         </message>
         <message>
             <source>Camera backup</source>
-            <translation>Kompres cadangan</translation>
+            <translation>Cadangan kamera</translation>
         </message>
         <message>
             <source>Sync and backup</source>
@@ -5862,7 +5862,7 @@ Tutup dan buka kembali aplikasi.</translation>
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>Sinkronisasi hanya untuk download</translation>
+            <translation>Sinkronisasi hanya unduh</translation>
         </message>
         <message>
             <source>%1 conflicts to review</source>
@@ -5874,7 +5874,7 @@ Tutup dan buka kembali aplikasi.</translation>
         </message>
         <message>
             <source>Upload-only backup</source>
-            <translation>- backup upload saja</translation>
+            <translation>backup upload saja</translation>
         </message>
         <message>
             <source>Two-way sync</source>
@@ -5882,15 +5882,15 @@ Tutup dan buka kembali aplikasi.</translation>
         </message>
         <message>
             <source>Sync now</source>
-            <translation>Sinkronisasi sekarang</translation>
+            <translation>Sinkronkan sekarang</translation>
         </message>
         <message>
             <source>Open local folder</source>
-            <translation>Membuka folder lokal</translation>
+            <translation>Buka folder lokal</translation>
         </message>
         <message>
             <source>Open cloud folder</source>
-            <translation>Membuka folder awan</translation>
+            <translation>Buka folder di awan</translation>
         </message>
         <message>
             <source>Camera backup options</source>
@@ -5945,7 +5945,7 @@ Tutup dan buka kembali aplikasi.</translation>
         </message>
         <message>
             <source>Upload</source>
-            <translation>Upload</translation>
+            <translation>Unggah</translation>
         </message>
         <message>
             <source>Open downloaded file</source>
@@ -6010,7 +6010,7 @@ Tutup dan buka kembali aplikasi.</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
-            <translation>Riwayat transfer yang jelas</translation>
+            <translation>Hapus riwayat transfer</translation>
         </message>
         <message>
             <source>Clearing transfer history</source>
@@ -6022,31 +6022,31 @@ Tutup dan buka kembali aplikasi.</translation>
         </message>
         <message>
             <source>Queue</source>
-            <translation>antrian</translation>
+            <translation>Antrean</translation>
         </message>
         <message>
             <source>History</source>
-            <translation>Sejarawan</translation>
+            <translation>Riwayat</translation>
         </message>
         <message>
             <source>Transfer type</source>
-            <translation>Transfer type</translation>
+            <translation>Jenis transfer</translation>
         </message>
         <message>
             <source>All transfers</source>
-            <translation>All transfers</translation>
+            <translation>Semua transfer</translation>
         </message>
         <message>
             <source>Downloads</source>
-            <translation>Unduh</translation>
+            <translation>Unduhan</translation>
         </message>
         <message>
             <source>Uploads</source>
-            <translation>Uploads</translation>
+            <translation>Unggahan</translation>
         </message>
         <message>
             <source>Filter by filename</source>
-            <translation>Filter by filename</translation>
+            <translation>Saring berdasarkan nama berkas</translation>
         </message>
         <message>
             <source>Current transfer</source>
@@ -6090,11 +6090,11 @@ Tutup dan buka kembali aplikasi.</translation>
         </message>
         <message>
             <source>Queued</source>
-            <translation>Berantakan</translation>
+            <translation>Dalam antrean</translation>
         </message>
         <message>
             <source>No matching transfers.</source>
-            <translation>No matching transfers.</translation>
+            <translation>Tidak ada transfer yang cocok.</translation>
         </message>
         <message>
             <source>Finished transfers appear here.</source>
@@ -6102,7 +6102,7 @@ Tutup dan buka kembali aplikasi.</translation>
         </message>
         <message>
             <source>No files in the queue.</source>
-            <translation>Tak ada file di antrian.</translation>
+            <translation>Tidak ada berkas dalam antrean.</translation>
         </message>
         <message>
             <source>Unlock offline storage to use the transfer queue.</source>
@@ -6121,7 +6121,7 @@ Tutup dan buka kembali aplikasi.</translation>
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Pembersihan</translation>
+            <translation>Segarkan</translation>
         </message>
         <message>
             <source>Upload to shared folder</source>
@@ -6129,7 +6129,7 @@ Tutup dan buka kembali aplikasi.</translation>
         </message>
         <message>
             <source>Upload</source>
-            <translation>Upload</translation>
+            <translation>Unggah</translation>
         </message>
         <message>
             <source>Upload %1</source>
@@ -6149,11 +6149,11 @@ Tutup dan buka kembali aplikasi.</translation>
         </message>
         <message>
             <source>Deselect this folder</source>
-            <translation>Deselect this folder</translation>
+            <translation>Batal pilih folder ini</translation>
         </message>
         <message>
             <source>Select this folder</source>
-            <translation>Select this folder</translation>
+            <translation>Pilih folder ini</translation>
         </message>
         <message>
             <source>Files and folders</source>
@@ -6165,11 +6165,11 @@ Tutup dan buka kembali aplikasi.</translation>
         </message>
         <message>
             <source>Select a file up to 8 GiB.</source>
-            <translation>Select a file up to 8 GiB.</translation>
+            <translation>Pilih berkas berukuran maksimal 8 GiB.</translation>
         </message>
         <message>
             <source>Open a folder to browse it, or tap its selection icon.</source>
-            <translation>Open a folder to browse it, or tap its selection icon.</translation>
+            <translation>Buka folder untuk melihat isinya atau ketuk ikon pemilihannya.</translation>
         </message>
         <message>
             <source>Clear %1 selected</source>
@@ -6181,11 +6181,11 @@ Tutup dan buka kembali aplikasi.</translation>
         </message>
         <message>
             <source>Deselect folder</source>
-            <translation>Deselect folder</translation>
+            <translation>Batal pilih folder</translation>
         </message>
         <message>
             <source>Select folder</source>
-            <translation>Select folder</translation>
+            <translation>Pilih folder</translation>
         </message>
     </context>
     <context>
@@ -6220,11 +6220,11 @@ Tutup dan buka kembali aplikasi.</translation>
         </message>
         <message>
             <source>Previous</source>
-            <translation>Terdahulu</translation>
+            <translation>Sebelumnya</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Seterusnya</translation>
+            <translation>Berikutnya</translation>
         </message>
     </context>
     <context>

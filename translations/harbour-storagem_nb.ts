@@ -76,11 +76,11 @@
         </message>
         <message>
             <source>Reset password</source>
-            <translation>Nødsett passord</translation>
+            <translation>Tilbakestill passord</translation>
         </message>
         <message>
             <source>Confirm account</source>
-            <translation>Konfirmerer konto</translation>
+            <translation>Bekreft konto</translation>
         </message>
         <message>
             <source>Continue on MEGA website</source>
@@ -99,7 +99,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Forfriskning</translation>
+            <translation>Oppdater</translation>
         </message>
         <message>
             <source>Contacts and notifications</source>
@@ -127,7 +127,7 @@
         </message>
         <message>
             <source>Verify fingerprint</source>
-            <translation>Verifisere fingeravtrykk</translation>
+            <translation>Bekreft fingeravtrykk</translation>
         </message>
         <message>
             <source>Remove contact</source>
@@ -167,7 +167,7 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Tidligere</translation>
+            <translation>Forrige</translation>
         </message>
         <message>
             <source>Next</source>
@@ -264,7 +264,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Forfriskning</translation>
+            <translation>Oppdater</translation>
         </message>
         <message>
             <source>Sign out this session</source>
@@ -291,7 +291,7 @@
         </message>
         <message>
             <source>Rename</source>
-            <translation>Omnavngivelse</translation>
+            <translation>Gi nytt navn</translation>
         </message>
         <message>
             <source>Create</source>
@@ -318,7 +318,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Forfriskning</translation>
+            <translation>Oppdater</translation>
         </message>
         <message>
             <source>Deleting album</source>
@@ -326,7 +326,7 @@
         </message>
         <message>
             <source>Rename</source>
-            <translation>Omnavngivelse</translation>
+            <translation>Gi nytt navn</translation>
         </message>
         <message>
             <source>Share public album link</source>
@@ -346,7 +346,7 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Tidligere</translation>
+            <translation>Forrige</translation>
         </message>
         <message>
             <source>Next</source>
@@ -396,7 +396,7 @@
         <name>AppUnlock</name>
         <message>
             <source>Unlock Newuser Storage M</source>
-            <translation>Låse opp Newuser Storage M</translation>
+            <translation>Lås opp Newuser Storage M</translation>
         </message>
         <message>
             <source>App passcode</source>
@@ -423,7 +423,7 @@
         </message>
         <message>
             <source>Folder</source>
-            <translation>Ordre</translation>
+            <translation>Mappe</translation>
         </message>
         <message>
             <source>Background</source>
@@ -431,11 +431,11 @@
         </message>
         <message>
             <source>Sailfish Ambience</source>
-            <translation>Skiltefiskmiljø</translation>
+            <translation>Sailfish-stemning</translation>
         </message>
         <message>
             <source>Plain</source>
-            <translation>Flat</translation>
+            <translation>Ensfarget</translation>
         </message>
         <message>
             <source>List density</source>
@@ -502,7 +502,7 @@
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Husk å logge inn</translation>
+            <translation>Husk innlogging</translation>
         </message>
         <message>
             <source>Saved on this device</source>
@@ -514,7 +514,7 @@
         </message>
         <message>
             <source>Device Centre</source>
-            <translation>Enhed senter</translation>
+            <translation>Enhetssenter</translation>
         </message>
         <message>
             <source>Password and two-factor authentication</source>
@@ -526,7 +526,7 @@
         </message>
         <message>
             <source>Sign out</source>
-            <translation>Skriv ut</translation>
+            <translation>Logg ut</translation>
         </message>
         <message>
             <source>MEGA Account and Security</source>
@@ -569,7 +569,7 @@
         </message>
         <message>
             <source>Open link</source>
-            <translation>Åpnet link</translation>
+            <translation>Åpne lenken</translation>
         </message>
         <message>
             <source>Send invitation</source>
@@ -589,7 +589,7 @@
         </message>
         <message>
             <source>Link password</source>
-            <translation>Link passord</translation>
+            <translation>Passord for lenken</translation>
         </message>
         <message>
             <source>Access</source>
@@ -612,7 +612,7 @@
         <name>CloudBrowserPage</name>
         <message>
             <source>Cloud drive</source>
-            <translation>Sky-driv</translation>
+            <translation>Skydisk</translation>
         </message>
     </context>
     <context>
@@ -627,11 +627,11 @@
         </message>
         <message>
             <source>Folder access</source>
-            <translation>Adgang til mapper</translation>
+            <translation>Mappetilgang</translation>
         </message>
         <message>
             <source>Open public link</source>
-            <translation>Åpnet offentlig link</translation>
+            <translation>Åpne offentlig lenke</translation>
         </message>
         <message>
             <source>Details</source>
@@ -639,11 +639,11 @@
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>Se offline kopi</translation>
+            <translation>Vis frakoblet kopi</translation>
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>Gjør tilgjengelig offline</translation>
+            <translation>Gjør tilgjengelig uten nett</translation>
         </message>
         <message>
             <source>MEGA link</source>
@@ -655,11 +655,11 @@
         </message>
         <message>
             <source>Available offline</source>
-            <translation>Tilgjengelig offline</translation>
+            <translation>Tilgjengelig uten nett</translation>
         </message>
         <message>
             <source>%1 · Offline</source>
-            <translation>%1 · Offline</translation>
+            <translation>%1 · Uten nett</translation>
         </message>
         <message>
             <source>Actions for %1</source>
@@ -682,11 +682,11 @@
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>Se offline kopi</translation>
+            <translation>Vis frakoblet kopi</translation>
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>Gjør tilgjengelig offline</translation>
+            <translation>Gjør tilgjengelig uten nett</translation>
         </message>
         <message>
             <source>More actions</source>
@@ -698,7 +698,7 @@
         </message>
         <message>
             <source>Available offline</source>
-            <translation>Tilgjengelig offline</translation>
+            <translation>Tilgjengelig uten nett</translation>
         </message>
     </context>
     <context>
@@ -721,11 +721,11 @@
         </message>
         <message>
             <source>Shared</source>
-            <translation>Deltakelse</translation>
+            <translation>Delte</translation>
         </message>
         <message>
             <source>Rubbish Bin</source>
-            <translation>Traskbein</translation>
+            <translation>Papirkurv</translation>
         </message>
         <message>
             <source>Photos</source>
@@ -737,7 +737,7 @@
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>Sky-driv</translation>
+            <translation>Skydisk</translation>
         </message>
         <message>
             <source>Move within shared folder</source>
@@ -761,15 +761,15 @@
         </message>
         <message>
             <source>Search files</source>
-            <translation>Søk filene</translation>
+            <translation>Søk etter filer</translation>
         </message>
         <message>
             <source>Upload</source>
-            <translation>Opplasting</translation>
+            <translation>Last opp</translation>
         </message>
         <message>
             <source>Offline</source>
-            <translation>Offline</translation>
+            <translation>Uten nett</translation>
         </message>
         <message>
             <source>Select items</source>
@@ -777,7 +777,7 @@
         </message>
         <message>
             <source>Search cloud drive</source>
-            <translation>Søk sky-enhet</translation>
+            <translation>Søk i skydisken</translation>
         </message>
         <message>
             <source>All</source>
@@ -789,11 +789,11 @@
         </message>
         <message>
             <source>Folders</source>
-            <translation>Ordre</translation>
+            <translation>Mapper</translation>
         </message>
         <message>
             <source>Filters</source>
-            <translation>Filters</translation>
+            <translation>Filtre</translation>
         </message>
         <message>
             <source>Videos</source>
@@ -801,11 +801,11 @@
         </message>
         <message>
             <source>Incoming</source>
-            <translation>Innkommende</translation>
+            <translation>Delt med deg</translation>
         </message>
         <message>
             <source>Outgoing</source>
-            <translation>Utgående</translation>
+            <translation>Delt av deg</translation>
         </message>
         <message>
             <source>Links</source>
@@ -813,7 +813,7 @@
         </message>
         <message>
             <source>File Requests</source>
-            <translation>Filerforespørsler</translation>
+            <translation>Filforespørsler</translation>
         </message>
         <message>
             <source>Open a different destination folder.</source>
@@ -821,11 +821,11 @@
         </message>
         <message>
             <source>Copy here</source>
-            <translation>Kopier her</translation>
+            <translation>Kopier hit</translation>
         </message>
         <message>
             <source>Move here</source>
-            <translation>Flyt hit.</translation>
+            <translation>Flytt hit</translation>
         </message>
         <message>
             <source>Cancel copy or move</source>
@@ -841,7 +841,7 @@
         </message>
         <message>
             <source>No matching files</source>
-            <translation>Ingen tilsvarende filer</translation>
+            <translation>Ingen filer samsvarer</translation>
         </message>
         <message>
             <source>No folders shared with you.</source>
@@ -861,11 +861,11 @@
         </message>
         <message>
             <source>Pull down to retry.</source>
-            <translation>Trekk ned for å prøve igjen.</translation>
+            <translation>Dra ned for å prøve igjen.</translation>
         </message>
         <message>
             <source>Previous</source>
-            <translation>Tidligere</translation>
+            <translation>Forrige</translation>
         </message>
         <message>
             <source>Next</source>
@@ -903,7 +903,7 @@
         <name>CoverPage</name>
         <message>
             <source>Sync and backup</source>
-            <translation>Synkronisering og backup</translation>
+            <translation>Synkronisering og sikkerhetskopiering</translation>
         </message>
         <message>
             <source>Downloading</source>
@@ -915,7 +915,7 @@
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>Sky-driv</translation>
+            <translation>Skydisk</translation>
         </message>
     </context>
     <context>
@@ -945,11 +945,11 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Forfriskning</translation>
+            <translation>Oppdater</translation>
         </message>
         <message>
             <source>Previous</source>
-            <translation>Tidligere</translation>
+            <translation>Forrige</translation>
         </message>
         <message>
             <source>Next</source>
@@ -957,15 +957,15 @@
         </message>
         <message>
             <source>Device Centre</source>
-            <translation>Enhed senter</translation>
+            <translation>Enhetssenter</translation>
         </message>
         <message>
             <source>Pause backup</source>
-            <translation>Pause backup</translation>
+            <translation>Sett sikkerhetskopiering på pause</translation>
         </message>
         <message>
             <source>Resume backup</source>
-            <translation>Fortsett backup</translation>
+            <translation>Gjenoppta sikkerhetskopiering</translation>
         </message>
         <message>
             <source>Not initialized</source>
@@ -989,7 +989,7 @@
         </message>
         <message>
             <source>Uploads paused</source>
-            <translation>Opplasting av opplastinger</translation>
+            <translation>Opplastinger satt på pause</translation>
         </message>
         <message>
             <source>Downloads paused</source>
@@ -1012,7 +1012,7 @@
         <name>DeviceFolderPage</name>
         <message>
             <source>Choose folder</source>
-            <translation>Choose folder</translation>
+            <translation>Velg mappe</translation>
         </message>
         <message>
             <source>Use this folder</source>
@@ -1051,15 +1051,15 @@
         </message>
         <message>
             <source>Memory card</source>
-            <translation>Memory card</translation>
+            <translation>Minnekort</translation>
         </message>
         <message>
             <source>Internal storage</source>
-            <translation>Internal storage</translation>
+            <translation>Intern lagring</translation>
         </message>
         <message>
             <source>Public</source>
-            <translation>Public</translation>
+            <translation>Offentlig mappe</translation>
         </message>
     </context>
     <context>
@@ -1086,11 +1086,11 @@
         </message>
         <message>
             <source>Sync now</source>
-            <translation>Synkronisere nå</translation>
+            <translation>Synkroniser nå</translation>
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>Bare nedlasting synkronisering</translation>
+            <translation>Synkronisering med bare nedlasting</translation>
         </message>
         <message>
             <source>Choose cloud folder</source>
@@ -1117,7 +1117,7 @@
         </message>
         <message>
             <source>Search shared files</source>
-            <translation>Søk deilte filer</translation>
+            <translation>Søk etter delte filer</translation>
         </message>
         <message>
             <source>Upload to shared folder</source>
@@ -1137,11 +1137,11 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Forfriskning</translation>
+            <translation>Oppdater</translation>
         </message>
         <message>
             <source>Clear selection</source>
-            <translation>Klar valg</translation>
+            <translation>Fjern markering</translation>
         </message>
         <message>
             <source>Actions</source>
@@ -1164,11 +1164,11 @@
         </message>
         <message>
             <source>Shared</source>
-            <translation>Deltakelse</translation>
+            <translation>Delte</translation>
         </message>
         <message>
             <source>Rubbish Bin</source>
-            <translation>Traskbein</translation>
+            <translation>Papirkurv</translation>
         </message>
         <message>
             <source>Photos</source>
@@ -1203,7 +1203,7 @@
         </message>
         <message>
             <source>YYYY-MM-DDThh:mm:ssZ</source>
-            <translation>YYY-MM-DDThh:mm:ssZ</translation>
+            <translation>YYYY-MM-DDThh:mm:ssZ</translation>
         </message>
         <message>
             <source>Maximum file size in bytes</source>
@@ -1273,7 +1273,7 @@
         </message>
         <message>
             <source>Rename</source>
-            <translation>Omnavngivelse</translation>
+            <translation>Gi nytt navn</translation>
         </message>
         <message>
             <source>Move within shared folder</source>
@@ -1301,7 +1301,7 @@
         </message>
         <message>
             <source>Cancel transfer</source>
-            <translation>Avbestilling</translation>
+            <translation>Avbryt overføring</translation>
         </message>
         <message>
             <source>Empty Rubbish Bin</source>
@@ -1317,7 +1317,7 @@
         </message>
         <message>
             <source>Move to Rubbish Bin</source>
-            <translation>Flyt til søppelskytte</translation>
+            <translation>Flytt til papirkurven</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -1341,11 +1341,11 @@
         </message>
         <message>
             <source>Name A–Z</source>
-            <translation>Navnet A ⁇ Z</translation>
+            <translation>Navnet A–Z</translation>
         </message>
         <message>
             <source>Name Z–A</source>
-            <translation>Navnet Z ⁇ A</translation>
+            <translation>Navnet Z–A</translation>
         </message>
         <message>
             <source>Size</source>
@@ -1424,7 +1424,7 @@
         <name>FileRequestsPage</name>
         <message>
             <source>File Requests</source>
-            <translation>Filerforespørsler</translation>
+            <translation>Filforespørsler</translation>
         </message>
         <message>
             <source>Tap a request to check and copy its upload link.</source>
@@ -1475,11 +1475,11 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Forfriskning</translation>
+            <translation>Oppdater</translation>
         </message>
         <message>
             <source>Folder access</source>
-            <translation>Adgang til mapper</translation>
+            <translation>Mappetilgang</translation>
         </message>
         <message>
             <source>Invite someone</source>
@@ -1507,7 +1507,7 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Tidligere</translation>
+            <translation>Forrige</translation>
         </message>
         <message>
             <source>Next</source>
@@ -1561,11 +1561,11 @@
         </message>
         <message>
             <source>Make folder available offline</source>
-            <translation>Gjør mappe tilgjengelig offline</translation>
+            <translation>Gjør mappen tilgjengelig uten nett</translation>
         </message>
         <message>
             <source>Unlock encrypted offline storage first</source>
-            <translation>Unlock kryptert offline lagring først</translation>
+            <translation>Lås først opp kryptert lagring uten nett</translation>
         </message>
         <message>
             <source>Download folder</source>
@@ -1577,7 +1577,7 @@
         </message>
         <message>
             <source>File Requests</source>
-            <translation>Filerforespørsler</translation>
+            <translation>Filforespørsler</translation>
         </message>
         <message>
             <source>Import MEGA link</source>
@@ -1596,7 +1596,7 @@
         </message>
         <message>
             <source>Upload</source>
-            <translation>Opplasting</translation>
+            <translation>Last opp</translation>
         </message>
         <message>
             <source>Download</source>
@@ -1663,19 +1663,19 @@
         </message>
         <message>
             <source>Open with…</source>
-            <translation>Åpne med...</translation>
+            <translation>Åpne med…</translation>
         </message>
         <message>
             <source>Add to transfer queue</source>
-            <translation>Legg til overføringskåre</translation>
+            <translation>Legg til i overføringskøen</translation>
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>Se offline kopi</translation>
+            <translation>Vis frakoblet kopi</translation>
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>Gjør tilgjengelig offline</translation>
+            <translation>Gjør tilgjengelig uten nett</translation>
         </message>
         <message>
             <source>Requires a remembered sign-in with offline storage</source>
@@ -1711,7 +1711,7 @@
         </message>
         <message>
             <source>Folder access</source>
-            <translation>Adgang til mapper</translation>
+            <translation>Mappetilgang</translation>
         </message>
         <message>
             <source>Share file…</source>
@@ -1719,7 +1719,7 @@
         </message>
         <message>
             <source>Open public link</source>
-            <translation>Åpnet offentlig link</translation>
+            <translation>Åpne offentlig lenke</translation>
         </message>
         <message>
             <source>Create public link</source>
@@ -1727,11 +1727,11 @@
         </message>
         <message>
             <source>Remove public link</source>
-            <translation>Fjern offentlig link</translation>
+            <translation>Fjern offentlig lenke</translation>
         </message>
         <message>
             <source>Rename</source>
-            <translation>Omnavngivelse</translation>
+            <translation>Gi nytt navn</translation>
         </message>
         <message>
             <source>Move within shared folder</source>
@@ -1747,7 +1747,7 @@
         </message>
         <message>
             <source>Copy to…</source>
-            <translation>- Kjøp til...</translation>
+            <translation>Kjøp til...</translation>
         </message>
         <message>
             <source>Select item</source>
@@ -1755,7 +1755,7 @@
         </message>
         <message>
             <source>Move to Rubbish Bin</source>
-            <translation>Flyt til søppelskytte</translation>
+            <translation>Flytt til papirkurven</translation>
         </message>
         <message>
             <source>Moving to Rubbish Bin</source>
@@ -1763,7 +1763,7 @@
         </message>
         <message>
             <source>Restore to original folder</source>
-            <translation>Å gjenopprette til den opprinnelige mappen</translation>
+            <translation>Gjenopprett i opprinnelig mappe</translation>
         </message>
         <message>
             <source>Restore to cloud root</source>
@@ -1794,7 +1794,7 @@
         </message>
         <message>
             <source>Folder</source>
-            <translation>Ordre</translation>
+            <translation>Mappe</translation>
         </message>
         <message>
             <source>File</source>
@@ -1850,7 +1850,7 @@
         </message>
         <message>
             <source>Offline copy</source>
-            <translation>Offline kopi</translation>
+            <translation>Frakoblet kopi</translation>
         </message>
         <message>
             <source>Storage locked</source>
@@ -1866,7 +1866,7 @@
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>Se offline kopi</translation>
+            <translation>Vis frakoblet kopi</translation>
         </message>
     </context>
     <context>
@@ -1877,7 +1877,7 @@
         </message>
         <message>
             <source>Close and reopen Newuser Storage M to apply a new language.</source>
-            <translation>Sluk og åpne Newuser Storage M igjen for å bruke et nytt språk.</translation>
+            <translation>Lukk og åpne Newuser Storage M på nytt for å bruke det nye språket.</translation>
         </message>
         <message>
             <source>Follow Sailfish language</source>
@@ -1888,7 +1888,7 @@
         <name>LinkDialog</name>
         <message>
             <source>Remove public link</source>
-            <translation>Fjern offentlig link</translation>
+            <translation>Fjern offentlig lenke</translation>
         </message>
         <message>
             <source>Share a public link</source>
@@ -1951,7 +1951,7 @@
         </message>
         <message>
             <source>Never</source>
-            <translation>- Aldrig.</translation>
+            <translation>Aldrig.</translation>
         </message>
     </context>
     <context>
@@ -1978,7 +1978,7 @@
         </message>
         <message>
             <source>Open Newuser Storage M</source>
-            <translation>Åpne Megafisk</translation>
+            <translation>Åpne Newuser Storage M</translation>
         </message>
         <message>
             <source>Cannot disable core dumps (errno %1). No login attempted.</source>
@@ -2046,11 +2046,11 @@
         </message>
         <message>
             <source>Downloading selected file. Keep Newuser Storage M open.</source>
-            <translation>La ned den valgte filen.</translation>
+            <translation>Laster ned den valgte filen. Hold Newuser Storage M åpen.</translation>
         </message>
         <message>
             <source>Downloading…</source>
-            <translation>- Jeg laster ned...</translation>
+            <translation>Jeg laster ned...</translation>
         </message>
         <message>
             <source>Transfer cancelled.</source>
@@ -2074,7 +2074,7 @@
         </message>
         <message>
             <source>Preparing upload copy…</source>
-            <translation>- Jeg forbereder opplastingskopien.</translation>
+            <translation>Jeg forbereder opplastingskopien.</translation>
         </message>
         <message>
             <source>Enter a valid file name in Downloads, without a path.</source>
@@ -2106,7 +2106,7 @@
         </message>
         <message>
             <source>Uploading selected file to the displayed folder. Keep Newuser Storage M open.</source>
-            <translation>Uploader valgt fil til den vises mappe. Hold Newuser Storage M åpen.</translation>
+            <translation>Laster opp den valgte filen til mappen som vises. Hold Newuser Storage M åpen.</translation>
         </message>
         <message>
             <source>Uploading…</source>
@@ -2118,11 +2118,11 @@
         </message>
         <message>
             <source>Creating folder. Keep Newuser Storage M open.</source>
-            <translation>Lag Newuser Storage M åpen.</translation>
+            <translation>Oppretter mappen. Hold Newuser Storage M åpen.</translation>
         </message>
         <message>
             <source>Updating cloud item. Keep Newuser Storage M open.</source>
-            <translation>Oppdaterer skyelementet.</translation>
+            <translation>Oppdaterer elementet i skyen. Hold Newuser Storage M åpen.</translation>
         </message>
         <message>
             <source>Enter a valid new name.</source>
@@ -2162,7 +2162,7 @@
         </message>
         <message>
             <source>Verifying downloaded file…</source>
-            <translation>- Jeg sjekker nedlastet fil.</translation>
+            <translation>Jeg sjekker nedlastet fil.</translation>
         </message>
         <message>
             <source>Pausing…</source>
@@ -2397,7 +2397,7 @@
         </message>
         <message>
             <source>Renamed.</source>
-            <translation>- Omdøpt.</translation>
+            <translation>Omdøpt.</translation>
         </message>
         <message>
             <source>Copied.</source>
@@ -2429,15 +2429,15 @@
         </message>
         <message>
             <source>%1–%2 · more results</source>
-            <translation>%1 ⁇ %2 · mer resultater</translation>
+            <translation>%1–%2 · mer resultater</translation>
         </message>
         <message>
             <source>%1–%2 of %3 items</source>
-            <translation>%1 ⁇ %2 av %3 poster</translation>
+            <translation>%1–%2 av %3 poster</translation>
         </message>
         <message>
             <source>Folder</source>
-            <translation>Ordre</translation>
+            <translation>Mappe</translation>
         </message>
         <message>
             <source>%1 MiB</source>
@@ -2469,7 +2469,7 @@
         </message>
         <message>
             <source>Updating selected cloud item(s). Keep Newuser Storage M open.</source>
-            <translation>Oppdatering av utvalgte skyelementer. Hold Newuser Storage M åpen.</translation>
+            <translation>Oppdaterer de valgte elementene i skyen. Hold Newuser Storage M åpen.</translation>
         </message>
         <message>
             <source>Name Z-A</source>
@@ -2591,7 +2591,7 @@
         </message>
         <message>
             <source>Reconnect the memory card or restore the offline storage folder.</source>
-            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
+            <translation>Koble til minnekortet på nytt eller gjenopprett mappen for frakoblet lagring.</translation>
         </message>
         <message>
             <source>Encrypted copies are stored on this device.</source>
@@ -2615,7 +2615,7 @@
         </message>
         <message>
             <source>The vault is open. Verify the signed-in MEGA account to access its copies.</source>
-            <translation>- Kontroller kontoen for å få tilgang til kopiene.</translation>
+            <translation>Kontroller kontoen for å få tilgang til kopiene.</translation>
         </message>
         <message>
             <source>Unlock the saved vault with Sailfish device authentication.</source>
@@ -2639,7 +2639,7 @@
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>Fjern lagret logging</translation>
+            <translation>Fjern lagret innlogging</translation>
         </message>
         <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
@@ -2807,7 +2807,7 @@
         </message>
         <message>
             <source>Offline copy removed.</source>
-            <translation>Offline kopi fjernet.</translation>
+            <translation>Den frakoblede kopien er fjernet.</translation>
         </message>
         <message>
             <source>Could not remove the offline copy.</source>
@@ -2923,7 +2923,7 @@
         </message>
         <message>
             <source>Sync paused. Reopen Newuser Storage M to retry.</source>
-            <translation>Synkronisering pauser, åpne Newuser Storage M igjen.</translation>
+            <translation>Synkroniseringen er satt på pause. Åpne Newuser Storage M på nytt for å prøve igjen.</translation>
         </message>
         <message>
             <source>Could not prepare the encrypted file.</source>
@@ -2935,11 +2935,11 @@
         </message>
         <message>
             <source>The cloud file could not be found. The previous offline copy is kept.</source>
-            <translation>Skyfilen kan ikke bli funnet. Den forrige offline kopien er bevaret.</translation>
+            <translation>Filen ble ikke funnet i skyen. Den forrige kopien til frakoblet bruk er beholdt.</translation>
         </message>
         <message>
             <source>Offline copy up to date.</source>
-            <translation>Offline kopier oppdatert.</translation>
+            <translation>Den frakoblede kopien er oppdatert.</translation>
         </message>
         <message>
             <source>Could not save the encrypted offline copy.</source>
@@ -3007,7 +3007,7 @@
         </message>
         <message>
             <source>Choose readable files or folders with distinct names.</source>
-            <translation>Choose readable files or folders with distinct names.</translation>
+            <translation>Velg filer eller mapper som kan leses og har ulike navn.</translation>
         </message>
         <message>
             <source>Resume or remove the interrupted folder copy in Transfers.</source>
@@ -3015,11 +3015,11 @@
         </message>
         <message>
             <source>Upload selection complete.</source>
-            <translation>Upload selection complete.</translation>
+            <translation>De valgte elementene er lastet opp.</translation>
         </message>
         <message>
             <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
-            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
+            <translation>Opplastingen stoppet. Elementer som allerede var lastet opp, ble beholdt. Velg resten for å prøve på nytt.</translation>
         </message>
         <message>
             <source>Sailfish Share opened Newuser Storage M without delivering a file. Try sharing from Documents or Downloads.</source>
@@ -3207,7 +3207,7 @@
         </message>
         <message>
             <source>Queued upload could not be confirmed. Inspect its cloud destination before retrying.</source>
-            <translation>- Kan ikke bekrefte en rekke opplastinger.</translation>
+            <translation>Kan ikke bekrefte en rekke opplastinger.</translation>
         </message>
         <message>
             <source>The local sync folder or checkpoint is unavailable.</source>
@@ -3255,7 +3255,7 @@
         </message>
         <message>
             <source>Checking the camera roll…</source>
-            <translation>- Jeg sjekker kameraet.</translation>
+            <translation>Jeg sjekker kameraet.</translation>
         </message>
         <message>
             <source>Comparing the local and cloud folders…</source>
@@ -3263,7 +3263,7 @@
         </message>
         <message>
             <source>Sync paused. Reopen Newuser Storage M to try again.</source>
-            <translation>Synkronisering avbrutt, åpne Newuser Storage M igjen.</translation>
+            <translation>Synkroniseringen er satt på pause. Åpne Newuser Storage M på nytt for å prøve igjen.</translation>
         </message>
         <message>
             <source>Folder copy finished. %1 file(s) transferred, %2 item(s) need review.</source>
@@ -3459,7 +3459,7 @@
         </message>
         <message>
             <source>Verifying contact…</source>
-            <translation>- Jeg sjekker kontakten.</translation>
+            <translation>Jeg sjekker kontakten.</translation>
         </message>
         <message>
             <source>Loading albums…</source>
@@ -3503,7 +3503,7 @@
         </message>
         <message>
             <source>File details are unavailable.</source>
-            <translation>- Akten er ikke tilgjengelig.</translation>
+            <translation>Akten er ikke tilgjengelig.</translation>
         </message>
         <message>
             <source>MEGA refused the operation. Check the item, permissions, and destination.</source>
@@ -3598,7 +3598,7 @@
         </message>
         <message>
             <source>Public link expiry updated.</source>
-            <translation>Public link utløpet oppdatert.</translation>
+            <translation>Utløpsdatoen for den offentlige lenken er oppdatert.</translation>
         </message>
         <message>
             <source>Folder access granted or invitation sent.</source>
@@ -3618,7 +3618,7 @@
         </message>
         <message>
             <source>The default download folder is unavailable.</source>
-            <translation>The default download folder is unavailable.</translation>
+            <translation>Standardmappen for nedlastinger er ikke tilgjengelig.</translation>
         </message>
         <message>
             <source>The protected queue holds up to %1 items. Reduce the selection or run the queue.</source>
@@ -3673,7 +3673,7 @@
         </message>
         <message>
             <source>Queue run finished. Failed files remain in the queue.</source>
-            <translation>- Fuskede filer er fortsatt i køen.</translation>
+            <translation>Fuskede filer er fortsatt i køen.</translation>
         </message>
         <message>
             <source>The queue will continue when Wi-Fi reconnects.</source>
@@ -3713,11 +3713,11 @@
         </message>
         <message>
             <source>The queued download folder is unavailable.</source>
-            <translation>The queued download folder is unavailable.</translation>
+            <translation>Målmappen for nedlastingen i køen er ikke tilgjengelig.</translation>
         </message>
         <message>
             <source>Could not prepare the queued download in its destination folder.</source>
-            <translation>Could not prepare the queued download in its destination folder.</translation>
+            <translation>Kunne ikke klargjøre nedlastingen i køen i målmappen.</translation>
         </message>
         <message>
             <source>Could not prepare the queued download.</source>
@@ -3729,7 +3729,7 @@
         </message>
         <message>
             <source>Downloading queued file…</source>
-            <translation>- Jeg laster ned en file...</translation>
+            <translation>Jeg laster ned en file...</translation>
         </message>
         <message numerus="yes">
             <source>%n queued upload(s)</source>
@@ -3751,7 +3751,7 @@
         </message>
         <message>
             <source>Downloading queued files…</source>
-            <translation>- Jeg laster ned filene.</translation>
+            <translation>Jeg laster ned filene.</translation>
         </message>
         <message>
             <source>Queued transfers could not be confirmed.</source>
@@ -3763,7 +3763,7 @@
         </message>
         <message>
             <source>Saved in the destination folder</source>
-            <translation>Saved in the destination folder</translation>
+            <translation>Lagret i målmappen</translation>
         </message>
         <message>
             <source>The transfer stopped or could not be saved.</source>
@@ -3787,7 +3787,7 @@
         </message>
         <message>
             <source>Could not save the file in the destination folder.</source>
-            <translation>Could not save the file in the destination folder.</translation>
+            <translation>Kunne ikke lagre filen i målmappen.</translation>
         </message>
         <message>
             <source>Could not clear private transfer staging.</source>
@@ -3839,7 +3839,7 @@
         </message>
         <message>
             <source>Checking the File Request…</source>
-            <translation>- Jeg sjekker filforespørselen.</translation>
+            <translation>Jeg sjekker filforespørselen.</translation>
         </message>
         <message>
             <source>Use an expiry in UTC and a file limit in whole bytes.</source>
@@ -3891,7 +3891,7 @@
         </message>
         <message>
             <source>Checking upload link…</source>
-            <translation>- Jeg sjekker opplastingslinket...</translation>
+            <translation>Jeg sjekker opplastingslinket...</translation>
         </message>
         <message>
             <source>Sailfish could not open MEGA in the browser.</source>
@@ -3986,7 +3986,7 @@
         <name>LiveAccountPage</name>
         <message>
             <source>Cloud drive</source>
-            <translation>Sky-driv</translation>
+            <translation>Skydisk</translation>
         </message>
         <message>
             <source>Create MEGA account</source>
@@ -4010,7 +4010,7 @@
         </message>
         <message>
             <source>Newuser Storage M</source>
-            <translation>Megafisk</translation>
+            <translation>Newuser Storage M</translation>
         </message>
         <message>
             <source>Sign in to upload your shared files.</source>
@@ -4018,7 +4018,7 @@
         </message>
         <message>
             <source>Retry saved sign-in</source>
-            <translation>Prøv igjen lagret innmelding</translation>
+            <translation>Prøv igjen med lagret innlogging</translation>
         </message>
         <message>
             <source>Use password instead</source>
@@ -4026,7 +4026,7 @@
         </message>
         <message>
             <source>Use saved sign-in</source>
-            <translation>Bruk lagret logging</translation>
+            <translation>Bruk lagret innlogging</translation>
         </message>
         <message>
             <source>Sign in with password</source>
@@ -4042,7 +4042,7 @@
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Husk å logge inn</translation>
+            <translation>Husk innlogging</translation>
         </message>
         <message>
             <source>Sign in</source>
@@ -4062,7 +4062,7 @@
         </message>
         <message>
             <source>Clean up saved profile</source>
-            <translation>Rydd opp i lagret profil</translation>
+            <translation>Fjern lagret profil</translation>
         </message>
         <message>
             <source>Start a fresh sign-in</source>
@@ -4070,7 +4070,7 @@
         </message>
         <message>
             <source>Offline files</source>
-            <translation>Offline filer</translation>
+            <translation>Frakoblede filer</translation>
         </message>
         <message>
             <source>MEGA accounts</source>
@@ -4082,7 +4082,7 @@
         </message>
         <message>
             <source>Sign out</source>
-            <translation>Skriv ut</translation>
+            <translation>Logg ut</translation>
         </message>
     </context>
     <context>
@@ -4101,11 +4101,11 @@
         </message>
         <message>
             <source>Pause</source>
-            <translation>Pause</translation>
+            <translation>Sett på pause</translation>
         </message>
         <message>
             <source>Play</source>
-            <translation>Spill</translation>
+            <translation>Spill av</translation>
         </message>
         <message>
             <source>Forward 15 seconds</source>
@@ -4136,7 +4136,7 @@
         </message>
         <message>
             <source>This video could not be played here. Try opening it in Sailfish.</source>
-            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
+            <translation>Videoen kunne ikke spilles av her. Prøv å åpne den i Sailfish.</translation>
         </message>
         <message>
             <source>This file could not be opened in Newuser Storage M.</source>
@@ -4144,7 +4144,7 @@
         </message>
         <message>
             <source>Open with…</source>
-            <translation>Åpne med...</translation>
+            <translation>Åpne med…</translation>
         </message>
     </context>
     <context>
@@ -4209,11 +4209,11 @@
         </message>
         <message>
             <source>Preview in Newuser Storage M</source>
-            <translation>Forsøk i Newuser Storage M</translation>
+            <translation>Forhåndsvis i Newuser Storage M</translation>
         </message>
         <message>
             <source>Open with…</source>
-            <translation>Åpne med...</translation>
+            <translation>Åpne med…</translation>
         </message>
         <message>
             <source>Save a copy</source>
@@ -4221,7 +4221,7 @@
         </message>
         <message>
             <source>Export and share</source>
-            <translation>Eksport og deling</translation>
+            <translation>Eksporter og del</translation>
         </message>
         <message>
             <source>Save edited copy to vault</source>
@@ -4233,7 +4233,7 @@
         </message>
         <message>
             <source>Sync now</source>
-            <translation>Synkronisere nå</translation>
+            <translation>Synkroniser nå</translation>
         </message>
         <message>
             <source>Export folder to Downloads</source>
@@ -4241,22 +4241,22 @@
         </message>
         <message>
             <source>Exporting offline folder</source>
-            <translation>Eksporter offline mappe</translation>
+            <translation>Eksporterer den frakoblede mappen</translation>
         </message>
         <message>
             <source>Remove offline copy</source>
-            <translation>Fjern offline kopi</translation>
+            <translation>Fjern frakoblet kopi</translation>
         </message>
         <message>
             <source>Removing offline copy</source>
-            <translation>Å fjerne offline kopi</translation>
+            <translation>Fjerner den frakoblede kopien</translation>
         </message>
     </context>
     <context>
         <name>OfflineLimitDialog</name>
         <message>
             <source>Offline storage</source>
-            <translation>Oppbevaring uten nett</translation>
+            <translation>Lagring uten nett</translation>
         </message>
         <message>
             <source>Save</source>
@@ -4272,11 +4272,11 @@
         </message>
         <message>
             <source>Choose a storage folder</source>
-            <translation>Choose a storage folder</translation>
+            <translation>Velg lagringsmappe</translation>
         </message>
         <message>
             <source>Internal storage</source>
-            <translation>Internal storage</translation>
+            <translation>Intern lagring</translation>
         </message>
         <message>
             <source>Maximum saved data</source>
@@ -4292,7 +4292,7 @@
         </message>
         <message>
             <source>Saved offline</source>
-            <translation>Lagret frakoblet</translation>
+            <translation>Lagret for bruk uten nett</translation>
         </message>
         <message>
             <source>Available on %1</source>
@@ -4303,7 +4303,7 @@
         <name>OfflinePage</name>
         <message>
             <source>All files</source>
-            <translation>All files</translation>
+            <translation>Alle filer</translation>
         </message>
         <message>
             <source>Photos</source>
@@ -4335,7 +4335,7 @@
         </message>
         <message>
             <source>Search offline files</source>
-            <translation>Søk offline filer</translation>
+            <translation>Søk etter frakoblede filer</translation>
         </message>
         <message>
             <source>Clear search</source>
@@ -4343,7 +4343,7 @@
         </message>
         <message>
             <source>Sync now</source>
-            <translation>Synkronisere nå</translation>
+            <translation>Synkroniser nå</translation>
         </message>
         <message>
             <source>Export folder to Downloads</source>
@@ -4351,23 +4351,23 @@
         </message>
         <message>
             <source>Exporting offline folder</source>
-            <translation>Eksporter offline mappe</translation>
+            <translation>Eksporterer den frakoblede mappen</translation>
         </message>
         <message>
             <source>Remove offline copy</source>
-            <translation>Fjern offline kopi</translation>
+            <translation>Fjern frakoblet kopi</translation>
         </message>
         <message>
             <source>Removing offline copy</source>
-            <translation>Å fjerne offline kopi</translation>
+            <translation>Fjerner den frakoblede kopien</translation>
         </message>
         <message>
             <source>Copy diagnostic report</source>
-            <translation>Kopi av diagnostisk rapport</translation>
+            <translation>Kopier diagnoserapport</translation>
         </message>
         <message>
             <source>Offline</source>
-            <translation>Offline</translation>
+            <translation>Uten nett</translation>
         </message>
         <message>
             <source>Transfers</source>
@@ -4375,19 +4375,19 @@
         </message>
         <message>
             <source>Sync and backup</source>
-            <translation>Synkronisering og backup</translation>
+            <translation>Synkronisering og sikkerhetskopiering</translation>
         </message>
         <message>
             <source>Offline storage</source>
-            <translation>Oppbevaring uten nett</translation>
+            <translation>Lagring uten nett</translation>
         </message>
         <message>
             <source>Unlock offline storage</source>
-            <translation>Løsning av offline lagring</translation>
+            <translation>Lås opp lagring uten nett</translation>
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Husk å logge inn</translation>
+            <translation>Husk innlogging</translation>
         </message>
         <message>
             <source>File type</source>
@@ -4395,7 +4395,7 @@
         </message>
         <message>
             <source>No matching offline files.</source>
-            <translation>Ingen matchende offline filer.</translation>
+            <translation>Ingen frakoblede filer samsvarer med søket.</translation>
         </message>
         <message>
             <source>Nothing here yet.</source>
@@ -4410,7 +4410,7 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Tidligere</translation>
+            <translation>Forrige</translation>
         </message>
         <message>
             <source>Next</source>
@@ -4429,11 +4429,11 @@
         <name>PasteDialog</name>
         <message>
             <source>Copy here</source>
-            <translation>Kopier her</translation>
+            <translation>Kopier hit</translation>
         </message>
         <message>
             <source>Move here</source>
-            <translation>Flyt hit.</translation>
+            <translation>Flytt hit</translation>
         </message>
         <message>
             <source>If a name already exists</source>
@@ -4488,7 +4488,7 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Tidligere</translation>
+            <translation>Forrige</translation>
         </message>
         <message>
             <source>%1 of %2</source>
@@ -4500,11 +4500,11 @@
         </message>
         <message>
             <source>Continuous</source>
-            <translation>Continuous</translation>
+            <translation>Kontinuerlig rulling</translation>
         </message>
         <message>
             <source>Single page</source>
-            <translation>Single page</translation>
+            <translation>Én side</translation>
         </message>
     </context>
     <context>
@@ -4551,7 +4551,7 @@
         </message>
         <message>
             <source>Trial</source>
-            <translation>Rettsprøvelse</translation>
+            <translation>Prøveperiode</translation>
         </message>
         <message>
             <source>Manage on Google Play</source>
@@ -4586,7 +4586,7 @@
         <name>ProfileCleanupDialog</name>
         <message>
             <source>Clean up saved profile</source>
-            <translation>Rydd opp i lagret profil</translation>
+            <translation>Fjern lagret profil</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -4617,7 +4617,7 @@
         </message>
         <message>
             <source>Parent folder</source>
-            <translation>Foreldre mappe</translation>
+            <translation>Overordnet mappe</translation>
         </message>
         <message>
             <source>Public MEGA link</source>
@@ -4637,11 +4637,11 @@
         </message>
         <message>
             <source>Folder</source>
-            <translation>Ordre</translation>
+            <translation>Mappe</translation>
         </message>
         <message>
             <source>Previous</source>
-            <translation>Tidligere</translation>
+            <translation>Forrige</translation>
         </message>
         <message>
             <source>Next</source>
@@ -4672,19 +4672,19 @@
         </message>
         <message>
             <source>Starter</source>
-            <translation>Start</translation>
+            <translation>Starter</translation>
         </message>
         <message>
             <source>Basic</source>
-            <translation>Grunnleggende</translation>
+            <translation>Basic</translation>
         </message>
         <message>
             <source>Essential</source>
-            <translation>Viktig</translation>
+            <translation>Essential</translation>
         </message>
         <message>
             <source>Business</source>
-            <translation>Bedrift</translation>
+            <translation>Business</translation>
         </message>
         <message>
             <source>Pro Flexi</source>
@@ -4719,11 +4719,11 @@
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>Sky-driv</translation>
+            <translation>Skydisk</translation>
         </message>
         <message>
             <source>To</source>
-            <translation>To</translation>
+            <translation>Til</translation>
         </message>
         <message>
             <source>Status</source>
@@ -4739,7 +4739,7 @@
         </message>
         <message>
             <source>Queued</source>
-            <translation>Kjøring</translation>
+            <translation>I kø</translation>
         </message>
         <message>
             <source>Discard saved download progress</source>
@@ -4925,11 +4925,11 @@
         <name>RememberedSignInPage</name>
         <message>
             <source>Unlock offline storage</source>
-            <translation>Løsning av offline lagring</translation>
+            <translation>Lås opp lagring uten nett</translation>
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Husk å logge inn</translation>
+            <translation>Husk innlogging</translation>
         </message>
         <message>
             <source>Secure storage is unavailable.</source>
@@ -4949,7 +4949,7 @@
         </message>
         <message>
             <source>Open Offline files</source>
-            <translation>Åpne Offline filer</translation>
+            <translation>Åpne frakoblede filer</translation>
         </message>
         <message>
             <source>Reconnect to MEGA</source>
@@ -4961,7 +4961,7 @@
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>Fjern lagret logging</translation>
+            <translation>Fjern lagret innlogging</translation>
         </message>
     </context>
     <context>
@@ -5077,7 +5077,7 @@
         <name>SearchOptionsDialog</name>
         <message>
             <source>Search options</source>
-            <translation>Søkmuligheter</translation>
+            <translation>Søkealternativer</translation>
         </message>
         <message>
             <source>Apply</source>
@@ -5089,7 +5089,7 @@
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>Sky-driv</translation>
+            <translation>Skydisk</translation>
         </message>
         <message>
             <source>Incoming shares</source>
@@ -5228,7 +5228,7 @@
         </message>
         <message>
             <source>Copy to…</source>
-            <translation>- Kjøp til...</translation>
+            <translation>Kjøp til...</translation>
         </message>
         <message>
             <source>Move to…</source>
@@ -5244,7 +5244,7 @@
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>Gjør tilgjengelig offline</translation>
+            <translation>Gjør tilgjengelig uten nett</translation>
         </message>
         <message>
             <source>Add to favourites</source>
@@ -5256,7 +5256,7 @@
         </message>
         <message>
             <source>Move to Rubbish Bin</source>
-            <translation>Flyt til søppelskytte</translation>
+            <translation>Flytt til papirkurven</translation>
         </message>
         <message>
             <source>Restore to original folders</source>
@@ -5287,7 +5287,7 @@
         </message>
         <message>
             <source>Clear</source>
-            <translation>Clear</translation>
+            <translation>Fjern</translation>
         </message>
         <message>
             <source>Actions</source>
@@ -5302,15 +5302,15 @@
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Husk å logge inn</translation>
+            <translation>Husk innlogging</translation>
         </message>
         <message>
             <source>Sign out</source>
-            <translation>Skriv ut</translation>
+            <translation>Logg ut</translation>
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>Fjern lagret logging</translation>
+            <translation>Fjern lagret innlogging</translation>
         </message>
         <message>
             <source>Confirm</source>
@@ -5333,7 +5333,7 @@
         </message>
         <message>
             <source>Copy diagnostic report</source>
-            <translation>Kopi av diagnostisk rapport</translation>
+            <translation>Kopier diagnoserapport</translation>
         </message>
         <message>
             <source>Settings</source>
@@ -5368,7 +5368,7 @@
         </message>
         <message>
             <source>Copy link</source>
-            <translation>Kopier-link</translation>
+            <translation>Kopier lenke</translation>
         </message>
         <message>
             <source>Share link</source>
@@ -5415,7 +5415,7 @@
         </message>
         <message>
             <source>Parent folder</source>
-            <translation>Foreldre mappe</translation>
+            <translation>Overordnet mappe</translation>
         </message>
         <message>
             <source>Retry loading the folder</source>
@@ -5423,7 +5423,7 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Tidligere</translation>
+            <translation>Forrige</translation>
         </message>
         <message>
             <source>Next</source>
@@ -5453,7 +5453,7 @@ Lukk appen og åpne den på nytt.</translation>
         </message>
         <message>
             <source>Default download folder</source>
-            <translation>Default download folder</translation>
+            <translation>Standardmappe for nedlastinger</translation>
         </message>
         <message>
             <source>Downloads</source>
@@ -5461,7 +5461,7 @@ Lukk appen og åpne den på nytt.</translation>
         </message>
         <message>
             <source>Default sync folder</source>
-            <translation>Default sync folder</translation>
+            <translation>Standardmappe for synkronisering</translation>
         </message>
         <message>
             <source>Documents/Newuser Storage M</source>
@@ -5469,15 +5469,15 @@ Lukk appen og åpne den på nytt.</translation>
         </message>
         <message>
             <source>Reset default folders</source>
-            <translation>Reset default folders</translation>
+            <translation>Tilbakestill standardmapper</translation>
         </message>
         <message>
             <source>Offline storage</source>
-            <translation>Oppbevaring uten nett</translation>
+            <translation>Lagring uten nett</translation>
         </message>
         <message>
             <source>Unlock offline storage</source>
-            <translation>Løsning av offline lagring</translation>
+            <translation>Lås opp lagring uten nett</translation>
         </message>
         <message>
             <source>Transfers</source>
@@ -5531,7 +5531,7 @@ Lukk appen og åpne den på nytt.</translation>
         <name>SyncConfigDialog</name>
         <message>
             <source>Camera backup</source>
-            <translation>Kamera backup</translation>
+            <translation>Kamerasikkerhetskopi</translation>
         </message>
         <message>
             <source>Set up sync</source>
@@ -5547,7 +5547,7 @@ Lukk appen og åpne den på nytt.</translation>
         </message>
         <message>
             <source>Two-way sync</source>
-            <translation>Tværveilig synkronisering</translation>
+            <translation>Toveissynkronisering</translation>
         </message>
         <message>
             <source>Upload-only folder backup</source>
@@ -5555,11 +5555,11 @@ Lukk appen og åpne den på nytt.</translation>
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>Bare nedlasting synkronisering</translation>
+            <translation>Synkronisering med bare nedlasting</translation>
         </message>
         <message>
             <source>Choose device or memory card folder</source>
-            <translation>Choose device or memory card folder</translation>
+            <translation>Velg en mappe på enheten eller minnekortet</translation>
         </message>
         <message>
             <source>Camera roll</source>
@@ -5685,7 +5685,7 @@ Lukk appen og åpne den på nytt.</translation>
         </message>
         <message>
             <source>Already backed up</source>
-            <translation>- Det er allerede gjort.</translation>
+            <translation>Det er allerede gjort.</translation>
         </message>
         <message>
             <source>Local-only item kept</source>
@@ -5752,7 +5752,7 @@ Lukk appen og åpne den på nytt.</translation>
         </message>
         <message>
             <source>5–1440 minutes</source>
-            <translation>5 ⁇ 1440 minutter</translation>
+            <translation>5–1440 minutter</translation>
         </message>
         <message>
             <source>Wi-Fi only for automatic runs</source>
@@ -5764,7 +5764,7 @@ Lukk appen og åpne den på nytt.</translation>
         </message>
         <message>
             <source>*.tmp, cache, thumbs-*</source>
-            <translation>*tmp, cache, tommelfinger-*</translation>
+            <translation>*.tmp, cache, thumbs-*</translation>
         </message>
         <message>
             <source>Camera backup only while charging</source>
@@ -5814,7 +5814,7 @@ Lukk appen og åpne den på nytt.</translation>
         <name>SyncSettingsPage</name>
         <message>
             <source>Sync and backup</source>
-            <translation>Synkronisering og backup</translation>
+            <translation>Synkronisering og sikkerhetskopiering</translation>
         </message>
         <message>
             <source>Automatic sync</source>
@@ -5857,11 +5857,11 @@ Lukk appen og åpne den på nytt.</translation>
         </message>
         <message>
             <source>Camera backup</source>
-            <translation>Kamera backup</translation>
+            <translation>Kamerasikkerhetskopi</translation>
         </message>
         <message>
             <source>Sync and backup</source>
-            <translation>Synkronisering og backup</translation>
+            <translation>Synkronisering og sikkerhetskopiering</translation>
         </message>
         <message>
             <source>Browse Drive from Files</source>
@@ -5869,7 +5869,7 @@ Lukk appen og åpne den på nytt.</translation>
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>Bare nedlasting synkronisering</translation>
+            <translation>Synkronisering med bare nedlasting</translation>
         </message>
         <message>
             <source>%1 conflicts to review</source>
@@ -5885,11 +5885,11 @@ Lukk appen og åpne den på nytt.</translation>
         </message>
         <message>
             <source>Two-way sync</source>
-            <translation>Tværveilig synkronisering</translation>
+            <translation>Toveissynkronisering</translation>
         </message>
         <message>
             <source>Sync now</source>
-            <translation>Synkronisere nå</translation>
+            <translation>Synkroniser nå</translation>
         </message>
         <message>
             <source>Open local folder</source>
@@ -5897,7 +5897,7 @@ Lukk appen og åpne den på nytt.</translation>
         </message>
         <message>
             <source>Open cloud folder</source>
-            <translation>Åpne skyen mappe</translation>
+            <translation>Åpne mappe i skyen</translation>
         </message>
         <message>
             <source>Camera backup options</source>
@@ -5952,7 +5952,7 @@ Lukk appen og åpne den på nytt.</translation>
         </message>
         <message>
             <source>Upload</source>
-            <translation>Opplasting</translation>
+            <translation>Last opp</translation>
         </message>
         <message>
             <source>Open downloaded file</source>
@@ -6017,7 +6017,7 @@ Lukk appen og åpne den på nytt.</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
-            <translation>Klar overføringshistorie</translation>
+            <translation>Tøm overføringsloggen</translation>
         </message>
         <message>
             <source>Clearing transfer history</source>
@@ -6029,19 +6029,19 @@ Lukk appen og åpne den på nytt.</translation>
         </message>
         <message>
             <source>Queue</source>
-            <translation>Kjøret</translation>
+            <translation>Kø</translation>
         </message>
         <message>
             <source>History</source>
-            <translation>Historie</translation>
+            <translation>Logg</translation>
         </message>
         <message>
             <source>Transfer type</source>
-            <translation>Transfer type</translation>
+            <translation>Overføringstype</translation>
         </message>
         <message>
             <source>All transfers</source>
-            <translation>All transfers</translation>
+            <translation>Alle overføringer</translation>
         </message>
         <message>
             <source>Downloads</source>
@@ -6049,11 +6049,11 @@ Lukk appen og åpne den på nytt.</translation>
         </message>
         <message>
             <source>Uploads</source>
-            <translation>Uploads</translation>
+            <translation>Opplastinger</translation>
         </message>
         <message>
             <source>Filter by filename</source>
-            <translation>Filter by filename</translation>
+            <translation>Filtrer etter filnavn</translation>
         </message>
         <message>
             <source>Current transfer</source>
@@ -6069,7 +6069,7 @@ Lukk appen og åpne den på nytt.</translation>
         </message>
         <message>
             <source>Cancel transfer</source>
-            <translation>Avbestilling</translation>
+            <translation>Avbryt overføring</translation>
         </message>
         <message>
             <source>The download will continue when the connection returns.</source>
@@ -6097,11 +6097,11 @@ Lukk appen og åpne den på nytt.</translation>
         </message>
         <message>
             <source>Queued</source>
-            <translation>Kjøring</translation>
+            <translation>I kø</translation>
         </message>
         <message>
             <source>No matching transfers.</source>
-            <translation>No matching transfers.</translation>
+            <translation>Ingen overføringer samsvarer med filteret.</translation>
         </message>
         <message>
             <source>Finished transfers appear here.</source>
@@ -6128,7 +6128,7 @@ Lukk appen og åpne den på nytt.</translation>
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Forfriskning</translation>
+            <translation>Oppdater</translation>
         </message>
         <message>
             <source>Upload to shared folder</source>
@@ -6136,7 +6136,7 @@ Lukk appen og åpne den på nytt.</translation>
         </message>
         <message>
             <source>Upload</source>
-            <translation>Opplasting</translation>
+            <translation>Last opp</translation>
         </message>
         <message>
             <source>Upload %1</source>
@@ -6156,11 +6156,11 @@ Lukk appen og åpne den på nytt.</translation>
         </message>
         <message>
             <source>Deselect this folder</source>
-            <translation>Deselect this folder</translation>
+            <translation>Fjern markeringen for denne mappen</translation>
         </message>
         <message>
             <source>Select this folder</source>
-            <translation>Select this folder</translation>
+            <translation>Marker denne mappen</translation>
         </message>
         <message>
             <source>Files and folders</source>
@@ -6172,11 +6172,11 @@ Lukk appen og åpne den på nytt.</translation>
         </message>
         <message>
             <source>Select a file up to 8 GiB.</source>
-            <translation>Select a file up to 8 GiB.</translation>
+            <translation>Velg en fil på opptil 8 GiB.</translation>
         </message>
         <message>
             <source>Open a folder to browse it, or tap its selection icon.</source>
-            <translation>Open a folder to browse it, or tap its selection icon.</translation>
+            <translation>Åpne en mappe for å se innholdet, eller trykk på markeringsikonet.</translation>
         </message>
         <message>
             <source>Clear %1 selected</source>
@@ -6188,11 +6188,11 @@ Lukk appen og åpne den på nytt.</translation>
         </message>
         <message>
             <source>Deselect folder</source>
-            <translation>Deselect folder</translation>
+            <translation>Fjern mappemarkering</translation>
         </message>
         <message>
             <source>Select folder</source>
-            <translation>Select folder</translation>
+            <translation>Marker mappe</translation>
         </message>
     </context>
     <context>
@@ -6227,7 +6227,7 @@ Lukk appen og åpne den på nytt.</translation>
         </message>
         <message>
             <source>Previous</source>
-            <translation>Tidligere</translation>
+            <translation>Forrige</translation>
         </message>
         <message>
             <source>Next</source>

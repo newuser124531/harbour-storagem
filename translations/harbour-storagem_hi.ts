@@ -80,7 +80,7 @@
         </message>
         <message>
             <source>Confirm account</source>
-            <translation>पुष्टि खाता</translation>
+            <translation>खाते की पुष्टि करें</translation>
         </message>
         <message>
             <source>Continue on MEGA website</source>
@@ -99,7 +99,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>ताज़ा करना</translation>
+            <translation>रीफ़्रेश करें</translation>
         </message>
         <message>
             <source>Contacts and notifications</source>
@@ -127,7 +127,7 @@
         </message>
         <message>
             <source>Verify fingerprint</source>
-            <translation>फिंगरप्रिंट की जांच करें</translation>
+            <translation>डिजिटल फ़िंगरप्रिंट की पुष्टि करें</translation>
         </message>
         <message>
             <source>Remove contact</source>
@@ -167,7 +167,7 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>पूर्व</translation>
+            <translation>पिछला</translation>
         </message>
         <message>
             <source>Next</source>
@@ -201,7 +201,7 @@
         <name>AccountSecurityPage</name>
         <message>
             <source>Account security</source>
-            <translation>खाता सुरक्षा</translation>
+            <translation>खाते की सुरक्षा</translation>
         </message>
         <message>
             <source>Two-factor authentication</source>
@@ -264,7 +264,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>ताज़ा करना</translation>
+            <translation>रीफ़्रेश करें</translation>
         </message>
         <message>
             <source>Sign out this session</source>
@@ -318,7 +318,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>ताज़ा करना</translation>
+            <translation>रीफ़्रेश करें</translation>
         </message>
         <message>
             <source>Deleting album</source>
@@ -346,7 +346,7 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>पूर्व</translation>
+            <translation>पिछला</translation>
         </message>
         <message>
             <source>Next</source>
@@ -396,7 +396,7 @@
         <name>AppUnlock</name>
         <message>
             <source>Unlock Newuser Storage M</source>
-            <translation>मेगाफिश को अनलॉक करें</translation>
+            <translation>Newuser Storage M अनलॉक करें</translation>
         </message>
         <message>
             <source>App passcode</source>
@@ -411,7 +411,7 @@
         <name>AppearancePage</name>
         <message>
             <source>Appearance</source>
-            <translation>उपस्थिति</translation>
+            <translation>दिखावट</translation>
         </message>
         <message>
             <source>Preview</source>
@@ -431,11 +431,11 @@
         </message>
         <message>
             <source>Sailfish Ambience</source>
-            <translation>पंखुड़ी की वातावरण</translation>
+            <translation>Sailfish परिवेश</translation>
         </message>
         <message>
             <source>Plain</source>
-            <translation>सादा</translation>
+            <translation>एकरंगा</translation>
         </message>
         <message>
             <source>List density</source>
@@ -502,7 +502,7 @@
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>साइन इन याद रखें</translation>
+            <translation>साइन-इन याद रखें</translation>
         </message>
         <message>
             <source>Saved on this device</source>
@@ -514,7 +514,7 @@
         </message>
         <message>
             <source>Device Centre</source>
-            <translation>उपकरण केंद्र</translation>
+            <translation>डिवाइस केंद्र</translation>
         </message>
         <message>
             <source>Password and two-factor authentication</source>
@@ -534,7 +534,7 @@
         </message>
         <message>
             <source>MEGA accounts</source>
-            <translation>मेगा खाता</translation>
+            <translation>MEGA खाते</translation>
         </message>
         <message>
             <source>Not saved</source>
@@ -569,7 +569,7 @@
         </message>
         <message>
             <source>Open link</source>
-            <translation>खुला लिंक</translation>
+            <translation>लिंक खोलें</translation>
         </message>
         <message>
             <source>Send invitation</source>
@@ -589,7 +589,7 @@
         </message>
         <message>
             <source>Link password</source>
-            <translation>लिंक पासवर्ड</translation>
+            <translation>लिंक का पासवर्ड</translation>
         </message>
         <message>
             <source>Access</source>
@@ -627,11 +627,11 @@
         </message>
         <message>
             <source>Folder access</source>
-            <translation>फ़ोल्डर पहुँच</translation>
+            <translation>फ़ोल्डर की पहुँच</translation>
         </message>
         <message>
             <source>Open public link</source>
-            <translation>सार्वजनिक लिंक</translation>
+            <translation>सार्वजनिक लिंक खोलें</translation>
         </message>
         <message>
             <source>Details</source>
@@ -639,11 +639,11 @@
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>ऑफ़लाइन प्रतिलिपि देखें</translation>
+            <translation>ऑफ़लाइन प्रति देखें</translation>
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>ऑफ़लाइन उपलब्ध कराएं</translation>
+            <translation>ऑफ़लाइन इस्तेमाल के लिए सहेजें</translation>
         </message>
         <message>
             <source>MEGA link</source>
@@ -682,11 +682,11 @@
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>ऑफ़लाइन प्रतिलिपि देखें</translation>
+            <translation>ऑफ़लाइन प्रति देखें</translation>
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>ऑफ़लाइन उपलब्ध कराएं</translation>
+            <translation>ऑफ़लाइन इस्तेमाल के लिए सहेजें</translation>
         </message>
         <message>
             <source>More actions</source>
@@ -733,7 +733,7 @@
         </message>
         <message>
             <source>Search</source>
-            <translation>खोज</translation>
+            <translation>खोजें</translation>
         </message>
         <message>
             <source>Cloud drive</source>
@@ -761,7 +761,7 @@
         </message>
         <message>
             <source>Search files</source>
-            <translation>खोज फ़ाइलें</translation>
+            <translation>फ़ाइलें खोजें</translation>
         </message>
         <message>
             <source>Upload</source>
@@ -777,7 +777,7 @@
         </message>
         <message>
             <source>Search cloud drive</source>
-            <translation>खोज क्लाउड ड्राइव</translation>
+            <translation>क्लाउड ड्राइव में खोजें</translation>
         </message>
         <message>
             <source>All</source>
@@ -793,7 +793,7 @@
         </message>
         <message>
             <source>Filters</source>
-            <translation>Filters</translation>
+            <translation>फ़िल्टर</translation>
         </message>
         <message>
             <source>Videos</source>
@@ -801,11 +801,11 @@
         </message>
         <message>
             <source>Incoming</source>
-            <translation>आने वाला</translation>
+            <translation>आपके साथ साझा की गई</translation>
         </message>
         <message>
             <source>Outgoing</source>
-            <translation>बाहर निकलने वाले</translation>
+            <translation>आपकी साझा की गई</translation>
         </message>
         <message>
             <source>Links</source>
@@ -813,7 +813,7 @@
         </message>
         <message>
             <source>File Requests</source>
-            <translation>फ़ाइल अनुरोध</translation>
+            <translation>फ़ाइल के अनुरोध</translation>
         </message>
         <message>
             <source>Open a different destination folder.</source>
@@ -821,11 +821,11 @@
         </message>
         <message>
             <source>Copy here</source>
-            <translation>यहाँ कॉपी</translation>
+            <translation>यहाँ कॉपी करें</translation>
         </message>
         <message>
             <source>Move here</source>
-            <translation>यहाँ से आगे बढ़ो</translation>
+            <translation>यहाँ ले जाएँ</translation>
         </message>
         <message>
             <source>Cancel copy or move</source>
@@ -841,7 +841,7 @@
         </message>
         <message>
             <source>No matching files</source>
-            <translation>कोई मेल खाने वाली फाइलें नहीं</translation>
+            <translation>मेल खाती कोई फ़ाइल नहीं है</translation>
         </message>
         <message>
             <source>No folders shared with you.</source>
@@ -861,11 +861,11 @@
         </message>
         <message>
             <source>Pull down to retry.</source>
-            <translation>पुनः प्रयास करने के लिए नीचे खींचें।</translation>
+            <translation>फिर कोशिश करने के लिए नीचे खींचें।</translation>
         </message>
         <message>
             <source>Previous</source>
-            <translation>पूर्व</translation>
+            <translation>पिछला</translation>
         </message>
         <message>
             <source>Next</source>
@@ -903,7 +903,7 @@
         <name>CoverPage</name>
         <message>
             <source>Sync and backup</source>
-            <translation>समक्रमण और बैकअप</translation>
+            <translation>सिंक और बैकअप</translation>
         </message>
         <message>
             <source>Downloading</source>
@@ -945,11 +945,11 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>ताज़ा करना</translation>
+            <translation>रीफ़्रेश करें</translation>
         </message>
         <message>
             <source>Previous</source>
-            <translation>पूर्व</translation>
+            <translation>पिछला</translation>
         </message>
         <message>
             <source>Next</source>
@@ -957,15 +957,15 @@
         </message>
         <message>
             <source>Device Centre</source>
-            <translation>उपकरण केंद्र</translation>
+            <translation>डिवाइस केंद्र</translation>
         </message>
         <message>
             <source>Pause backup</source>
-            <translation>बैकअप को रोकें</translation>
+            <translation>बैकअप रोकें</translation>
         </message>
         <message>
             <source>Resume backup</source>
-            <translation>बैकअप को फिर से शुरू करें</translation>
+            <translation>बैकअप जारी रखें</translation>
         </message>
         <message>
             <source>Not initialized</source>
@@ -989,7 +989,7 @@
         </message>
         <message>
             <source>Uploads paused</source>
-            <translation>अपलोड करना बंद</translation>
+            <translation>अपलोड रुके हुए हैं</translation>
         </message>
         <message>
             <source>Downloads paused</source>
@@ -1012,7 +1012,7 @@
         <name>DeviceFolderPage</name>
         <message>
             <source>Choose folder</source>
-            <translation>Choose folder</translation>
+            <translation>फ़ोल्डर चुनें</translation>
         </message>
         <message>
             <source>Use this folder</source>
@@ -1051,15 +1051,15 @@
         </message>
         <message>
             <source>Memory card</source>
-            <translation>Memory card</translation>
+            <translation>मेमोरी कार्ड</translation>
         </message>
         <message>
             <source>Internal storage</source>
-            <translation>Internal storage</translation>
+            <translation>आंतरिक स्टोरेज</translation>
         </message>
         <message>
             <source>Public</source>
-            <translation>Public</translation>
+            <translation>सार्वजनिक फ़ोल्डर</translation>
         </message>
     </context>
     <context>
@@ -1086,11 +1086,11 @@
         </message>
         <message>
             <source>Sync now</source>
-            <translation>समक्रमण अब</translation>
+            <translation>अभी सिंक करें</translation>
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>डाउनलोड-केवल सिंक</translation>
+            <translation>सिर्फ़ डाउनलोड वाला सिंक</translation>
         </message>
         <message>
             <source>Choose cloud folder</source>
@@ -1117,7 +1117,7 @@
         </message>
         <message>
             <source>Search shared files</source>
-            <translation>साझा फ़ाइलों की खोज करें</translation>
+            <translation>साझा फ़ाइलें खोजें</translation>
         </message>
         <message>
             <source>Upload to shared folder</source>
@@ -1137,15 +1137,15 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>ताज़ा करना</translation>
+            <translation>रीफ़्रेश करें</translation>
         </message>
         <message>
             <source>Clear selection</source>
-            <translation>स्पष्ट चयन</translation>
+            <translation>चयन हटाएँ</translation>
         </message>
         <message>
             <source>Actions</source>
-            <translation>कार्रवाई</translation>
+            <translation>कार्रवाइयाँ</translation>
         </message>
         <message>
             <source>Exit selection</source>
@@ -1203,7 +1203,7 @@
         </message>
         <message>
             <source>YYYY-MM-DDThh:mm:ssZ</source>
-            <translation>यययययययययययययययययययययययययययययय</translation>
+            <translation>YYYY-MM-DDThh:mm:ssZ</translation>
         </message>
         <message>
             <source>Maximum file size in bytes</source>
@@ -1301,7 +1301,7 @@
         </message>
         <message>
             <source>Cancel transfer</source>
-            <translation>स्थानांतरण रद्द करना</translation>
+            <translation>ट्रांसफ़र रद्द करें</translation>
         </message>
         <message>
             <source>Empty Rubbish Bin</source>
@@ -1309,7 +1309,7 @@
         </message>
         <message>
             <source>Delete permanently</source>
-            <translation>स्थायी रूप से हटाएँ</translation>
+            <translation>स्थायी रूप से मिटाएँ</translation>
         </message>
         <message>
             <source>Restore selected items</source>
@@ -1317,7 +1317,7 @@
         </message>
         <message>
             <source>Move to Rubbish Bin</source>
-            <translation>कूड़ेदान में ले जाएँ</translation>
+            <translation>कूड़ेदान में भेजें</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -1341,11 +1341,11 @@
         </message>
         <message>
             <source>Name A–Z</source>
-            <translation>नाम A ⁇ Z</translation>
+            <translation>नाम A–Z</translation>
         </message>
         <message>
             <source>Name Z–A</source>
-            <translation>नाम Z ⁇ A</translation>
+            <translation>नाम Z–A</translation>
         </message>
         <message>
             <source>Size</source>
@@ -1424,7 +1424,7 @@
         <name>FileRequestsPage</name>
         <message>
             <source>File Requests</source>
-            <translation>फ़ाइल अनुरोध</translation>
+            <translation>फ़ाइल के अनुरोध</translation>
         </message>
         <message>
             <source>Tap a request to check and copy its upload link.</source>
@@ -1475,11 +1475,11 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>ताज़ा करना</translation>
+            <translation>रीफ़्रेश करें</translation>
         </message>
         <message>
             <source>Folder access</source>
-            <translation>फ़ोल्डर पहुँच</translation>
+            <translation>फ़ोल्डर की पहुँच</translation>
         </message>
         <message>
             <source>Invite someone</source>
@@ -1507,7 +1507,7 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>पूर्व</translation>
+            <translation>पिछला</translation>
         </message>
         <message>
             <source>Next</source>
@@ -1561,11 +1561,11 @@
         </message>
         <message>
             <source>Make folder available offline</source>
-            <translation>फ़ोल्डर को ऑफ़लाइन उपलब्ध कराएँ</translation>
+            <translation>फ़ोल्डर को ऑफ़लाइन इस्तेमाल के लिए सहेजें</translation>
         </message>
         <message>
             <source>Unlock encrypted offline storage first</source>
-            <translation>पहले एन्क्रिप्टेड ऑफ़लाइन भंडारण अनलॉक करें</translation>
+            <translation>पहले एन्क्रिप्ट किया गया ऑफ़लाइन स्टोरेज अनलॉक करें</translation>
         </message>
         <message>
             <source>Download folder</source>
@@ -1577,7 +1577,7 @@
         </message>
         <message>
             <source>File Requests</source>
-            <translation>फ़ाइल अनुरोध</translation>
+            <translation>फ़ाइल के अनुरोध</translation>
         </message>
         <message>
             <source>Import MEGA link</source>
@@ -1631,7 +1631,7 @@
         <name>ItemActionsPage</name>
         <message>
             <source>Actions</source>
-            <translation>कार्रवाई</translation>
+            <translation>कार्रवाइयाँ</translation>
         </message>
         <message>
             <source>Details</source>
@@ -1667,15 +1667,15 @@
         </message>
         <message>
             <source>Add to transfer queue</source>
-            <translation>स्थानांतरण कतार जोड़ें</translation>
+            <translation>ट्रांसफ़र कतार में जोड़ें</translation>
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>ऑफ़लाइन प्रतिलिपि देखें</translation>
+            <translation>ऑफ़लाइन प्रति देखें</translation>
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>ऑफ़लाइन उपलब्ध कराएं</translation>
+            <translation>ऑफ़लाइन इस्तेमाल के लिए सहेजें</translation>
         </message>
         <message>
             <source>Requires a remembered sign-in with offline storage</source>
@@ -1711,7 +1711,7 @@
         </message>
         <message>
             <source>Folder access</source>
-            <translation>फ़ोल्डर पहुँच</translation>
+            <translation>फ़ोल्डर की पहुँच</translation>
         </message>
         <message>
             <source>Share file…</source>
@@ -1719,7 +1719,7 @@
         </message>
         <message>
             <source>Open public link</source>
-            <translation>सार्वजनिक लिंक</translation>
+            <translation>सार्वजनिक लिंक खोलें</translation>
         </message>
         <message>
             <source>Create public link</source>
@@ -1755,7 +1755,7 @@
         </message>
         <message>
             <source>Move to Rubbish Bin</source>
-            <translation>कूड़ेदान में ले जाएँ</translation>
+            <translation>कूड़ेदान में भेजें</translation>
         </message>
         <message>
             <source>Moving to Rubbish Bin</source>
@@ -1763,7 +1763,7 @@
         </message>
         <message>
             <source>Restore to original folder</source>
-            <translation>मूल फ़ोल्डर में पुनर्स्थापित करें</translation>
+            <translation>मूल फ़ोल्डर में बहाल करें</translation>
         </message>
         <message>
             <source>Restore to cloud root</source>
@@ -1771,7 +1771,7 @@
         </message>
         <message>
             <source>Delete permanently</source>
-            <translation>स्थायी रूप से हटाएँ</translation>
+            <translation>स्थायी रूप से मिटाएँ</translation>
         </message>
     </context>
     <context>
@@ -1850,7 +1850,7 @@
         </message>
         <message>
             <source>Offline copy</source>
-            <translation>ऑफ़लाइन प्रतिलिपि</translation>
+            <translation>ऑफ़लाइन प्रति</translation>
         </message>
         <message>
             <source>Storage locked</source>
@@ -1866,7 +1866,7 @@
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>ऑफ़लाइन प्रतिलिपि देखें</translation>
+            <translation>ऑफ़लाइन प्रति देखें</translation>
         </message>
     </context>
     <context>
@@ -1877,7 +1877,7 @@
         </message>
         <message>
             <source>Close and reopen Newuser Storage M to apply a new language.</source>
-            <translation>मेगाफिश को बंद और फिर से खोलें ताकि नई भाषा का प्रयोग किया जा सके।</translation>
+            <translation>नई भाषा लागू करने के लिए Newuser Storage M बंद करके फिर खोलें।</translation>
         </message>
         <message>
             <source>Follow Sailfish language</source>
@@ -1978,7 +1978,7 @@
         </message>
         <message>
             <source>Open Newuser Storage M</source>
-            <translation>मेगाफिश खोलें</translation>
+            <translation>Newuser Storage M खोलें</translation>
         </message>
         <message>
             <source>Cannot disable core dumps (errno %1). No login attempted.</source>
@@ -2046,7 +2046,7 @@
         </message>
         <message>
             <source>Downloading selected file. Keep Newuser Storage M open.</source>
-            <translation>चयनित फ़ाइल डाउनलोड. मेगाफिश खुला रखें.</translation>
+            <translation>चुनी गई फ़ाइल डाउनलोड हो रही है। Newuser Storage M खुला रखें।</translation>
         </message>
         <message>
             <source>Downloading…</source>
@@ -2106,7 +2106,7 @@
         </message>
         <message>
             <source>Uploading selected file to the displayed folder. Keep Newuser Storage M open.</source>
-            <translation>चयनित फ़ाइल को प्रदर्शित फ़ोल्डर में अपलोड करना. मेगाफिश खुला रखें।</translation>
+            <translation>चुनी गई फ़ाइल दिख रहे फ़ोल्डर में अपलोड हो रही है। Newuser Storage M खुला रखें।</translation>
         </message>
         <message>
             <source>Uploading…</source>
@@ -2118,11 +2118,11 @@
         </message>
         <message>
             <source>Creating folder. Keep Newuser Storage M open.</source>
-            <translation>मेगाफिश को खुला रखें।</translation>
+            <translation>फ़ोल्डर बनाया जा रहा है। Newuser Storage M खुला रखें।</translation>
         </message>
         <message>
             <source>Updating cloud item. Keep Newuser Storage M open.</source>
-            <translation>मेगाफिश को खुला रखें।</translation>
+            <translation>क्लाउड आइटम अपडेट हो रहा है। Newuser Storage M खुला रखें।</translation>
         </message>
         <message>
             <source>Enter a valid new name.</source>
@@ -2429,11 +2429,11 @@
         </message>
         <message>
             <source>%1–%2 · more results</source>
-            <translation>%1 ⁇ %2 · अधिक परिणाम</translation>
+            <translation>%1–%2 · अधिक परिणाम</translation>
         </message>
         <message>
             <source>%1–%2 of %3 items</source>
-            <translation>%3 वस्तुओं में से %1 ⁇ %2</translation>
+            <translation>%3 वस्तुओं में से %1–%2</translation>
         </message>
         <message>
             <source>Folder</source>
@@ -2469,7 +2469,7 @@
         </message>
         <message>
             <source>Updating selected cloud item(s). Keep Newuser Storage M open.</source>
-            <translation>मेगाफिश को खुला रखें।</translation>
+            <translation>चुने गए क्लाउड आइटम अपडेट हो रहे हैं। Newuser Storage M खुला रखें।</translation>
         </message>
         <message>
             <source>Name Z-A</source>
@@ -2591,7 +2591,7 @@
         </message>
         <message>
             <source>Reconnect the memory card or restore the offline storage folder.</source>
-            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
+            <translation>मेमोरी कार्ड फिर से लगाएँ या ऑफ़लाइन स्टोरेज वाला फ़ोल्डर बहाल करें।</translation>
         </message>
         <message>
             <source>Encrypted copies are stored on this device.</source>
@@ -2623,7 +2623,7 @@
         </message>
         <message>
             <source>Unlock interrupted. Keep Newuser Storage M open and the display unlocked.</source>
-            <translation>अनलॉक में बाधा है मेगाफिश को खुला रखें और डिस्प्ले अनलॉक हो।</translation>
+            <translation>अनलॉक में बाधा है Newuser Storage M को खुला रखें और डिस्प्ले अनलॉक हो।</translation>
         </message>
         <message>
             <source>The saved key could not open the offline vault. Your encrypted files were preserved.</source>
@@ -2639,7 +2639,7 @@
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>सहेजे गए साइन-इन को हटाएँ</translation>
+            <translation>सहेजा गया साइन-इन हटाएँ</translation>
         </message>
         <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
@@ -2807,7 +2807,7 @@
         </message>
         <message>
             <source>Offline copy removed.</source>
-            <translation>ऑफ़लाइन प्रति हटा दी गई है।</translation>
+            <translation>ऑफ़लाइन प्रति हटा दी गई।</translation>
         </message>
         <message>
             <source>Could not remove the offline copy.</source>
@@ -2923,7 +2923,7 @@
         </message>
         <message>
             <source>Sync paused. Reopen Newuser Storage M to retry.</source>
-            <translation>सिंक रोक दिया गया है, मेगाफिश को फिर से प्रयास करने के लिए पुनः खोलें।</translation>
+            <translation>सिंक रुका हुआ है। फिर कोशिश के लिए Newuser Storage M दोबारा खोलें।</translation>
         </message>
         <message>
             <source>Could not prepare the encrypted file.</source>
@@ -2935,11 +2935,11 @@
         </message>
         <message>
             <source>The cloud file could not be found. The previous offline copy is kept.</source>
-            <translation>क्लाउड फ़ाइल नहीं मिल सका. पिछली ऑफ़लाइन प्रति रखी जाती है।</translation>
+            <translation>फ़ाइल क्लाउड में नहीं मिली। पिछली ऑफ़लाइन कॉपी सुरक्षित है।</translation>
         </message>
         <message>
             <source>Offline copy up to date.</source>
-            <translation>ऑफ़लाइन प्रति अद्यतन।</translation>
+            <translation>ऑफ़लाइन प्रति अपडेट है।</translation>
         </message>
         <message>
             <source>Could not save the encrypted offline copy.</source>
@@ -3007,7 +3007,7 @@
         </message>
         <message>
             <source>Choose readable files or folders with distinct names.</source>
-            <translation>Choose readable files or folders with distinct names.</translation>
+            <translation>पढ़ी जा सकने वाली ऐसी फ़ाइलें या फ़ोल्डर चुनें जिनके नाम अलग-अलग हों।</translation>
         </message>
         <message>
             <source>Resume or remove the interrupted folder copy in Transfers.</source>
@@ -3015,15 +3015,15 @@
         </message>
         <message>
             <source>Upload selection complete.</source>
-            <translation>Upload selection complete.</translation>
+            <translation>चुने हुए आइटम अपलोड हो गए।</translation>
         </message>
         <message>
             <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
-            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
+            <translation>अपलोड रुक गया। पहले से अपलोड हुए आइटम सुरक्षित हैं। दोबारा कोशिश करने के लिए बाकी आइटम चुनें।</translation>
         </message>
         <message>
             <source>Sailfish Share opened Newuser Storage M without delivering a file. Try sharing from Documents or Downloads.</source>
-            <translation>Sailfish शेयर ने मेगाफिश को फ़ाइल भेजने के बिना खोला। दस्तावेज़ या डाउनलोड से साझा करने का प्रयास करें।</translation>
+            <translation>Sailfish शेयर ने Newuser Storage M को फ़ाइल भेजने के बिना खोला। दस्तावेज़ या डाउनलोड से साझा करने का प्रयास करें।</translation>
         </message>
         <message>
             <source>Share a MEGA file or folder link.</source>
@@ -3035,7 +3035,7 @@
         </message>
         <message>
             <source>Newuser Storage M could not read the shared items. Share a file from Documents or Downloads, or send plain text.</source>
-            <translation>मेगाफिश साझा किए गए आइटम नहीं पढ़ सका. दस्तावेज़ या डाउनलोड से फ़ाइल साझा करें, या सादा पाठ भेजें।</translation>
+            <translation>Newuser Storage M साझा किए गए आइटम नहीं पढ़ सका. दस्तावेज़ या डाउनलोड से फ़ाइल साझा करें, या सादा पाठ भेजें।</translation>
         </message>
         <message>
             <source>Some items could not be read. Review the files below before uploading.</source>
@@ -3263,7 +3263,7 @@
         </message>
         <message>
             <source>Sync paused. Reopen Newuser Storage M to try again.</source>
-            <translation>सिंक रोक दिया गया है, मेगाफिश को फिर से प्रयास करने के लिए पुनः खोलें।</translation>
+            <translation>सिंक रुका हुआ है। फिर कोशिश के लिए Newuser Storage M दोबारा खोलें।</translation>
         </message>
         <message>
             <source>Folder copy finished. %1 file(s) transferred, %2 item(s) need review.</source>
@@ -3598,7 +3598,7 @@
         </message>
         <message>
             <source>Public link expiry updated.</source>
-            <translation>सार्वजनिक लिंक की समाप्ति अद्यतन</translation>
+            <translation>सार्वजनिक लिंक की समाप्ति तिथि अपडेट की गई।</translation>
         </message>
         <message>
             <source>Folder access granted or invitation sent.</source>
@@ -3618,7 +3618,7 @@
         </message>
         <message>
             <source>The default download folder is unavailable.</source>
-            <translation>The default download folder is unavailable.</translation>
+            <translation>डिफ़ॉल्ट डाउनलोड फ़ोल्डर उपलब्ध नहीं है।</translation>
         </message>
         <message>
             <source>The protected queue holds up to %1 items. Reduce the selection or run the queue.</source>
@@ -3713,11 +3713,11 @@
         </message>
         <message>
             <source>The queued download folder is unavailable.</source>
-            <translation>The queued download folder is unavailable.</translation>
+            <translation>कतार में लगे डाउनलोड का गंतव्य फ़ोल्डर उपलब्ध नहीं है।</translation>
         </message>
         <message>
             <source>Could not prepare the queued download in its destination folder.</source>
-            <translation>Could not prepare the queued download in its destination folder.</translation>
+            <translation>कतार में लगे डाउनलोड को गंतव्य फ़ोल्डर में तैयार नहीं किया जा सका।</translation>
         </message>
         <message>
             <source>Could not prepare the queued download.</source>
@@ -3763,7 +3763,7 @@
         </message>
         <message>
             <source>Saved in the destination folder</source>
-            <translation>Saved in the destination folder</translation>
+            <translation>गंतव्य फ़ोल्डर में सहेजा गया</translation>
         </message>
         <message>
             <source>The transfer stopped or could not be saved.</source>
@@ -3787,7 +3787,7 @@
         </message>
         <message>
             <source>Could not save the file in the destination folder.</source>
-            <translation>Could not save the file in the destination folder.</translation>
+            <translation>फ़ाइल को गंतव्य फ़ोल्डर में सहेजा नहीं जा सका।</translation>
         </message>
         <message>
             <source>Could not clear private transfer staging.</source>
@@ -3959,7 +3959,7 @@
         </message>
         <message>
             <source>Newuser Storage M is locked.</source>
-            <translation>मेगाफिश बंद है।</translation>
+            <translation>Newuser Storage M लॉक है।</translation>
         </message>
         <message>
             <source>Loading your MEGA file tree timed out. Try again.</source>
@@ -4010,7 +4010,7 @@
         </message>
         <message>
             <source>Newuser Storage M</source>
-            <translation>मेगाफिश</translation>
+            <translation>Newuser Storage M</translation>
         </message>
         <message>
             <source>Sign in to upload your shared files.</source>
@@ -4018,7 +4018,7 @@
         </message>
         <message>
             <source>Retry saved sign-in</source>
-            <translation>सहेजे गए साइन-इन को पुनः प्रयास करें</translation>
+            <translation>सहेजी गई साइन-इन जानकारी से फिर कोशिश करें</translation>
         </message>
         <message>
             <source>Use password instead</source>
@@ -4026,11 +4026,11 @@
         </message>
         <message>
             <source>Use saved sign-in</source>
-            <translation>सहेजे गए साइन-इन का उपयोग करें</translation>
+            <translation>सहेजी गई साइन-इन जानकारी का इस्तेमाल करें</translation>
         </message>
         <message>
             <source>Sign in with password</source>
-            <translation>पासवर्ड के साथ साइन इन करें</translation>
+            <translation>पासवर्ड से साइन इन करें</translation>
         </message>
         <message>
             <source>Email address</source>
@@ -4042,7 +4042,7 @@
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>साइन इन याद रखें</translation>
+            <translation>साइन-इन याद रखें</translation>
         </message>
         <message>
             <source>Sign in</source>
@@ -4062,7 +4062,7 @@
         </message>
         <message>
             <source>Clean up saved profile</source>
-            <translation>सहेजी गई प्रोफ़ाइल साफ़ करें</translation>
+            <translation>सहेजी गई प्रोफ़ाइल हटाएँ</translation>
         </message>
         <message>
             <source>Start a fresh sign-in</source>
@@ -4070,11 +4070,11 @@
         </message>
         <message>
             <source>Offline files</source>
-            <translation>ऑफ़लाइन फाइलें</translation>
+            <translation>ऑफ़लाइन फ़ाइलें</translation>
         </message>
         <message>
             <source>MEGA accounts</source>
-            <translation>मेगा खाता</translation>
+            <translation>MEGA खाते</translation>
         </message>
         <message>
             <source>The cloud drive could not load.</source>
@@ -4101,11 +4101,11 @@
         </message>
         <message>
             <source>Pause</source>
-            <translation>विराम</translation>
+            <translation>रोकें</translation>
         </message>
         <message>
             <source>Play</source>
-            <translation>खेलें</translation>
+            <translation>चलाएँ</translation>
         </message>
         <message>
             <source>Forward 15 seconds</source>
@@ -4136,11 +4136,11 @@
         </message>
         <message>
             <source>This video could not be played here. Try opening it in Sailfish.</source>
-            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
+            <translation>यह वीडियो यहाँ नहीं चल सका। इसे Sailfish में खोलकर देखें।</translation>
         </message>
         <message>
             <source>This file could not be opened in Newuser Storage M.</source>
-            <translation>यह फ़ाइल मेगाफिश में नहीं खोला जा सका।</translation>
+            <translation>यह फ़ाइल Newuser Storage M में नहीं खोला जा सका।</translation>
         </message>
         <message>
             <source>Open with…</source>
@@ -4205,11 +4205,11 @@
         </message>
         <message>
             <source>Actions</source>
-            <translation>कार्रवाई</translation>
+            <translation>कार्रवाइयाँ</translation>
         </message>
         <message>
             <source>Preview in Newuser Storage M</source>
-            <translation>मेगाफिश में पूर्वावलोकन</translation>
+            <translation>Newuser Storage M में पूर्वावलोकन करें</translation>
         </message>
         <message>
             <source>Open with…</source>
@@ -4221,7 +4221,7 @@
         </message>
         <message>
             <source>Export and share</source>
-            <translation>निर्यात और साझा</translation>
+            <translation>निर्यात करें और साझा करें</translation>
         </message>
         <message>
             <source>Save edited copy to vault</source>
@@ -4233,7 +4233,7 @@
         </message>
         <message>
             <source>Sync now</source>
-            <translation>समक्रमण अब</translation>
+            <translation>अभी सिंक करें</translation>
         </message>
         <message>
             <source>Export folder to Downloads</source>
@@ -4241,22 +4241,22 @@
         </message>
         <message>
             <source>Exporting offline folder</source>
-            <translation>ऑफ़लाइन फ़ोल्डर निर्यात करना</translation>
+            <translation>ऑफ़लाइन फ़ोल्डर निर्यात हो रहा है</translation>
         </message>
         <message>
             <source>Remove offline copy</source>
-            <translation>ऑफ़लाइन प्रतिलिपि हटाएँ</translation>
+            <translation>ऑफ़लाइन प्रति हटाएँ</translation>
         </message>
         <message>
             <source>Removing offline copy</source>
-            <translation>ऑफ़लाइन प्रतिलिपि हटाना</translation>
+            <translation>ऑफ़लाइन प्रति हटाई जा रही है</translation>
         </message>
     </context>
     <context>
         <name>OfflineLimitDialog</name>
         <message>
             <source>Offline storage</source>
-            <translation>ऑफ़लाइन भंडारण</translation>
+            <translation>ऑफ़लाइन स्टोरेज</translation>
         </message>
         <message>
             <source>Save</source>
@@ -4272,11 +4272,11 @@
         </message>
         <message>
             <source>Choose a storage folder</source>
-            <translation>Choose a storage folder</translation>
+            <translation>स्टोरेज के लिए फ़ोल्डर चुनें</translation>
         </message>
         <message>
             <source>Internal storage</source>
-            <translation>Internal storage</translation>
+            <translation>आंतरिक स्टोरेज</translation>
         </message>
         <message>
             <source>Maximum saved data</source>
@@ -4292,7 +4292,7 @@
         </message>
         <message>
             <source>Saved offline</source>
-            <translation>ऑफ़लाइन सहेजा गया</translation>
+            <translation>ऑफ़लाइन इस्तेमाल के लिए सहेजा गया</translation>
         </message>
         <message>
             <source>Available on %1</source>
@@ -4303,7 +4303,7 @@
         <name>OfflinePage</name>
         <message>
             <source>All files</source>
-            <translation>All files</translation>
+            <translation>सभी फ़ाइलें</translation>
         </message>
         <message>
             <source>Photos</source>
@@ -4343,7 +4343,7 @@
         </message>
         <message>
             <source>Sync now</source>
-            <translation>समक्रमण अब</translation>
+            <translation>अभी सिंक करें</translation>
         </message>
         <message>
             <source>Export folder to Downloads</source>
@@ -4351,19 +4351,19 @@
         </message>
         <message>
             <source>Exporting offline folder</source>
-            <translation>ऑफ़लाइन फ़ोल्डर निर्यात करना</translation>
+            <translation>ऑफ़लाइन फ़ोल्डर निर्यात हो रहा है</translation>
         </message>
         <message>
             <source>Remove offline copy</source>
-            <translation>ऑफ़लाइन प्रतिलिपि हटाएँ</translation>
+            <translation>ऑफ़लाइन प्रति हटाएँ</translation>
         </message>
         <message>
             <source>Removing offline copy</source>
-            <translation>ऑफ़लाइन प्रतिलिपि हटाना</translation>
+            <translation>ऑफ़लाइन प्रति हटाई जा रही है</translation>
         </message>
         <message>
             <source>Copy diagnostic report</source>
-            <translation>डायग्नोस्टिक रिपोर्ट की प्रतिलिपि</translation>
+            <translation>डायग्नोस्टिक रिपोर्ट कॉपी करें</translation>
         </message>
         <message>
             <source>Offline</source>
@@ -4375,19 +4375,19 @@
         </message>
         <message>
             <source>Sync and backup</source>
-            <translation>समक्रमण और बैकअप</translation>
+            <translation>सिंक और बैकअप</translation>
         </message>
         <message>
             <source>Offline storage</source>
-            <translation>ऑफ़लाइन भंडारण</translation>
+            <translation>ऑफ़लाइन स्टोरेज</translation>
         </message>
         <message>
             <source>Unlock offline storage</source>
-            <translation>ऑफ़लाइन भंडारण अनलॉक करें</translation>
+            <translation>ऑफ़लाइन स्टोरेज अनलॉक करें</translation>
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>साइन इन याद रखें</translation>
+            <translation>साइन-इन याद रखें</translation>
         </message>
         <message>
             <source>File type</source>
@@ -4395,7 +4395,7 @@
         </message>
         <message>
             <source>No matching offline files.</source>
-            <translation>कोई मेल खाने वाले ऑफ़लाइन फ़ाइलें नहीं.</translation>
+            <translation>कोई मेल खाने वाली ऑफ़लाइन फ़ाइल नहीं मिली।</translation>
         </message>
         <message>
             <source>Nothing here yet.</source>
@@ -4410,7 +4410,7 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>पूर्व</translation>
+            <translation>पिछला</translation>
         </message>
         <message>
             <source>Next</source>
@@ -4429,11 +4429,11 @@
         <name>PasteDialog</name>
         <message>
             <source>Copy here</source>
-            <translation>यहाँ कॉपी</translation>
+            <translation>यहाँ कॉपी करें</translation>
         </message>
         <message>
             <source>Move here</source>
-            <translation>यहाँ से आगे बढ़ो</translation>
+            <translation>यहाँ ले जाएँ</translation>
         </message>
         <message>
             <source>If a name already exists</source>
@@ -4488,7 +4488,7 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>पूर्व</translation>
+            <translation>पिछला</translation>
         </message>
         <message>
             <source>%1 of %2</source>
@@ -4500,11 +4500,11 @@
         </message>
         <message>
             <source>Continuous</source>
-            <translation>Continuous</translation>
+            <translation>लगातार स्क्रॉल</translation>
         </message>
         <message>
             <source>Single page</source>
-            <translation>Single page</translation>
+            <translation>एक पेज</translation>
         </message>
     </context>
     <context>
@@ -4551,7 +4551,7 @@
         </message>
         <message>
             <source>Trial</source>
-            <translation>परीक्षण</translation>
+            <translation>परीक्षण अवधि</translation>
         </message>
         <message>
             <source>Manage on Google Play</source>
@@ -4586,7 +4586,7 @@
         <name>ProfileCleanupDialog</name>
         <message>
             <source>Clean up saved profile</source>
-            <translation>सहेजी गई प्रोफ़ाइल साफ़ करें</translation>
+            <translation>सहेजी गई प्रोफ़ाइल हटाएँ</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -4617,7 +4617,7 @@
         </message>
         <message>
             <source>Parent folder</source>
-            <translation>माता-पिता फ़ोल्डर</translation>
+            <translation>ऊपरी फ़ोल्डर</translation>
         </message>
         <message>
             <source>Public MEGA link</source>
@@ -4641,7 +4641,7 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>पूर्व</translation>
+            <translation>पिछला</translation>
         </message>
         <message>
             <source>Next</source>
@@ -4656,39 +4656,39 @@
         </message>
         <message>
             <source>Pro I</source>
-            <translation>प्रो I</translation>
+            <translation>Pro I</translation>
         </message>
         <message>
             <source>Pro II</source>
-            <translation>प्रो II</translation>
+            <translation>Pro II</translation>
         </message>
         <message>
             <source>Pro III</source>
-            <translation>प्रो III</translation>
+            <translation>Pro III</translation>
         </message>
         <message>
             <source>Lite</source>
-            <translation>थोड़ा</translation>
+            <translation>Lite</translation>
         </message>
         <message>
             <source>Starter</source>
-            <translation>प्रारंभ</translation>
+            <translation>Starter</translation>
         </message>
         <message>
             <source>Basic</source>
-            <translation>मूल</translation>
+            <translation>Basic</translation>
         </message>
         <message>
             <source>Essential</source>
-            <translation>आवश्यक</translation>
+            <translation>Essential</translation>
         </message>
         <message>
             <source>Business</source>
-            <translation>व्यापार</translation>
+            <translation>Business</translation>
         </message>
         <message>
             <source>Pro Flexi</source>
-            <translation>प्रो फ्लेक्सी</translation>
+            <translation>Pro Flexi</translation>
         </message>
         <message>
             <source>Plan %1</source>
@@ -4723,7 +4723,7 @@
         </message>
         <message>
             <source>To</source>
-            <translation>To</translation>
+            <translation>गंतव्य</translation>
         </message>
         <message>
             <source>Status</source>
@@ -4739,7 +4739,7 @@
         </message>
         <message>
             <source>Queued</source>
-            <translation>पंक्तिबद्ध</translation>
+            <translation>कतार में</translation>
         </message>
         <message>
             <source>Discard saved download progress</source>
@@ -4786,7 +4786,7 @@
         </message>
         <message>
             <source>Another Newuser Storage M window is using the saved accounts.</source>
-            <translation>एक और मेगाफिश विंडो सहेजे गए खातों का उपयोग कर रही है।</translation>
+            <translation>एक और Newuser Storage M विंडो सहेजे गए खातों का उपयोग कर रही है।</translation>
         </message>
         <message>
             <source>Waiting for unattended sync to finish its current operation.</source>
@@ -4902,7 +4902,7 @@
         </message>
         <message>
             <source>Return to Newuser Storage M to finish unlocking.</source>
-            <translation>मेगाफिश में लौटें अनलॉक खत्म करने के लिए।</translation>
+            <translation>Newuser Storage M में लौटें अनलॉक खत्म करने के लिए।</translation>
         </message>
         <message>
             <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
@@ -4914,22 +4914,22 @@
         </message>
         <message>
             <source>Secure storage continuation expired. Reopen Newuser Storage M to retry or recover.</source>
-            <translation>सुरक्षित भंडारण का समय समाप्त हो गया है, पुनः प्रयास करने या पुनर्प्राप्त करने के लिए मेगाफिश को फिर से खोलें।</translation>
+            <translation>सुरक्षित भंडारण का समय समाप्त हो गया है, पुनः प्रयास करने या पुनर्प्राप्त करने के लिए Newuser Storage M को फिर से खोलें।</translation>
         </message>
         <message>
             <source>Unlock interrupted. Try again with Newuser Storage M open and the screen unlocked.</source>
-            <translation>अनलॉक में बाधा आई है. मेगाफिश खोलने और स्क्रीन अनलॉक के साथ फिर से प्रयास करें।</translation>
+            <translation>अनलॉक में बाधा आई है. Newuser Storage M खोलने और स्क्रीन अनलॉक के साथ फिर से प्रयास करें।</translation>
         </message>
     </context>
     <context>
         <name>RememberedSignInPage</name>
         <message>
             <source>Unlock offline storage</source>
-            <translation>ऑफ़लाइन भंडारण अनलॉक करें</translation>
+            <translation>ऑफ़लाइन स्टोरेज अनलॉक करें</translation>
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>साइन इन याद रखें</translation>
+            <translation>साइन-इन याद रखें</translation>
         </message>
         <message>
             <source>Secure storage is unavailable.</source>
@@ -4961,7 +4961,7 @@
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>सहेजे गए साइन-इन को हटाएँ</translation>
+            <translation>सहेजा गया साइन-इन हटाएँ</translation>
         </message>
     </context>
     <context>
@@ -5042,7 +5042,7 @@
         <name>SavedAccountsPage</name>
         <message>
             <source>MEGA accounts</source>
-            <translation>मेगा खाता</translation>
+            <translation>MEGA खाते</translation>
         </message>
         <message>
             <source>Sign in to another account</source>
@@ -5165,19 +5165,19 @@
         </message>
         <message>
             <source>1 MiB</source>
-            <translation>1 एमबी</translation>
+            <translation>1 MiB</translation>
         </message>
         <message>
             <source>10 MiB</source>
-            <translation>10 एमबी</translation>
+            <translation>10 MiB</translation>
         </message>
         <message>
             <source>100 MiB</source>
-            <translation>100 एमबी</translation>
+            <translation>100 MiB</translation>
         </message>
         <message>
             <source>1 GiB</source>
-            <translation>1 जीबी</translation>
+            <translation>1 GiB</translation>
         </message>
         <message>
             <source>Colour label</source>
@@ -5244,7 +5244,7 @@
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>ऑफ़लाइन उपलब्ध कराएं</translation>
+            <translation>ऑफ़लाइन इस्तेमाल के लिए सहेजें</translation>
         </message>
         <message>
             <source>Add to favourites</source>
@@ -5256,7 +5256,7 @@
         </message>
         <message>
             <source>Move to Rubbish Bin</source>
-            <translation>कूड़ेदान में ले जाएँ</translation>
+            <translation>कूड़ेदान में भेजें</translation>
         </message>
         <message>
             <source>Restore to original folders</source>
@@ -5268,7 +5268,7 @@
         </message>
         <message>
             <source>Delete permanently</source>
-            <translation>स्थायी रूप से हटाएँ</translation>
+            <translation>स्थायी रूप से मिटाएँ</translation>
         </message>
         <message>
             <source>Items</source>
@@ -5287,11 +5287,11 @@
         </message>
         <message>
             <source>Clear</source>
-            <translation>Clear</translation>
+            <translation>हटाएँ</translation>
         </message>
         <message>
             <source>Actions</source>
-            <translation>कार्रवाई</translation>
+            <translation>कार्रवाइयाँ</translation>
         </message>
     </context>
     <context>
@@ -5302,7 +5302,7 @@
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>साइन इन याद रखें</translation>
+            <translation>साइन-इन याद रखें</translation>
         </message>
         <message>
             <source>Sign out</source>
@@ -5310,7 +5310,7 @@
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>सहेजे गए साइन-इन को हटाएँ</translation>
+            <translation>सहेजा गया साइन-इन हटाएँ</translation>
         </message>
         <message>
             <source>Confirm</source>
@@ -5333,7 +5333,7 @@
         </message>
         <message>
             <source>Copy diagnostic report</source>
-            <translation>डायग्नोस्टिक रिपोर्ट की प्रतिलिपि</translation>
+            <translation>डायग्नोस्टिक रिपोर्ट कॉपी करें</translation>
         </message>
         <message>
             <source>Settings</source>
@@ -5341,7 +5341,7 @@
         </message>
         <message>
             <source>Appearance</source>
-            <translation>उपस्थिति</translation>
+            <translation>दिखावट</translation>
         </message>
         <message>
             <source>Storage</source>
@@ -5368,7 +5368,7 @@
         </message>
         <message>
             <source>Copy link</source>
-            <translation>कॉपी लिंक</translation>
+            <translation>लिंक कॉपी करें</translation>
         </message>
         <message>
             <source>Share link</source>
@@ -5403,7 +5403,7 @@
         <name>SharedUploadPage</name>
         <message>
             <source>Upload to Newuser Storage M</source>
-            <translation>मेगाफिश पर अपलोड करें</translation>
+            <translation>Newuser Storage M पर अपलोड करें</translation>
         </message>
         <message>
             <source>Destination</source>
@@ -5415,7 +5415,7 @@
         </message>
         <message>
             <source>Parent folder</source>
-            <translation>माता-पिता फ़ोल्डर</translation>
+            <translation>ऊपरी फ़ोल्डर</translation>
         </message>
         <message>
             <source>Retry loading the folder</source>
@@ -5423,7 +5423,7 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>पूर्व</translation>
+            <translation>पिछला</translation>
         </message>
         <message>
             <source>Next</source>
@@ -5453,7 +5453,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Default download folder</source>
-            <translation>Default download folder</translation>
+            <translation>डिफ़ॉल्ट डाउनलोड फ़ोल्डर</translation>
         </message>
         <message>
             <source>Downloads</source>
@@ -5461,7 +5461,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Default sync folder</source>
-            <translation>Default sync folder</translation>
+            <translation>डिफ़ॉल्ट सिंक फ़ोल्डर</translation>
         </message>
         <message>
             <source>Documents/Newuser Storage M</source>
@@ -5469,15 +5469,15 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Reset default folders</source>
-            <translation>Reset default folders</translation>
+            <translation>डिफ़ॉल्ट फ़ोल्डर बहाल करें</translation>
         </message>
         <message>
             <source>Offline storage</source>
-            <translation>ऑफ़लाइन भंडारण</translation>
+            <translation>ऑफ़लाइन स्टोरेज</translation>
         </message>
         <message>
             <source>Unlock offline storage</source>
-            <translation>ऑफ़लाइन भंडारण अनलॉक करें</translation>
+            <translation>ऑफ़लाइन स्टोरेज अनलॉक करें</translation>
         </message>
         <message>
             <source>Transfers</source>
@@ -5547,7 +5547,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Two-way sync</source>
-            <translation>दो-तरफा सिंक</translation>
+            <translation>दोतरफ़ा सिंक</translation>
         </message>
         <message>
             <source>Upload-only folder backup</source>
@@ -5555,11 +5555,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>डाउनलोड-केवल सिंक</translation>
+            <translation>सिर्फ़ डाउनलोड वाला सिंक</translation>
         </message>
         <message>
             <source>Choose device or memory card folder</source>
-            <translation>Choose device or memory card folder</translation>
+            <translation>डिवाइस या मेमोरी कार्ड का फ़ोल्डर चुनें</translation>
         </message>
         <message>
             <source>Camera roll</source>
@@ -5567,7 +5567,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>New folder in Documents/Newuser Storage M</source>
-            <translation>दस्तावेज़/मेगाफिश में नया फ़ोल्डर</translation>
+            <translation>दस्तावेज़/Newuser Storage M में नया फ़ोल्डर</translation>
         </message>
         <message>
             <source>Use default folder</source>
@@ -5752,7 +5752,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>5–1440 minutes</source>
-            <translation>5 ⁇ 1440 मिनट</translation>
+            <translation>5–1440 मिनट</translation>
         </message>
         <message>
             <source>Wi-Fi only for automatic runs</source>
@@ -5764,7 +5764,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>*.tmp, cache, thumbs-*</source>
-            <translation>*tmp, कैश, अंगूठे-*</translation>
+            <translation>*.tmp, cache, thumbs-*</translation>
         </message>
         <message>
             <source>Camera backup only while charging</source>
@@ -5814,7 +5814,7 @@ Close and reopen the app.</source>
         <name>SyncSettingsPage</name>
         <message>
             <source>Sync and backup</source>
-            <translation>समक्रमण और बैकअप</translation>
+            <translation>सिंक और बैकअप</translation>
         </message>
         <message>
             <source>Automatic sync</source>
@@ -5861,7 +5861,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Sync and backup</source>
-            <translation>समक्रमण और बैकअप</translation>
+            <translation>सिंक और बैकअप</translation>
         </message>
         <message>
             <source>Browse Drive from Files</source>
@@ -5869,7 +5869,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>डाउनलोड-केवल सिंक</translation>
+            <translation>सिर्फ़ डाउनलोड वाला सिंक</translation>
         </message>
         <message>
             <source>%1 conflicts to review</source>
@@ -5885,11 +5885,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Two-way sync</source>
-            <translation>दो-तरफा सिंक</translation>
+            <translation>दोतरफ़ा सिंक</translation>
         </message>
         <message>
             <source>Sync now</source>
-            <translation>समक्रमण अब</translation>
+            <translation>अभी सिंक करें</translation>
         </message>
         <message>
             <source>Open local folder</source>
@@ -6017,7 +6017,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Clear transfer history</source>
-            <translation>स्थानांतरण का स्पष्ट इतिहास</translation>
+            <translation>ट्रांसफ़र का इतिहास मिटाएँ</translation>
         </message>
         <message>
             <source>Clearing transfer history</source>
@@ -6037,11 +6037,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Transfer type</source>
-            <translation>Transfer type</translation>
+            <translation>ट्रांसफ़र का प्रकार</translation>
         </message>
         <message>
             <source>All transfers</source>
-            <translation>All transfers</translation>
+            <translation>सभी ट्रांसफ़र</translation>
         </message>
         <message>
             <source>Downloads</source>
@@ -6049,11 +6049,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Uploads</source>
-            <translation>Uploads</translation>
+            <translation>अपलोड</translation>
         </message>
         <message>
             <source>Filter by filename</source>
-            <translation>Filter by filename</translation>
+            <translation>फ़ाइल के नाम से फ़िल्टर करें</translation>
         </message>
         <message>
             <source>Current transfer</source>
@@ -6069,7 +6069,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Cancel transfer</source>
-            <translation>स्थानांतरण रद्द करना</translation>
+            <translation>ट्रांसफ़र रद्द करें</translation>
         </message>
         <message>
             <source>The download will continue when the connection returns.</source>
@@ -6097,11 +6097,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Queued</source>
-            <translation>पंक्तिबद्ध</translation>
+            <translation>कतार में</translation>
         </message>
         <message>
             <source>No matching transfers.</source>
-            <translation>No matching transfers.</translation>
+            <translation>फ़िल्टर से मेल खाता कोई ट्रांसफ़र नहीं है।</translation>
         </message>
         <message>
             <source>Finished transfers appear here.</source>
@@ -6109,7 +6109,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>No files in the queue.</source>
-            <translation>कतार में कोई फ़ाइलें नहीं हैं।</translation>
+            <translation>कतार में कोई फ़ाइल नहीं है।</translation>
         </message>
         <message>
             <source>Unlock offline storage to use the transfer queue.</source>
@@ -6128,7 +6128,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Refresh</source>
-            <translation>ताज़ा करना</translation>
+            <translation>रीफ़्रेश करें</translation>
         </message>
         <message>
             <source>Upload to shared folder</source>
@@ -6156,11 +6156,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Deselect this folder</source>
-            <translation>Deselect this folder</translation>
+            <translation>इस फ़ोल्डर का चयन हटाएँ</translation>
         </message>
         <message>
             <source>Select this folder</source>
-            <translation>Select this folder</translation>
+            <translation>यह फ़ोल्डर चुनें</translation>
         </message>
         <message>
             <source>Files and folders</source>
@@ -6172,11 +6172,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Select a file up to 8 GiB.</source>
-            <translation>Select a file up to 8 GiB.</translation>
+            <translation>8 GiB तक की फ़ाइल चुनें।</translation>
         </message>
         <message>
             <source>Open a folder to browse it, or tap its selection icon.</source>
-            <translation>Open a folder to browse it, or tap its selection icon.</translation>
+            <translation>फ़ोल्डर की सामग्री देखने के लिए उसे खोलें। फ़ोल्डर चुनने के लिए उसके चयन आइकन पर टैप करें।</translation>
         </message>
         <message>
             <source>Clear %1 selected</source>
@@ -6188,11 +6188,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Deselect folder</source>
-            <translation>Deselect folder</translation>
+            <translation>फ़ोल्डर का चयन हटाएँ</translation>
         </message>
         <message>
             <source>Select folder</source>
-            <translation>Select folder</translation>
+            <translation>फ़ोल्डर चुनें</translation>
         </message>
     </context>
     <context>
@@ -6227,7 +6227,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Previous</source>
-            <translation>पूर्व</translation>
+            <translation>पिछला</translation>
         </message>
         <message>
             <source>Next</source>

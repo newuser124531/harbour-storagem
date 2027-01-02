@@ -72,7 +72,7 @@
         </message>
         <message>
             <source>MEGA recovery key</source>
-            <translation>复苏密钥</translation>
+            <translation>MEGA 恢复密钥</translation>
         </message>
         <message>
             <source>Reset password</source>
@@ -99,7 +99,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>清新</translation>
+            <translation>刷新</translation>
         </message>
         <message>
             <source>Contacts and notifications</source>
@@ -127,7 +127,7 @@
         </message>
         <message>
             <source>Verify fingerprint</source>
-            <translation>检查指纹</translation>
+            <translation>验证数字指纹</translation>
         </message>
         <message>
             <source>Remove contact</source>
@@ -167,11 +167,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>上一个</translation>
+            <translation>上一项</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>下一个</translation>
+            <translation>下一项</translation>
         </message>
         <message>
             <source>Nothing to show</source>
@@ -264,7 +264,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>清新</translation>
+            <translation>刷新</translation>
         </message>
         <message>
             <source>Sign out this session</source>
@@ -291,7 +291,7 @@
         </message>
         <message>
             <source>Rename</source>
-            <translation>改名</translation>
+            <translation>重命名</translation>
         </message>
         <message>
             <source>Create</source>
@@ -318,7 +318,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>清新</translation>
+            <translation>刷新</translation>
         </message>
         <message>
             <source>Deleting album</source>
@@ -326,7 +326,7 @@
         </message>
         <message>
             <source>Rename</source>
-            <translation>改名</translation>
+            <translation>重命名</translation>
         </message>
         <message>
             <source>Share public album link</source>
@@ -346,11 +346,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>上一个</translation>
+            <translation>上一项</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>下一个</translation>
+            <translation>下一项</translation>
         </message>
         <message>
             <source>No albums</source>
@@ -396,7 +396,7 @@
         <name>AppUnlock</name>
         <message>
             <source>Unlock Newuser Storage M</source>
-            <translation>解锁DriveFish</translation>
+            <translation>解锁 Newuser Storage M</translation>
         </message>
         <message>
             <source>App passcode</source>
@@ -423,7 +423,7 @@
         </message>
         <message>
             <source>Folder</source>
-            <translation>文件 ⁇</translation>
+            <translation>文件夹</translation>
         </message>
         <message>
             <source>Background</source>
@@ -431,11 +431,11 @@
         </message>
         <message>
             <source>Sailfish Ambience</source>
-            <translation>帆鱼环境</translation>
+            <translation>Sailfish 氛围主题</translation>
         </message>
         <message>
             <source>Plain</source>
-            <translation>简单的</translation>
+            <translation>纯色</translation>
         </message>
         <message>
             <source>List density</source>
@@ -443,7 +443,7 @@
         </message>
         <message>
             <source>Compact</source>
-            <translation>紧 ⁇ 的</translation>
+            <translation>紧凑</translation>
         </message>
         <message>
             <source>Standard</source>
@@ -502,7 +502,7 @@
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>记住登录</translation>
+            <translation>记住登录信息</translation>
         </message>
         <message>
             <source>Saved on this device</source>
@@ -526,7 +526,7 @@
         </message>
         <message>
             <source>Sign out</source>
-            <translation>签署</translation>
+            <translation>退出登录</translation>
         </message>
         <message>
             <source>MEGA Account and Security</source>
@@ -534,7 +534,7 @@
         </message>
         <message>
             <source>MEGA accounts</source>
-            <translation>梅加账户</translation>
+            <translation>MEGA 账户</translation>
         </message>
         <message>
             <source>Not saved</source>
@@ -565,11 +565,11 @@
         </message>
         <message>
             <source>Invite to folder</source>
-            <translation>邀请到文件 ⁇</translation>
+            <translation>邀请到文件夹</translation>
         </message>
         <message>
             <source>Open link</source>
-            <translation>开放链接</translation>
+            <translation>打开链接</translation>
         </message>
         <message>
             <source>Send invitation</source>
@@ -577,7 +577,7 @@
         </message>
         <message>
             <source>Public MEGA file or folder link</source>
-            <translation>公开MEGA文件或文件 ⁇ 链接</translation>
+            <translation>公开MEGA文件或文件夹 链接</translation>
         </message>
         <message>
             <source>Email address</source>
@@ -612,7 +612,7 @@
         <name>CloudBrowserPage</name>
         <message>
             <source>Cloud drive</source>
-            <translation>云驱动器</translation>
+            <translation>云盘</translation>
         </message>
     </context>
     <context>
@@ -627,11 +627,11 @@
         </message>
         <message>
             <source>Folder access</source>
-            <translation>文件 ⁇ 访问</translation>
+            <translation>文件夹访问权限</translation>
         </message>
         <message>
             <source>Open public link</source>
-            <translation>开放公众链接</translation>
+            <translation>打开公开链接</translation>
         </message>
         <message>
             <source>Details</source>
@@ -639,11 +639,11 @@
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>免费查看</translation>
+            <translation>查看离线副本</translation>
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>提供在线</translation>
+            <translation>保存以供离线访问</translation>
         </message>
         <message>
             <source>MEGA link</source>
@@ -655,7 +655,7 @@
         </message>
         <message>
             <source>Available offline</source>
-            <translation>无线可用</translation>
+            <translation>可离线访问</translation>
         </message>
         <message>
             <source>%1 · Offline</source>
@@ -682,11 +682,11 @@
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>免费查看</translation>
+            <translation>查看离线副本</translation>
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>提供在线</translation>
+            <translation>保存以供离线访问</translation>
         </message>
         <message>
             <source>More actions</source>
@@ -698,7 +698,7 @@
         </message>
         <message>
             <source>Available offline</source>
-            <translation>无线可用</translation>
+            <translation>可离线访问</translation>
         </message>
     </context>
     <context>
@@ -713,7 +713,7 @@
         </message>
         <message>
             <source>Favourites</source>
-            <translation>喜欢的</translation>
+            <translation>收藏</translation>
         </message>
         <message>
             <source>Recent files</source>
@@ -721,7 +721,7 @@
         </message>
         <message>
             <source>Shared</source>
-            <translation>共同的</translation>
+            <translation>共享</translation>
         </message>
         <message>
             <source>Rubbish Bin</source>
@@ -737,11 +737,11 @@
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>云驱动器</translation>
+            <translation>云盘</translation>
         </message>
         <message>
             <source>Move within shared folder</source>
-            <translation>移动到共享文件 ⁇ 中</translation>
+            <translation>移动到共享文件夹 中</translation>
         </message>
         <message>
             <source>Upload destination</source>
@@ -757,7 +757,7 @@
         </message>
         <message>
             <source>Use this folder</source>
-            <translation>使用这个文件 ⁇</translation>
+            <translation>使用这个文件夹</translation>
         </message>
         <message>
             <source>Search files</source>
@@ -769,7 +769,7 @@
         </message>
         <message>
             <source>Offline</source>
-            <translation>线下</translation>
+            <translation>离线</translation>
         </message>
         <message>
             <source>Select items</source>
@@ -777,7 +777,7 @@
         </message>
         <message>
             <source>Search cloud drive</source>
-            <translation>搜索云驱动器</translation>
+            <translation>搜索云盘</translation>
         </message>
         <message>
             <source>All</source>
@@ -789,11 +789,11 @@
         </message>
         <message>
             <source>Folders</source>
-            <translation>文件 ⁇</translation>
+            <translation>文件夹</translation>
         </message>
         <message>
             <source>Filters</source>
-            <translation>Filters</translation>
+            <translation>筛选条件</translation>
         </message>
         <message>
             <source>Videos</source>
@@ -801,11 +801,11 @@
         </message>
         <message>
             <source>Incoming</source>
-            <translation>接入</translation>
+            <translation>别人共享给我</translation>
         </message>
         <message>
             <source>Outgoing</source>
-            <translation>退出</translation>
+            <translation>我共享给别人</translation>
         </message>
         <message>
             <source>Links</source>
@@ -817,15 +817,15 @@
         </message>
         <message>
             <source>Open a different destination folder.</source>
-            <translation>打开一个不同的目的地文件 ⁇ .</translation>
+            <translation>打开一个不同的目的地文件夹 .</translation>
         </message>
         <message>
             <source>Copy here</source>
-            <translation>复制</translation>
+            <translation>复制到此处</translation>
         </message>
         <message>
             <source>Move here</source>
-            <translation>搬到这里</translation>
+            <translation>移到此处</translation>
         </message>
         <message>
             <source>Cancel copy or move</source>
@@ -841,15 +841,15 @@
         </message>
         <message>
             <source>No matching files</source>
-            <translation>没有相匹配的文件</translation>
+            <translation>没有符合条件的文件</translation>
         </message>
         <message>
             <source>No folders shared with you.</source>
-            <translation>没有与你分享的文件 ⁇ .</translation>
+            <translation>没有与你分享的文件夹 .</translation>
         </message>
         <message>
             <source>You haven’t shared any folders.</source>
-            <translation>你没有分享任何文件 ⁇ .</translation>
+            <translation>你没有分享任何文件夹 .</translation>
         </message>
         <message>
             <source>You haven’t created any public links.</source>
@@ -861,15 +861,15 @@
         </message>
         <message>
             <source>Pull down to retry.</source>
-            <translation>停下来再试一次.</translation>
+            <translation>下拉重试。</translation>
         </message>
         <message>
             <source>Previous</source>
-            <translation>上一个</translation>
+            <translation>上一项</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>下一个</translation>
+            <translation>下一项</translation>
         </message>
         <message>
             <source>Load more</source>
@@ -903,7 +903,7 @@
         <name>CoverPage</name>
         <message>
             <source>Sync and backup</source>
-            <translation>同步和备份</translation>
+            <translation>同步与备份</translation>
         </message>
         <message>
             <source>Downloading</source>
@@ -915,7 +915,7 @@
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>云驱动器</translation>
+            <translation>云盘</translation>
         </message>
     </context>
     <context>
@@ -926,7 +926,7 @@
         </message>
         <message>
             <source>New folder</source>
-            <translation>新的文件 ⁇</translation>
+            <translation>新的文件夹</translation>
         </message>
         <message>
             <source>Upload file</source>
@@ -945,15 +945,15 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>清新</translation>
+            <translation>刷新</translation>
         </message>
         <message>
             <source>Previous</source>
-            <translation>上一个</translation>
+            <translation>上一项</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>下一个</translation>
+            <translation>下一项</translation>
         </message>
         <message>
             <source>Device Centre</source>
@@ -965,7 +965,7 @@
         </message>
         <message>
             <source>Resume backup</source>
-            <translation>恢复备份</translation>
+            <translation>继续备份</translation>
         </message>
         <message>
             <source>Not initialized</source>
@@ -989,7 +989,7 @@
         </message>
         <message>
             <source>Uploads paused</source>
-            <translation>装载暂停</translation>
+            <translation>上传已暂停</translation>
         </message>
         <message>
             <source>Downloads paused</source>
@@ -1012,15 +1012,15 @@
         <name>DeviceFolderPage</name>
         <message>
             <source>Choose folder</source>
-            <translation>Choose folder</translation>
+            <translation>选择文件夹</translation>
         </message>
         <message>
             <source>Use this folder</source>
-            <translation>使用这个文件 ⁇</translation>
+            <translation>使用这个文件夹</translation>
         </message>
         <message>
             <source>Up one folder</source>
-            <translation>举一个文件 ⁇</translation>
+            <translation>举一个文件夹</translation>
         </message>
     </context>
     <context>
@@ -1051,15 +1051,15 @@
         </message>
         <message>
             <source>Memory card</source>
-            <translation>Memory card</translation>
+            <translation>存储卡</translation>
         </message>
         <message>
             <source>Internal storage</source>
-            <translation>Internal storage</translation>
+            <translation>内部存储</translation>
         </message>
         <message>
             <source>Public</source>
-            <translation>Public</translation>
+            <translation>公共文件夹</translation>
         </message>
     </context>
     <context>
@@ -1082,15 +1082,15 @@
         </message>
         <message>
             <source>Open local folder</source>
-            <translation>打开本地文件 ⁇</translation>
+            <translation>打开本地文件夹</translation>
         </message>
         <message>
             <source>Sync now</source>
-            <translation>现在同步</translation>
+            <translation>立即同步</translation>
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>仅用于下载的同步</translation>
+            <translation>仅下载同步</translation>
         </message>
         <message>
             <source>Choose cloud folder</source>
@@ -1105,7 +1105,7 @@
         </message>
         <message>
             <source>New folder</source>
-            <translation>新的文件 ⁇</translation>
+            <translation>新的文件夹</translation>
         </message>
         <message>
             <source>Sort and view</source>
@@ -1113,7 +1113,7 @@
         </message>
         <message>
             <source>Folder actions</source>
-            <translation>文件 ⁇ 操作</translation>
+            <translation>文件夹 操作</translation>
         </message>
         <message>
             <source>Search shared files</source>
@@ -1121,7 +1121,7 @@
         </message>
         <message>
             <source>Upload to shared folder</source>
-            <translation>上传到共享文件 ⁇</translation>
+            <translation>上传到共享文件夹</translation>
         </message>
         <message>
             <source>Empty Rubbish Bin</source>
@@ -1137,15 +1137,15 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>清新</translation>
+            <translation>刷新</translation>
         </message>
         <message>
             <source>Clear selection</source>
-            <translation>清晰的选择</translation>
+            <translation>清除选择</translation>
         </message>
         <message>
             <source>Actions</source>
-            <translation>行动</translation>
+            <translation>操作</translation>
         </message>
         <message>
             <source>Exit selection</source>
@@ -1156,7 +1156,7 @@
         <name>DriveShortcuts</name>
         <message>
             <source>Favourites</source>
-            <translation>喜欢的</translation>
+            <translation>收藏</translation>
         </message>
         <message>
             <source>Recent files</source>
@@ -1164,7 +1164,7 @@
         </message>
         <message>
             <source>Shared</source>
-            <translation>共同的</translation>
+            <translation>共享</translation>
         </message>
         <message>
             <source>Rubbish Bin</source>
@@ -1203,7 +1203,7 @@
         </message>
         <message>
             <source>YYYY-MM-DDThh:mm:ssZ</source>
-            <translation>⁇ , ⁇ , ⁇ , ⁇ , ⁇</translation>
+            <translation>YYYY-MM-DDThh:mm:ssZ</translation>
         </message>
         <message>
             <source>Maximum file size in bytes</source>
@@ -1242,7 +1242,7 @@
         </message>
         <message>
             <source>Orange</source>
-            <translation>⁇ 色</translation>
+            <translation>橙色</translation>
         </message>
         <message>
             <source>Yellow</source>
@@ -1269,19 +1269,19 @@
         <name>FileActionDialog</name>
         <message>
             <source>New folder</source>
-            <translation>新的文件 ⁇</translation>
+            <translation>新的文件夹</translation>
         </message>
         <message>
             <source>Rename</source>
-            <translation>改名</translation>
+            <translation>重命名</translation>
         </message>
         <message>
             <source>Move within shared folder</source>
-            <translation>移动到共享文件 ⁇ 中</translation>
+            <translation>移动到共享文件夹 中</translation>
         </message>
         <message>
             <source>Delete from shared folder</source>
-            <translation>从共享文件 ⁇ 中删除</translation>
+            <translation>从共享文件夹 中删除</translation>
         </message>
         <message>
             <source>Sort and view</source>
@@ -1301,7 +1301,7 @@
         </message>
         <message>
             <source>Cancel transfer</source>
-            <translation>取消转移</translation>
+            <translation>取消传输</translation>
         </message>
         <message>
             <source>Empty Rubbish Bin</source>
@@ -1341,11 +1341,11 @@
         </message>
         <message>
             <source>Name A–Z</source>
-            <translation>名称A ⁇ Z</translation>
+            <translation>名称A–Z</translation>
         </message>
         <message>
             <source>Name Z–A</source>
-            <translation>名称:Z ⁇ A</translation>
+            <translation>名称:Z–A</translation>
         </message>
         <message>
             <source>Size</source>
@@ -1385,7 +1385,7 @@
         </message>
         <message>
             <source>Restore this item to its original folder?</source>
-            <translation>恢复这个项目到原始文件 ⁇ ?</translation>
+            <translation>恢复这个项目到原始文件夹 ?</translation>
         </message>
         <message>
             <source>Restore this item to the top level of your cloud drive?</source>
@@ -1405,7 +1405,7 @@
         </message>
         <message>
             <source>Return %1 items to their original folders?</source>
-            <translation>返回%1个项目到原始文件 ⁇ ?</translation>
+            <translation>返回%1个项目到原始文件夹 ?</translation>
         </message>
         <message>
             <source>Restore %1 items to the top level of the cloud drive?</source>
@@ -1440,7 +1440,7 @@
         </message>
         <message>
             <source>Create request in this folder</source>
-            <translation>在此文件 ⁇ 中创建请求</translation>
+            <translation>在此文件夹 中创建请求</translation>
         </message>
         <message>
             <source>Check and copy upload link</source>
@@ -1475,11 +1475,11 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>清新</translation>
+            <translation>刷新</translation>
         </message>
         <message>
             <source>Folder access</source>
-            <translation>文件 ⁇ 访问</translation>
+            <translation>文件夹访问权限</translation>
         </message>
         <message>
             <source>Invite someone</source>
@@ -1507,11 +1507,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>上一个</translation>
+            <translation>上一项</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>下一个</translation>
+            <translation>下一项</translation>
         </message>
     </context>
     <context>
@@ -1550,26 +1550,26 @@
         </message>
         <message>
             <source>Full access allows this person to manage items in the folder.</source>
-            <translation>完全访问允许这个人管理文件 ⁇ 中的项目.</translation>
+            <translation>完全访问允许这个人管理文件夹 中的项目.</translation>
         </message>
     </context>
     <context>
         <name>FolderOptionsPage</name>
         <message>
             <source>Folder actions</source>
-            <translation>文件 ⁇ 操作</translation>
+            <translation>文件夹 操作</translation>
         </message>
         <message>
             <source>Make folder available offline</source>
-            <translation>让文件 ⁇ 在线上可用</translation>
+            <translation>保存文件夹以供离线访问</translation>
         </message>
         <message>
             <source>Unlock encrypted offline storage first</source>
-            <translation>首先解锁加密的离线存储</translation>
+            <translation>请先解锁加密的离线存储</translation>
         </message>
         <message>
             <source>Download folder</source>
-            <translation>下载文件 ⁇</translation>
+            <translation>下载文件夹</translation>
         </message>
         <message>
             <source>Set up sync</source>
@@ -1588,11 +1588,11 @@
         <name>FolderTransferDialog</name>
         <message>
             <source>Upload a folder</source>
-            <translation>上传文件 ⁇</translation>
+            <translation>上传文件夹</translation>
         </message>
         <message>
             <source>Download folder</source>
-            <translation>下载文件 ⁇</translation>
+            <translation>下载文件夹</translation>
         </message>
         <message>
             <source>Upload</source>
@@ -1631,7 +1631,7 @@
         <name>ItemActionsPage</name>
         <message>
             <source>Actions</source>
-            <translation>行动</translation>
+            <translation>操作</translation>
         </message>
         <message>
             <source>Details</source>
@@ -1651,7 +1651,7 @@
         </message>
         <message>
             <source>Open local folder</source>
-            <translation>打开本地文件 ⁇</translation>
+            <translation>打开本地文件夹</translation>
         </message>
         <message>
             <source>Preview</source>
@@ -1667,23 +1667,23 @@
         </message>
         <message>
             <source>Add to transfer queue</source>
-            <translation>加入转移队列</translation>
+            <translation>加入传输队列</translation>
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>免费查看</translation>
+            <translation>查看离线副本</translation>
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>提供在线</translation>
+            <translation>保存以供离线访问</translation>
         </message>
         <message>
             <source>Requires a remembered sign-in with offline storage</source>
-            <translation>需要记住登录,并存储在线</translation>
+            <translation>需要启用记住登录和离线存储</translation>
         </message>
         <message>
             <source>Download folder</source>
-            <translation>下载文件 ⁇</translation>
+            <translation>下载文件夹</translation>
         </message>
         <message>
             <source>Set up sync</source>
@@ -1711,7 +1711,7 @@
         </message>
         <message>
             <source>Folder access</source>
-            <translation>文件 ⁇ 访问</translation>
+            <translation>文件夹访问权限</translation>
         </message>
         <message>
             <source>Share file…</source>
@@ -1719,7 +1719,7 @@
         </message>
         <message>
             <source>Open public link</source>
-            <translation>开放公众链接</translation>
+            <translation>打开公开链接</translation>
         </message>
         <message>
             <source>Create public link</source>
@@ -1727,19 +1727,19 @@
         </message>
         <message>
             <source>Remove public link</source>
-            <translation>删除公开链接</translation>
+            <translation>移除公开链接</translation>
         </message>
         <message>
             <source>Rename</source>
-            <translation>改名</translation>
+            <translation>重命名</translation>
         </message>
         <message>
             <source>Move within shared folder</source>
-            <translation>移动到共享文件 ⁇ 中</translation>
+            <translation>移动到共享文件夹 中</translation>
         </message>
         <message>
             <source>Delete from shared folder</source>
-            <translation>从共享文件 ⁇ 中删除</translation>
+            <translation>从共享文件夹 中删除</translation>
         </message>
         <message>
             <source>Move to…</source>
@@ -1763,7 +1763,7 @@
         </message>
         <message>
             <source>Restore to original folder</source>
-            <translation>恢复到原始文件 ⁇</translation>
+            <translation>恢复到原文件夹</translation>
         </message>
         <message>
             <source>Restore to cloud root</source>
@@ -1794,7 +1794,7 @@
         </message>
         <message>
             <source>Folder</source>
-            <translation>文件 ⁇</translation>
+            <translation>文件夹</translation>
         </message>
         <message>
             <source>File</source>
@@ -1850,7 +1850,7 @@
         </message>
         <message>
             <source>Offline copy</source>
-            <translation>离线复制</translation>
+            <translation>离线副本</translation>
         </message>
         <message>
             <source>Storage locked</source>
@@ -1866,7 +1866,7 @@
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>免费查看</translation>
+            <translation>查看离线副本</translation>
         </message>
     </context>
     <context>
@@ -1877,7 +1877,7 @@
         </message>
         <message>
             <source>Close and reopen Newuser Storage M to apply a new language.</source>
-            <translation>关闭和重新开放DriveFish以应用新的语言.</translation>
+            <translation>关闭并重新打开 Newuser Storage M，以应用新语言。</translation>
         </message>
         <message>
             <source>Follow Sailfish language</source>
@@ -1888,7 +1888,7 @@
         <name>LinkDialog</name>
         <message>
             <source>Remove public link</source>
-            <translation>删除公开链接</translation>
+            <translation>移除公开链接</translation>
         </message>
         <message>
             <source>Share a public link</source>
@@ -1908,7 +1908,7 @@
         </message>
         <message>
             <source>Anyone who gets this link can open the file or folder. You can remove the link from Item actions.</source>
-            <translation>任何获取这个链接的人都可以打开文件或文件 ⁇ .</translation>
+            <translation>任何获取这个链接的人都可以打开文件或文件夹 .</translation>
         </message>
     </context>
     <context>
@@ -1978,7 +1978,7 @@
         </message>
         <message>
             <source>Open Newuser Storage M</source>
-            <translation>开放的DriveFish</translation>
+            <translation>打开 Newuser Storage M</translation>
         </message>
         <message>
             <source>Cannot disable core dumps (errno %1). No login attempted.</source>
@@ -2026,7 +2026,7 @@
         </message>
         <message>
             <source>Choose an available device folder and a valid filename.</source>
-            <translation>选择可用设备文件 ⁇ 和有效的文件名.</translation>
+            <translation>选择可用设备文件夹 和有效的文件名.</translation>
         </message>
         <message>
             <source>Connect to Wi-Fi to download this file.</source>
@@ -2042,11 +2042,11 @@
         </message>
         <message>
             <source>A file with that name already exists in the destination folder.</source>
-            <translation>已存在该名称的文件在目的地文件 ⁇ 中.</translation>
+            <translation>已存在该名称的文件在目的地文件夹 中.</translation>
         </message>
         <message>
             <source>Downloading selected file. Keep Newuser Storage M open.</source>
-            <translation>让DriveFish开放.</translation>
+            <translation>正在下载所选文件。请让 Newuser Storage M 保持打开。</translation>
         </message>
         <message>
             <source>Downloading…</source>
@@ -2106,7 +2106,7 @@
         </message>
         <message>
             <source>Uploading selected file to the displayed folder. Keep Newuser Storage M open.</source>
-            <translation>放入显示文件 ⁇ 中.</translation>
+            <translation>正在将所选文件上传到当前文件夹。请让 Newuser Storage M 保持打开。</translation>
         </message>
         <message>
             <source>Uploading…</source>
@@ -2114,15 +2114,15 @@
         </message>
         <message>
             <source>Enter a valid new folder name.</source>
-            <translation>输入一个有效的新文件 ⁇ 名称.</translation>
+            <translation>输入一个有效的新文件夹 名称.</translation>
         </message>
         <message>
             <source>Creating folder. Keep Newuser Storage M open.</source>
-            <translation>创建文件 ⁇ ,保持DriveFish开放.</translation>
+            <translation>正在创建文件夹。请让 Newuser Storage M 保持打开。</translation>
         </message>
         <message>
             <source>Updating cloud item. Keep Newuser Storage M open.</source>
-            <translation>更新云项目,保持DriveFish开放.</translation>
+            <translation>正在更新云端项目。请让 Newuser Storage M 保持打开。</translation>
         </message>
         <message>
             <source>Enter a valid new name.</source>
@@ -2210,7 +2210,7 @@
         </message>
         <message>
             <source>Invalid paste counts.</source>
-            <translation>无效的 ⁇ 料数量.</translation>
+            <translation>粘贴项目数量无效。</translation>
         </message>
         <message>
             <source>%1 placed, %2 skipped, %3 unprocessed.</source>
@@ -2218,7 +2218,7 @@
         </message>
         <message>
             <source>Unexpected paste reply.</source>
-            <translation>没有人想到的 ⁇ 接答案.</translation>
+            <translation>粘贴操作返回了意外的响应。</translation>
         </message>
         <message>
             <source>Invalid completed item count.</source>
@@ -2270,7 +2270,7 @@
         </message>
         <message>
             <source>A folder changed or could not be read.</source>
-            <translation>文件 ⁇ 发生变化或无法读取.</translation>
+            <translation>文件夹 发生变化或无法读取.</translation>
         </message>
         <message>
             <source>Invalid directory reply during sync.</source>
@@ -2290,7 +2290,7 @@
         </message>
         <message>
             <source>Upload refused. Check the source and the destination folder.</source>
-            <translation>查看源和目的地文件 ⁇ .</translation>
+            <translation>查看源和目的地文件夹 .</translation>
         </message>
         <message>
             <source>Cancelled</source>
@@ -2314,7 +2314,7 @@
         </message>
         <message>
             <source>The file was saved. The private download progress folder could not be removed.</source>
-            <translation>文件被保存了.私下下载进展文件 ⁇ 无法删除.</translation>
+            <translation>文件被保存了.私下下载进展文件夹 无法删除.</translation>
         </message>
         <message>
             <source>Could not clear private download staging.</source>
@@ -2326,7 +2326,7 @@
         </message>
         <message>
             <source>Saved in the selected folder.</source>
-            <translation>在选定的文件 ⁇ 中保存.</translation>
+            <translation>在选定的文件夹 中保存.</translation>
         </message>
         <message>
             <source>Saved in Downloads, but no viewer could open this file.</source>
@@ -2362,7 +2362,7 @@
         </message>
         <message>
             <source>Folder created.</source>
-            <translation>文件 ⁇ 创建.</translation>
+            <translation>文件夹 创建.</translation>
         </message>
         <message>
             <source>Upload refused. Check for a file with the same name and try again.</source>
@@ -2436,7 +2436,7 @@
         </message>
         <message>
             <source>Folder</source>
-            <translation>文件 ⁇</translation>
+            <translation>文件夹</translation>
         </message>
         <message>
             <source>%1 MiB</source>
@@ -2468,7 +2468,7 @@
         </message>
         <message>
             <source>Updating selected cloud item(s). Keep Newuser Storage M open.</source>
-            <translation>更新选定的云项目. 保持DriveFish开放.</translation>
+            <translation>正在更新所选云端项目。请让 Newuser Storage M 保持打开。</translation>
         </message>
         <message>
             <source>Name Z-A</source>
@@ -2588,7 +2588,7 @@
         </message>
         <message>
             <source>Reconnect the memory card or restore the offline storage folder.</source>
-            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
+            <translation>请重新插入存储卡，或恢复离线存储文件夹。</translation>
         </message>
         <message>
             <source>Encrypted copies are stored on this device.</source>
@@ -2596,7 +2596,7 @@
         </message>
         <message>
             <source>Sailfish secure storage is unavailable.</source>
-            <translation>⁇ 鱼安全存储不可使用.</translation>
+            <translation>Sailfish 安全存储不可用。</translation>
         </message>
         <message>
             <source>Set up Remember sign-in to use encrypted offline copies.</source>
@@ -2620,7 +2620,7 @@
         </message>
         <message>
             <source>Unlock interrupted. Keep Newuser Storage M open and the display unlocked.</source>
-            <translation>解锁中断,保持DriveFish开放,显示屏开放.</translation>
+            <translation>解锁中断,保持Newuser Storage M开放,显示屏开放.</translation>
         </message>
         <message>
             <source>The saved key could not open the offline vault. Your encrypted files were preserved.</source>
@@ -2636,7 +2636,7 @@
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>删除保存的登录</translation>
+            <translation>移除已保存的登录信息</translation>
         </message>
         <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
@@ -2772,7 +2772,7 @@
         </message>
         <message>
             <source>MEGA declined the request. Check the account details or use the recovery page in your browser.</source>
-            <translation>⁇ 果拒绝了请求. 请查看帐户详情或使用浏览器中的恢复页面.</translation>
+            <translation>MEGA 拒绝了请求。请检查账户信息，或在浏览器中使用恢复页面。</translation>
         </message>
         <message>
             <source>Check your email and paste the link MEGA sent you.</source>
@@ -2784,7 +2784,7 @@
         </message>
         <message>
             <source>No selected items can be saved offline.</source>
-            <translation>没有选择的项目可以在线保存.</translation>
+            <translation>所选项目均无法保存为离线副本。</translation>
         </message>
         <message>
             <source>%1 used · %2 available</source>
@@ -2804,7 +2804,7 @@
         </message>
         <message>
             <source>Offline copy removed.</source>
-            <translation>没有线上复印件.</translation>
+            <translation>已移除离线副本。</translation>
         </message>
         <message>
             <source>Could not remove the offline copy.</source>
@@ -2840,27 +2840,27 @@
         </message>
         <message>
             <source>That folder already exists in Downloads.</source>
-            <translation>这文件 ⁇ 已经存在于下载中.</translation>
+            <translation>这文件夹 已经存在于下载中.</translation>
         </message>
         <message>
             <source>Could not prepare a folder in Downloads.</source>
-            <translation>无法在下载中编制文件 ⁇ .</translation>
+            <translation>无法在下载中编制文件夹 .</translation>
         </message>
         <message>
             <source>Could not create the exported folder structure.</source>
-            <translation>无法创建出口文件 ⁇ 结构.</translation>
+            <translation>无法创建出口文件夹 结构.</translation>
         </message>
         <message>
             <source>Could not decrypt the folder or save it in Downloads.</source>
-            <translation>无法解密文件 ⁇ 或保存在下载中.</translation>
+            <translation>无法解密文件夹 或保存在下载中.</translation>
         </message>
         <message>
             <source>Could not publish the exported folder. Check Downloads.</source>
-            <translation>无法发布出口文件 ⁇ .</translation>
+            <translation>无法发布出口文件夹 .</translation>
         </message>
         <message>
             <source>Folder exported to Downloads.</source>
-            <translation>文件 ⁇ 被导入下载中.</translation>
+            <translation>文件夹 被导入下载中.</translation>
         </message>
         <message>
             <source>Connect to Wi-Fi to upload this edit.</source>
@@ -2904,7 +2904,7 @@
         </message>
         <message>
             <source>Edited copy saved in Offline files. You can remove the readable copy from Downloads.</source>
-            <translation>编辑版保存在线文件中.你可以从下载中删除可读的副本.</translation>
+            <translation>已将编辑后的副本保存到「离线文件」。你可以从「下载」文件夹删除未加密的副本。</translation>
         </message>
         <message>
             <source>Remove an offline copy before adding another.</source>
@@ -2920,7 +2920,7 @@
         </message>
         <message>
             <source>Sync paused. Reopen Newuser Storage M to retry.</source>
-            <translation>交配暂停,重新打开DriveFish,再试一次.</translation>
+            <translation>同步已暂停。请重新打开 Newuser Storage M 后重试。</translation>
         </message>
         <message>
             <source>Could not prepare the encrypted file.</source>
@@ -2932,11 +2932,11 @@
         </message>
         <message>
             <source>The cloud file could not be found. The previous offline copy is kept.</source>
-            <translation>云文件无法找到.之前的离线副本保存.</translation>
+            <translation>在云端找不到该文件，已保留上一个离线副本。</translation>
         </message>
         <message>
             <source>Offline copy up to date.</source>
-            <translation>线下复制更新.</translation>
+            <translation>离线副本已是最新版本。</translation>
         </message>
         <message>
             <source>Could not save the encrypted offline copy.</source>
@@ -2944,19 +2944,19 @@
         </message>
         <message>
             <source>The cloud folder changed during sync. Try again.</source>
-            <translation>在同步过程中,云文件 ⁇ 发生了变化.</translation>
+            <translation>在同步过程中,云文件夹 发生了变化.</translation>
         </message>
         <message>
             <source>This folder exceeds the %1-item offline copy limit.</source>
-            <translation>文件 ⁇ 超过%1项离线复制限制.</translation>
+            <translation>文件夹 超过%1项离线复制限制.</translation>
         </message>
         <message>
             <source>The copy contains an unsupported name or folder depth.</source>
-            <translation>复印件包含未支持的名称或文件 ⁇ 深度.</translation>
+            <translation>复印件包含未支持的名称或文件夹 深度.</translation>
         </message>
         <message>
             <source>Too many folders or the cloud tree changed during sync.</source>
-            <translation>在同步过程中,太多文件 ⁇ 或云树改变了.</translation>
+            <translation>在同步过程中,太多文件夹 或云树改变了.</translation>
         </message>
         <message>
             <source>The selection exceeds the offline limit or contains an unavailable file.</source>
@@ -2992,11 +2992,11 @@
         </message>
         <message>
             <source>Choose a readable file from a device folder.</source>
-            <translation>在设备文件 ⁇ 中选择可读的文件.</translation>
+            <translation>在设备文件夹 中选择可读的文件.</translation>
         </message>
         <message>
             <source>Open the destination folder before uploading.</source>
-            <translation>在上传之前打开目的地文件 ⁇ .</translation>
+            <translation>在上传之前打开目的地文件夹 .</translation>
         </message>
         <message>
             <source>Finish or discard the pending upload before adding more files.</source>
@@ -3004,7 +3004,7 @@
         </message>
         <message>
             <source>Choose readable files or folders with distinct names.</source>
-            <translation>Choose readable files or folders with distinct names.</translation>
+            <translation>请选择可以读取且名称各不相同的文件或文件夹。</translation>
         </message>
         <message>
             <source>Resume or remove the interrupted folder copy in Transfers.</source>
@@ -3012,19 +3012,19 @@
         </message>
         <message>
             <source>Upload selection complete.</source>
-            <translation>Upload selection complete.</translation>
+            <translation>所选项目已上传。</translation>
         </message>
         <message>
             <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
-            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
+            <translation>上传已停止。已上传的项目会保留。请选择其余项目重试。</translation>
         </message>
         <message>
             <source>Sailfish Share opened Newuser Storage M without delivering a file. Try sharing from Documents or Downloads.</source>
-            <translation>⁇ 鱼分享打开了DriveFish,没有交付文件.</translation>
+            <translation>Sailfish 分享打开了 Newuser Storage M，但没有传入文件。请尝试从文档或下载目录分享。</translation>
         </message>
         <message>
             <source>Share a MEGA file or folder link.</source>
-            <translation>分享MEGA文件或文件 ⁇ 链接.</translation>
+            <translation>分享MEGA文件或文件夹 链接.</translation>
         </message>
         <message>
             <source>Finish or discard the pending shared upload before adding more files.</source>
@@ -3032,7 +3032,7 @@
         </message>
         <message>
             <source>Newuser Storage M could not read the shared items. Share a file from Documents or Downloads, or send plain text.</source>
-            <translation>DriveFish无法阅读共享的项目. 分享文件或下载,或者发送纯文本.</translation>
+            <translation>Newuser Storage M无法阅读共享的项目. 分享文件或下载,或者发送纯文本.</translation>
         </message>
         <message>
             <source>Some items could not be read. Review the files below before uploading.</source>
@@ -3040,11 +3040,11 @@
         </message>
         <message>
             <source>Wait for the destination folder to load, then try again.</source>
-            <translation>等待目的地文件 ⁇ 加载,然后再尝试.</translation>
+            <translation>等待目的地文件夹 加载,然后再尝试.</translation>
         </message>
         <message>
             <source>Open the original destination folder to resume this upload.</source>
-            <translation>打开原始目的地文件 ⁇ ,重新上传.</translation>
+            <translation>打开原始目的地文件夹 ,重新上传.</translation>
         </message>
         <message>
             <source>Could not save the protected upload queue.</source>
@@ -3156,7 +3156,7 @@
         </message>
         <message>
             <source>The selected device folder is unavailable.</source>
-            <translation>选择的设备文件 ⁇ 不可用.</translation>
+            <translation>选择的设备文件夹 不可用.</translation>
         </message>
         <message>
             <source>Choose a camera source that does not overlap another backup.</source>
@@ -3168,7 +3168,7 @@
         </message>
         <message>
             <source>Could not create the sync pair. Check folder access and the sync-pair limit.</source>
-            <translation>无法创建同步对.检查文件 ⁇ 访问和同步对限制.</translation>
+            <translation>无法创建同步对.检查文件夹 访问和同步对限制.</translation>
         </message>
         <message>
             <source>Sync pair configured. Use Sync now to start.</source>
@@ -3188,7 +3188,7 @@
         </message>
         <message>
             <source>This cloud folder already has a camera backup.</source>
-            <translation>这块云文件 ⁇ 已经有了相机备份.</translation>
+            <translation>这块云文件夹 已经有了相机备份.</translation>
         </message>
         <message>
             <source>Camera backup destination updated.</source>
@@ -3200,7 +3200,7 @@
         </message>
         <message>
             <source>Connect to Wi-Fi to start copying this folder.</source>
-            <translation>连接到Wi-Fi,开始复制这个文件 ⁇ .</translation>
+            <translation>连接到Wi-Fi,开始复制这个文件夹 .</translation>
         </message>
         <message>
             <source>Queued upload could not be confirmed. Inspect its cloud destination before retrying.</source>
@@ -3208,19 +3208,19 @@
         </message>
         <message>
             <source>The local sync folder or checkpoint is unavailable.</source>
-            <translation>没有可用的本地同步文件 ⁇ 或检查点.</translation>
+            <translation>没有可用的本地同步文件夹 或检查点.</translation>
         </message>
         <message>
             <source>Creating the destination folder…</source>
-            <translation>创建目的地文件 ⁇ ...</translation>
+            <translation>创建目的地文件夹 ...</translation>
         </message>
         <message>
             <source>Could not create the local folder. Check for an existing folder with the same name.</source>
-            <translation>无法创建本地文件 ⁇ . 查看有相同名称的文件 ⁇ .</translation>
+            <translation>无法创建本地文件夹 . 查看有相同名称的文件夹 .</translation>
         </message>
         <message>
             <source>Copying the cloud folder to this phone…</source>
-            <translation>复制云文件 ⁇ 到这个电话...</translation>
+            <translation>复制云文件夹 到这个电话...</translation>
         </message>
         <message>
             <source>Sync paused.</source>
@@ -3244,7 +3244,7 @@
         </message>
         <message>
             <source>Open the Documents folder shown for this sync pair in File Browser.</source>
-            <translation>在文件浏览器中打开此同步对所显示的文档文件 ⁇ .</translation>
+            <translation>在文件浏览器中打开此同步对所显示的文档文件夹 .</translation>
         </message>
         <message>
             <source>Connect the charger to start this camera backup.</source>
@@ -3256,11 +3256,11 @@
         </message>
         <message>
             <source>Comparing the local and cloud folders…</source>
-            <translation>通过比较本地文件 ⁇ 和云文件 ⁇ ...</translation>
+            <translation>通过比较本地文件夹 和云文件夹 ...</translation>
         </message>
         <message>
             <source>Sync paused. Reopen Newuser Storage M to try again.</source>
-            <translation>交配暂停,重新打开DriveFish再试一次.</translation>
+            <translation>同步已暂停。请重新打开 Newuser Storage M 后重试。</translation>
         </message>
         <message>
             <source>Folder copy finished. %1 file(s) transferred, %2 item(s) need review.</source>
@@ -3276,7 +3276,7 @@
         </message>
         <message>
             <source>Sync stopped at the folder or depth limit.</source>
-            <translation>交配在文件 ⁇ 或深度限制时停止.</translation>
+            <translation>交配在文件夹 或深度限制时停止.</translation>
         </message>
         <message>
             <source>Sync stopped. Completed changes were kept.</source>
@@ -3284,15 +3284,15 @@
         </message>
         <message>
             <source>A cloud folder changed, was unavailable, or exceeded the sync limit.</source>
-            <translation>云文件 ⁇ 发生变化,无法使用或超过了同步限度.</translation>
+            <translation>云文件夹 发生变化,无法使用或超过了同步限度.</translation>
         </message>
         <message>
             <source>The local folder changed during sync.</source>
-            <translation>在同步过程中,本地文件 ⁇ 发生了变化.</translation>
+            <translation>在同步过程中,本地文件夹 发生了变化.</translation>
         </message>
         <message>
             <source>The local folder exceeds the sync scan limit.</source>
-            <translation>局部文件 ⁇ 超过了同步扫描限度.</translation>
+            <translation>局部文件夹 超过了同步扫描限度.</translation>
         </message>
         <message>
             <source>The folder copy stopped when Wi-Fi disconnected. Completed files were kept.</source>
@@ -3312,11 +3312,11 @@
         </message>
         <message>
             <source>Could not create the cloud folder. Check for an existing item with the same name.</source>
-            <translation>无法创建云文件 ⁇ .查看有相同名称的现有项目.</translation>
+            <translation>无法创建云文件夹 .查看有相同名称的现有项目.</translation>
         </message>
         <message>
             <source>Copying the folder to MEGA…</source>
-            <translation>复制文件 ⁇ 到MEGA...</translation>
+            <translation>复制文件夹 到MEGA...</translation>
         </message>
         <message>
             <source>Could not clear private sync upload staging.</source>
@@ -3368,7 +3368,7 @@
         </message>
         <message>
             <source>Sending folder invitation…</source>
-            <translation>发送文件 ⁇ 邀请...</translation>
+            <translation>发送文件夹 邀请...</translation>
         </message>
         <message>
             <source>Enter the password for this MEGA link.</source>
@@ -3384,7 +3384,7 @@
         </message>
         <message>
             <source>Loading public folder…</source>
-            <translation>装载公开文件 ⁇ ...</translation>
+            <translation>装载公开文件夹 ...</translation>
         </message>
         <message>
             <source>Importing public link…</source>
@@ -3396,15 +3396,15 @@
         </message>
         <message>
             <source>Loading folder access…</source>
-            <translation>接入文件 ⁇ 的加载...</translation>
+            <translation>接入文件夹 的加载...</translation>
         </message>
         <message>
             <source>Removing folder access…</source>
-            <translation>删除文件 ⁇ 访问...</translation>
+            <translation>删除文件夹 访问...</translation>
         </message>
         <message>
             <source>Updating folder access…</source>
-            <translation>更新文件 ⁇ 访问...</translation>
+            <translation>更新文件夹 访问...</translation>
         </message>
         <message>
             <source>Loading account activity…</source>
@@ -3496,7 +3496,7 @@
         </message>
         <message>
             <source>Folder access is unavailable.</source>
-            <translation>文件 ⁇ 访问不可.</translation>
+            <translation>文件夹 访问不可.</translation>
         </message>
         <message>
             <source>File details are unavailable.</source>
@@ -3558,7 +3558,7 @@
         </message>
         <message>
             <source>Invalid folder access reply.</source>
-            <translation>无效文件 ⁇ 访问回复.</translation>
+            <translation>无效文件夹 访问回复.</translation>
         </message>
         <message>
             <source>Invalid version history reply.</source>
@@ -3594,15 +3594,15 @@
         </message>
         <message>
             <source>Public link expiry updated.</source>
-            <translation>公共链接的期限更新.</translation>
+            <translation>公开链接的到期日期已更新。</translation>
         </message>
         <message>
             <source>Folder access granted or invitation sent.</source>
-            <translation>文件 ⁇ 访问权限或邀请发送.</translation>
+            <translation>文件夹 访问权限或邀请发送.</translation>
         </message>
         <message>
             <source>Folder access updated.</source>
-            <translation>文件 ⁇ 访问更新.</translation>
+            <translation>文件夹 访问更新.</translation>
         </message>
         <message>
             <source>Earlier version restored as the current file.</source>
@@ -3614,7 +3614,7 @@
         </message>
         <message>
             <source>The default download folder is unavailable.</source>
-            <translation>The default download folder is unavailable.</translation>
+            <translation>默认下载文件夹不可用。</translation>
         </message>
         <message>
             <source>The protected queue holds up to %1 items. Reduce the selection or run the queue.</source>
@@ -3634,7 +3634,7 @@
         </message>
         <message>
             <source>A file with that name is already queued for this folder.</source>
-            <translation>已有一个名字的文件排队进入这个文件 ⁇ .</translation>
+            <translation>已有一个名字的文件排队进入这个文件夹 .</translation>
         </message>
         <message>
             <source>A large local file changed or could not be read.</source>
@@ -3708,11 +3708,11 @@
         </message>
         <message>
             <source>The queued download folder is unavailable.</source>
-            <translation>The queued download folder is unavailable.</translation>
+            <translation>队列中这项下载的目标文件夹不可用。</translation>
         </message>
         <message>
             <source>Could not prepare the queued download in its destination folder.</source>
-            <translation>Could not prepare the queued download in its destination folder.</translation>
+            <translation>无法在目标文件夹中准备队列中的下载。</translation>
         </message>
         <message>
             <source>Could not prepare the queued download.</source>
@@ -3756,7 +3756,7 @@
         </message>
         <message>
             <source>Saved in the destination folder</source>
-            <translation>Saved in the destination folder</translation>
+            <translation>已保存到目标文件夹</translation>
         </message>
         <message>
             <source>The transfer stopped or could not be saved.</source>
@@ -3780,7 +3780,7 @@
         </message>
         <message>
             <source>Could not save the file in the destination folder.</source>
-            <translation>Could not save the file in the destination folder.</translation>
+            <translation>无法将文件保存到目标文件夹。</translation>
         </message>
         <message>
             <source>Could not clear private transfer staging.</source>
@@ -3888,7 +3888,7 @@
         </message>
         <message>
             <source>Sailfish could not open MEGA in the browser.</source>
-            <translation>⁇ 鱼无法在浏览器中打开MEGA.</translation>
+            <translation>Sailfish 无法在浏览器中打开 MEGA。</translation>
         </message>
         <message>
             <source>File Request outcome could not be confirmed. Check File requests on MEGA before retrying.</source>
@@ -3896,7 +3896,7 @@
         </message>
         <message>
             <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
-            <translation>⁇ 果拒绝了请求. 检查文件 ⁇ 是否已经有请求,分享或公开链接.</translation>
+            <translation>MEGA 拒绝了请求。请检查该文件夹是否已有文件请求、共享或公开链接。</translation>
         </message>
         <message>
             <source>This File Request is unavailable. Check its current status on MEGA.</source>
@@ -3912,7 +3912,7 @@
         </message>
         <message>
             <source>MEGA stopped the File Request, but its local record could not be updated.</source>
-            <translation>⁇ 果停止了文件请求,但无法更新本地记录.</translation>
+            <translation>MEGA 已停止该文件请求，但无法更新本地记录。</translation>
         </message>
         <message>
             <source>Invalid File Request reply.</source>
@@ -3952,7 +3952,7 @@
         </message>
         <message>
             <source>Newuser Storage M is locked.</source>
-            <translation>超级鱼锁定了.</translation>
+            <translation>Newuser Storage M 已锁定。</translation>
         </message>
         <message>
             <source>Loading your MEGA file tree timed out. Try again.</source>
@@ -3979,7 +3979,7 @@
         <name>LiveAccountPage</name>
         <message>
             <source>Cloud drive</source>
-            <translation>云驱动器</translation>
+            <translation>云盘</translation>
         </message>
         <message>
             <source>Create MEGA account</source>
@@ -4003,7 +4003,7 @@
         </message>
         <message>
             <source>Newuser Storage M</source>
-            <translation>⁇ 鱼</translation>
+            <translation>Newuser Storage M</translation>
         </message>
         <message>
             <source>Sign in to upload your shared files.</source>
@@ -4011,7 +4011,7 @@
         </message>
         <message>
             <source>Retry saved sign-in</source>
-            <translation>尝试重新保存登录</translation>
+            <translation>重试已保存的登录</translation>
         </message>
         <message>
             <source>Use password instead</source>
@@ -4019,7 +4019,7 @@
         </message>
         <message>
             <source>Use saved sign-in</source>
-            <translation>使用保存的登录</translation>
+            <translation>使用已保存的登录信息</translation>
         </message>
         <message>
             <source>Sign in with password</source>
@@ -4035,7 +4035,7 @@
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>记住登录</translation>
+            <translation>记住登录信息</translation>
         </message>
         <message>
             <source>Sign in</source>
@@ -4055,7 +4055,7 @@
         </message>
         <message>
             <source>Clean up saved profile</source>
-            <translation>清理已保存的配置文件</translation>
+            <translation>移除已保存的账户资料</translation>
         </message>
         <message>
             <source>Start a fresh sign-in</source>
@@ -4067,7 +4067,7 @@
         </message>
         <message>
             <source>MEGA accounts</source>
-            <translation>梅加账户</translation>
+            <translation>MEGA 账户</translation>
         </message>
         <message>
             <source>The cloud drive could not load.</source>
@@ -4075,7 +4075,7 @@
         </message>
         <message>
             <source>Sign out</source>
-            <translation>签署</translation>
+            <translation>退出登录</translation>
         </message>
     </context>
     <context>
@@ -4098,7 +4098,7 @@
         </message>
         <message>
             <source>Play</source>
-            <translation>玩</translation>
+            <translation>播放</translation>
         </message>
         <message>
             <source>Forward 15 seconds</source>
@@ -4129,11 +4129,11 @@
         </message>
         <message>
             <source>This video could not be played here. Try opening it in Sailfish.</source>
-            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
+            <translation>无法在这里播放此视频。请尝试在 Sailfish 中打开。</translation>
         </message>
         <message>
             <source>This file could not be opened in Newuser Storage M.</source>
-            <translation>没有任何方法可以在DriveFish中打开这个文件.</translation>
+            <translation>没有任何方法可以在Newuser Storage M中打开这个文件.</translation>
         </message>
         <message>
             <source>Open with…</source>
@@ -4198,11 +4198,11 @@
         </message>
         <message>
             <source>Actions</source>
-            <translation>行动</translation>
+            <translation>操作</translation>
         </message>
         <message>
             <source>Preview in Newuser Storage M</source>
-            <translation>在DriveFish中预览</translation>
+            <translation>在 Newuser Storage M 中预览</translation>
         </message>
         <message>
             <source>Open with…</source>
@@ -4210,11 +4210,11 @@
         </message>
         <message>
             <source>Save a copy</source>
-            <translation>保存一个副本</translation>
+            <translation>保存副本</translation>
         </message>
         <message>
             <source>Export and share</source>
-            <translation>出口和分销</translation>
+            <translation>导出并分享</translation>
         </message>
         <message>
             <source>Save edited copy to vault</source>
@@ -4226,23 +4226,23 @@
         </message>
         <message>
             <source>Sync now</source>
-            <translation>现在同步</translation>
+            <translation>立即同步</translation>
         </message>
         <message>
             <source>Export folder to Downloads</source>
-            <translation>输出文件 ⁇ 到下载</translation>
+            <translation>输出文件夹 到下载</translation>
         </message>
         <message>
             <source>Exporting offline folder</source>
-            <translation>输出离线文件 ⁇</translation>
+            <translation>正在导出离线文件夹</translation>
         </message>
         <message>
             <source>Remove offline copy</source>
-            <translation>删除离线复印件</translation>
+            <translation>移除离线副本</translation>
         </message>
         <message>
             <source>Removing offline copy</source>
-            <translation>删除离线复印件</translation>
+            <translation>正在移除离线副本</translation>
         </message>
     </context>
     <context>
@@ -4265,11 +4265,11 @@
         </message>
         <message>
             <source>Choose a storage folder</source>
-            <translation>Choose a storage folder</translation>
+            <translation>选择存储文件夹</translation>
         </message>
         <message>
             <source>Internal storage</source>
-            <translation>Internal storage</translation>
+            <translation>内部存储</translation>
         </message>
         <message>
             <source>Maximum saved data</source>
@@ -4285,7 +4285,7 @@
         </message>
         <message>
             <source>Saved offline</source>
-            <translation>已离线保存</translation>
+            <translation>已保存以供离线访问</translation>
         </message>
         <message>
             <source>Available on %1</source>
@@ -4296,7 +4296,7 @@
         <name>OfflinePage</name>
         <message>
             <source>All files</source>
-            <translation>All files</translation>
+            <translation>所有文件</translation>
         </message>
         <message>
             <source>Photos</source>
@@ -4336,23 +4336,23 @@
         </message>
         <message>
             <source>Sync now</source>
-            <translation>现在同步</translation>
+            <translation>立即同步</translation>
         </message>
         <message>
             <source>Export folder to Downloads</source>
-            <translation>输出文件 ⁇ 到下载</translation>
+            <translation>输出文件夹 到下载</translation>
         </message>
         <message>
             <source>Exporting offline folder</source>
-            <translation>输出离线文件 ⁇</translation>
+            <translation>正在导出离线文件夹</translation>
         </message>
         <message>
             <source>Remove offline copy</source>
-            <translation>删除离线复印件</translation>
+            <translation>移除离线副本</translation>
         </message>
         <message>
             <source>Removing offline copy</source>
-            <translation>删除离线复印件</translation>
+            <translation>正在移除离线副本</translation>
         </message>
         <message>
             <source>Copy diagnostic report</source>
@@ -4360,7 +4360,7 @@
         </message>
         <message>
             <source>Offline</source>
-            <translation>线下</translation>
+            <translation>离线</translation>
         </message>
         <message>
             <source>Transfers</source>
@@ -4368,7 +4368,7 @@
         </message>
         <message>
             <source>Sync and backup</source>
-            <translation>同步和备份</translation>
+            <translation>同步与备份</translation>
         </message>
         <message>
             <source>Offline storage</source>
@@ -4380,7 +4380,7 @@
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>记住登录</translation>
+            <translation>记住登录信息</translation>
         </message>
         <message>
             <source>File type</source>
@@ -4388,7 +4388,7 @@
         </message>
         <message>
             <source>No matching offline files.</source>
-            <translation>没有相匹配的离线文件.</translation>
+            <translation>未找到匹配的离线文件。</translation>
         </message>
         <message>
             <source>Nothing here yet.</source>
@@ -4403,11 +4403,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>上一个</translation>
+            <translation>上一项</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>下一个</translation>
+            <translation>下一项</translation>
         </message>
         <message>
             <source>Text preview</source>
@@ -4422,11 +4422,11 @@
         <name>PasteDialog</name>
         <message>
             <source>Copy here</source>
-            <translation>复制</translation>
+            <translation>复制到此处</translation>
         </message>
         <message>
             <source>Move here</source>
-            <translation>搬到这里</translation>
+            <translation>移到此处</translation>
         </message>
         <message>
             <source>If a name already exists</source>
@@ -4454,7 +4454,7 @@
         </message>
         <message>
             <source>Merge folder contents</source>
-            <translation>合并文件 ⁇ 内容</translation>
+            <translation>合并文件夹 内容</translation>
         </message>
         <message>
             <source>New name</source>
@@ -4466,7 +4466,7 @@
         </message>
         <message>
             <source>Matching folders are combined. Matching files keep both copies. Moving leaves empty source folders in place.</source>
-            <translation>匹配文件 ⁇ 被组合在一起.匹配文件保持两份副本.移动的文件 ⁇ 留在空处.</translation>
+            <translation>匹配文件夹 被组合在一起.匹配文件保持两份副本.移动的文件夹 留在空处.</translation>
         </message>
     </context>
     <context>
@@ -4481,7 +4481,7 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>上一个</translation>
+            <translation>上一项</translation>
         </message>
         <message>
             <source>%1 of %2</source>
@@ -4489,15 +4489,15 @@
         </message>
         <message>
             <source>Next</source>
-            <translation>下一个</translation>
+            <translation>下一项</translation>
         </message>
         <message>
             <source>Continuous</source>
-            <translation>Continuous</translation>
+            <translation>连续滚动</translation>
         </message>
         <message>
             <source>Single page</source>
-            <translation>Single page</translation>
+            <translation>单页</translation>
         </message>
     </context>
     <context>
@@ -4544,7 +4544,7 @@
         </message>
         <message>
             <source>Trial</source>
-            <translation>审判</translation>
+            <translation>试用期</translation>
         </message>
         <message>
             <source>Manage on Google Play</source>
@@ -4552,7 +4552,7 @@
         </message>
         <message>
             <source>Manage with Apple</source>
-            <translation>使用 ⁇ 果管理</translation>
+            <translation>通过 Apple 管理</translation>
         </message>
         <message>
             <source>Manage subscription on MEGA</source>
@@ -4579,7 +4579,7 @@
         <name>ProfileCleanupDialog</name>
         <message>
             <source>Clean up saved profile</source>
-            <translation>清理已保存的配置文件</translation>
+            <translation>移除已保存的账户资料</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -4606,11 +4606,11 @@
         </message>
         <message>
             <source>Import this folder</source>
-            <translation>导入这个文件 ⁇</translation>
+            <translation>导入这个文件夹</translation>
         </message>
         <message>
             <source>Parent folder</source>
-            <translation>亲子文件 ⁇</translation>
+            <translation>上级文件夹</translation>
         </message>
         <message>
             <source>Public MEGA link</source>
@@ -4622,7 +4622,7 @@
         </message>
         <message>
             <source>Import folder</source>
-            <translation>进口文件 ⁇</translation>
+            <translation>进口文件夹</translation>
         </message>
         <message>
             <source>Import file</source>
@@ -4630,15 +4630,15 @@
         </message>
         <message>
             <source>Folder</source>
-            <translation>文件 ⁇</translation>
+            <translation>文件夹</translation>
         </message>
         <message>
             <source>Previous</source>
-            <translation>上一个</translation>
+            <translation>上一项</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>下一个</translation>
+            <translation>下一项</translation>
         </message>
     </context>
     <context>
@@ -4649,39 +4649,39 @@
         </message>
         <message>
             <source>Pro I</source>
-            <translation>专业</translation>
+            <translation>Pro I</translation>
         </message>
         <message>
             <source>Pro II</source>
-            <translation>支持者 II</translation>
+            <translation>Pro II</translation>
         </message>
         <message>
             <source>Pro III</source>
-            <translation>支持者 III</translation>
+            <translation>Pro III</translation>
         </message>
         <message>
             <source>Lite</source>
-            <translation>⁇ 子</translation>
+            <translation>Lite</translation>
         </message>
         <message>
             <source>Starter</source>
-            <translation>开始</translation>
+            <translation>Starter</translation>
         </message>
         <message>
             <source>Basic</source>
-            <translation>基本</translation>
+            <translation>Basic</translation>
         </message>
         <message>
             <source>Essential</source>
-            <translation>基本的</translation>
+            <translation>Essential</translation>
         </message>
         <message>
             <source>Business</source>
-            <translation>业务</translation>
+            <translation>Business</translation>
         </message>
         <message>
             <source>Pro Flexi</source>
-            <translation>灵活的</translation>
+            <translation>Pro Flexi</translation>
         </message>
         <message>
             <source>Plan %1</source>
@@ -4712,11 +4712,11 @@
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>云驱动器</translation>
+            <translation>云盘</translation>
         </message>
         <message>
             <source>To</source>
-            <translation>To</translation>
+            <translation>目标位置</translation>
         </message>
         <message>
             <source>Status</source>
@@ -4732,7 +4732,7 @@
         </message>
         <message>
             <source>Queued</source>
-            <translation>排队</translation>
+            <translation>等待传输</translation>
         </message>
         <message>
             <source>Discard saved download progress</source>
@@ -4779,7 +4779,7 @@
         </message>
         <message>
             <source>Another Newuser Storage M window is using the saved accounts.</source>
-            <translation>另一个DriveFish窗口使用保存的账户.</translation>
+            <translation>另一个Newuser Storage M窗口使用保存的账户.</translation>
         </message>
         <message>
             <source>Waiting for unattended sync to finish its current operation.</source>
@@ -4895,7 +4895,7 @@
         </message>
         <message>
             <source>Return to Newuser Storage M to finish unlocking.</source>
-            <translation>返回DriveFish,完成解锁.</translation>
+            <translation>返回Newuser Storage M,完成解锁.</translation>
         </message>
         <message>
             <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
@@ -4907,11 +4907,11 @@
         </message>
         <message>
             <source>Secure storage continuation expired. Reopen Newuser Storage M to retry or recover.</source>
-            <translation>恢复存储时间已过去了,重新打开DriveFish以尝试或恢复.</translation>
+            <translation>恢复存储时间已过去了,重新打开Newuser Storage M以尝试或恢复.</translation>
         </message>
         <message>
             <source>Unlock interrupted. Try again with Newuser Storage M open and the screen unlocked.</source>
-            <translation>解锁中断,再试一次,打开DriveFish,屏幕被解锁.</translation>
+            <translation>解锁中断,再试一次,打开Newuser Storage M,屏幕被解锁.</translation>
         </message>
     </context>
     <context>
@@ -4922,7 +4922,7 @@
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>记住登录</translation>
+            <translation>记住登录信息</translation>
         </message>
         <message>
             <source>Secure storage is unavailable.</source>
@@ -4942,7 +4942,7 @@
         </message>
         <message>
             <source>Open Offline files</source>
-            <translation>打开线下文件</translation>
+            <translation>打开离线文件</translation>
         </message>
         <message>
             <source>Reconnect to MEGA</source>
@@ -4954,7 +4954,7 @@
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>删除保存的登录</translation>
+            <translation>移除已保存的登录信息</translation>
         </message>
     </context>
     <context>
@@ -4969,7 +4969,7 @@
         </message>
         <message>
             <source>Save a copy</source>
-            <translation>保存一个副本</translation>
+            <translation>保存副本</translation>
         </message>
         <message>
             <source>Download</source>
@@ -4993,7 +4993,7 @@
         </message>
         <message>
             <source>Use default folder</source>
-            <translation>使用默认文件 ⁇</translation>
+            <translation>使用默认文件夹</translation>
         </message>
     </context>
     <context>
@@ -5035,7 +5035,7 @@
         <name>SavedAccountsPage</name>
         <message>
             <source>MEGA accounts</source>
-            <translation>梅加账户</translation>
+            <translation>MEGA 账户</translation>
         </message>
         <message>
             <source>Sign in to another account</source>
@@ -5082,7 +5082,7 @@
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>云驱动器</translation>
+            <translation>云盘</translation>
         </message>
         <message>
             <source>Incoming shares</source>
@@ -5090,7 +5090,7 @@
         </message>
         <message>
             <source>This folder and its subfolders</source>
-            <translation>这个文件 ⁇ 及其子文件 ⁇</translation>
+            <translation>这个文件夹 及其子文件夹</translation>
         </message>
         <message>
             <source>File type</source>
@@ -5158,19 +5158,19 @@
         </message>
         <message>
             <source>1 MiB</source>
-            <translation>⁇ 子</translation>
+            <translation>1 MiB</translation>
         </message>
         <message>
             <source>10 MiB</source>
-            <translation>⁇ 子</translation>
+            <translation>10 MiB</translation>
         </message>
         <message>
             <source>100 MiB</source>
-            <translation>百米</translation>
+            <translation>100 MiB</translation>
         </message>
         <message>
             <source>1 GiB</source>
-            <translation>⁇ 子</translation>
+            <translation>1 GiB</translation>
         </message>
         <message>
             <source>Colour label</source>
@@ -5186,7 +5186,7 @@
         </message>
         <message>
             <source>Orange</source>
-            <translation>⁇ 色</translation>
+            <translation>橙色</translation>
         </message>
         <message>
             <source>Yellow</source>
@@ -5237,7 +5237,7 @@
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>提供在线</translation>
+            <translation>保存以供离线访问</translation>
         </message>
         <message>
             <source>Add to favourites</source>
@@ -5253,7 +5253,7 @@
         </message>
         <message>
             <source>Restore to original folders</source>
-            <translation>恢复到原始文件 ⁇</translation>
+            <translation>恢复到原始文件夹</translation>
         </message>
         <message>
             <source>Restore to cloud root</source>
@@ -5280,11 +5280,11 @@
         </message>
         <message>
             <source>Clear</source>
-            <translation>Clear</translation>
+            <translation>取消选择</translation>
         </message>
         <message>
             <source>Actions</source>
-            <translation>行动</translation>
+            <translation>操作</translation>
         </message>
     </context>
     <context>
@@ -5295,15 +5295,15 @@
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>记住登录</translation>
+            <translation>记住登录信息</translation>
         </message>
         <message>
             <source>Sign out</source>
-            <translation>签署</translation>
+            <translation>退出登录</translation>
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>删除保存的登录</translation>
+            <translation>移除已保存的登录信息</translation>
         </message>
         <message>
             <source>Confirm</source>
@@ -5408,19 +5408,19 @@
         </message>
         <message>
             <source>Parent folder</source>
-            <translation>亲子文件 ⁇</translation>
+            <translation>上级文件夹</translation>
         </message>
         <message>
             <source>Retry loading the folder</source>
-            <translation>尝试重新加载文件 ⁇</translation>
+            <translation>尝试重新加载文件夹</translation>
         </message>
         <message>
             <source>Previous</source>
-            <translation>上一个</translation>
+            <translation>上一项</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>下一个</translation>
+            <translation>下一项</translation>
         </message>
         <message>
             <source>Discard shared files</source>
@@ -5446,7 +5446,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Default download folder</source>
-            <translation>Default download folder</translation>
+            <translation>默认下载文件夹</translation>
         </message>
         <message>
             <source>Downloads</source>
@@ -5454,7 +5454,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Default sync folder</source>
-            <translation>Default sync folder</translation>
+            <translation>默认同步文件夹</translation>
         </message>
         <message>
             <source>Documents/Newuser Storage M</source>
@@ -5462,7 +5462,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Reset default folders</source>
-            <translation>Reset default folders</translation>
+            <translation>还原默认文件夹</translation>
         </message>
         <message>
             <source>Offline storage</source>
@@ -5524,7 +5524,7 @@ Close and reopen the app.</source>
         <name>SyncConfigDialog</name>
         <message>
             <source>Camera backup</source>
-            <translation>摄像头备份</translation>
+            <translation>相机备份</translation>
         </message>
         <message>
             <source>Set up sync</source>
@@ -5544,15 +5544,15 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Upload-only folder backup</source>
-            <translation>仅加载文件 ⁇ 备份</translation>
+            <translation>仅加载文件夹 备份</translation>
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>仅用于下载的同步</translation>
+            <translation>仅下载同步</translation>
         </message>
         <message>
             <source>Choose device or memory card folder</source>
-            <translation>Choose device or memory card folder</translation>
+            <translation>选择设备或存储卡上的文件夹</translation>
         </message>
         <message>
             <source>Camera roll</source>
@@ -5560,19 +5560,19 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>New folder in Documents/Newuser Storage M</source>
-            <translation>在文件/Newuser Storage M中新文件 ⁇</translation>
+            <translation>在文件/Newuser Storage M中新文件夹</translation>
         </message>
         <message>
             <source>Use default folder</source>
-            <translation>使用默认文件 ⁇</translation>
+            <translation>使用默认文件夹</translation>
         </message>
         <message>
             <source>Upload new media from the camera roll to this cloud folder. Existing cloud files are kept.</source>
-            <translation>通过相机滚动将新媒体上传到云文件 ⁇ .</translation>
+            <translation>通过相机滚动将新媒体上传到云文件夹 .</translation>
         </message>
         <message>
             <source>Back up new and changed files from this phone folder. Cloud edits and deleted local files are kept.</source>
-            <translation>备份新和更改的文件从这个电话文件 ⁇ .</translation>
+            <translation>备份新和更改的文件从这个电话文件夹 .</translation>
         </message>
         <message>
             <source>Download new and changed cloud files. Local edits and deletions are never uploaded.</source>
@@ -5580,7 +5580,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Sync changes in both directions. The local folder is readable by other apps. Use Offline files for an encrypted local copy.</source>
-            <translation>根据本地文件 ⁇ 的编码,可在线文件进行加密.</translation>
+            <translation>双向同步更改。其他应用可以读取本地文件夹。如需保存加密的本地副本，请使用「离线文件」。</translation>
         </message>
     </context>
     <context>
@@ -5611,7 +5611,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Keep both in the sync folder</source>
-            <translation>保存两个文件 ⁇</translation>
+            <translation>保存两个文件夹</translation>
         </message>
         <message>
             <source>Local size</source>
@@ -5745,7 +5745,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>5–1440 minutes</source>
-            <translation>时间: 5 ⁇ 1440分钟</translation>
+            <translation>时间: 5–1440分钟</translation>
         </message>
         <message>
             <source>Wi-Fi only for automatic runs</source>
@@ -5753,11 +5753,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Exclude filenames or folders</source>
-            <translation>排除文件名或文件 ⁇</translation>
+            <translation>排除文件名或文件夹</translation>
         </message>
         <message>
             <source>*.tmp, cache, thumbs-*</source>
-            <translation>⁇ ,缓存,大手指</translation>
+            <translation>*.tmp, cache, thumbs-*</translation>
         </message>
         <message>
             <source>Camera backup only while charging</source>
@@ -5781,7 +5781,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Choose source folder</source>
-            <translation>选择源文件 ⁇</translation>
+            <translation>选择源文件夹</translation>
         </message>
         <message>
             <source>Camera roll</source>
@@ -5807,7 +5807,7 @@ Close and reopen the app.</source>
         <name>SyncSettingsPage</name>
         <message>
             <source>Sync and backup</source>
-            <translation>同步和备份</translation>
+            <translation>同步与备份</translation>
         </message>
         <message>
             <source>Automatic sync</source>
@@ -5850,11 +5850,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Camera backup</source>
-            <translation>摄像头备份</translation>
+            <translation>相机备份</translation>
         </message>
         <message>
             <source>Sync and backup</source>
-            <translation>同步和备份</translation>
+            <translation>同步与备份</translation>
         </message>
         <message>
             <source>Browse Drive from Files</source>
@@ -5862,7 +5862,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>仅用于下载的同步</translation>
+            <translation>仅下载同步</translation>
         </message>
         <message>
             <source>%1 conflicts to review</source>
@@ -5882,15 +5882,15 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Sync now</source>
-            <translation>现在同步</translation>
+            <translation>立即同步</translation>
         </message>
         <message>
             <source>Open local folder</source>
-            <translation>打开本地文件 ⁇</translation>
+            <translation>打开本地文件夹</translation>
         </message>
         <message>
             <source>Open cloud folder</source>
-            <translation>打开云文件 ⁇</translation>
+            <translation>打开云端文件夹</translation>
         </message>
         <message>
             <source>Camera backup options</source>
@@ -6010,7 +6010,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Clear transfer history</source>
-            <translation>清晰的转移历史</translation>
+            <translation>清除传输历史</translation>
         </message>
         <message>
             <source>Clearing transfer history</source>
@@ -6022,19 +6022,19 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Queue</source>
-            <translation>排队</translation>
+            <translation>传输队列</translation>
         </message>
         <message>
             <source>History</source>
-            <translation>历史</translation>
+            <translation>历史记录</translation>
         </message>
         <message>
             <source>Transfer type</source>
-            <translation>Transfer type</translation>
+            <translation>传输类型</translation>
         </message>
         <message>
             <source>All transfers</source>
-            <translation>All transfers</translation>
+            <translation>所有传输</translation>
         </message>
         <message>
             <source>Downloads</source>
@@ -6042,11 +6042,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Uploads</source>
-            <translation>Uploads</translation>
+            <translation>上传</translation>
         </message>
         <message>
             <source>Filter by filename</source>
-            <translation>Filter by filename</translation>
+            <translation>按文件名筛选</translation>
         </message>
         <message>
             <source>Current transfer</source>
@@ -6062,7 +6062,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Cancel transfer</source>
-            <translation>取消转移</translation>
+            <translation>取消传输</translation>
         </message>
         <message>
             <source>The download will continue when the connection returns.</source>
@@ -6090,11 +6090,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Queued</source>
-            <translation>排队</translation>
+            <translation>等待传输</translation>
         </message>
         <message>
             <source>No matching transfers.</source>
-            <translation>No matching transfers.</translation>
+            <translation>没有符合条件的传输。</translation>
         </message>
         <message>
             <source>Finished transfers appear here.</source>
@@ -6102,7 +6102,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>No files in the queue.</source>
-            <translation>没有在排队的文件.</translation>
+            <translation>队列中没有文件。</translation>
         </message>
         <message>
             <source>Unlock offline storage to use the transfer queue.</source>
@@ -6121,11 +6121,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Refresh</source>
-            <translation>清新</translation>
+            <translation>刷新</translation>
         </message>
         <message>
             <source>Upload to shared folder</source>
-            <translation>上传到共享文件 ⁇</translation>
+            <translation>上传到共享文件夹</translation>
         </message>
         <message>
             <source>Upload</source>
@@ -6145,19 +6145,19 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Up one folder</source>
-            <translation>举一个文件 ⁇</translation>
+            <translation>举一个文件夹</translation>
         </message>
         <message>
             <source>Deselect this folder</source>
-            <translation>Deselect this folder</translation>
+            <translation>取消选中此文件夹</translation>
         </message>
         <message>
             <source>Select this folder</source>
-            <translation>Select this folder</translation>
+            <translation>选中此文件夹</translation>
         </message>
         <message>
             <source>Files and folders</source>
-            <translation>文件和文件 ⁇</translation>
+            <translation>文件和文件夹</translation>
         </message>
         <message>
             <source>No eligible files here.</source>
@@ -6165,11 +6165,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Select a file up to 8 GiB.</source>
-            <translation>Select a file up to 8 GiB.</translation>
+            <translation>请选择不超过 8 GiB 的文件。</translation>
         </message>
         <message>
             <source>Open a folder to browse it, or tap its selection icon.</source>
-            <translation>Open a folder to browse it, or tap its selection icon.</translation>
+            <translation>打开文件夹可浏览内容，点按选择图标可选中文件夹。</translation>
         </message>
         <message>
             <source>Clear %1 selected</source>
@@ -6181,11 +6181,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Deselect folder</source>
-            <translation>Deselect folder</translation>
+            <translation>取消选中文件夹</translation>
         </message>
         <message>
             <source>Select folder</source>
-            <translation>Select folder</translation>
+            <translation>选中文件夹</translation>
         </message>
     </context>
     <context>
@@ -6220,11 +6220,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Previous</source>
-            <translation>上一个</translation>
+            <translation>上一项</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>下一个</translation>
+            <translation>下一项</translation>
         </message>
     </context>
     <context>

@@ -76,11 +76,11 @@
         </message>
         <message>
             <source>Reset password</source>
-            <translation>Paslaugų atstatymas</translation>
+            <translation>Atkurti slaptažodį</translation>
         </message>
         <message>
             <source>Confirm account</source>
-            <translation>Įskaitą patvirtinkite</translation>
+            <translation>Patvirtinti paskyrą</translation>
         </message>
         <message>
             <source>Continue on MEGA website</source>
@@ -99,7 +99,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Atnaujinimas</translation>
+            <translation>Atnaujinti</translation>
         </message>
         <message>
             <source>Contacts and notifications</source>
@@ -127,7 +127,7 @@
         </message>
         <message>
             <source>Verify fingerprint</source>
-            <translation>Pranešimas apie pirštų atspaudą</translation>
+            <translation>Patikrinti kontrolinį atspaudą</translation>
         </message>
         <message>
             <source>Remove contact</source>
@@ -167,11 +167,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Ankstesnis</translation>
+            <translation>Atgal</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Kitas</translation>
+            <translation>Toliau</translation>
         </message>
         <message>
             <source>Nothing to show</source>
@@ -186,7 +186,7 @@
         </message>
         <message>
             <source>My account</source>
-            <translation>- mano sąskaita.</translation>
+            <translation>mano sąskaita.</translation>
         </message>
         <message>
             <source>Account details unavailable</source>
@@ -201,7 +201,7 @@
         <name>AccountSecurityPage</name>
         <message>
             <source>Account security</source>
-            <translation>Sąskaitų saugumas</translation>
+            <translation>Paskyros saugumas</translation>
         </message>
         <message>
             <source>Two-factor authentication</source>
@@ -264,7 +264,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Atnaujinimas</translation>
+            <translation>Atnaujinti</translation>
         </message>
         <message>
             <source>Sign out this session</source>
@@ -291,7 +291,7 @@
         </message>
         <message>
             <source>Rename</source>
-            <translation>Paskutinis pavadinimas</translation>
+            <translation>Pervadinti</translation>
         </message>
         <message>
             <source>Create</source>
@@ -318,7 +318,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Atnaujinimas</translation>
+            <translation>Atnaujinti</translation>
         </message>
         <message>
             <source>Deleting album</source>
@@ -326,7 +326,7 @@
         </message>
         <message>
             <source>Rename</source>
-            <translation>Paskutinis pavadinimas</translation>
+            <translation>Pervadinti</translation>
         </message>
         <message>
             <source>Share public album link</source>
@@ -346,11 +346,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Ankstesnis</translation>
+            <translation>Atgal</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Kitas</translation>
+            <translation>Toliau</translation>
         </message>
         <message>
             <source>No albums</source>
@@ -396,7 +396,7 @@
         <name>AppUnlock</name>
         <message>
             <source>Unlock Newuser Storage M</source>
-            <translation>Atkreipiame "Newuser Storage M"</translation>
+            <translation>Atrakinti Newuser Storage M</translation>
         </message>
         <message>
             <source>App passcode</source>
@@ -423,19 +423,19 @@
         </message>
         <message>
             <source>Folder</source>
-            <translation>Lėpykla</translation>
+            <translation>Aplankas</translation>
         </message>
         <message>
             <source>Background</source>
-            <translation>Sėkmės</translation>
+            <translation>Fonas</translation>
         </message>
         <message>
             <source>Sailfish Ambience</source>
-            <translation>Žvaivės aplinkos</translation>
+            <translation>Sailfish aplinka</translation>
         </message>
         <message>
             <source>Plain</source>
-            <translation>Nepriklausoma</translation>
+            <translation>Vienspalvis</translation>
         </message>
         <message>
             <source>List density</source>
@@ -487,7 +487,7 @@
         </message>
         <message>
             <source>Files</source>
-            <translation>Daktarai</translation>
+            <translation>Failai</translation>
         </message>
         <message>
             <source>Grid view in Drive</source>
@@ -502,7 +502,7 @@
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Atminkite prisijungti</translation>
+            <translation>Įsiminti prisijungimą</translation>
         </message>
         <message>
             <source>Saved on this device</source>
@@ -514,7 +514,7 @@
         </message>
         <message>
             <source>Device Centre</source>
-            <translation>Įrankių centras</translation>
+            <translation>Įrenginių centras</translation>
         </message>
         <message>
             <source>Password and two-factor authentication</source>
@@ -526,7 +526,7 @@
         </message>
         <message>
             <source>Sign out</source>
-            <translation>Pasirašyk.</translation>
+            <translation>Atsijungti</translation>
         </message>
         <message>
             <source>MEGA Account and Security</source>
@@ -534,7 +534,7 @@
         </message>
         <message>
             <source>MEGA accounts</source>
-            <translation>MEGA sąskaitos</translation>
+            <translation>MEGA paskyros</translation>
         </message>
         <message>
             <source>Not saved</source>
@@ -569,7 +569,7 @@
         </message>
         <message>
             <source>Open link</source>
-            <translation>Atvira jungtis</translation>
+            <translation>Atverti nuorodą</translation>
         </message>
         <message>
             <source>Send invitation</source>
@@ -589,7 +589,7 @@
         </message>
         <message>
             <source>Link password</source>
-            <translation>Paslaugas</translation>
+            <translation>Nuorodos slaptažodis</translation>
         </message>
         <message>
             <source>Access</source>
@@ -612,7 +612,7 @@
         <name>CloudBrowserPage</name>
         <message>
             <source>Cloud drive</source>
-            <translation>Mėnulio diską</translation>
+            <translation>Debesijos diskas</translation>
         </message>
     </context>
     <context>
@@ -627,11 +627,11 @@
         </message>
         <message>
             <source>Folder access</source>
-            <translation>Paslaugų prieiga</translation>
+            <translation>Prieiga prie aplanko</translation>
         </message>
         <message>
             <source>Open public link</source>
-            <translation>Atvira viešasis ryšys</translation>
+            <translation>Atverti viešą nuorodą</translation>
         </message>
         <message>
             <source>Details</source>
@@ -639,11 +639,11 @@
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>Peržiūrėkite išjungti kopiją</translation>
+            <translation>Rodyti kopiją neprisijungus</translation>
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>Įgyvendinkite prieinamumą ne internetu</translation>
+            <translation>Leisti pasiekti neprisijungus</translation>
         </message>
         <message>
             <source>MEGA link</source>
@@ -655,11 +655,11 @@
         </message>
         <message>
             <source>Available offline</source>
-            <translation>Įmanomas ne internetu</translation>
+            <translation>Pasiekiama neprisijungus</translation>
         </message>
         <message>
             <source>%1 · Offline</source>
-            <translation>%1 · Ne interneto</translation>
+            <translation>%1 · Neprisijungus</translation>
         </message>
         <message>
             <source>Actions for %1</source>
@@ -682,11 +682,11 @@
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>Peržiūrėkite išjungti kopiją</translation>
+            <translation>Rodyti kopiją neprisijungus</translation>
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>Įgyvendinkite prieinamumą ne internetu</translation>
+            <translation>Leisti pasiekti neprisijungus</translation>
         </message>
         <message>
             <source>More actions</source>
@@ -698,7 +698,7 @@
         </message>
         <message>
             <source>Available offline</source>
-            <translation>Įmanomas ne internetu</translation>
+            <translation>Pasiekiama neprisijungus</translation>
         </message>
     </context>
     <context>
@@ -713,7 +713,7 @@
         </message>
         <message>
             <source>Favourites</source>
-            <translation>Geriausi</translation>
+            <translation>Mėgstamiausi</translation>
         </message>
         <message>
             <source>Recent files</source>
@@ -721,7 +721,7 @@
         </message>
         <message>
             <source>Shared</source>
-            <translation>Pasidalijimas</translation>
+            <translation>Bendrinami</translation>
         </message>
         <message>
             <source>Rubbish Bin</source>
@@ -737,7 +737,7 @@
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>Mėnulio diską</translation>
+            <translation>Debesijos diskas</translation>
         </message>
         <message>
             <source>Move within shared folder</source>
@@ -761,7 +761,7 @@
         </message>
         <message>
             <source>Search files</source>
-            <translation>Paieška</translation>
+            <translation>Ieškoti failų</translation>
         </message>
         <message>
             <source>Upload</source>
@@ -769,7 +769,7 @@
         </message>
         <message>
             <source>Offline</source>
-            <translation>Ne interneto</translation>
+            <translation>Neprisijungus</translation>
         </message>
         <message>
             <source>Select items</source>
@@ -777,23 +777,23 @@
         </message>
         <message>
             <source>Search cloud drive</source>
-            <translation>Paskaityti debesų diską</translation>
+            <translation>Ieškoti debesijos diske</translation>
         </message>
         <message>
             <source>All</source>
-            <translation>- Viskas.</translation>
+            <translation>Viskas.</translation>
         </message>
         <message>
             <source>Files</source>
-            <translation>Daktarai</translation>
+            <translation>Failai</translation>
         </message>
         <message>
             <source>Folders</source>
-            <translation>Lėtinės</translation>
+            <translation>Aplankai</translation>
         </message>
         <message>
             <source>Filters</source>
-            <translation>Filters</translation>
+            <translation>Filtrai</translation>
         </message>
         <message>
             <source>Videos</source>
@@ -801,11 +801,11 @@
         </message>
         <message>
             <source>Incoming</source>
-            <translation>Įvairių</translation>
+            <translation>Bendrinama su jumis</translation>
         </message>
         <message>
             <source>Outgoing</source>
-            <translation>Išvykęs</translation>
+            <translation>Bendrinate jūs</translation>
         </message>
         <message>
             <source>Links</source>
@@ -813,7 +813,7 @@
         </message>
         <message>
             <source>File Requests</source>
-            <translation>Duomenų prašymai</translation>
+            <translation>Failų užklausos</translation>
         </message>
         <message>
             <source>Open a different destination folder.</source>
@@ -821,11 +821,11 @@
         </message>
         <message>
             <source>Copy here</source>
-            <translation>Išskyrus čia</translation>
+            <translation>Kopijuoti čia</translation>
         </message>
         <message>
             <source>Move here</source>
-            <translation>Prisijunk čia.</translation>
+            <translation>Perkelti čia</translation>
         </message>
         <message>
             <source>Cancel copy or move</source>
@@ -841,7 +841,7 @@
         </message>
         <message>
             <source>No matching files</source>
-            <translation>Nėra atitinkamų failų</translation>
+            <translation>Failų nerasta</translation>
         </message>
         <message>
             <source>No folders shared with you.</source>
@@ -861,15 +861,15 @@
         </message>
         <message>
             <source>Pull down to retry.</source>
-            <translation>Pasitraukite, kad dar kartą bandytume.</translation>
+            <translation>Patraukite žemyn, kad bandytumėte dar kartą.</translation>
         </message>
         <message>
             <source>Previous</source>
-            <translation>Ankstesnis</translation>
+            <translation>Atgal</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Kitas</translation>
+            <translation>Toliau</translation>
         </message>
         <message>
             <source>Load more</source>
@@ -903,7 +903,7 @@
         <name>CoverPage</name>
         <message>
             <source>Sync and backup</source>
-            <translation>Sinkronikavimas ir atsarginė įranga</translation>
+            <translation>Sinchronizavimas ir atsarginės kopijos</translation>
         </message>
         <message>
             <source>Downloading</source>
@@ -915,7 +915,7 @@
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>Mėnulio diską</translation>
+            <translation>Debesijos diskas</translation>
         </message>
     </context>
     <context>
@@ -930,7 +930,7 @@
         </message>
         <message>
             <source>Upload file</source>
-            <translation>Įkelkite failą</translation>
+            <translation>Įkelti failą</translation>
         </message>
     </context>
     <context>
@@ -945,27 +945,27 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Atnaujinimas</translation>
+            <translation>Atnaujinti</translation>
         </message>
         <message>
             <source>Previous</source>
-            <translation>Ankstesnis</translation>
+            <translation>Atgal</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Kitas</translation>
+            <translation>Toliau</translation>
         </message>
         <message>
             <source>Device Centre</source>
-            <translation>Įrankių centras</translation>
+            <translation>Įrenginių centras</translation>
         </message>
         <message>
             <source>Pause backup</source>
-            <translation>Pauzai palaikymo</translation>
+            <translation>Pristabdyti atsarginių kopijų kūrimą</translation>
         </message>
         <message>
             <source>Resume backup</source>
-            <translation>Prasidėti prie atsargų</translation>
+            <translation>Tęsti atsarginių kopijų kūrimą</translation>
         </message>
         <message>
             <source>Not initialized</source>
@@ -989,7 +989,7 @@
         </message>
         <message>
             <source>Uploads paused</source>
-            <translation>Įkrovimas sustabdytas</translation>
+            <translation>Įkėlimai pristabdyti</translation>
         </message>
         <message>
             <source>Downloads paused</source>
@@ -1012,7 +1012,7 @@
         <name>DeviceFolderPage</name>
         <message>
             <source>Choose folder</source>
-            <translation>Choose folder</translation>
+            <translation>Pasirinkti aplanką</translation>
         </message>
         <message>
             <source>Use this folder</source>
@@ -1031,7 +1031,7 @@
         </message>
         <message>
             <source>Downloads</source>
-            <translation>Iškrauti</translation>
+            <translation>Atsisiuntimai</translation>
         </message>
         <message>
             <source>Documents</source>
@@ -1051,15 +1051,15 @@
         </message>
         <message>
             <source>Memory card</source>
-            <translation>Memory card</translation>
+            <translation>Atminties kortelė</translation>
         </message>
         <message>
             <source>Internal storage</source>
-            <translation>Internal storage</translation>
+            <translation>Vidinė atmintis</translation>
         </message>
         <message>
             <source>Public</source>
-            <translation>Public</translation>
+            <translation>Viešasis aplankas</translation>
         </message>
     </context>
     <context>
@@ -1082,15 +1082,15 @@
         </message>
         <message>
             <source>Open local folder</source>
-            <translation>Atverti vietinį laptą</translation>
+            <translation>Atverti vietinį aplanką</translation>
         </message>
         <message>
             <source>Sync now</source>
-            <translation>Sinkronuokite dabar</translation>
+            <translation>Sinchronizuoti dabar</translation>
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>Sinkronikavimas tik atsisiųsti</translation>
+            <translation>Sinchronizavimas tik atsisiunčiant</translation>
         </message>
         <message>
             <source>Choose cloud folder</source>
@@ -1117,7 +1117,7 @@
         </message>
         <message>
             <source>Search shared files</source>
-            <translation>Paieška dalinamų failų</translation>
+            <translation>Ieškoti bendrinamų failų</translation>
         </message>
         <message>
             <source>Upload to shared folder</source>
@@ -1137,11 +1137,11 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Atnaujinimas</translation>
+            <translation>Atnaujinti</translation>
         </message>
         <message>
             <source>Clear selection</source>
-            <translation>Atranka</translation>
+            <translation>Atšaukti pažymėjimą</translation>
         </message>
         <message>
             <source>Actions</source>
@@ -1156,7 +1156,7 @@
         <name>DriveShortcuts</name>
         <message>
             <source>Favourites</source>
-            <translation>Geriausi</translation>
+            <translation>Mėgstamiausi</translation>
         </message>
         <message>
             <source>Recent files</source>
@@ -1164,7 +1164,7 @@
         </message>
         <message>
             <source>Shared</source>
-            <translation>Pasidalijimas</translation>
+            <translation>Bendrinami</translation>
         </message>
         <message>
             <source>Rubbish Bin</source>
@@ -1176,7 +1176,7 @@
         </message>
         <message>
             <source>Settings</source>
-            <translation>Pastabos</translation>
+            <translation>Nustatymai</translation>
         </message>
     </context>
     <context>
@@ -1203,7 +1203,7 @@
         </message>
         <message>
             <source>YYYY-MM-DDThh:mm:ssZ</source>
-            <translation>ŽVK:</translation>
+            <translation>YYYY-MM-DDThh:mm:ssZ</translation>
         </message>
         <message>
             <source>Maximum file size in bytes</source>
@@ -1273,7 +1273,7 @@
         </message>
         <message>
             <source>Rename</source>
-            <translation>Paskutinis pavadinimas</translation>
+            <translation>Pervadinti</translation>
         </message>
         <message>
             <source>Move within shared folder</source>
@@ -1301,7 +1301,7 @@
         </message>
         <message>
             <source>Cancel transfer</source>
-            <translation>Atšaukti pervedimą</translation>
+            <translation>Atšaukti persiuntimą</translation>
         </message>
         <message>
             <source>Empty Rubbish Bin</source>
@@ -1345,7 +1345,7 @@
         </message>
         <message>
             <source>Name Z–A</source>
-            <translation>Žodis Z ⁇ A</translation>
+            <translation>Žodis Z–A</translation>
         </message>
         <message>
             <source>Size</source>
@@ -1424,7 +1424,7 @@
         <name>FileRequestsPage</name>
         <message>
             <source>File Requests</source>
-            <translation>Duomenų prašymai</translation>
+            <translation>Failų užklausos</translation>
         </message>
         <message>
             <source>Tap a request to check and copy its upload link.</source>
@@ -1475,11 +1475,11 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Atnaujinimas</translation>
+            <translation>Atnaujinti</translation>
         </message>
         <message>
             <source>Folder access</source>
-            <translation>Paslaugų prieiga</translation>
+            <translation>Prieiga prie aplanko</translation>
         </message>
         <message>
             <source>Invite someone</source>
@@ -1507,11 +1507,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Ankstesnis</translation>
+            <translation>Atgal</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Kitas</translation>
+            <translation>Toliau</translation>
         </message>
     </context>
     <context>
@@ -1561,11 +1561,11 @@
         </message>
         <message>
             <source>Make folder available offline</source>
-            <translation>Pasirinkti lapelius ne internetu</translation>
+            <translation>Leisti pasiekti aplanką neprisijungus</translation>
         </message>
         <message>
             <source>Unlock encrypted offline storage first</source>
-            <translation>Išskyrus užšifruotą neaktyvią saugyklą</translation>
+            <translation>Pirmiausia atrakinkite šifruotą saugyklą neprisijungus</translation>
         </message>
         <message>
             <source>Download folder</source>
@@ -1577,7 +1577,7 @@
         </message>
         <message>
             <source>File Requests</source>
-            <translation>Duomenų prašymai</translation>
+            <translation>Failų užklausos</translation>
         </message>
         <message>
             <source>Import MEGA link</source>
@@ -1620,7 +1620,7 @@
         </message>
         <message>
             <source>Downloads</source>
-            <translation>Iškrauti</translation>
+            <translation>Atsisiuntimai</translation>
         </message>
         <message>
             <source>Newuser Storage M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
@@ -1651,7 +1651,7 @@
         </message>
         <message>
             <source>Open local folder</source>
-            <translation>Atverti vietinį laptą</translation>
+            <translation>Atverti vietinį aplanką</translation>
         </message>
         <message>
             <source>Preview</source>
@@ -1663,19 +1663,19 @@
         </message>
         <message>
             <source>Open with…</source>
-            <translation>Atverti naudojant…</translation>
+            <translation>Atverti su…</translation>
         </message>
         <message>
             <source>Add to transfer queue</source>
-            <translation>Įtraukti į perdavimo eilutę</translation>
+            <translation>Įtraukti į persiuntimo eilę</translation>
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>Peržiūrėkite išjungti kopiją</translation>
+            <translation>Rodyti kopiją neprisijungus</translation>
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>Įgyvendinkite prieinamumą ne internetu</translation>
+            <translation>Leisti pasiekti neprisijungus</translation>
         </message>
         <message>
             <source>Requires a remembered sign-in with offline storage</source>
@@ -1711,7 +1711,7 @@
         </message>
         <message>
             <source>Folder access</source>
-            <translation>Paslaugų prieiga</translation>
+            <translation>Prieiga prie aplanko</translation>
         </message>
         <message>
             <source>Share file…</source>
@@ -1719,19 +1719,19 @@
         </message>
         <message>
             <source>Open public link</source>
-            <translation>Atvira viešasis ryšys</translation>
+            <translation>Atverti viešą nuorodą</translation>
         </message>
         <message>
             <source>Create public link</source>
-            <translation>Sukurti viešąją nuorodą</translation>
+            <translation>Sukurti viešą nuorodą</translation>
         </message>
         <message>
             <source>Remove public link</source>
-            <translation>Ištrinti viešą nuorodą</translation>
+            <translation>Pašalinti viešą nuorodą</translation>
         </message>
         <message>
             <source>Rename</source>
-            <translation>Paskutinis pavadinimas</translation>
+            <translation>Pervadinti</translation>
         </message>
         <message>
             <source>Move within shared folder</source>
@@ -1747,7 +1747,7 @@
         </message>
         <message>
             <source>Copy to…</source>
-            <translation>- Atitink...</translation>
+            <translation>Atitink...</translation>
         </message>
         <message>
             <source>Select item</source>
@@ -1763,7 +1763,7 @@
         </message>
         <message>
             <source>Restore to original folder</source>
-            <translation>Atkurti į pirminį laptelį</translation>
+            <translation>Atkurti pradiniame aplanke</translation>
         </message>
         <message>
             <source>Restore to cloud root</source>
@@ -1794,7 +1794,7 @@
         </message>
         <message>
             <source>Folder</source>
-            <translation>Lėpykla</translation>
+            <translation>Aplankas</translation>
         </message>
         <message>
             <source>File</source>
@@ -1818,7 +1818,7 @@
         </message>
         <message>
             <source>Owned by you</source>
-            <translation>- Tu turi.</translation>
+            <translation>Tu turi.</translation>
         </message>
         <message>
             <source>Full access</source>
@@ -1850,7 +1850,7 @@
         </message>
         <message>
             <source>Offline copy</source>
-            <translation>Išjungti kopija</translation>
+            <translation>Kopija neprisijungus</translation>
         </message>
         <message>
             <source>Storage locked</source>
@@ -1866,7 +1866,7 @@
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>Peržiūrėkite išjungti kopiją</translation>
+            <translation>Rodyti kopiją neprisijungus</translation>
         </message>
     </context>
     <context>
@@ -1877,7 +1877,7 @@
         </message>
         <message>
             <source>Close and reopen Newuser Storage M to apply a new language.</source>
-            <translation>Uždarykite ir atsidarykite "Newuser Storage M" ir taikykite naują kalbą.</translation>
+            <translation>Užverkite ir vėl atverkite Newuser Storage M, kad būtų pritaikyta nauja kalba.</translation>
         </message>
         <message>
             <source>Follow Sailfish language</source>
@@ -1888,7 +1888,7 @@
         <name>LinkDialog</name>
         <message>
             <source>Remove public link</source>
-            <translation>Ištrinti viešą nuorodą</translation>
+            <translation>Pašalinti viešą nuorodą</translation>
         </message>
         <message>
             <source>Share a public link</source>
@@ -1962,7 +1962,7 @@
         </message>
         <message>
             <source>Moved.</source>
-            <translation>- Pajudėjau.</translation>
+            <translation>Pajudėjau.</translation>
         </message>
         <message>
             <source>Could not move the offline vault.</source>
@@ -1978,7 +1978,7 @@
         </message>
         <message>
             <source>Open Newuser Storage M</source>
-            <translation>Atvira megafiska</translation>
+            <translation>Atverti Newuser Storage M</translation>
         </message>
         <message>
             <source>Cannot disable core dumps (errno %1). No login attempted.</source>
@@ -2046,7 +2046,7 @@
         </message>
         <message>
             <source>Downloading selected file. Keep Newuser Storage M open.</source>
-            <translation>Išsirinktas failas.</translation>
+            <translation>Atsisiunčiamas pasirinktas failas. Neužverkite programėlės Newuser Storage M.</translation>
         </message>
         <message>
             <source>Downloading…</source>
@@ -2106,7 +2106,7 @@
         </message>
         <message>
             <source>Uploading selected file to the displayed folder. Keep Newuser Storage M open.</source>
-            <translation>Paskambinti pasirinktą failą į rodomą lapelių.</translation>
+            <translation>Pasirinktas failas įkeliamas į rodomą aplanką. Neužverkite programėlės Newuser Storage M.</translation>
         </message>
         <message>
             <source>Uploading…</source>
@@ -2118,11 +2118,11 @@
         </message>
         <message>
             <source>Creating folder. Keep Newuser Storage M open.</source>
-            <translation>Skirsiu laptą.</translation>
+            <translation>Kuriamas aplankas. Neužverkite programėlės Newuser Storage M.</translation>
         </message>
         <message>
             <source>Updating cloud item. Keep Newuser Storage M open.</source>
-            <translation>Pasinaudokite debesų elementą.</translation>
+            <translation>Atnaujinamas debesijos elementas. Neužverkite programėlės Newuser Storage M.</translation>
         </message>
         <message>
             <source>Enter a valid new name.</source>
@@ -2430,15 +2430,15 @@
         </message>
         <message>
             <source>%1–%2 · more results</source>
-            <translation>%1 ⁇ %2 · daugiau rezultatų</translation>
+            <translation>%1–%2 · daugiau rezultatų</translation>
         </message>
         <message>
             <source>%1–%2 of %3 items</source>
-            <translation>%1 ⁇ %2 iš %3 straipsnių</translation>
+            <translation>%1–%2 iš %3 straipsnių</translation>
         </message>
         <message>
             <source>Folder</source>
-            <translation>Lėpykla</translation>
+            <translation>Aplankas</translation>
         </message>
         <message>
             <source>%1 MiB</source>
@@ -2470,7 +2470,7 @@
         </message>
         <message>
             <source>Updating selected cloud item(s). Keep Newuser Storage M open.</source>
-            <translation>Paskutinį debesų elementą atnaujina.</translation>
+            <translation>Atnaujinami pasirinkti debesijos elementai. Neužverkite programėlės Newuser Storage M.</translation>
         </message>
         <message>
             <source>Name Z-A</source>
@@ -2594,7 +2594,7 @@
         </message>
         <message>
             <source>Reconnect the memory card or restore the offline storage folder.</source>
-            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
+            <translation>Iš naujo prijunkite atminties kortelę arba atkurkite saugojimo be ryšio aplanką.</translation>
         </message>
         <message>
             <source>Encrypted copies are stored on this device.</source>
@@ -2642,7 +2642,7 @@
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>Ištrinkite išsaugotą prisijungimą</translation>
+            <translation>Pašalinti išsaugotą prisijungimą</translation>
         </message>
         <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
@@ -2810,7 +2810,7 @@
         </message>
         <message>
             <source>Offline copy removed.</source>
-            <translation>Išstrigta nešviesa kopija.</translation>
+            <translation>Kopija neprisijungus pašalinta.</translation>
         </message>
         <message>
             <source>Could not remove the offline copy.</source>
@@ -2926,7 +2926,7 @@
         </message>
         <message>
             <source>Sync paused. Reopen Newuser Storage M to retry.</source>
-            <translation>Sinkronika sustabdyta, vėl atidaryti "Newuser Storage M" ir bandyti.</translation>
+            <translation>Sinchronizavimas pristabdytas. Vėl atverkite Newuser Storage M, kad bandytumėte dar kartą.</translation>
         </message>
         <message>
             <source>Could not prepare the encrypted file.</source>
@@ -2938,11 +2938,11 @@
         </message>
         <message>
             <source>The cloud file could not be found. The previous offline copy is kept.</source>
-            <translation>Mėlyje nebuvo galima rasti, o ankstesnė kopija yra saugoma ne internetu.</translation>
+            <translation>Failo debesyje rasti nepavyko. Ankstesnė kopija, pasiekiama be ryšio, išsaugota.</translation>
         </message>
         <message>
             <source>Offline copy up to date.</source>
-            <translation>Neįjungtas kopija.</translation>
+            <translation>Kopija neprisijungus yra atnaujinta.</translation>
         </message>
         <message>
             <source>Could not save the encrypted offline copy.</source>
@@ -3010,7 +3010,7 @@
         </message>
         <message>
             <source>Choose readable files or folders with distinct names.</source>
-            <translation>Choose readable files or folders with distinct names.</translation>
+            <translation>Pasirinkite skaitomus failus ar aplankus skirtingais pavadinimais.</translation>
         </message>
         <message>
             <source>Resume or remove the interrupted folder copy in Transfers.</source>
@@ -3018,11 +3018,11 @@
         </message>
         <message>
             <source>Upload selection complete.</source>
-            <translation>Upload selection complete.</translation>
+            <translation>Pasirinkti elementai įkelti.</translation>
         </message>
         <message>
             <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
-            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
+            <translation>Įkėlimas sustabdytas. Jau įkelti elementai išsaugoti. Pasirinkite likusius elementus ir bandykite dar kartą.</translation>
         </message>
         <message>
             <source>Sailfish Share opened Newuser Storage M without delivering a file. Try sharing from Documents or Downloads.</source>
@@ -3266,7 +3266,7 @@
         </message>
         <message>
             <source>Sync paused. Reopen Newuser Storage M to try again.</source>
-            <translation>Sinkronika sustabdyta, atverk "Newuser Storage M" ir bandyk dar kartą.</translation>
+            <translation>Sinchronizavimas pristabdytas. Vėl atverkite Newuser Storage M, kad bandytumėte dar kartą.</translation>
         </message>
         <message>
             <source>Folder copy finished. %1 file(s) transferred, %2 item(s) need review.</source>
@@ -3462,7 +3462,7 @@
         </message>
         <message>
             <source>Verifying contact…</source>
-            <translation>- Įtikrina kontaktą...</translation>
+            <translation>Įtikrina kontaktą...</translation>
         </message>
         <message>
             <source>Loading albums…</source>
@@ -3602,7 +3602,7 @@
         </message>
         <message>
             <source>Public link expiry updated.</source>
-            <translation>Atnaujintas viešasis ryšys.</translation>
+            <translation>Viešosios nuorodos galiojimo laikas atnaujintas.</translation>
         </message>
         <message>
             <source>Folder access granted or invitation sent.</source>
@@ -3622,7 +3622,7 @@
         </message>
         <message>
             <source>The default download folder is unavailable.</source>
-            <translation>The default download folder is unavailable.</translation>
+            <translation>Numatytasis atsisiuntimų aplankas nepasiekiamas.</translation>
         </message>
         <message>
             <source>The protected queue holds up to %1 items. Reduce the selection or run the queue.</source>
@@ -3718,11 +3718,11 @@
         </message>
         <message>
             <source>The queued download folder is unavailable.</source>
-            <translation>The queued download folder is unavailable.</translation>
+            <translation>Eilėje esančio atsisiuntimo paskirties aplankas nepasiekiamas.</translation>
         </message>
         <message>
             <source>Could not prepare the queued download in its destination folder.</source>
-            <translation>Could not prepare the queued download in its destination folder.</translation>
+            <translation>Nepavyko paruošti eilėje esančio atsisiuntimo paskirties aplanke.</translation>
         </message>
         <message>
             <source>Could not prepare the queued download.</source>
@@ -3770,7 +3770,7 @@
         </message>
         <message>
             <source>Saved in the destination folder</source>
-            <translation>Saved in the destination folder</translation>
+            <translation>Išsaugota paskirties aplanke</translation>
         </message>
         <message>
             <source>The transfer stopped or could not be saved.</source>
@@ -3794,7 +3794,7 @@
         </message>
         <message>
             <source>Could not save the file in the destination folder.</source>
-            <translation>Could not save the file in the destination folder.</translation>
+            <translation>Nepavyko išsaugoti failo paskirties aplanke.</translation>
         </message>
         <message>
             <source>Could not clear private transfer staging.</source>
@@ -3966,7 +3966,7 @@
         </message>
         <message>
             <source>Newuser Storage M is locked.</source>
-            <translation>"Newuser Storage M" užrakintas.</translation>
+            <translation>Programėlė Newuser Storage M užrakinta.</translation>
         </message>
         <message>
             <source>Loading your MEGA file tree timed out. Try again.</source>
@@ -3993,7 +3993,7 @@
         <name>LiveAccountPage</name>
         <message>
             <source>Cloud drive</source>
-            <translation>Mėnulio diską</translation>
+            <translation>Debesijos diskas</translation>
         </message>
         <message>
             <source>Create MEGA account</source>
@@ -4017,7 +4017,7 @@
         </message>
         <message>
             <source>Newuser Storage M</source>
-            <translation>Žuvų</translation>
+            <translation>Newuser Storage M</translation>
         </message>
         <message>
             <source>Sign in to upload your shared files.</source>
@@ -4025,7 +4025,7 @@
         </message>
         <message>
             <source>Retry saved sign-in</source>
-            <translation>Paskambinkite įrašytą prisijungimą</translation>
+            <translation>Bandyti dar kartą su išsaugotu prisijungimu</translation>
         </message>
         <message>
             <source>Use password instead</source>
@@ -4033,11 +4033,11 @@
         </message>
         <message>
             <source>Use saved sign-in</source>
-            <translation>Pasinaudokite išsaugotais prisijungimo į</translation>
+            <translation>Naudoti išsaugotą prisijungimą</translation>
         </message>
         <message>
             <source>Sign in with password</source>
-            <translation>Įskirkite slaptažodžiu</translation>
+            <translation>Prisijungti naudojant slaptažodį</translation>
         </message>
         <message>
             <source>Email address</source>
@@ -4049,11 +4049,11 @@
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Atminkite prisijungti</translation>
+            <translation>Įsiminti prisijungimą</translation>
         </message>
         <message>
             <source>Sign in</source>
-            <translation>Pasirašyk</translation>
+            <translation>Prisijungti</translation>
         </message>
         <message>
             <source>Authentication code</source>
@@ -4069,7 +4069,7 @@
         </message>
         <message>
             <source>Clean up saved profile</source>
-            <translation>Sutvarkyti išsaugotą profilį</translation>
+            <translation>Pašalinti išsaugotą profilį</translation>
         </message>
         <message>
             <source>Start a fresh sign-in</source>
@@ -4077,11 +4077,11 @@
         </message>
         <message>
             <source>Offline files</source>
-            <translation>Neįjungtos failų</translation>
+            <translation>Failai neprisijungus</translation>
         </message>
         <message>
             <source>MEGA accounts</source>
-            <translation>MEGA sąskaitos</translation>
+            <translation>MEGA paskyros</translation>
         </message>
         <message>
             <source>The cloud drive could not load.</source>
@@ -4089,7 +4089,7 @@
         </message>
         <message>
             <source>Sign out</source>
-            <translation>Pasirašyk.</translation>
+            <translation>Atsijungti</translation>
         </message>
     </context>
     <context>
@@ -4108,11 +4108,11 @@
         </message>
         <message>
             <source>Pause</source>
-            <translation>Pauza</translation>
+            <translation>Pristabdyti</translation>
         </message>
         <message>
             <source>Play</source>
-            <translation>Žaidyk</translation>
+            <translation>Leisti</translation>
         </message>
         <message>
             <source>Forward 15 seconds</source>
@@ -4143,7 +4143,7 @@
         </message>
         <message>
             <source>This video could not be played here. Try opening it in Sailfish.</source>
-            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
+            <translation>Šio vaizdo įrašo čia nepavyko paleisti. Pabandykite jį atverti sistemoje „Sailfish“.</translation>
         </message>
         <message>
             <source>This file could not be opened in Newuser Storage M.</source>
@@ -4151,7 +4151,7 @@
         </message>
         <message>
             <source>Open with…</source>
-            <translation>Atverti naudojant…</translation>
+            <translation>Atverti su…</translation>
         </message>
     </context>
     <context>
@@ -4216,19 +4216,19 @@
         </message>
         <message>
             <source>Preview in Newuser Storage M</source>
-            <translation>Išankstinis vaizdas "Newuser Storage M"</translation>
+            <translation>Peržiūrėti programėlėje Newuser Storage M</translation>
         </message>
         <message>
             <source>Open with…</source>
-            <translation>Atverti naudojant…</translation>
+            <translation>Atverti su…</translation>
         </message>
         <message>
             <source>Save a copy</source>
-            <translation>Paslaikyti kopiją</translation>
+            <translation>Įrašyti kopiją</translation>
         </message>
         <message>
             <source>Export and share</source>
-            <translation>Ekstras ir dalinimas</translation>
+            <translation>Eksportuoti ir bendrinti</translation>
         </message>
         <message>
             <source>Save edited copy to vault</source>
@@ -4240,7 +4240,7 @@
         </message>
         <message>
             <source>Sync now</source>
-            <translation>Sinkronuokite dabar</translation>
+            <translation>Sinchronizuoti dabar</translation>
         </message>
         <message>
             <source>Export folder to Downloads</source>
@@ -4248,22 +4248,22 @@
         </message>
         <message>
             <source>Exporting offline folder</source>
-            <translation>Išvežti laidoje neįjungtą aplanką</translation>
+            <translation>Eksportuojamas aplankas neprisijungus</translation>
         </message>
         <message>
             <source>Remove offline copy</source>
-            <translation>Ištrinkite išjungti kopiją</translation>
+            <translation>Pašalinti kopiją neprisijungus</translation>
         </message>
         <message>
             <source>Removing offline copy</source>
-            <translation>Ištrinti išjungti kopiją</translation>
+            <translation>Šalinama kopija neprisijungus</translation>
         </message>
     </context>
     <context>
         <name>OfflineLimitDialog</name>
         <message>
             <source>Offline storage</source>
-            <translation>Neprijungti saugojimas</translation>
+            <translation>Saugykla neprisijungus</translation>
         </message>
         <message>
             <source>Save</source>
@@ -4279,11 +4279,11 @@
         </message>
         <message>
             <source>Choose a storage folder</source>
-            <translation>Choose a storage folder</translation>
+            <translation>Pasirinkti saugojimo aplanką</translation>
         </message>
         <message>
             <source>Internal storage</source>
-            <translation>Internal storage</translation>
+            <translation>Vidinė atmintis</translation>
         </message>
         <message>
             <source>Maximum saved data</source>
@@ -4310,7 +4310,7 @@
         <name>OfflinePage</name>
         <message>
             <source>All files</source>
-            <translation>All files</translation>
+            <translation>Visi failai</translation>
         </message>
         <message>
             <source>Photos</source>
@@ -4342,7 +4342,7 @@
         </message>
         <message>
             <source>Search offline files</source>
-            <translation>Paieška išjungti failus</translation>
+            <translation>Ieškoti failų neprisijungus</translation>
         </message>
         <message>
             <source>Clear search</source>
@@ -4350,7 +4350,7 @@
         </message>
         <message>
             <source>Sync now</source>
-            <translation>Sinkronuokite dabar</translation>
+            <translation>Sinchronizuoti dabar</translation>
         </message>
         <message>
             <source>Export folder to Downloads</source>
@@ -4358,23 +4358,23 @@
         </message>
         <message>
             <source>Exporting offline folder</source>
-            <translation>Išvežti laidoje neįjungtą aplanką</translation>
+            <translation>Eksportuojamas aplankas neprisijungus</translation>
         </message>
         <message>
             <source>Remove offline copy</source>
-            <translation>Ištrinkite išjungti kopiją</translation>
+            <translation>Pašalinti kopiją neprisijungus</translation>
         </message>
         <message>
             <source>Removing offline copy</source>
-            <translation>Ištrinti išjungti kopiją</translation>
+            <translation>Šalinama kopija neprisijungus</translation>
         </message>
         <message>
             <source>Copy diagnostic report</source>
-            <translation>Išskyrus diagnozinę ataskaitą</translation>
+            <translation>Kopijuoti diagnostikos ataskaitą</translation>
         </message>
         <message>
             <source>Offline</source>
-            <translation>Ne interneto</translation>
+            <translation>Neprisijungus</translation>
         </message>
         <message>
             <source>Transfers</source>
@@ -4382,19 +4382,19 @@
         </message>
         <message>
             <source>Sync and backup</source>
-            <translation>Sinkronikavimas ir atsarginė įranga</translation>
+            <translation>Sinchronizavimas ir atsarginės kopijos</translation>
         </message>
         <message>
             <source>Offline storage</source>
-            <translation>Neprijungti saugojimas</translation>
+            <translation>Saugykla neprisijungus</translation>
         </message>
         <message>
             <source>Unlock offline storage</source>
-            <translation>Išblokuoti neaktyvią saugyklą</translation>
+            <translation>Atrakinti saugyklą neprisijungus</translation>
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Atminkite prisijungti</translation>
+            <translation>Įsiminti prisijungimą</translation>
         </message>
         <message>
             <source>File type</source>
@@ -4402,7 +4402,7 @@
         </message>
         <message>
             <source>No matching offline files.</source>
-            <translation>Nėra atitinkamų "offline" failų.</translation>
+            <translation>Nerasta atitinkančių failų neprisijungus.</translation>
         </message>
         <message>
             <source>Nothing here yet.</source>
@@ -4417,11 +4417,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Ankstesnis</translation>
+            <translation>Atgal</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Kitas</translation>
+            <translation>Toliau</translation>
         </message>
         <message>
             <source>Text preview</source>
@@ -4436,11 +4436,11 @@
         <name>PasteDialog</name>
         <message>
             <source>Copy here</source>
-            <translation>Išskyrus čia</translation>
+            <translation>Kopijuoti čia</translation>
         </message>
         <message>
             <source>Move here</source>
-            <translation>Prisijunk čia.</translation>
+            <translation>Perkelti čia</translation>
         </message>
         <message>
             <source>If a name already exists</source>
@@ -4495,7 +4495,7 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Ankstesnis</translation>
+            <translation>Atgal</translation>
         </message>
         <message>
             <source>%1 of %2</source>
@@ -4503,15 +4503,15 @@
         </message>
         <message>
             <source>Next</source>
-            <translation>Kitas</translation>
+            <translation>Toliau</translation>
         </message>
         <message>
             <source>Continuous</source>
-            <translation>Continuous</translation>
+            <translation>Ištisinis slinkimas</translation>
         </message>
         <message>
             <source>Single page</source>
-            <translation>Single page</translation>
+            <translation>Vienas puslapis</translation>
         </message>
     </context>
     <context>
@@ -4558,7 +4558,7 @@
         </message>
         <message>
             <source>Trial</source>
-            <translation>Išnagrinėjimas</translation>
+            <translation>Bandomasis laikotarpis</translation>
         </message>
         <message>
             <source>Manage on Google Play</source>
@@ -4593,7 +4593,7 @@
         <name>ProfileCleanupDialog</name>
         <message>
             <source>Clean up saved profile</source>
-            <translation>Sutvarkyti išsaugotą profilį</translation>
+            <translation>Pašalinti išsaugotą profilį</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -4624,7 +4624,7 @@
         </message>
         <message>
             <source>Parent folder</source>
-            <translation>Tėvų lapelas</translation>
+            <translation>Aukštesnio lygio aplankas</translation>
         </message>
         <message>
             <source>Public MEGA link</source>
@@ -4644,15 +4644,15 @@
         </message>
         <message>
             <source>Folder</source>
-            <translation>Lėpykla</translation>
+            <translation>Aplankas</translation>
         </message>
         <message>
             <source>Previous</source>
-            <translation>Ankstesnis</translation>
+            <translation>Atgal</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Kitas</translation>
+            <translation>Toliau</translation>
         </message>
     </context>
     <context>
@@ -4663,7 +4663,7 @@
         </message>
         <message>
             <source>Pro I</source>
-            <translation>Pranešimas</translation>
+            <translation>Pro I</translation>
         </message>
         <message>
             <source>Pro II</source>
@@ -4671,31 +4671,31 @@
         </message>
         <message>
             <source>Pro III</source>
-            <translation>I.</translation>
+            <translation>Pro III</translation>
         </message>
         <message>
             <source>Lite</source>
-            <translation>Mažos</translation>
+            <translation>Lite</translation>
         </message>
         <message>
             <source>Starter</source>
-            <translation>Iš pradžių</translation>
+            <translation>Starter</translation>
         </message>
         <message>
             <source>Basic</source>
-            <translation>Iš esmės</translation>
+            <translation>Basic</translation>
         </message>
         <message>
             <source>Essential</source>
-            <translation>Reikšmingas</translation>
+            <translation>Essential</translation>
         </message>
         <message>
             <source>Business</source>
-            <translation>Įmonė</translation>
+            <translation>Business</translation>
         </message>
         <message>
             <source>Pro Flexi</source>
-            <translation>Pro Flexis</translation>
+            <translation>Pro Flexi</translation>
         </message>
         <message>
             <source>Plan %1</source>
@@ -4722,15 +4722,15 @@
         </message>
         <message>
             <source>Downloads</source>
-            <translation>Iškrauti</translation>
+            <translation>Atsisiuntimai</translation>
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>Mėnulio diską</translation>
+            <translation>Debesijos diskas</translation>
         </message>
         <message>
             <source>To</source>
-            <translation>To</translation>
+            <translation>Paskirtis</translation>
         </message>
         <message>
             <source>Status</source>
@@ -4746,7 +4746,7 @@
         </message>
         <message>
             <source>Queued</source>
-            <translation>Pasirinkti</translation>
+            <translation>Eilėje</translation>
         </message>
         <message>
             <source>Discard saved download progress</source>
@@ -4932,11 +4932,11 @@
         <name>RememberedSignInPage</name>
         <message>
             <source>Unlock offline storage</source>
-            <translation>Išblokuoti neaktyvią saugyklą</translation>
+            <translation>Atrakinti saugyklą neprisijungus</translation>
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Atminkite prisijungti</translation>
+            <translation>Įsiminti prisijungimą</translation>
         </message>
         <message>
             <source>Secure storage is unavailable.</source>
@@ -4956,7 +4956,7 @@
         </message>
         <message>
             <source>Open Offline files</source>
-            <translation>Atskirkite "offline" failus</translation>
+            <translation>Atverti failus neprisijungus</translation>
         </message>
         <message>
             <source>Reconnect to MEGA</source>
@@ -4968,7 +4968,7 @@
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>Ištrinkite išsaugotą prisijungimą</translation>
+            <translation>Pašalinti išsaugotą prisijungimą</translation>
         </message>
     </context>
     <context>
@@ -4983,7 +4983,7 @@
         </message>
         <message>
             <source>Save a copy</source>
-            <translation>Paslaikyti kopiją</translation>
+            <translation>Įrašyti kopiją</translation>
         </message>
         <message>
             <source>Download</source>
@@ -5003,7 +5003,7 @@
         </message>
         <message>
             <source>Downloads</source>
-            <translation>Iškrauti</translation>
+            <translation>Atsisiuntimai</translation>
         </message>
         <message>
             <source>Use default folder</source>
@@ -5049,7 +5049,7 @@
         <name>SavedAccountsPage</name>
         <message>
             <source>MEGA accounts</source>
-            <translation>MEGA sąskaitos</translation>
+            <translation>MEGA paskyros</translation>
         </message>
         <message>
             <source>Sign in to another account</source>
@@ -5084,7 +5084,7 @@
         <name>SearchOptionsDialog</name>
         <message>
             <source>Search options</source>
-            <translation>Paskaitos pasirinkimai</translation>
+            <translation>Paieškos parinktys</translation>
         </message>
         <message>
             <source>Apply</source>
@@ -5096,7 +5096,7 @@
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>Mėnulio diską</translation>
+            <translation>Debesijos diskas</translation>
         </message>
         <message>
             <source>Incoming shares</source>
@@ -5235,7 +5235,7 @@
         </message>
         <message>
             <source>Copy to…</source>
-            <translation>- Atitink...</translation>
+            <translation>Atitink...</translation>
         </message>
         <message>
             <source>Move to…</source>
@@ -5251,7 +5251,7 @@
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>Įgyvendinkite prieinamumą ne internetu</translation>
+            <translation>Leisti pasiekti neprisijungus</translation>
         </message>
         <message>
             <source>Add to favourites</source>
@@ -5290,11 +5290,11 @@
         </message>
         <message>
             <source>All</source>
-            <translation>- Viskas.</translation>
+            <translation>Viskas.</translation>
         </message>
         <message>
             <source>Clear</source>
-            <translation>Clear</translation>
+            <translation>Išvalyti</translation>
         </message>
         <message>
             <source>Actions</source>
@@ -5309,15 +5309,15 @@
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Atminkite prisijungti</translation>
+            <translation>Įsiminti prisijungimą</translation>
         </message>
         <message>
             <source>Sign out</source>
-            <translation>Pasirašyk.</translation>
+            <translation>Atsijungti</translation>
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>Ištrinkite išsaugotą prisijungimą</translation>
+            <translation>Pašalinti išsaugotą prisijungimą</translation>
         </message>
         <message>
             <source>Confirm</source>
@@ -5340,11 +5340,11 @@
         </message>
         <message>
             <source>Copy diagnostic report</source>
-            <translation>Išskyrus diagnozinę ataskaitą</translation>
+            <translation>Kopijuoti diagnostikos ataskaitą</translation>
         </message>
         <message>
             <source>Settings</source>
-            <translation>Pastabos</translation>
+            <translation>Nustatymai</translation>
         </message>
         <message>
             <source>Appearance</source>
@@ -5375,7 +5375,7 @@
         </message>
         <message>
             <source>Copy link</source>
-            <translation>Išskyrus nuorodą</translation>
+            <translation>Kopijuoti nuorodą</translation>
         </message>
         <message>
             <source>Share link</source>
@@ -5422,7 +5422,7 @@
         </message>
         <message>
             <source>Parent folder</source>
-            <translation>Tėvų lapelas</translation>
+            <translation>Aukštesnio lygio aplankas</translation>
         </message>
         <message>
             <source>Retry loading the folder</source>
@@ -5430,11 +5430,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Ankstesnis</translation>
+            <translation>Atgal</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Kitas</translation>
+            <translation>Toliau</translation>
         </message>
         <message>
             <source>Discard shared files</source>
@@ -5460,15 +5460,15 @@ Uždarykite programėlę ir vėl ją atidarykite.</translation>
         </message>
         <message>
             <source>Default download folder</source>
-            <translation>Default download folder</translation>
+            <translation>Numatytasis atsisiuntimų aplankas</translation>
         </message>
         <message>
             <source>Downloads</source>
-            <translation>Iškrauti</translation>
+            <translation>Atsisiuntimai</translation>
         </message>
         <message>
             <source>Default sync folder</source>
-            <translation>Default sync folder</translation>
+            <translation>Numatytasis sinchronizavimo aplankas</translation>
         </message>
         <message>
             <source>Documents/Newuser Storage M</source>
@@ -5476,15 +5476,15 @@ Uždarykite programėlę ir vėl ją atidarykite.</translation>
         </message>
         <message>
             <source>Reset default folders</source>
-            <translation>Reset default folders</translation>
+            <translation>Atkurti numatytuosius aplankus</translation>
         </message>
         <message>
             <source>Offline storage</source>
-            <translation>Neprijungti saugojimas</translation>
+            <translation>Saugykla neprisijungus</translation>
         </message>
         <message>
             <source>Unlock offline storage</source>
-            <translation>Išblokuoti neaktyvią saugyklą</translation>
+            <translation>Atrakinti saugyklą neprisijungus</translation>
         </message>
         <message>
             <source>Transfers</source>
@@ -5538,7 +5538,7 @@ Uždarykite programėlę ir vėl ją atidarykite.</translation>
         <name>SyncConfigDialog</name>
         <message>
             <source>Camera backup</source>
-            <translation>Kameros atsarginė įranga</translation>
+            <translation>Fotoaparato atsarginės kopijos</translation>
         </message>
         <message>
             <source>Set up sync</source>
@@ -5554,7 +5554,7 @@ Uždarykite programėlę ir vėl ją atidarykite.</translation>
         </message>
         <message>
             <source>Two-way sync</source>
-            <translation>Dvija kryptimi sinchronizuotas</translation>
+            <translation>Dvikryptis sinchronizavimas</translation>
         </message>
         <message>
             <source>Upload-only folder backup</source>
@@ -5562,11 +5562,11 @@ Uždarykite programėlę ir vėl ją atidarykite.</translation>
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>Sinkronikavimas tik atsisiųsti</translation>
+            <translation>Sinchronizavimas tik atsisiunčiant</translation>
         </message>
         <message>
             <source>Choose device or memory card folder</source>
-            <translation>Choose device or memory card folder</translation>
+            <translation>Pasirinkti aplanką įrenginyje arba atminties kortelėje</translation>
         </message>
         <message>
             <source>Camera roll</source>
@@ -5692,7 +5692,7 @@ Uždarykite programėlę ir vėl ją atidarykite.</translation>
         </message>
         <message>
             <source>Already backed up</source>
-            <translation>- Aš jau su juo.</translation>
+            <translation>Aš jau su juo.</translation>
         </message>
         <message>
             <source>Local-only item kept</source>
@@ -5759,7 +5759,7 @@ Uždarykite programėlę ir vėl ją atidarykite.</translation>
         </message>
         <message>
             <source>5–1440 minutes</source>
-            <translation>5 ⁇ 1440 minučių</translation>
+            <translation>5–1440 minučių</translation>
         </message>
         <message>
             <source>Wi-Fi only for automatic runs</source>
@@ -5771,7 +5771,7 @@ Uždarykite programėlę ir vėl ją atidarykite.</translation>
         </message>
         <message>
             <source>*.tmp, cache, thumbs-*</source>
-            <translation>*Tmp, kasas, pirštų...*</translation>
+            <translation>*.tmp, cache, thumbs-*</translation>
         </message>
         <message>
             <source>Camera backup only while charging</source>
@@ -5821,7 +5821,7 @@ Uždarykite programėlę ir vėl ją atidarykite.</translation>
         <name>SyncSettingsPage</name>
         <message>
             <source>Sync and backup</source>
-            <translation>Sinkronikavimas ir atsarginė įranga</translation>
+            <translation>Sinchronizavimas ir atsarginės kopijos</translation>
         </message>
         <message>
             <source>Automatic sync</source>
@@ -5864,11 +5864,11 @@ Uždarykite programėlę ir vėl ją atidarykite.</translation>
         </message>
         <message>
             <source>Camera backup</source>
-            <translation>Kameros atsarginė įranga</translation>
+            <translation>Fotoaparato atsarginės kopijos</translation>
         </message>
         <message>
             <source>Sync and backup</source>
-            <translation>Sinkronikavimas ir atsarginė įranga</translation>
+            <translation>Sinchronizavimas ir atsarginės kopijos</translation>
         </message>
         <message>
             <source>Browse Drive from Files</source>
@@ -5876,7 +5876,7 @@ Uždarykite programėlę ir vėl ją atidarykite.</translation>
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>Sinkronikavimas tik atsisiųsti</translation>
+            <translation>Sinchronizavimas tik atsisiunčiant</translation>
         </message>
         <message>
             <source>%1 conflicts to review</source>
@@ -5892,19 +5892,19 @@ Uždarykite programėlę ir vėl ją atidarykite.</translation>
         </message>
         <message>
             <source>Two-way sync</source>
-            <translation>Dvija kryptimi sinchronizuotas</translation>
+            <translation>Dvikryptis sinchronizavimas</translation>
         </message>
         <message>
             <source>Sync now</source>
-            <translation>Sinkronuokite dabar</translation>
+            <translation>Sinchronizuoti dabar</translation>
         </message>
         <message>
             <source>Open local folder</source>
-            <translation>Atverti vietinį laptą</translation>
+            <translation>Atverti vietinį aplanką</translation>
         </message>
         <message>
             <source>Open cloud folder</source>
-            <translation>Atverti debesų lapelius</translation>
+            <translation>Atverti aplanką debesijoje</translation>
         </message>
         <message>
             <source>Camera backup options</source>
@@ -6024,7 +6024,7 @@ Uždarykite programėlę ir vėl ją atidarykite.</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
-            <translation>Atvirkščiamas perdavimo istorija</translation>
+            <translation>Išvalyti persiuntimų istoriją</translation>
         </message>
         <message>
             <source>Clearing transfer history</source>
@@ -6036,31 +6036,31 @@ Uždarykite programėlę ir vėl ją atidarykite.</translation>
         </message>
         <message>
             <source>Queue</source>
-            <translation>Paskutinė eilutė</translation>
+            <translation>Eilė</translation>
         </message>
         <message>
             <source>History</source>
-            <translation>Šį kartą</translation>
+            <translation>Istorija</translation>
         </message>
         <message>
             <source>Transfer type</source>
-            <translation>Transfer type</translation>
+            <translation>Persiuntimo tipas</translation>
         </message>
         <message>
             <source>All transfers</source>
-            <translation>All transfers</translation>
+            <translation>Visi persiuntimai</translation>
         </message>
         <message>
             <source>Downloads</source>
-            <translation>Iškrauti</translation>
+            <translation>Atsisiuntimai</translation>
         </message>
         <message>
             <source>Uploads</source>
-            <translation>Uploads</translation>
+            <translation>Įkėlimai</translation>
         </message>
         <message>
             <source>Filter by filename</source>
-            <translation>Filter by filename</translation>
+            <translation>Filtruoti pagal failo pavadinimą</translation>
         </message>
         <message>
             <source>Current transfer</source>
@@ -6076,7 +6076,7 @@ Uždarykite programėlę ir vėl ją atidarykite.</translation>
         </message>
         <message>
             <source>Cancel transfer</source>
-            <translation>Atšaukti pervedimą</translation>
+            <translation>Atšaukti persiuntimą</translation>
         </message>
         <message>
             <source>The download will continue when the connection returns.</source>
@@ -6104,11 +6104,11 @@ Uždarykite programėlę ir vėl ją atidarykite.</translation>
         </message>
         <message>
             <source>Queued</source>
-            <translation>Pasirinkti</translation>
+            <translation>Eilėje</translation>
         </message>
         <message>
             <source>No matching transfers.</source>
-            <translation>No matching transfers.</translation>
+            <translation>Nėra filtrą atitinkančių persiuntimų.</translation>
         </message>
         <message>
             <source>Finished transfers appear here.</source>
@@ -6116,7 +6116,7 @@ Uždarykite programėlę ir vėl ją atidarykite.</translation>
         </message>
         <message>
             <source>No files in the queue.</source>
-            <translation>Nėra dokumentų eilėje.</translation>
+            <translation>Eilėje nėra failų.</translation>
         </message>
         <message>
             <source>Unlock offline storage to use the transfer queue.</source>
@@ -6135,7 +6135,7 @@ Uždarykite programėlę ir vėl ją atidarykite.</translation>
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Atnaujinimas</translation>
+            <translation>Atnaujinti</translation>
         </message>
         <message>
             <source>Upload to shared folder</source>
@@ -6163,11 +6163,11 @@ Uždarykite programėlę ir vėl ją atidarykite.</translation>
         </message>
         <message>
             <source>Deselect this folder</source>
-            <translation>Deselect this folder</translation>
+            <translation>Atšaukti šio aplanko pasirinkimą</translation>
         </message>
         <message>
             <source>Select this folder</source>
-            <translation>Select this folder</translation>
+            <translation>Pažymėti šį aplanką</translation>
         </message>
         <message>
             <source>Files and folders</source>
@@ -6179,11 +6179,11 @@ Uždarykite programėlę ir vėl ją atidarykite.</translation>
         </message>
         <message>
             <source>Select a file up to 8 GiB.</source>
-            <translation>Select a file up to 8 GiB.</translation>
+            <translation>Pasirinkite iki 8 GiB dydžio failą.</translation>
         </message>
         <message>
             <source>Open a folder to browse it, or tap its selection icon.</source>
-            <translation>Open a folder to browse it, or tap its selection icon.</translation>
+            <translation>Atverkite aplanką, jei norite peržiūrėti jo turinį, arba palieskite žymėjimo piktogramą.</translation>
         </message>
         <message>
             <source>Clear %1 selected</source>
@@ -6195,11 +6195,11 @@ Uždarykite programėlę ir vėl ją atidarykite.</translation>
         </message>
         <message>
             <source>Deselect folder</source>
-            <translation>Deselect folder</translation>
+            <translation>Atšaukti aplanko pasirinkimą</translation>
         </message>
         <message>
             <source>Select folder</source>
-            <translation>Select folder</translation>
+            <translation>Pažymėti aplanką</translation>
         </message>
     </context>
     <context>
@@ -6234,11 +6234,11 @@ Uždarykite programėlę ir vėl ją atidarykite.</translation>
         </message>
         <message>
             <source>Previous</source>
-            <translation>Ankstesnis</translation>
+            <translation>Atgal</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Kitas</translation>
+            <translation>Toliau</translation>
         </message>
     </context>
     <context>

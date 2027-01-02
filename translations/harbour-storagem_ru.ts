@@ -76,11 +76,11 @@
         </message>
         <message>
             <source>Reset password</source>
-            <translation>Перезагрузка пароля</translation>
+            <translation>Сбросить пароль</translation>
         </message>
         <message>
             <source>Confirm account</source>
-            <translation>Подтверждение счета</translation>
+            <translation>Подтвердить аккаунт</translation>
         </message>
         <message>
             <source>Continue on MEGA website</source>
@@ -99,7 +99,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Одновременно</translation>
+            <translation>Обновить</translation>
         </message>
         <message>
             <source>Contacts and notifications</source>
@@ -127,7 +127,7 @@
         </message>
         <message>
             <source>Verify fingerprint</source>
-            <translation>Проверка отпечатков пальцев</translation>
+            <translation>Проверить отпечаток</translation>
         </message>
         <message>
             <source>Remove contact</source>
@@ -167,11 +167,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Предыдущие</translation>
+            <translation>Назад</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Следующий</translation>
+            <translation>Далее</translation>
         </message>
         <message>
             <source>Nothing to show</source>
@@ -201,7 +201,7 @@
         <name>AccountSecurityPage</name>
         <message>
             <source>Account security</source>
-            <translation>Охрана счета</translation>
+            <translation>Безопасность аккаунта</translation>
         </message>
         <message>
             <source>Two-factor authentication</source>
@@ -264,7 +264,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Одновременно</translation>
+            <translation>Обновить</translation>
         </message>
         <message>
             <source>Sign out this session</source>
@@ -291,7 +291,7 @@
         </message>
         <message>
             <source>Rename</source>
-            <translation>Переименование</translation>
+            <translation>Переименовать</translation>
         </message>
         <message>
             <source>Create</source>
@@ -318,7 +318,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Одновременно</translation>
+            <translation>Обновить</translation>
         </message>
         <message>
             <source>Deleting album</source>
@@ -326,7 +326,7 @@
         </message>
         <message>
             <source>Rename</source>
-            <translation>Переименование</translation>
+            <translation>Переименовать</translation>
         </message>
         <message>
             <source>Share public album link</source>
@@ -346,11 +346,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Предыдущие</translation>
+            <translation>Назад</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Следующий</translation>
+            <translation>Далее</translation>
         </message>
         <message>
             <source>No albums</source>
@@ -396,7 +396,7 @@
         <name>AppUnlock</name>
         <message>
             <source>Unlock Newuser Storage M</source>
-            <translation>Открыть " Мегафиш "</translation>
+            <translation>Разблокировать Newuser Storage M</translation>
         </message>
         <message>
             <source>App passcode</source>
@@ -411,7 +411,7 @@
         <name>AppearancePage</name>
         <message>
             <source>Appearance</source>
-            <translation>По внешнему виду</translation>
+            <translation>Внешний вид</translation>
         </message>
         <message>
             <source>Preview</source>
@@ -423,19 +423,19 @@
         </message>
         <message>
             <source>Folder</source>
-            <translation>Складка</translation>
+            <translation>Папка</translation>
         </message>
         <message>
             <source>Background</source>
-            <translation>Обычные обстоятельства</translation>
+            <translation>Фон</translation>
         </message>
         <message>
             <source>Sailfish Ambience</source>
-            <translation>Обстановка в море</translation>
+            <translation>Тема Sailfish</translation>
         </message>
         <message>
             <source>Plain</source>
-            <translation>Простые</translation>
+            <translation>Однотонный</translation>
         </message>
         <message>
             <source>List density</source>
@@ -502,7 +502,7 @@
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Помни , что ты подписался .</translation>
+            <translation>Запомнить вход</translation>
         </message>
         <message>
             <source>Saved on this device</source>
@@ -526,7 +526,7 @@
         </message>
         <message>
             <source>Sign out</source>
-            <translation>Выписывайтесь .</translation>
+            <translation>Выйти</translation>
         </message>
         <message>
             <source>MEGA Account and Security</source>
@@ -534,7 +534,7 @@
         </message>
         <message>
             <source>MEGA accounts</source>
-            <translation>Счета MEGA</translation>
+            <translation>Аккаунты MEGA</translation>
         </message>
         <message>
             <source>Not saved</source>
@@ -569,7 +569,7 @@
         </message>
         <message>
             <source>Open link</source>
-            <translation>Открытая ссылка</translation>
+            <translation>Открыть ссылку</translation>
         </message>
         <message>
             <source>Send invitation</source>
@@ -589,7 +589,7 @@
         </message>
         <message>
             <source>Link password</source>
-            <translation>Пароль ссылки</translation>
+            <translation>Пароль для ссылки</translation>
         </message>
         <message>
             <source>Access</source>
@@ -631,7 +631,7 @@
         </message>
         <message>
             <source>Open public link</source>
-            <translation>Открытая общественная связь</translation>
+            <translation>Открыть публичную ссылку</translation>
         </message>
         <message>
             <source>Details</source>
@@ -639,11 +639,11 @@
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>Просмотр копии в офлайн режиме</translation>
+            <translation>Открыть офлайн-копию</translation>
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>Сделать доступным в сети</translation>
+            <translation>Сохранить для офлайн-доступа</translation>
         </message>
         <message>
             <source>MEGA link</source>
@@ -655,11 +655,11 @@
         </message>
         <message>
             <source>Available offline</source>
-            <translation>Доступно в офлайн-записи</translation>
+            <translation>Доступно офлайн</translation>
         </message>
         <message>
             <source>%1 · Offline</source>
-            <translation>%1 · Оффлайн</translation>
+            <translation>%1 · Офлайн</translation>
         </message>
         <message>
             <source>Actions for %1</source>
@@ -682,11 +682,11 @@
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>Просмотр копии в офлайн режиме</translation>
+            <translation>Открыть офлайн-копию</translation>
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>Сделать доступным в сети</translation>
+            <translation>Сохранить для офлайн-доступа</translation>
         </message>
         <message>
             <source>More actions</source>
@@ -698,7 +698,7 @@
         </message>
         <message>
             <source>Available offline</source>
-            <translation>Доступно в офлайн-записи</translation>
+            <translation>Доступно офлайн</translation>
         </message>
     </context>
     <context>
@@ -713,7 +713,7 @@
         </message>
         <message>
             <source>Favourites</source>
-            <translation>Любимые</translation>
+            <translation>Избранное</translation>
         </message>
         <message>
             <source>Recent files</source>
@@ -721,11 +721,11 @@
         </message>
         <message>
             <source>Shared</source>
-            <translation>Совместные</translation>
+            <translation>Общие</translation>
         </message>
         <message>
             <source>Rubbish Bin</source>
-            <translation>Стержень для мусора</translation>
+            <translation>Корзина</translation>
         </message>
         <message>
             <source>Photos</source>
@@ -765,11 +765,11 @@
         </message>
         <message>
             <source>Upload</source>
-            <translation>Загрузка</translation>
+            <translation>Загрузить</translation>
         </message>
         <message>
             <source>Offline</source>
-            <translation>Оффлайн</translation>
+            <translation>Офлайн</translation>
         </message>
         <message>
             <source>Select items</source>
@@ -777,7 +777,7 @@
         </message>
         <message>
             <source>Search cloud drive</source>
-            <translation>Поиск облачного диска</translation>
+            <translation>Поиск на облачном диске</translation>
         </message>
         <message>
             <source>All</source>
@@ -789,11 +789,11 @@
         </message>
         <message>
             <source>Folders</source>
-            <translation>Складки</translation>
+            <translation>Папки</translation>
         </message>
         <message>
             <source>Filters</source>
-            <translation>Filters</translation>
+            <translation>Фильтры</translation>
         </message>
         <message>
             <source>Videos</source>
@@ -801,11 +801,11 @@
         </message>
         <message>
             <source>Incoming</source>
-            <translation>Прибытие</translation>
+            <translation>Доступные вам</translation>
         </message>
         <message>
             <source>Outgoing</source>
-            <translation>Выходящие</translation>
+            <translation>Доступные от вас</translation>
         </message>
         <message>
             <source>Links</source>
@@ -821,11 +821,11 @@
         </message>
         <message>
             <source>Copy here</source>
-            <translation>- Продолжайте.</translation>
+            <translation>Копировать сюда</translation>
         </message>
         <message>
             <source>Move here</source>
-            <translation>Переезжай сюда.</translation>
+            <translation>Переместить сюда</translation>
         </message>
         <message>
             <source>Cancel copy or move</source>
@@ -841,7 +841,7 @@
         </message>
         <message>
             <source>No matching files</source>
-            <translation>Никаких сопоставляющих файлов</translation>
+            <translation>Подходящих файлов не найдено</translation>
         </message>
         <message>
             <source>No folders shared with you.</source>
@@ -861,15 +861,15 @@
         </message>
         <message>
             <source>Pull down to retry.</source>
-            <translation>Спуститься, чтобы попробовать снова.</translation>
+            <translation>Потяните вниз, чтобы повторить попытку.</translation>
         </message>
         <message>
             <source>Previous</source>
-            <translation>Предыдущие</translation>
+            <translation>Назад</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Следующий</translation>
+            <translation>Далее</translation>
         </message>
         <message>
             <source>Load more</source>
@@ -903,7 +903,7 @@
         <name>CoverPage</name>
         <message>
             <source>Sync and backup</source>
-            <translation>Синхронизация и резервная копирование</translation>
+            <translation>Синхронизация и резервное копирование</translation>
         </message>
         <message>
             <source>Downloading</source>
@@ -930,7 +930,7 @@
         </message>
         <message>
             <source>Upload file</source>
-            <translation>Загрузка файла</translation>
+            <translation>Загрузить файл</translation>
         </message>
     </context>
     <context>
@@ -945,15 +945,15 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Одновременно</translation>
+            <translation>Обновить</translation>
         </message>
         <message>
             <source>Previous</source>
-            <translation>Предыдущие</translation>
+            <translation>Назад</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Следующий</translation>
+            <translation>Далее</translation>
         </message>
         <message>
             <source>Device Centre</source>
@@ -961,11 +961,11 @@
         </message>
         <message>
             <source>Pause backup</source>
-            <translation>Пауза подкрепления</translation>
+            <translation>Приостановить резервное копирование</translation>
         </message>
         <message>
             <source>Resume backup</source>
-            <translation>Возобновить подкрепление</translation>
+            <translation>Возобновить резервное копирование</translation>
         </message>
         <message>
             <source>Not initialized</source>
@@ -989,7 +989,7 @@
         </message>
         <message>
             <source>Uploads paused</source>
-            <translation>Загрузка приостановлена</translation>
+            <translation>Загрузка в облако приостановлена</translation>
         </message>
         <message>
             <source>Downloads paused</source>
@@ -1012,7 +1012,7 @@
         <name>DeviceFolderPage</name>
         <message>
             <source>Choose folder</source>
-            <translation>Choose folder</translation>
+            <translation>Выбрать папку</translation>
         </message>
         <message>
             <source>Use this folder</source>
@@ -1051,15 +1051,15 @@
         </message>
         <message>
             <source>Memory card</source>
-            <translation>Memory card</translation>
+            <translation>Карта памяти</translation>
         </message>
         <message>
             <source>Internal storage</source>
-            <translation>Internal storage</translation>
+            <translation>Внутренняя память</translation>
         </message>
         <message>
             <source>Public</source>
-            <translation>Public</translation>
+            <translation>Общая папка</translation>
         </message>
     </context>
     <context>
@@ -1082,15 +1082,15 @@
         </message>
         <message>
             <source>Open local folder</source>
-            <translation>Откройте локальную папку</translation>
+            <translation>Открыть локальную папку</translation>
         </message>
         <message>
             <source>Sync now</source>
-            <translation>Синхронизируйте сейчас</translation>
+            <translation>Синхронизировать сейчас</translation>
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>Синхронизация только для скачивания</translation>
+            <translation>Синхронизация только скачиванием</translation>
         </message>
         <message>
             <source>Choose cloud folder</source>
@@ -1117,7 +1117,7 @@
         </message>
         <message>
             <source>Search shared files</source>
-            <translation>Поиск совместных файлов</translation>
+            <translation>Поиск общих файлов</translation>
         </message>
         <message>
             <source>Upload to shared folder</source>
@@ -1137,11 +1137,11 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Одновременно</translation>
+            <translation>Обновить</translation>
         </message>
         <message>
             <source>Clear selection</source>
-            <translation>Ясный выбор</translation>
+            <translation>Снять выделение</translation>
         </message>
         <message>
             <source>Actions</source>
@@ -1156,7 +1156,7 @@
         <name>DriveShortcuts</name>
         <message>
             <source>Favourites</source>
-            <translation>Любимые</translation>
+            <translation>Избранное</translation>
         </message>
         <message>
             <source>Recent files</source>
@@ -1164,11 +1164,11 @@
         </message>
         <message>
             <source>Shared</source>
-            <translation>Совместные</translation>
+            <translation>Общие</translation>
         </message>
         <message>
             <source>Rubbish Bin</source>
-            <translation>Стержень для мусора</translation>
+            <translation>Корзина</translation>
         </message>
         <message>
             <source>Photos</source>
@@ -1203,7 +1203,7 @@
         </message>
         <message>
             <source>YYYY-MM-DDThh:mm:ssZ</source>
-            <translation>В-в-в-в-в-в-в-в-в-в-в</translation>
+            <translation>YYYY-MM-DDThh:mm:ssZ</translation>
         </message>
         <message>
             <source>Maximum file size in bytes</source>
@@ -1273,7 +1273,7 @@
         </message>
         <message>
             <source>Rename</source>
-            <translation>Переименование</translation>
+            <translation>Переименовать</translation>
         </message>
         <message>
             <source>Move within shared folder</source>
@@ -1301,7 +1301,7 @@
         </message>
         <message>
             <source>Cancel transfer</source>
-            <translation>Отменить перевод</translation>
+            <translation>Отменить передачу</translation>
         </message>
         <message>
             <source>Empty Rubbish Bin</source>
@@ -1309,7 +1309,7 @@
         </message>
         <message>
             <source>Delete permanently</source>
-            <translation>Прекрасно удалить</translation>
+            <translation>Удалить навсегда</translation>
         </message>
         <message>
             <source>Restore selected items</source>
@@ -1317,7 +1317,7 @@
         </message>
         <message>
             <source>Move to Rubbish Bin</source>
-            <translation>Перейти в мусорный контейнер</translation>
+            <translation>Переместить в корзину</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -1341,11 +1341,11 @@
         </message>
         <message>
             <source>Name A–Z</source>
-            <translation>Название A ⁇ Z</translation>
+            <translation>Название A–Z</translation>
         </message>
         <message>
             <source>Name Z–A</source>
-            <translation>Наименование Z ⁇ A</translation>
+            <translation>Наименование Z–A</translation>
         </message>
         <message>
             <source>Size</source>
@@ -1475,7 +1475,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Одновременно</translation>
+            <translation>Обновить</translation>
         </message>
         <message>
             <source>Folder access</source>
@@ -1507,11 +1507,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Предыдущие</translation>
+            <translation>Назад</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Следующий</translation>
+            <translation>Далее</translation>
         </message>
     </context>
     <context>
@@ -1561,11 +1561,11 @@
         </message>
         <message>
             <source>Make folder available offline</source>
-            <translation>Сделать папку доступной в офлайн режиме</translation>
+            <translation>Сохранить папку для офлайн-доступа</translation>
         </message>
         <message>
             <source>Unlock encrypted offline storage first</source>
-            <translation>Сначала отключите зашифрованное хранилище в офлайн-пространстве</translation>
+            <translation>Сначала разблокируйте зашифрованное офлайн-хранилище</translation>
         </message>
         <message>
             <source>Download folder</source>
@@ -1596,7 +1596,7 @@
         </message>
         <message>
             <source>Upload</source>
-            <translation>Загрузка</translation>
+            <translation>Загрузить</translation>
         </message>
         <message>
             <source>Download</source>
@@ -1651,7 +1651,7 @@
         </message>
         <message>
             <source>Open local folder</source>
-            <translation>Откройте локальную папку</translation>
+            <translation>Открыть локальную папку</translation>
         </message>
         <message>
             <source>Preview</source>
@@ -1663,19 +1663,19 @@
         </message>
         <message>
             <source>Open with…</source>
-            <translation>Откройте с...</translation>
+            <translation>Открыть с помощью…</translation>
         </message>
         <message>
             <source>Add to transfer queue</source>
-            <translation>Добавить к перемещению очереди</translation>
+            <translation>Добавить в очередь передач</translation>
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>Просмотр копии в офлайн режиме</translation>
+            <translation>Открыть офлайн-копию</translation>
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>Сделать доступным в сети</translation>
+            <translation>Сохранить для офлайн-доступа</translation>
         </message>
         <message>
             <source>Requires a remembered sign-in with offline storage</source>
@@ -1719,7 +1719,7 @@
         </message>
         <message>
             <source>Open public link</source>
-            <translation>Открытая общественная связь</translation>
+            <translation>Открыть публичную ссылку</translation>
         </message>
         <message>
             <source>Create public link</source>
@@ -1731,7 +1731,7 @@
         </message>
         <message>
             <source>Rename</source>
-            <translation>Переименование</translation>
+            <translation>Переименовать</translation>
         </message>
         <message>
             <source>Move within shared folder</source>
@@ -1747,7 +1747,7 @@
         </message>
         <message>
             <source>Copy to…</source>
-            <translation>- Я согласен.</translation>
+            <translation>Я согласен.</translation>
         </message>
         <message>
             <source>Select item</source>
@@ -1755,7 +1755,7 @@
         </message>
         <message>
             <source>Move to Rubbish Bin</source>
-            <translation>Перейти в мусорный контейнер</translation>
+            <translation>Переместить в корзину</translation>
         </message>
         <message>
             <source>Moving to Rubbish Bin</source>
@@ -1763,7 +1763,7 @@
         </message>
         <message>
             <source>Restore to original folder</source>
-            <translation>Восстановить оригинальную папку</translation>
+            <translation>Восстановить в исходную папку</translation>
         </message>
         <message>
             <source>Restore to cloud root</source>
@@ -1771,7 +1771,7 @@
         </message>
         <message>
             <source>Delete permanently</source>
-            <translation>Прекрасно удалить</translation>
+            <translation>Удалить навсегда</translation>
         </message>
     </context>
     <context>
@@ -1794,7 +1794,7 @@
         </message>
         <message>
             <source>Folder</source>
-            <translation>Складка</translation>
+            <translation>Папка</translation>
         </message>
         <message>
             <source>File</source>
@@ -1850,7 +1850,7 @@
         </message>
         <message>
             <source>Offline copy</source>
-            <translation>Оффлайн копии</translation>
+            <translation>Офлайн-копия</translation>
         </message>
         <message>
             <source>Storage locked</source>
@@ -1866,7 +1866,7 @@
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>Просмотр копии в офлайн режиме</translation>
+            <translation>Открыть офлайн-копию</translation>
         </message>
     </context>
     <context>
@@ -1877,7 +1877,7 @@
         </message>
         <message>
             <source>Close and reopen Newuser Storage M to apply a new language.</source>
-            <translation>Закройте и открывайте "Мегафиш" для применения нового языка.</translation>
+            <translation>Закройте и снова откройте Newuser Storage M, чтобы применить новый язык.</translation>
         </message>
         <message>
             <source>Follow Sailfish language</source>
@@ -1943,7 +1943,7 @@
         </message>
         <message>
             <source>One week</source>
-            <translation>- В неделю.</translation>
+            <translation>В неделю.</translation>
         </message>
         <message>
             <source>30 days</source>
@@ -1962,7 +1962,7 @@
         </message>
         <message>
             <source>Moved.</source>
-            <translation>- Подвинулся.</translation>
+            <translation>Подвинулся.</translation>
         </message>
         <message>
             <source>Could not move the offline vault.</source>
@@ -1978,7 +1978,7 @@
         </message>
         <message>
             <source>Open Newuser Storage M</source>
-            <translation>Открыть Мегафиш</translation>
+            <translation>Открыть Newuser Storage M</translation>
         </message>
         <message>
             <source>Cannot disable core dumps (errno %1). No login attempted.</source>
@@ -2046,7 +2046,7 @@
         </message>
         <message>
             <source>Downloading selected file. Keep Newuser Storage M open.</source>
-            <translation>Загружаю выбранный файл.</translation>
+            <translation>Скачивается выбранный файл. Не закрывайте Newuser Storage M.</translation>
         </message>
         <message>
             <source>Downloading…</source>
@@ -2106,7 +2106,7 @@
         </message>
         <message>
             <source>Uploading selected file to the displayed folder. Keep Newuser Storage M open.</source>
-            <translation>Загружаю выбранный файл в отображаемую папку.</translation>
+            <translation>Выбранный файл загружается в открытую папку. Не закрывайте Newuser Storage M.</translation>
         </message>
         <message>
             <source>Uploading…</source>
@@ -2118,11 +2118,11 @@
         </message>
         <message>
             <source>Creating folder. Keep Newuser Storage M open.</source>
-            <translation>Создаю папку.</translation>
+            <translation>Создаётся папка. Не закрывайте Newuser Storage M.</translation>
         </message>
         <message>
             <source>Updating cloud item. Keep Newuser Storage M open.</source>
-            <translation>Облачный элемент обновляется.</translation>
+            <translation>Обновляется элемент в облаке. Не закрывайте Newuser Storage M.</translation>
         </message>
         <message>
             <source>Enter a valid new name.</source>
@@ -2430,15 +2430,15 @@
         </message>
         <message>
             <source>%1–%2 · more results</source>
-            <translation>%1 ⁇ %2 · больше результатов</translation>
+            <translation>%1–%2 · больше результатов</translation>
         </message>
         <message>
             <source>%1–%2 of %3 items</source>
-            <translation>%1 ⁇ %2 из %3 позиций</translation>
+            <translation>%1–%2 из %3 позиций</translation>
         </message>
         <message>
             <source>Folder</source>
-            <translation>Складка</translation>
+            <translation>Папка</translation>
         </message>
         <message>
             <source>%1 MiB</source>
@@ -2470,7 +2470,7 @@
         </message>
         <message>
             <source>Updating selected cloud item(s). Keep Newuser Storage M open.</source>
-            <translation>Обновление выбранных облачных элементов.</translation>
+            <translation>Обновляются выбранные элементы в облаке. Не закрывайте Newuser Storage M.</translation>
         </message>
         <message>
             <source>Name Z-A</source>
@@ -2594,7 +2594,7 @@
         </message>
         <message>
             <source>Reconnect the memory card or restore the offline storage folder.</source>
-            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
+            <translation>Подключите карту памяти снова или восстановите папку для автономного хранения.</translation>
         </message>
         <message>
             <source>Encrypted copies are stored on this device.</source>
@@ -2626,7 +2626,7 @@
         </message>
         <message>
             <source>Unlock interrupted. Keep Newuser Storage M open and the display unlocked.</source>
-            <translation>Отключаем, оставим открытым Мегафиш и дисплей.</translation>
+            <translation>Отключаем, оставим открытым Newuser Storage M и дисплей.</translation>
         </message>
         <message>
             <source>The saved key could not open the offline vault. Your encrypted files were preserved.</source>
@@ -2642,7 +2642,7 @@
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>Удалить сохраненный логин</translation>
+            <translation>Удалить сохранённые данные входа</translation>
         </message>
         <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
@@ -2810,7 +2810,7 @@
         </message>
         <message>
             <source>Offline copy removed.</source>
-            <translation>Оффлайн-копия удалена.</translation>
+            <translation>Офлайн-копия удалена.</translation>
         </message>
         <message>
             <source>Could not remove the offline copy.</source>
@@ -2926,7 +2926,7 @@
         </message>
         <message>
             <source>Sync paused. Reopen Newuser Storage M to retry.</source>
-            <translation>Сигнала остановлена, откройте Мегафиш для повторной попытки.</translation>
+            <translation>Синхронизация приостановлена. Снова откройте Newuser Storage M, чтобы повторить попытку.</translation>
         </message>
         <message>
             <source>Could not prepare the encrypted file.</source>
@@ -2938,11 +2938,11 @@
         </message>
         <message>
             <source>The cloud file could not be found. The previous offline copy is kept.</source>
-            <translation>Облачный файл не был найден.</translation>
+            <translation>Не удалось найти файл в облаке. Предыдущая автономная копия сохранена.</translation>
         </message>
         <message>
             <source>Offline copy up to date.</source>
-            <translation>Оффлайн копию на сегодняшний день.</translation>
+            <translation>Офлайн-копия актуальна.</translation>
         </message>
         <message>
             <source>Could not save the encrypted offline copy.</source>
@@ -3010,7 +3010,7 @@
         </message>
         <message>
             <source>Choose readable files or folders with distinct names.</source>
-            <translation>Choose readable files or folders with distinct names.</translation>
+            <translation>Выберите доступные для чтения файлы или папки с разными именами.</translation>
         </message>
         <message>
             <source>Resume or remove the interrupted folder copy in Transfers.</source>
@@ -3018,15 +3018,15 @@
         </message>
         <message>
             <source>Upload selection complete.</source>
-            <translation>Upload selection complete.</translation>
+            <translation>Выбранные элементы загружены в облако.</translation>
         </message>
         <message>
             <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
-            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
+            <translation>Загрузка в облако прервана. Уже загруженные элементы сохранены. Выберите оставшиеся элементы и повторите попытку.</translation>
         </message>
         <message>
             <source>Sailfish Share opened Newuser Storage M without delivering a file. Try sharing from Documents or Downloads.</source>
-            <translation>SailFishShare открыл МегаФиш без доставки файла.</translation>
+            <translation>SailFishShare открыл Newuser Storage M без доставки файла.</translation>
         </message>
         <message>
             <source>Share a MEGA file or folder link.</source>
@@ -3038,7 +3038,7 @@
         </message>
         <message>
             <source>Newuser Storage M could not read the shared items. Share a file from Documents or Downloads, or send plain text.</source>
-            <translation>МегаФиш не смог прочитать разделенные статьи.</translation>
+            <translation>Newuser Storage M не смог прочитать разделенные статьи.</translation>
         </message>
         <message>
             <source>Some items could not be read. Review the files below before uploading.</source>
@@ -3266,7 +3266,7 @@
         </message>
         <message>
             <source>Sync paused. Reopen Newuser Storage M to try again.</source>
-            <translation>Сигнала остановлена, откройте Мегафиш и попробуйте снова.</translation>
+            <translation>Синхронизация приостановлена. Снова откройте Newuser Storage M, чтобы повторить попытку.</translation>
         </message>
         <message>
             <source>Folder copy finished. %1 file(s) transferred, %2 item(s) need review.</source>
@@ -3430,7 +3430,7 @@
         </message>
         <message>
             <source>Getting authenticator key…</source>
-            <translation>- Я получаю ключ от аутентификации...</translation>
+            <translation>Я получаю ключ от аутентификации...</translation>
         </message>
         <message>
             <source>Updating two-factor authentication…</source>
@@ -3602,7 +3602,7 @@
         </message>
         <message>
             <source>Public link expiry updated.</source>
-            <translation>Общие ссылки обновлены.</translation>
+            <translation>Срок действия публичной ссылки обновлён.</translation>
         </message>
         <message>
             <source>Folder access granted or invitation sent.</source>
@@ -3622,7 +3622,7 @@
         </message>
         <message>
             <source>The default download folder is unavailable.</source>
-            <translation>The default download folder is unavailable.</translation>
+            <translation>Папка скачиваний по умолчанию недоступна.</translation>
         </message>
         <message>
             <source>The protected queue holds up to %1 items. Reduce the selection or run the queue.</source>
@@ -3718,11 +3718,11 @@
         </message>
         <message>
             <source>The queued download folder is unavailable.</source>
-            <translation>The queued download folder is unavailable.</translation>
+            <translation>Папка назначения для скачивания из очереди недоступна.</translation>
         </message>
         <message>
             <source>Could not prepare the queued download in its destination folder.</source>
-            <translation>Could not prepare the queued download in its destination folder.</translation>
+            <translation>Не удалось подготовить в папке назначения скачивание из очереди.</translation>
         </message>
         <message>
             <source>Could not prepare the queued download.</source>
@@ -3770,7 +3770,7 @@
         </message>
         <message>
             <source>Saved in the destination folder</source>
-            <translation>Saved in the destination folder</translation>
+            <translation>Сохранено в папке назначения</translation>
         </message>
         <message>
             <source>The transfer stopped or could not be saved.</source>
@@ -3794,7 +3794,7 @@
         </message>
         <message>
             <source>Could not save the file in the destination folder.</source>
-            <translation>Could not save the file in the destination folder.</translation>
+            <translation>Не удалось сохранить файл в папке назначения.</translation>
         </message>
         <message>
             <source>Could not clear private transfer staging.</source>
@@ -3966,7 +3966,7 @@
         </message>
         <message>
             <source>Newuser Storage M is locked.</source>
-            <translation>Мегафиш заперт.</translation>
+            <translation>Приложение Newuser Storage M заблокировано.</translation>
         </message>
         <message>
             <source>Loading your MEGA file tree timed out. Try again.</source>
@@ -4017,7 +4017,7 @@
         </message>
         <message>
             <source>Newuser Storage M</source>
-            <translation>Мегафиш</translation>
+            <translation>Newuser Storage M</translation>
         </message>
         <message>
             <source>Sign in to upload your shared files.</source>
@@ -4025,7 +4025,7 @@
         </message>
         <message>
             <source>Retry saved sign-in</source>
-            <translation>Попробуйте сохранить регистрацию</translation>
+            <translation>Повторить вход с сохранённой сессией</translation>
         </message>
         <message>
             <source>Use password instead</source>
@@ -4033,11 +4033,11 @@
         </message>
         <message>
             <source>Use saved sign-in</source>
-            <translation>Используйте сохраненный логин</translation>
+            <translation>Использовать сохранённую сессию</translation>
         </message>
         <message>
             <source>Sign in with password</source>
-            <translation>Запись паролем</translation>
+            <translation>Войти с паролем</translation>
         </message>
         <message>
             <source>Email address</source>
@@ -4049,11 +4049,11 @@
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Помни , что ты подписался .</translation>
+            <translation>Запомнить вход</translation>
         </message>
         <message>
             <source>Sign in</source>
-            <translation>Запишитесь</translation>
+            <translation>Войти</translation>
         </message>
         <message>
             <source>Authentication code</source>
@@ -4069,7 +4069,7 @@
         </message>
         <message>
             <source>Clean up saved profile</source>
-            <translation>Очистить сохранённый профиль</translation>
+            <translation>Удалить сохранённый профиль</translation>
         </message>
         <message>
             <source>Start a fresh sign-in</source>
@@ -4077,11 +4077,11 @@
         </message>
         <message>
             <source>Offline files</source>
-            <translation>Файлы вне интернета</translation>
+            <translation>Файлы для офлайн-доступа</translation>
         </message>
         <message>
             <source>MEGA accounts</source>
-            <translation>Счета MEGA</translation>
+            <translation>Аккаунты MEGA</translation>
         </message>
         <message>
             <source>The cloud drive could not load.</source>
@@ -4089,7 +4089,7 @@
         </message>
         <message>
             <source>Sign out</source>
-            <translation>Выписывайтесь .</translation>
+            <translation>Выйти</translation>
         </message>
     </context>
     <context>
@@ -4112,7 +4112,7 @@
         </message>
         <message>
             <source>Play</source>
-            <translation>Играть</translation>
+            <translation>Воспроизвести</translation>
         </message>
         <message>
             <source>Forward 15 seconds</source>
@@ -4143,15 +4143,15 @@
         </message>
         <message>
             <source>This video could not be played here. Try opening it in Sailfish.</source>
-            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
+            <translation>Здесь не удалось воспроизвести видео. Попробуйте открыть его в Sailfish.</translation>
         </message>
         <message>
             <source>This file could not be opened in Newuser Storage M.</source>
-            <translation>В "Мегафиш" этот файл не открывался.</translation>
+            <translation>В "Newuser Storage M" этот файл не открывался.</translation>
         </message>
         <message>
             <source>Open with…</source>
-            <translation>Откройте с...</translation>
+            <translation>Открыть с помощью…</translation>
         </message>
     </context>
     <context>
@@ -4216,19 +4216,19 @@
         </message>
         <message>
             <source>Preview in Newuser Storage M</source>
-            <translation>Премьера в Мегафиш</translation>
+            <translation>Предпросмотр в Newuser Storage M</translation>
         </message>
         <message>
             <source>Open with…</source>
-            <translation>Откройте с...</translation>
+            <translation>Открыть с помощью…</translation>
         </message>
         <message>
             <source>Save a copy</source>
-            <translation>Сохрани копию</translation>
+            <translation>Сохранить копию</translation>
         </message>
         <message>
             <source>Export and share</source>
-            <translation>Экспорт и доля</translation>
+            <translation>Экспортировать и поделиться</translation>
         </message>
         <message>
             <source>Save edited copy to vault</source>
@@ -4240,7 +4240,7 @@
         </message>
         <message>
             <source>Sync now</source>
-            <translation>Синхронизируйте сейчас</translation>
+            <translation>Синхронизировать сейчас</translation>
         </message>
         <message>
             <source>Export folder to Downloads</source>
@@ -4248,22 +4248,22 @@
         </message>
         <message>
             <source>Exporting offline folder</source>
-            <translation>Экспортировать папку в офлайн</translation>
+            <translation>Экспортируется папка для офлайн-доступа</translation>
         </message>
         <message>
             <source>Remove offline copy</source>
-            <translation>Удалить копию в автономном режиме</translation>
+            <translation>Удалить офлайн-копию</translation>
         </message>
         <message>
             <source>Removing offline copy</source>
-            <translation>Удаление копии в автономном режиме</translation>
+            <translation>Удаляется офлайн-копия</translation>
         </message>
     </context>
     <context>
         <name>OfflineLimitDialog</name>
         <message>
             <source>Offline storage</source>
-            <translation>Охраняемость вне интернета</translation>
+            <translation>Офлайн-хранилище</translation>
         </message>
         <message>
             <source>Save</source>
@@ -4279,11 +4279,11 @@
         </message>
         <message>
             <source>Choose a storage folder</source>
-            <translation>Choose a storage folder</translation>
+            <translation>Выбрать папку для хранения</translation>
         </message>
         <message>
             <source>Internal storage</source>
-            <translation>Internal storage</translation>
+            <translation>Внутренняя память</translation>
         </message>
         <message>
             <source>Maximum saved data</source>
@@ -4299,7 +4299,7 @@
         </message>
         <message>
             <source>Saved offline</source>
-            <translation>Сохранено для просмотра офлайн</translation>
+            <translation>Сохранено для офлайн-доступа</translation>
         </message>
         <message>
             <source>Available on %1</source>
@@ -4310,7 +4310,7 @@
         <name>OfflinePage</name>
         <message>
             <source>All files</source>
-            <translation>All files</translation>
+            <translation>Все файлы</translation>
         </message>
         <message>
             <source>Photos</source>
@@ -4342,7 +4342,7 @@
         </message>
         <message>
             <source>Search offline files</source>
-            <translation>Поиск файлов в офлайн-зарегистрации</translation>
+            <translation>Поиск файлов для офлайн-доступа</translation>
         </message>
         <message>
             <source>Clear search</source>
@@ -4350,7 +4350,7 @@
         </message>
         <message>
             <source>Sync now</source>
-            <translation>Синхронизируйте сейчас</translation>
+            <translation>Синхронизировать сейчас</translation>
         </message>
         <message>
             <source>Export folder to Downloads</source>
@@ -4358,23 +4358,23 @@
         </message>
         <message>
             <source>Exporting offline folder</source>
-            <translation>Экспортировать папку в офлайн</translation>
+            <translation>Экспортируется папка для офлайн-доступа</translation>
         </message>
         <message>
             <source>Remove offline copy</source>
-            <translation>Удалить копию в автономном режиме</translation>
+            <translation>Удалить офлайн-копию</translation>
         </message>
         <message>
             <source>Removing offline copy</source>
-            <translation>Удаление копии в автономном режиме</translation>
+            <translation>Удаляется офлайн-копия</translation>
         </message>
         <message>
             <source>Copy diagnostic report</source>
-            <translation>Копия диагностического отчета</translation>
+            <translation>Скопировать отчёт диагностики</translation>
         </message>
         <message>
             <source>Offline</source>
-            <translation>Оффлайн</translation>
+            <translation>Офлайн</translation>
         </message>
         <message>
             <source>Transfers</source>
@@ -4382,19 +4382,19 @@
         </message>
         <message>
             <source>Sync and backup</source>
-            <translation>Синхронизация и резервная копирование</translation>
+            <translation>Синхронизация и резервное копирование</translation>
         </message>
         <message>
             <source>Offline storage</source>
-            <translation>Охраняемость вне интернета</translation>
+            <translation>Офлайн-хранилище</translation>
         </message>
         <message>
             <source>Unlock offline storage</source>
-            <translation>Отключить автономное хранилище</translation>
+            <translation>Разблокировать офлайн-хранилище</translation>
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Помни , что ты подписался .</translation>
+            <translation>Запомнить вход</translation>
         </message>
         <message>
             <source>File type</source>
@@ -4402,7 +4402,7 @@
         </message>
         <message>
             <source>No matching offline files.</source>
-            <translation>Никаких совпадающих файлов.</translation>
+            <translation>Подходящих файлов для офлайн-доступа нет.</translation>
         </message>
         <message>
             <source>Nothing here yet.</source>
@@ -4417,11 +4417,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Предыдущие</translation>
+            <translation>Назад</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Следующий</translation>
+            <translation>Далее</translation>
         </message>
         <message>
             <source>Text preview</source>
@@ -4436,11 +4436,11 @@
         <name>PasteDialog</name>
         <message>
             <source>Copy here</source>
-            <translation>- Продолжайте.</translation>
+            <translation>Копировать сюда</translation>
         </message>
         <message>
             <source>Move here</source>
-            <translation>Переезжай сюда.</translation>
+            <translation>Переместить сюда</translation>
         </message>
         <message>
             <source>If a name already exists</source>
@@ -4495,7 +4495,7 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Предыдущие</translation>
+            <translation>Назад</translation>
         </message>
         <message>
             <source>%1 of %2</source>
@@ -4503,15 +4503,15 @@
         </message>
         <message>
             <source>Next</source>
-            <translation>Следующий</translation>
+            <translation>Далее</translation>
         </message>
         <message>
             <source>Continuous</source>
-            <translation>Continuous</translation>
+            <translation>Непрерывная прокрутка</translation>
         </message>
         <message>
             <source>Single page</source>
-            <translation>Single page</translation>
+            <translation>Одна страница</translation>
         </message>
     </context>
     <context>
@@ -4558,7 +4558,7 @@
         </message>
         <message>
             <source>Trial</source>
-            <translation>Процесс</translation>
+            <translation>Пробный период</translation>
         </message>
         <message>
             <source>Manage on Google Play</source>
@@ -4593,7 +4593,7 @@
         <name>ProfileCleanupDialog</name>
         <message>
             <source>Clean up saved profile</source>
-            <translation>Очистить сохранённый профиль</translation>
+            <translation>Удалить сохранённый профиль</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -4624,7 +4624,7 @@
         </message>
         <message>
             <source>Parent folder</source>
-            <translation>Папка родителей</translation>
+            <translation>Родительская папка</translation>
         </message>
         <message>
             <source>Public MEGA link</source>
@@ -4644,15 +4644,15 @@
         </message>
         <message>
             <source>Folder</source>
-            <translation>Складка</translation>
+            <translation>Папка</translation>
         </message>
         <message>
             <source>Previous</source>
-            <translation>Предыдущие</translation>
+            <translation>Назад</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Следующий</translation>
+            <translation>Далее</translation>
         </message>
     </context>
     <context>
@@ -4663,39 +4663,39 @@
         </message>
         <message>
             <source>Pro I</source>
-            <translation>Про I</translation>
+            <translation>Pro I</translation>
         </message>
         <message>
             <source>Pro II</source>
-            <translation>Про II</translation>
+            <translation>Pro II</translation>
         </message>
         <message>
             <source>Pro III</source>
-            <translation>Про III</translation>
+            <translation>Pro III</translation>
         </message>
         <message>
             <source>Lite</source>
-            <translation>Небольшой</translation>
+            <translation>Lite</translation>
         </message>
         <message>
             <source>Starter</source>
-            <translation>Начало</translation>
+            <translation>Starter</translation>
         </message>
         <message>
             <source>Basic</source>
-            <translation>Основные</translation>
+            <translation>Basic</translation>
         </message>
         <message>
             <source>Essential</source>
-            <translation>Необходимо</translation>
+            <translation>Essential</translation>
         </message>
         <message>
             <source>Business</source>
-            <translation>Деловые</translation>
+            <translation>Business</translation>
         </message>
         <message>
             <source>Pro Flexi</source>
-            <translation>Про-флекси</translation>
+            <translation>Pro Flexi</translation>
         </message>
         <message>
             <source>Plan %1</source>
@@ -4730,7 +4730,7 @@
         </message>
         <message>
             <source>To</source>
-            <translation>To</translation>
+            <translation>Куда</translation>
         </message>
         <message>
             <source>Status</source>
@@ -4793,7 +4793,7 @@
         </message>
         <message>
             <source>Another Newuser Storage M window is using the saved accounts.</source>
-            <translation>Еще одно окно "Мегафиша" использует сохраненные счета.</translation>
+            <translation>Еще одно окно "Newuser Storage Mа" использует сохраненные счета.</translation>
         </message>
         <message>
             <source>Waiting for unattended sync to finish its current operation.</source>
@@ -4909,7 +4909,7 @@
         </message>
         <message>
             <source>Return to Newuser Storage M to finish unlocking.</source>
-            <translation>Возвращайся в Мегафиш, чтобы закончить разблокирование.</translation>
+            <translation>Возвращайся в Newuser Storage M, чтобы закончить разблокирование.</translation>
         </message>
         <message>
             <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
@@ -4932,11 +4932,11 @@
         <name>RememberedSignInPage</name>
         <message>
             <source>Unlock offline storage</source>
-            <translation>Отключить автономное хранилище</translation>
+            <translation>Разблокировать офлайн-хранилище</translation>
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Помни , что ты подписался .</translation>
+            <translation>Запомнить вход</translation>
         </message>
         <message>
             <source>Secure storage is unavailable.</source>
@@ -4956,7 +4956,7 @@
         </message>
         <message>
             <source>Open Offline files</source>
-            <translation>Откройте файлы в офлайн-режиме</translation>
+            <translation>Открыть файлы для офлайн-доступа</translation>
         </message>
         <message>
             <source>Reconnect to MEGA</source>
@@ -4968,7 +4968,7 @@
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>Удалить сохраненный логин</translation>
+            <translation>Удалить сохранённые данные входа</translation>
         </message>
     </context>
     <context>
@@ -4983,7 +4983,7 @@
         </message>
         <message>
             <source>Save a copy</source>
-            <translation>Сохрани копию</translation>
+            <translation>Сохранить копию</translation>
         </message>
         <message>
             <source>Download</source>
@@ -5049,7 +5049,7 @@
         <name>SavedAccountsPage</name>
         <message>
             <source>MEGA accounts</source>
-            <translation>Счета MEGA</translation>
+            <translation>Аккаунты MEGA</translation>
         </message>
         <message>
             <source>Sign in to another account</source>
@@ -5084,7 +5084,7 @@
         <name>SearchOptionsDialog</name>
         <message>
             <source>Search options</source>
-            <translation>Обязательства поиска</translation>
+            <translation>Параметры поиска</translation>
         </message>
         <message>
             <source>Apply</source>
@@ -5172,19 +5172,19 @@
         </message>
         <message>
             <source>1 MiB</source>
-            <translation>1 МиБ</translation>
+            <translation>1 MiB</translation>
         </message>
         <message>
             <source>10 MiB</source>
-            <translation>10 МиБ</translation>
+            <translation>10 MiB</translation>
         </message>
         <message>
             <source>100 MiB</source>
-            <translation>100 МиБ</translation>
+            <translation>100 MiB</translation>
         </message>
         <message>
             <source>1 GiB</source>
-            <translation>1 ГИБ</translation>
+            <translation>1 GiB</translation>
         </message>
         <message>
             <source>Colour label</source>
@@ -5235,7 +5235,7 @@
         </message>
         <message>
             <source>Copy to…</source>
-            <translation>- Я согласен.</translation>
+            <translation>Я согласен.</translation>
         </message>
         <message>
             <source>Move to…</source>
@@ -5251,7 +5251,7 @@
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>Сделать доступным в сети</translation>
+            <translation>Сохранить для офлайн-доступа</translation>
         </message>
         <message>
             <source>Add to favourites</source>
@@ -5263,7 +5263,7 @@
         </message>
         <message>
             <source>Move to Rubbish Bin</source>
-            <translation>Перейти в мусорный контейнер</translation>
+            <translation>Переместить в корзину</translation>
         </message>
         <message>
             <source>Restore to original folders</source>
@@ -5275,7 +5275,7 @@
         </message>
         <message>
             <source>Delete permanently</source>
-            <translation>Прекрасно удалить</translation>
+            <translation>Удалить навсегда</translation>
         </message>
         <message>
             <source>Items</source>
@@ -5294,7 +5294,7 @@
         </message>
         <message>
             <source>Clear</source>
-            <translation>Clear</translation>
+            <translation>Снять</translation>
         </message>
         <message>
             <source>Actions</source>
@@ -5309,15 +5309,15 @@
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Помни , что ты подписался .</translation>
+            <translation>Запомнить вход</translation>
         </message>
         <message>
             <source>Sign out</source>
-            <translation>Выписывайтесь .</translation>
+            <translation>Выйти</translation>
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>Удалить сохраненный логин</translation>
+            <translation>Удалить сохранённые данные входа</translation>
         </message>
         <message>
             <source>Confirm</source>
@@ -5340,7 +5340,7 @@
         </message>
         <message>
             <source>Copy diagnostic report</source>
-            <translation>Копия диагностического отчета</translation>
+            <translation>Скопировать отчёт диагностики</translation>
         </message>
         <message>
             <source>Settings</source>
@@ -5348,7 +5348,7 @@
         </message>
         <message>
             <source>Appearance</source>
-            <translation>По внешнему виду</translation>
+            <translation>Внешний вид</translation>
         </message>
         <message>
             <source>Storage</source>
@@ -5375,7 +5375,7 @@
         </message>
         <message>
             <source>Copy link</source>
-            <translation>Копирование ссылки</translation>
+            <translation>Скопировать ссылку</translation>
         </message>
         <message>
             <source>Share link</source>
@@ -5410,7 +5410,7 @@
         <name>SharedUploadPage</name>
         <message>
             <source>Upload to Newuser Storage M</source>
-            <translation>Загрузка на Мегафиш</translation>
+            <translation>Загрузка на Newuser Storage M</translation>
         </message>
         <message>
             <source>Destination</source>
@@ -5422,7 +5422,7 @@
         </message>
         <message>
             <source>Parent folder</source>
-            <translation>Папка родителей</translation>
+            <translation>Родительская папка</translation>
         </message>
         <message>
             <source>Retry loading the folder</source>
@@ -5430,11 +5430,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Предыдущие</translation>
+            <translation>Назад</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Следующий</translation>
+            <translation>Далее</translation>
         </message>
         <message>
             <source>Discard shared files</source>
@@ -5460,7 +5460,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Default download folder</source>
-            <translation>Default download folder</translation>
+            <translation>Папка скачиваний по умолчанию</translation>
         </message>
         <message>
             <source>Downloads</source>
@@ -5468,7 +5468,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Default sync folder</source>
-            <translation>Default sync folder</translation>
+            <translation>Папка синхронизации по умолчанию</translation>
         </message>
         <message>
             <source>Documents/Newuser Storage M</source>
@@ -5476,15 +5476,15 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Reset default folders</source>
-            <translation>Reset default folders</translation>
+            <translation>Восстановить папки по умолчанию</translation>
         </message>
         <message>
             <source>Offline storage</source>
-            <translation>Охраняемость вне интернета</translation>
+            <translation>Офлайн-хранилище</translation>
         </message>
         <message>
             <source>Unlock offline storage</source>
-            <translation>Отключить автономное хранилище</translation>
+            <translation>Разблокировать офлайн-хранилище</translation>
         </message>
         <message>
             <source>Transfers</source>
@@ -5538,7 +5538,7 @@ Close and reopen the app.</source>
         <name>SyncConfigDialog</name>
         <message>
             <source>Camera backup</source>
-            <translation>Запасная камера</translation>
+            <translation>Резервное копирование снимков с камеры</translation>
         </message>
         <message>
             <source>Set up sync</source>
@@ -5562,11 +5562,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>Синхронизация только для скачивания</translation>
+            <translation>Синхронизация только скачиванием</translation>
         </message>
         <message>
             <source>Choose device or memory card folder</source>
-            <translation>Choose device or memory card folder</translation>
+            <translation>Выбрать папку на устройстве или карте памяти</translation>
         </message>
         <message>
             <source>Camera roll</source>
@@ -5574,7 +5574,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>New folder in Documents/Newuser Storage M</source>
-            <translation>Новая папка в Документах/Мегафиш</translation>
+            <translation>Новая папка в Документах/Newuser Storage M</translation>
         </message>
         <message>
             <source>Use default folder</source>
@@ -5771,7 +5771,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>*.tmp, cache, thumbs-*</source>
-            <translation>*Тмп, кеш, пальцы...*</translation>
+            <translation>*.tmp, cache, thumbs-*</translation>
         </message>
         <message>
             <source>Camera backup only while charging</source>
@@ -5821,7 +5821,7 @@ Close and reopen the app.</source>
         <name>SyncSettingsPage</name>
         <message>
             <source>Sync and backup</source>
-            <translation>Синхронизация и резервная копирование</translation>
+            <translation>Синхронизация и резервное копирование</translation>
         </message>
         <message>
             <source>Automatic sync</source>
@@ -5864,11 +5864,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Camera backup</source>
-            <translation>Запасная камера</translation>
+            <translation>Резервное копирование снимков с камеры</translation>
         </message>
         <message>
             <source>Sync and backup</source>
-            <translation>Синхронизация и резервная копирование</translation>
+            <translation>Синхронизация и резервное копирование</translation>
         </message>
         <message>
             <source>Browse Drive from Files</source>
@@ -5876,7 +5876,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>Синхронизация только для скачивания</translation>
+            <translation>Синхронизация только скачиванием</translation>
         </message>
         <message>
             <source>%1 conflicts to review</source>
@@ -5896,15 +5896,15 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Sync now</source>
-            <translation>Синхронизируйте сейчас</translation>
+            <translation>Синхронизировать сейчас</translation>
         </message>
         <message>
             <source>Open local folder</source>
-            <translation>Откройте локальную папку</translation>
+            <translation>Открыть локальную папку</translation>
         </message>
         <message>
             <source>Open cloud folder</source>
-            <translation>Откройте облачную папку</translation>
+            <translation>Открыть папку в облаке</translation>
         </message>
         <message>
             <source>Camera backup options</source>
@@ -5959,7 +5959,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Upload</source>
-            <translation>Загрузка</translation>
+            <translation>Загрузить</translation>
         </message>
         <message>
             <source>Open downloaded file</source>
@@ -6024,7 +6024,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Clear transfer history</source>
-            <translation>Прозрачная история перевода</translation>
+            <translation>Очистить историю передач</translation>
         </message>
         <message>
             <source>Clearing transfer history</source>
@@ -6036,7 +6036,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Queue</source>
-            <translation>В очереди</translation>
+            <translation>Очередь</translation>
         </message>
         <message>
             <source>History</source>
@@ -6044,11 +6044,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Transfer type</source>
-            <translation>Transfer type</translation>
+            <translation>Тип передачи</translation>
         </message>
         <message>
             <source>All transfers</source>
-            <translation>All transfers</translation>
+            <translation>Все передачи</translation>
         </message>
         <message>
             <source>Downloads</source>
@@ -6056,11 +6056,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Uploads</source>
-            <translation>Uploads</translation>
+            <translation>Загрузки в облако</translation>
         </message>
         <message>
             <source>Filter by filename</source>
-            <translation>Filter by filename</translation>
+            <translation>Фильтр по имени файла</translation>
         </message>
         <message>
             <source>Current transfer</source>
@@ -6076,7 +6076,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Cancel transfer</source>
-            <translation>Отменить перевод</translation>
+            <translation>Отменить передачу</translation>
         </message>
         <message>
             <source>The download will continue when the connection returns.</source>
@@ -6108,7 +6108,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>No matching transfers.</source>
-            <translation>No matching transfers.</translation>
+            <translation>Нет передач, соответствующих фильтру.</translation>
         </message>
         <message>
             <source>Finished transfers appear here.</source>
@@ -6116,7 +6116,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>No files in the queue.</source>
-            <translation>Никаких файлов в очереди.</translation>
+            <translation>В очереди нет файлов.</translation>
         </message>
         <message>
             <source>Unlock offline storage to use the transfer queue.</source>
@@ -6135,7 +6135,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Одновременно</translation>
+            <translation>Обновить</translation>
         </message>
         <message>
             <source>Upload to shared folder</source>
@@ -6143,7 +6143,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Upload</source>
-            <translation>Загрузка</translation>
+            <translation>Загрузить</translation>
         </message>
         <message>
             <source>Upload %1</source>
@@ -6163,11 +6163,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Deselect this folder</source>
-            <translation>Deselect this folder</translation>
+            <translation>Снять выделение с этой папки</translation>
         </message>
         <message>
             <source>Select this folder</source>
-            <translation>Select this folder</translation>
+            <translation>Выделить эту папку</translation>
         </message>
         <message>
             <source>Files and folders</source>
@@ -6179,11 +6179,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Select a file up to 8 GiB.</source>
-            <translation>Select a file up to 8 GiB.</translation>
+            <translation>Выберите файл размером не более 8 GiB.</translation>
         </message>
         <message>
             <source>Open a folder to browse it, or tap its selection icon.</source>
-            <translation>Open a folder to browse it, or tap its selection icon.</translation>
+            <translation>Откройте папку, чтобы просмотреть её содержимое, или нажмите значок выделения.</translation>
         </message>
         <message>
             <source>Clear %1 selected</source>
@@ -6195,11 +6195,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Deselect folder</source>
-            <translation>Deselect folder</translation>
+            <translation>Снять выделение с папки</translation>
         </message>
         <message>
             <source>Select folder</source>
-            <translation>Select folder</translation>
+            <translation>Выделить папку</translation>
         </message>
     </context>
     <context>
@@ -6234,11 +6234,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Previous</source>
-            <translation>Предыдущие</translation>
+            <translation>Назад</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Следующий</translation>
+            <translation>Далее</translation>
         </message>
     </context>
     <context>

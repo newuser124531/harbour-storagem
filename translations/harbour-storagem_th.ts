@@ -76,11 +76,11 @@
         </message>
         <message>
             <source>Reset password</source>
-            <translation>การตั้งรหัสผ่านใหม่</translation>
+            <translation>รีเซ็ตรหัสผ่าน</translation>
         </message>
         <message>
             <source>Confirm account</source>
-            <translation>การยืนยันบัญชี</translation>
+            <translation>ยืนยันบัญชี</translation>
         </message>
         <message>
             <source>Continue on MEGA website</source>
@@ -99,7 +99,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>อารมณ์ใหม่</translation>
+            <translation>รีเฟรช</translation>
         </message>
         <message>
             <source>Contacts and notifications</source>
@@ -127,7 +127,7 @@
         </message>
         <message>
             <source>Verify fingerprint</source>
-            <translation>ตรวจสอบลายนิ้วมือ</translation>
+            <translation>ตรวจสอบลายนิ้วมือดิจิทัล</translation>
         </message>
         <message>
             <source>Remove contact</source>
@@ -167,11 +167,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>ก่อนหน้านี้</translation>
+            <translation>ก่อนหน้า</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>ต่อไป</translation>
+            <translation>ถัดไป</translation>
         </message>
         <message>
             <source>Nothing to show</source>
@@ -264,7 +264,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>อารมณ์ใหม่</translation>
+            <translation>รีเฟรช</translation>
         </message>
         <message>
             <source>Sign out this session</source>
@@ -291,7 +291,7 @@
         </message>
         <message>
             <source>Rename</source>
-            <translation>ชื่อใหม่</translation>
+            <translation>เปลี่ยนชื่อ</translation>
         </message>
         <message>
             <source>Create</source>
@@ -318,7 +318,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>อารมณ์ใหม่</translation>
+            <translation>รีเฟรช</translation>
         </message>
         <message>
             <source>Deleting album</source>
@@ -326,7 +326,7 @@
         </message>
         <message>
             <source>Rename</source>
-            <translation>ชื่อใหม่</translation>
+            <translation>เปลี่ยนชื่อ</translation>
         </message>
         <message>
             <source>Share public album link</source>
@@ -346,11 +346,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>ก่อนหน้านี้</translation>
+            <translation>ก่อนหน้า</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>ต่อไป</translation>
+            <translation>ถัดไป</translation>
         </message>
         <message>
             <source>No albums</source>
@@ -396,7 +396,7 @@
         <name>AppUnlock</name>
         <message>
             <source>Unlock Newuser Storage M</source>
-            <translation>เปิดล็อคเมกาฟิช</translation>
+            <translation>ปลดล็อก Newuser Storage M</translation>
         </message>
         <message>
             <source>App passcode</source>
@@ -411,7 +411,7 @@
         <name>AppearancePage</name>
         <message>
             <source>Appearance</source>
-            <translation>หน้าตา</translation>
+            <translation>รูปลักษณ์</translation>
         </message>
         <message>
             <source>Preview</source>
@@ -427,15 +427,15 @@
         </message>
         <message>
             <source>Background</source>
-            <translation>หลัง</translation>
+            <translation>พื้นหลัง</translation>
         </message>
         <message>
             <source>Sailfish Ambience</source>
-            <translation>สภาพแวดล้อมของปลาขนม</translation>
+            <translation>บรรยากาศ Sailfish</translation>
         </message>
         <message>
             <source>Plain</source>
-            <translation>สายเรียบ</translation>
+            <translation>สีพื้น</translation>
         </message>
         <message>
             <source>List density</source>
@@ -502,7 +502,7 @@
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>จําการลงทะเบียน</translation>
+            <translation>จดจำการเข้าสู่ระบบ</translation>
         </message>
         <message>
             <source>Saved on this device</source>
@@ -526,7 +526,7 @@
         </message>
         <message>
             <source>Sign out</source>
-            <translation>ลงทะเบียน</translation>
+            <translation>ออกจากระบบ</translation>
         </message>
         <message>
             <source>MEGA Account and Security</source>
@@ -569,7 +569,7 @@
         </message>
         <message>
             <source>Open link</source>
-            <translation>ลิงค์เปิด</translation>
+            <translation>เปิดลิงก์</translation>
         </message>
         <message>
             <source>Send invitation</source>
@@ -589,7 +589,7 @@
         </message>
         <message>
             <source>Link password</source>
-            <translation>ปรสวิร์ดเชื่อมต่อ</translation>
+            <translation>รหัสผ่านของลิงก์</translation>
         </message>
         <message>
             <source>Access</source>
@@ -612,7 +612,7 @@
         <name>CloudBrowserPage</name>
         <message>
             <source>Cloud drive</source>
-            <translation>ค่าจอดเมฆ</translation>
+            <translation>ไดรฟ์คลาวด์</translation>
         </message>
     </context>
     <context>
@@ -627,11 +627,11 @@
         </message>
         <message>
             <source>Folder access</source>
-            <translation>การเข้าถึงโฟลเดอร์</translation>
+            <translation>สิทธิ์เข้าถึงโฟลเดอร์</translation>
         </message>
         <message>
             <source>Open public link</source>
-            <translation>เปิดลิงค์สาธารณะ</translation>
+            <translation>เปิดลิงก์สาธารณะ</translation>
         </message>
         <message>
             <source>Details</source>
@@ -639,11 +639,11 @@
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>ดูสําเนานอกระบบ</translation>
+            <translation>ดูสำเนาออฟไลน์</translation>
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>ทําให้มีอยู่นอกระบบ</translation>
+            <translation>บันทึกไว้ใช้งานออฟไลน์</translation>
         </message>
         <message>
             <source>MEGA link</source>
@@ -655,11 +655,11 @@
         </message>
         <message>
             <source>Available offline</source>
-            <translation>มีการใช้งานนอกระบบ</translation>
+            <translation>ใช้งานได้แบบออฟไลน์</translation>
         </message>
         <message>
             <source>%1 · Offline</source>
-            <translation>%1 · นอกระบบ</translation>
+            <translation>%1 · ออฟไลน์</translation>
         </message>
         <message>
             <source>Actions for %1</source>
@@ -682,11 +682,11 @@
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>ดูสําเนานอกระบบ</translation>
+            <translation>ดูสำเนาออฟไลน์</translation>
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>ทําให้มีอยู่นอกระบบ</translation>
+            <translation>บันทึกไว้ใช้งานออฟไลน์</translation>
         </message>
         <message>
             <source>More actions</source>
@@ -698,7 +698,7 @@
         </message>
         <message>
             <source>Available offline</source>
-            <translation>มีการใช้งานนอกระบบ</translation>
+            <translation>ใช้งานได้แบบออฟไลน์</translation>
         </message>
     </context>
     <context>
@@ -713,7 +713,7 @@
         </message>
         <message>
             <source>Favourites</source>
-            <translation>ชอบ</translation>
+            <translation>รายการโปรด</translation>
         </message>
         <message>
             <source>Recent files</source>
@@ -721,7 +721,7 @@
         </message>
         <message>
             <source>Shared</source>
-            <translation>แบ่งปัน</translation>
+            <translation>ที่แชร์</translation>
         </message>
         <message>
             <source>Rubbish Bin</source>
@@ -737,7 +737,7 @@
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>ค่าจอดเมฆ</translation>
+            <translation>ไดรฟ์คลาวด์</translation>
         </message>
         <message>
             <source>Move within shared folder</source>
@@ -777,7 +777,7 @@
         </message>
         <message>
             <source>Search cloud drive</source>
-            <translation>ค้นหาจอดเมฆ</translation>
+            <translation>ค้นหาในไดรฟ์คลาวด์</translation>
         </message>
         <message>
             <source>All</source>
@@ -789,11 +789,11 @@
         </message>
         <message>
             <source>Folders</source>
-            <translation>แฟลเดอร์</translation>
+            <translation>โฟลเดอร์</translation>
         </message>
         <message>
             <source>Filters</source>
-            <translation>Filters</translation>
+            <translation>ตัวกรอง</translation>
         </message>
         <message>
             <source>Videos</source>
@@ -801,11 +801,11 @@
         </message>
         <message>
             <source>Incoming</source>
-            <translation>เข้ามา</translation>
+            <translation>แชร์กับคุณ</translation>
         </message>
         <message>
             <source>Outgoing</source>
-            <translation>การออก</translation>
+            <translation>คุณแชร์ให้ผู้อื่น</translation>
         </message>
         <message>
             <source>Links</source>
@@ -813,7 +813,7 @@
         </message>
         <message>
             <source>File Requests</source>
-            <translation>คําขอไฟล์</translation>
+            <translation>คำขอไฟล์</translation>
         </message>
         <message>
             <source>Open a different destination folder.</source>
@@ -821,11 +821,11 @@
         </message>
         <message>
             <source>Copy here</source>
-            <translation>รับทราบที่นี่</translation>
+            <translation>คัดลอกมาที่นี่</translation>
         </message>
         <message>
             <source>Move here</source>
-            <translation>ย้ายมานี่</translation>
+            <translation>ย้ายมาที่นี่</translation>
         </message>
         <message>
             <source>Cancel copy or move</source>
@@ -841,7 +841,7 @@
         </message>
         <message>
             <source>No matching files</source>
-            <translation>ไม่มีไฟล์ที่ตรงกัน</translation>
+            <translation>ไม่พบไฟล์ที่ตรงกัน</translation>
         </message>
         <message>
             <source>No folders shared with you.</source>
@@ -865,11 +865,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>ก่อนหน้านี้</translation>
+            <translation>ก่อนหน้า</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>ต่อไป</translation>
+            <translation>ถัดไป</translation>
         </message>
         <message>
             <source>Load more</source>
@@ -903,7 +903,7 @@
         <name>CoverPage</name>
         <message>
             <source>Sync and backup</source>
-            <translation>ซินคอนและสํารอง</translation>
+            <translation>ซิงค์และสำรองข้อมูล</translation>
         </message>
         <message>
             <source>Downloading</source>
@@ -915,7 +915,7 @@
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>ค่าจอดเมฆ</translation>
+            <translation>ไดรฟ์คลาวด์</translation>
         </message>
     </context>
     <context>
@@ -930,7 +930,7 @@
         </message>
         <message>
             <source>Upload file</source>
-            <translation>โหลดไฟล์</translation>
+            <translation>อัปโหลดไฟล์</translation>
         </message>
     </context>
     <context>
@@ -945,15 +945,15 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>อารมณ์ใหม่</translation>
+            <translation>รีเฟรช</translation>
         </message>
         <message>
             <source>Previous</source>
-            <translation>ก่อนหน้านี้</translation>
+            <translation>ก่อนหน้า</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>ต่อไป</translation>
+            <translation>ถัดไป</translation>
         </message>
         <message>
             <source>Device Centre</source>
@@ -961,11 +961,11 @@
         </message>
         <message>
             <source>Pause backup</source>
-            <translation>หยุดการสนับสนุน</translation>
+            <translation>หยุดสำรองข้อมูลชั่วคราว</translation>
         </message>
         <message>
             <source>Resume backup</source>
-            <translation>เริ่มต้นการสนับสนุน</translation>
+            <translation>สำรองข้อมูลต่อ</translation>
         </message>
         <message>
             <source>Not initialized</source>
@@ -989,7 +989,7 @@
         </message>
         <message>
             <source>Uploads paused</source>
-            <translation>การอัพหลอดหยุด</translation>
+            <translation>พักการอัปโหลดแล้ว</translation>
         </message>
         <message>
             <source>Downloads paused</source>
@@ -1012,7 +1012,7 @@
         <name>DeviceFolderPage</name>
         <message>
             <source>Choose folder</source>
-            <translation>Choose folder</translation>
+            <translation>เลือกโฟลเดอร์</translation>
         </message>
         <message>
             <source>Use this folder</source>
@@ -1031,7 +1031,7 @@
         </message>
         <message>
             <source>Downloads</source>
-            <translation>การดาวน์โหลด</translation>
+            <translation>ดาวน์โหลด</translation>
         </message>
         <message>
             <source>Documents</source>
@@ -1051,15 +1051,15 @@
         </message>
         <message>
             <source>Memory card</source>
-            <translation>Memory card</translation>
+            <translation>การ์ดหน่วยความจำ</translation>
         </message>
         <message>
             <source>Internal storage</source>
-            <translation>Internal storage</translation>
+            <translation>พื้นที่จัดเก็บภายใน</translation>
         </message>
         <message>
             <source>Public</source>
-            <translation>Public</translation>
+            <translation>โฟลเดอร์สาธารณะ</translation>
         </message>
     </context>
     <context>
@@ -1082,15 +1082,15 @@
         </message>
         <message>
             <source>Open local folder</source>
-            <translation>เปิดโฟลเดอร์ในพื้นที่</translation>
+            <translation>เปิดโฟลเดอร์ในเครื่อง</translation>
         </message>
         <message>
             <source>Sync now</source>
-            <translation>สอนคล้องตอนนี้</translation>
+            <translation>ซิงค์ตอนนี้</translation>
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>ซินคอนแกร่งเพียงการดาวน์โหลด</translation>
+            <translation>ซิงค์ด้วยการดาวน์โหลดเท่านั้น</translation>
         </message>
         <message>
             <source>Choose cloud folder</source>
@@ -1117,7 +1117,7 @@
         </message>
         <message>
             <source>Search shared files</source>
-            <translation>ค้นหาไฟล์ที่แบ่งปัน</translation>
+            <translation>ค้นหาไฟล์ที่แชร์</translation>
         </message>
         <message>
             <source>Upload to shared folder</source>
@@ -1137,15 +1137,15 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>อารมณ์ใหม่</translation>
+            <translation>รีเฟรช</translation>
         </message>
         <message>
             <source>Clear selection</source>
-            <translation>การเลือกชัดเจน</translation>
+            <translation>ล้างการเลือก</translation>
         </message>
         <message>
             <source>Actions</source>
-            <translation>การดําเนินการ</translation>
+            <translation>การดำเนินการ</translation>
         </message>
         <message>
             <source>Exit selection</source>
@@ -1156,7 +1156,7 @@
         <name>DriveShortcuts</name>
         <message>
             <source>Favourites</source>
-            <translation>ชอบ</translation>
+            <translation>รายการโปรด</translation>
         </message>
         <message>
             <source>Recent files</source>
@@ -1164,7 +1164,7 @@
         </message>
         <message>
             <source>Shared</source>
-            <translation>แบ่งปัน</translation>
+            <translation>ที่แชร์</translation>
         </message>
         <message>
             <source>Rubbish Bin</source>
@@ -1273,7 +1273,7 @@
         </message>
         <message>
             <source>Rename</source>
-            <translation>ชื่อใหม่</translation>
+            <translation>เปลี่ยนชื่อ</translation>
         </message>
         <message>
             <source>Move within shared folder</source>
@@ -1301,7 +1301,7 @@
         </message>
         <message>
             <source>Cancel transfer</source>
-            <translation>ยกเลิกการโอน</translation>
+            <translation>ยกเลิกการถ่ายโอน</translation>
         </message>
         <message>
             <source>Empty Rubbish Bin</source>
@@ -1317,7 +1317,7 @@
         </message>
         <message>
             <source>Move to Rubbish Bin</source>
-            <translation>ย้ายไปที่ถังขยะ</translation>
+            <translation>ย้ายไปถังขยะ</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -1341,11 +1341,11 @@
         </message>
         <message>
             <source>Name A–Z</source>
-            <translation>ชื่อ A ⁇ Z</translation>
+            <translation>ชื่อ A–Z</translation>
         </message>
         <message>
             <source>Name Z–A</source>
-            <translation>ชื่อ Z ⁇ A</translation>
+            <translation>ชื่อ Z–A</translation>
         </message>
         <message>
             <source>Size</source>
@@ -1424,7 +1424,7 @@
         <name>FileRequestsPage</name>
         <message>
             <source>File Requests</source>
-            <translation>คําขอไฟล์</translation>
+            <translation>คำขอไฟล์</translation>
         </message>
         <message>
             <source>Tap a request to check and copy its upload link.</source>
@@ -1475,11 +1475,11 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>อารมณ์ใหม่</translation>
+            <translation>รีเฟรช</translation>
         </message>
         <message>
             <source>Folder access</source>
-            <translation>การเข้าถึงโฟลเดอร์</translation>
+            <translation>สิทธิ์เข้าถึงโฟลเดอร์</translation>
         </message>
         <message>
             <source>Invite someone</source>
@@ -1507,11 +1507,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>ก่อนหน้านี้</translation>
+            <translation>ก่อนหน้า</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>ต่อไป</translation>
+            <translation>ถัดไป</translation>
         </message>
     </context>
     <context>
@@ -1561,11 +1561,11 @@
         </message>
         <message>
             <source>Make folder available offline</source>
-            <translation>ทําให้โฟลเดอร์มีอยู่ภายนอกระบบ</translation>
+            <translation>บันทึกโฟลเดอร์ไว้ใช้งานออฟไลน์</translation>
         </message>
         <message>
             <source>Unlock encrypted offline storage first</source>
-            <translation>เปิดล็อคที่เก็บข้อมูลในระบบนอกระบบก่อน</translation>
+            <translation>ปลดล็อกพื้นที่จัดเก็บออฟไลน์ที่เข้ารหัสก่อน</translation>
         </message>
         <message>
             <source>Download folder</source>
@@ -1577,7 +1577,7 @@
         </message>
         <message>
             <source>File Requests</source>
-            <translation>คําขอไฟล์</translation>
+            <translation>คำขอไฟล์</translation>
         </message>
         <message>
             <source>Import MEGA link</source>
@@ -1620,7 +1620,7 @@
         </message>
         <message>
             <source>Downloads</source>
-            <translation>การดาวน์โหลด</translation>
+            <translation>ดาวน์โหลด</translation>
         </message>
         <message>
             <source>Newuser Storage M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
@@ -1631,7 +1631,7 @@
         <name>ItemActionsPage</name>
         <message>
             <source>Actions</source>
-            <translation>การดําเนินการ</translation>
+            <translation>การดำเนินการ</translation>
         </message>
         <message>
             <source>Details</source>
@@ -1651,7 +1651,7 @@
         </message>
         <message>
             <source>Open local folder</source>
-            <translation>เปิดโฟลเดอร์ในพื้นที่</translation>
+            <translation>เปิดโฟลเดอร์ในเครื่อง</translation>
         </message>
         <message>
             <source>Preview</source>
@@ -1667,15 +1667,15 @@
         </message>
         <message>
             <source>Add to transfer queue</source>
-            <translation>เพิ่มไปยังการโอนแถว</translation>
+            <translation>เพิ่มลงในคิวการถ่ายโอน</translation>
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>ดูสําเนานอกระบบ</translation>
+            <translation>ดูสำเนาออฟไลน์</translation>
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>ทําให้มีอยู่นอกระบบ</translation>
+            <translation>บันทึกไว้ใช้งานออฟไลน์</translation>
         </message>
         <message>
             <source>Requires a remembered sign-in with offline storage</source>
@@ -1711,7 +1711,7 @@
         </message>
         <message>
             <source>Folder access</source>
-            <translation>การเข้าถึงโฟลเดอร์</translation>
+            <translation>สิทธิ์เข้าถึงโฟลเดอร์</translation>
         </message>
         <message>
             <source>Share file…</source>
@@ -1719,7 +1719,7 @@
         </message>
         <message>
             <source>Open public link</source>
-            <translation>เปิดลิงค์สาธารณะ</translation>
+            <translation>เปิดลิงก์สาธารณะ</translation>
         </message>
         <message>
             <source>Create public link</source>
@@ -1727,11 +1727,11 @@
         </message>
         <message>
             <source>Remove public link</source>
-            <translation>ยกเลิกการเชื่อมต่อสาธารณะ</translation>
+            <translation>นำลิงก์สาธารณะออก</translation>
         </message>
         <message>
             <source>Rename</source>
-            <translation>ชื่อใหม่</translation>
+            <translation>เปลี่ยนชื่อ</translation>
         </message>
         <message>
             <source>Move within shared folder</source>
@@ -1755,7 +1755,7 @@
         </message>
         <message>
             <source>Move to Rubbish Bin</source>
-            <translation>ย้ายไปที่ถังขยะ</translation>
+            <translation>ย้ายไปถังขยะ</translation>
         </message>
         <message>
             <source>Moving to Rubbish Bin</source>
@@ -1763,7 +1763,7 @@
         </message>
         <message>
             <source>Restore to original folder</source>
-            <translation>ยืนยันโฟลเดอร์เดิม</translation>
+            <translation>กู้คืนไปยังโฟลเดอร์เดิม</translation>
         </message>
         <message>
             <source>Restore to cloud root</source>
@@ -1850,7 +1850,7 @@
         </message>
         <message>
             <source>Offline copy</source>
-            <translation>สําเนานอกระบบ</translation>
+            <translation>สำเนาออฟไลน์</translation>
         </message>
         <message>
             <source>Storage locked</source>
@@ -1866,7 +1866,7 @@
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>ดูสําเนานอกระบบ</translation>
+            <translation>ดูสำเนาออฟไลน์</translation>
         </message>
     </context>
     <context>
@@ -1877,7 +1877,7 @@
         </message>
         <message>
             <source>Close and reopen Newuser Storage M to apply a new language.</source>
-            <translation>ปิดและเปิด Newuser Storage M ให้ใช้ภาษาใหม่</translation>
+            <translation>ปิดแล้วเปิด Newuser Storage M อีกครั้งเพื่อใช้ภาษาใหม่</translation>
         </message>
         <message>
             <source>Follow Sailfish language</source>
@@ -1888,7 +1888,7 @@
         <name>LinkDialog</name>
         <message>
             <source>Remove public link</source>
-            <translation>ยกเลิกการเชื่อมต่อสาธารณะ</translation>
+            <translation>นำลิงก์สาธารณะออก</translation>
         </message>
         <message>
             <source>Share a public link</source>
@@ -1978,7 +1978,7 @@
         </message>
         <message>
             <source>Open Newuser Storage M</source>
-            <translation>เปิดเมกากล่อง</translation>
+            <translation>เปิด Newuser Storage M</translation>
         </message>
         <message>
             <source>Cannot disable core dumps (errno %1). No login attempted.</source>
@@ -2046,7 +2046,7 @@
         </message>
         <message>
             <source>Downloading selected file. Keep Newuser Storage M open.</source>
-            <translation>ดาวน์โหลดไฟล์ที่เลือกไว้ให้ Newuser Storage M เปิด</translation>
+            <translation>กำลังดาวน์โหลดไฟล์ที่เลือก โปรดเปิด Newuser Storage M ไว้</translation>
         </message>
         <message>
             <source>Downloading…</source>
@@ -2106,7 +2106,7 @@
         </message>
         <message>
             <source>Uploading selected file to the displayed folder. Keep Newuser Storage M open.</source>
-            <translation>การอัพหลอดไฟล์ที่เลือกไปในโฟลเดอร์ที่แสดง</translation>
+            <translation>กำลังอัปโหลดไฟล์ที่เลือกไปยังโฟลเดอร์ที่แสดงอยู่ โปรดเปิด Newuser Storage M ไว้</translation>
         </message>
         <message>
             <source>Uploading…</source>
@@ -2118,11 +2118,11 @@
         </message>
         <message>
             <source>Creating folder. Keep Newuser Storage M open.</source>
-            <translation>สร้างโฟลเดอร์ ทําให้เมกะฟิชเปิด</translation>
+            <translation>กำลังสร้างโฟลเดอร์ โปรดเปิด Newuser Storage M ไว้</translation>
         </message>
         <message>
             <source>Updating cloud item. Keep Newuser Storage M open.</source>
-            <translation>ปรับปรุงรายการเมฆ ทําให้เมกาฟิชเปิด</translation>
+            <translation>กำลังอัปเดตรายการบนคลาวด์ โปรดเปิด Newuser Storage M ไว้</translation>
         </message>
         <message>
             <source>Enter a valid new name.</source>
@@ -2408,7 +2408,7 @@
         </message>
         <message>
             <source>Restored.</source>
-            <translation>- กลับมา</translation>
+            <translation>กลับมา</translation>
         </message>
         <message>
             <source>Moved to Rubbish Bin.</source>
@@ -2428,11 +2428,11 @@
         </message>
         <message>
             <source>%1–%2 · more results</source>
-            <translation>%1  ⁇ %2 · ผลเพิ่มเติม</translation>
+            <translation>%1–%2 · ผลเพิ่มเติม</translation>
         </message>
         <message>
             <source>%1–%2 of %3 items</source>
-            <translation>%1 ⁇ %2 ของ %3 บันทึก</translation>
+            <translation>%1–%2 ของ %3 บันทึก</translation>
         </message>
         <message>
             <source>Folder</source>
@@ -2468,7 +2468,7 @@
         </message>
         <message>
             <source>Updating selected cloud item(s). Keep Newuser Storage M open.</source>
-            <translation>ปรับปรุงรายการเมฆที่เลือก (s) เก็บDriveFish เปิด</translation>
+            <translation>กำลังอัปเดตรายการที่เลือกบนคลาวด์ โปรดเปิด Newuser Storage M ไว้</translation>
         </message>
         <message>
             <source>Name Z-A</source>
@@ -2588,7 +2588,7 @@
         </message>
         <message>
             <source>Reconnect the memory card or restore the offline storage folder.</source>
-            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
+            <translation>เชื่อมต่อการ์ดหน่วยความจำอีกครั้ง หรือกู้คืนโฟลเดอร์จัดเก็บแบบออฟไลน์</translation>
         </message>
         <message>
             <source>Encrypted copies are stored on this device.</source>
@@ -2620,7 +2620,7 @@
         </message>
         <message>
             <source>Unlock interrupted. Keep Newuser Storage M open and the display unlocked.</source>
-            <translation>เปิดปิด ปิดเปิดDriveFish และจอ</translation>
+            <translation>เปิดปิด ปิดเปิดNewuser Storage M และจอ</translation>
         </message>
         <message>
             <source>The saved key could not open the offline vault. Your encrypted files were preserved.</source>
@@ -2636,7 +2636,7 @@
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>ยกเลิกการลงทะเบียนที่บันทึกไว้</translation>
+            <translation>ลบข้อมูลเข้าสู่ระบบที่บันทึกไว้</translation>
         </message>
         <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
@@ -2716,7 +2716,7 @@
         </message>
         <message>
             <source>Encrypted offline files belong to a different MEGA account.</source>
-            <translation>ไฟล์ออนไลน์ที่ถูกรหัสเป็นของบัญชี MEGA ที่แตกต่างกัน</translation>
+            <translation>ไฟล์ออฟไลน์ที่เข้ารหัสไว้เป็นของบัญชี MEGA อื่น</translation>
         </message>
         <message>
             <source>Invalid session export reply.</source>
@@ -2804,7 +2804,7 @@
         </message>
         <message>
             <source>Offline copy removed.</source>
-            <translation>ออกแบบจากระบบ</translation>
+            <translation>นำสำเนาออฟไลน์ออกแล้ว</translation>
         </message>
         <message>
             <source>Could not remove the offline copy.</source>
@@ -2920,7 +2920,7 @@
         </message>
         <message>
             <source>Sync paused. Reopen Newuser Storage M to retry.</source>
-            <translation>การสอดสัญลักษณ์หยุด เปิดDriveFishอีกครั้งเพื่อลอง</translation>
+            <translation>หยุดซิงค์ชั่วคราว เปิด Newuser Storage M อีกครั้งเพื่อลองใหม่</translation>
         </message>
         <message>
             <source>Could not prepare the encrypted file.</source>
@@ -2932,11 +2932,11 @@
         </message>
         <message>
             <source>The cloud file could not be found. The previous offline copy is kept.</source>
-            <translation>ไฟล์เมฆไม่ได้พบ คลิปก่อนหน้านี้ถูกเก็บไว้</translation>
+            <translation>ไม่พบไฟล์บนคลาวด์ สำเนาออฟไลน์เดิมยังคงอยู่</translation>
         </message>
         <message>
             <source>Offline copy up to date.</source>
-            <translation>คลิปออนไลน์ที่ทันสมัย</translation>
+            <translation>สำเนาออฟไลน์เป็นเวอร์ชันล่าสุดแล้ว</translation>
         </message>
         <message>
             <source>Could not save the encrypted offline copy.</source>
@@ -3004,7 +3004,7 @@
         </message>
         <message>
             <source>Choose readable files or folders with distinct names.</source>
-            <translation>Choose readable files or folders with distinct names.</translation>
+            <translation>เลือกไฟล์หรือโฟลเดอร์ที่อ่านได้และมีชื่อไม่ซ้ำกัน</translation>
         </message>
         <message>
             <source>Resume or remove the interrupted folder copy in Transfers.</source>
@@ -3012,11 +3012,11 @@
         </message>
         <message>
             <source>Upload selection complete.</source>
-            <translation>Upload selection complete.</translation>
+            <translation>อัปโหลดรายการที่เลือกเสร็จแล้ว</translation>
         </message>
         <message>
             <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
-            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
+            <translation>การอัปโหลดหยุดลง รายการที่อัปโหลดแล้วจะยังคงอยู่ เลือกรายการที่เหลือเพื่อลองอีกครั้ง</translation>
         </message>
         <message>
             <source>Sailfish Share opened Newuser Storage M without delivering a file. Try sharing from Documents or Downloads.</source>
@@ -3260,7 +3260,7 @@
         </message>
         <message>
             <source>Sync paused. Reopen Newuser Storage M to try again.</source>
-            <translation>ซินคอนิกซ์หยุด เปิดDriveFishอีกครั้ง</translation>
+            <translation>หยุดซิงค์ชั่วคราว เปิด Newuser Storage M อีกครั้งเพื่อลองใหม่</translation>
         </message>
         <message>
             <source>Folder copy finished. %1 file(s) transferred, %2 item(s) need review.</source>
@@ -3594,7 +3594,7 @@
         </message>
         <message>
             <source>Public link expiry updated.</source>
-            <translation>สายต่อสาธารณะหมดอายุ</translation>
+            <translation>อัปเดตวันหมดอายุของลิงก์สาธารณะแล้ว</translation>
         </message>
         <message>
             <source>Folder access granted or invitation sent.</source>
@@ -3614,7 +3614,7 @@
         </message>
         <message>
             <source>The default download folder is unavailable.</source>
-            <translation>The default download folder is unavailable.</translation>
+            <translation>ไม่สามารถเข้าถึงโฟลเดอร์ดาวน์โหลดเริ่มต้นได้</translation>
         </message>
         <message>
             <source>The protected queue holds up to %1 items. Reduce the selection or run the queue.</source>
@@ -3708,11 +3708,11 @@
         </message>
         <message>
             <source>The queued download folder is unavailable.</source>
-            <translation>The queued download folder is unavailable.</translation>
+            <translation>ไม่สามารถเข้าถึงโฟลเดอร์ปลายทางของรายการดาวน์โหลดในคิวได้</translation>
         </message>
         <message>
             <source>Could not prepare the queued download in its destination folder.</source>
-            <translation>Could not prepare the queued download in its destination folder.</translation>
+            <translation>ไม่สามารถเตรียมรายการดาวน์โหลดในคิวในโฟลเดอร์ปลายทางได้</translation>
         </message>
         <message>
             <source>Could not prepare the queued download.</source>
@@ -3756,7 +3756,7 @@
         </message>
         <message>
             <source>Saved in the destination folder</source>
-            <translation>Saved in the destination folder</translation>
+            <translation>บันทึกในโฟลเดอร์ปลายทางแล้ว</translation>
         </message>
         <message>
             <source>The transfer stopped or could not be saved.</source>
@@ -3780,7 +3780,7 @@
         </message>
         <message>
             <source>Could not save the file in the destination folder.</source>
-            <translation>Could not save the file in the destination folder.</translation>
+            <translation>ไม่สามารถบันทึกไฟล์ในโฟลเดอร์ปลายทางได้</translation>
         </message>
         <message>
             <source>Could not clear private transfer staging.</source>
@@ -3952,7 +3952,7 @@
         </message>
         <message>
             <source>Newuser Storage M is locked.</source>
-            <translation>เมกาฟิชถูกล็อค</translation>
+            <translation>Newuser Storage M ถูกล็อก</translation>
         </message>
         <message>
             <source>Loading your MEGA file tree timed out. Try again.</source>
@@ -3979,7 +3979,7 @@
         <name>LiveAccountPage</name>
         <message>
             <source>Cloud drive</source>
-            <translation>ค่าจอดเมฆ</translation>
+            <translation>ไดรฟ์คลาวด์</translation>
         </message>
         <message>
             <source>Create MEGA account</source>
@@ -4003,7 +4003,7 @@
         </message>
         <message>
             <source>Newuser Storage M</source>
-            <translation>ปลาเมกากลาง</translation>
+            <translation>Newuser Storage M</translation>
         </message>
         <message>
             <source>Sign in to upload your shared files.</source>
@@ -4011,7 +4011,7 @@
         </message>
         <message>
             <source>Retry saved sign-in</source>
-            <translation>ลองซ่อนการลงทะเบียนอีกครั้ง</translation>
+            <translation>ลองเข้าสู่ระบบอีกครั้งด้วยข้อมูลที่บันทึกไว้</translation>
         </message>
         <message>
             <source>Use password instead</source>
@@ -4019,11 +4019,11 @@
         </message>
         <message>
             <source>Use saved sign-in</source>
-            <translation>ใช้การลงทะเบียนที่บันทึกไว้</translation>
+            <translation>ใช้ข้อมูลเข้าสู่ระบบที่บันทึกไว้</translation>
         </message>
         <message>
             <source>Sign in with password</source>
-            <translation>เข้าระบบด้วยปัสริด</translation>
+            <translation>เข้าสู่ระบบด้วยรหัสผ่าน</translation>
         </message>
         <message>
             <source>Email address</source>
@@ -4035,11 +4035,11 @@
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>จําการลงทะเบียน</translation>
+            <translation>จดจำการเข้าสู่ระบบ</translation>
         </message>
         <message>
             <source>Sign in</source>
-            <translation>สมัครเข้า</translation>
+            <translation>เข้าสู่ระบบ</translation>
         </message>
         <message>
             <source>Authentication code</source>
@@ -4055,7 +4055,7 @@
         </message>
         <message>
             <source>Clean up saved profile</source>
-            <translation>ล้างโปรไฟล์ที่บันทึกไว้</translation>
+            <translation>นำโปรไฟล์ที่บันทึกไว้ออก</translation>
         </message>
         <message>
             <source>Start a fresh sign-in</source>
@@ -4063,7 +4063,7 @@
         </message>
         <message>
             <source>Offline files</source>
-            <translation>ไฟล์นอกระบบ</translation>
+            <translation>ไฟล์ออฟไลน์</translation>
         </message>
         <message>
             <source>MEGA accounts</source>
@@ -4075,7 +4075,7 @@
         </message>
         <message>
             <source>Sign out</source>
-            <translation>ลงทะเบียน</translation>
+            <translation>ออกจากระบบ</translation>
         </message>
     </context>
     <context>
@@ -4094,11 +4094,11 @@
         </message>
         <message>
             <source>Pause</source>
-            <translation>หยุด</translation>
+            <translation>พักการเล่น</translation>
         </message>
         <message>
             <source>Play</source>
-            <translation>เล่น</translation>
+            <translation>เล่นสื่อ</translation>
         </message>
         <message>
             <source>Forward 15 seconds</source>
@@ -4129,7 +4129,7 @@
         </message>
         <message>
             <source>This video could not be played here. Try opening it in Sailfish.</source>
-            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
+            <translation>ไม่สามารถเล่นวิดีโอนี้ที่นี่ได้ ลองเปิดใน Sailfish</translation>
         </message>
         <message>
             <source>This file could not be opened in Newuser Storage M.</source>
@@ -4198,11 +4198,11 @@
         </message>
         <message>
             <source>Actions</source>
-            <translation>การดําเนินการ</translation>
+            <translation>การดำเนินการ</translation>
         </message>
         <message>
             <source>Preview in Newuser Storage M</source>
-            <translation>ดูหน้าในเมกาฟิช</translation>
+            <translation>ดูตัวอย่างใน Newuser Storage M</translation>
         </message>
         <message>
             <source>Open with…</source>
@@ -4210,11 +4210,11 @@
         </message>
         <message>
             <source>Save a copy</source>
-            <translation>เก็บสําเนา</translation>
+            <translation>บันทึกสำเนา</translation>
         </message>
         <message>
             <source>Export and share</source>
-            <translation>การส่งออกและแบ่ง</translation>
+            <translation>ส่งออกและแชร์</translation>
         </message>
         <message>
             <source>Save edited copy to vault</source>
@@ -4226,7 +4226,7 @@
         </message>
         <message>
             <source>Sync now</source>
-            <translation>สอนคล้องตอนนี้</translation>
+            <translation>ซิงค์ตอนนี้</translation>
         </message>
         <message>
             <source>Export folder to Downloads</source>
@@ -4234,22 +4234,22 @@
         </message>
         <message>
             <source>Exporting offline folder</source>
-            <translation>ขายโฟลเดอร์นอกระบบ</translation>
+            <translation>กำลังส่งออกโฟลเดอร์ออฟไลน์</translation>
         </message>
         <message>
             <source>Remove offline copy</source>
-            <translation>ยกออกสําเนานอกระบบ</translation>
+            <translation>นำสำเนาออฟไลน์ออก</translation>
         </message>
         <message>
             <source>Removing offline copy</source>
-            <translation>ยกออกสําเนานอกระบบ</translation>
+            <translation>กำลังนำสำเนาออฟไลน์ออก</translation>
         </message>
     </context>
     <context>
         <name>OfflineLimitDialog</name>
         <message>
             <source>Offline storage</source>
-            <translation>การเก็บของนอกระบบ</translation>
+            <translation>พื้นที่จัดเก็บออฟไลน์</translation>
         </message>
         <message>
             <source>Save</source>
@@ -4265,11 +4265,11 @@
         </message>
         <message>
             <source>Choose a storage folder</source>
-            <translation>Choose a storage folder</translation>
+            <translation>เลือกโฟลเดอร์สำหรับจัดเก็บ</translation>
         </message>
         <message>
             <source>Internal storage</source>
-            <translation>Internal storage</translation>
+            <translation>พื้นที่จัดเก็บภายใน</translation>
         </message>
         <message>
             <source>Maximum saved data</source>
@@ -4285,7 +4285,7 @@
         </message>
         <message>
             <source>Saved offline</source>
-            <translation>บันทึกแบบออฟไลน์แล้ว</translation>
+            <translation>บันทึกไว้ใช้งานออฟไลน์แล้ว</translation>
         </message>
         <message>
             <source>Available on %1</source>
@@ -4296,7 +4296,7 @@
         <name>OfflinePage</name>
         <message>
             <source>All files</source>
-            <translation>All files</translation>
+            <translation>ไฟล์ทั้งหมด</translation>
         </message>
         <message>
             <source>Photos</source>
@@ -4328,7 +4328,7 @@
         </message>
         <message>
             <source>Search offline files</source>
-            <translation>ค้นหาไฟล์นอกระบบ</translation>
+            <translation>ค้นหาไฟล์ออฟไลน์</translation>
         </message>
         <message>
             <source>Clear search</source>
@@ -4336,7 +4336,7 @@
         </message>
         <message>
             <source>Sync now</source>
-            <translation>สอนคล้องตอนนี้</translation>
+            <translation>ซิงค์ตอนนี้</translation>
         </message>
         <message>
             <source>Export folder to Downloads</source>
@@ -4344,19 +4344,19 @@
         </message>
         <message>
             <source>Exporting offline folder</source>
-            <translation>ขายโฟลเดอร์นอกระบบ</translation>
+            <translation>กำลังส่งออกโฟลเดอร์ออฟไลน์</translation>
         </message>
         <message>
             <source>Remove offline copy</source>
-            <translation>ยกออกสําเนานอกระบบ</translation>
+            <translation>นำสำเนาออฟไลน์ออก</translation>
         </message>
         <message>
             <source>Removing offline copy</source>
-            <translation>ยกออกสําเนานอกระบบ</translation>
+            <translation>กำลังนำสำเนาออฟไลน์ออก</translation>
         </message>
         <message>
             <source>Copy diagnostic report</source>
-            <translation>สําเนารายงานการวินิจฉัย</translation>
+            <translation>คัดลอกรายงานการวินิจฉัย</translation>
         </message>
         <message>
             <source>Offline</source>
@@ -4368,19 +4368,19 @@
         </message>
         <message>
             <source>Sync and backup</source>
-            <translation>ซินคอนและสํารอง</translation>
+            <translation>ซิงค์และสำรองข้อมูล</translation>
         </message>
         <message>
             <source>Offline storage</source>
-            <translation>การเก็บของนอกระบบ</translation>
+            <translation>พื้นที่จัดเก็บออฟไลน์</translation>
         </message>
         <message>
             <source>Unlock offline storage</source>
-            <translation>เปิดล็อคการเก็บของนอกระบบ</translation>
+            <translation>ปลดล็อกพื้นที่จัดเก็บออฟไลน์</translation>
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>จําการลงทะเบียน</translation>
+            <translation>จดจำการเข้าสู่ระบบ</translation>
         </message>
         <message>
             <source>File type</source>
@@ -4388,7 +4388,7 @@
         </message>
         <message>
             <source>No matching offline files.</source>
-            <translation>ไม่มีไฟล์ที่ตรงกันข้าม</translation>
+            <translation>ไม่พบไฟล์ออฟไลน์ที่ตรงกับการค้นหา</translation>
         </message>
         <message>
             <source>Nothing here yet.</source>
@@ -4403,11 +4403,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>ก่อนหน้านี้</translation>
+            <translation>ก่อนหน้า</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>ต่อไป</translation>
+            <translation>ถัดไป</translation>
         </message>
         <message>
             <source>Text preview</source>
@@ -4422,11 +4422,11 @@
         <name>PasteDialog</name>
         <message>
             <source>Copy here</source>
-            <translation>รับทราบที่นี่</translation>
+            <translation>คัดลอกมาที่นี่</translation>
         </message>
         <message>
             <source>Move here</source>
-            <translation>ย้ายมานี่</translation>
+            <translation>ย้ายมาที่นี่</translation>
         </message>
         <message>
             <source>If a name already exists</source>
@@ -4481,7 +4481,7 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>ก่อนหน้านี้</translation>
+            <translation>ก่อนหน้า</translation>
         </message>
         <message>
             <source>%1 of %2</source>
@@ -4489,15 +4489,15 @@
         </message>
         <message>
             <source>Next</source>
-            <translation>ต่อไป</translation>
+            <translation>ถัดไป</translation>
         </message>
         <message>
             <source>Continuous</source>
-            <translation>Continuous</translation>
+            <translation>เลื่อนต่อเนื่อง</translation>
         </message>
         <message>
             <source>Single page</source>
-            <translation>Single page</translation>
+            <translation>หน้าเดียว</translation>
         </message>
     </context>
     <context>
@@ -4544,7 +4544,7 @@
         </message>
         <message>
             <source>Trial</source>
-            <translation>การทดสอบ</translation>
+            <translation>ช่วงทดลองใช้</translation>
         </message>
         <message>
             <source>Manage on Google Play</source>
@@ -4579,7 +4579,7 @@
         <name>ProfileCleanupDialog</name>
         <message>
             <source>Clean up saved profile</source>
-            <translation>ล้างโปรไฟล์ที่บันทึกไว้</translation>
+            <translation>นำโปรไฟล์ที่บันทึกไว้ออก</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -4610,7 +4610,7 @@
         </message>
         <message>
             <source>Parent folder</source>
-            <translation>แฟลเดอร์ผู้ปกครอง</translation>
+            <translation>โฟลเดอร์ระดับบน</translation>
         </message>
         <message>
             <source>Public MEGA link</source>
@@ -4634,11 +4634,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>ก่อนหน้านี้</translation>
+            <translation>ก่อนหน้า</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>ต่อไป</translation>
+            <translation>ถัดไป</translation>
         </message>
     </context>
     <context>
@@ -4649,39 +4649,39 @@
         </message>
         <message>
             <source>Pro I</source>
-            <translation>โปร I</translation>
+            <translation>Pro I</translation>
         </message>
         <message>
             <source>Pro II</source>
-            <translation>โปร II</translation>
+            <translation>Pro II</translation>
         </message>
         <message>
             <source>Pro III</source>
-            <translation>โปร III</translation>
+            <translation>Pro III</translation>
         </message>
         <message>
             <source>Lite</source>
-            <translation>ราคาน้อย</translation>
+            <translation>Lite</translation>
         </message>
         <message>
             <source>Starter</source>
-            <translation>เริ่มต้น</translation>
+            <translation>Starter</translation>
         </message>
         <message>
             <source>Basic</source>
-            <translation>หลัก</translation>
+            <translation>Basic</translation>
         </message>
         <message>
             <source>Essential</source>
-            <translation>สําคัญ</translation>
+            <translation>Essential</translation>
         </message>
         <message>
             <source>Business</source>
-            <translation>การธุรกิจ</translation>
+            <translation>Business</translation>
         </message>
         <message>
             <source>Pro Flexi</source>
-            <translation>โปร ฟเล็กซี่</translation>
+            <translation>Pro Flexi</translation>
         </message>
         <message>
             <source>Plan %1</source>
@@ -4708,15 +4708,15 @@
         </message>
         <message>
             <source>Downloads</source>
-            <translation>การดาวน์โหลด</translation>
+            <translation>ดาวน์โหลด</translation>
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>ค่าจอดเมฆ</translation>
+            <translation>ไดรฟ์คลาวด์</translation>
         </message>
         <message>
             <source>To</source>
-            <translation>To</translation>
+            <translation>ปลายทาง</translation>
         </message>
         <message>
             <source>Status</source>
@@ -4732,7 +4732,7 @@
         </message>
         <message>
             <source>Queued</source>
-            <translation>ติดต่อ</translation>
+            <translation>อยู่ในคิว</translation>
         </message>
         <message>
             <source>Discard saved download progress</source>
@@ -4907,7 +4907,7 @@
         </message>
         <message>
             <source>Secure storage continuation expired. Reopen Newuser Storage M to retry or recover.</source>
-            <translation>ระยะเวลาเก็บรักษาปลอดภัยหมดแล้ว เปิดDriveFish ให้พยายามใหม่หรือฟื้นตัว</translation>
+            <translation>ระยะเวลาเก็บรักษาปลอดภัยหมดแล้ว เปิดNewuser Storage M ให้พยายามใหม่หรือฟื้นตัว</translation>
         </message>
         <message>
             <source>Unlock interrupted. Try again with Newuser Storage M open and the screen unlocked.</source>
@@ -4918,11 +4918,11 @@
         <name>RememberedSignInPage</name>
         <message>
             <source>Unlock offline storage</source>
-            <translation>เปิดล็อคการเก็บของนอกระบบ</translation>
+            <translation>ปลดล็อกพื้นที่จัดเก็บออฟไลน์</translation>
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>จําการลงทะเบียน</translation>
+            <translation>จดจำการเข้าสู่ระบบ</translation>
         </message>
         <message>
             <source>Secure storage is unavailable.</source>
@@ -4942,7 +4942,7 @@
         </message>
         <message>
             <source>Open Offline files</source>
-            <translation>เปิดไฟล์นอกระบบ</translation>
+            <translation>เปิดไฟล์ออฟไลน์</translation>
         </message>
         <message>
             <source>Reconnect to MEGA</source>
@@ -4954,7 +4954,7 @@
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>ยกเลิกการลงทะเบียนที่บันทึกไว้</translation>
+            <translation>ลบข้อมูลเข้าสู่ระบบที่บันทึกไว้</translation>
         </message>
     </context>
     <context>
@@ -4969,7 +4969,7 @@
         </message>
         <message>
             <source>Save a copy</source>
-            <translation>เก็บสําเนา</translation>
+            <translation>บันทึกสำเนา</translation>
         </message>
         <message>
             <source>Download</source>
@@ -4989,7 +4989,7 @@
         </message>
         <message>
             <source>Downloads</source>
-            <translation>การดาวน์โหลด</translation>
+            <translation>ดาวน์โหลด</translation>
         </message>
         <message>
             <source>Use default folder</source>
@@ -5070,7 +5070,7 @@
         <name>SearchOptionsDialog</name>
         <message>
             <source>Search options</source>
-            <translation>ตัวเลือกค้นหา</translation>
+            <translation>ตัวเลือกการค้นหา</translation>
         </message>
         <message>
             <source>Apply</source>
@@ -5082,7 +5082,7 @@
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>ค่าจอดเมฆ</translation>
+            <translation>ไดรฟ์คลาวด์</translation>
         </message>
         <message>
             <source>Incoming shares</source>
@@ -5158,19 +5158,19 @@
         </message>
         <message>
             <source>1 MiB</source>
-            <translation>1 มิบี</translation>
+            <translation>1 MiB</translation>
         </message>
         <message>
             <source>10 MiB</source>
-            <translation>10 มิบี</translation>
+            <translation>10 MiB</translation>
         </message>
         <message>
             <source>100 MiB</source>
-            <translation>100 มิบ</translation>
+            <translation>100 MiB</translation>
         </message>
         <message>
             <source>1 GiB</source>
-            <translation>1 กิบ</translation>
+            <translation>1 GiB</translation>
         </message>
         <message>
             <source>Colour label</source>
@@ -5237,7 +5237,7 @@
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>ทําให้มีอยู่นอกระบบ</translation>
+            <translation>บันทึกไว้ใช้งานออฟไลน์</translation>
         </message>
         <message>
             <source>Add to favourites</source>
@@ -5249,7 +5249,7 @@
         </message>
         <message>
             <source>Move to Rubbish Bin</source>
-            <translation>ย้ายไปที่ถังขยะ</translation>
+            <translation>ย้ายไปถังขยะ</translation>
         </message>
         <message>
             <source>Restore to original folders</source>
@@ -5280,11 +5280,11 @@
         </message>
         <message>
             <source>Clear</source>
-            <translation>Clear</translation>
+            <translation>ล้าง</translation>
         </message>
         <message>
             <source>Actions</source>
-            <translation>การดําเนินการ</translation>
+            <translation>การดำเนินการ</translation>
         </message>
     </context>
     <context>
@@ -5295,15 +5295,15 @@
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>จําการลงทะเบียน</translation>
+            <translation>จดจำการเข้าสู่ระบบ</translation>
         </message>
         <message>
             <source>Sign out</source>
-            <translation>ลงทะเบียน</translation>
+            <translation>ออกจากระบบ</translation>
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>ยกเลิกการลงทะเบียนที่บันทึกไว้</translation>
+            <translation>ลบข้อมูลเข้าสู่ระบบที่บันทึกไว้</translation>
         </message>
         <message>
             <source>Confirm</source>
@@ -5326,7 +5326,7 @@
         </message>
         <message>
             <source>Copy diagnostic report</source>
-            <translation>สําเนารายงานการวินิจฉัย</translation>
+            <translation>คัดลอกรายงานการวินิจฉัย</translation>
         </message>
         <message>
             <source>Settings</source>
@@ -5334,7 +5334,7 @@
         </message>
         <message>
             <source>Appearance</source>
-            <translation>หน้าตา</translation>
+            <translation>รูปลักษณ์</translation>
         </message>
         <message>
             <source>Storage</source>
@@ -5361,7 +5361,7 @@
         </message>
         <message>
             <source>Copy link</source>
-            <translation>คลิป</translation>
+            <translation>คัดลอกลิงก์</translation>
         </message>
         <message>
             <source>Share link</source>
@@ -5408,7 +5408,7 @@
         </message>
         <message>
             <source>Parent folder</source>
-            <translation>แฟลเดอร์ผู้ปกครอง</translation>
+            <translation>โฟลเดอร์ระดับบน</translation>
         </message>
         <message>
             <source>Retry loading the folder</source>
@@ -5416,11 +5416,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>ก่อนหน้านี้</translation>
+            <translation>ก่อนหน้า</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>ต่อไป</translation>
+            <translation>ถัดไป</translation>
         </message>
         <message>
             <source>Discard shared files</source>
@@ -5446,15 +5446,15 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Default download folder</source>
-            <translation>Default download folder</translation>
+            <translation>โฟลเดอร์ดาวน์โหลดเริ่มต้น</translation>
         </message>
         <message>
             <source>Downloads</source>
-            <translation>การดาวน์โหลด</translation>
+            <translation>ดาวน์โหลด</translation>
         </message>
         <message>
             <source>Default sync folder</source>
-            <translation>Default sync folder</translation>
+            <translation>โฟลเดอร์ซิงค์เริ่มต้น</translation>
         </message>
         <message>
             <source>Documents/Newuser Storage M</source>
@@ -5462,15 +5462,15 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Reset default folders</source>
-            <translation>Reset default folders</translation>
+            <translation>คืนค่าโฟลเดอร์เริ่มต้น</translation>
         </message>
         <message>
             <source>Offline storage</source>
-            <translation>การเก็บของนอกระบบ</translation>
+            <translation>พื้นที่จัดเก็บออฟไลน์</translation>
         </message>
         <message>
             <source>Unlock offline storage</source>
-            <translation>เปิดล็อคการเก็บของนอกระบบ</translation>
+            <translation>ปลดล็อกพื้นที่จัดเก็บออฟไลน์</translation>
         </message>
         <message>
             <source>Transfers</source>
@@ -5524,7 +5524,7 @@ Close and reopen the app.</source>
         <name>SyncConfigDialog</name>
         <message>
             <source>Camera backup</source>
-            <translation>คอมเมร่าสํารอง</translation>
+            <translation>สำรองข้อมูลกล้อง</translation>
         </message>
         <message>
             <source>Set up sync</source>
@@ -5540,7 +5540,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Two-way sync</source>
-            <translation>การสอดคล้องทางสอง</translation>
+            <translation>ซิงค์สองทาง</translation>
         </message>
         <message>
             <source>Upload-only folder backup</source>
@@ -5548,11 +5548,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>ซินคอนแกร่งเพียงการดาวน์โหลด</translation>
+            <translation>ซิงค์ด้วยการดาวน์โหลดเท่านั้น</translation>
         </message>
         <message>
             <source>Choose device or memory card folder</source>
-            <translation>Choose device or memory card folder</translation>
+            <translation>เลือกโฟลเดอร์บนอุปกรณ์หรือการ์ดหน่วยความจำ</translation>
         </message>
         <message>
             <source>Camera roll</source>
@@ -5745,7 +5745,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>5–1440 minutes</source>
-            <translation>5  ⁇  1440 นาที</translation>
+            <translation>5–1440 นาที</translation>
         </message>
         <message>
             <source>Wi-Fi only for automatic runs</source>
@@ -5757,7 +5757,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>*.tmp, cache, thumbs-*</source>
-            <translation>*Tmp, เคลช์, ไหล่นิ้ว*</translation>
+            <translation>*.tmp, cache, thumbs-*</translation>
         </message>
         <message>
             <source>Camera backup only while charging</source>
@@ -5807,7 +5807,7 @@ Close and reopen the app.</source>
         <name>SyncSettingsPage</name>
         <message>
             <source>Sync and backup</source>
-            <translation>ซินคอนและสํารอง</translation>
+            <translation>ซิงค์และสำรองข้อมูล</translation>
         </message>
         <message>
             <source>Automatic sync</source>
@@ -5850,11 +5850,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Camera backup</source>
-            <translation>คอมเมร่าสํารอง</translation>
+            <translation>สำรองข้อมูลกล้อง</translation>
         </message>
         <message>
             <source>Sync and backup</source>
-            <translation>ซินคอนและสํารอง</translation>
+            <translation>ซิงค์และสำรองข้อมูล</translation>
         </message>
         <message>
             <source>Browse Drive from Files</source>
@@ -5862,7 +5862,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>ซินคอนแกร่งเพียงการดาวน์โหลด</translation>
+            <translation>ซิงค์ด้วยการดาวน์โหลดเท่านั้น</translation>
         </message>
         <message>
             <source>%1 conflicts to review</source>
@@ -5878,19 +5878,19 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Two-way sync</source>
-            <translation>การสอดคล้องทางสอง</translation>
+            <translation>ซิงค์สองทาง</translation>
         </message>
         <message>
             <source>Sync now</source>
-            <translation>สอนคล้องตอนนี้</translation>
+            <translation>ซิงค์ตอนนี้</translation>
         </message>
         <message>
             <source>Open local folder</source>
-            <translation>เปิดโฟลเดอร์ในพื้นที่</translation>
+            <translation>เปิดโฟลเดอร์ในเครื่อง</translation>
         </message>
         <message>
             <source>Open cloud folder</source>
-            <translation>เปิดโฟลเดอร์เมฆ</translation>
+            <translation>เปิดโฟลเดอร์บนคลาวด์</translation>
         </message>
         <message>
             <source>Camera backup options</source>
@@ -6010,7 +6010,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Clear transfer history</source>
-            <translation>ประวัติการโอนเงินชัดเจน</translation>
+            <translation>ล้างประวัติการถ่ายโอน</translation>
         </message>
         <message>
             <source>Clearing transfer history</source>
@@ -6022,31 +6022,31 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Queue</source>
-            <translation>ติดต่อ</translation>
+            <translation>คิว</translation>
         </message>
         <message>
             <source>History</source>
-            <translation>ประวัติศาสตร์</translation>
+            <translation>ประวัติ</translation>
         </message>
         <message>
             <source>Transfer type</source>
-            <translation>Transfer type</translation>
+            <translation>ประเภทการถ่ายโอน</translation>
         </message>
         <message>
             <source>All transfers</source>
-            <translation>All transfers</translation>
+            <translation>การถ่ายโอนทั้งหมด</translation>
         </message>
         <message>
             <source>Downloads</source>
-            <translation>การดาวน์โหลด</translation>
+            <translation>ดาวน์โหลด</translation>
         </message>
         <message>
             <source>Uploads</source>
-            <translation>Uploads</translation>
+            <translation>อัปโหลด</translation>
         </message>
         <message>
             <source>Filter by filename</source>
-            <translation>Filter by filename</translation>
+            <translation>กรองตามชื่อไฟล์</translation>
         </message>
         <message>
             <source>Current transfer</source>
@@ -6062,7 +6062,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Cancel transfer</source>
-            <translation>ยกเลิกการโอน</translation>
+            <translation>ยกเลิกการถ่ายโอน</translation>
         </message>
         <message>
             <source>The download will continue when the connection returns.</source>
@@ -6090,11 +6090,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Queued</source>
-            <translation>ติดต่อ</translation>
+            <translation>อยู่ในคิว</translation>
         </message>
         <message>
             <source>No matching transfers.</source>
-            <translation>No matching transfers.</translation>
+            <translation>ไม่มีรายการถ่ายโอนที่ตรงกับตัวกรอง</translation>
         </message>
         <message>
             <source>Finished transfers appear here.</source>
@@ -6102,7 +6102,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>No files in the queue.</source>
-            <translation>ไม่มีไฟล์ในแถว</translation>
+            <translation>ไม่มีไฟล์ในคิว</translation>
         </message>
         <message>
             <source>Unlock offline storage to use the transfer queue.</source>
@@ -6121,7 +6121,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Refresh</source>
-            <translation>อารมณ์ใหม่</translation>
+            <translation>รีเฟรช</translation>
         </message>
         <message>
             <source>Upload to shared folder</source>
@@ -6149,11 +6149,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Deselect this folder</source>
-            <translation>Deselect this folder</translation>
+            <translation>ยกเลิกการเลือกโฟลเดอร์นี้</translation>
         </message>
         <message>
             <source>Select this folder</source>
-            <translation>Select this folder</translation>
+            <translation>เลือกโฟลเดอร์นี้</translation>
         </message>
         <message>
             <source>Files and folders</source>
@@ -6165,11 +6165,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Select a file up to 8 GiB.</source>
-            <translation>Select a file up to 8 GiB.</translation>
+            <translation>เลือกไฟล์ขนาดไม่เกิน 8 GiB</translation>
         </message>
         <message>
             <source>Open a folder to browse it, or tap its selection icon.</source>
-            <translation>Open a folder to browse it, or tap its selection icon.</translation>
+            <translation>เปิดโฟลเดอร์เพื่อดูเนื้อหา หรือแตะไอคอนเลือกเพื่อเลือกโฟลเดอร์</translation>
         </message>
         <message>
             <source>Clear %1 selected</source>
@@ -6181,11 +6181,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Deselect folder</source>
-            <translation>Deselect folder</translation>
+            <translation>ยกเลิกการเลือกโฟลเดอร์</translation>
         </message>
         <message>
             <source>Select folder</source>
-            <translation>Select folder</translation>
+            <translation>เลือกโฟลเดอร์</translation>
         </message>
     </context>
     <context>
@@ -6220,11 +6220,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Previous</source>
-            <translation>ก่อนหน้านี้</translation>
+            <translation>ก่อนหน้า</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>ต่อไป</translation>
+            <translation>ถัดไป</translation>
         </message>
     </context>
     <context>

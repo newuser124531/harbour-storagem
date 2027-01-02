@@ -5,7 +5,7 @@
         <name>AboutPage</name>
         <message>
             <source>An unofficial Sailfish OS client for MEGA cloud storage.</source>
-            <translation>Um cliente não oficial para Sailfish OS para o armazenamento na nuvem da MEGA.</translation>
+            <translation>Cliente não oficial da MEGA para Sailfish OS.</translation>
         </message>
         <message>
             <source>MEGA Terms of Service</source>
@@ -60,7 +60,7 @@
         </message>
         <message>
             <source>Reset with recovery key</source>
-            <translation>Redefinir com a chave de recuperação</translation>
+            <translation>Repor com a chave de recuperação</translation>
         </message>
         <message>
             <source>Confirm email address</source>
@@ -76,7 +76,7 @@
         </message>
         <message>
             <source>Reset password</source>
-            <translation>Redefinir a palavra-passe</translation>
+            <translation>Repor palavra-passe</translation>
         </message>
         <message>
             <source>Confirm account</source>
@@ -99,7 +99,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Atualizar</translation>
+            <translation>Actualizar</translation>
         </message>
         <message>
             <source>Contacts and notifications</source>
@@ -107,7 +107,7 @@
         </message>
         <message>
             <source>Show</source>
-            <translation>- Mostra</translation>
+            <translation>Mostrar</translation>
         </message>
         <message>
             <source>Contacts</source>
@@ -115,11 +115,11 @@
         </message>
         <message>
             <source>Received invitations</source>
-            <translation>Convidados recebidos</translation>
+            <translation>Convites recebidos</translation>
         </message>
         <message>
             <source>Sent invitations</source>
-            <translation>Convite enviado</translation>
+            <translation>Convites enviados</translation>
         </message>
         <message>
             <source>Notifications</source>
@@ -135,7 +135,7 @@
         </message>
         <message>
             <source>Removing contact</source>
-            <translation>Remover o contacto</translation>
+            <translation>A remover o contacto</translation>
         </message>
         <message>
             <source>Accept</source>
@@ -143,27 +143,27 @@
         </message>
         <message>
             <source>Decline</source>
-            <translation>Declínio</translation>
+            <translation>Recusar</translation>
         </message>
         <message>
             <source>Declining invitation</source>
-            <translation>Recusar o convite</translation>
+            <translation>A recusar o convite</translation>
         </message>
         <message>
             <source>Ignore</source>
-            <translation>Ignora</translation>
+            <translation>Ignorar</translation>
         </message>
         <message>
             <source>Send reminder</source>
-            <translation>Envia um lembrete</translation>
+            <translation>Enviar lembrete</translation>
         </message>
         <message>
             <source>Withdraw invitation</source>
-            <translation>Retire o convite</translation>
+            <translation>Retirar convite</translation>
         </message>
         <message>
             <source>Withdrawing invitation</source>
-            <translation>Retirando o convite</translation>
+            <translation>A retirar o convite</translation>
         </message>
         <message>
             <source>Previous</source>
@@ -175,7 +175,7 @@
         </message>
         <message>
             <source>Nothing to show</source>
-            <translation>Não há nada para mostrar .</translation>
+            <translation>Não há nada para mostrar.</translation>
         </message>
     </context>
     <context>
@@ -194,7 +194,7 @@
         </message>
         <message>
             <source>Storage usage not loaded</source>
-            <translation>Utilização de armazenamento não carregada</translation>
+            <translation>Utilização do armazenamento ainda indisponível</translation>
         </message>
     </context>
     <context>
@@ -209,23 +209,23 @@
         </message>
         <message>
             <source>Enabled</source>
-            <translation>Ativado</translation>
+            <translation>Activado</translation>
         </message>
         <message>
             <source>Disabled</source>
-            <translation>Desativado</translation>
+            <translation>Desactivado</translation>
         </message>
         <message>
             <source>Status unavailable</source>
-            <translation>Status não disponível</translation>
+            <translation>Estado indisponível</translation>
         </message>
         <message>
             <source>Set up authenticator</source>
-            <translation>Configurar autenticador</translation>
+            <translation>Configurar o autenticador</translation>
         </message>
         <message>
             <source>Enter this key in your authenticator app, then enter its six-digit code.</source>
-            <translation>Introduza esta chave no seu aplicação de autenticação, e depois introduza o código de seis dígitos.</translation>
+            <translation>Introduza esta chave na aplicação de autenticação. Em seguida, introduza o código de seis dígitos.</translation>
         </message>
         <message>
             <source>Authentication code</source>
@@ -233,11 +233,11 @@
         </message>
         <message>
             <source>Turn off two-factor authentication</source>
-            <translation>Desativar a autenticação de dois fatores</translation>
+            <translation>Desactivar a autenticação de dois fatores</translation>
         </message>
         <message>
             <source>Enable two-factor authentication</source>
-            <translation>Ativar a autenticação de dois fatores</translation>
+            <translation>Activar a autenticação de dois fatores</translation>
         </message>
         <message>
             <source>Change password</source>
@@ -245,7 +245,7 @@
         </message>
         <message>
             <source>Current password</source>
-            <translation>Palavra-passe atual</translation>
+            <translation>Palavra-passe actual</translation>
         </message>
         <message>
             <source>New password</source>
@@ -260,19 +260,19 @@
         <name>AccountSessionsPage</name>
         <message>
             <source>Active MEGA sessions</source>
-            <translation>Sessões MEGA ativas</translation>
+            <translation>Sessões MEGA activas</translation>
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Atualizar</translation>
+            <translation>Actualizar</translation>
         </message>
         <message>
             <source>Sign out this session</source>
-            <translation>Assine esta sessão</translation>
+            <translation>Terminar esta sessão</translation>
         </message>
         <message>
             <source>Signing out session</source>
-            <translation>A assinatura da sessão</translation>
+            <translation>A terminar a sessão</translation>
         </message>
         <message>
             <source>This session</source>
@@ -283,7 +283,7 @@
         <name>AlbumNameDialog</name>
         <message>
             <source>Rename album</source>
-            <translation>Renomear álbum</translation>
+            <translation>Mudar o nome do álbum</translation>
         </message>
         <message>
             <source>New album</source>
@@ -318,11 +318,11 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Atualizar</translation>
+            <translation>Actualizar</translation>
         </message>
         <message>
             <source>Deleting album</source>
-            <translation>Exclusão de álbum</translation>
+            <translation>A eliminar o álbum</translation>
         </message>
         <message>
             <source>Rename</source>
@@ -330,19 +330,19 @@
         </message>
         <message>
             <source>Share public album link</source>
-            <translation>Compartilhar link público de álbum</translation>
+            <translation>Partilhar ligação pública do álbum</translation>
         </message>
         <message>
             <source>Remove public album link</source>
-            <translation>Remover link de álbum público</translation>
+            <translation>Remover ligação pública do álbum</translation>
         </message>
         <message>
             <source>Removing album link</source>
-            <translation>Remover link de álbum</translation>
+            <translation>A remover a ligação do álbum</translation>
         </message>
         <message>
             <source>Delete album</source>
-            <translation>Excluir álbum</translation>
+            <translation>Eliminar álbum</translation>
         </message>
         <message>
             <source>Previous</source>
@@ -354,11 +354,11 @@
         </message>
         <message>
             <source>No albums</source>
-            <translation>Não há álbuns .</translation>
+            <translation>Não há álbuns.</translation>
         </message>
         <message>
             <source>Pull down to create an album.</source>
-            <translation>Desça para criar um álbum.</translation>
+            <translation>Puxe para baixo para criar um álbum.</translation>
         </message>
     </context>
     <context>
@@ -373,7 +373,7 @@
         </message>
         <message>
             <source>Current app passcode</source>
-            <translation>Código de acesso atual</translation>
+            <translation>Código de acesso actual</translation>
         </message>
         <message>
             <source>New app passcode</source>
@@ -396,7 +396,7 @@
         <name>AppUnlock</name>
         <message>
             <source>Unlock Newuser Storage M</source>
-            <translation>Desbloquear o Newuser Storage M</translation>
+            <translation>Desbloquear Newuser Storage M</translation>
         </message>
         <message>
             <source>App passcode</source>
@@ -411,11 +411,11 @@
         <name>AppearancePage</name>
         <message>
             <source>Appearance</source>
-            <translation>Aspeto</translation>
+            <translation>Aspecto</translation>
         </message>
         <message>
             <source>Preview</source>
-            <translation>Pré-visualizar</translation>
+            <translation>Pré-visualização</translation>
         </message>
         <message>
             <source>Documents</source>
@@ -427,19 +427,19 @@
         </message>
         <message>
             <source>Background</source>
-            <translation>História</translation>
+            <translation>Fundo</translation>
         </message>
         <message>
             <source>Sailfish Ambience</source>
-            <translation>Ambiente de mariscos</translation>
+            <translation>Ambiente Sailfish</translation>
         </message>
         <message>
             <source>Plain</source>
-            <translation>- Não.</translation>
+            <translation>Simples</translation>
         </message>
         <message>
             <source>List density</source>
-            <translation>Densidade de lista</translation>
+            <translation>Densidade da lista</translation>
         </message>
         <message>
             <source>Compact</source>
@@ -447,7 +447,7 @@
         </message>
         <message>
             <source>Standard</source>
-            <translation>Padrão</translation>
+            <translation>Normal</translation>
         </message>
         <message>
             <source>Comfortable</source>
@@ -491,18 +491,18 @@
         </message>
         <message>
             <source>Grid view in Drive</source>
-            <translation>Vista da grade no Drive</translation>
+            <translation>Vista em grelha no disco na nuvem</translation>
         </message>
     </context>
     <context>
         <name>CloudAccountPage</name>
         <message>
             <source>Refresh account</source>
-            <translation>Conta de atualização</translation>
+            <translation>Conta de actualização</translation>
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Lembrem-se de fazer o login</translation>
+            <translation>Memorizar início de sessão</translation>
         </message>
         <message>
             <source>Saved on this device</source>
@@ -510,7 +510,7 @@
         </message>
         <message>
             <source>Active MEGA sessions</source>
-            <translation>Sessões MEGA ativas</translation>
+            <translation>Sessões MEGA activas</translation>
         </message>
         <message>
             <source>Device Centre</source>
@@ -538,7 +538,7 @@
         </message>
         <message>
             <source>Not saved</source>
-            <translation>Não salvado</translation>
+            <translation>Não guardado</translation>
         </message>
         <message>
             <source>App passcode</source>
@@ -546,11 +546,11 @@
         </message>
         <message>
             <source>Enabled</source>
-            <translation>Ativado</translation>
+            <translation>Activado</translation>
         </message>
         <message>
             <source>Disabled</source>
-            <translation>Desativado</translation>
+            <translation>Desactivado</translation>
         </message>
     </context>
     <context>
@@ -565,19 +565,19 @@
         </message>
         <message>
             <source>Invite to folder</source>
-            <translation>Convite para o carregamento</translation>
+            <translation>Convidar para a pasta</translation>
         </message>
         <message>
             <source>Open link</source>
-            <translation>Linque aberto</translation>
+            <translation>Abrir ligação</translation>
         </message>
         <message>
             <source>Send invitation</source>
-            <translation>Envie um convite</translation>
+            <translation>Enviar convite</translation>
         </message>
         <message>
             <source>Public MEGA file or folder link</source>
-            <translation>Links de ficheiro ou pasta MEGA público</translation>
+            <translation>Ligação pública da MEGA para um ficheiro ou pasta</translation>
         </message>
         <message>
             <source>Email address</source>
@@ -589,7 +589,7 @@
         </message>
         <message>
             <source>Link password</source>
-            <translation>Password de ligação</translation>
+            <translation>Palavra-passe da ligação</translation>
         </message>
         <message>
             <source>Access</source>
@@ -619,11 +619,11 @@
         <name>CloudFileRow</name>
         <message>
             <source>Selected</source>
-            <translation>Selecionado</translation>
+            <translation>Seleccionado</translation>
         </message>
         <message>
             <source>Select items</source>
-            <translation>Selecionar itens</translation>
+            <translation>Seleccionar itens</translation>
         </message>
         <message>
             <source>Folder access</source>
@@ -631,7 +631,7 @@
         </message>
         <message>
             <source>Open public link</source>
-            <translation>Links públicos abertos</translation>
+            <translation>Abrir ligação pública</translation>
         </message>
         <message>
             <source>Details</source>
@@ -639,11 +639,11 @@
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>Ver cópia offline</translation>
+            <translation>Ver cópia guardada</translation>
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>Disponibilizar offline</translation>
+            <translation>Guardar na aplicação</translation>
         </message>
         <message>
             <source>MEGA link</source>
@@ -655,26 +655,26 @@
         </message>
         <message>
             <source>Available offline</source>
-            <translation>Disponível offline</translation>
+            <translation>Guardado na aplicação</translation>
         </message>
         <message>
             <source>%1 · Offline</source>
-            <translation>%1 · Offline</translation>
+            <translation>%1 · No dispositivo</translation>
         </message>
         <message>
             <source>Actions for %1</source>
-            <translation>Ações para o montante de %1</translation>
+            <translation>Acções para o montante de %1</translation>
         </message>
     </context>
     <context>
         <name>CloudGridTile</name>
         <message>
             <source>Selected</source>
-            <translation>Selecionado</translation>
+            <translation>Seleccionado</translation>
         </message>
         <message>
             <source>Select items</source>
-            <translation>Selecionar itens</translation>
+            <translation>Seleccionar itens</translation>
         </message>
         <message>
             <source>Details</source>
@@ -682,11 +682,11 @@
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>Ver cópia offline</translation>
+            <translation>Ver cópia guardada</translation>
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>Disponibilizar offline</translation>
+            <translation>Guardar na aplicação</translation>
         </message>
         <message>
             <source>More actions</source>
@@ -694,22 +694,22 @@
         </message>
         <message>
             <source>Actions for %1</source>
-            <translation>Ações para o montante de %1</translation>
+            <translation>Acções para o montante de %1</translation>
         </message>
         <message>
             <source>Available offline</source>
-            <translation>Disponível offline</translation>
+            <translation>Guardado na aplicação</translation>
         </message>
     </context>
     <context>
         <name>CloudWorkspace</name>
         <message>
             <source>Select up to %1 items</source>
-            <translation>Selecionar até %1 itens</translation>
+            <translation>Seleccionar até %1 itens</translation>
         </message>
         <message>
             <source>Select all</source>
-            <translation>Selecionar tudo</translation>
+            <translation>Seleccionar tudo</translation>
         </message>
         <message>
             <source>Favourites</source>
@@ -721,7 +721,7 @@
         </message>
         <message>
             <source>Shared</source>
-            <translation>Partilhado</translation>
+            <translation>Partilhas</translation>
         </message>
         <message>
             <source>Rubbish Bin</source>
@@ -741,7 +741,7 @@
         </message>
         <message>
             <source>Move within shared folder</source>
-            <translation>Mover dentro da pasta compartilhada</translation>
+            <translation>Mover dentro da pasta partilhada</translation>
         </message>
         <message>
             <source>Upload destination</source>
@@ -749,19 +749,19 @@
         </message>
         <message>
             <source>Camera backup destination</source>
-            <translation>Destino de backup da câmera</translation>
+            <translation>Destino da cópia de segurança da câmara</translation>
         </message>
         <message>
             <source>%1 selected</source>
-            <translation>%1 selecionado</translation>
+            <translation>Selecção: %1</translation>
         </message>
         <message>
             <source>Use this folder</source>
-            <translation>Use esta pasta</translation>
+            <translation>Usar esta pasta</translation>
         </message>
         <message>
             <source>Search files</source>
-            <translation>Ficheiros de busca</translation>
+            <translation>Pesquisar ficheiros</translation>
         </message>
         <message>
             <source>Upload</source>
@@ -769,15 +769,15 @@
         </message>
         <message>
             <source>Offline</source>
-            <translation>Offline</translation>
+            <translation>No dispositivo</translation>
         </message>
         <message>
             <source>Select items</source>
-            <translation>Selecionar itens</translation>
+            <translation>Seleccionar itens</translation>
         </message>
         <message>
             <source>Search cloud drive</source>
-            <translation>Pesquisa em nuvem</translation>
+            <translation>Pesquisar no disco na nuvem</translation>
         </message>
         <message>
             <source>All</source>
@@ -801,11 +801,11 @@
         </message>
         <message>
             <source>Incoming</source>
-            <translation>Entrando</translation>
+            <translation>Partilhadas consigo</translation>
         </message>
         <message>
             <source>Outgoing</source>
-            <translation>Saídas</translation>
+            <translation>Partilhadas por si</translation>
         </message>
         <message>
             <source>Links</source>
@@ -829,31 +829,31 @@
         </message>
         <message>
             <source>Cancel copy or move</source>
-            <translation>Cancelar cópia ou movimento</translation>
+            <translation>Cancelar a cópia ou a deslocação</translation>
         </message>
         <message>
             <source>Review pending upload</source>
-            <translation>Revisão pendente de upload</translation>
+            <translation>Rever carregamento pendente</translation>
         </message>
         <message>
             <source>Enter a filename to search.</source>
-            <translation>Introduza um nome de ficheiro para procurar.</translation>
+            <translation>Introduza um nome de ficheiro para pesquisar.</translation>
         </message>
         <message>
             <source>No matching files</source>
-            <translation>Não há ficheiros correspondentes</translation>
+            <translation>Não foram encontrados ficheiros</translation>
         </message>
         <message>
             <source>No folders shared with you.</source>
-            <translation>Não há pastas compartilhadas contigo.</translation>
+            <translation>Não há pastas partilhadas consigo.</translation>
         </message>
         <message>
             <source>You haven’t shared any folders.</source>
-            <translation>Não compartilhou nenhuma pasta.</translation>
+            <translation>Ainda não partilhou pastas.</translation>
         </message>
         <message>
             <source>You haven’t created any public links.</source>
-            <translation>Não criaste nenhum link público.</translation>
+            <translation>Ainda não criou ligações públicas.</translation>
         </message>
         <message>
             <source>Nothing here yet.</source>
@@ -861,7 +861,7 @@
         </message>
         <message>
             <source>Pull down to retry.</source>
-            <translation>Pára para tentar de novo.</translation>
+            <translation>Puxe para baixo para tentar novamente.</translation>
         </message>
         <message>
             <source>Previous</source>
@@ -880,15 +880,15 @@
         <name>ContactSecurityPage</name>
         <message>
             <source>Contact fingerprint</source>
-            <translation>Impressão digital de contacto</translation>
+            <translation>Impressão digital do contacto</translation>
         </message>
         <message>
             <source>Verified</source>
-            <translation>Verificados</translation>
+            <translation>Verificado</translation>
         </message>
         <message>
             <source>Ask your contact for their fingerprint over a channel you already trust. Enter it here to verify it.</source>
-            <translation>Peça ao seu contacto para obter a impressão digital através de um canal em que já confia. Entra aqui para verificar.</translation>
+            <translation>Peça a impressão digital ao seu contacto através de um canal em que já confie. Introduza-a aqui para a verificar.</translation>
         </message>
         <message>
             <source>Fingerprint from your contact</source>
@@ -903,15 +903,15 @@
         <name>CoverPage</name>
         <message>
             <source>Sync and backup</source>
-            <translation>Sincronização e backup</translation>
+            <translation>Sincronização e cópias de segurança</translation>
         </message>
         <message>
             <source>Downloading</source>
-            <translation>Descarregamento</translation>
+            <translation>A descarregar</translation>
         </message>
         <message>
             <source>Uploading</source>
-            <translation>Carregamento</translation>
+            <translation>A carregar</translation>
         </message>
         <message>
             <source>Cloud drive</source>
@@ -922,7 +922,7 @@
         <name>CreatePage</name>
         <message>
             <source>Add to cloud drive</source>
-            <translation>Adicionar ao disco em nuvem</translation>
+            <translation>Adicionar ao disco na nuvem</translation>
         </message>
         <message>
             <source>New folder</source>
@@ -930,22 +930,22 @@
         </message>
         <message>
             <source>Upload file</source>
-            <translation>Facultativo de upload</translation>
+            <translation>Carregar ficheiro</translation>
         </message>
     </context>
     <context>
         <name>DeviceCentrePage</name>
         <message>
             <source>Pausing backup</source>
-            <translation>Pausa de apoio</translation>
+            <translation>A pôr a cópia de segurança em pausa</translation>
         </message>
         <message>
             <source>Resuming backup</source>
-            <translation>Reinicialização de apoio</translation>
+            <translation>A retomar a cópia de segurança</translation>
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Atualizar</translation>
+            <translation>Actualizar</translation>
         </message>
         <message>
             <source>Previous</source>
@@ -953,7 +953,7 @@
         </message>
         <message>
             <source>Next</source>
-            <translation>Próximo</translation>
+            <translation>Seguinte</translation>
         </message>
         <message>
             <source>Device Centre</source>
@@ -981,23 +981,23 @@
         </message>
         <message>
             <source>Temporarily disabled</source>
-            <translation>Temporariamente desativado</translation>
+            <translation>Temporariamente desactivado</translation>
         </message>
         <message>
             <source>Disabled</source>
-            <translation>Desativado</translation>
+            <translation>Desactivado</translation>
         </message>
         <message>
             <source>Uploads paused</source>
-            <translation>Carregamentos pausa</translation>
+            <translation>Carregamentos em pausa</translation>
         </message>
         <message>
             <source>Downloads paused</source>
-            <translation>Downloads pausa</translation>
+            <translation>Descargas em pausa</translation>
         </message>
         <message>
             <source>Paused</source>
-            <translation>Pausa</translation>
+            <translation>Em pausa</translation>
         </message>
         <message>
             <source>Removed</source>
@@ -1005,7 +1005,7 @@
         </message>
         <message>
             <source>No registered device backups</source>
-            <translation>Nenhum backup de dispositivo registrado</translation>
+            <translation>Sem cópias de segurança de dispositivos registadas</translation>
         </message>
     </context>
     <context>
@@ -1016,11 +1016,11 @@
         </message>
         <message>
             <source>Use this folder</source>
-            <translation>Use esta pasta</translation>
+            <translation>Usar esta pasta</translation>
         </message>
         <message>
             <source>Up one folder</source>
-            <translation>Um dos pastas</translation>
+            <translation>Subir uma pasta</translation>
         </message>
     </context>
     <context>
@@ -1031,7 +1031,7 @@
         </message>
         <message>
             <source>Downloads</source>
-            <translation>Transferências</translation>
+            <translation>Descargas</translation>
         </message>
         <message>
             <source>Documents</source>
@@ -1059,18 +1059,18 @@
         </message>
         <message>
             <source>Public</source>
-            <translation>Público</translation>
+            <translation>Pasta pública</translation>
         </message>
     </context>
     <context>
         <name>DriveFilesPage</name>
         <message>
             <source>Browse Drive from Files</source>
-            <translation>Aceder à Drive nos Ficheiros</translation>
+            <translation>Aceder ao disco na aplicação Ficheiros</translation>
         </message>
         <message>
             <source>Live MEGA Drive</source>
-            <translation>Acesso direto à Drive da MEGA</translation>
+            <translation>Acesso directo ao disco MEGA</translation>
         </message>
         <message>
             <source>Copy folder path</source>
@@ -1082,7 +1082,7 @@
         </message>
         <message>
             <source>Open local folder</source>
-            <translation>Abre o pastel local</translation>
+            <translation>Abrir pasta local</translation>
         </message>
         <message>
             <source>Sync now</source>
@@ -1090,7 +1090,7 @@
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>Sincronização apenas para download</translation>
+            <translation>Sincronização só para descarregar</translation>
         </message>
         <message>
             <source>Choose cloud folder</source>
@@ -1101,7 +1101,7 @@
         <name>DrivePullDownMenu</name>
         <message>
             <source>Select items</source>
-            <translation>Selecionar itens</translation>
+            <translation>Seleccionar itens</translation>
         </message>
         <message>
             <source>New folder</source>
@@ -1109,19 +1109,19 @@
         </message>
         <message>
             <source>Sort and view</source>
-            <translation>Sortamento e visualização</translation>
+            <translation>Ordenação e apresentação</translation>
         </message>
         <message>
             <source>Folder actions</source>
-            <translation>Ações da pasta</translation>
+            <translation>Acções da pasta</translation>
         </message>
         <message>
             <source>Search shared files</source>
-            <translation>Pesquisar ficheiros compartilhados</translation>
+            <translation>Pesquisar ficheiros partilhados</translation>
         </message>
         <message>
             <source>Upload to shared folder</source>
-            <translation>Carregar na pasta compartilhada</translation>
+            <translation>Carregar para a pasta partilhada</translation>
         </message>
         <message>
             <source>Empty Rubbish Bin</source>
@@ -1137,7 +1137,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Atualizar</translation>
+            <translation>Actualizar</translation>
         </message>
         <message>
             <source>Clear selection</source>
@@ -1145,11 +1145,11 @@
         </message>
         <message>
             <source>Actions</source>
-            <translation>Ações</translation>
+            <translation>Acções</translation>
         </message>
         <message>
             <source>Exit selection</source>
-            <translation>Seleção de saída</translation>
+            <translation>Sair da selecção</translation>
         </message>
     </context>
     <context>
@@ -1164,7 +1164,7 @@
         </message>
         <message>
             <source>Shared</source>
-            <translation>Partilhado</translation>
+            <translation>Partilhas</translation>
         </message>
         <message>
             <source>Rubbish Bin</source>
@@ -1191,7 +1191,7 @@
         </message>
         <message>
             <source>Display name</source>
-            <translation>Nome do ecrã</translation>
+            <translation>Nome a apresentar</translation>
         </message>
         <message>
             <source>Description</source>
@@ -1199,30 +1199,30 @@
         </message>
         <message>
             <source>Expiry in UTC</source>
-            <translation>Expirar em UTC</translation>
+            <translation>Data de expiração em UTC</translation>
         </message>
         <message>
             <source>YYYY-MM-DDThh:mm:ssZ</source>
-            <translation>A partir de agora, a Comissão irá apresentar um relatório sobre o impacto da política agrícola comum.</translation>
+            <translation>YYYY-MM-DDThh:mm:ssZ</translation>
         </message>
         <message>
             <source>Maximum file size in bytes</source>
-            <translation>Tamanho máximo de ficheiro em bytes</translation>
+            <translation>Tamanho máximo do ficheiro em bytes</translation>
         </message>
         <message>
             <source>No file size limit</source>
-            <translation>Não há limite de tamanho do ficheiro</translation>
+            <translation>Sem limite de tamanho por ficheiro</translation>
         </message>
         <message>
             <source>Accept files only</source>
-            <translation>Só aceitam ficheiros</translation>
+            <translation>Aceitar apenas ficheiros</translation>
         </message>
     </context>
     <context>
         <name>EditNodeDetailsDialog</name>
         <message>
             <source>Edit details</source>
-            <translation>Edição de detalhes</translation>
+            <translation>Editar detalhes</translation>
         </message>
         <message>
             <source>Description</source>
@@ -1230,11 +1230,11 @@
         </message>
         <message>
             <source>Colour label</source>
-            <translation>Rótulo de cor</translation>
+            <translation>Etiqueta de cor</translation>
         </message>
         <message>
             <source>None</source>
-            <translation>Não há nenhum</translation>
+            <translation>Nenhum</translation>
         </message>
         <message>
             <source>Red</source>
@@ -1262,7 +1262,7 @@
         </message>
         <message>
             <source>Grey</source>
-            <translation>- Cinza.</translation>
+            <translation>Cinzento</translation>
         </message>
     </context>
     <context>
@@ -1285,23 +1285,23 @@
         </message>
         <message>
             <source>Sort and view</source>
-            <translation>Sortamento e visualização</translation>
+            <translation>Ordenação e apresentação</translation>
         </message>
         <message>
             <source>Restore item</source>
-            <translation>Restaurar o item</translation>
+            <translation>Restaurar item</translation>
         </message>
         <message>
             <source>Restore to cloud root</source>
-            <translation>Restaurar a raiz de nuvem</translation>
+            <translation>Restaurar na raiz do disco na nuvem</translation>
         </message>
         <message>
             <source>Download file</source>
-            <translation>Facultativo de download</translation>
+            <translation>Descarregar ficheiro</translation>
         </message>
         <message>
             <source>Cancel transfer</source>
-            <translation>Anulação da transferência</translation>
+            <translation>Cancelar transferência</translation>
         </message>
         <message>
             <source>Empty Rubbish Bin</source>
@@ -1309,11 +1309,11 @@
         </message>
         <message>
             <source>Delete permanently</source>
-            <translation>Apagar definitivamente</translation>
+            <translation>Eliminar definitivamente</translation>
         </message>
         <message>
             <source>Restore selected items</source>
-            <translation>Restaurar os itens selecionados</translation>
+            <translation>Restaurar os itens seleccionados</translation>
         </message>
         <message>
             <source>Move to Rubbish Bin</source>
@@ -1329,7 +1329,7 @@
         </message>
         <message>
             <source>Confirm</source>
-            <translation>Confirmação</translation>
+            <translation>Confirmar</translation>
         </message>
         <message>
             <source>Name</source>
@@ -1341,11 +1341,11 @@
         </message>
         <message>
             <source>Name A–Z</source>
-            <translation>Nome A ⁇ Z</translation>
+            <translation>Nome A–Z</translation>
         </message>
         <message>
             <source>Name Z–A</source>
-            <translation>Nome Z ⁇ A</translation>
+            <translation>Nome Z–A</translation>
         </message>
         <message>
             <source>Size</source>
@@ -1373,51 +1373,51 @@
         </message>
         <message>
             <source>Move %1 items to Rubbish Bin?</source>
-            <translation>Mover %1 itens para o lixo?</translation>
+            <translation>Mover %1 itens para o Lixo?</translation>
         </message>
         <message>
             <source>You can restore this item from Rubbish Bin.</source>
-            <translation>Podes recuperar este item do lixo.</translation>
+            <translation>Pode restaurar este item a partir do Lixo.</translation>
         </message>
         <message>
             <source>Permanently delete this item for everyone with access to the share?</source>
-            <translation>Eliminar permanentemente este item para todos com acesso à participação?</translation>
+            <translation>Eliminar definitivamente este item para todas as pessoas com acesso à partilha?</translation>
         </message>
         <message>
             <source>Restore this item to its original folder?</source>
-            <translation>Restaurar este item à sua pasta original?</translation>
+            <translation>Restaurar este item na pasta original?</translation>
         </message>
         <message>
             <source>Restore this item to the top level of your cloud drive?</source>
-            <translation>Restaurar este item para o nível superior da sua unidade de nuvem?</translation>
+            <translation>Restaurar este item na raiz do seu disco na nuvem?</translation>
         </message>
         <message>
             <source>Stop the active file transfer?</source>
-            <translation>Para a transferência de ficheiros ativos?</translation>
+            <translation>Parar a transferência em curso?</translation>
         </message>
         <message>
             <source>Permanently delete every item in Rubbish Bin, including items on other pages?</source>
-            <translation>Eliminar permanentemente todos os itens no lixo, incluindo itens de outras páginas?</translation>
+            <translation>Eliminar definitivamente todos os itens no Lixo, incluindo os de outras páginas?</translation>
         </message>
         <message>
             <source>Permanently delete %1 selected item(s)?</source>
-            <translation>Eliminar permanentemente os elementos %1 seleccionados?</translation>
+            <translation>Eliminar definitivamente os itens seleccionados (%1)?</translation>
         </message>
         <message>
             <source>Return %1 items to their original folders?</source>
-            <translation>Devolver os %1 itens para as suas pastas originais?</translation>
+            <translation>Repor %1 itens nas respectivas pastas originais?</translation>
         </message>
         <message>
             <source>Restore %1 items to the top level of the cloud drive?</source>
-            <translation>Restaurar os %1 itens para o nível superior da unidade de nuvem?</translation>
+            <translation>Restaurar %1 itens na raiz do disco na nuvem?</translation>
         </message>
         <message>
             <source>Save a copy in Downloads. Existing files are not overwritten.</source>
-            <translation>Guarde uma cópia em Descargas. Os ficheiros existentes não são sobrecritos.</translation>
+            <translation>Guardar uma cópia na pasta Downloads. Os ficheiros existentes não são substituídos.</translation>
         </message>
         <message>
             <source>This item cannot be downloaded in this preview.</source>
-            <translation>Este artigo não pode ser descarregado neste preview.</translation>
+            <translation>Não é possível descarregar este item a partir desta pré-visualização.</translation>
         </message>
     </context>
     <context>
@@ -1428,35 +1428,35 @@
         </message>
         <message>
             <source>Tap a request to check and copy its upload link.</source>
-            <translation>Toque em um pedido para verificar e copiar o link de upload.</translation>
+            <translation>Toque num pedido para verificar e copiar a ligação de carregamento.</translation>
         </message>
         <message>
             <source>Refresh requests</source>
-            <translation>Pedidos de atualização</translation>
+            <translation>Actualizar pedidos</translation>
         </message>
         <message>
             <source>Open all requests on MEGA</source>
-            <translation>Abre todas as solicitações no MEGA</translation>
+            <translation>Abrir todos os pedidos na MEGA</translation>
         </message>
         <message>
             <source>Create request in this folder</source>
-            <translation>Crie solicitações nesta pasta</translation>
+            <translation>Criar um pedido nesta pasta</translation>
         </message>
         <message>
             <source>Check and copy upload link</source>
-            <translation>Verifique e copie o link de upload</translation>
+            <translation>Verificar e copiar a ligação de carregamento</translation>
         </message>
         <message>
             <source>Edit request</source>
-            <translation>Modificar pedido</translation>
+            <translation>Editar pedido</translation>
         </message>
         <message>
             <source>Stop file request</source>
-            <translation>Interromper a solicitação de ficheiro</translation>
+            <translation>Desactivar pedido de ficheiros</translation>
         </message>
         <message>
             <source>Stopping file request</source>
-            <translation>Parar a solicitação de ficheiro</translation>
+            <translation>A desactivar o pedido de ficheiros</translation>
         </message>
     </context>
     <context>
@@ -1475,7 +1475,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Atualizar</translation>
+            <translation>Actualizar</translation>
         </message>
         <message>
             <source>Folder access</source>
@@ -1483,7 +1483,7 @@
         </message>
         <message>
             <source>Invite someone</source>
-            <translation>Convida alguém .</translation>
+            <translation>Convidar alguém</translation>
         </message>
         <message>
             <source>People with access</source>
@@ -1491,7 +1491,7 @@
         </message>
         <message>
             <source>Loading access…</source>
-            <translation>Acessos de carga...</translation>
+            <translation>A carregar as permissões de acesso…</translation>
         </message>
         <message>
             <source>No invitations or direct access.</source>
@@ -1499,11 +1499,11 @@
         </message>
         <message>
             <source>Pull down to reload access.</source>
-            <translation>Pára para recarregá-lo.</translation>
+            <translation>Puxe para baixo para voltar a carregar as permissões.</translation>
         </message>
         <message>
             <source>Invitation pending · %1</source>
-            <translation>Invitação pendente · %1</translation>
+            <translation>Convite pendente · %1</translation>
         </message>
         <message>
             <source>Previous</source>
@@ -1518,7 +1518,7 @@
         <name>FolderMemberDialog</name>
         <message>
             <source>Change access</source>
-            <translation>Mudança de acesso</translation>
+            <translation>Alterar acesso</translation>
         </message>
         <message>
             <source>Remove access</source>
@@ -1550,22 +1550,22 @@
         </message>
         <message>
             <source>Full access allows this person to manage items in the folder.</source>
-            <translation>Acesso completo permite que esta pessoa gerir itens na pasta.</translation>
+            <translation>O acesso total permite que esta pessoa faça a gestão dos itens da pasta.</translation>
         </message>
     </context>
     <context>
         <name>FolderOptionsPage</name>
         <message>
             <source>Folder actions</source>
-            <translation>Ações da pasta</translation>
+            <translation>Acções da pasta</translation>
         </message>
         <message>
             <source>Make folder available offline</source>
-            <translation>Disponibilizar pasta offline</translation>
+            <translation>Guardar pasta na aplicação</translation>
         </message>
         <message>
             <source>Unlock encrypted offline storage first</source>
-            <translation>Desbloqueie primeiro o armazenamento offline encriptado</translation>
+            <translation>Desbloqueie primeiro o armazenamento encriptado das cópias locais</translation>
         </message>
         <message>
             <source>Download folder</source>
@@ -1588,7 +1588,7 @@
         <name>FolderTransferDialog</name>
         <message>
             <source>Upload a folder</source>
-            <translation>Carregar uma pasta</translation>
+            <translation>Carregar pasta</translation>
         </message>
         <message>
             <source>Download folder</source>
@@ -1612,15 +1612,15 @@
         </message>
         <message>
             <source>Choose phone source</source>
-            <translation>Escolha fonte de telefone</translation>
+            <translation>Escolher origem no telemóvel</translation>
         </message>
         <message>
             <source>Choose phone destination</source>
-            <translation>Escolha o destino do telefone</translation>
+            <translation>Escolher destino no telemóvel</translation>
         </message>
         <message>
             <source>Downloads</source>
-            <translation>Transferências</translation>
+            <translation>Descargas</translation>
         </message>
         <message>
             <source>Newuser Storage M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
@@ -1631,7 +1631,7 @@
         <name>ItemActionsPage</name>
         <message>
             <source>Actions</source>
-            <translation>Ações</translation>
+            <translation>Acções</translation>
         </message>
         <message>
             <source>Details</source>
@@ -1647,11 +1647,11 @@
         </message>
         <message>
             <source>Open location</source>
-            <translation>Localização aberta</translation>
+            <translation>Abrir localização</translation>
         </message>
         <message>
             <source>Open local folder</source>
-            <translation>Abre o pastel local</translation>
+            <translation>Abrir pasta local</translation>
         </message>
         <message>
             <source>Preview</source>
@@ -1659,7 +1659,7 @@
         </message>
         <message>
             <source>Stream from MEGA</source>
-            <translation>Fluxo de MEGA</translation>
+            <translation>Reproduzir directamente da MEGA</translation>
         </message>
         <message>
             <source>Open with…</source>
@@ -1667,19 +1667,19 @@
         </message>
         <message>
             <source>Add to transfer queue</source>
-            <translation>Adicionar para transferir fila</translation>
+            <translation>Adicionar à fila de transferências</translation>
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>Ver cópia offline</translation>
+            <translation>Ver cópia guardada</translation>
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>Disponibilizar offline</translation>
+            <translation>Guardar na aplicação</translation>
         </message>
         <message>
             <source>Requires a remembered sign-in with offline storage</source>
-            <translation>Requer uma entrada memorizada com armazenamento offline</translation>
+            <translation>Requer uma sessão guardada e armazenamento de cópias locais</translation>
         </message>
         <message>
             <source>Download folder</source>
@@ -1699,7 +1699,7 @@
         </message>
         <message>
             <source>Set as album cover</source>
-            <translation>Configuração como capa do álbum</translation>
+            <translation>Definir como capa do álbum</translation>
         </message>
         <message>
             <source>Remove from album</source>
@@ -1707,7 +1707,7 @@
         </message>
         <message>
             <source>Removing from album</source>
-            <translation>Retirada do álbum</translation>
+            <translation>A remover do álbum</translation>
         </message>
         <message>
             <source>Folder access</source>
@@ -1719,7 +1719,7 @@
         </message>
         <message>
             <source>Open public link</source>
-            <translation>Links públicos abertos</translation>
+            <translation>Abrir ligação pública</translation>
         </message>
         <message>
             <source>Create public link</source>
@@ -1727,7 +1727,7 @@
         </message>
         <message>
             <source>Remove public link</source>
-            <translation>Remover o link público</translation>
+            <translation>Remover ligação pública</translation>
         </message>
         <message>
             <source>Rename</source>
@@ -1743,15 +1743,15 @@
         </message>
         <message>
             <source>Move to…</source>
-            <translation>Mova-te para...</translation>
+            <translation>Mover para…</translation>
         </message>
         <message>
             <source>Copy to…</source>
-            <translation>- Copia para...</translation>
+            <translation>Copiar para…</translation>
         </message>
         <message>
             <source>Select item</source>
-            <translation>Selecionar item</translation>
+            <translation>Seleccionar item</translation>
         </message>
         <message>
             <source>Move to Rubbish Bin</source>
@@ -1759,26 +1759,26 @@
         </message>
         <message>
             <source>Moving to Rubbish Bin</source>
-            <translation>Mudar para o lixo</translation>
+            <translation>A mover para o Lixo</translation>
         </message>
         <message>
             <source>Restore to original folder</source>
-            <translation>Restaurar a pasta original</translation>
+            <translation>Restaurar na pasta original</translation>
         </message>
         <message>
             <source>Restore to cloud root</source>
-            <translation>Restaurar a raiz de nuvem</translation>
+            <translation>Restaurar na raiz do disco na nuvem</translation>
         </message>
         <message>
             <source>Delete permanently</source>
-            <translation>Apagar definitivamente</translation>
+            <translation>Eliminar definitivamente</translation>
         </message>
     </context>
     <context>
         <name>ItemDetailsPage</name>
         <message>
             <source>Refresh file details</source>
-            <translation>Refrescar os detalhes do ficheiro</translation>
+            <translation>Actualizar detalhes do ficheiro</translation>
         </message>
         <message>
             <source>Details</source>
@@ -1806,7 +1806,7 @@
         </message>
         <message>
             <source>Modified</source>
-            <translation>Modificação</translation>
+            <translation>Data de modificação</translation>
         </message>
         <message>
             <source>Access</source>
@@ -1814,11 +1814,11 @@
         </message>
         <message>
             <source>Shared with others</source>
-            <translation>Compartilhado com outros</translation>
+            <translation>Partilhado com outras pessoas</translation>
         </message>
         <message>
             <source>Owned by you</source>
-            <translation>Proprietário de ti.</translation>
+            <translation>Pertence-lhe</translation>
         </message>
         <message>
             <source>Full access</source>
@@ -1850,7 +1850,7 @@
         </message>
         <message>
             <source>Offline copy</source>
-            <translation>Cópia offline</translation>
+            <translation>Cópia guardada</translation>
         </message>
         <message>
             <source>Storage locked</source>
@@ -1858,15 +1858,15 @@
         </message>
         <message>
             <source>Encrypted on this device</source>
-            <translation>Encripta neste dispositivo</translation>
+            <translation>Encriptado neste dispositivo</translation>
         </message>
         <message>
             <source>Cloud only</source>
-            <translation>Só nuvem</translation>
+            <translation>Só na nuvem</translation>
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>Ver cópia offline</translation>
+            <translation>Ver cópia guardada</translation>
         </message>
     </context>
     <context>
@@ -1888,11 +1888,11 @@
         <name>LinkDialog</name>
         <message>
             <source>Remove public link</source>
-            <translation>Remover o link público</translation>
+            <translation>Remover ligação pública</translation>
         </message>
         <message>
             <source>Share a public link</source>
-            <translation>Compartilhar um link público</translation>
+            <translation>Partilhar uma ligação pública</translation>
         </message>
         <message>
             <source>Remove</source>
@@ -1904,26 +1904,26 @@
         </message>
         <message>
             <source>Anyone using the existing link will lose access.</source>
-            <translation>Quem usar o link existente perderá o acesso.</translation>
+            <translation>Quem usar a ligação actual perderá o acesso.</translation>
         </message>
         <message>
             <source>Anyone who gets this link can open the file or folder. You can remove the link from Item actions.</source>
-            <translation>Se alguém conseguir este link, pode abrir o ficheiro ou pasta. É possível remover o link das ações do item.</translation>
+            <translation>Qualquer pessoa com esta ligação pode abrir o ficheiro ou a pasta. Pode remover a ligação nas acções do item.</translation>
         </message>
     </context>
     <context>
         <name>LinkSettingsDialog</name>
         <message>
             <source>Protect link with a password</source>
-            <translation>Proteger o link com uma palavra-passe</translation>
+            <translation>Proteger ligação com palavra-passe</translation>
         </message>
         <message>
             <source>Public link expiry</source>
-            <translation>A expiração da ligação pública</translation>
+            <translation>Data de expiração da ligação pública</translation>
         </message>
         <message>
             <source>Create link</source>
-            <translation>Criar link</translation>
+            <translation>Criar ligação</translation>
         </message>
         <message>
             <source>Apply</source>
@@ -1935,7 +1935,7 @@
         </message>
         <message>
             <source>Expires in</source>
-            <translation>Expirar em</translation>
+            <translation>Expira em</translation>
         </message>
         <message>
             <source>One day</source>
@@ -1962,11 +1962,11 @@
         </message>
         <message>
             <source>Moved.</source>
-            <translation>- Movido.</translation>
+            <translation>Movido.</translation>
         </message>
         <message>
             <source>Could not move the offline vault.</source>
-            <translation>Não foi possível mover o cofre offline.</translation>
+            <translation>Não foi possível mover o cofre local.</translation>
         </message>
         <message>
             <source>Profile cleanup interrupted.</source>
@@ -1978,11 +1978,11 @@
         </message>
         <message>
             <source>Open Newuser Storage M</source>
-            <translation>Megafisco aberto</translation>
+            <translation>Abrir Newuser Storage M</translation>
         </message>
         <message>
             <source>Cannot disable core dumps (errno %1). No login attempted.</source>
-            <translation>Não pode desativar os depósitos de núcleo (erro %1). Não há tentativa de login.</translation>
+            <translation>Não pode desactivar os depósitos de núcleo (erro %1). Não há tentativa de login.</translation>
         </message>
         <message>
             <source>Cannot protect process memory (errno %1). No login attempted.</source>
@@ -2002,7 +2002,7 @@
         </message>
         <message>
             <source>Preparing secure connection…</source>
-            <translation>Preparando uma ligação segura...</translation>
+            <translation>Preparando uma ligação segura…</translation>
         </message>
         <message>
             <source>Worker not ready.</source>
@@ -2014,7 +2014,7 @@
         </message>
         <message>
             <source>Use Unlock saved sign-in or choose Sign in with password.</source>
-            <translation>Use Desbloquear o login guardado ou selecione O login com palavra-passe.</translation>
+            <translation>Use Desbloquear o login guardado ou seleccione O login com palavra-passe.</translation>
         </message>
         <message>
             <source>Invalid or oversized login input.</source>
@@ -2030,7 +2030,7 @@
         </message>
         <message>
             <source>Connect to Wi-Fi to download this file.</source>
-            <translation>Conecte-se ao Wi-Fi para descarregar este ficheiro.</translation>
+            <translation>Ligue-se a uma rede Wi-Fi para descarregar este ficheiro.</translation>
         </message>
         <message>
             <source>Could not save the protected transfer queue.</source>
@@ -2038,7 +2038,7 @@
         </message>
         <message>
             <source>Could not prepare this download. Check the file, destination, and available space.</source>
-            <translation>Não consegui preparar este download. Veja o ficheiro, destino e espaço disponível.</translation>
+            <translation>Não foi possível preparar a descarga. Verifique o ficheiro, o destino e o espaço disponível.</translation>
         </message>
         <message>
             <source>A file with that name already exists in the destination folder.</source>
@@ -2046,11 +2046,11 @@
         </message>
         <message>
             <source>Downloading selected file. Keep Newuser Storage M open.</source>
-            <translation>Descarregando o ficheiro selecionado. Mantenha o Newuser Storage M aberto.</translation>
+            <translation>A descarregar o ficheiro seleccionado. Mantenha o Newuser Storage M aberto.</translation>
         </message>
         <message>
             <source>Downloading…</source>
-            <translation>Descarregando...</translation>
+            <translation>A descarregar…</translation>
         </message>
         <message>
             <source>Transfer cancelled.</source>
@@ -2058,7 +2058,7 @@
         </message>
         <message>
             <source>Could not resume the download. Check the file and destination before trying again.</source>
-            <translation>Não conseguiu retomar o download. Veja o ficheiro e o destino antes de tentar novamente.</translation>
+            <translation>Não foi possível retomar a descarga. Verifique o ficheiro e o destino antes de tentar novamente.</translation>
         </message>
         <message>
             <source>There is no saved progress for this filename.</source>
@@ -2066,39 +2066,39 @@
         </message>
         <message>
             <source>Saved download progress removed.</source>
-            <translation>Guardado download progresso removido.</translation>
+            <translation>Progresso guardado da descarga eliminado.</translation>
         </message>
         <message>
             <source>Could not remove saved download progress.</source>
-            <translation>Não conseguiu remover o progresso do download guardado.</translation>
+            <translation>Não foi possível eliminar o progresso guardado da descarga.</translation>
         </message>
         <message>
             <source>Preparing upload copy…</source>
-            <translation>Preparando uma cópia de upload...</translation>
+            <translation>A preparar a cópia para carregamento…</translation>
         </message>
         <message>
             <source>Enter a valid file name in Downloads, without a path.</source>
-            <translation>Introduza um nome de ficheiro válido em Downloads, sem um caminho.</translation>
+            <translation>Introduza um nome de ficheiro válido na pasta Downloads, sem incluir o caminho.</translation>
         </message>
         <message>
             <source>Connect to Wi-Fi to upload this file.</source>
-            <translation>Conecte-se ao Wi-Fi para carregar este ficheiro.</translation>
+            <translation>Ligue-se a uma rede Wi-Fi para carregar este ficheiro.</translation>
         </message>
         <message>
             <source>Could not prepare the large upload. Check the source and free space in Downloads.</source>
-            <translation>Não consegui preparar o grande upload. Veja a fonte e o espaço livre em Descargas.</translation>
+            <translation>Não foi possível preparar o carregamento. Verifique o ficheiro de origem e o espaço livre na pasta Downloads.</translation>
         </message>
         <message>
             <source>Preparing large upload…</source>
-            <translation>Preparando um grande upload...</translation>
+            <translation>A preparar o carregamento do ficheiro grande…</translation>
         </message>
         <message>
             <source>Could not stage the selected file. Check its name, size, permissions, and available RAM.</source>
-            <translation>Não consegui organizar o ficheiro selecionado. Veja o nome, tamanho, permissões e a memória disponível.</translation>
+            <translation>Não consegui organizar o ficheiro seleccionado. Veja o nome, tamanho, permissões e a memória disponível.</translation>
         </message>
         <message>
             <source>Could not clear private upload staging.</source>
-            <translation>Não conseguiu desligar a fase de upload privado.</translation>
+            <translation>Não foi possível limpar os ficheiros temporários do carregamento.</translation>
         </message>
         <message>
             <source>Cannot prepare transfer progress storage.</source>
@@ -2106,11 +2106,11 @@
         </message>
         <message>
             <source>Uploading selected file to the displayed folder. Keep Newuser Storage M open.</source>
-            <translation>Carregando o ficheiro selecionado na pasta exibida. Mantenha o Newuser Storage M aberto.</translation>
+            <translation>A carregar o ficheiro seleccionado para a pasta apresentada. Mantenha o Newuser Storage M aberto.</translation>
         </message>
         <message>
             <source>Uploading…</source>
-            <translation>A carregar...</translation>
+            <translation>A carregar…</translation>
         </message>
         <message>
             <source>Enter a valid new folder name.</source>
@@ -2118,11 +2118,11 @@
         </message>
         <message>
             <source>Creating folder. Keep Newuser Storage M open.</source>
-            <translation>A criar uma pasta. Mantenha o Newuser Storage M aberto.</translation>
+            <translation>A criar a pasta. Mantenha o Newuser Storage M aberto.</translation>
         </message>
         <message>
             <source>Updating cloud item. Keep Newuser Storage M open.</source>
-            <translation>A atualizar o item da nuvem. Mantenha o Newuser Storage M aberto.</translation>
+            <translation>A actualizar o item na nuvem. Mantenha o Newuser Storage M aberto.</translation>
         </message>
         <message>
             <source>Enter a valid new name.</source>
@@ -2138,7 +2138,7 @@
         </message>
         <message>
             <source>Cancelling transfer…</source>
-            <translation>Anulação da transferência...</translation>
+            <translation>Anulação da transferência…</translation>
         </message>
         <message>
             <source>Session ended.</source>
@@ -2154,27 +2154,27 @@
         </message>
         <message>
             <source>Preparing transfer…</source>
-            <translation>Preparando a transferência...</translation>
+            <translation>Preparando a transferência…</translation>
         </message>
         <message>
             <source>Stopping after verification…</source>
-            <translation>Parando depois da verificação...</translation>
+            <translation>Parando depois da verificação…</translation>
         </message>
         <message>
             <source>Verifying downloaded file…</source>
-            <translation>Verificar o ficheiro descarregado...</translation>
+            <translation>A verificar o ficheiro descarregado…</translation>
         </message>
         <message>
             <source>Pausing…</source>
-            <translation>- Fazer uma pausa...</translation>
+            <translation>A pôr em pausa…</translation>
         </message>
         <message>
             <source>Paused</source>
-            <translation>Pausa</translation>
+            <translation>Em pausa</translation>
         </message>
         <message>
             <source>Resuming…</source>
-            <translation>- Resumindo...</translation>
+            <translation>A retomar…</translation>
         </message>
         <message>
             <source>Copying %1 / %2 MiB</source>
@@ -2194,7 +2194,7 @@
         </message>
         <message>
             <source>Unexpected download reply.</source>
-            <translation>Respostas inesperadas ao download.</translation>
+            <translation>Resposta inesperada durante a descarga.</translation>
         </message>
         <message>
             <source>Cloud change not confirmed.</source>
@@ -2202,11 +2202,11 @@
         </message>
         <message>
             <source>Invalid shared move reply.</source>
-            <translation>Resposta de movimento compartilhada inválida.</translation>
+            <translation>Resposta inválida ao mover o item partilhado.</translation>
         </message>
         <message>
             <source>Invalid shared move destination.</source>
-            <translation>Destino de transporte compartilhado inválido.</translation>
+            <translation>Destino inválido para mover o item partilhado.</translation>
         </message>
         <message>
             <source>Invalid paste counts.</source>
@@ -2226,7 +2226,7 @@
         </message>
         <message>
             <source>%1 of %2 items updated. Review the remaining items before retrying.</source>
-            <translation>%1 dos %2 itens atualizados. Revisão dos restantes itens antes de tentar novamente.</translation>
+            <translation>%1 dos %2 itens actualizados. Revisão dos restantes itens antes de tentar novamente.</translation>
         </message>
         <message>
             <source>Unexpected cloud mutation reply.</source>
@@ -2238,7 +2238,7 @@
         </message>
         <message>
             <source>The saved MEGA session has expired. Choose Sign in with password to reconnect.</source>
-            <translation>A sessão salvada MEGA expirou. Escolha Registrar com palavra-passe para reconnectar.</translation>
+            <translation>A sessão guardada da MEGA expirou. Escolha «Iniciar sessão com palavra-passe» para voltar a ligar.</translation>
         </message>
         <message>
             <source>Could not reconnect to MEGA. Check your connection and retry.</source>
@@ -2262,11 +2262,11 @@
         </message>
         <message>
             <source>Saved sign-in and encrypted offline storage unlocked.</source>
-            <translation>Log-in guardado e armazenamento desbloqueado.</translation>
+            <translation>Sessão guardada e armazenamento encriptado de cópias locais desbloqueados.</translation>
         </message>
         <message>
             <source>Signed in. Encrypted offline storage could not be opened.</source>
-            <translation>- A assinar. Não foi possível abrir o armazenamento desligado criptograficado.</translation>
+            <translation>Sessão iniciada. Não foi possível abrir o armazenamento encriptado de cópias locais.</translation>
         </message>
         <message>
             <source>A folder changed or could not be read.</source>
@@ -2286,11 +2286,11 @@
         </message>
         <message>
             <source>Download refused.</source>
-            <translation>Download recusado.</translation>
+            <translation>Descarga recusada.</translation>
         </message>
         <message>
             <source>Upload refused. Check the source and the destination folder.</source>
-            <translation>A carga recusada. Revisar a fonte e a pasta de destino.</translation>
+            <translation>Carregamento recusado. Verifique o ficheiro de origem e a pasta de destino.</translation>
         </message>
         <message>
             <source>Cancelled</source>
@@ -2298,7 +2298,7 @@
         </message>
         <message>
             <source>Transfer stopped. Save the same file with Keep download progress to continue.</source>
-            <translation>A transferência parou. Guarde o mesmo ficheiro com Mantenha o progresso do download para continuar.</translation>
+            <translation>Transferência interrompida. Para continuar, guarde o mesmo ficheiro com «Guardar o progresso das descargas» activo.</translation>
         </message>
         <message>
             <source>The download will continue when the connection returns.</source>
@@ -2310,27 +2310,27 @@
         </message>
         <message>
             <source>Download refused: file changed, limit reached, or insufficient storage.</source>
-            <translation>Recusado o download: ficheiro alterado, limite atingido ou armazenamento insuficiente.</translation>
+            <translation>Descarga recusada. O ficheiro mudou, foi atingido um limite ou não há espaço suficiente.</translation>
         </message>
         <message>
             <source>The file was saved. The private download progress folder could not be removed.</source>
-            <translation>O ficheiro foi guardado. A pasta de progressos do download privado não foi removida.</translation>
+            <translation>O ficheiro foi guardado. Não foi possível remover a pasta privada com o progresso da descarga.</translation>
         </message>
         <message>
             <source>Could not clear private download staging.</source>
-            <translation>Não conseguiu desligar a fase de download privado.</translation>
+            <translation>Não foi possível limpar os ficheiros temporários privados da descarga.</translation>
         </message>
         <message>
             <source>Saved in Downloads.</source>
-            <translation>Guardado em Downloads.</translation>
+            <translation>Guardado na pasta Downloads.</translation>
         </message>
         <message>
             <source>Saved in the selected folder.</source>
-            <translation>Salvado na pasta selecionada.</translation>
+            <translation>Guardado na pasta seleccionada.</translation>
         </message>
         <message>
             <source>Saved in Downloads, but no viewer could open this file.</source>
-            <translation>Guardado em Downloads, mas nenhum visualizador conseguiu abrir este ficheiro.</translation>
+            <translation>O ficheiro foi guardado na pasta Downloads, mas nenhuma aplicação o conseguiu abrir.</translation>
         </message>
         <message>
             <source>Existing file preserved</source>
@@ -2346,7 +2346,7 @@
         </message>
         <message>
             <source>Could not remove private upload staging file; inspect the cloud destination before retrying.</source>
-            <translation>Não conseguiu remover o ficheiro de faseção do upload privado; inspecione o destino da nuvem antes de tentar novamente.</translation>
+            <translation>Não foi possível eliminar o ficheiro temporário do carregamento. Verifique o destino na nuvem antes de tentar novamente.</translation>
         </message>
         <message>
             <source>Cloud file confirmed</source>
@@ -2354,11 +2354,11 @@
         </message>
         <message>
             <source>Upload completed but the protected queue checkpoint failed.</source>
-            <translation>A carga foi concluída, mas o posto de controlo da fila protegida falhou.</translation>
+            <translation>Carregamento concluído. Não foi possível guardar o estado da fila protegida.</translation>
         </message>
         <message>
             <source>Upload complete.</source>
-            <translation>A carga completa.</translation>
+            <translation>Carregamento concluído.</translation>
         </message>
         <message>
             <source>Folder created.</source>
@@ -2366,7 +2366,7 @@
         </message>
         <message>
             <source>Upload refused. Check for a file with the same name and try again.</source>
-            <translation>A carga recusada. Veja um ficheiro com o mesmo nome e tente novamente.</translation>
+            <translation>Carregamento recusado. Verifique se já existe um ficheiro com o mesmo nome e tente novamente.</translation>
         </message>
         <message>
             <source>Could not locate a writable root for this share.</source>
@@ -2374,7 +2374,7 @@
         </message>
         <message>
             <source>The selected item is no longer available.</source>
-            <translation>O item selecionado já não está disponível.</translation>
+            <translation>O item seleccionado já não está disponível.</translation>
         </message>
         <message>
             <source>Rubbish Bin emptied.</source>
@@ -2386,7 +2386,7 @@
         </message>
         <message>
             <source>Selected items restored.</source>
-            <translation>Itens selecionados restaurados.</translation>
+            <translation>Itens seleccionados restaurados.</translation>
         </message>
         <message numerus="yes">
             <source>%n item(s) placed in this folder.</source>
@@ -2397,15 +2397,15 @@
         </message>
         <message>
             <source>Renamed.</source>
-            <translation>- Renomeado.</translation>
+            <translation>Nome alterado.</translation>
         </message>
         <message>
             <source>Copied.</source>
-            <translation>- Copiado.</translation>
+            <translation>Copiado.</translation>
         </message>
         <message>
             <source>Favourites updated.</source>
-            <translation>Os favoritos atualizados.</translation>
+            <translation>Os favoritos actualizados.</translation>
         </message>
         <message>
             <source>Restored.</source>
@@ -2429,11 +2429,11 @@
         </message>
         <message>
             <source>%1–%2 · more results</source>
-            <translation>%1 ⁇ %2 · mais resultados</translation>
+            <translation>%1–%2 · mais resultados</translation>
         </message>
         <message>
             <source>%1–%2 of %3 items</source>
-            <translation>%1 ⁇ %2 de %3 itens</translation>
+            <translation>%1–%2 de %3 itens</translation>
         </message>
         <message>
             <source>Folder</source>
@@ -2469,7 +2469,7 @@
         </message>
         <message>
             <source>Updating selected cloud item(s). Keep Newuser Storage M open.</source>
-            <translation>A atualização de elementos clouds selecionados (s). Mantenha o Newuser Storage M aberto.</translation>
+            <translation>A actualizar os itens seleccionados na nuvem. Mantenha o Newuser Storage M aberto.</translation>
         </message>
         <message>
             <source>Name Z-A</source>
@@ -2551,11 +2551,11 @@
         </message>
         <message>
             <source>Loading MEGA sessions…</source>
-            <translation>Carregar sessões MEGA...</translation>
+            <translation>Carregar sessões MEGA…</translation>
         </message>
         <message>
             <source>Signing out the selected MEGA session…</source>
-            <translation>A assinar a sessão selecionada do MEGA...</translation>
+            <translation>A assinar a sessão seleccionada do MEGA…</translation>
         </message>
         <message>
             <source>Changing MEGA account.</source>
@@ -2563,7 +2563,7 @@
         </message>
         <message>
             <source>Switching MEGA account…</source>
-            <translation>A mudar de conta da MEGA...</translation>
+            <translation>A mudar de conta da MEGA…</translation>
         </message>
         <message>
             <source>Could not save this account label.</source>
@@ -2571,11 +2571,11 @@
         </message>
         <message>
             <source>Open a saved account with a sync pair before enabling unattended sync.</source>
-            <translation>Abra uma conta salvada com um par de sincronização antes de habilitar a sincronização não supervisionada.</translation>
+            <translation>Abra uma conta guardada com um par de sincronização antes de habilitar a sincronização não supervisionada.</translation>
         </message>
         <message>
             <source>Could not update unattended sync for this account.</source>
-            <translation>Não consegui atualizar a sincronização sem supervisão desta conta.</translation>
+            <translation>Não consegui actualizar a sincronização sem supervisão desta conta.</translation>
         </message>
         <message>
             <source>Reconnect cancelled. You can retry or sign in with your password.</source>
@@ -2587,15 +2587,15 @@
         </message>
         <message>
             <source>Moving encrypted offline storage…</source>
-            <translation>A mover o armazenamento offline encriptado…</translation>
+            <translation>A mover o armazenamento encriptado de cópias locais…</translation>
         </message>
         <message>
             <source>Reconnect the memory card or restore the offline storage folder.</source>
-            <translation>Volte a inserir o cartão de memória ou restaure a pasta de armazenamento offline.</translation>
+            <translation>Volte a ligar o cartão de memória ou restaure a pasta das cópias locais.</translation>
         </message>
         <message>
             <source>Encrypted copies are stored on this device.</source>
-            <translation>Cópias criptografadas são armazenadas neste dispositivo.</translation>
+            <translation>Cópias encriptadas são armazenadas neste dispositivo.</translation>
         </message>
         <message>
             <source>Sailfish secure storage is unavailable.</source>
@@ -2603,15 +2603,15 @@
         </message>
         <message>
             <source>Set up Remember sign-in to use encrypted offline copies.</source>
-            <translation>Configure Recorda-se de fazer login para usar cópias criptografadas offline.</translation>
+            <translation>Active «Guardar início de sessão» para guardar cópias encriptadas na aplicação.</translation>
         </message>
         <message>
             <source>Encrypted copies belong to a different MEGA account.</source>
-            <translation>As cópias criptografadas pertencem a uma conta MEGA diferente.</translation>
+            <translation>As cópias encriptadas pertencem a uma conta MEGA diferente.</translation>
         </message>
         <message>
             <source>Checking which MEGA account is signed in…</source>
-            <translation>Verificar em que conta MEGA está assinado...</translation>
+            <translation>Verificar em que conta MEGA está assinado…</translation>
         </message>
         <message>
             <source>The vault is open. Verify the signed-in MEGA account to access its copies.</source>
@@ -2627,11 +2627,11 @@
         </message>
         <message>
             <source>The saved key could not open the offline vault. Your encrypted files were preserved.</source>
-            <translation>A chave guardada não conseguiu abrir a caixa de segurança offline. Os seus ficheiros criptograficados foram preservados.</translation>
+            <translation>Não foi possível abrir o cofre local com a chave guardada. Os ficheiros encriptados foram preservados.</translation>
         </message>
         <message>
             <source>Encrypted offline storage unlocked.</source>
-            <translation>Armazenamento desbloqueado.</translation>
+            <translation>Armazenamento encriptado de cópias locais desbloqueado.</translation>
         </message>
         <message>
             <source>Device security code was not verified.</source>
@@ -2639,15 +2639,15 @@
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>Remover sessão guardada</translation>
+            <translation>Remover início de sessão guardado</translation>
         </message>
         <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
-            <translation>A sessão salvada MEGA é inválida. Escolha Registrar com palavra-passe.</translation>
+            <translation>A sessão guardada da MEGA é inválida. Escolha «Iniciar sessão com palavra-passe».</translation>
         </message>
         <message>
             <source>Connecting to MEGA with the saved sign-in…</source>
-            <translation>Conectar-se ao MEGA com a ligação guardada...</translation>
+            <translation>Conectar-se ao MEGA com a ligação guardada…</translation>
         </message>
         <message>
             <source>The previous MEGA session could not be closed cleanly.</source>
@@ -2707,7 +2707,7 @@
         </message>
         <message>
             <source>Could not bind offline storage to this account.</source>
-            <translation>Não consegui ligar o armazenamento offline a esta conta.</translation>
+            <translation>Não foi possível associar o armazenamento de cópias locais a esta conta.</translation>
         </message>
         <message>
             <source>Could not save this sign-in.</source>
@@ -2715,11 +2715,11 @@
         </message>
         <message>
             <source>Finish the shared upload before saving this sign-in.</source>
-            <translation>Conclua o envio dos ficheiros partilhados antes de guardar este início de sessão.</translation>
+            <translation>Conclua o carregamento dos ficheiros partilhados antes de guardar o início de sessão.</translation>
         </message>
         <message>
             <source>Encrypted offline files belong to a different MEGA account.</source>
-            <translation>Os ficheiros desconectados pertencem a uma conta MEGA diferente.</translation>
+            <translation>Os ficheiros encriptados guardados no dispositivo pertencem a outra conta MEGA.</translation>
         </message>
         <message>
             <source>Invalid session export reply.</source>
@@ -2743,7 +2743,7 @@
         </message>
         <message>
             <source>Session suspended locally. Saving protected sign-in…</source>
-            <translation>Sessão suspensa localmente. Guardar a ligação protegida...</translation>
+            <translation>Sessão suspensa localmente. Guardar a ligação protegida…</translation>
         </message>
         <message>
             <source>Could not clear protected transfer history.</source>
@@ -2751,7 +2751,7 @@
         </message>
         <message>
             <source>Download complete</source>
-            <translation>Transferência concluída</translation>
+            <translation>Descarga concluída</translation>
         </message>
         <message>
             <source>Upload complete</source>
@@ -2787,7 +2787,7 @@
         </message>
         <message>
             <source>No selected items can be saved offline.</source>
-            <translation>Nenhum dos itens selecionados pode ser guardado offline.</translation>
+            <translation>Nenhum dos itens seleccionados pode ser guardado na aplicação.</translation>
         </message>
         <message>
             <source>%1 used · %2 available</source>
@@ -2803,19 +2803,19 @@
         </message>
         <message>
             <source>Offline storage limit updated.</source>
-            <translation>Limite de armazenamento offline atualizado.</translation>
+            <translation>Limite de armazenamento de cópias locais actualizado.</translation>
         </message>
         <message>
             <source>Offline copy removed.</source>
-            <translation>Cópia offline removida.</translation>
+            <translation>Cópia guardada removida.</translation>
         </message>
         <message>
             <source>Could not remove the offline copy.</source>
-            <translation>Não conseguiu remover a cópia offline.</translation>
+            <translation>Não foi possível remover a cópia guardada.</translation>
         </message>
         <message>
             <source>Downloads is unavailable.</source>
-            <translation>Não há downloads.</translation>
+            <translation>A pasta Downloads está indisponível.</translation>
         </message>
         <message>
             <source>Could not prepare export storage.</source>
@@ -2823,23 +2823,23 @@
         </message>
         <message>
             <source>Could not authenticate and open the offline copy.</source>
-            <translation>Não conseguiu autenticar e abrir a cópia offline.</translation>
+            <translation>Não foi possível autenticar e abrir a cópia guardada.</translation>
         </message>
         <message>
             <source>Offline copy exported to Downloads.</source>
-            <translation>Cópia offline exportada para Downloads.</translation>
+            <translation>A cópia guardada foi exportada para a pasta Downloads.</translation>
         </message>
         <message>
             <source>Exported to Downloads. Open the file from File Browser.</source>
-            <translation>Exportado para downloads. Abre o ficheiro no navegador de ficheiros.</translation>
+            <translation>Exportado para a pasta Downloads. Abra o ficheiro no gestor de ficheiros.</translation>
         </message>
         <message>
             <source>A file with that name already exists in Downloads.</source>
-            <translation>Um ficheiro com esse nome já existe em Downloads.</translation>
+            <translation>Já existe um ficheiro com esse nome na pasta Downloads.</translation>
         </message>
         <message>
             <source>Could not export to Downloads.</source>
-            <translation>Não consegui exportar para Downloads.</translation>
+            <translation>Não foi possível exportar para a pasta Downloads.</translation>
         </message>
         <message>
             <source>That folder already exists in Downloads.</source>
@@ -2847,7 +2847,7 @@
         </message>
         <message>
             <source>Could not prepare a folder in Downloads.</source>
-            <translation>Não consegui preparar uma pasta em Downloads.</translation>
+            <translation>Não foi possível preparar uma pasta em Downloads.</translation>
         </message>
         <message>
             <source>Could not create the exported folder structure.</source>
@@ -2855,23 +2855,23 @@
         </message>
         <message>
             <source>Could not decrypt the folder or save it in Downloads.</source>
-            <translation>Não conseguiu decifrar a pasta ou salvá-la em Downloads.</translation>
+            <translation>Não foi possível desencriptar a pasta ou guardá-la em Downloads.</translation>
         </message>
         <message>
             <source>Could not publish the exported folder. Check Downloads.</source>
-            <translation>Não conseguiu publicar a pasta exportada. Veja os downloads.</translation>
+            <translation>Não foi possível concluir a exportação da pasta. Verifique a pasta Downloads.</translation>
         </message>
         <message>
             <source>Folder exported to Downloads.</source>
-            <translation>Modo de exportação para Downloads.</translation>
+            <translation>Pasta exportada para Downloads.</translation>
         </message>
         <message>
             <source>Connect to Wi-Fi to upload this edit.</source>
-            <translation>Conecte-se ao Wi-Fi para carregar esta edição.</translation>
+            <translation>Ligue-se a uma rede Wi-Fi para carregar a versão editada.</translation>
         </message>
         <message>
             <source>Choose a readable edited file in Downloads.</source>
-            <translation>Escolha um ficheiro editado legível em Downloads.</translation>
+            <translation>Escolha um ficheiro editado que possa ser lido na pasta Downloads.</translation>
         </message>
         <message>
             <source>Could not clear private edit staging.</source>
@@ -2883,19 +2883,19 @@
         </message>
         <message>
             <source>Uploading the edited version…</source>
-            <translation>A fazer o upload da versão editada...</translation>
+            <translation>A carregar a versão editada…</translation>
         </message>
         <message>
             <source>Unlock your account or remove an offline copy to make room.</source>
-            <translation>Desbloqueie a sua conta ou remova uma cópia offline para abrir espaço.</translation>
+            <translation>Desbloqueie a sua conta ou remova uma cópia guardada para libertar espaço.</translation>
         </message>
         <message>
             <source>Could not read the edited file in Downloads.</source>
-            <translation>Não consegui ler o ficheiro editado em Downloads.</translation>
+            <translation>Não foi possível ler o ficheiro editado na pasta Downloads.</translation>
         </message>
         <message>
             <source>There is insufficient room in the encrypted vault.</source>
-            <translation>Não há espaço suficiente no cofre criptografado.</translation>
+            <translation>Não há espaço suficiente no cofre encriptado.</translation>
         </message>
         <message>
             <source>Could not encrypt the edited file.</source>
@@ -2903,31 +2903,31 @@
         </message>
         <message>
             <source>Could not save the encrypted edit.</source>
-            <translation>Não consegui guardar a edição criptografada.</translation>
+            <translation>Não consegui guardar a edição encriptada.</translation>
         </message>
         <message>
             <source>Edited copy saved in Offline files. You can remove the readable copy from Downloads.</source>
-            <translation>Cópia editada guardada em ficheiros offline. É possível remover a cópia legível dos downloads.</translation>
+            <translation>A cópia editada foi guardada em «No dispositivo». Pode eliminar a cópia legível da pasta Downloads.</translation>
         </message>
         <message>
             <source>Remove an offline copy before adding another.</source>
-            <translation>Remova uma cópia offline antes de adicionar outra.</translation>
+            <translation>Remova uma cópia guardada antes de adicionar outra.</translation>
         </message>
         <message>
             <source>Updating the encrypted offline copy…</source>
-            <translation>Atualizar a cópia criptografada offline...</translation>
+            <translation>A actualizar a cópia encriptada guardada na aplicação…</translation>
         </message>
         <message>
             <source>Sync stopped. The previous offline copy is kept.</source>
-            <translation>A sincronização parou. A cópia anterior está mantida offline.</translation>
+            <translation>Sincronização interrompida. A cópia anterior continua guardada na aplicação.</translation>
         </message>
         <message>
             <source>Sync paused. Reopen Newuser Storage M to retry.</source>
-            <translation>A sincronização parou. Reabra o Newuser Storage M para tentar novamente.</translation>
+            <translation>Sincronização em pausa. Volte a abrir o Newuser Storage M para tentar novamente.</translation>
         </message>
         <message>
             <source>Could not prepare the encrypted file.</source>
-            <translation>Não consegui preparar o ficheiro criptografado.</translation>
+            <translation>Não consegui preparar o ficheiro encriptado.</translation>
         </message>
         <message>
             <source>A file is unavailable or could not be staged.</source>
@@ -2935,15 +2935,15 @@
         </message>
         <message>
             <source>The cloud file could not be found. The previous offline copy is kept.</source>
-            <translation>O ficheiro da nuvem não foi encontrado. A cópia anterior está mantida offline.</translation>
+            <translation>O ficheiro não foi encontrado na nuvem. A cópia anterior continua guardada na aplicação.</translation>
         </message>
         <message>
             <source>Offline copy up to date.</source>
-            <translation>Cópia offline atualizada.</translation>
+            <translation>A cópia guardada está actualizada.</translation>
         </message>
         <message>
             <source>Could not save the encrypted offline copy.</source>
-            <translation>Não consegui guardar a cópia criptografada offline.</translation>
+            <translation>Não foi possível guardar a cópia encriptada na aplicação.</translation>
         </message>
         <message>
             <source>The cloud folder changed during sync. Try again.</source>
@@ -2951,7 +2951,7 @@
         </message>
         <message>
             <source>This folder exceeds the %1-item offline copy limit.</source>
-            <translation>Esta pasta excede o limite de cópia offline de %1.</translation>
+            <translation>A pasta excede o limite de %1 itens por cópia guardada na aplicação.</translation>
         </message>
         <message>
             <source>The copy contains an unsupported name or folder depth.</source>
@@ -2963,7 +2963,7 @@
         </message>
         <message>
             <source>The selection exceeds the offline limit or contains an unavailable file.</source>
-            <translation>A selecção excede o limite de desatividade ou contém um ficheiro indisponível.</translation>
+            <translation>A selecção excede o limite de armazenamento de cópias locais ou contém um ficheiro indisponível.</translation>
         </message>
         <message>
             <source>A file changed or could not be downloaded.</source>
@@ -2971,27 +2971,27 @@
         </message>
         <message>
             <source>Could not encrypt the offline file.</source>
-            <translation>Não conseguiu encriptar o ficheiro offline.</translation>
+            <translation>Não foi possível encriptar o ficheiro a guardar na aplicação.</translation>
         </message>
         <message>
             <source>Could not finish encrypting the offline file.</source>
-            <translation>Não conseguiu terminar a criptografia do ficheiro offline.</translation>
+            <translation>Não foi possível concluir a encriptação do ficheiro a guardar na aplicação.</translation>
         </message>
         <message>
             <source>Saving encrypted copy · %1 of %2</source>
-            <translation>Guardar cópia criptografada · %1 de %2</translation>
+            <translation>Guardar cópia encriptada · %1 de %2</translation>
         </message>
         <message>
             <source>The protected download could not be confirmed.</source>
-            <translation>Não foi possível confirmar o download protegido.</translation>
+            <translation>Não foi possível confirmar a descarga protegida.</translation>
         </message>
         <message>
             <source>MEGA could not authenticate or download the offline file.</source>
-            <translation>A MEGA não conseguiu autenticar ou descarregar o ficheiro offline.</translation>
+            <translation>A MEGA não conseguiu autenticar nem descarregar o ficheiro a guardar na aplicação.</translation>
         </message>
         <message>
             <source>Offline update stopped. The previous copy was kept.</source>
-            <translation>A atualização offline parou. A cópia anterior foi guardada.</translation>
+            <translation>Actualização da cópia local interrompida. A cópia anterior foi preservada.</translation>
         </message>
         <message>
             <source>Choose a readable file from a device folder.</source>
@@ -3003,11 +3003,11 @@
         </message>
         <message>
             <source>Finish or discard the pending upload before adding more files.</source>
-            <translation>Conclui ou descartem o upload pendente antes de adicionar mais ficheiros.</translation>
+            <translation>Conclua ou descarte o carregamento pendente antes de adicionar mais ficheiros.</translation>
         </message>
         <message>
             <source>Choose readable files or folders with distinct names.</source>
-            <translation>Escolha ficheiros ou pastas acessíveis com nomes diferentes.</translation>
+            <translation>Escolha ficheiros ou pastas que possam ser lidos e tenham nomes diferentes.</translation>
         </message>
         <message>
             <source>Resume or remove the interrupted folder copy in Transfers.</source>
@@ -3015,31 +3015,31 @@
         </message>
         <message>
             <source>Upload selection complete.</source>
-            <translation>O envio dos itens selecionados terminou.</translation>
+            <translation>Os elementos selecionados foram carregados.</translation>
         </message>
         <message>
             <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
-            <translation>O envio parou. Os itens já copiados foram mantidos. Selecione os restantes para tentar novamente.</translation>
+            <translation>O carregamento parou. Os elementos já carregados foram conservados. Selecione os restantes para tentar novamente.</translation>
         </message>
         <message>
             <source>Sailfish Share opened Newuser Storage M without delivering a file. Try sharing from Documents or Downloads.</source>
-            <translation>Sailfish A participação abriu Newuser Storage M sem entregar um ficheiro. Tente compartilhar de documentos ou downloads.</translation>
+            <translation>A partilha do Sailfish abriu o Newuser Storage M sem lhe entregar um ficheiro. Tente partilhar a partir de Documentos ou da pasta Downloads.</translation>
         </message>
         <message>
             <source>Share a MEGA file or folder link.</source>
-            <translation>Compartilhe um link de ficheiro ou pasta MEGA.</translation>
+            <translation>Partilhe uma ligação para um ficheiro ou pasta na MEGA.</translation>
         </message>
         <message>
             <source>Finish or discard the pending shared upload before adding more files.</source>
-            <translation>Conclui ou descartar o upload compartilhado pendente antes de adicionar mais ficheiros.</translation>
+            <translation>Conclua ou descarte o carregamento pendente dos ficheiros partilhados antes de adicionar mais ficheiros.</translation>
         </message>
         <message>
             <source>Newuser Storage M could not read the shared items. Share a file from Documents or Downloads, or send plain text.</source>
-            <translation>Newuser Storage M não conseguiu ler os itens compartilhados. Compartilhar um ficheiro de documentos ou downloads, ou enviar texto simples.</translation>
+            <translation>O Newuser Storage M não conseguiu ler os itens partilhados. Partilhe um ficheiro de Documentos ou Downloads, ou envie texto simples.</translation>
         </message>
         <message>
             <source>Some items could not be read. Review the files below before uploading.</source>
-            <translation>Há alguns itens que não se podiam ler. Revisar os ficheiros abaixo antes de carregar.</translation>
+            <translation>Não foi possível ler alguns itens. Reveja os ficheiros abaixo antes de os carregar.</translation>
         </message>
         <message>
             <source>Wait for the destination folder to load, then try again.</source>
@@ -3047,35 +3047,35 @@
         </message>
         <message>
             <source>Open the original destination folder to resume this upload.</source>
-            <translation>Abra a pasta de destino original para retomar este upload.</translation>
+            <translation>Abra a pasta de destino original para retomar o carregamento.</translation>
         </message>
         <message>
             <source>Could not save the protected upload queue.</source>
-            <translation>Não consegui guardar a fila de upload protegida.</translation>
+            <translation>Não foi possível guardar a fila protegida de carregamentos.</translation>
         </message>
         <message>
             <source>Uploading shared files…</source>
-            <translation>Carregar ficheiros compartilhados...</translation>
+            <translation>A carregar os ficheiros partilhados…</translation>
         </message>
         <message>
             <source>Upload paused. Open the destination and tap Upload here to continue.</source>
-            <translation>A carga parou. Abra o destino e toque em Carregar aqui para continuar.</translation>
+            <translation>Carregamento em pausa. Abra a pasta de destino e toque em «Carregar aqui» para continuar.</translation>
         </message>
         <message>
             <source>A shared file moved or changed. Discard this batch and share the files again.</source>
-            <translation>Um ficheiro compartilhado foi movido ou alterado. Descarrega este lote e compartilha os ficheiros novamente.</translation>
+            <translation>Um dos ficheiros partilhados mudou ou foi movido. Descarte este conjunto e volte a partilhar os ficheiros.</translation>
         </message>
         <message>
             <source>Could not clear the protected upload queue.</source>
-            <translation>Não conseguiu limpar a fila de upload protegida.</translation>
+            <translation>Não foi possível limpar a fila protegida de carregamentos.</translation>
         </message>
         <message>
             <source>Shared upload discarded.</source>
-            <translation>Carregamento compartilhado descartado.</translation>
+            <translation>Carregamento dos ficheiros partilhados descartado.</translation>
         </message>
         <message>
             <source>Restored an earlier upload. Finish or discard it, then share the new items again.</source>
-            <translation>- Restaurou um upload anterior. Termina ou descartá-lo, e depois compartilhe os novos itens novamente.</translation>
+            <translation>Foi recuperado um carregamento anterior. Conclua-o ou descarte-o e volte a partilhar os novos itens.</translation>
         </message>
         <message>
             <source>Enter a password of up to 256 UTF-8 bytes.</source>
@@ -3119,11 +3119,11 @@
         </message>
         <message>
             <source>Could not authenticate the offline copy.</source>
-            <translation>Não conseguiu autenticar a cópia offline.</translation>
+            <translation>Não foi possível autenticar a cópia guardada.</translation>
         </message>
         <message>
             <source>Could not prepare a private preview.</source>
-            <translation>Não consegui preparar uma prévia privada.</translation>
+            <translation>Não foi possível preparar uma pré-visualização privada.</translation>
         </message>
         <message>
             <source>Preview unavailable</source>
@@ -3135,11 +3135,11 @@
         </message>
         <message>
             <source>Connect to Wi-Fi to download this preview.</source>
-            <translation>Conecte-se ao Wi-Fi para descarregar esta prévia.</translation>
+            <translation>Ligue-se a uma rede Wi-Fi para descarregar esta pré-visualização.</translation>
         </message>
         <message>
             <source>Preview cancelled.</source>
-            <translation>A prévia cancelada.</translation>
+            <translation>Pré-visualização cancelada.</translation>
         </message>
         <message>
             <source>Could not download the preview.</source>
@@ -3159,11 +3159,11 @@
         </message>
         <message>
             <source>The selected device folder is unavailable.</source>
-            <translation>A pasta do dispositivo selecionado não está disponível.</translation>
+            <translation>A pasta do dispositivo seleccionado não está disponível.</translation>
         </message>
         <message>
             <source>Choose a camera source that does not overlap another backup.</source>
-            <translation>Escolha uma fonte de câmera que não se sobrepõe a outra reserva.</translation>
+            <translation>Escolha uma pasta da câmara que não coincida com outra cópia de segurança.</translation>
         </message>
         <message>
             <source>That local folder overlaps an existing sync pair.</source>
@@ -3191,15 +3191,15 @@
         </message>
         <message>
             <source>This cloud folder already has a camera backup.</source>
-            <translation>Esta pasta na nuvem já tem uma câmera de backup.</translation>
+            <translation>Esta pasta na nuvem já recebe uma cópia de segurança da câmara.</translation>
         </message>
         <message>
             <source>Camera backup destination updated.</source>
-            <translation>Destino de backup da câmera atualizado.</translation>
+            <translation>Destino da cópia de segurança da câmara actualizado.</translation>
         </message>
         <message>
             <source>Could not save the camera backup destination.</source>
-            <translation>Não conseguiu guardar o destino de backup da câmera.</translation>
+            <translation>Não foi possível guardar o destino da cópia de segurança da câmara.</translation>
         </message>
         <message>
             <source>Connect to Wi-Fi to start copying this folder.</source>
@@ -3207,7 +3207,7 @@
         </message>
         <message>
             <source>Queued upload could not be confirmed. Inspect its cloud destination before retrying.</source>
-            <translation>A carga em fila não foi confirmada. - Informe o destino da nuvem antes de tentar novamente.</translation>
+            <translation>Não foi possível confirmar o carregamento em fila. Verifique o destino na nuvem antes de tentar novamente.</translation>
         </message>
         <message>
             <source>The local sync folder or checkpoint is unavailable.</source>
@@ -3215,7 +3215,7 @@
         </message>
         <message>
             <source>Creating the destination folder…</source>
-            <translation>Criando a pasta de destino...</translation>
+            <translation>Criando a pasta de destino…</translation>
         </message>
         <message>
             <source>Could not create the local folder. Check for an existing folder with the same name.</source>
@@ -3223,7 +3223,7 @@
         </message>
         <message>
             <source>Copying the cloud folder to this phone…</source>
-            <translation>Copia a pasta da nuvem para este telefone...</translation>
+            <translation>Copia a pasta da nuvem para este telefone…</translation>
         </message>
         <message>
             <source>Sync paused.</source>
@@ -3235,7 +3235,7 @@
         </message>
         <message>
             <source>Could not update the sync pair.</source>
-            <translation>Não conseguiu atualizar o par de sincronização.</translation>
+            <translation>Não conseguiu actualizar o par de sincronização.</translation>
         </message>
         <message>
             <source>Sync pair removed. Files were kept.</source>
@@ -3251,19 +3251,19 @@
         </message>
         <message>
             <source>Connect the charger to start this camera backup.</source>
-            <translation>Liga o carregador para iniciar a câmera de segurança.</translation>
+            <translation>Ligue o carregador para iniciar esta cópia de segurança da câmara.</translation>
         </message>
         <message>
             <source>Checking the camera roll…</source>
-            <translation>Verificar o rol da câmera...</translation>
+            <translation>A verificar as fotografias e os vídeos da câmara…</translation>
         </message>
         <message>
             <source>Comparing the local and cloud folders…</source>
-            <translation>Comparando as pastas locais e da nuvem...</translation>
+            <translation>Comparando as pastas locais e da nuvem…</translation>
         </message>
         <message>
             <source>Sync paused. Reopen Newuser Storage M to try again.</source>
-            <translation>A sincronização parou. Reabra o Newuser Storage M para tentar de novo.</translation>
+            <translation>Sincronização em pausa. Volte a abrir o Newuser Storage M para tentar novamente.</translation>
         </message>
         <message>
             <source>Folder copy finished. %1 file(s) transferred, %2 item(s) need review.</source>
@@ -3311,7 +3311,7 @@
         </message>
         <message>
             <source>Could not clear private sync download staging.</source>
-            <translation>Não conseguiu limpar a fase de download de sincronização privada.</translation>
+            <translation>Não foi possível limpar os ficheiros temporários privados da descarga de sincronização.</translation>
         </message>
         <message>
             <source>Could not create the cloud folder. Check for an existing item with the same name.</source>
@@ -3319,15 +3319,15 @@
         </message>
         <message>
             <source>Copying the folder to MEGA…</source>
-            <translation>Copia a pasta para o MEGA...</translation>
+            <translation>Copia a pasta para o MEGA…</translation>
         </message>
         <message>
             <source>Could not clear private sync upload staging.</source>
-            <translation>Não conseguiu limpar a configuração de upload de sincronização privada.</translation>
+            <translation>Não foi possível limpar os ficheiros temporários do carregamento de sincronização.</translation>
         </message>
         <message>
             <source>Unexpected queued upload reply.</source>
-            <translation>Repórter inesperado de upload em fila.</translation>
+            <translation>Resposta inesperada durante um carregamento em fila.</translation>
         </message>
         <message>
             <source>Unexpected sync reply.</source>
@@ -3343,23 +3343,23 @@
         </message>
         <message>
             <source>Stopping after the current operation…</source>
-            <translation>Parando depois da operação atual...</translation>
+            <translation>Parando depois da operação actual…</translation>
         </message>
         <message>
             <source>Loading version history…</source>
-            <translation>História de carregamento...</translation>
+            <translation>História de carregamento…</translation>
         </message>
         <message>
             <source>Deleting earlier version…</source>
-            <translation>Eliminar a versão anterior...</translation>
+            <translation>Eliminar a versão anterior…</translation>
         </message>
         <message>
             <source>Restoring version…</source>
-            <translation>A versão de restauração...</translation>
+            <translation>A versão de restauração…</translation>
         </message>
         <message>
             <source>Connect to Wi-Fi to download this version.</source>
-            <translation>Conecte-se ao Wi-Fi para descarregar esta versão.</translation>
+            <translation>Ligue-se a uma rede Wi-Fi para descarregar esta versão.</translation>
         </message>
         <message>
             <source>Use Save earlier version to open this format in another app.</source>
@@ -3371,7 +3371,7 @@
         </message>
         <message>
             <source>Sending folder invitation…</source>
-            <translation>Enviar um convite de pasta...</translation>
+            <translation>Enviar um convite de pasta…</translation>
         </message>
         <message>
             <source>Enter the password for this MEGA link.</source>
@@ -3383,35 +3383,35 @@
         </message>
         <message>
             <source>Opening public link…</source>
-            <translation>Abrindo uma ligação pública...</translation>
+            <translation>Abrindo uma ligação pública…</translation>
         </message>
         <message>
             <source>Loading public folder…</source>
-            <translation>Carregar pasta pública...</translation>
+            <translation>Carregar pasta pública…</translation>
         </message>
         <message>
             <source>Importing public link…</source>
-            <translation>Importar um link público...</translation>
+            <translation>Importar um link público…</translation>
         </message>
         <message>
             <source>Importing selected public item…</source>
-            <translation>Importar um item público selecionado...</translation>
+            <translation>Importar um item público seleccionado…</translation>
         </message>
         <message>
             <source>Loading folder access…</source>
-            <translation>Acessos de carregamento de pastas...</translation>
+            <translation>Acessos de carregamento de pastas…</translation>
         </message>
         <message>
             <source>Removing folder access…</source>
-            <translation>Remover o acesso à pasta...</translation>
+            <translation>Remover o acesso à pasta…</translation>
         </message>
         <message>
             <source>Updating folder access…</source>
-            <translation>Atualizar o acesso à pasta...</translation>
+            <translation>Actualizar o acesso à pasta…</translation>
         </message>
         <message>
             <source>Loading account activity…</source>
-            <translation>A atividade da conta de carga...</translation>
+            <translation>A atividade da conta de carga…</translation>
         </message>
         <message>
             <source>Enter a valid contact email address.</source>
@@ -3419,19 +3419,19 @@
         </message>
         <message>
             <source>Updating account activity…</source>
-            <translation>Atualizar a atividade da conta...</translation>
+            <translation>Actualizar a atividade da conta…</translation>
         </message>
         <message>
             <source>Loading account security…</source>
-            <translation>Segurança da conta de carga...</translation>
+            <translation>Segurança da conta de carga…</translation>
         </message>
         <message>
             <source>Getting authenticator key…</source>
-            <translation>- A obter a chave de autenticação...</translation>
+            <translation>A obter a chave da aplicação de autenticação…</translation>
         </message>
         <message>
             <source>Updating two-factor authentication…</source>
-            <translation>Atualizar a autenticação de dois fatores...</translation>
+            <translation>Actualizar a autenticação de dois fatores…</translation>
         </message>
         <message>
             <source>Enter both passwords using at most 1,024 UTF-8 bytes each.</source>
@@ -3439,7 +3439,7 @@
         </message>
         <message>
             <source>Changing MEGA password…</source>
-            <translation>Mudança de palavra-passe MEGA...</translation>
+            <translation>Mudança de palavra-passe MEGA…</translation>
         </message>
         <message>
             <source>Loading MEGA plans…</source>
@@ -3447,31 +3447,31 @@
         </message>
         <message>
             <source>Loading device backups…</source>
-            <translation>Carregar backup de dispositivos...</translation>
+            <translation>A carregar as cópias de segurança dos dispositivos…</translation>
         </message>
         <message>
             <source>Updating device backup…</source>
-            <translation>Atualizar o backup do dispositivo...</translation>
+            <translation>A actualizar a cópia de segurança do dispositivo…</translation>
         </message>
         <message>
             <source>Loading contact fingerprint…</source>
-            <translation>Carregando impressões digitais de contacto...</translation>
+            <translation>Carregando impressões digitais de contacto…</translation>
         </message>
         <message>
             <source>Verifying contact…</source>
-            <translation>Verificar o contacto...</translation>
+            <translation>Verificar o contacto…</translation>
         </message>
         <message>
             <source>Loading albums…</source>
-            <translation>Carregar álbuns...</translation>
+            <translation>Carregar álbuns…</translation>
         </message>
         <message>
             <source>Updating album…</source>
-            <translation>Atualizar o álbum...</translation>
+            <translation>Actualizar o álbum…</translation>
         </message>
         <message>
             <source>Unexpected cloud action reply.</source>
-            <translation>Resposta inesperada de ação da nuvem.</translation>
+            <translation>Resposta inesperada de acção da nuvem.</translation>
         </message>
         <message>
             <source>The cloud change could not be confirmed. Check the destination before retrying.</source>
@@ -3526,7 +3526,7 @@
         </message>
         <message>
             <source>Invalid device backup list.</source>
-            <translation>Lista de backup inválido do dispositivo.</translation>
+            <translation>Lista de cópias de segurança dos dispositivos inválida.</translation>
         </message>
         <message>
             <source>Invalid contact fingerprint reply.</source>
@@ -3590,7 +3590,7 @@
         </message>
         <message>
             <source>Album cover updated.</source>
-            <translation>A capa do álbum foi atualizada.</translation>
+            <translation>A capa do álbum foi actualizada.</translation>
         </message>
         <message>
             <source>Item added to album.</source>
@@ -3598,7 +3598,7 @@
         </message>
         <message>
             <source>Public link expiry updated.</source>
-            <translation>O link público está atualizado.</translation>
+            <translation>A data de expiração da ligação pública foi actualizada.</translation>
         </message>
         <message>
             <source>Folder access granted or invitation sent.</source>
@@ -3606,11 +3606,11 @@
         </message>
         <message>
             <source>Folder access updated.</source>
-            <translation>Acesso de pasta atualizado.</translation>
+            <translation>Acesso de pasta actualizado.</translation>
         </message>
         <message>
             <source>Earlier version restored as the current file.</source>
-            <translation>Versão anterior restaurada como o ficheiro atual.</translation>
+            <translation>Versão anterior restaurada como o ficheiro actual.</translation>
         </message>
         <message>
             <source>Use a description of up to 3,000 UTF-8 bytes.</source>
@@ -3618,7 +3618,7 @@
         </message>
         <message>
             <source>The default download folder is unavailable.</source>
-            <translation>A pasta predefinida de transferências está indisponível.</translation>
+            <translation>A pasta predefinida para descargas não está disponível.</translation>
         </message>
         <message>
             <source>The protected queue holds up to %1 items. Reduce the selection or run the queue.</source>
@@ -3626,7 +3626,7 @@
         </message>
         <message>
             <source>No eligible new files selected. Select files of up to 8 GiB.</source>
-            <translation>Não foram selecionados novos ficheiros elegíveis. Escolha ficheiros de até 8 GiB.</translation>
+            <translation>Não foram seleccionados novos ficheiros elegíveis. Escolha ficheiros de até 8 GiB.</translation>
         </message>
         <message>
             <source>%1 file(s) added to Transfers.</source>
@@ -3661,7 +3661,7 @@
         </message>
         <message>
             <source>Pausing after the active transfers…</source>
-            <translation>Pausa após as transferências ativas...</translation>
+            <translation>Pausa após as transferências activas…</translation>
         </message>
         <message>
             <source>Transfer queue complete.</source>
@@ -3693,49 +3693,49 @@
         </message>
         <message>
             <source>The queued file changed or could not be prepared. Remove it and add the current copy.</source>
-            <translation>O ficheiro em fila mudou ou não pôde ser preparado. Tire-o e adicione a cópia atual.</translation>
+            <translation>O ficheiro em fila mudou ou não pôde ser preparado. Tire-o e adicione a cópia actual.</translation>
         </message>
         <message>
             <source>Could not prepare resumable upload. Check the original file and space in Downloads.</source>
-            <translation>Não conseguiu preparar o upload. Veja o ficheiro original e espaço em Descargas.</translation>
+            <translation>Não foi possível preparar um carregamento que possa ser retomado. Verifique o ficheiro original e o espaço livre na pasta Downloads.</translation>
         </message>
         <message>
             <source>The large queued upload changed or could not be prepared. Check the source and free space in Downloads.</source>
-            <translation>O grande upload na fila mudou ou não pôde ser preparado. Veja a fonte e o espaço livre em Descargas.</translation>
+            <translation>O ficheiro grande na fila de carregamento foi alterado ou não pôde ser preparado. Verifique o ficheiro de origem e o espaço livre na pasta Downloads.</translation>
         </message>
         <message>
             <source>Queued upload is unavailable. Check the source file and available memory.</source>
-            <translation>A carga em fila não está disponível. Veja o ficheiro fonte e a memória disponível.</translation>
+            <translation>O carregamento em fila está indisponível. Verifique o ficheiro de origem e a memória disponível.</translation>
         </message>
         <message>
             <source>The queued download is unavailable.</source>
-            <translation>O download na fila não está disponível.</translation>
+            <translation>A descarga em fila está indisponível.</translation>
         </message>
         <message>
             <source>The queued download folder is unavailable.</source>
-            <translation>A pasta de destino da transferência em fila está indisponível.</translation>
+            <translation>A pasta de destino da descarga em fila não está disponível.</translation>
         </message>
         <message>
             <source>Could not prepare the queued download in its destination folder.</source>
-            <translation>Não foi possível preparar a transferência na pasta de destino.</translation>
+            <translation>Não foi possível preparar a descarga em fila na pasta de destino.</translation>
         </message>
         <message>
             <source>Could not prepare the queued download.</source>
-            <translation>Não consegui preparar o download na fila.</translation>
+            <translation>Não foi possível preparar a descarga em fila.</translation>
         </message>
         <message>
             <source>Uploading queued file…</source>
-            <translation>A fazer o upload de ficheiros em fila...</translation>
+            <translation>A carregar o ficheiro em fila…</translation>
         </message>
         <message>
             <source>Downloading queued file…</source>
-            <translation>Descarregar o ficheiro de fila...</translation>
+            <translation>A descarregar o ficheiro em fila…</translation>
         </message>
         <message numerus="yes">
             <source>%n queued upload(s)</source>
             <translation>
-                <numerusform>%n carregamento em fila de espera</numerusform>
-                <numerusform>%n carregamentos em fila de espera</numerusform>
+                <numerusform>%n carregamento em fila</numerusform>
+                <numerusform>%n carregamentos em fila</numerusform>
             </translation>
         </message>
         <message numerus="yes">
@@ -3747,11 +3747,11 @@
         </message>
         <message>
             <source>Uploading queued files…</source>
-            <translation>Carregar ficheiros em fila...</translation>
+            <translation>A carregar os ficheiros em fila…</translation>
         </message>
         <message>
             <source>Downloading queued files…</source>
-            <translation>Descarregar ficheiros em fila...</translation>
+            <translation>A descarregar os ficheiros em fila…</translation>
         </message>
         <message>
             <source>Queued transfers could not be confirmed.</source>
@@ -3771,7 +3771,7 @@
         </message>
         <message>
             <source>The transfer queue could not be saved. Check the destination before retrying.</source>
-            <translation>A fila de transferência não pôde ser salvada. - Vê o destino antes de tentar novamente.</translation>
+            <translation>A fila de transferência não pôde ser guardada. - Vê o destino antes de tentar novamente.</translation>
         </message>
         <message>
             <source>Some transfers could not be saved. They remain in the queue.</source>
@@ -3783,7 +3783,7 @@
         </message>
         <message>
             <source>Upload refused. Check the cloud destination for a name collision.</source>
-            <translation>A carga recusada. Veja o destino da nuvem para uma colisão de nome.</translation>
+            <translation>Carregamento recusado. Verifique se já existe um item com esse nome no destino na nuvem.</translation>
         </message>
         <message>
             <source>Could not save the file in the destination folder.</source>
@@ -3803,7 +3803,7 @@
         </message>
         <message>
             <source>Opening media stream…</source>
-            <translation>Abre o canal de multimédia...</translation>
+            <translation>Abre o canal de multimédia…</translation>
         </message>
         <message>
             <source>Streaming paused because Wi-Fi disconnected.</source>
@@ -3835,11 +3835,11 @@
         </message>
         <message>
             <source>Loading File Requests…</source>
-            <translation>Carregando pedidos de ficheiro...</translation>
+            <translation>Carregando pedidos de ficheiro…</translation>
         </message>
         <message>
             <source>Checking the File Request…</source>
-            <translation>Verificar o pedido de ficheiro...</translation>
+            <translation>Verificar o pedido de ficheiro…</translation>
         </message>
         <message>
             <source>Use an expiry in UTC and a file limit in whole bytes.</source>
@@ -3847,11 +3847,11 @@
         </message>
         <message>
             <source>Check the text lengths and upload limits.</source>
-            <translation>Verifique o comprimento do texto e os limites de upload.</translation>
+            <translation>Verifique o comprimento dos textos e os limites de carregamento.</translation>
         </message>
         <message>
             <source>Saving the File Request…</source>
-            <translation>Guardar o pedido de ficheiro...</translation>
+            <translation>Guardar o pedido de ficheiro…</translation>
         </message>
         <message>
             <source>File Request outcome could not be confirmed.</source>
@@ -3871,11 +3871,11 @@
         </message>
         <message>
             <source>Upload link copied.</source>
-            <translation>Link de upload copiado.</translation>
+            <translation>Ligação de carregamento copiada.</translation>
         </message>
         <message>
             <source>File Request updated.</source>
-            <translation>Pedido de ficheiro atualizado.</translation>
+            <translation>Pedido de ficheiro actualizado.</translation>
         </message>
         <message>
             <source>Enter a title and display name of up to 180 bytes, and a description of up to 512 bytes.</source>
@@ -3883,15 +3883,15 @@
         </message>
         <message>
             <source>Creating an upload-only link…</source>
-            <translation>Criando um link só para upload...</translation>
+            <translation>A criar uma ligação só para carregar ficheiros…</translation>
         </message>
         <message>
             <source>Stopping file request…</source>
-            <translation>Parar a solicitação de ficheiro...</translation>
+            <translation>Parar a solicitação de ficheiro…</translation>
         </message>
         <message>
             <source>Checking upload link…</source>
-            <translation>Verificando o link de upload...</translation>
+            <translation>A verificar a ligação de carregamento…</translation>
         </message>
         <message>
             <source>Sailfish could not open MEGA in the browser.</source>
@@ -3903,11 +3903,11 @@
         </message>
         <message>
             <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
-            <translation>MEGA recusou o pedido. verificar se a pasta já tem um pedido, compartilhamento ou link público.</translation>
+            <translation>A MEGA recusou o pedido. Verifique se a pasta já tem um pedido, uma partilha ou uma ligação pública.</translation>
         </message>
         <message>
             <source>This File Request is unavailable. Check its current status on MEGA.</source>
-            <translation>Esta solicitação de ficheiro não está disponível. Veja o estado atual no MEGA.</translation>
+            <translation>Esta solicitação de ficheiro não está disponível. Veja o estado actual no MEGA.</translation>
         </message>
         <message>
             <source>File Request stopped.</source>
@@ -3915,11 +3915,11 @@
         </message>
         <message>
             <source>This File Request is no longer active.</source>
-            <translation>Este pedido de ficheiro já não está ativo.</translation>
+            <translation>Este pedido de ficheiro já não está activo.</translation>
         </message>
         <message>
             <source>MEGA stopped the File Request, but its local record could not be updated.</source>
-            <translation>O MEGA parou o pedido de ficheiro, mas seu registro local não pôde ser atualizado.</translation>
+            <translation>A MEGA desactivou o pedido de ficheiros, mas não foi possível actualizar o registo local.</translation>
         </message>
         <message>
             <source>Invalid File Request reply.</source>
@@ -3927,15 +3927,15 @@
         </message>
         <message>
             <source>MEGA created the File Request, but its local record could not be saved. Open File requests on MEGA to manage it.</source>
-            <translation>MEGA criou o pedido de ficheiro, mas seu registro local não pode ser guardado. Abre os pedidos de ficheiro em MEGA para administrá-lo.</translation>
+            <translation>A MEGA criou o pedido de ficheiros, mas não foi possível guardar o registo local. Abra os pedidos de ficheiros na MEGA para o gerir.</translation>
         </message>
         <message>
             <source>File Request created. Upload link copied.</source>
-            <translation>Requerimento de ficheiro criado. O link de upload foi copiado.</translation>
+            <translation>Pedido de ficheiros criado. Ligação de carregamento copiada.</translation>
         </message>
         <message>
             <source>The File Request is active. Open it on MEGA to copy its upload link.</source>
-            <translation>A Requerência de Ficheiro está ativa. Abre-a no MEGA para copiar o link de upload.</translation>
+            <translation>O pedido de ficheiros está activo. Abra-o na MEGA para copiar a ligação de carregamento.</translation>
         </message>
         <message>
             <source>Wait a moment before trying again.</source>
@@ -3998,39 +3998,39 @@
         </message>
         <message>
             <source>Two-step verification</source>
-            <translation>Verificação em duas etapas</translation>
+            <translation>Verificação em dois passos</translation>
         </message>
         <message>
             <source>Reconnect</source>
-            <translation>Reconectar</translation>
+            <translation>Voltar a ligar</translation>
         </message>
         <message>
             <source>Sign in to MEGA</source>
-            <translation>Inscrever-se no MEGA</translation>
+            <translation>Iniciar sessão na MEGA</translation>
         </message>
         <message>
             <source>Newuser Storage M</source>
-            <translation>Megafisco</translation>
+            <translation>Newuser Storage M</translation>
         </message>
         <message>
             <source>Sign in to upload your shared files.</source>
-            <translation>Inscreva-se para carregar os seus ficheiros compartilhados.</translation>
+            <translation>Inicie sessão para carregar os ficheiros partilhados.</translation>
         </message>
         <message>
             <source>Retry saved sign-in</source>
-            <translation>Reprova o login guardado</translation>
+            <translation>Tentar novamente com a sessão guardada</translation>
         </message>
         <message>
             <source>Use password instead</source>
-            <translation>Use palavra-passe em vez disso</translation>
+            <translation>Usar a palavra-passe</translation>
         </message>
         <message>
             <source>Use saved sign-in</source>
-            <translation>Use o login guardado</translation>
+            <translation>Usar a sessão guardada</translation>
         </message>
         <message>
             <source>Sign in with password</source>
-            <translation>Inscreva-se com a palavra-passe</translation>
+            <translation>Iniciar sessão com palavra-passe</translation>
         </message>
         <message>
             <source>Email address</source>
@@ -4042,7 +4042,7 @@
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Lembrem-se de fazer o login</translation>
+            <translation>Memorizar início de sessão</translation>
         </message>
         <message>
             <source>Sign in</source>
@@ -4058,19 +4058,19 @@
         </message>
         <message>
             <source>Cancel sign-in</source>
-            <translation>Cancelar a inscrição</translation>
+            <translation>Cancelar início de sessão</translation>
         </message>
         <message>
             <source>Clean up saved profile</source>
-            <translation>Limpar perfil guardado</translation>
+            <translation>Remover perfil guardado</translation>
         </message>
         <message>
             <source>Start a fresh sign-in</source>
-            <translation>Iniciar nova sessão</translation>
+            <translation>Iniciar uma nova sessão</translation>
         </message>
         <message>
             <source>Offline files</source>
-            <translation>Ficheiros offline</translation>
+            <translation>Ficheiros guardados no dispositivo</translation>
         </message>
         <message>
             <source>MEGA accounts</source>
@@ -4078,7 +4078,7 @@
         </message>
         <message>
             <source>The cloud drive could not load.</source>
-            <translation>A unidade de nuvem não pôde carregar.</translation>
+            <translation>Não foi possível carregar o disco na nuvem.</translation>
         </message>
         <message>
             <source>Sign out</source>
@@ -4097,7 +4097,7 @@
         </message>
         <message>
             <source>Back 15 seconds</source>
-            <translation>- De volta 15 segundos.</translation>
+            <translation>Recuar 15 segundos</translation>
         </message>
         <message>
             <source>Pause</source>
@@ -4105,11 +4105,11 @@
         </message>
         <message>
             <source>Play</source>
-            <translation>Jogar</translation>
+            <translation>Reproduzir</translation>
         </message>
         <message>
             <source>Forward 15 seconds</source>
-            <translation>Para frente 15 segundos</translation>
+            <translation>Avançar 15 segundos</translation>
         </message>
     </context>
     <context>
@@ -4128,19 +4128,19 @@
         </message>
         <message>
             <source>Preview closed.</source>
-            <translation>A prévia encerrada.</translation>
+            <translation>Pré-visualização fechada.</translation>
         </message>
         <message>
             <source>This file has no readable text or could not be parsed.</source>
-            <translation>Este ficheiro não possui texto legível ou não pode ser analisado.</translation>
+            <translation>O ficheiro não contém texto legível ou não foi possível interpretá-lo.</translation>
         </message>
         <message>
             <source>This video could not be played here. Try opening it in Sailfish.</source>
-            <translation>Não foi possível reproduzir este vídeo. Tente abri-lo no Sailfish.</translation>
+            <translation>Não foi possível reproduzir o vídeo aqui. Experimente abri-lo no Sailfish.</translation>
         </message>
         <message>
             <source>This file could not be opened in Newuser Storage M.</source>
-            <translation>Este ficheiro não pode ser aberto no Newuser Storage M.</translation>
+            <translation>Não foi possível abrir este ficheiro no Newuser Storage M.</translation>
         </message>
         <message>
             <source>Open with…</source>
@@ -4155,11 +4155,11 @@
         </message>
         <message>
             <source>Create and copy link</source>
-            <translation>Criar e copiar link</translation>
+            <translation>Criar e copiar a ligação</translation>
         </message>
         <message>
             <source>Files will be uploaded to %1. Contributors see the display name and request details.</source>
-            <translation>Os ficheiros serão carregados para %1. Os colaboradores veem o nome da ecrã e pedem detalhes.</translation>
+            <translation>Os ficheiros são carregados para %1. Quem carregar ficheiros poderá ver o nome a apresentar e os detalhes do pedido.</translation>
         </message>
         <message>
             <source>Request title</source>
@@ -4167,7 +4167,7 @@
         </message>
         <message>
             <source>Display name</source>
-            <translation>Nome do ecrã</translation>
+            <translation>Nome a apresentar</translation>
         </message>
         <message>
             <source>Description</source>
@@ -4178,7 +4178,7 @@
         <name>OfficeTextViewport</name>
         <message>
             <source>This preview shows part of the file.</source>
-            <translation>Esta prévia mostra parte do ficheiro.</translation>
+            <translation>Esta pré-visualização mostra apenas parte do ficheiro.</translation>
         </message>
         <message>
             <source>Sheet</source>
@@ -4205,11 +4205,11 @@
         </message>
         <message>
             <source>Actions</source>
-            <translation>Ações</translation>
+            <translation>Acções</translation>
         </message>
         <message>
             <source>Preview in Newuser Storage M</source>
-            <translation>Preview em Newuser Storage M</translation>
+            <translation>Pré-visualizar no Newuser Storage M</translation>
         </message>
         <message>
             <source>Open with…</source>
@@ -4217,19 +4217,19 @@
         </message>
         <message>
             <source>Save a copy</source>
-            <translation>Guardada uma cópia</translation>
+            <translation>Guardar uma cópia</translation>
         </message>
         <message>
             <source>Export and share</source>
-            <translation>Exportação e partilha</translation>
+            <translation>Exportar e partilhar</translation>
         </message>
         <message>
             <source>Save edited copy to vault</source>
-            <translation>Guardar cópia editada para cofre</translation>
+            <translation>Guardar cópia editada no cofre</translation>
         </message>
         <message>
             <source>Upload edit as a new cloud version</source>
-            <translation>Faça o upload como uma nova versão da nuvem</translation>
+            <translation>Carregar a edição como nova versão na nuvem</translation>
         </message>
         <message>
             <source>Sync now</source>
@@ -4237,26 +4237,26 @@
         </message>
         <message>
             <source>Export folder to Downloads</source>
-            <translation>Exportar carregamento para Downloads</translation>
+            <translation>Exportar pasta para Downloads</translation>
         </message>
         <message>
             <source>Exporting offline folder</source>
-            <translation>Exportar pasta offline</translation>
+            <translation>A exportar a pasta guardada na aplicação</translation>
         </message>
         <message>
             <source>Remove offline copy</source>
-            <translation>Remover cópia offline</translation>
+            <translation>Remover cópia guardada</translation>
         </message>
         <message>
             <source>Removing offline copy</source>
-            <translation>Remover cópia offline</translation>
+            <translation>A remover a cópia guardada</translation>
         </message>
     </context>
     <context>
         <name>OfflineLimitDialog</name>
         <message>
             <source>Offline storage</source>
-            <translation>Armazenamento offline</translation>
+            <translation>Armazenamento de cópias locais</translation>
         </message>
         <message>
             <source>Save</source>
@@ -4280,7 +4280,7 @@
         </message>
         <message>
             <source>Maximum saved data</source>
-            <translation>Dados máximos guardados</translation>
+            <translation>Limite de armazenamento de cópias locais</translation>
         </message>
         <message>
             <source>%1 kept free</source>
@@ -4292,7 +4292,7 @@
         </message>
         <message>
             <source>Saved offline</source>
-            <translation>Guardado offline</translation>
+            <translation>Guardado na aplicação</translation>
         </message>
         <message>
             <source>Available on %1</source>
@@ -4323,7 +4323,7 @@
         </message>
         <message>
             <source>Archives</source>
-            <translation>Ficheiros</translation>
+            <translation>Ficheiros de arquivo</translation>
         </message>
         <message>
             <source>Local edit</source>
@@ -4335,7 +4335,7 @@
         </message>
         <message>
             <source>Search offline files</source>
-            <translation>Pesquisar ficheiros offline</translation>
+            <translation>Pesquisar ficheiros guardados no dispositivo</translation>
         </message>
         <message>
             <source>Clear search</source>
@@ -4347,19 +4347,19 @@
         </message>
         <message>
             <source>Export folder to Downloads</source>
-            <translation>Exportar carregamento para Downloads</translation>
+            <translation>Exportar pasta para Downloads</translation>
         </message>
         <message>
             <source>Exporting offline folder</source>
-            <translation>Exportar pasta offline</translation>
+            <translation>A exportar a pasta guardada na aplicação</translation>
         </message>
         <message>
             <source>Remove offline copy</source>
-            <translation>Remover cópia offline</translation>
+            <translation>Remover cópia guardada</translation>
         </message>
         <message>
             <source>Removing offline copy</source>
-            <translation>Remover cópia offline</translation>
+            <translation>A remover a cópia guardada</translation>
         </message>
         <message>
             <source>Copy diagnostic report</source>
@@ -4367,7 +4367,7 @@
         </message>
         <message>
             <source>Offline</source>
-            <translation>Offline</translation>
+            <translation>No dispositivo</translation>
         </message>
         <message>
             <source>Transfers</source>
@@ -4375,19 +4375,19 @@
         </message>
         <message>
             <source>Sync and backup</source>
-            <translation>Sincronização e backup</translation>
+            <translation>Sincronização e cópias de segurança</translation>
         </message>
         <message>
             <source>Offline storage</source>
-            <translation>Armazenamento offline</translation>
+            <translation>Armazenamento de cópias locais</translation>
         </message>
         <message>
             <source>Unlock offline storage</source>
-            <translation>Desbloquear armazenamento offline</translation>
+            <translation>Desbloquear armazenamento de cópias locais</translation>
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Lembrem-se de fazer o login</translation>
+            <translation>Memorizar início de sessão</translation>
         </message>
         <message>
             <source>File type</source>
@@ -4395,7 +4395,7 @@
         </message>
         <message>
             <source>No matching offline files.</source>
-            <translation>Não há ficheiros correspondentes offline.</translation>
+            <translation>Nenhum ficheiro guardado no dispositivo corresponde à pesquisa.</translation>
         </message>
         <message>
             <source>Nothing here yet.</source>
@@ -4406,7 +4406,7 @@
         <name>OfflinePreviewPage</name>
         <message>
             <source>Photo</source>
-            <translation>Foto</translation>
+            <translation>Fotografia</translation>
         </message>
         <message>
             <source>Previous</source>
@@ -4418,7 +4418,7 @@
         </message>
         <message>
             <source>Text preview</source>
-            <translation>Previsão do texto</translation>
+            <translation>Pré-visualização de texto</translation>
         </message>
         <message>
             <source>Invalid JSON</source>
@@ -4480,7 +4480,7 @@
         <name>PdfViewport</name>
         <message>
             <source>PDF password</source>
-            <translation>Password PDF</translation>
+            <translation>Palavra-passe do PDF</translation>
         </message>
         <message>
             <source>Unlock PDF</source>
@@ -4500,22 +4500,22 @@
         </message>
         <message>
             <source>Continuous</source>
-            <translation>Contínuo</translation>
+            <translation>Deslocamento contínuo</translation>
         </message>
         <message>
             <source>Single page</source>
-            <translation>Página a página</translation>
+            <translation>Uma página</translation>
         </message>
     </context>
     <context>
         <name>PlansPage</name>
         <message>
             <source>Refresh account</source>
-            <translation>Conta de atualização</translation>
+            <translation>Conta de actualização</translation>
         </message>
         <message>
             <source>Refresh plans</source>
-            <translation>Atualizar planos</translation>
+            <translation>Actualizar planos</translation>
         </message>
         <message>
             <source>Plans and billing</source>
@@ -4523,7 +4523,7 @@
         </message>
         <message>
             <source>Current plan</source>
-            <translation>Plano atual</translation>
+            <translation>Plano actual</translation>
         </message>
         <message>
             <source>Plan expiry</source>
@@ -4551,7 +4551,7 @@
         </message>
         <message>
             <source>Trial</source>
-            <translation>Processo</translation>
+            <translation>Período experimental</translation>
         </message>
         <message>
             <source>Manage on Google Play</source>
@@ -4586,7 +4586,7 @@
         <name>ProfileCleanupDialog</name>
         <message>
             <source>Clean up saved profile</source>
-            <translation>Limpar perfil guardado</translation>
+            <translation>Remover perfil guardado</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -4598,30 +4598,30 @@
         </message>
         <message>
             <source>Delete encrypted offline copies</source>
-            <translation>Eliminar cópias offline cifradas</translation>
+            <translation>Eliminar cópias locais encriptadas</translation>
         </message>
         <message>
             <source>Removing the offline key makes any remaining copies unreadable.</source>
-            <translation>Sem a chave offline, as cópias restantes deixam de poder ser lidas.</translation>
+            <translation>Sem a chave das cópias locais, os ficheiros guardados que restarem deixam de poder ser lidos.</translation>
         </message>
     </context>
     <context>
         <name>PublicLinkPreviewPage</name>
         <message>
             <source>Import entire link</source>
-            <translation>Importação de link inteiro</translation>
+            <translation>Importar todo o conteúdo da ligação</translation>
         </message>
         <message>
             <source>Import this folder</source>
-            <translation>Importa esta pasta</translation>
+            <translation>Importar esta pasta</translation>
         </message>
         <message>
             <source>Parent folder</source>
-            <translation>Módulo de parentesco</translation>
+            <translation>Pasta superior</translation>
         </message>
         <message>
             <source>Public MEGA link</source>
-            <translation>Linha pública MEGA</translation>
+            <translation>Ligação pública da MEGA</translation>
         </message>
         <message>
             <source>Import destination: %1</source>
@@ -4633,7 +4633,7 @@
         </message>
         <message>
             <source>Import file</source>
-            <translation>Ficheiro de importação</translation>
+            <translation>Importar ficheiro</translation>
         </message>
         <message>
             <source>Folder</source>
@@ -4668,23 +4668,23 @@
         </message>
         <message>
             <source>Lite</source>
-            <translation>- Pouco</translation>
+            <translation>Lite</translation>
         </message>
         <message>
             <source>Starter</source>
-            <translation>- O que é isso ?</translation>
+            <translation>Starter</translation>
         </message>
         <message>
             <source>Basic</source>
-            <translation>Fundamentos</translation>
+            <translation>Basic</translation>
         </message>
         <message>
             <source>Essential</source>
-            <translation>Essenciais</translation>
+            <translation>Essential</translation>
         </message>
         <message>
             <source>Business</source>
-            <translation>Empresas</translation>
+            <translation>Business</translation>
         </message>
         <message>
             <source>Pro Flexi</source>
@@ -4715,7 +4715,7 @@
         </message>
         <message>
             <source>Downloads</source>
-            <translation>Transferências</translation>
+            <translation>Descargas</translation>
         </message>
         <message>
             <source>Cloud drive</source>
@@ -4723,31 +4723,31 @@
         </message>
         <message>
             <source>To</source>
-            <translation>Para</translation>
+            <translation>Destino</translation>
         </message>
         <message>
             <source>Status</source>
-            <translation>Estatuto</translation>
+            <translation>Estado</translation>
         </message>
         <message>
             <source>Finished or removed</source>
-            <translation>Fim ou removido</translation>
+            <translation>Concluída ou removida</translation>
         </message>
         <message>
             <source>Current transfer</source>
-            <translation>Transferência corrente</translation>
+            <translation>Transferência em curso</translation>
         </message>
         <message>
             <source>Queued</source>
-            <translation>Na fila</translation>
+            <translation>Em fila</translation>
         </message>
         <message>
             <source>Discard saved download progress</source>
-            <translation>Descarregar progressos de download</translation>
+            <translation>Eliminar o progresso guardado da descarga</translation>
         </message>
         <message>
             <source>Discarding download progress</source>
-            <translation>Descargar o progresso do download</translation>
+            <translation>A eliminar o progresso da descarga</translation>
         </message>
         <message>
             <source>Check cloud destination</source>
@@ -4755,11 +4755,11 @@
         </message>
         <message>
             <source>Retry now</source>
-            <translation>Tenta novamente agora.</translation>
+            <translation>Tentar novamente agora</translation>
         </message>
         <message>
             <source>Run this transfer next</source>
-            <translation>Faça a transferência seguinte.</translation>
+            <translation>Executar esta transferência a seguir</translation>
         </message>
         <message>
             <source>Allow upload retry</source>
@@ -4767,11 +4767,11 @@
         </message>
         <message>
             <source>Move to front</source>
-            <translation>Mover para o início</translation>
+            <translation>Mover para o início da fila</translation>
         </message>
         <message>
             <source>Move to end</source>
-            <translation>Mover-se até o fim</translation>
+            <translation>Mover para o fim da fila</translation>
         </message>
         <message>
             <source>Remove from queue</source>
@@ -4782,7 +4782,7 @@
         <name>RememberedSession</name>
         <message>
             <source>Secure session storage unavailable.</source>
-            <translation>Armazenamento seguro de sessões não disponível.</translation>
+            <translation>Armazenamento seguro da sessão indisponível.</translation>
         </message>
         <message>
             <source>Another Newuser Storage M window is using the saved accounts.</source>
@@ -4790,23 +4790,23 @@
         </message>
         <message>
             <source>Waiting for unattended sync to finish its current operation.</source>
-            <translation>Esperando a sincronização sem supervisão para terminar a sua operação atual.</translation>
+            <translation>A aguardar que a sincronização em segundo plano termine a operação em curso.</translation>
         </message>
         <message>
             <source>Invalid saved-account recovery metadata.</source>
-            <translation>Metadados inválidos de recuperação de contas guardadas.</translation>
+            <translation>Metadados de recuperação da conta guardada inválidos.</translation>
         </message>
         <message>
             <source>The selected account has a secure storage operation pending recovery.</source>
-            <translation>A conta selecionada possui uma operação de armazenamento segura, à espera da recuperação.</translation>
+            <translation>Há uma operação do armazenamento seguro por recuperar para a conta seleccionada.</translation>
         </message>
         <message>
             <source>Secure storage did not confirm the change. Restart the phone before recovery.</source>
-            <translation>O armazenamento seguro não confirmou a alteração. Reinicie o telefone antes da recuperação.</translation>
+            <translation>O armazenamento seguro não confirmou a alteração. Reinicie o telemóvel antes de recuperar a conta.</translation>
         </message>
         <message>
             <source>The saved account needs recovery.</source>
-            <translation>A conta salvada precisa de recuperação.</translation>
+            <translation>É necessário recuperar a conta guardada.</translation>
         </message>
         <message>
             <source>Account %1</source>
@@ -4814,15 +4814,15 @@
         </message>
         <message>
             <source>Cannot write the saved-account recovery journal.</source>
-            <translation>Não consigo escrever o diário de recuperação da conta guardada.</translation>
+            <translation>Não foi possível escrever o registo de recuperação da conta guardada.</translation>
         </message>
         <message>
             <source>Secure storage did not respond. Try the saved sign-in again.</source>
-            <translation>O armazenamento seguro não respondeu. Tenta a sessão de registro guardada novamente.</translation>
+            <translation>O armazenamento seguro não respondeu. Tente novamente com a sessão guardada.</translation>
         </message>
         <message>
             <source>Secure storage request refused.</source>
-            <translation>Recusado pedido de armazenamento seguro.</translation>
+            <translation>O armazenamento seguro recusou o pedido.</translation>
         </message>
         <message>
             <source>This saved profile belongs to a different app identity.</source>
@@ -4834,126 +4834,126 @@
         </message>
         <message>
             <source>Secure storage outcome uncertain (service code %1). Restart the phone before recovery. Revoke uncertain remote sessions in the official client.</source>
-            <translation>Resumo de armazenamento seguro incerto (código de serviço %1). Reinicie o telefone antes da recuperação. Revocar sessões remotas incertas no cliente oficial.</translation>
+            <translation>O resultado da operação no armazenamento seguro é incerto (código do serviço %1). Reinicie o telemóvel antes da recuperação. Revogue as sessões remotas de estado incerto na aplicação oficial.</translation>
         </message>
         <message>
             <source>This saved sign-in has no offline storage key.</source>
-            <translation>Esta entrada guardada não tem chave de armazenamento offline.</translation>
+            <translation>Esta sessão guardada não contém a chave do armazenamento de cópias locais.</translation>
         </message>
         <message>
             <source>Retry the saved sign-in to authenticate.</source>
-            <translation>Tente novamente a sessão de login guardada para autenticar.</translation>
+            <translation>Tente novamente com a sessão guardada para se autenticar.</translation>
         </message>
         <message>
             <source>Secure storage could not unlock the saved sign-in (service code %1). You can retry.</source>
-            <translation>O armazenamento seguro não conseguiu desbloquear a ligação salvada (código de serviço %1). - Tenta outra vez.</translation>
+            <translation>O armazenamento seguro não conseguiu desbloquear a sessão guardada (código do serviço %1). Pode tentar novamente.</translation>
         </message>
         <message>
             <source>Cannot remember this sign-in. A remote session may remain; revoke it in the official client.</source>
-            <translation>Não me lembro deste login. A sessão remota pode permanecer; revocá-la no cliente oficial.</translation>
+            <translation>Não foi possível guardar esta sessão. Pode ter ficado uma sessão remota activa. Revogue-a na aplicação oficial.</translation>
         </message>
         <message>
             <source>Cannot create protected storage.</source>
-            <translation>Não pode criar armazenamento protegido.</translation>
+            <translation>Não foi possível criar o armazenamento protegido.</translation>
         </message>
         <message>
             <source>Preparing protected session storage…</source>
-            <translation>Preparando o armazenamento de sessões protegidas...</translation>
+            <translation>A preparar armazenamento protegido para a sessão…</translation>
         </message>
         <message>
             <source>Storage creation interrupted. Remove the incomplete collection and revoke the remote session in the official client.</source>
-            <translation>A criação de armazenamento foi interrompida. Tire a coleção incompleta e revoque a sessão remota no cliente oficial.</translation>
+            <translation>Criação do armazenamento interrompida. Remova a colecção incompleta e revogue a sessão remota na aplicação oficial.</translation>
         </message>
         <message>
             <source>Could not update the saved sign-in. Unlock the existing offline storage first.</source>
-            <translation>Não conseguiu atualizar a sessão de registro guardada. Desbloqueie o armazenamento offline existente primeiro.</translation>
+            <translation>Não foi possível actualizar a sessão guardada. Desbloqueie primeiro o armazenamento de cópias locais.</translation>
         </message>
         <message>
             <source>Updating the saved sign-in…</source>
-            <translation>A atualizar a sessão de registro...</translation>
+            <translation>A actualizar a sessão guardada…</translation>
         </message>
         <message>
             <source>Session save interrupted.</source>
-            <translation>Sessão guardado interrompida.</translation>
+            <translation>A gravação da sessão foi interrompida.</translation>
         </message>
         <message>
             <source>Saved sign-in updated.</source>
-            <translation>A inscrição guardada atualizada.</translation>
+            <translation>Sessão guardada actualizada.</translation>
         </message>
         <message>
             <source>Sign-in remembered.</source>
-            <translation>A assinatura é lembrada.</translation>
+            <translation>Sessão guardada.</translation>
         </message>
         <message>
             <source>Opening secure storage. Complete the device prompt if asked.</source>
-            <translation>Abre um armazém seguro. Encher o aviso de dispositivo se lhe for pedido.</translation>
+            <translation>A abrir o armazenamento seguro. Se o telemóvel pedir confirmação, siga as indicações no ecrã.</translation>
         </message>
         <message>
             <source>Opening secure storage…</source>
-            <translation>Abrir um armazém seguro...</translation>
+            <translation>A abrir o armazenamento seguro…</translation>
         </message>
         <message>
             <source>Unlock interrupted by locking the screen.</source>
-            <translation>Desbloqueio interrompido por bloqueio da ecrã.</translation>
+            <translation>O desbloqueio foi interrompido quando o ecrã foi bloqueado.</translation>
         </message>
         <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
-            <translation>A sessão salvada MEGA é inválida. Escolha Registrar com palavra-passe.</translation>
+            <translation>A sessão guardada da MEGA é inválida. Escolha «Iniciar sessão com palavra-passe».</translation>
         </message>
         <message>
             <source>Return to Newuser Storage M to finish unlocking.</source>
-            <translation>Voltem para Newuser Storage M para terminar de desbloquear.</translation>
+            <translation>Volte ao Newuser Storage M para concluir o desbloqueio.</translation>
         </message>
         <message>
             <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
-            <translation>Início de sessão removido. Repita a limpeza para remover as cópias offline.</translation>
+            <translation>Sessão guardada removida. Volte a executar a limpeza para eliminar as cópias guardadas no dispositivo.</translation>
         </message>
         <message>
             <source>Saved sign-in removed from this device.</source>
-            <translation>A ligação guardada foi removida deste dispositivo.</translation>
+            <translation>Sessão guardada removida deste dispositivo.</translation>
         </message>
         <message>
             <source>Secure storage continuation expired. Reopen Newuser Storage M to retry or recover.</source>
-            <translation>A duração do armazenamento seguro expirou. Reabra Newuser Storage M para tentar ou recuperar.</translation>
+            <translation>O prazo para continuar a operação no armazenamento seguro expirou. Volte a abrir o Newuser Storage M para tentar novamente ou recuperar a sessão.</translation>
         </message>
         <message>
             <source>Unlock interrupted. Try again with Newuser Storage M open and the screen unlocked.</source>
-            <translation>Desbloqueio interrompido. Tenta novamente com Newuser Storage M aberto e o ecrã desbloqueado.</translation>
+            <translation>Desbloqueio interrompido. Tente novamente com o Newuser Storage M aberto e o ecrã desbloqueado.</translation>
         </message>
     </context>
     <context>
         <name>RememberedSignInPage</name>
         <message>
             <source>Unlock offline storage</source>
-            <translation>Desbloquear armazenamento offline</translation>
+            <translation>Desbloquear armazenamento de cópias locais</translation>
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Lembrem-se de fazer o login</translation>
+            <translation>Memorizar início de sessão</translation>
         </message>
         <message>
             <source>Secure storage is unavailable.</source>
-            <translation>Não há armazenamento seguro disponível.</translation>
+            <translation>O armazenamento seguro está indisponível.</translation>
         </message>
         <message>
             <source>Sign in to MEGA first, then return here.</source>
-            <translation>Primeiro, entre no MEGA e depois volta aqui.</translation>
+            <translation>Inicie primeiro sessão na MEGA e depois volte a este ecrã.</translation>
         </message>
         <message>
             <source>Update saved sign-in</source>
-            <translation>Atualizar o login guardado</translation>
+            <translation>Actualizar sessão guardada</translation>
         </message>
         <message>
             <source>Save this sign-in</source>
-            <translation>Guarda esta entrada.</translation>
+            <translation>Guardar esta sessão</translation>
         </message>
         <message>
             <source>Open Offline files</source>
-            <translation>Abre ficheiros offline</translation>
+            <translation>Abrir ficheiros guardados no dispositivo</translation>
         </message>
         <message>
             <source>Reconnect to MEGA</source>
-            <translation>Conectar-se novamente ao MEGA</translation>
+            <translation>Voltar a ligar à MEGA</translation>
         </message>
         <message>
             <source>Cancel unlock</source>
@@ -4961,22 +4961,22 @@
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>Remover sessão guardada</translation>
+            <translation>Remover início de sessão guardado</translation>
         </message>
     </context>
     <context>
         <name>SaveDownloadDialog</name>
         <message>
             <source>Discard saved download progress</source>
-            <translation>Descarregar progressos de download</translation>
+            <translation>Eliminar o progresso guardado da descarga</translation>
         </message>
         <message>
             <source>Discarding download progress</source>
-            <translation>Descargar o progresso do download</translation>
+            <translation>A eliminar o progresso da descarga</translation>
         </message>
         <message>
             <source>Save a copy</source>
-            <translation>Guardada uma cópia</translation>
+            <translation>Guardar uma cópia</translation>
         </message>
         <message>
             <source>Download</source>
@@ -4988,7 +4988,7 @@
         </message>
         <message>
             <source>Keep download progress</source>
-            <translation>Mantenha o progresso do download</translation>
+            <translation>Guardar o progresso das descargas</translation>
         </message>
         <message>
             <source>Choose destination</source>
@@ -4996,18 +4996,18 @@
         </message>
         <message>
             <source>Downloads</source>
-            <translation>Transferências</translation>
+            <translation>Descargas</translation>
         </message>
         <message>
             <source>Use default folder</source>
-            <translation>Use o ficheiro padrão</translation>
+            <translation>Usar a pasta predefinida</translation>
         </message>
     </context>
     <context>
         <name>SaveEditDialog</name>
         <message>
             <source>Update cloud file</source>
-            <translation>Atualizar ficheiro de nuvem</translation>
+            <translation>Actualizar ficheiro na nuvem</translation>
         </message>
         <message>
             <source>Save edited copy</source>
@@ -5015,11 +5015,11 @@
         </message>
         <message>
             <source>Upload version</source>
-            <translation>Faça o upload</translation>
+            <translation>Carregar nova versão</translation>
         </message>
         <message>
             <source>Save to vault</source>
-            <translation>Guardada para a caixa</translation>
+            <translation>Guardar no cofre</translation>
         </message>
         <message>
             <source>Edited file in Downloads</source>
@@ -5031,11 +5031,11 @@
         </message>
         <message>
             <source>Uploads the Downloads file as a new version. The original cloud version must still be current and MEGA file versioning must be enabled.</source>
-            <translation>Carregue o ficheiro downloads como uma nova versão. A versão original da nuvem deve ainda ser atual e a versão de ficheiro MEGA deve ser habilitada.</translation>
+            <translation>Carrega o ficheiro da pasta Downloads como nova versão. A versão original tem de continuar a ser a versão actual na nuvem e o histórico de versões da MEGA tem de estar activo.</translation>
         </message>
         <message>
             <source>Saves the edit as a separate offline file.</source>
-            <translation>Guardada a edição como um ficheiro off-line separado.</translation>
+            <translation>Guarda a edição na aplicação como ficheiro separado.</translation>
         </message>
     </context>
     <context>
@@ -5046,15 +5046,15 @@
         </message>
         <message>
             <source>Sign in to another account</source>
-            <translation>Inscrever-se em outra conta</translation>
+            <translation>Iniciar sessão noutra conta</translation>
         </message>
         <message>
             <source>Rename on this phone</source>
-            <translation>Renomear este telefone</translation>
+            <translation>Mudar o nome nesta aplicação</translation>
         </message>
         <message>
             <source>%1 · selected</source>
-            <translation>%1 · selecionados</translation>
+            <translation>%1 · seleccionados</translation>
         </message>
         <message>
             <source>No saved accounts</source>
@@ -5062,7 +5062,7 @@
         </message>
         <message>
             <source>Save a sign-in to switch between accounts on this phone.</source>
-            <translation>Guardada um login para trocar contas neste telefone.</translation>
+            <translation>Guarde uma sessão para alternar entre contas neste telemóvel.</translation>
         </message>
         <message>
             <source>Account name on this phone</source>
@@ -5085,7 +5085,7 @@
         </message>
         <message>
             <source>Look in</source>
-            <translation>Olha para dentro .</translation>
+            <translation>Pesquisar em</translation>
         </message>
         <message>
             <source>Cloud drive</source>
@@ -5093,11 +5093,11 @@
         </message>
         <message>
             <source>Incoming shares</source>
-            <translation>Acções recebidas</translation>
+            <translation>Partilhadas consigo</translation>
         </message>
         <message>
             <source>This folder and its subfolders</source>
-            <translation>Esta pasta e suas subpulturas</translation>
+            <translation>Esta pasta e as suas subpastas</translation>
         </message>
         <message>
             <source>File type</source>
@@ -5129,11 +5129,11 @@
         </message>
         <message>
             <source>Spreadsheets</source>
-            <translation>Tablas de cálculo</translation>
+            <translation>Folhas de cálculo</translation>
         </message>
         <message>
             <source>Archives</source>
-            <translation>Ficheiros</translation>
+            <translation>Ficheiros de arquivo</translation>
         </message>
         <message>
             <source>Last modified</source>
@@ -5141,11 +5141,11 @@
         </message>
         <message>
             <source>Any time</source>
-            <translation>- A qualquer momento .</translation>
+            <translation>Qualquer data</translation>
         </message>
         <message>
             <source>Last seven days</source>
-            <translation>Os últimos sete dias</translation>
+            <translation>Últimos sete dias</translation>
         </message>
         <message>
             <source>Last 30 days</source>
@@ -5153,11 +5153,11 @@
         </message>
         <message>
             <source>Last year</source>
-            <translation>Ano passado</translation>
+            <translation>Último ano</translation>
         </message>
         <message>
             <source>Minimum size</source>
-            <translation>Dimensão mínima</translation>
+            <translation>Tamanho mínimo</translation>
         </message>
         <message>
             <source>Any size</source>
@@ -5181,11 +5181,11 @@
         </message>
         <message>
             <source>Colour label</source>
-            <translation>Rótulo de cor</translation>
+            <translation>Etiqueta de cor</translation>
         </message>
         <message>
             <source>Any label</source>
-            <translation>Qualquer rótulo</translation>
+            <translation>Qualquer etiqueta</translation>
         </message>
         <message>
             <source>Red</source>
@@ -5213,38 +5213,38 @@
         </message>
         <message>
             <source>Grey</source>
-            <translation>- Cinza.</translation>
+            <translation>Cinzento</translation>
         </message>
         <message>
             <source>Search descriptions</source>
-            <translation>Descrições de pesquisa</translation>
+            <translation>Pesquisar nas descrições</translation>
         </message>
     </context>
     <context>
         <name>SelectionActionsPage</name>
         <message>
             <source>%1 selected</source>
-            <translation>%1 selecionado</translation>
+            <translation>Selecção: %1</translation>
         </message>
         <message>
             <source>Copy to…</source>
-            <translation>- Copia para...</translation>
+            <translation>Copiar para…</translation>
         </message>
         <message>
             <source>Move to…</source>
-            <translation>Mova-te para...</translation>
+            <translation>Mover para…</translation>
         </message>
         <message>
             <source>Queue downloads</source>
-            <translation>Downloads de fila</translation>
+            <translation>Adicionar descargas à fila</translation>
         </message>
         <message>
             <source>%1 downloadable</source>
-            <translation>%1 Descarregável</translation>
+            <translation>Pode descarregar %1</translation>
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>Disponibilizar offline</translation>
+            <translation>Guardar na aplicação</translation>
         </message>
         <message>
             <source>Add to favourites</source>
@@ -5260,26 +5260,26 @@
         </message>
         <message>
             <source>Restore to original folders</source>
-            <translation>Restaurar as pastas originais</translation>
+            <translation>Restaurar nas pastas originais</translation>
         </message>
         <message>
             <source>Restore to cloud root</source>
-            <translation>Restaurar a raiz de nuvem</translation>
+            <translation>Restaurar na raiz do disco na nuvem</translation>
         </message>
         <message>
             <source>Delete permanently</source>
-            <translation>Apagar definitivamente</translation>
+            <translation>Eliminar definitivamente</translation>
         </message>
         <message>
             <source>Items</source>
-            <translation>Produtos</translation>
+            <translation>Itens</translation>
         </message>
     </context>
     <context>
         <name>SelectionControls</name>
         <message>
             <source>Exit selection</source>
-            <translation>Seleção de saída</translation>
+            <translation>Sair da selecção</translation>
         </message>
         <message>
             <source>All</source>
@@ -5291,18 +5291,18 @@
         </message>
         <message>
             <source>Actions</source>
-            <translation>Ações</translation>
+            <translation>Acções</translation>
         </message>
     </context>
     <context>
         <name>SessionDialog</name>
         <message>
             <source>Update saved sign-in</source>
-            <translation>Atualizar o login guardado</translation>
+            <translation>Actualizar sessão guardada</translation>
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Lembrem-se de fazer o login</translation>
+            <translation>Memorizar início de sessão</translation>
         </message>
         <message>
             <source>Sign out</source>
@@ -5310,15 +5310,15 @@
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>Remover sessão guardada</translation>
+            <translation>Remover início de sessão guardado</translation>
         </message>
         <message>
             <source>Confirm</source>
-            <translation>Confirmação</translation>
+            <translation>Confirmar</translation>
         </message>
         <message>
             <source>Remove the saved credential and offline key from this phone. The remote MEGA session stays active.</source>
-            <translation>Tire a credencial guardada e a chave offline deste telefone. A sessão remota MEGA permanece ativa.</translation>
+            <translation>Remova deste telemóvel as credenciais guardadas e a chave das cópias locais. A sessão remota da MEGA permanece activa.</translation>
         </message>
     </context>
     <context>
@@ -5341,7 +5341,7 @@
         </message>
         <message>
             <source>Appearance</source>
-            <translation>Aspeto</translation>
+            <translation>Aspecto</translation>
         </message>
         <message>
             <source>Storage</source>
@@ -5356,15 +5356,15 @@
         <name>ShareLinkPage</name>
         <message>
             <source>MEGA public link</source>
-            <translation>MEGA ligação pública</translation>
+            <translation>Ligação pública da MEGA</translation>
         </message>
         <message>
             <source>Send the password separately. Previously shared links still work until you remove the public link or it expires.</source>
-            <translation>Envie a palavra-passe separadamente. Os links compartilhados anteriormente ainda funcionam até que você remova o link público ou ele expira.</translation>
+            <translation>Envie a palavra-passe separadamente. As ligações partilhadas continuam a funcionar até serem removidas ou expirarem.</translation>
         </message>
         <message>
             <source>Anyone with this link can access the item until the link expires or is removed.</source>
-            <translation>Qualquer pessoa com este link pode acessar o item até que o link expire ou seja removido.</translation>
+            <translation>Qualquer pessoa com esta ligação pode aceder ao item até a ligação expirar ou ser removida.</translation>
         </message>
         <message>
             <source>Copy link</source>
@@ -5376,11 +5376,11 @@
         </message>
         <message>
             <source>Send the key separately</source>
-            <translation>Envie a chave separadamente .</translation>
+            <translation>Enviar a chave separadamente</translation>
         </message>
         <message>
             <source>Copy link without key</source>
-            <translation>Cópia de link sem chave</translation>
+            <translation>Copiar ligação sem a chave</translation>
         </message>
         <message>
             <source>Copy key</source>
@@ -5388,22 +5388,22 @@
         </message>
         <message>
             <source>Link controls</source>
-            <translation>Controle de ligação</translation>
+            <translation>Opções da ligação</translation>
         </message>
         <message>
             <source>Create password-protected link</source>
-            <translation>Criar um link protegido por palavra-passe</translation>
+            <translation>Criar ligação protegida por palavra-passe</translation>
         </message>
         <message>
             <source>Set or clear expiry</source>
-            <translation>Expirar definido ou desfeito</translation>
+            <translation>Definir ou remover a data de expiração</translation>
         </message>
     </context>
     <context>
         <name>SharedUploadPage</name>
         <message>
             <source>Upload to Newuser Storage M</source>
-            <translation>Carregar para Newuser Storage M</translation>
+            <translation>Carregar para o Newuser Storage M</translation>
         </message>
         <message>
             <source>Destination</source>
@@ -5415,11 +5415,11 @@
         </message>
         <message>
             <source>Parent folder</source>
-            <translation>Módulo de parentesco</translation>
+            <translation>Pasta superior</translation>
         </message>
         <message>
             <source>Retry loading the folder</source>
-            <translation>Reutilizar o carregamento da pasta</translation>
+            <translation>Tentar carregar a pasta novamente</translation>
         </message>
         <message>
             <source>Previous</source>
@@ -5431,7 +5431,7 @@
         </message>
         <message>
             <source>Discard shared files</source>
-            <translation>Descarregar ficheiros compartilhados</translation>
+            <translation>Descartar ficheiros partilhados</translation>
         </message>
     </context>
     <context>
@@ -5453,15 +5453,15 @@ Feche e volte a abrir a aplicação.</translation>
         </message>
         <message>
             <source>Default download folder</source>
-            <translation>Pasta predefinida de transferências</translation>
+            <translation>Pasta predefinida para descargas</translation>
         </message>
         <message>
             <source>Downloads</source>
-            <translation>Transferências</translation>
+            <translation>Descargas</translation>
         </message>
         <message>
             <source>Default sync folder</source>
-            <translation>Pasta predefinida de sincronização</translation>
+            <translation>Pasta predefinida para sincronização</translation>
         </message>
         <message>
             <source>Documents/Newuser Storage M</source>
@@ -5473,11 +5473,11 @@ Feche e volte a abrir a aplicação.</translation>
         </message>
         <message>
             <source>Offline storage</source>
-            <translation>Armazenamento offline</translation>
+            <translation>Armazenamento de cópias locais</translation>
         </message>
         <message>
             <source>Unlock offline storage</source>
-            <translation>Desbloquear armazenamento offline</translation>
+            <translation>Desbloquear armazenamento de cópias locais</translation>
         </message>
         <message>
             <source>Transfers</source>
@@ -5493,15 +5493,15 @@ Feche e volte a abrir a aplicação.</translation>
         </message>
         <message>
             <source>Continue queue after a failed transfer</source>
-            <translation>Continuar na fila após uma transferência falhada</translation>
+            <translation>Continuar a fila se uma transferência falhar</translation>
         </message>
         <message>
             <source>Parallel queue transfers</source>
-            <translation>Transferências paralelas de fila</translation>
+            <translation>Executar transferências da fila em paralelo</translation>
         </message>
         <message>
             <source>Keep download progress</source>
-            <translation>Mantenha o progresso do download</translation>
+            <translation>Guardar o progresso das descargas</translation>
         </message>
         <message>
             <source>Keep upload progress</source>
@@ -5520,7 +5520,7 @@ Feche e volte a abrir a aplicação.</translation>
         </message>
         <message>
             <source>Cloud copy</source>
-            <translation>Cópia em nuvem</translation>
+            <translation>Cópia na nuvem</translation>
         </message>
         <message>
             <source>Preview unavailable</source>
@@ -5543,7 +5543,7 @@ Feche e volte a abrir a aplicação.</translation>
         </message>
         <message>
             <source>Mode</source>
-            <translation>Modo de execução</translation>
+            <translation>Modo</translation>
         </message>
         <message>
             <source>Two-way sync</source>
@@ -5551,19 +5551,19 @@ Feche e volte a abrir a aplicação.</translation>
         </message>
         <message>
             <source>Upload-only folder backup</source>
-            <translation>Backup de pasta só para upload</translation>
+            <translation>Cópia de segurança da pasta apenas por carregamento</translation>
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>Sincronização apenas para download</translation>
+            <translation>Sincronização só para descarregar</translation>
         </message>
         <message>
             <source>Choose device or memory card folder</source>
-            <translation>Escolher pasta do dispositivo ou cartão</translation>
+            <translation>Escolher uma pasta do dispositivo ou do cartão de memória</translation>
         </message>
         <message>
             <source>Camera roll</source>
-            <translation>Rolamento da câmera</translation>
+            <translation>Fotografias e vídeos da câmara</translation>
         </message>
         <message>
             <source>New folder in Documents/Newuser Storage M</source>
@@ -5571,34 +5571,34 @@ Feche e volte a abrir a aplicação.</translation>
         </message>
         <message>
             <source>Use default folder</source>
-            <translation>Use o ficheiro padrão</translation>
+            <translation>Usar a pasta predefinida</translation>
         </message>
         <message>
             <source>Upload new media from the camera roll to this cloud folder. Existing cloud files are kept.</source>
-            <translation>Faça o upload de novos mídias do rol da câmera para esta pasta de nuvem. Os ficheiros existentes são mantidos na nuvem.</translation>
+            <translation>Carrega fotografias e vídeos novos da câmara para esta pasta na nuvem. Os ficheiros existentes na nuvem são mantidos.</translation>
         </message>
         <message>
             <source>Back up new and changed files from this phone folder. Cloud edits and deleted local files are kept.</source>
-            <translation>Faça backup de ficheiros novos e alterados desta pasta telefônica. As edições da nuvem e os ficheiros locais excluídos são mantidos.</translation>
+            <translation>Cria uma cópia de segurança dos ficheiros novos e alterados nesta pasta do telemóvel. As alterações na nuvem e as cópias na nuvem de ficheiros eliminados localmente são mantidas.</translation>
         </message>
         <message>
             <source>Download new and changed cloud files. Local edits and deletions are never uploaded.</source>
-            <translation>Descarregue ficheiros de nuvem novos e alterados. As edições locais e as eliminações nunca são carregadas.</translation>
+            <translation>Descarrega ficheiros novos e alterados na nuvem. As alterações e eliminações locais não são carregadas.</translation>
         </message>
         <message>
             <source>Sync changes in both directions. The local folder is readable by other apps. Use Offline files for an encrypted local copy.</source>
-            <translation>Sincronize mudanças em ambas as direções. A pasta local é legível por outros aplicações. Usar ficheiros offline para uma cópia local criptograficada.</translation>
+            <translation>Sincroniza as alterações nos dois sentidos. Outras aplicações podem ler a pasta local. Use «No dispositivo» para guardar uma cópia encriptada na aplicação.</translation>
         </message>
     </context>
     <context>
         <name>SyncConflictDialog</name>
         <message>
             <source>Apply file deletion</source>
-            <translation>Aplicar a exclusão de ficheiro</translation>
+            <translation>Aplicar a eliminação do ficheiro</translation>
         </message>
         <message>
             <source>Resolve sync conflict</source>
-            <translation>Resolver conflitos de sincronização</translation>
+            <translation>Resolver conflito de sincronização</translation>
         </message>
         <message>
             <source>Apply</source>
@@ -5606,7 +5606,7 @@ Feche e volte a abrir a aplicação.</translation>
         </message>
         <message>
             <source>Use</source>
-            <translation>Utilização</translation>
+            <translation>Usar</translation>
         </message>
         <message>
             <source>Local copy</source>
@@ -5614,11 +5614,11 @@ Feche e volte a abrir a aplicação.</translation>
         </message>
         <message>
             <source>Cloud copy</source>
-            <translation>Cópia em nuvem</translation>
+            <translation>Cópia na nuvem</translation>
         </message>
         <message>
             <source>Keep both in the sync folder</source>
-            <translation>Mantenha ambos na pasta de sincronização</translation>
+            <translation>Manter ambas as cópias na pasta de sincronização</translation>
         </message>
         <message>
             <source>Local size</source>
@@ -5630,11 +5630,11 @@ Feche e volte a abrir a aplicação.</translation>
         </message>
         <message>
             <source>Local modified</source>
-            <translation>Modificação local</translation>
+            <translation>Última alteração local</translation>
         </message>
         <message>
             <source>Cloud modified</source>
-            <translation>Modificação na nuvem</translation>
+            <translation>Última alteração na nuvem</translation>
         </message>
         <message>
             <source>Compare copies</source>
@@ -5642,23 +5642,23 @@ Feche e volte a abrir a aplicação.</translation>
         </message>
         <message>
             <source>Move the remaining cloud copy to the MEGA Rubbish Bin.</source>
-            <translation>Mover a cópia restante da nuvem para o lixo.</translation>
+            <translation>Mover a cópia que resta na nuvem para o Lixo da MEGA.</translation>
         </message>
         <message>
             <source>Move the remaining local copy to Downloads.</source>
-            <translation>Mover a cópia local restante para Downloads.</translation>
+            <translation>Mover a cópia local que resta para a pasta Downloads.</translation>
         </message>
         <message>
             <source>MEGA file versioning must be enabled to preserve the current cloud copy.</source>
-            <translation>A versão de ficheiro MEGA deve ser habilitada para preservar a cópia atual da nuvem.</translation>
+            <translation>O histórico de versões da MEGA tem de estar activo para conservar a cópia actual na nuvem.</translation>
         </message>
         <message>
             <source>The local version gets a separate filename. The MEGA version keeps the original name.</source>
-            <translation>A versão local tem um nome de ficheiro separado. A versão MEGA mantém o nome original.</translation>
+            <translation>A versão local recebe outro nome. A versão na MEGA mantém o nome original.</translation>
         </message>
         <message>
             <source>The local copy is saved in Downloads before the cloud copy replaces it.</source>
-            <translation>A cópia local é salvada em Downloads antes que a cópia da nuvem a substitua.</translation>
+            <translation>A cópia local é guardada em Downloads antes de ser substituída pela cópia na nuvem.</translation>
         </message>
     </context>
     <context>
@@ -5673,23 +5673,23 @@ Feche e volte a abrir a aplicação.</translation>
         </message>
         <message>
             <source>Moved to MEGA Rubbish Bin</source>
-            <translation>Mudou para o lixo</translation>
+            <translation>Movido para o Lixo da MEGA</translation>
         </message>
         <message>
             <source>Moved to Downloads</source>
-            <translation>Movedos para downloads</translation>
+            <translation>Movido para a pasta Downloads</translation>
         </message>
         <message>
             <source>Skipped by an exclusion rule</source>
-            <translation>Salto de uma regra de exclusão</translation>
+            <translation>Ignorado por uma regra de exclusão</translation>
         </message>
         <message>
             <source>Already backed up</source>
-            <translation>Já está em backup .</translation>
+            <translation>Já tem cópia de segurança</translation>
         </message>
         <message>
             <source>Local-only item kept</source>
-            <translation>Produto mantido apenas localmente</translation>
+            <translation>Item mantido apenas no dispositivo</translation>
         </message>
         <message>
             <source>Unchanged</source>
@@ -5697,7 +5697,7 @@ Feche e volte a abrir a aplicação.</translation>
         </message>
         <message>
             <source>Recently modified, check next run</source>
-            <translation>Recentemente modificado, verifique a próxima execução</translation>
+            <translation>Alterado recentemente. Será verificado na próxima execução.</translation>
         </message>
         <message>
             <source>Unsupported name or symbolic link</source>
@@ -5705,7 +5705,7 @@ Feche e volte a abrir a aplicação.</translation>
         </message>
         <message>
             <source>Outside the selected media types</source>
-            <translation>Fora dos tipos de multimédia selecionados</translation>
+            <translation>Fora dos tipos de multimédia seleccionados</translation>
         </message>
         <message>
             <source>MEGA refused the transfer</source>
@@ -5713,7 +5713,7 @@ Feche e volte a abrir a aplicação.</translation>
         </message>
         <message>
             <source>Needs review</source>
-            <translation>Necessidades de revisão</translation>
+            <translation>A rever</translation>
         </message>
         <message>
             <source>Sync history</source>
@@ -5721,19 +5721,19 @@ Feche e volte a abrir a aplicação.</translation>
         </message>
         <message>
             <source>No recorded sync runs.</source>
-            <translation>Não há sincronização gravada.</translation>
+            <translation>Sem sincronizações registadas.</translation>
         </message>
         <message>
             <source>Finished</source>
-            <translation>- Terminado</translation>
+            <translation>Concluída</translation>
         </message>
         <message>
             <source>Stopped</source>
-            <translation>Parou</translation>
+            <translation>Interrompida</translation>
         </message>
         <message>
             <source>%1 transferred · %2 need review</source>
-            <translation>%1 transferidos · %2 necessidade de revisão</translation>
+            <translation>%1 transferidos · %2 a rever</translation>
         </message>
         <message>
             <source>%1 more outcomes are included in the totals.</source>
@@ -5748,31 +5748,31 @@ Feche e volte a abrir a aplicação.</translation>
         </message>
         <message>
             <source>Minutes between automatic runs</source>
-            <translation>Minutos entre as corridas automáticas</translation>
+            <translation>Minutos entre sincronizações automáticas</translation>
         </message>
         <message>
             <source>5–1440 minutes</source>
-            <translation>5 ⁇ 1440 minutos</translation>
+            <translation>5–1440 minutos</translation>
         </message>
         <message>
             <source>Wi-Fi only for automatic runs</source>
-            <translation>Wi-Fi apenas para rodadas automáticas</translation>
+            <translation>Sincronizações automáticas apenas por Wi-Fi</translation>
         </message>
         <message>
             <source>Exclude filenames or folders</source>
-            <translation>Excluir nomes de ficheiros ou pastas</translation>
+            <translation>Excluir ficheiros ou pastas pelo nome</translation>
         </message>
         <message>
             <source>*.tmp, cache, thumbs-*</source>
-            <translation>*Tmp, cache, polegares-*</translation>
+            <translation>*.tmp, cache, thumbs-*</translation>
         </message>
         <message>
             <source>Camera backup only while charging</source>
-            <translation>- Só o backup da câmera durante a carga</translation>
+            <translation>Cópia de segurança da câmara apenas durante o carregamento</translation>
         </message>
         <message>
             <source>Include in camera backup</source>
-            <translation>Incluir no backup da câmera</translation>
+            <translation>Incluir na cópia de segurança da câmara</translation>
         </message>
         <message>
             <source>Photos and videos</source>
@@ -5788,22 +5788,22 @@ Feche e volte a abrir a aplicação.</translation>
         </message>
         <message>
             <source>Choose source folder</source>
-            <translation>Escolha o painel fonte</translation>
+            <translation>Escolher pasta de origem</translation>
         </message>
         <message>
             <source>Camera roll</source>
-            <translation>Rolamento da câmera</translation>
+            <translation>Fotografias e vídeos da câmara</translation>
         </message>
         <message>
             <source>Use camera roll</source>
-            <translation>Use rolos de câmera</translation>
+            <translation>Usar fotografias e vídeos da câmara</translation>
         </message>
     </context>
     <context>
         <name>SyncRunPage</name>
         <message>
             <source>Sync activity</source>
-            <translation>Atividade de sincronização</translation>
+            <translation>Actividade de sincronização</translation>
         </message>
         <message>
             <source>No file outcomes were recorded.</source>
@@ -5814,7 +5814,7 @@ Feche e volte a abrir a aplicação.</translation>
         <name>SyncSettingsPage</name>
         <message>
             <source>Sync and backup</source>
-            <translation>Sincronização e backup</translation>
+            <translation>Sincronização e cópias de segurança</translation>
         </message>
         <message>
             <source>Automatic sync</source>
@@ -5822,7 +5822,7 @@ Feche e volte a abrir a aplicação.</translation>
         </message>
         <message>
             <source>Sync while minimised</source>
-            <translation>Sincronização enquanto minimizada</translation>
+            <translation>Sincronizar quando a aplicação está minimizada</translation>
         </message>
         <message>
             <source>Automatic sync on Wi-Fi only</source>
@@ -5834,14 +5834,14 @@ Feche e volte a abrir a aplicação.</translation>
         </message>
         <message>
             <source>Sync while locked or closed</source>
-            <translation>Sincronização quando bloqueada ou fechada</translation>
+            <translation>Sincronizar com o dispositivo bloqueado ou a aplicação fechada</translation>
         </message>
     </context>
     <context>
         <name>SyncsPage</name>
         <message>
             <source>Add camera backup</source>
-            <translation>Adicionar backup de câmera</translation>
+            <translation>Adicionar cópia de segurança da câmara</translation>
         </message>
         <message>
             <source>Set up sync</source>
@@ -5849,11 +5849,11 @@ Feche e volte a abrir a aplicação.</translation>
         </message>
         <message>
             <source>Automatic sync settings</source>
-            <translation>Configurações de sincronização automática</translation>
+            <translation>Definições de sincronização automática</translation>
         </message>
         <message>
             <source>Stop current sync</source>
-            <translation>Parar a sincronização de corrente</translation>
+            <translation>Parar a sincronização em curso</translation>
         </message>
         <message>
             <source>Camera backup</source>
@@ -5861,27 +5861,27 @@ Feche e volte a abrir a aplicação.</translation>
         </message>
         <message>
             <source>Sync and backup</source>
-            <translation>Sincronização e backup</translation>
+            <translation>Sincronização e cópias de segurança</translation>
         </message>
         <message>
             <source>Browse Drive from Files</source>
-            <translation>Aceder à Drive nos Ficheiros</translation>
+            <translation>Aceder ao disco na aplicação Ficheiros</translation>
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>Sincronização apenas para download</translation>
+            <translation>Sincronização só para descarregar</translation>
         </message>
         <message>
             <source>%1 conflicts to review</source>
-            <translation>%1 Conflitos a rever</translation>
+            <translation>%1 conflitos a rever</translation>
         </message>
         <message>
             <source>Paused</source>
-            <translation>Pausa</translation>
+            <translation>Em pausa</translation>
         </message>
         <message>
             <source>Upload-only backup</source>
-            <translation>Só para upload</translation>
+            <translation>Cópia de segurança apenas por carregamento</translation>
         </message>
         <message>
             <source>Two-way sync</source>
@@ -5893,23 +5893,23 @@ Feche e volte a abrir a aplicação.</translation>
         </message>
         <message>
             <source>Open local folder</source>
-            <translation>Abre o pastel local</translation>
+            <translation>Abrir pasta local</translation>
         </message>
         <message>
             <source>Open cloud folder</source>
-            <translation>Abre o ficheiro de nuvem</translation>
+            <translation>Abrir pasta na nuvem</translation>
         </message>
         <message>
             <source>Camera backup options</source>
-            <translation>Opções de backup da câmera</translation>
+            <translation>Opções da cópia de segurança da câmara</translation>
         </message>
         <message>
             <source>Schedule and exclusions</source>
-            <translation>Lista e exclusões</translation>
+            <translation>Horário e exclusões</translation>
         </message>
         <message>
             <source>Change cloud destination</source>
-            <translation>Mudança de destino na nuvem</translation>
+            <translation>Alterar destino na nuvem</translation>
         </message>
         <message>
             <source>Sync history</source>
@@ -5917,11 +5917,11 @@ Feche e volte a abrir a aplicação.</translation>
         </message>
         <message>
             <source>Resume automatic sync</source>
-            <translation>Resumir sincronização automática</translation>
+            <translation>Retomar sincronização automática</translation>
         </message>
         <message>
             <source>Pause automatic sync</source>
-            <translation>Simulação automática de pausa</translation>
+            <translation>Pôr a sincronização automática em pausa</translation>
         </message>
         <message>
             <source>Remove sync pair</source>
@@ -5929,7 +5929,7 @@ Feche e volte a abrir a aplicação.</translation>
         </message>
         <message>
             <source>Removing sync pair</source>
-            <translation>Retirando par de sincronização</translation>
+            <translation>A remover o par de sincronização</translation>
         </message>
         <message>
             <source>Files to review</source>
@@ -5937,11 +5937,11 @@ Feche e volte a abrir a aplicação.</translation>
         </message>
         <message>
             <source>Review deletion</source>
-            <translation>Exclusão de revisão</translation>
+            <translation>Rever eliminação</translation>
         </message>
         <message>
             <source>Resolve conflict</source>
-            <translation>Resolver conflitos</translation>
+            <translation>Resolver conflito</translation>
         </message>
     </context>
     <context>
@@ -5956,11 +5956,11 @@ Feche e volte a abrir a aplicação.</translation>
         </message>
         <message>
             <source>Open downloaded file</source>
-            <translation>Abre o ficheiro descarregado</translation>
+            <translation>Abrir ficheiro descarregado</translation>
         </message>
         <message>
             <source>Open local original</source>
-            <translation>Abre original local</translation>
+            <translation>Abrir original local</translation>
         </message>
     </context>
     <context>
@@ -5979,22 +5979,22 @@ Feche e volte a abrir a aplicação.</translation>
         </message>
         <message>
             <source>Upload limit (KiB/s)</source>
-            <translation>Limite de carga (KiB/s)</translation>
+            <translation>Limite de carregamento (KiB/s)</translation>
         </message>
         <message>
             <source>Enter 0 for unlimited speed. Changes apply when the next file starts.</source>
-            <translation>Entra 0 para velocidade ilimitada. As alterações são aplicáveis quando o próximo ficheiro é iniciado.</translation>
+            <translation>Introduza 0 para não impor um limite de velocidade. As alterações aplicam-se a partir da transferência do ficheiro seguinte.</translation>
         </message>
     </context>
     <context>
         <name>TransferSummary</name>
         <message>
             <source>Downloading</source>
-            <translation>Descarregamento</translation>
+            <translation>A descarregar</translation>
         </message>
         <message>
             <source>Uploading</source>
-            <translation>Carregamento</translation>
+            <translation>A carregar</translation>
         </message>
     </context>
     <context>
@@ -6005,23 +6005,23 @@ Feche e volte a abrir a aplicação.</translation>
         </message>
         <message>
             <source>Stop waiting for a connection</source>
-            <translation>Pára de esperar por uma ligação</translation>
+            <translation>Deixar de esperar por uma ligação</translation>
         </message>
         <message>
             <source>Pause after active files</source>
-            <translation>Pausa após ficheiros ativos</translation>
+            <translation>Pausar após as transferências em curso</translation>
         </message>
         <message>
             <source>Run queue</source>
-            <translation>Correr na fila</translation>
+            <translation>Iniciar fila</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
-            <translation>Histórico de transferência claro</translation>
+            <translation>Limpar histórico de transferências</translation>
         </message>
         <message>
             <source>Clearing transfer history</source>
-            <translation>História de transferência de compensação</translation>
+            <translation>A limpar o histórico de transferências</translation>
         </message>
         <message>
             <source>Transfers</source>
@@ -6029,11 +6029,11 @@ Feche e volte a abrir a aplicação.</translation>
         </message>
         <message>
             <source>Queue</source>
-            <translation>Coisas de ordem</translation>
+            <translation>Fila</translation>
         </message>
         <message>
             <source>History</source>
-            <translation>História</translation>
+            <translation>Histórico</translation>
         </message>
         <message>
             <source>Transfer type</source>
@@ -6045,31 +6045,31 @@ Feche e volte a abrir a aplicação.</translation>
         </message>
         <message>
             <source>Downloads</source>
-            <translation>Transferências</translation>
+            <translation>Descargas</translation>
         </message>
         <message>
             <source>Uploads</source>
-            <translation>Envios</translation>
+            <translation>Carregamentos</translation>
         </message>
         <message>
             <source>Filter by filename</source>
-            <translation>Filtrar por nome de ficheiro</translation>
+            <translation>Filtrar por nome do ficheiro</translation>
         </message>
         <message>
             <source>Current transfer</source>
-            <translation>Transferência corrente</translation>
+            <translation>Transferência em curso</translation>
         </message>
         <message>
             <source>Resume file</source>
-            <translation>Ficheiro de resumo</translation>
+            <translation>Retomar transferência do ficheiro</translation>
         </message>
         <message>
             <source>Pause file</source>
-            <translation>Ficheiro de pausa</translation>
+            <translation>Pausar transferência do ficheiro</translation>
         </message>
         <message>
             <source>Cancel transfer</source>
-            <translation>Anulação da transferência</translation>
+            <translation>Cancelar transferência</translation>
         </message>
         <message>
             <source>The download will continue when the connection returns.</source>
@@ -6093,15 +6093,15 @@ Feche e volte a abrir a aplicação.</translation>
         </message>
         <message>
             <source>Queue · %1</source>
-            <translation>Coisas de ordem · %1</translation>
+            <translation>Fila · %1</translation>
         </message>
         <message>
             <source>Queued</source>
-            <translation>Na fila</translation>
+            <translation>Em fila</translation>
         </message>
         <message>
             <source>No matching transfers.</source>
-            <translation>Nenhuma transferência correspondente.</translation>
+            <translation>Nenhuma transferência corresponde ao filtro.</translation>
         </message>
         <message>
             <source>Finished transfers appear here.</source>
@@ -6113,7 +6113,7 @@ Feche e volte a abrir a aplicação.</translation>
         </message>
         <message>
             <source>Unlock offline storage to use the transfer queue.</source>
-            <translation>Desbloquear armazenamento offline para usar a fila de transferência.</translation>
+            <translation>Desbloqueie o armazenamento de cópias locais para usar a fila de transferências.</translation>
         </message>
     </context>
     <context>
@@ -6124,15 +6124,15 @@ Feche e volte a abrir a aplicação.</translation>
         </message>
         <message>
             <source>Add selection to transfer queue</source>
-            <translation>Adicionar seleção para transferir fila</translation>
+            <translation>Adicionar selecção à fila de transferências</translation>
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Atualizar</translation>
+            <translation>Actualizar</translation>
         </message>
         <message>
             <source>Upload to shared folder</source>
-            <translation>Carregar na pasta compartilhada</translation>
+            <translation>Carregar para a pasta partilhada</translation>
         </message>
         <message>
             <source>Upload</source>
@@ -6152,7 +6152,7 @@ Feche e volte a abrir a aplicação.</translation>
         </message>
         <message>
             <source>Up one folder</source>
-            <translation>Um dos pastas</translation>
+            <translation>Subir uma pasta</translation>
         </message>
         <message>
             <source>Deselect this folder</source>
@@ -6160,7 +6160,7 @@ Feche e volte a abrir a aplicação.</translation>
         </message>
         <message>
             <source>Select this folder</source>
-            <translation>Selecionar esta pasta</translation>
+            <translation>Marcar esta pasta</translation>
         </message>
         <message>
             <source>Files and folders</source>
@@ -6168,7 +6168,7 @@ Feche e volte a abrir a aplicação.</translation>
         </message>
         <message>
             <source>No eligible files here.</source>
-            <translation>Não há ficheiros aqui.</translation>
+            <translation>Não há ficheiros elegíveis nesta pasta.</translation>
         </message>
         <message>
             <source>Select a file up to 8 GiB.</source>
@@ -6176,15 +6176,15 @@ Feche e volte a abrir a aplicação.</translation>
         </message>
         <message>
             <source>Open a folder to browse it, or tap its selection icon.</source>
-            <translation>Abra a pasta para explorar o conteúdo ou toque no ícone de seleção.</translation>
+            <translation>Abra a pasta para ver o conteúdo ou toque no ícone de seleção.</translation>
         </message>
         <message>
             <source>Clear %1 selected</source>
-            <translation>Classificação de %1 selecionada</translation>
+            <translation>Limpar a selecção de %1</translation>
         </message>
         <message>
             <source>Selected</source>
-            <translation>Selecionado</translation>
+            <translation>Seleccionado</translation>
         </message>
         <message>
             <source>Deselect folder</source>
@@ -6192,7 +6192,7 @@ Feche e volte a abrir a aplicação.</translation>
         </message>
         <message>
             <source>Select folder</source>
-            <translation>Selecionar pasta</translation>
+            <translation>Marcar pasta</translation>
         </message>
     </context>
     <context>
@@ -6203,7 +6203,7 @@ Feche e volte a abrir a aplicação.</translation>
         </message>
         <message>
             <source>Preview earlier version</source>
-            <translation>Análise da versão anterior</translation>
+            <translation>Pré-visualizar versão anterior</translation>
         </message>
         <message>
             <source>Save earlier version</source>
@@ -6215,7 +6215,7 @@ Feche e volte a abrir a aplicação.</translation>
         </message>
         <message>
             <source>Restoring earlier version</source>
-            <translation>Restaurar versão anterior</translation>
+            <translation>A restaurar a versão anterior</translation>
         </message>
         <message>
             <source>Permanently delete this version</source>
@@ -6223,7 +6223,7 @@ Feche e volte a abrir a aplicação.</translation>
         </message>
         <message>
             <source>Deleting earlier version</source>
-            <translation>Exclusão da versão anterior</translation>
+            <translation>A eliminar a versão anterior</translation>
         </message>
         <message>
             <source>Previous</source>

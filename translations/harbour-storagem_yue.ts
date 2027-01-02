@@ -72,15 +72,15 @@
         </message>
         <message>
             <source>MEGA recovery key</source>
-            <translation>MEGA 復元鍵</translation>
+            <translation>MEGA 復原密鑰</translation>
         </message>
         <message>
             <source>Reset password</source>
-            <translation>重置密码</translation>
+            <translation>重設密碼</translation>
         </message>
         <message>
             <source>Confirm account</source>
-            <translation>確認帳號</translation>
+            <translation>確認帳戶</translation>
         </message>
         <message>
             <source>Continue on MEGA website</source>
@@ -99,7 +99,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>清新</translation>
+            <translation>重新整理</translation>
         </message>
         <message>
             <source>Contacts and notifications</source>
@@ -127,7 +127,7 @@
         </message>
         <message>
             <source>Verify fingerprint</source>
-            <translation>檢查指紋</translation>
+            <translation>驗證數碼指紋</translation>
         </message>
         <message>
             <source>Remove contact</source>
@@ -167,7 +167,7 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>上一篇:</translation>
+            <translation>上一個</translation>
         </message>
         <message>
             <source>Next</source>
@@ -264,7 +264,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>清新</translation>
+            <translation>重新整理</translation>
         </message>
         <message>
             <source>Sign out this session</source>
@@ -318,7 +318,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>清新</translation>
+            <translation>重新整理</translation>
         </message>
         <message>
             <source>Deleting album</source>
@@ -346,7 +346,7 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>上一篇:</translation>
+            <translation>上一個</translation>
         </message>
         <message>
             <source>Next</source>
@@ -396,7 +396,7 @@
         <name>AppUnlock</name>
         <message>
             <source>Unlock Newuser Storage M</source>
-            <translation>開啟DriveFish</translation>
+            <translation>解鎖 Newuser Storage M</translation>
         </message>
         <message>
             <source>App passcode</source>
@@ -411,7 +411,7 @@
         <name>AppearancePage</name>
         <message>
             <source>Appearance</source>
-            <translation>顯示</translation>
+            <translation>外觀</translation>
         </message>
         <message>
             <source>Preview</source>
@@ -423,7 +423,7 @@
         </message>
         <message>
             <source>Folder</source>
-            <translation>文件 ⁇</translation>
+            <translation>資料夾</translation>
         </message>
         <message>
             <source>Background</source>
@@ -431,11 +431,11 @@
         </message>
         <message>
             <source>Sailfish Ambience</source>
-            <translation>帆魚環境</translation>
+            <translation>Sailfish 氣氛主題</translation>
         </message>
         <message>
             <source>Plain</source>
-            <translation>簡單</translation>
+            <translation>淨色</translation>
         </message>
         <message>
             <source>List density</source>
@@ -487,7 +487,7 @@
         </message>
         <message>
             <source>Files</source>
-            <translation>文件</translation>
+            <translation>檔案</translation>
         </message>
         <message>
             <source>Grid view in Drive</source>
@@ -502,7 +502,7 @@
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>記得登錄</translation>
+            <translation>記住登入</translation>
         </message>
         <message>
             <source>Saved on this device</source>
@@ -526,7 +526,7 @@
         </message>
         <message>
             <source>Sign out</source>
-            <translation>請簽名</translation>
+            <translation>登出</translation>
         </message>
         <message>
             <source>MEGA Account and Security</source>
@@ -565,11 +565,11 @@
         </message>
         <message>
             <source>Invite to folder</source>
-            <translation>請到文件 ⁇</translation>
+            <translation>請到資料夾</translation>
         </message>
         <message>
             <source>Open link</source>
-            <translation>開啟連結</translation>
+            <translation>開連結</translation>
         </message>
         <message>
             <source>Send invitation</source>
@@ -577,7 +577,7 @@
         </message>
         <message>
             <source>Public MEGA file or folder link</source>
-            <translation>公眾 MEGA 文件或文件 ⁇ 連結</translation>
+            <translation>公眾 MEGA 文件或資料夾 連結</translation>
         </message>
         <message>
             <source>Email address</source>
@@ -589,7 +589,7 @@
         </message>
         <message>
             <source>Link password</source>
-            <translation>聯繫密碼</translation>
+            <translation>連結密碼</translation>
         </message>
         <message>
             <source>Access</source>
@@ -612,7 +612,7 @@
         <name>CloudBrowserPage</name>
         <message>
             <source>Cloud drive</source>
-            <translation>雲端驅動器</translation>
+            <translation>雲端硬碟</translation>
         </message>
     </context>
     <context>
@@ -627,11 +627,11 @@
         </message>
         <message>
             <source>Folder access</source>
-            <translation>文件 ⁇ 入口</translation>
+            <translation>資料夾存取權限</translation>
         </message>
         <message>
             <source>Open public link</source>
-            <translation>公開聯繫</translation>
+            <translation>開公開連結</translation>
         </message>
         <message>
             <source>Details</source>
@@ -639,11 +639,11 @@
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>顯示無線複製</translation>
+            <translation>睇離線副本</translation>
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>提供無線</translation>
+            <translation>儲存以供離線使用</translation>
         </message>
         <message>
             <source>MEGA link</source>
@@ -655,11 +655,11 @@
         </message>
         <message>
             <source>Available offline</source>
-            <translation>線上可用</translation>
+            <translation>離線都用得</translation>
         </message>
         <message>
             <source>%1 · Offline</source>
-            <translation>%1 · 線上</translation>
+            <translation>%1 · 離線</translation>
         </message>
         <message>
             <source>Actions for %1</source>
@@ -682,11 +682,11 @@
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>顯示無線複製</translation>
+            <translation>睇離線副本</translation>
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>提供無線</translation>
+            <translation>儲存以供離線使用</translation>
         </message>
         <message>
             <source>More actions</source>
@@ -698,7 +698,7 @@
         </message>
         <message>
             <source>Available offline</source>
-            <translation>線上可用</translation>
+            <translation>離線都用得</translation>
         </message>
     </context>
     <context>
@@ -713,7 +713,7 @@
         </message>
         <message>
             <source>Favourites</source>
-            <translation>喜歡嘅</translation>
+            <translation>最愛</translation>
         </message>
         <message>
             <source>Recent files</source>
@@ -721,7 +721,7 @@
         </message>
         <message>
             <source>Shared</source>
-            <translation>共有</translation>
+            <translation>共享</translation>
         </message>
         <message>
             <source>Rubbish Bin</source>
@@ -733,15 +733,15 @@
         </message>
         <message>
             <source>Search</source>
-            <translation>搜尋</translation>
+            <translation>搵</translation>
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>雲端驅動器</translation>
+            <translation>雲端硬碟</translation>
         </message>
         <message>
             <source>Move within shared folder</source>
-            <translation>移動到共享文件 ⁇</translation>
+            <translation>移動到共享資料夾</translation>
         </message>
         <message>
             <source>Upload destination</source>
@@ -757,11 +757,11 @@
         </message>
         <message>
             <source>Use this folder</source>
-            <translation>使用呢個文件 ⁇</translation>
+            <translation>使用呢個資料夾</translation>
         </message>
         <message>
             <source>Search files</source>
-            <translation>搜索文件</translation>
+            <translation>搵檔案</translation>
         </message>
         <message>
             <source>Upload</source>
@@ -769,7 +769,7 @@
         </message>
         <message>
             <source>Offline</source>
-            <translation>線上無線</translation>
+            <translation>離線</translation>
         </message>
         <message>
             <source>Select items</source>
@@ -777,7 +777,7 @@
         </message>
         <message>
             <source>Search cloud drive</source>
-            <translation>搜索云驱动器</translation>
+            <translation>喺雲端硬碟搵</translation>
         </message>
         <message>
             <source>All</source>
@@ -785,15 +785,15 @@
         </message>
         <message>
             <source>Files</source>
-            <translation>文件</translation>
+            <translation>檔案</translation>
         </message>
         <message>
             <source>Folders</source>
-            <translation>文件 ⁇</translation>
+            <translation>資料夾</translation>
         </message>
         <message>
             <source>Filters</source>
-            <translation>Filters</translation>
+            <translation>篩選條件</translation>
         </message>
         <message>
             <source>Videos</source>
@@ -801,11 +801,11 @@
         </message>
         <message>
             <source>Incoming</source>
-            <translation>接入</translation>
+            <translation>人哋共享畀我</translation>
         </message>
         <message>
             <source>Outgoing</source>
-            <translation>離開</translation>
+            <translation>我共享畀人哋</translation>
         </message>
         <message>
             <source>Links</source>
@@ -813,19 +813,19 @@
         </message>
         <message>
             <source>File Requests</source>
-            <translation>文件要求</translation>
+            <translation>檔案要求</translation>
         </message>
         <message>
             <source>Open a different destination folder.</source>
-            <translation>開啟另一個目的地文件 ⁇</translation>
+            <translation>開啟另一個目的地資料夾</translation>
         </message>
         <message>
             <source>Copy here</source>
-            <translation>複製</translation>
+            <translation>複製到呢度</translation>
         </message>
         <message>
             <source>Move here</source>
-            <translation>搬到這裡</translation>
+            <translation>搬到呢度</translation>
         </message>
         <message>
             <source>Cancel copy or move</source>
@@ -841,15 +841,15 @@
         </message>
         <message>
             <source>No matching files</source>
-            <translation>冇相匹配嘅檔案</translation>
+            <translation>搵唔到符合嘅檔案</translation>
         </message>
         <message>
             <source>No folders shared with you.</source>
-            <translation>冇任何文件 ⁇</translation>
+            <translation>冇任何資料夾</translation>
         </message>
         <message>
             <source>You haven’t shared any folders.</source>
-            <translation>你冇分享任何文件 ⁇</translation>
+            <translation>你冇分享任何資料夾</translation>
         </message>
         <message>
             <source>You haven’t created any public links.</source>
@@ -861,11 +861,11 @@
         </message>
         <message>
             <source>Pull down to retry.</source>
-            <translation>停下嚟再試一次</translation>
+            <translation>向下拉嚟再試。</translation>
         </message>
         <message>
             <source>Previous</source>
-            <translation>上一篇:</translation>
+            <translation>上一個</translation>
         </message>
         <message>
             <source>Next</source>
@@ -903,7 +903,7 @@
         <name>CoverPage</name>
         <message>
             <source>Sync and backup</source>
-            <translation>同步同备份</translation>
+            <translation>同步同備份</translation>
         </message>
         <message>
             <source>Downloading</source>
@@ -915,7 +915,7 @@
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>雲端驅動器</translation>
+            <translation>雲端硬碟</translation>
         </message>
     </context>
     <context>
@@ -926,11 +926,11 @@
         </message>
         <message>
             <source>New folder</source>
-            <translation>新文件 ⁇</translation>
+            <translation>新資料夾</translation>
         </message>
         <message>
             <source>Upload file</source>
-            <translation>文件上傳</translation>
+            <translation>上載檔案</translation>
         </message>
     </context>
     <context>
@@ -945,11 +945,11 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>清新</translation>
+            <translation>重新整理</translation>
         </message>
         <message>
             <source>Previous</source>
-            <translation>上一篇:</translation>
+            <translation>上一個</translation>
         </message>
         <message>
             <source>Next</source>
@@ -961,11 +961,11 @@
         </message>
         <message>
             <source>Pause backup</source>
-            <translation>停下放援</translation>
+            <translation>暫停備份</translation>
         </message>
         <message>
             <source>Resume backup</source>
-            <translation>復習補充</translation>
+            <translation>繼續備份</translation>
         </message>
         <message>
             <source>Not initialized</source>
@@ -989,7 +989,7 @@
         </message>
         <message>
             <source>Uploads paused</source>
-            <translation>裝載停止</translation>
+            <translation>已暫停上載</translation>
         </message>
         <message>
             <source>Downloads paused</source>
@@ -1012,15 +1012,15 @@
         <name>DeviceFolderPage</name>
         <message>
             <source>Choose folder</source>
-            <translation>Choose folder</translation>
+            <translation>揀資料夾</translation>
         </message>
         <message>
             <source>Use this folder</source>
-            <translation>使用呢個文件 ⁇</translation>
+            <translation>使用呢個資料夾</translation>
         </message>
         <message>
             <source>Up one folder</source>
-            <translation>舉一個文件 ⁇</translation>
+            <translation>舉一個資料夾</translation>
         </message>
     </context>
     <context>
@@ -1051,15 +1051,15 @@
         </message>
         <message>
             <source>Memory card</source>
-            <translation>Memory card</translation>
+            <translation>記憶卡</translation>
         </message>
         <message>
             <source>Internal storage</source>
-            <translation>Internal storage</translation>
+            <translation>內置儲存</translation>
         </message>
         <message>
             <source>Public</source>
-            <translation>Public</translation>
+            <translation>公開資料夾</translation>
         </message>
     </context>
     <context>
@@ -1082,15 +1082,15 @@
         </message>
         <message>
             <source>Open local folder</source>
-            <translation>開啟本地文件 ⁇</translation>
+            <translation>開本機資料夾</translation>
         </message>
         <message>
             <source>Sync now</source>
-            <translation>同步</translation>
+            <translation>即時同步</translation>
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>只有下載同步</translation>
+            <translation>淨係下載同步</translation>
         </message>
         <message>
             <source>Choose cloud folder</source>
@@ -1105,7 +1105,7 @@
         </message>
         <message>
             <source>New folder</source>
-            <translation>新文件 ⁇</translation>
+            <translation>新資料夾</translation>
         </message>
         <message>
             <source>Sort and view</source>
@@ -1113,15 +1113,15 @@
         </message>
         <message>
             <source>Folder actions</source>
-            <translation>文件 ⁇ 操作</translation>
+            <translation>資料夾 操作</translation>
         </message>
         <message>
             <source>Search shared files</source>
-            <translation>搜尋共享檔案</translation>
+            <translation>搵共享檔案</translation>
         </message>
         <message>
             <source>Upload to shared folder</source>
-            <translation>載入共享文件 ⁇</translation>
+            <translation>載入共享資料夾</translation>
         </message>
         <message>
             <source>Empty Rubbish Bin</source>
@@ -1137,15 +1137,15 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>清新</translation>
+            <translation>重新整理</translation>
         </message>
         <message>
             <source>Clear selection</source>
-            <translation>清晰嘅選擇</translation>
+            <translation>取消所有選取</translation>
         </message>
         <message>
             <source>Actions</source>
-            <translation>行動</translation>
+            <translation>操作</translation>
         </message>
         <message>
             <source>Exit selection</source>
@@ -1156,7 +1156,7 @@
         <name>DriveShortcuts</name>
         <message>
             <source>Favourites</source>
-            <translation>喜歡嘅</translation>
+            <translation>最愛</translation>
         </message>
         <message>
             <source>Recent files</source>
@@ -1164,7 +1164,7 @@
         </message>
         <message>
             <source>Shared</source>
-            <translation>共有</translation>
+            <translation>共享</translation>
         </message>
         <message>
             <source>Rubbish Bin</source>
@@ -1203,7 +1203,7 @@
         </message>
         <message>
             <source>YYYY-MM-DDThh:mm:ssZ</source>
-            <translation>⁇ , ⁇ , ⁇ , ⁇ , ⁇</translation>
+            <translation>YYYY-MM-DDThh:mm:ssZ</translation>
         </message>
         <message>
             <source>Maximum file size in bytes</source>
@@ -1242,7 +1242,7 @@
         </message>
         <message>
             <source>Orange</source>
-            <translation>⁇ 色</translation>
+            <translation>橙色</translation>
         </message>
         <message>
             <source>Yellow</source>
@@ -1269,7 +1269,7 @@
         <name>FileActionDialog</name>
         <message>
             <source>New folder</source>
-            <translation>新文件 ⁇</translation>
+            <translation>新資料夾</translation>
         </message>
         <message>
             <source>Rename</source>
@@ -1277,11 +1277,11 @@
         </message>
         <message>
             <source>Move within shared folder</source>
-            <translation>移動到共享文件 ⁇</translation>
+            <translation>移動到共享資料夾</translation>
         </message>
         <message>
             <source>Delete from shared folder</source>
-            <translation>删除共享文件 ⁇</translation>
+            <translation>删除共享資料夾</translation>
         </message>
         <message>
             <source>Sort and view</source>
@@ -1301,7 +1301,7 @@
         </message>
         <message>
             <source>Cancel transfer</source>
-            <translation>取消轉移</translation>
+            <translation>取消傳輸</translation>
         </message>
         <message>
             <source>Empty Rubbish Bin</source>
@@ -1309,7 +1309,7 @@
         </message>
         <message>
             <source>Delete permanently</source>
-            <translation>永久删除</translation>
+            <translation>永久刪除</translation>
         </message>
         <message>
             <source>Restore selected items</source>
@@ -1317,7 +1317,7 @@
         </message>
         <message>
             <source>Move to Rubbish Bin</source>
-            <translation>移去垃圾桶</translation>
+            <translation>掉入垃圾桶</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -1341,11 +1341,11 @@
         </message>
         <message>
             <source>Name A–Z</source>
-            <translation>姓名A ⁇ Z</translation>
+            <translation>姓名A–Z</translation>
         </message>
         <message>
             <source>Name Z–A</source>
-            <translation>姓名 Z ⁇ A</translation>
+            <translation>姓名 Z–A</translation>
         </message>
         <message>
             <source>Size</source>
@@ -1385,7 +1385,7 @@
         </message>
         <message>
             <source>Restore this item to its original folder?</source>
-            <translation>返回呢個項目到原始文件 ⁇ ?</translation>
+            <translation>返回呢個項目到原始資料夾 ?</translation>
         </message>
         <message>
             <source>Restore this item to the top level of your cloud drive?</source>
@@ -1405,7 +1405,7 @@
         </message>
         <message>
             <source>Return %1 items to their original folders?</source>
-            <translation>返回%1個項目到原始文件 ⁇ ?</translation>
+            <translation>返回%1個項目到原始資料夾 ?</translation>
         </message>
         <message>
             <source>Restore %1 items to the top level of the cloud drive?</source>
@@ -1424,7 +1424,7 @@
         <name>FileRequestsPage</name>
         <message>
             <source>File Requests</source>
-            <translation>文件要求</translation>
+            <translation>檔案要求</translation>
         </message>
         <message>
             <source>Tap a request to check and copy its upload link.</source>
@@ -1440,7 +1440,7 @@
         </message>
         <message>
             <source>Create request in this folder</source>
-            <translation>建立此文件 ⁇ 中的请求</translation>
+            <translation>建立此資料夾 中的请求</translation>
         </message>
         <message>
             <source>Check and copy upload link</source>
@@ -1475,11 +1475,11 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>清新</translation>
+            <translation>重新整理</translation>
         </message>
         <message>
             <source>Folder access</source>
-            <translation>文件 ⁇ 入口</translation>
+            <translation>資料夾存取權限</translation>
         </message>
         <message>
             <source>Invite someone</source>
@@ -1507,7 +1507,7 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>上一篇:</translation>
+            <translation>上一個</translation>
         </message>
         <message>
             <source>Next</source>
@@ -1550,26 +1550,26 @@
         </message>
         <message>
             <source>Full access allows this person to manage items in the folder.</source>
-            <translation>完全可以使用到個文件 ⁇</translation>
+            <translation>完全可以使用到個資料夾</translation>
         </message>
     </context>
     <context>
         <name>FolderOptionsPage</name>
         <message>
             <source>Folder actions</source>
-            <translation>文件 ⁇ 操作</translation>
+            <translation>資料夾 操作</translation>
         </message>
         <message>
             <source>Make folder available offline</source>
-            <translation>打開下載文件 ⁇</translation>
+            <translation>儲存資料夾以供離線使用</translation>
         </message>
         <message>
             <source>Unlock encrypted offline storage first</source>
-            <translation>首先開啟加密嘅離線儲存</translation>
+            <translation>請先解鎖加密嘅離線儲存空間</translation>
         </message>
         <message>
             <source>Download folder</source>
-            <translation>下載文件 ⁇</translation>
+            <translation>下載資料夾</translation>
         </message>
         <message>
             <source>Set up sync</source>
@@ -1577,7 +1577,7 @@
         </message>
         <message>
             <source>File Requests</source>
-            <translation>文件要求</translation>
+            <translation>檔案要求</translation>
         </message>
         <message>
             <source>Import MEGA link</source>
@@ -1588,11 +1588,11 @@
         <name>FolderTransferDialog</name>
         <message>
             <source>Upload a folder</source>
-            <translation>上傳文件 ⁇</translation>
+            <translation>上傳資料夾</translation>
         </message>
         <message>
             <source>Download folder</source>
-            <translation>下載文件 ⁇</translation>
+            <translation>下載資料夾</translation>
         </message>
         <message>
             <source>Upload</source>
@@ -1631,7 +1631,7 @@
         <name>ItemActionsPage</name>
         <message>
             <source>Actions</source>
-            <translation>行動</translation>
+            <translation>操作</translation>
         </message>
         <message>
             <source>Details</source>
@@ -1651,7 +1651,7 @@
         </message>
         <message>
             <source>Open local folder</source>
-            <translation>開啟本地文件 ⁇</translation>
+            <translation>開本機資料夾</translation>
         </message>
         <message>
             <source>Preview</source>
@@ -1663,27 +1663,27 @@
         </message>
         <message>
             <source>Open with…</source>
-            <translation>用其他程式開啟…</translation>
+            <translation>用其他應用程式開啟…</translation>
         </message>
         <message>
             <source>Add to transfer queue</source>
-            <translation>加入轉載排列</translation>
+            <translation>加入傳輸佇列</translation>
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>顯示無線複製</translation>
+            <translation>睇離線副本</translation>
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>提供無線</translation>
+            <translation>儲存以供離線使用</translation>
         </message>
         <message>
             <source>Requires a remembered sign-in with offline storage</source>
-            <translation>需要記得登入,無線存儲</translation>
+            <translation>要開啟記住登入同離線儲存</translation>
         </message>
         <message>
             <source>Download folder</source>
-            <translation>下載文件 ⁇</translation>
+            <translation>下載資料夾</translation>
         </message>
         <message>
             <source>Set up sync</source>
@@ -1711,7 +1711,7 @@
         </message>
         <message>
             <source>Folder access</source>
-            <translation>文件 ⁇ 入口</translation>
+            <translation>資料夾存取權限</translation>
         </message>
         <message>
             <source>Share file…</source>
@@ -1719,15 +1719,15 @@
         </message>
         <message>
             <source>Open public link</source>
-            <translation>公開聯繫</translation>
+            <translation>開公開連結</translation>
         </message>
         <message>
             <source>Create public link</source>
-            <translation>建立公開連結</translation>
+            <translation>整公開連結</translation>
         </message>
         <message>
             <source>Remove public link</source>
-            <translation>删除公开链接</translation>
+            <translation>移除公開連結</translation>
         </message>
         <message>
             <source>Rename</source>
@@ -1735,11 +1735,11 @@
         </message>
         <message>
             <source>Move within shared folder</source>
-            <translation>移動到共享文件 ⁇</translation>
+            <translation>移動到共享資料夾</translation>
         </message>
         <message>
             <source>Delete from shared folder</source>
-            <translation>删除共享文件 ⁇</translation>
+            <translation>删除共享資料夾</translation>
         </message>
         <message>
             <source>Move to…</source>
@@ -1755,7 +1755,7 @@
         </message>
         <message>
             <source>Move to Rubbish Bin</source>
-            <translation>移去垃圾桶</translation>
+            <translation>掉入垃圾桶</translation>
         </message>
         <message>
             <source>Moving to Rubbish Bin</source>
@@ -1763,7 +1763,7 @@
         </message>
         <message>
             <source>Restore to original folder</source>
-            <translation>恢复原始文件 ⁇</translation>
+            <translation>還原返原本資料夾</translation>
         </message>
         <message>
             <source>Restore to cloud root</source>
@@ -1771,7 +1771,7 @@
         </message>
         <message>
             <source>Delete permanently</source>
-            <translation>永久删除</translation>
+            <translation>永久刪除</translation>
         </message>
     </context>
     <context>
@@ -1794,7 +1794,7 @@
         </message>
         <message>
             <source>Folder</source>
-            <translation>文件 ⁇</translation>
+            <translation>資料夾</translation>
         </message>
         <message>
             <source>File</source>
@@ -1850,7 +1850,7 @@
         </message>
         <message>
             <source>Offline copy</source>
-            <translation>線上複製</translation>
+            <translation>離線副本</translation>
         </message>
         <message>
             <source>Storage locked</source>
@@ -1866,7 +1866,7 @@
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>顯示無線複製</translation>
+            <translation>睇離線副本</translation>
         </message>
     </context>
     <context>
@@ -1877,7 +1877,7 @@
         </message>
         <message>
             <source>Close and reopen Newuser Storage M to apply a new language.</source>
-            <translation>封鎖同重新打開DriveFish 用新語言</translation>
+            <translation>閂咗再開 Newuser Storage M，先會用新語言。</translation>
         </message>
         <message>
             <source>Follow Sailfish language</source>
@@ -1888,7 +1888,7 @@
         <name>LinkDialog</name>
         <message>
             <source>Remove public link</source>
-            <translation>删除公开链接</translation>
+            <translation>移除公開連結</translation>
         </message>
         <message>
             <source>Share a public link</source>
@@ -1908,7 +1908,7 @@
         </message>
         <message>
             <source>Anyone who gets this link can open the file or folder. You can remove the link from Item actions.</source>
-            <translation>任何一個收到這個連結嘅人都可以打開檔案或文件 ⁇  你可以從項目動作中移除連結</translation>
+            <translation>任何一個收到這個連結嘅人都可以打開檔案或資料夾  你可以從項目動作中移除連結</translation>
         </message>
     </context>
     <context>
@@ -1978,7 +1978,7 @@
         </message>
         <message>
             <source>Open Newuser Storage M</source>
-            <translation>開放大魚</translation>
+            <translation>開 Newuser Storage M</translation>
         </message>
         <message>
             <source>Cannot disable core dumps (errno %1). No login attempted.</source>
@@ -2026,7 +2026,7 @@
         </message>
         <message>
             <source>Choose an available device folder and a valid filename.</source>
-            <translation>選擇可用裝置文件 ⁇ 和有效檔案名稱.</translation>
+            <translation>選擇可用裝置資料夾 和有效檔案名稱.</translation>
         </message>
         <message>
             <source>Connect to Wi-Fi to download this file.</source>
@@ -2042,11 +2042,11 @@
         </message>
         <message>
             <source>A file with that name already exists in the destination folder.</source>
-            <translation>有個文件有呢個名字已經存在於目的地文件 ⁇</translation>
+            <translation>有個文件有呢個名字已經存在於目的地資料夾</translation>
         </message>
         <message>
             <source>Downloading selected file. Keep Newuser Storage M open.</source>
-            <translation>下載選項檔案.保持DriveFish開放</translation>
+            <translation>下載緊揀咗嘅檔案。請保持 Newuser Storage M 開啟。</translation>
         </message>
         <message>
             <source>Downloading…</source>
@@ -2106,7 +2106,7 @@
         </message>
         <message>
             <source>Uploading selected file to the displayed folder. Keep Newuser Storage M open.</source>
-            <translation>放入顯示文件 ⁇ 上傳選取檔案.</translation>
+            <translation>上載緊揀咗嘅檔案去而家顯示嘅資料夾。請保持 Newuser Storage M 開啟。</translation>
         </message>
         <message>
             <source>Uploading…</source>
@@ -2114,15 +2114,15 @@
         </message>
         <message>
             <source>Enter a valid new folder name.</source>
-            <translation>輸入一個有效的新文件 ⁇ 名</translation>
+            <translation>輸入一個有效的新資料夾 名</translation>
         </message>
         <message>
             <source>Creating folder. Keep Newuser Storage M open.</source>
-            <translation>建立文件 ⁇ ,保持DriveFish開放</translation>
+            <translation>建立緊資料夾。請保持 Newuser Storage M 開啟。</translation>
         </message>
         <message>
             <source>Updating cloud item. Keep Newuser Storage M open.</source>
-            <translation>我會更新雲端項目 保持DriveFish開放</translation>
+            <translation>更新緊雲端項目。請保持 Newuser Storage M 開啟。</translation>
         </message>
         <message>
             <source>Enter a valid new name.</source>
@@ -2210,7 +2210,7 @@
         </message>
         <message>
             <source>Invalid paste counts.</source>
-            <translation>冇效嘅 ⁇ 係數</translation>
+            <translation>貼上嘅項目數量無效。</translation>
         </message>
         <message>
             <source>%1 placed, %2 skipped, %3 unprocessed.</source>
@@ -2262,15 +2262,15 @@
         </message>
         <message>
             <source>Saved sign-in and encrypted offline storage unlocked.</source>
-            <translation>保存登入,加密嘅無線存儲開鎖</translation>
+            <translation>已解鎖儲存咗嘅登入同加密離線儲存。</translation>
         </message>
         <message>
             <source>Signed in. Encrypted offline storage could not be opened.</source>
-            <translation>登入,無線儲存無法打開</translation>
+            <translation>已登入，但開唔到加密離線儲存。</translation>
         </message>
         <message>
             <source>A folder changed or could not be read.</source>
-            <translation>文件 ⁇ 變咗或者無法閱讀</translation>
+            <translation>資料夾 變咗或者無法閱讀</translation>
         </message>
         <message>
             <source>Invalid directory reply during sync.</source>
@@ -2290,7 +2290,7 @@
         </message>
         <message>
             <source>Upload refused. Check the source and the destination folder.</source>
-            <translation>放入拒絕,查看源頭同目的地文件 ⁇ .</translation>
+            <translation>放入拒絕,查看源頭同目的地資料夾 .</translation>
         </message>
         <message>
             <source>Cancelled</source>
@@ -2314,7 +2314,7 @@
         </message>
         <message>
             <source>The file was saved. The private download progress folder could not be removed.</source>
-            <translation>文件已經被保存,私下下載進步文件 ⁇ 無法移除.</translation>
+            <translation>文件已經被保存,私下下載進步資料夾 無法移除.</translation>
         </message>
         <message>
             <source>Could not clear private download staging.</source>
@@ -2326,7 +2326,7 @@
         </message>
         <message>
             <source>Saved in the selected folder.</source>
-            <translation>保存喺選定的文件 ⁇ 中</translation>
+            <translation>保存喺選定的資料夾 中</translation>
         </message>
         <message>
             <source>Saved in Downloads, but no viewer could open this file.</source>
@@ -2342,7 +2342,7 @@
         </message>
         <message>
             <source>Unable to save the completed file. Check the folder and available space.</source>
-            <translation>冇辦法保存完整文件. 檢查資料 ⁇ 同可用空間.</translation>
+            <translation>儲存唔到已完成嘅檔案。請檢查資料夾同可用空間。</translation>
         </message>
         <message>
             <source>Could not remove private upload staging file; inspect the cloud destination before retrying.</source>
@@ -2362,11 +2362,11 @@
         </message>
         <message>
             <source>Folder created.</source>
-            <translation>文件 ⁇ 係建立嘅</translation>
+            <translation>資料夾 係建立嘅</translation>
         </message>
         <message>
             <source>Upload refused. Check for a file with the same name and try again.</source>
-            <translation>⁇ 覽拒絕,查看同名檔案,再試一次</translation>
+            <translation>上載被拒絕。請檢查有冇同名檔案，再試一次。</translation>
         </message>
         <message>
             <source>Could not locate a writable root for this share.</source>
@@ -2428,15 +2428,15 @@
         </message>
         <message>
             <source>%1–%2 · more results</source>
-            <translation>%1 ⁇ %2 ·更多結果</translation>
+            <translation>%1–%2 ·更多結果</translation>
         </message>
         <message>
             <source>%1–%2 of %3 items</source>
-            <translation>超過%3項目 %1 ⁇ %2</translation>
+            <translation>超過%3項目 %1–%2</translation>
         </message>
         <message>
             <source>Folder</source>
-            <translation>文件 ⁇</translation>
+            <translation>資料夾</translation>
         </message>
         <message>
             <source>%1 MiB</source>
@@ -2468,7 +2468,7 @@
         </message>
         <message>
             <source>Updating selected cloud item(s). Keep Newuser Storage M open.</source>
-            <translation>更新選定的雲端項目 ( ⁇ ) 保持DriveFish開放</translation>
+            <translation>更新緊所選嘅雲端項目。請保持 Newuser Storage M 開啟。</translation>
         </message>
         <message>
             <source>Name Z-A</source>
@@ -2588,7 +2588,7 @@
         </message>
         <message>
             <source>Reconnect the memory card or restore the offline storage folder.</source>
-            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
+            <translation>重新插入記憶卡，或者還原離線儲存資料夾。</translation>
         </message>
         <message>
             <source>Encrypted copies are stored on this device.</source>
@@ -2596,11 +2596,11 @@
         </message>
         <message>
             <source>Sailfish secure storage is unavailable.</source>
-            <translation>⁇ 魚安全存儲唔可用</translation>
+            <translation>而家用唔到 Sailfish 安全儲存空間。</translation>
         </message>
         <message>
             <source>Set up Remember sign-in to use encrypted offline copies.</source>
-            <translation>設定記得登入 用加密無線副本</translation>
+            <translation>開啟「記住登入」先可以用加密離線副本。</translation>
         </message>
         <message>
             <source>Encrypted copies belong to a different MEGA account.</source>
@@ -2620,15 +2620,15 @@
         </message>
         <message>
             <source>Unlock interrupted. Keep Newuser Storage M open and the display unlocked.</source>
-            <translation>解鎖打斷,請將DriveFish開放,顯示器開封</translation>
+            <translation>解鎖打斷,請將Newuser Storage M開放,顯示器開封</translation>
         </message>
         <message>
             <source>The saved key could not open the offline vault. Your encrypted files were preserved.</source>
-            <translation>儲存嘅鍵無法打開無線庫</translation>
+            <translation>用儲存咗嘅密鑰開唔到離線保管庫。加密檔案已保留。</translation>
         </message>
         <message>
             <source>Encrypted offline storage unlocked.</source>
-            <translation>密碼嘅無線儲存開鎖</translation>
+            <translation>加密離線儲存已解鎖。</translation>
         </message>
         <message>
             <source>Device security code was not verified.</source>
@@ -2636,7 +2636,7 @@
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>移除保存入口</translation>
+            <translation>移除已儲存嘅登入</translation>
         </message>
         <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
@@ -2704,7 +2704,7 @@
         </message>
         <message>
             <source>Could not bind offline storage to this account.</source>
-            <translation>我無法將無線存儲連接到呢個帳號</translation>
+            <translation>連結唔到離線儲存去呢個帳戶。</translation>
         </message>
         <message>
             <source>Could not save this sign-in.</source>
@@ -2716,7 +2716,7 @@
         </message>
         <message>
             <source>Encrypted offline files belong to a different MEGA account.</source>
-            <translation>密碼嘅無線檔案屬於另一個MEGA帳戶</translation>
+            <translation>加密離線檔案屬於另一個 MEGA 帳戶。</translation>
         </message>
         <message>
             <source>Invalid session export reply.</source>
@@ -2728,7 +2728,7 @@
         </message>
         <message>
             <source>Session save interrupted or invalid.</source>
-            <translation>⁇ 覽會保存中斷或無效</translation>
+            <translation>儲存工作階段時中斷，或者工作階段無效。</translation>
         </message>
         <message>
             <source>Invalid session export encoding.</source>
@@ -2784,7 +2784,7 @@
         </message>
         <message>
             <source>No selected items can be saved offline.</source>
-            <translation>冇可以將選項保存喺無線上</translation>
+            <translation>揀咗嘅項目全部都儲存唔到做離線副本。</translation>
         </message>
         <message>
             <source>%1 used · %2 available</source>
@@ -2804,11 +2804,11 @@
         </message>
         <message>
             <source>Offline copy removed.</source>
-            <translation>冇線上複製已經取消</translation>
+            <translation>已移除離線副本。</translation>
         </message>
         <message>
             <source>Could not remove the offline copy.</source>
-            <translation>我無法將無線複製片移除</translation>
+            <translation>移除唔到離線副本。</translation>
         </message>
         <message>
             <source>Downloads is unavailable.</source>
@@ -2820,7 +2820,7 @@
         </message>
         <message>
             <source>Could not authenticate and open the offline copy.</source>
-            <translation>冇辦法認證同打開無線複製</translation>
+            <translation>驗證同開啟唔到離線副本。</translation>
         </message>
         <message>
             <source>Offline copy exported to Downloads.</source>
@@ -2840,27 +2840,27 @@
         </message>
         <message>
             <source>That folder already exists in Downloads.</source>
-            <translation>呢份文件 ⁇ 已經喺下載中存在</translation>
+            <translation>呢份資料夾 已經喺下載中存在</translation>
         </message>
         <message>
             <source>Could not prepare a folder in Downloads.</source>
-            <translation>冇辦法喺下載中準備文件 ⁇</translation>
+            <translation>冇辦法喺下載中準備資料夾</translation>
         </message>
         <message>
             <source>Could not create the exported folder structure.</source>
-            <translation>冇辦法建立出口文件 ⁇ 結構</translation>
+            <translation>冇辦法建立出口資料夾 結構</translation>
         </message>
         <message>
             <source>Could not decrypt the folder or save it in Downloads.</source>
-            <translation>冇辦法解密文件 ⁇ 或者儲存喺下載中</translation>
+            <translation>冇辦法解密資料夾 或者儲存喺下載中</translation>
         </message>
         <message>
             <source>Could not publish the exported folder. Check Downloads.</source>
-            <translation>冇辦法發表出口文件 ⁇ .查看下載</translation>
+            <translation>冇辦法發表出口資料夾 .查看下載</translation>
         </message>
         <message>
             <source>Folder exported to Downloads.</source>
-            <translation>文件 ⁇ 被輸出到下載</translation>
+            <translation>資料夾 被輸出到下載</translation>
         </message>
         <message>
             <source>Connect to Wi-Fi to upload this edit.</source>
@@ -2884,7 +2884,7 @@
         </message>
         <message>
             <source>Unlock your account or remove an offline copy to make room.</source>
-            <translation>解鎖你的帳號或者將無線複製片移除</translation>
+            <translation>解鎖你嘅帳戶，或者移除離線副本騰出空間。</translation>
         </message>
         <message>
             <source>Could not read the edited file in Downloads.</source>
@@ -2904,7 +2904,7 @@
         </message>
         <message>
             <source>Edited copy saved in Offline files. You can remove the readable copy from Downloads.</source>
-            <translation>編輯版保存喺無線檔案. 你可以從下載中移除可讀嘅副本.</translation>
+            <translation>已將改好嘅副本儲存喺「離線檔案」。你可以喺「下載」資料夾移除冇加密嘅副本。</translation>
         </message>
         <message>
             <source>Remove an offline copy before adding another.</source>
@@ -2912,7 +2912,7 @@
         </message>
         <message>
             <source>Updating the encrypted offline copy…</source>
-            <translation>我更新咗加密嘅無線版...</translation>
+            <translation>更新緊加密離線副本…</translation>
         </message>
         <message>
             <source>Sync stopped. The previous offline copy is kept.</source>
@@ -2920,7 +2920,7 @@
         </message>
         <message>
             <source>Sync paused. Reopen Newuser Storage M to retry.</source>
-            <translation>同步停止,重新打開DriveFish</translation>
+            <translation>同步暫停咗。重新開 Newuser Storage M 再試。</translation>
         </message>
         <message>
             <source>Could not prepare the encrypted file.</source>
@@ -2932,11 +2932,11 @@
         </message>
         <message>
             <source>The cloud file could not be found. The previous offline copy is kept.</source>
-            <translation>雲端檔案無法找到.之前嘅離線副本保存</translation>
+            <translation>喺雲端搵唔到個檔案。之前嘅離線副本仲喺度。</translation>
         </message>
         <message>
             <source>Offline copy up to date.</source>
-            <translation>線上版權更新</translation>
+            <translation>離線副本已經係最新版本。</translation>
         </message>
         <message>
             <source>Could not save the encrypted offline copy.</source>
@@ -2944,23 +2944,23 @@
         </message>
         <message>
             <source>The cloud folder changed during sync. Try again.</source>
-            <translation>當同步時,雲端文件 ⁇ 變咗</translation>
+            <translation>當同步時,雲端資料夾 變咗</translation>
         </message>
         <message>
             <source>This folder exceeds the %1-item offline copy limit.</source>
-            <translation>呢張文件 ⁇ 超過了 %1 項嘅無線複製限制</translation>
+            <translation>呢個資料夾嘅項目多過離線副本上限（%1 項）。</translation>
         </message>
         <message>
             <source>The copy contains an unsupported name or folder depth.</source>
-            <translation>複製包含未支持嘅名稱或文件 ⁇ 深度</translation>
+            <translation>複製包含未支持嘅名稱或資料夾 深度</translation>
         </message>
         <message>
             <source>Too many folders or the cloud tree changed during sync.</source>
-            <translation>太多文件 ⁇ 或者同步過程中嘅雲樹變咗</translation>
+            <translation>太多資料夾 或者同步過程中嘅雲樹變咗</translation>
         </message>
         <message>
             <source>The selection exceeds the offline limit or contains an unavailable file.</source>
-            <translation>選項超過無線限制 或者包含無法使用檔案</translation>
+            <translation>揀咗嘅項目超過離線儲存上限，或者有檔案攞唔到。</translation>
         </message>
         <message>
             <source>A file changed or could not be downloaded.</source>
@@ -2968,7 +2968,7 @@
         </message>
         <message>
             <source>Could not encrypt the offline file.</source>
-            <translation>我無法加密無線檔案</translation>
+            <translation>加密唔到離線檔案。</translation>
         </message>
         <message>
             <source>Could not finish encrypting the offline file.</source>
@@ -2984,7 +2984,7 @@
         </message>
         <message>
             <source>MEGA could not authenticate or download the offline file.</source>
-            <translation>MEGA 冇辦法認證或者下載無線檔案</translation>
+            <translation>MEGA 驗證唔到或者下載唔到離線檔案。</translation>
         </message>
         <message>
             <source>Offline update stopped. The previous copy was kept.</source>
@@ -2996,7 +2996,7 @@
         </message>
         <message>
             <source>Open the destination folder before uploading.</source>
-            <translation>打開目標文件 ⁇ 之前上傳</translation>
+            <translation>打開目標資料夾 之前上傳</translation>
         </message>
         <message>
             <source>Finish or discard the pending upload before adding more files.</source>
@@ -3004,7 +3004,7 @@
         </message>
         <message>
             <source>Choose readable files or folders with distinct names.</source>
-            <translation>Choose readable files or folders with distinct names.</translation>
+            <translation>揀啲讀取得到、名稱唔重複嘅檔案或者資料夾。</translation>
         </message>
         <message>
             <source>Resume or remove the interrupted folder copy in Transfers.</source>
@@ -3012,19 +3012,19 @@
         </message>
         <message>
             <source>Upload selection complete.</source>
-            <translation>Upload selection complete.</translation>
+            <translation>已經上載晒揀咗嘅項目。</translation>
         </message>
         <message>
             <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
-            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
+            <translation>上載停咗。已上載嘅項目會保留。要重試，請揀返餘下嘅項目。</translation>
         </message>
         <message>
             <source>Sailfish Share opened Newuser Storage M without delivering a file. Try sharing from Documents or Downloads.</source>
-            <translation>Sailfish 分享打開了DriveFish 冇交付文件.嘗試從文件或下載中分享.</translation>
+            <translation>Sailfish 分享打開了Newuser Storage M 冇交付文件.嘗試從文件或下載中分享.</translation>
         </message>
         <message>
             <source>Share a MEGA file or folder link.</source>
-            <translation>分享MEGA文件或文件 ⁇ 链接</translation>
+            <translation>分享MEGA文件或資料夾 链接</translation>
         </message>
         <message>
             <source>Finish or discard the pending shared upload before adding more files.</source>
@@ -3040,11 +3040,11 @@
         </message>
         <message>
             <source>Wait for the destination folder to load, then try again.</source>
-            <translation>等到目的地文件 ⁇ 加載 然後再嘗試</translation>
+            <translation>等到目的地資料夾 加載 然後再嘗試</translation>
         </message>
         <message>
             <source>Open the original destination folder to resume this upload.</source>
-            <translation>開啟原本目的地文件 ⁇  繼續上傳</translation>
+            <translation>開啟原本目的地資料夾  繼續上傳</translation>
         </message>
         <message>
             <source>Could not save the protected upload queue.</source>
@@ -3116,7 +3116,7 @@
         </message>
         <message>
             <source>Could not authenticate the offline copy.</source>
-            <translation>我無法認證無線複製</translation>
+            <translation>驗證唔到離線副本。</translation>
         </message>
         <message>
             <source>Could not prepare a private preview.</source>
@@ -3152,11 +3152,11 @@
         </message>
         <message>
             <source>That folder already has a sync pair.</source>
-            <translation>呢張文件 ⁇ 已經有同步對</translation>
+            <translation>呢張資料夾 已經有同步對</translation>
         </message>
         <message>
             <source>The selected device folder is unavailable.</source>
-            <translation>選取的裝置文件 ⁇ 無法使用</translation>
+            <translation>選取的裝置資料夾 無法使用</translation>
         </message>
         <message>
             <source>Choose a camera source that does not overlap another backup.</source>
@@ -3164,11 +3164,11 @@
         </message>
         <message>
             <source>That local folder overlaps an existing sync pair.</source>
-            <translation>呢個地方文件 ⁇ 覆蓋咗一個現有同步對</translation>
+            <translation>呢個地方資料夾 覆蓋咗一個現有同步對</translation>
         </message>
         <message>
             <source>Could not create the sync pair. Check folder access and the sync-pair limit.</source>
-            <translation>冇辦法建立同步對. 檢查文件 ⁇ 入口和同步對限制.</translation>
+            <translation>冇辦法建立同步對. 檢查資料夾 入口和同步對限制.</translation>
         </message>
         <message>
             <source>Sync pair configured. Use Sync now to start.</source>
@@ -3188,7 +3188,7 @@
         </message>
         <message>
             <source>This cloud folder already has a camera backup.</source>
-            <translation>呢個雲端文件 ⁇ 已經有相機備份</translation>
+            <translation>呢個雲端資料夾 已經有相機備份</translation>
         </message>
         <message>
             <source>Camera backup destination updated.</source>
@@ -3200,7 +3200,7 @@
         </message>
         <message>
             <source>Connect to Wi-Fi to start copying this folder.</source>
-            <translation>聯繫到Wi-Fi,開始複製文件 ⁇</translation>
+            <translation>聯繫到Wi-Fi,開始複製資料夾</translation>
         </message>
         <message>
             <source>Queued upload could not be confirmed. Inspect its cloud destination before retrying.</source>
@@ -3208,19 +3208,19 @@
         </message>
         <message>
             <source>The local sync folder or checkpoint is unavailable.</source>
-            <translation>局部同步文件 ⁇ 或者檢查點唔存在</translation>
+            <translation>局部同步資料夾 或者檢查點唔存在</translation>
         </message>
         <message>
             <source>Creating the destination folder…</source>
-            <translation>建立目的地文件 ⁇ ...</translation>
+            <translation>建立目的地資料夾 ...</translation>
         </message>
         <message>
             <source>Could not create the local folder. Check for an existing folder with the same name.</source>
-            <translation>冇辦法建立本地文件 ⁇ . 請查找同名嘅現有文件 ⁇ .</translation>
+            <translation>冇辦法建立本地資料夾 . 請查找同名嘅現有資料夾 .</translation>
         </message>
         <message>
             <source>Copying the cloud folder to this phone…</source>
-            <translation>我將雲端文件 ⁇ 複製到呢部電話</translation>
+            <translation>我將雲端資料夾 複製到呢部電話</translation>
         </message>
         <message>
             <source>Sync paused.</source>
@@ -3244,7 +3244,7 @@
         </message>
         <message>
             <source>Open the Documents folder shown for this sync pair in File Browser.</source>
-            <translation>打開文件 ⁇ ,為此對同步顯示在檔案浏览器中.</translation>
+            <translation>打開資料夾 ,為此對同步顯示在檔案浏览器中.</translation>
         </message>
         <message>
             <source>Connect the charger to start this camera backup.</source>
@@ -3256,15 +3256,15 @@
         </message>
         <message>
             <source>Comparing the local and cloud folders…</source>
-            <translation>比較地圖同雲端文件 ⁇ ...</translation>
+            <translation>比較地圖同雲端資料夾 ...</translation>
         </message>
         <message>
             <source>Sync paused. Reopen Newuser Storage M to try again.</source>
-            <translation>同步停咗,重新打開DriveFish</translation>
+            <translation>同步暫停咗。重新開 Newuser Storage M 再試。</translation>
         </message>
         <message>
             <source>Folder copy finished. %1 file(s) transferred, %2 item(s) need review.</source>
-            <translation>文件 ⁇ 複製完成 %1檔案 已轉移,需要重新審查 %2項</translation>
+            <translation>資料夾 複製完成 %1檔案 已轉移,需要重新審查 %2項</translation>
         </message>
         <message>
             <source>Sync finished. %1 item(s) need review.</source>
@@ -3276,7 +3276,7 @@
         </message>
         <message>
             <source>Sync stopped at the folder or depth limit.</source>
-            <translation>同步停止喺文件 ⁇ 或深度限制</translation>
+            <translation>同步停止喺資料夾 或深度限制</translation>
         </message>
         <message>
             <source>Sync stopped. Completed changes were kept.</source>
@@ -3284,19 +3284,19 @@
         </message>
         <message>
             <source>A cloud folder changed, was unavailable, or exceeded the sync limit.</source>
-            <translation>雲端文件 ⁇ 變咗,無法使用或者超過同步限制</translation>
+            <translation>雲端資料夾 變咗,無法使用或者超過同步限制</translation>
         </message>
         <message>
             <source>The local folder changed during sync.</source>
-            <translation>當地文件 ⁇ 喺同步過程中變更</translation>
+            <translation>當地資料夾 喺同步過程中變更</translation>
         </message>
         <message>
             <source>The local folder exceeds the sync scan limit.</source>
-            <translation>局部文件 ⁇ 超過同步掃描限制</translation>
+            <translation>局部資料夾 超過同步掃描限制</translation>
         </message>
         <message>
             <source>The folder copy stopped when Wi-Fi disconnected. Completed files were kept.</source>
-            <translation>當Wi-Fi斷線時 文件 ⁇ 複製停止</translation>
+            <translation>當Wi-Fi斷線時 資料夾 複製停止</translation>
         </message>
         <message>
             <source>The selection exceeds the %1-item sync limit.</source>
@@ -3312,7 +3312,7 @@
         </message>
         <message>
             <source>Could not create the cloud folder. Check for an existing item with the same name.</source>
-            <translation>冇辦法整到雲端文件 ⁇ . 檢查有同名嘅項目</translation>
+            <translation>冇辦法整到雲端資料夾 . 檢查有同名嘅項目</translation>
         </message>
         <message>
             <source>Copying the folder to MEGA…</source>
@@ -3368,7 +3368,7 @@
         </message>
         <message>
             <source>Sending folder invitation…</source>
-            <translation>發送文件 ⁇ 邀請...</translation>
+            <translation>發送資料夾 邀請...</translation>
         </message>
         <message>
             <source>Enter the password for this MEGA link.</source>
@@ -3384,7 +3384,7 @@
         </message>
         <message>
             <source>Loading public folder…</source>
-            <translation>我將公共文件 ⁇ 加載</translation>
+            <translation>我將公共資料夾 加載</translation>
         </message>
         <message>
             <source>Importing public link…</source>
@@ -3396,15 +3396,15 @@
         </message>
         <message>
             <source>Loading folder access…</source>
-            <translation>收錄文件 ⁇ 入口...</translation>
+            <translation>收錄資料夾 入口...</translation>
         </message>
         <message>
             <source>Removing folder access…</source>
-            <translation>移除文件 ⁇ 入口...</translation>
+            <translation>移除資料夾 入口...</translation>
         </message>
         <message>
             <source>Updating folder access…</source>
-            <translation>更新文件 ⁇ 嘅接入...</translation>
+            <translation>更新資料夾 嘅接入...</translation>
         </message>
         <message>
             <source>Loading account activity…</source>
@@ -3484,7 +3484,7 @@
         </message>
         <message>
             <source>The public link or folder could not be opened. Check the key, password, and link expiry.</source>
-            <translation>公開連結或者文件 ⁇ 無法打開. 檢查鍵,密碼同連結過期.</translation>
+            <translation>公開連結或者資料夾 無法打開. 檢查鍵,密碼同連結過期.</translation>
         </message>
         <message>
             <source>Albums are unavailable.</source>
@@ -3496,7 +3496,7 @@
         </message>
         <message>
             <source>Folder access is unavailable.</source>
-            <translation>文件 ⁇ 入口無法使用</translation>
+            <translation>資料夾 入口無法使用</translation>
         </message>
         <message>
             <source>File details are unavailable.</source>
@@ -3558,7 +3558,7 @@
         </message>
         <message>
             <source>Invalid folder access reply.</source>
-            <translation>冇有效文件 ⁇ 接入返回</translation>
+            <translation>冇有效資料夾 接入返回</translation>
         </message>
         <message>
             <source>Invalid version history reply.</source>
@@ -3594,15 +3594,15 @@
         </message>
         <message>
             <source>Public link expiry updated.</source>
-            <translation>公共聯繫截止日期更新</translation>
+            <translation>已更新公開連結嘅到期日。</translation>
         </message>
         <message>
             <source>Folder access granted or invitation sent.</source>
-            <translation>文件 ⁇ 入口授權或邀請發送</translation>
+            <translation>資料夾 入口授權或邀請發送</translation>
         </message>
         <message>
             <source>Folder access updated.</source>
-            <translation>文件 ⁇ 入口更新</translation>
+            <translation>資料夾 入口更新</translation>
         </message>
         <message>
             <source>Earlier version restored as the current file.</source>
@@ -3614,7 +3614,7 @@
         </message>
         <message>
             <source>The default download folder is unavailable.</source>
-            <translation>The default download folder is unavailable.</translation>
+            <translation>用唔到預設下載資料夾。</translation>
         </message>
         <message>
             <source>The protected queue holds up to %1 items. Reduce the selection or run the queue.</source>
@@ -3708,11 +3708,11 @@
         </message>
         <message>
             <source>The queued download folder is unavailable.</source>
-            <translation>The queued download folder is unavailable.</translation>
+            <translation>用唔到佇列入面嗰項下載嘅目的地資料夾。</translation>
         </message>
         <message>
             <source>Could not prepare the queued download in its destination folder.</source>
-            <translation>Could not prepare the queued download in its destination folder.</translation>
+            <translation>喺目的地資料夾準備唔到佇列入面嗰項下載。</translation>
         </message>
         <message>
             <source>Could not prepare the queued download.</source>
@@ -3720,7 +3720,7 @@
         </message>
         <message>
             <source>Uploading queued file…</source>
-            <translation>⁇ 上排隊檔案...</translation>
+            <translation>上載緊佇列入面嘅檔案…</translation>
         </message>
         <message>
             <source>Downloading queued file…</source>
@@ -3740,7 +3740,7 @@
         </message>
         <message>
             <source>Uploading queued files…</source>
-            <translation>⁇ 上排列文件...</translation>
+            <translation>上載緊佇列入面嘅檔案…</translation>
         </message>
         <message>
             <source>Downloading queued files…</source>
@@ -3756,7 +3756,7 @@
         </message>
         <message>
             <source>Saved in the destination folder</source>
-            <translation>Saved in the destination folder</translation>
+            <translation>已儲存喺目的地資料夾</translation>
         </message>
         <message>
             <source>The transfer stopped or could not be saved.</source>
@@ -3780,7 +3780,7 @@
         </message>
         <message>
             <source>Could not save the file in the destination folder.</source>
-            <translation>Could not save the file in the destination folder.</translation>
+            <translation>喺目的地資料夾儲存唔到個檔案。</translation>
         </message>
         <message>
             <source>Could not clear private transfer staging.</source>
@@ -3864,7 +3864,7 @@
         </message>
         <message>
             <source>Upload link copied.</source>
-            <translation>⁇ 上傳連結複製</translation>
+            <translation>已複製上載連結。</translation>
         </message>
         <message>
             <source>File Request updated.</source>
@@ -3888,7 +3888,7 @@
         </message>
         <message>
             <source>Sailfish could not open MEGA in the browser.</source>
-            <translation>⁇ 魚喺浏覽器中無法打開MEGA</translation>
+            <translation>Sailfish 喺瀏覽器開唔到 MEGA。</translation>
         </message>
         <message>
             <source>File Request outcome could not be confirmed. Check File requests on MEGA before retrying.</source>
@@ -3896,7 +3896,7 @@
         </message>
         <message>
             <source>MEGA declined the request. Check whether the folder already has a request, share, or public link.</source>
-            <translation>MEGA 拒絕咗呢個要求. 檢查文件 ⁇ 是否已經有任何要求,分享或公開連結</translation>
+            <translation>MEGA 拒絕咗呢個要求. 檢查資料夾 是否已經有任何要求,分享或公開連結</translation>
         </message>
         <message>
             <source>This File Request is unavailable. Check its current status on MEGA.</source>
@@ -3952,7 +3952,7 @@
         </message>
         <message>
             <source>Newuser Storage M is locked.</source>
-            <translation>⁇ 魚鎖定咗</translation>
+            <translation>Newuser Storage M 已鎖上。</translation>
         </message>
         <message>
             <source>Loading your MEGA file tree timed out. Try again.</source>
@@ -3979,7 +3979,7 @@
         <name>LiveAccountPage</name>
         <message>
             <source>Cloud drive</source>
-            <translation>雲端驅動器</translation>
+            <translation>雲端硬碟</translation>
         </message>
         <message>
             <source>Create MEGA account</source>
@@ -4003,7 +4003,7 @@
         </message>
         <message>
             <source>Newuser Storage M</source>
-            <translation>大魚</translation>
+            <translation>Newuser Storage M</translation>
         </message>
         <message>
             <source>Sign in to upload your shared files.</source>
@@ -4011,7 +4011,7 @@
         </message>
         <message>
             <source>Retry saved sign-in</source>
-            <translation>再嘗試保存登入</translation>
+            <translation>用已儲存嘅登入資料再試</translation>
         </message>
         <message>
             <source>Use password instead</source>
@@ -4019,11 +4019,11 @@
         </message>
         <message>
             <source>Use saved sign-in</source>
-            <translation>使用保存入口</translation>
+            <translation>用已儲存嘅登入資料</translation>
         </message>
         <message>
             <source>Sign in with password</source>
-            <translation>用密码登录</translation>
+            <translation>用密碼登入</translation>
         </message>
         <message>
             <source>Email address</source>
@@ -4035,7 +4035,7 @@
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>記得登錄</translation>
+            <translation>記住登入</translation>
         </message>
         <message>
             <source>Sign in</source>
@@ -4055,7 +4055,7 @@
         </message>
         <message>
             <source>Clean up saved profile</source>
-            <translation>清理已儲存嘅設定檔</translation>
+            <translation>移除已儲存嘅帳戶資料</translation>
         </message>
         <message>
             <source>Start a fresh sign-in</source>
@@ -4063,7 +4063,7 @@
         </message>
         <message>
             <source>Offline files</source>
-            <translation>線上檔案</translation>
+            <translation>離線檔案</translation>
         </message>
         <message>
             <source>MEGA accounts</source>
@@ -4075,7 +4075,7 @@
         </message>
         <message>
             <source>Sign out</source>
-            <translation>請簽名</translation>
+            <translation>登出</translation>
         </message>
     </context>
     <context>
@@ -4094,11 +4094,11 @@
         </message>
         <message>
             <source>Pause</source>
-            <translation>停留時間</translation>
+            <translation>暫停</translation>
         </message>
         <message>
             <source>Play</source>
-            <translation>玩</translation>
+            <translation>播放</translation>
         </message>
         <message>
             <source>Forward 15 seconds</source>
@@ -4129,15 +4129,15 @@
         </message>
         <message>
             <source>This video could not be played here. Try opening it in Sailfish.</source>
-            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
+            <translation>喺呢度播唔到條片。試吓用 Sailfish 開。</translation>
         </message>
         <message>
             <source>This file could not be opened in Newuser Storage M.</source>
-            <translation>呢個檔案喺DriveFish裏面無法打開</translation>
+            <translation>呢個檔案喺Newuser Storage M裏面無法打開</translation>
         </message>
         <message>
             <source>Open with…</source>
-            <translation>用其他程式開啟…</translation>
+            <translation>用其他應用程式開啟…</translation>
         </message>
     </context>
     <context>
@@ -4198,23 +4198,23 @@
         </message>
         <message>
             <source>Actions</source>
-            <translation>行動</translation>
+            <translation>操作</translation>
         </message>
         <message>
             <source>Preview in Newuser Storage M</source>
-            <translation>預覽:Newuser Storage M</translation>
+            <translation>喺 Newuser Storage M 預覽</translation>
         </message>
         <message>
             <source>Open with…</source>
-            <translation>用其他程式開啟…</translation>
+            <translation>用其他應用程式開啟…</translation>
         </message>
         <message>
             <source>Save a copy</source>
-            <translation>保存一張</translation>
+            <translation>儲存副本</translation>
         </message>
         <message>
             <source>Export and share</source>
-            <translation>輸出同分享</translation>
+            <translation>匯出同分享</translation>
         </message>
         <message>
             <source>Save edited copy to vault</source>
@@ -4226,30 +4226,30 @@
         </message>
         <message>
             <source>Sync now</source>
-            <translation>同步</translation>
+            <translation>即時同步</translation>
         </message>
         <message>
             <source>Export folder to Downloads</source>
-            <translation>輸出文件 ⁇ 到下載</translation>
+            <translation>輸出資料夾 到下載</translation>
         </message>
         <message>
             <source>Exporting offline folder</source>
-            <translation>輸出離線文件 ⁇</translation>
+            <translation>匯出緊離線資料夾</translation>
         </message>
         <message>
             <source>Remove offline copy</source>
-            <translation>删除非线复印件</translation>
+            <translation>移除離線副本</translation>
         </message>
         <message>
             <source>Removing offline copy</source>
-            <translation>删除离线复印件</translation>
+            <translation>移除緊離線副本</translation>
         </message>
     </context>
     <context>
         <name>OfflineLimitDialog</name>
         <message>
             <source>Offline storage</source>
-            <translation>離線儲存</translation>
+            <translation>離線儲存空間</translation>
         </message>
         <message>
             <source>Save</source>
@@ -4265,11 +4265,11 @@
         </message>
         <message>
             <source>Choose a storage folder</source>
-            <translation>Choose a storage folder</translation>
+            <translation>揀一個儲存資料夾</translation>
         </message>
         <message>
             <source>Internal storage</source>
-            <translation>Internal storage</translation>
+            <translation>內置儲存</translation>
         </message>
         <message>
             <source>Maximum saved data</source>
@@ -4285,7 +4285,7 @@
         </message>
         <message>
             <source>Saved offline</source>
-            <translation>已離線儲存</translation>
+            <translation>已儲存以供離線使用</translation>
         </message>
         <message>
             <source>Available on %1</source>
@@ -4296,7 +4296,7 @@
         <name>OfflinePage</name>
         <message>
             <source>All files</source>
-            <translation>All files</translation>
+            <translation>所有檔案</translation>
         </message>
         <message>
             <source>Photos</source>
@@ -4328,7 +4328,7 @@
         </message>
         <message>
             <source>Search offline files</source>
-            <translation>搜尋無線檔案</translation>
+            <translation>搵離線檔案</translation>
         </message>
         <message>
             <source>Clear search</source>
@@ -4336,23 +4336,23 @@
         </message>
         <message>
             <source>Sync now</source>
-            <translation>同步</translation>
+            <translation>即時同步</translation>
         </message>
         <message>
             <source>Export folder to Downloads</source>
-            <translation>輸出文件 ⁇ 到下載</translation>
+            <translation>輸出資料夾 到下載</translation>
         </message>
         <message>
             <source>Exporting offline folder</source>
-            <translation>輸出離線文件 ⁇</translation>
+            <translation>匯出緊離線資料夾</translation>
         </message>
         <message>
             <source>Remove offline copy</source>
-            <translation>删除非线复印件</translation>
+            <translation>移除離線副本</translation>
         </message>
         <message>
             <source>Removing offline copy</source>
-            <translation>删除离线复印件</translation>
+            <translation>移除緊離線副本</translation>
         </message>
         <message>
             <source>Copy diagnostic report</source>
@@ -4360,7 +4360,7 @@
         </message>
         <message>
             <source>Offline</source>
-            <translation>線上無線</translation>
+            <translation>離線</translation>
         </message>
         <message>
             <source>Transfers</source>
@@ -4368,19 +4368,19 @@
         </message>
         <message>
             <source>Sync and backup</source>
-            <translation>同步同备份</translation>
+            <translation>同步同備份</translation>
         </message>
         <message>
             <source>Offline storage</source>
-            <translation>離線儲存</translation>
+            <translation>離線儲存空間</translation>
         </message>
         <message>
             <source>Unlock offline storage</source>
-            <translation>開啟無線存儲</translation>
+            <translation>解鎖離線儲存空間</translation>
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>記得登錄</translation>
+            <translation>記住登入</translation>
         </message>
         <message>
             <source>File type</source>
@@ -4388,7 +4388,7 @@
         </message>
         <message>
             <source>No matching offline files.</source>
-            <translation>冇連線檔案</translation>
+            <translation>搵唔到符合條件嘅離線檔案。</translation>
         </message>
         <message>
             <source>Nothing here yet.</source>
@@ -4403,7 +4403,7 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>上一篇:</translation>
+            <translation>上一個</translation>
         </message>
         <message>
             <source>Next</source>
@@ -4422,11 +4422,11 @@
         <name>PasteDialog</name>
         <message>
             <source>Copy here</source>
-            <translation>複製</translation>
+            <translation>複製到呢度</translation>
         </message>
         <message>
             <source>Move here</source>
-            <translation>搬到這裡</translation>
+            <translation>搬到呢度</translation>
         </message>
         <message>
             <source>If a name already exists</source>
@@ -4454,7 +4454,7 @@
         </message>
         <message>
             <source>Merge folder contents</source>
-            <translation>合并文件 ⁇ 內容</translation>
+            <translation>合并資料夾 內容</translation>
         </message>
         <message>
             <source>New name</source>
@@ -4466,7 +4466,7 @@
         </message>
         <message>
             <source>Matching folders are combined. Matching files keep both copies. Moving leaves empty source folders in place.</source>
-            <translation>匹配文件 ⁇ 被組合 匹配文件保持兩個副本 移动文件將空嘅源文件 ⁇ 留喺位置</translation>
+            <translation>匹配資料夾 被組合 匹配文件保持兩個副本 移动文件將空嘅源資料夾 留喺位置</translation>
         </message>
     </context>
     <context>
@@ -4481,7 +4481,7 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>上一篇:</translation>
+            <translation>上一個</translation>
         </message>
         <message>
             <source>%1 of %2</source>
@@ -4493,11 +4493,11 @@
         </message>
         <message>
             <source>Continuous</source>
-            <translation>Continuous</translation>
+            <translation>連續捲動</translation>
         </message>
         <message>
             <source>Single page</source>
-            <translation>Single page</translation>
+            <translation>單頁</translation>
         </message>
     </context>
     <context>
@@ -4544,7 +4544,7 @@
         </message>
         <message>
             <source>Trial</source>
-            <translation>審查</translation>
+            <translation>試用期</translation>
         </message>
         <message>
             <source>Manage on Google Play</source>
@@ -4579,7 +4579,7 @@
         <name>ProfileCleanupDialog</name>
         <message>
             <source>Clean up saved profile</source>
-            <translation>清理已儲存嘅設定檔</translation>
+            <translation>移除已儲存嘅帳戶資料</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -4591,7 +4591,7 @@
         </message>
         <message>
             <source>Delete encrypted offline copies</source>
-            <translation>刪除加密離線副本</translation>
+            <translation>刪除已加密嘅離線副本</translation>
         </message>
         <message>
             <source>Removing the offline key makes any remaining copies unreadable.</source>
@@ -4606,11 +4606,11 @@
         </message>
         <message>
             <source>Import this folder</source>
-            <translation>輸入呢個文件 ⁇</translation>
+            <translation>輸入呢個資料夾</translation>
         </message>
         <message>
             <source>Parent folder</source>
-            <translation>關鍵文件 ⁇</translation>
+            <translation>上一層資料夾</translation>
         </message>
         <message>
             <source>Public MEGA link</source>
@@ -4622,7 +4622,7 @@
         </message>
         <message>
             <source>Import folder</source>
-            <translation>輸入文件 ⁇</translation>
+            <translation>輸入資料夾</translation>
         </message>
         <message>
             <source>Import file</source>
@@ -4630,11 +4630,11 @@
         </message>
         <message>
             <source>Folder</source>
-            <translation>文件 ⁇</translation>
+            <translation>資料夾</translation>
         </message>
         <message>
             <source>Previous</source>
-            <translation>上一篇:</translation>
+            <translation>上一個</translation>
         </message>
         <message>
             <source>Next</source>
@@ -4649,39 +4649,39 @@
         </message>
         <message>
             <source>Pro I</source>
-            <translation>專業</translation>
+            <translation>Pro I</translation>
         </message>
         <message>
             <source>Pro II</source>
-            <translation>專業</translation>
+            <translation>Pro II</translation>
         </message>
         <message>
             <source>Pro III</source>
-            <translation>專業 III</translation>
+            <translation>Pro III</translation>
         </message>
         <message>
             <source>Lite</source>
-            <translation>⁇</translation>
+            <translation>Lite</translation>
         </message>
         <message>
             <source>Starter</source>
-            <translation>開始</translation>
+            <translation>Starter</translation>
         </message>
         <message>
             <source>Basic</source>
-            <translation>基本</translation>
+            <translation>Basic</translation>
         </message>
         <message>
             <source>Essential</source>
-            <translation>基本</translation>
+            <translation>Essential</translation>
         </message>
         <message>
             <source>Business</source>
-            <translation>商業</translation>
+            <translation>Business</translation>
         </message>
         <message>
             <source>Pro Flexi</source>
-            <translation>靈活嘅專業</translation>
+            <translation>Pro Flexi</translation>
         </message>
         <message>
             <source>Plan %1</source>
@@ -4712,11 +4712,11 @@
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>雲端驅動器</translation>
+            <translation>雲端硬碟</translation>
         </message>
         <message>
             <source>To</source>
-            <translation>To</translation>
+            <translation>目的地</translation>
         </message>
         <message>
             <source>Status</source>
@@ -4732,7 +4732,7 @@
         </message>
         <message>
             <source>Queued</source>
-            <translation>排隊</translation>
+            <translation>排隊中</translation>
         </message>
         <message>
             <source>Discard saved download progress</source>
@@ -4779,7 +4779,7 @@
         </message>
         <message>
             <source>Another Newuser Storage M window is using the saved accounts.</source>
-            <translation>另一個DriveFish窗口用緊儲存嘅帳戶</translation>
+            <translation>另一個Newuser Storage M窗口用緊儲存嘅帳戶</translation>
         </message>
         <message>
             <source>Waiting for unattended sync to finish its current operation.</source>
@@ -4831,7 +4831,7 @@
         </message>
         <message>
             <source>This saved sign-in has no offline storage key.</source>
-            <translation>呢份保存嘅登入系統無無線存儲關鍵</translation>
+            <translation>呢個儲存咗嘅登入冇離線儲存密鑰。</translation>
         </message>
         <message>
             <source>Retry the saved sign-in to authenticate.</source>
@@ -4859,7 +4859,7 @@
         </message>
         <message>
             <source>Could not update the saved sign-in. Unlock the existing offline storage first.</source>
-            <translation>冇辦法更新儲存嘅登入,先開啟現有無線存儲</translation>
+            <translation>更新唔到儲存咗嘅登入。請先解鎖現有嘅離線儲存。</translation>
         </message>
         <message>
             <source>Updating the saved sign-in…</source>
@@ -4895,7 +4895,7 @@
         </message>
         <message>
             <source>Return to Newuser Storage M to finish unlocking.</source>
-            <translation>返去DriveFish,完成解鎖</translation>
+            <translation>返去Newuser Storage M,完成解鎖</translation>
         </message>
         <message>
             <source>Sign-in removed. Run cleanup again to remove offline copies.</source>
@@ -4907,22 +4907,22 @@
         </message>
         <message>
             <source>Secure storage continuation expired. Reopen Newuser Storage M to retry or recover.</source>
-            <translation>存儲安全時間過咗,重新打開DriveFish</translation>
+            <translation>存儲安全時間過咗,重新打開Newuser Storage M</translation>
         </message>
         <message>
             <source>Unlock interrupted. Try again with Newuser Storage M open and the screen unlocked.</source>
-            <translation>解鎖打斷,再試用開啟咗DriveFish 同埋開啟屏幕</translation>
+            <translation>解鎖打斷,再試用開啟咗Newuser Storage M 同埋開啟屏幕</translation>
         </message>
     </context>
     <context>
         <name>RememberedSignInPage</name>
         <message>
             <source>Unlock offline storage</source>
-            <translation>開啟無線存儲</translation>
+            <translation>解鎖離線儲存空間</translation>
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>記得登錄</translation>
+            <translation>記住登入</translation>
         </message>
         <message>
             <source>Secure storage is unavailable.</source>
@@ -4942,7 +4942,7 @@
         </message>
         <message>
             <source>Open Offline files</source>
-            <translation>打開無線檔案</translation>
+            <translation>開離線檔案</translation>
         </message>
         <message>
             <source>Reconnect to MEGA</source>
@@ -4954,7 +4954,7 @@
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>移除保存入口</translation>
+            <translation>移除已儲存嘅登入</translation>
         </message>
     </context>
     <context>
@@ -4969,7 +4969,7 @@
         </message>
         <message>
             <source>Save a copy</source>
-            <translation>保存一張</translation>
+            <translation>儲存副本</translation>
         </message>
         <message>
             <source>Download</source>
@@ -4993,7 +4993,7 @@
         </message>
         <message>
             <source>Use default folder</source>
-            <translation>使用默认文件 ⁇</translation>
+            <translation>使用默认資料夾</translation>
         </message>
     </context>
     <context>
@@ -5070,7 +5070,7 @@
         <name>SearchOptionsDialog</name>
         <message>
             <source>Search options</source>
-            <translation>搜索选项</translation>
+            <translation>搜尋選項</translation>
         </message>
         <message>
             <source>Apply</source>
@@ -5078,11 +5078,11 @@
         </message>
         <message>
             <source>Look in</source>
-            <translation>⁇ ,睇下</translation>
+            <translation>搜尋範圍</translation>
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>雲端驅動器</translation>
+            <translation>雲端硬碟</translation>
         </message>
         <message>
             <source>Incoming shares</source>
@@ -5090,7 +5090,7 @@
         </message>
         <message>
             <source>This folder and its subfolders</source>
-            <translation>文件 ⁇ 及其子文件 ⁇</translation>
+            <translation>資料夾 及其子資料夾</translation>
         </message>
         <message>
             <source>File type</source>
@@ -5158,19 +5158,19 @@
         </message>
         <message>
             <source>1 MiB</source>
-            <translation>1 毫米</translation>
+            <translation>1 MiB</translation>
         </message>
         <message>
             <source>10 MiB</source>
-            <translation>10 毫米</translation>
+            <translation>10 MiB</translation>
         </message>
         <message>
             <source>100 MiB</source>
-            <translation>100 毫米</translation>
+            <translation>100 MiB</translation>
         </message>
         <message>
             <source>1 GiB</source>
-            <translation>1 基比</translation>
+            <translation>1 GiB</translation>
         </message>
         <message>
             <source>Colour label</source>
@@ -5186,7 +5186,7 @@
         </message>
         <message>
             <source>Orange</source>
-            <translation>⁇ 色</translation>
+            <translation>橙色</translation>
         </message>
         <message>
             <source>Yellow</source>
@@ -5237,7 +5237,7 @@
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>提供無線</translation>
+            <translation>儲存以供離線使用</translation>
         </message>
         <message>
             <source>Add to favourites</source>
@@ -5249,11 +5249,11 @@
         </message>
         <message>
             <source>Move to Rubbish Bin</source>
-            <translation>移去垃圾桶</translation>
+            <translation>掉入垃圾桶</translation>
         </message>
         <message>
             <source>Restore to original folders</source>
-            <translation>返回原始文件 ⁇</translation>
+            <translation>返回原始資料夾</translation>
         </message>
         <message>
             <source>Restore to cloud root</source>
@@ -5261,7 +5261,7 @@
         </message>
         <message>
             <source>Delete permanently</source>
-            <translation>永久删除</translation>
+            <translation>永久刪除</translation>
         </message>
         <message>
             <source>Items</source>
@@ -5280,11 +5280,11 @@
         </message>
         <message>
             <source>Clear</source>
-            <translation>Clear</translation>
+            <translation>取消選取</translation>
         </message>
         <message>
             <source>Actions</source>
-            <translation>行動</translation>
+            <translation>操作</translation>
         </message>
     </context>
     <context>
@@ -5295,15 +5295,15 @@
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>記得登錄</translation>
+            <translation>記住登入</translation>
         </message>
         <message>
             <source>Sign out</source>
-            <translation>請簽名</translation>
+            <translation>登出</translation>
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>移除保存入口</translation>
+            <translation>移除已儲存嘅登入</translation>
         </message>
         <message>
             <source>Confirm</source>
@@ -5334,7 +5334,7 @@
         </message>
         <message>
             <source>Appearance</source>
-            <translation>顯示</translation>
+            <translation>外觀</translation>
         </message>
         <message>
             <source>Storage</source>
@@ -5408,15 +5408,15 @@
         </message>
         <message>
             <source>Parent folder</source>
-            <translation>關鍵文件 ⁇</translation>
+            <translation>上一層資料夾</translation>
         </message>
         <message>
             <source>Retry loading the folder</source>
-            <translation>再次加载文件 ⁇</translation>
+            <translation>再次加载資料夾</translation>
         </message>
         <message>
             <source>Previous</source>
-            <translation>上一篇:</translation>
+            <translation>上一個</translation>
         </message>
         <message>
             <source>Next</source>
@@ -5446,7 +5446,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Default download folder</source>
-            <translation>Default download folder</translation>
+            <translation>預設下載資料夾</translation>
         </message>
         <message>
             <source>Downloads</source>
@@ -5454,7 +5454,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Default sync folder</source>
-            <translation>Default sync folder</translation>
+            <translation>預設同步資料夾</translation>
         </message>
         <message>
             <source>Documents/Newuser Storage M</source>
@@ -5462,15 +5462,15 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Reset default folders</source>
-            <translation>Reset default folders</translation>
+            <translation>還原預設資料夾</translation>
         </message>
         <message>
             <source>Offline storage</source>
-            <translation>離線儲存</translation>
+            <translation>離線儲存空間</translation>
         </message>
         <message>
             <source>Unlock offline storage</source>
-            <translation>開啟無線存儲</translation>
+            <translation>解鎖離線儲存空間</translation>
         </message>
         <message>
             <source>Transfers</source>
@@ -5524,7 +5524,7 @@ Close and reopen the app.</source>
         <name>SyncConfigDialog</name>
         <message>
             <source>Camera backup</source>
-            <translation>攝影機備份</translation>
+            <translation>相機備份</translation>
         </message>
         <message>
             <source>Set up sync</source>
@@ -5540,19 +5540,19 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Two-way sync</source>
-            <translation>兩邊同步</translation>
+            <translation>雙向同步</translation>
         </message>
         <message>
             <source>Upload-only folder backup</source>
-            <translation>只加载文件 ⁇ 备份</translation>
+            <translation>只加载資料夾 备份</translation>
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>只有下載同步</translation>
+            <translation>淨係下載同步</translation>
         </message>
         <message>
             <source>Choose device or memory card folder</source>
-            <translation>Choose device or memory card folder</translation>
+            <translation>喺裝置或者記憶卡度揀資料夾</translation>
         </message>
         <message>
             <source>Camera roll</source>
@@ -5560,19 +5560,19 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>New folder in Documents/Newuser Storage M</source>
-            <translation>新文件 ⁇  在文档/Newuser Storage M 中</translation>
+            <translation>新資料夾  在文档/Newuser Storage M 中</translation>
         </message>
         <message>
             <source>Use default folder</source>
-            <translation>使用默认文件 ⁇</translation>
+            <translation>使用默认資料夾</translation>
         </message>
         <message>
             <source>Upload new media from the camera roll to this cloud folder. Existing cloud files are kept.</source>
-            <translation>放出新媒體 從相機滾筒上去呢個雲端文件 ⁇</translation>
+            <translation>放出新媒體 從相機滾筒上去呢個雲端資料夾</translation>
         </message>
         <message>
             <source>Back up new and changed files from this phone folder. Cloud edits and deleted local files are kept.</source>
-            <translation>請從電話資料 ⁇ 中備份新同變更嘅檔案.</translation>
+            <translation>備份呢個手機資料夾新增同改過嘅檔案。雲端嘅修改同本機刪除嘅檔案喺雲端嘅副本會保留。</translation>
         </message>
         <message>
             <source>Download new and changed cloud files. Local edits and deletions are never uploaded.</source>
@@ -5580,7 +5580,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Sync changes in both directions. The local folder is readable by other apps. Use Offline files for an encrypted local copy.</source>
-            <translation>同步兩條方向嘅變化. 局部文件 ⁇ 可以由其他應用程式讀取. 使用離線檔案為加密局部副本.</translation>
+            <translation>同步兩條方向嘅變化. 局部資料夾 可以由其他應用程式讀取. 使用離線檔案為加密局部副本.</translation>
         </message>
     </context>
     <context>
@@ -5611,7 +5611,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Keep both in the sync folder</source>
-            <translation>請將兩件文件都放入同步文件 ⁇</translation>
+            <translation>請將兩件文件都放入同步資料夾</translation>
         </message>
         <message>
             <source>Local size</source>
@@ -5745,7 +5745,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>5–1440 minutes</source>
-            <translation>5 ⁇ 1440分鐘</translation>
+            <translation>5–1440分鐘</translation>
         </message>
         <message>
             <source>Wi-Fi only for automatic runs</source>
@@ -5753,11 +5753,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Exclude filenames or folders</source>
-            <translation>排除文件名或文件 ⁇</translation>
+            <translation>排除文件名或資料夾</translation>
         </message>
         <message>
             <source>*.tmp, cache, thumbs-*</source>
-            <translation>⁇ , ⁇ , ⁇</translation>
+            <translation>*.tmp, cache, thumbs-*</translation>
         </message>
         <message>
             <source>Camera backup only while charging</source>
@@ -5781,7 +5781,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Choose source folder</source>
-            <translation>選擇源文件 ⁇</translation>
+            <translation>選擇源資料夾</translation>
         </message>
         <message>
             <source>Camera roll</source>
@@ -5807,7 +5807,7 @@ Close and reopen the app.</source>
         <name>SyncSettingsPage</name>
         <message>
             <source>Sync and backup</source>
-            <translation>同步同备份</translation>
+            <translation>同步同備份</translation>
         </message>
         <message>
             <source>Automatic sync</source>
@@ -5850,11 +5850,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Camera backup</source>
-            <translation>攝影機備份</translation>
+            <translation>相機備份</translation>
         </message>
         <message>
             <source>Sync and backup</source>
-            <translation>同步同备份</translation>
+            <translation>同步同備份</translation>
         </message>
         <message>
             <source>Browse Drive from Files</source>
@@ -5862,7 +5862,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>只有下載同步</translation>
+            <translation>淨係下載同步</translation>
         </message>
         <message>
             <source>%1 conflicts to review</source>
@@ -5878,19 +5878,19 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Two-way sync</source>
-            <translation>兩邊同步</translation>
+            <translation>雙向同步</translation>
         </message>
         <message>
             <source>Sync now</source>
-            <translation>同步</translation>
+            <translation>即時同步</translation>
         </message>
         <message>
             <source>Open local folder</source>
-            <translation>開啟本地文件 ⁇</translation>
+            <translation>開本機資料夾</translation>
         </message>
         <message>
             <source>Open cloud folder</source>
-            <translation>開啟雲端文件 ⁇</translation>
+            <translation>開雲端資料夾</translation>
         </message>
         <message>
             <source>Camera backup options</source>
@@ -6010,7 +6010,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Clear transfer history</source>
-            <translation>清晰嘅轉移歷史</translation>
+            <translation>清除傳輸記錄</translation>
         </message>
         <message>
             <source>Clearing transfer history</source>
@@ -6022,19 +6022,19 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Queue</source>
-            <translation>排隊</translation>
+            <translation>傳輸佇列</translation>
         </message>
         <message>
             <source>History</source>
-            <translation>歷史</translation>
+            <translation>記錄</translation>
         </message>
         <message>
             <source>Transfer type</source>
-            <translation>Transfer type</translation>
+            <translation>傳輸類型</translation>
         </message>
         <message>
             <source>All transfers</source>
-            <translation>All transfers</translation>
+            <translation>所有傳輸</translation>
         </message>
         <message>
             <source>Downloads</source>
@@ -6042,11 +6042,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Uploads</source>
-            <translation>Uploads</translation>
+            <translation>上載</translation>
         </message>
         <message>
             <source>Filter by filename</source>
-            <translation>Filter by filename</translation>
+            <translation>按檔名篩選</translation>
         </message>
         <message>
             <source>Current transfer</source>
@@ -6062,7 +6062,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Cancel transfer</source>
-            <translation>取消轉移</translation>
+            <translation>取消傳輸</translation>
         </message>
         <message>
             <source>The download will continue when the connection returns.</source>
@@ -6090,11 +6090,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Queued</source>
-            <translation>排隊</translation>
+            <translation>排隊中</translation>
         </message>
         <message>
             <source>No matching transfers.</source>
-            <translation>No matching transfers.</translation>
+            <translation>搵唔到符合嘅傳輸。</translation>
         </message>
         <message>
             <source>Finished transfers appear here.</source>
@@ -6102,11 +6102,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>No files in the queue.</source>
-            <translation>冇檔案排隊</translation>
+            <translation>佇列入面冇檔案。</translation>
         </message>
         <message>
             <source>Unlock offline storage to use the transfer queue.</source>
-            <translation>解鎖無線儲存 用於轉載排隊</translation>
+            <translation>要用傳輸佇列，請先解鎖離線儲存。</translation>
         </message>
     </context>
     <context>
@@ -6121,11 +6121,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Refresh</source>
-            <translation>清新</translation>
+            <translation>重新整理</translation>
         </message>
         <message>
             <source>Upload to shared folder</source>
-            <translation>載入共享文件 ⁇</translation>
+            <translation>載入共享資料夾</translation>
         </message>
         <message>
             <source>Upload</source>
@@ -6145,19 +6145,19 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Up one folder</source>
-            <translation>舉一個文件 ⁇</translation>
+            <translation>舉一個資料夾</translation>
         </message>
         <message>
             <source>Deselect this folder</source>
-            <translation>Deselect this folder</translation>
+            <translation>取消選取呢個資料夾</translation>
         </message>
         <message>
             <source>Select this folder</source>
-            <translation>Select this folder</translation>
+            <translation>選取呢個資料夾</translation>
         </message>
         <message>
             <source>Files and folders</source>
-            <translation>文件及文件 ⁇</translation>
+            <translation>文件及資料夾</translation>
         </message>
         <message>
             <source>No eligible files here.</source>
@@ -6165,11 +6165,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Select a file up to 8 GiB.</source>
-            <translation>Select a file up to 8 GiB.</translation>
+            <translation>揀一個唔超過 8 GiB 嘅檔案。</translation>
         </message>
         <message>
             <source>Open a folder to browse it, or tap its selection icon.</source>
-            <translation>Open a folder to browse it, or tap its selection icon.</translation>
+            <translation>打開資料夾睇入面有乜，或者撳選取圖示揀嗰個資料夾。</translation>
         </message>
         <message>
             <source>Clear %1 selected</source>
@@ -6181,11 +6181,11 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Deselect folder</source>
-            <translation>Deselect folder</translation>
+            <translation>取消選取資料夾</translation>
         </message>
         <message>
             <source>Select folder</source>
-            <translation>Select folder</translation>
+            <translation>選取資料夾</translation>
         </message>
     </context>
     <context>
@@ -6220,7 +6220,7 @@ Close and reopen the app.</source>
         </message>
         <message>
             <source>Previous</source>
-            <translation>上一篇:</translation>
+            <translation>上一個</translation>
         </message>
         <message>
             <source>Next</source>

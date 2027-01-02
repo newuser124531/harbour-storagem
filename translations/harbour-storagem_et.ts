@@ -76,11 +76,11 @@
         </message>
         <message>
             <source>Reset password</source>
-            <translation>Password ümber seadmine</translation>
+            <translation>Lähtesta parool</translation>
         </message>
         <message>
             <source>Confirm account</source>
-            <translation>Konvergeerimiskonto</translation>
+            <translation>Kinnita konto</translation>
         </message>
         <message>
             <source>Continue on MEGA website</source>
@@ -99,7 +99,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Värskendamine</translation>
+            <translation>Värskenda</translation>
         </message>
         <message>
             <source>Contacts and notifications</source>
@@ -127,7 +127,7 @@
         </message>
         <message>
             <source>Verify fingerprint</source>
-            <translation>Võtke sõrmejäljed üle</translation>
+            <translation>Kontrolli sõrmejälge</translation>
         </message>
         <message>
             <source>Remove contact</source>
@@ -201,7 +201,7 @@
         <name>AccountSecurityPage</name>
         <message>
             <source>Account security</source>
-            <translation>Kontos turva</translation>
+            <translation>Konto turvalisus</translation>
         </message>
         <message>
             <source>Two-factor authentication</source>
@@ -264,7 +264,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Värskendamine</translation>
+            <translation>Värskenda</translation>
         </message>
         <message>
             <source>Sign out this session</source>
@@ -291,7 +291,7 @@
         </message>
         <message>
             <source>Rename</source>
-            <translation>Ühenda nimi</translation>
+            <translation>Nimeta ümber</translation>
         </message>
         <message>
             <source>Create</source>
@@ -318,7 +318,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Värskendamine</translation>
+            <translation>Värskenda</translation>
         </message>
         <message>
             <source>Deleting album</source>
@@ -326,7 +326,7 @@
         </message>
         <message>
             <source>Rename</source>
-            <translation>Ühenda nimi</translation>
+            <translation>Nimeta ümber</translation>
         </message>
         <message>
             <source>Share public album link</source>
@@ -396,7 +396,7 @@
         <name>AppUnlock</name>
         <message>
             <source>Unlock Newuser Storage M</source>
-            <translation>Newuser Storage M lukust lahti</translation>
+            <translation>Ava Newuser Storage M lukustusest</translation>
         </message>
         <message>
             <source>App passcode</source>
@@ -411,7 +411,7 @@
         <name>AppearancePage</name>
         <message>
             <source>Appearance</source>
-            <translation>Nähtus</translation>
+            <translation>Välimus</translation>
         </message>
         <message>
             <source>Preview</source>
@@ -423,19 +423,19 @@
         </message>
         <message>
             <source>Folder</source>
-            <translation>Pildir</translation>
+            <translation>Kaust</translation>
         </message>
         <message>
             <source>Background</source>
-            <translation>Tausta</translation>
+            <translation>Taust</translation>
         </message>
         <message>
             <source>Sailfish Ambience</source>
-            <translation>Pärisõja ümbrus</translation>
+            <translation>Sailfishi miljöö</translation>
         </message>
         <message>
             <source>Plain</source>
-            <translation>Päris</translation>
+            <translation>Ühevärviline</translation>
         </message>
         <message>
             <source>List density</source>
@@ -487,7 +487,7 @@
         </message>
         <message>
             <source>Files</source>
-            <translation>Piled</translation>
+            <translation>Failid</translation>
         </message>
         <message>
             <source>Grid view in Drive</source>
@@ -502,7 +502,7 @@
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Pea meeles, et sa oled sisse loginud.</translation>
+            <translation>Jäta sisselogimine meelde</translation>
         </message>
         <message>
             <source>Saved on this device</source>
@@ -514,7 +514,7 @@
         </message>
         <message>
             <source>Device Centre</source>
-            <translation>seadme keskus</translation>
+            <translation>Seadmekeskus</translation>
         </message>
         <message>
             <source>Password and two-factor authentication</source>
@@ -526,7 +526,7 @@
         </message>
         <message>
             <source>Sign out</source>
-            <translation>Kirjuta välja</translation>
+            <translation>Logi välja</translation>
         </message>
         <message>
             <source>MEGA Account and Security</source>
@@ -534,7 +534,7 @@
         </message>
         <message>
             <source>MEGA accounts</source>
-            <translation>MEGA-kontod</translation>
+            <translation>MEGA kontod</translation>
         </message>
         <message>
             <source>Not saved</source>
@@ -569,7 +569,7 @@
         </message>
         <message>
             <source>Open link</source>
-            <translation>Avatud link</translation>
+            <translation>Ava link</translation>
         </message>
         <message>
             <source>Send invitation</source>
@@ -589,7 +589,7 @@
         </message>
         <message>
             <source>Link password</source>
-            <translation>Link parool</translation>
+            <translation>Lingi salasõna</translation>
         </message>
         <message>
             <source>Access</source>
@@ -612,7 +612,7 @@
         <name>CloudBrowserPage</name>
         <message>
             <source>Cloud drive</source>
-            <translation>Pilvejuht</translation>
+            <translation>Pilveketas</translation>
         </message>
     </context>
     <context>
@@ -627,11 +627,11 @@
         </message>
         <message>
             <source>Folder access</source>
-            <translation>Pildire juurdepääs</translation>
+            <translation>Kausta juurdepääs</translation>
         </message>
         <message>
             <source>Open public link</source>
-            <translation>Ava avalik side</translation>
+            <translation>Ava avalik link</translation>
         </message>
         <message>
             <source>Details</source>
@@ -639,11 +639,11 @@
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>Näita offline-koopia</translation>
+            <translation>Näita võrguühenduseta koopiat</translation>
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>Tehke kättesaadavaks offline</translation>
+            <translation>Tee kättesaadavaks võrguühenduseta</translation>
         </message>
         <message>
             <source>MEGA link</source>
@@ -655,11 +655,11 @@
         </message>
         <message>
             <source>Available offline</source>
-            <translation>OFFLINE</translation>
+            <translation>Kättesaadav võrguühenduseta</translation>
         </message>
         <message>
             <source>%1 · Offline</source>
-            <translation>%1 · Offline</translation>
+            <translation>%1 · Võrguühenduseta</translation>
         </message>
         <message>
             <source>Actions for %1</source>
@@ -682,11 +682,11 @@
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>Näita offline-koopia</translation>
+            <translation>Näita võrguühenduseta koopiat</translation>
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>Tehke kättesaadavaks offline</translation>
+            <translation>Tee kättesaadavaks võrguühenduseta</translation>
         </message>
         <message>
             <source>More actions</source>
@@ -698,7 +698,7 @@
         </message>
         <message>
             <source>Available offline</source>
-            <translation>OFFLINE</translation>
+            <translation>Kättesaadav võrguühenduseta</translation>
         </message>
     </context>
     <context>
@@ -713,7 +713,7 @@
         </message>
         <message>
             <source>Favourites</source>
-            <translation>Eelistatud</translation>
+            <translation>Lemmikud</translation>
         </message>
         <message>
             <source>Recent files</source>
@@ -721,7 +721,7 @@
         </message>
         <message>
             <source>Shared</source>
-            <translation>Ühiskond</translation>
+            <translation>Jagatud</translation>
         </message>
         <message>
             <source>Rubbish Bin</source>
@@ -733,11 +733,11 @@
         </message>
         <message>
             <source>Search</source>
-            <translation>Otsing</translation>
+            <translation>Otsi</translation>
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>Pilvejuht</translation>
+            <translation>Pilveketas</translation>
         </message>
         <message>
             <source>Move within shared folder</source>
@@ -761,7 +761,7 @@
         </message>
         <message>
             <source>Search files</source>
-            <translation>Otsingufileid</translation>
+            <translation>Otsi faile</translation>
         </message>
         <message>
             <source>Upload</source>
@@ -769,7 +769,7 @@
         </message>
         <message>
             <source>Offline</source>
-            <translation>OFFLINE</translation>
+            <translation>Võrguühenduseta</translation>
         </message>
         <message>
             <source>Select items</source>
@@ -777,7 +777,7 @@
         </message>
         <message>
             <source>Search cloud drive</source>
-            <translation>Otsime pilvepoolt</translation>
+            <translation>Otsi pilvekettalt</translation>
         </message>
         <message>
             <source>All</source>
@@ -785,15 +785,15 @@
         </message>
         <message>
             <source>Files</source>
-            <translation>Piled</translation>
+            <translation>Failid</translation>
         </message>
         <message>
             <source>Folders</source>
-            <translation>Pildid</translation>
+            <translation>Kaustad</translation>
         </message>
         <message>
             <source>Filters</source>
-            <translation>Filters</translation>
+            <translation>Filtrid</translation>
         </message>
         <message>
             <source>Videos</source>
@@ -801,11 +801,11 @@
         </message>
         <message>
             <source>Incoming</source>
-            <translation>Töötamine</translation>
+            <translation>Sinuga jagatud</translation>
         </message>
         <message>
             <source>Outgoing</source>
-            <translation>Väljaõppimine</translation>
+            <translation>Sinu jagatud</translation>
         </message>
         <message>
             <source>Links</source>
@@ -813,7 +813,7 @@
         </message>
         <message>
             <source>File Requests</source>
-            <translation>Faili taotlused</translation>
+            <translation>Failitaotlused</translation>
         </message>
         <message>
             <source>Open a different destination folder.</source>
@@ -821,11 +821,11 @@
         </message>
         <message>
             <source>Copy here</source>
-            <translation>Koopiat siin.</translation>
+            <translation>Kopeeri siia</translation>
         </message>
         <message>
             <source>Move here</source>
-            <translation>Liigu siia.</translation>
+            <translation>Teisalda siia</translation>
         </message>
         <message>
             <source>Cancel copy or move</source>
@@ -841,7 +841,7 @@
         </message>
         <message>
             <source>No matching files</source>
-            <translation>Ei ole vastavaid failid</translation>
+            <translation>Sobivaid faile pole</translation>
         </message>
         <message>
             <source>No folders shared with you.</source>
@@ -861,7 +861,7 @@
         </message>
         <message>
             <source>Pull down to retry.</source>
-            <translation>Püsi tagasi, proovige uuesti.</translation>
+            <translation>Uuesti proovimiseks tõmba alla.</translation>
         </message>
         <message>
             <source>Previous</source>
@@ -903,7 +903,7 @@
         <name>CoverPage</name>
         <message>
             <source>Sync and backup</source>
-            <translation>Sinkroniseerimine ja varusüsteem</translation>
+            <translation>Sünkroonimine ja varundamine</translation>
         </message>
         <message>
             <source>Downloading</source>
@@ -915,7 +915,7 @@
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>Pilvejuht</translation>
+            <translation>Pilveketas</translation>
         </message>
     </context>
     <context>
@@ -930,7 +930,7 @@
         </message>
         <message>
             <source>Upload file</source>
-            <translation>Laadima faili</translation>
+            <translation>Laadi fail üles</translation>
         </message>
     </context>
     <context>
@@ -945,7 +945,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Värskendamine</translation>
+            <translation>Värskenda</translation>
         </message>
         <message>
             <source>Previous</source>
@@ -957,15 +957,15 @@
         </message>
         <message>
             <source>Device Centre</source>
-            <translation>seadme keskus</translation>
+            <translation>Seadmekeskus</translation>
         </message>
         <message>
             <source>Pause backup</source>
-            <translation>Pause tugevdamine</translation>
+            <translation>Peata varundamine</translation>
         </message>
         <message>
             <source>Resume backup</source>
-            <translation>Alustage varustamine</translation>
+            <translation>Jätka varundamist</translation>
         </message>
         <message>
             <source>Not initialized</source>
@@ -989,7 +989,7 @@
         </message>
         <message>
             <source>Uploads paused</source>
-            <translation>Laadimine peatatud</translation>
+            <translation>Üleslaadimised on peatatud</translation>
         </message>
         <message>
             <source>Downloads paused</source>
@@ -1012,7 +1012,7 @@
         <name>DeviceFolderPage</name>
         <message>
             <source>Choose folder</source>
-            <translation>Choose folder</translation>
+            <translation>Vali kaust</translation>
         </message>
         <message>
             <source>Use this folder</source>
@@ -1031,7 +1031,7 @@
         </message>
         <message>
             <source>Downloads</source>
-            <translation>Lase alla</translation>
+            <translation>Allalaadimised</translation>
         </message>
         <message>
             <source>Documents</source>
@@ -1051,15 +1051,15 @@
         </message>
         <message>
             <source>Memory card</source>
-            <translation>Memory card</translation>
+            <translation>Mälukaart</translation>
         </message>
         <message>
             <source>Internal storage</source>
-            <translation>Internal storage</translation>
+            <translation>Sisemälu</translation>
         </message>
         <message>
             <source>Public</source>
-            <translation>Public</translation>
+            <translation>Avalik kaust</translation>
         </message>
     </context>
     <context>
@@ -1082,15 +1082,15 @@
         </message>
         <message>
             <source>Open local folder</source>
-            <translation>Avage kohalik kaard</translation>
+            <translation>Ava kohalik kaust</translation>
         </message>
         <message>
             <source>Sync now</source>
-            <translation>Sinkrooniseerimine nüüd</translation>
+            <translation>Sünkrooni kohe</translation>
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>Sinkroniseerimine ainult alla laadimiseks</translation>
+            <translation>Sünkroonimine ainult allalaadimisega</translation>
         </message>
         <message>
             <source>Choose cloud folder</source>
@@ -1117,7 +1117,7 @@
         </message>
         <message>
             <source>Search shared files</source>
-            <translation>Otsige jagatud failid</translation>
+            <translation>Otsi jagatud faile</translation>
         </message>
         <message>
             <source>Upload to shared folder</source>
@@ -1137,15 +1137,15 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Värskendamine</translation>
+            <translation>Värskenda</translation>
         </message>
         <message>
             <source>Clear selection</source>
-            <translation>Selge valik</translation>
+            <translation>Tühista valik</translation>
         </message>
         <message>
             <source>Actions</source>
-            <translation>Meetmed</translation>
+            <translation>Toimingud</translation>
         </message>
         <message>
             <source>Exit selection</source>
@@ -1156,7 +1156,7 @@
         <name>DriveShortcuts</name>
         <message>
             <source>Favourites</source>
-            <translation>Eelistatud</translation>
+            <translation>Lemmikud</translation>
         </message>
         <message>
             <source>Recent files</source>
@@ -1164,7 +1164,7 @@
         </message>
         <message>
             <source>Shared</source>
-            <translation>Ühiskond</translation>
+            <translation>Jagatud</translation>
         </message>
         <message>
             <source>Rubbish Bin</source>
@@ -1176,7 +1176,7 @@
         </message>
         <message>
             <source>Settings</source>
-            <translation>Seadused</translation>
+            <translation>Seaded</translation>
         </message>
     </context>
     <context>
@@ -1203,7 +1203,7 @@
         </message>
         <message>
             <source>YYYY-MM-DDThh:mm:ssZ</source>
-            <translation>Üheks aastaks</translation>
+            <translation>YYYY-MM-DDThh:mm:ssZ</translation>
         </message>
         <message>
             <source>Maximum file size in bytes</source>
@@ -1273,7 +1273,7 @@
         </message>
         <message>
             <source>Rename</source>
-            <translation>Ühenda nimi</translation>
+            <translation>Nimeta ümber</translation>
         </message>
         <message>
             <source>Move within shared folder</source>
@@ -1301,7 +1301,7 @@
         </message>
         <message>
             <source>Cancel transfer</source>
-            <translation>Üleandmine tühistamine</translation>
+            <translation>Katkesta edastus</translation>
         </message>
         <message>
             <source>Empty Rubbish Bin</source>
@@ -1341,11 +1341,11 @@
         </message>
         <message>
             <source>Name A–Z</source>
-            <translation>Nimi A ⁇ Z</translation>
+            <translation>Nimi A–Z</translation>
         </message>
         <message>
             <source>Name Z–A</source>
-            <translation>Nimi Z ⁇ A</translation>
+            <translation>Nimi Z–A</translation>
         </message>
         <message>
             <source>Size</source>
@@ -1424,7 +1424,7 @@
         <name>FileRequestsPage</name>
         <message>
             <source>File Requests</source>
-            <translation>Faili taotlused</translation>
+            <translation>Failitaotlused</translation>
         </message>
         <message>
             <source>Tap a request to check and copy its upload link.</source>
@@ -1475,11 +1475,11 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Värskendamine</translation>
+            <translation>Värskenda</translation>
         </message>
         <message>
             <source>Folder access</source>
-            <translation>Pildire juurdepääs</translation>
+            <translation>Kausta juurdepääs</translation>
         </message>
         <message>
             <source>Invite someone</source>
@@ -1561,11 +1561,11 @@
         </message>
         <message>
             <source>Make folder available offline</source>
-            <translation>Tehke lahenduslik juhendi offline</translation>
+            <translation>Tee kaust võrguühenduseta kättesaadavaks</translation>
         </message>
         <message>
             <source>Unlock encrypted offline storage first</source>
-            <translation>Loodi enne kooditud offline ladustuse lahti</translation>
+            <translation>Ava esmalt krüptitud võrguühenduseta salvestusruum</translation>
         </message>
         <message>
             <source>Download folder</source>
@@ -1577,7 +1577,7 @@
         </message>
         <message>
             <source>File Requests</source>
-            <translation>Faili taotlused</translation>
+            <translation>Failitaotlused</translation>
         </message>
         <message>
             <source>Import MEGA link</source>
@@ -1620,7 +1620,7 @@
         </message>
         <message>
             <source>Downloads</source>
-            <translation>Lase alla</translation>
+            <translation>Allalaadimised</translation>
         </message>
         <message>
             <source>Newuser Storage M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
@@ -1631,7 +1631,7 @@
         <name>ItemActionsPage</name>
         <message>
             <source>Actions</source>
-            <translation>Meetmed</translation>
+            <translation>Toimingud</translation>
         </message>
         <message>
             <source>Details</source>
@@ -1651,7 +1651,7 @@
         </message>
         <message>
             <source>Open local folder</source>
-            <translation>Avage kohalik kaard</translation>
+            <translation>Ava kohalik kaust</translation>
         </message>
         <message>
             <source>Preview</source>
@@ -1667,15 +1667,15 @@
         </message>
         <message>
             <source>Add to transfer queue</source>
-            <translation>Lisada ülekande rida</translation>
+            <translation>Lisa edastusjärjekorda</translation>
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>Näita offline-koopia</translation>
+            <translation>Näita võrguühenduseta koopiat</translation>
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>Tehke kättesaadavaks offline</translation>
+            <translation>Tee kättesaadavaks võrguühenduseta</translation>
         </message>
         <message>
             <source>Requires a remembered sign-in with offline storage</source>
@@ -1711,7 +1711,7 @@
         </message>
         <message>
             <source>Folder access</source>
-            <translation>Pildire juurdepääs</translation>
+            <translation>Kausta juurdepääs</translation>
         </message>
         <message>
             <source>Share file…</source>
@@ -1719,7 +1719,7 @@
         </message>
         <message>
             <source>Open public link</source>
-            <translation>Ava avalik side</translation>
+            <translation>Ava avalik link</translation>
         </message>
         <message>
             <source>Create public link</source>
@@ -1727,11 +1727,11 @@
         </message>
         <message>
             <source>Remove public link</source>
-            <translation>Võrgu välja avalik.</translation>
+            <translation>Eemalda avalik link</translation>
         </message>
         <message>
             <source>Rename</source>
-            <translation>Ühenda nimi</translation>
+            <translation>Nimeta ümber</translation>
         </message>
         <message>
             <source>Move within shared folder</source>
@@ -1747,7 +1747,7 @@
         </message>
         <message>
             <source>Copy to…</source>
-            <translation>- Koopiat...</translation>
+            <translation>Koopiat...</translation>
         </message>
         <message>
             <source>Select item</source>
@@ -1763,7 +1763,7 @@
         </message>
         <message>
             <source>Restore to original folder</source>
-            <translation>Tagastada algse lahtisaali</translation>
+            <translation>Taasta algsesse kausta</translation>
         </message>
         <message>
             <source>Restore to cloud root</source>
@@ -1794,7 +1794,7 @@
         </message>
         <message>
             <source>Folder</source>
-            <translation>Pildir</translation>
+            <translation>Kaust</translation>
         </message>
         <message>
             <source>File</source>
@@ -1850,7 +1850,7 @@
         </message>
         <message>
             <source>Offline copy</source>
-            <translation>Kopioonline</translation>
+            <translation>Võrguühenduseta koopia</translation>
         </message>
         <message>
             <source>Storage locked</source>
@@ -1866,7 +1866,7 @@
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>Näita offline-koopia</translation>
+            <translation>Näita võrguühenduseta koopiat</translation>
         </message>
     </context>
     <context>
@@ -1877,7 +1877,7 @@
         </message>
         <message>
             <source>Close and reopen Newuser Storage M to apply a new language.</source>
-            <translation>Sulge ja avage uuesti Newuser Storage M, et rakendada uut keelt.</translation>
+            <translation>Uue keele rakendamiseks sulge Newuser Storage M ja ava see uuesti.</translation>
         </message>
         <message>
             <source>Follow Sailfish language</source>
@@ -1888,7 +1888,7 @@
         <name>LinkDialog</name>
         <message>
             <source>Remove public link</source>
-            <translation>Võrgu välja avalik.</translation>
+            <translation>Eemalda avalik link</translation>
         </message>
         <message>
             <source>Share a public link</source>
@@ -1962,7 +1962,7 @@
         </message>
         <message>
             <source>Moved.</source>
-            <translation>- Liigunud.</translation>
+            <translation>Liigunud.</translation>
         </message>
         <message>
             <source>Could not move the offline vault.</source>
@@ -1974,11 +1974,11 @@
         </message>
         <message>
             <source>Could not apply transfer speed settings.</source>
-            <translation>- Ei saanud ülekande kiirusesseadmeid rakendada.</translation>
+            <translation>Ei saanud ülekande kiirusesseadmeid rakendada.</translation>
         </message>
         <message>
             <source>Open Newuser Storage M</source>
-            <translation>Avatud Newuser Storage M</translation>
+            <translation>Ava Newuser Storage M</translation>
         </message>
         <message>
             <source>Cannot disable core dumps (errno %1). No login attempted.</source>
@@ -2046,7 +2046,7 @@
         </message>
         <message>
             <source>Downloading selected file. Keep Newuser Storage M open.</source>
-            <translation>Ma laadin valitud faili.</translation>
+            <translation>Valitud faili laaditakse alla. Hoia Newuser Storage M avatuna.</translation>
         </message>
         <message>
             <source>Downloading…</source>
@@ -2106,11 +2106,11 @@
         </message>
         <message>
             <source>Uploading selected file to the displayed folder. Keep Newuser Storage M open.</source>
-            <translation>Võtame valitud faili üles näitavale paberisse.</translation>
+            <translation>Valitud faili laaditakse kuvatavasse kausta üles. Hoia Newuser Storage M avatuna.</translation>
         </message>
         <message>
             <source>Uploading…</source>
-            <translation>- Laadime üles...</translation>
+            <translation>Laadime üles...</translation>
         </message>
         <message>
             <source>Enter a valid new folder name.</source>
@@ -2118,11 +2118,11 @@
         </message>
         <message>
             <source>Creating folder. Keep Newuser Storage M open.</source>
-            <translation>Ma loodan kaupu.</translation>
+            <translation>Kausta loomine on pooleli. Hoia Newuser Storage M avatuna.</translation>
         </message>
         <message>
             <source>Updating cloud item. Keep Newuser Storage M open.</source>
-            <translation>Pange Newuser Storage M lahti.</translation>
+            <translation>Pilveüksust värskendatakse. Hoia Newuser Storage M avatuna.</translation>
         </message>
         <message>
             <source>Enter a valid new name.</source>
@@ -2138,7 +2138,7 @@
         </message>
         <message>
             <source>Cancelling transfer…</source>
-            <translation>- Ülemkord on tühistatud.</translation>
+            <translation>Ülemkord on tühistatud.</translation>
         </message>
         <message>
             <source>Session ended.</source>
@@ -2166,7 +2166,7 @@
         </message>
         <message>
             <source>Pausing…</source>
-            <translation>- Puude...</translation>
+            <translation>Puude...</translation>
         </message>
         <message>
             <source>Paused</source>
@@ -2397,7 +2397,7 @@
         </message>
         <message>
             <source>Renamed.</source>
-            <translation>- Üheks nimeks.</translation>
+            <translation>Üheks nimeks.</translation>
         </message>
         <message>
             <source>Copied.</source>
@@ -2405,7 +2405,7 @@
         </message>
         <message>
             <source>Favourites updated.</source>
-            <translation>- Favoriteid uuendati.</translation>
+            <translation>Favoriteid uuendati.</translation>
         </message>
         <message>
             <source>Restored.</source>
@@ -2429,15 +2429,15 @@
         </message>
         <message>
             <source>%1–%2 · more results</source>
-            <translation>%1 ⁇ %2 · rohkem tulemusi</translation>
+            <translation>%1–%2 · rohkem tulemusi</translation>
         </message>
         <message>
             <source>%1–%2 of %3 items</source>
-            <translation>%1 ⁇ %2 %3 rubriikist</translation>
+            <translation>%1–%2 %3 rubriikist</translation>
         </message>
         <message>
             <source>Folder</source>
-            <translation>Pildir</translation>
+            <translation>Kaust</translation>
         </message>
         <message>
             <source>%1 MiB</source>
@@ -2469,7 +2469,7 @@
         </message>
         <message>
             <source>Updating selected cloud item(s). Keep Newuser Storage M open.</source>
-            <translation>Pange Newuser Storage M avatud.</translation>
+            <translation>Valitud pilveüksusi värskendatakse. Hoia Newuser Storage M avatuna.</translation>
         </message>
         <message>
             <source>Name Z-A</source>
@@ -2523,7 +2523,7 @@
         </message>
         <message>
             <source>Screen-state service restarted.</source>
-            <translation>- Süsteem on taas käivitatud.</translation>
+            <translation>Süsteem on taas käivitatud.</translation>
         </message>
         <message>
             <source>Screen-state signals unavailable; the five-minute background limit remains.</source>
@@ -2591,7 +2591,7 @@
         </message>
         <message>
             <source>Reconnect the memory card or restore the offline storage folder.</source>
-            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
+            <translation>Ühenda mälukaart uuesti või taasta võrguühenduseta salvestamise kaust.</translation>
         </message>
         <message>
             <source>Encrypted copies are stored on this device.</source>
@@ -2639,7 +2639,7 @@
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>Saavutatud sisselogimine eemaldatakse</translation>
+            <translation>Eemalda salvestatud sisselogimine</translation>
         </message>
         <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
@@ -2807,7 +2807,7 @@
         </message>
         <message>
             <source>Offline copy removed.</source>
-            <translation>Offline kope eemaldati.</translation>
+            <translation>Võrguühenduseta koopia eemaldati.</translation>
         </message>
         <message>
             <source>Could not remove the offline copy.</source>
@@ -2923,7 +2923,7 @@
         </message>
         <message>
             <source>Sync paused. Reopen Newuser Storage M to retry.</source>
-            <translation>Sinkroniseerimine katkestati, avage Newuser Storage M uuesti.</translation>
+            <translation>Sünkroonimine on peatatud. Proovimiseks ava Newuser Storage M uuesti.</translation>
         </message>
         <message>
             <source>Could not prepare the encrypted file.</source>
@@ -2935,11 +2935,11 @@
         </message>
         <message>
             <source>The cloud file could not be found. The previous offline copy is kept.</source>
-            <translation>Pilvefaili ei leitud.</translation>
+            <translation>Faili ei leitud pilvest. Eelmine võrguühenduseta kasutamiseks mõeldud koopia jäi alles.</translation>
         </message>
         <message>
             <source>Offline copy up to date.</source>
-            <translation>Offline kopeerimine.</translation>
+            <translation>Võrguühenduseta koopia on ajakohane.</translation>
         </message>
         <message>
             <source>Could not save the encrypted offline copy.</source>
@@ -3007,7 +3007,7 @@
         </message>
         <message>
             <source>Choose readable files or folders with distinct names.</source>
-            <translation>Choose readable files or folders with distinct names.</translation>
+            <translation>Vali loetavad failid või kaustad, millel on erinevad nimed.</translation>
         </message>
         <message>
             <source>Resume or remove the interrupted folder copy in Transfers.</source>
@@ -3015,11 +3015,11 @@
         </message>
         <message>
             <source>Upload selection complete.</source>
-            <translation>Upload selection complete.</translation>
+            <translation>Valitud üksused on üles laaditud.</translation>
         </message>
         <message>
             <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
-            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
+            <translation>Üleslaadimine peatati. Juba üles laaditud üksused jäid alles. Uuesti proovimiseks vali ülejäänud üksused.</translation>
         </message>
         <message>
             <source>Sailfish Share opened Newuser Storage M without delivering a file. Try sharing from Documents or Downloads.</source>
@@ -3243,7 +3243,7 @@
         </message>
         <message>
             <source>Could not remove the sync pair.</source>
-            <translation>- Synchronoorimise paar ei saanud eemaldada.</translation>
+            <translation>Synchronoorimise paar ei saanud eemaldada.</translation>
         </message>
         <message>
             <source>Open the Documents folder shown for this sync pair in File Browser.</source>
@@ -3263,7 +3263,7 @@
         </message>
         <message>
             <source>Sync paused. Reopen Newuser Storage M to try again.</source>
-            <translation>Sinkroniseerimine katkestati, avage Newuser Storage M uuesti.</translation>
+            <translation>Sünkroonimine on peatatud. Proovimiseks ava Newuser Storage M uuesti.</translation>
         </message>
         <message>
             <source>Folder copy finished. %1 file(s) transferred, %2 item(s) need review.</source>
@@ -3307,7 +3307,7 @@
         </message>
         <message>
             <source>Could not clear sync staging.</source>
-            <translation>- Ma ei saanud sinkroniseerimise lõpetada.</translation>
+            <translation>Ma ei saanud sinkroniseerimise lõpetada.</translation>
         </message>
         <message>
             <source>Could not clear private sync download staging.</source>
@@ -3451,11 +3451,11 @@
         </message>
         <message>
             <source>Updating device backup…</source>
-            <translation>- Asendusseadme värskendamine...</translation>
+            <translation>Asendusseadme värskendamine...</translation>
         </message>
         <message>
             <source>Loading contact fingerprint…</source>
-            <translation>- Ladeerime kontaktjälgi...</translation>
+            <translation>Ladeerime kontaktjälgi...</translation>
         </message>
         <message>
             <source>Verifying contact…</source>
@@ -3598,7 +3598,7 @@
         </message>
         <message>
             <source>Public link expiry updated.</source>
-            <translation>Avalik side aegumine uuendati.</translation>
+            <translation>Avaliku lingi aegumiskuupäev uuendati.</translation>
         </message>
         <message>
             <source>Folder access granted or invitation sent.</source>
@@ -3618,7 +3618,7 @@
         </message>
         <message>
             <source>The default download folder is unavailable.</source>
-            <translation>The default download folder is unavailable.</translation>
+            <translation>Allalaadimise vaikekaust pole saadaval.</translation>
         </message>
         <message>
             <source>The protected queue holds up to %1 items. Reduce the selection or run the queue.</source>
@@ -3709,15 +3709,15 @@
         </message>
         <message>
             <source>The queued download is unavailable.</source>
-            <translation>- Korditud laadimine ei ole saadaval.</translation>
+            <translation>Korditud laadimine ei ole saadaval.</translation>
         </message>
         <message>
             <source>The queued download folder is unavailable.</source>
-            <translation>The queued download folder is unavailable.</translation>
+            <translation>Järjekorras oleva allalaadimise sihtkaust pole saadaval.</translation>
         </message>
         <message>
             <source>Could not prepare the queued download in its destination folder.</source>
-            <translation>Could not prepare the queued download in its destination folder.</translation>
+            <translation>Järjekorras olevat allalaadimist ei saanud sihtkaustas ette valmistada.</translation>
         </message>
         <message>
             <source>Could not prepare the queued download.</source>
@@ -3763,7 +3763,7 @@
         </message>
         <message>
             <source>Saved in the destination folder</source>
-            <translation>Saved in the destination folder</translation>
+            <translation>Salvestatud sihtkausta</translation>
         </message>
         <message>
             <source>The transfer stopped or could not be saved.</source>
@@ -3787,7 +3787,7 @@
         </message>
         <message>
             <source>Could not save the file in the destination folder.</source>
-            <translation>Could not save the file in the destination folder.</translation>
+            <translation>Faili ei õnnestunud sihtkausta salvestada.</translation>
         </message>
         <message>
             <source>Could not clear private transfer staging.</source>
@@ -3887,7 +3887,7 @@
         </message>
         <message>
             <source>Stopping file request…</source>
-            <translation>- Peatame faili taotlus...</translation>
+            <translation>Peatame faili taotlus...</translation>
         </message>
         <message>
             <source>Checking upload link…</source>
@@ -3986,7 +3986,7 @@
         <name>LiveAccountPage</name>
         <message>
             <source>Cloud drive</source>
-            <translation>Pilvejuht</translation>
+            <translation>Pilveketas</translation>
         </message>
         <message>
             <source>Create MEGA account</source>
@@ -4010,7 +4010,7 @@
         </message>
         <message>
             <source>Newuser Storage M</source>
-            <translation>Mekahalad</translation>
+            <translation>Newuser Storage M</translation>
         </message>
         <message>
             <source>Sign in to upload your shared files.</source>
@@ -4018,7 +4018,7 @@
         </message>
         <message>
             <source>Retry saved sign-in</source>
-            <translation>Püüa uuesti salvestada kirjautumist</translation>
+            <translation>Proovi uuesti salvestatud sisselogimisega</translation>
         </message>
         <message>
             <source>Use password instead</source>
@@ -4026,11 +4026,11 @@
         </message>
         <message>
             <source>Use saved sign-in</source>
-            <translation>Kasuta salvestatud sisselogimine</translation>
+            <translation>Kasuta salvestatud sisselogimist</translation>
         </message>
         <message>
             <source>Sign in with password</source>
-            <translation>Sisenege salasõnaga</translation>
+            <translation>Logi sisse parooliga</translation>
         </message>
         <message>
             <source>Email address</source>
@@ -4042,11 +4042,11 @@
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Pea meeles, et sa oled sisse loginud.</translation>
+            <translation>Jäta sisselogimine meelde</translation>
         </message>
         <message>
             <source>Sign in</source>
-            <translation>Saegne sisse</translation>
+            <translation>Logi sisse</translation>
         </message>
         <message>
             <source>Authentication code</source>
@@ -4062,7 +4062,7 @@
         </message>
         <message>
             <source>Clean up saved profile</source>
-            <translation>Puhasta salvestatud profiil</translation>
+            <translation>Eemalda salvestatud profiil</translation>
         </message>
         <message>
             <source>Start a fresh sign-in</source>
@@ -4070,11 +4070,11 @@
         </message>
         <message>
             <source>Offline files</source>
-            <translation>OFFLINE failid</translation>
+            <translation>Võrguühenduseta failid</translation>
         </message>
         <message>
             <source>MEGA accounts</source>
-            <translation>MEGA-kontod</translation>
+            <translation>MEGA kontod</translation>
         </message>
         <message>
             <source>The cloud drive could not load.</source>
@@ -4082,7 +4082,7 @@
         </message>
         <message>
             <source>Sign out</source>
-            <translation>Kirjuta välja</translation>
+            <translation>Logi välja</translation>
         </message>
     </context>
     <context>
@@ -4101,11 +4101,11 @@
         </message>
         <message>
             <source>Pause</source>
-            <translation>Pause</translation>
+            <translation>Peata</translation>
         </message>
         <message>
             <source>Play</source>
-            <translation>Mängu</translation>
+            <translation>Esita</translation>
         </message>
         <message>
             <source>Forward 15 seconds</source>
@@ -4136,7 +4136,7 @@
         </message>
         <message>
             <source>This video could not be played here. Try opening it in Sailfish.</source>
-            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
+            <translation>Siin ei saanud videot esitada. Proovi see Sailfishis avada.</translation>
         </message>
         <message>
             <source>This file could not be opened in Newuser Storage M.</source>
@@ -4205,11 +4205,11 @@
         </message>
         <message>
             <source>Actions</source>
-            <translation>Meetmed</translation>
+            <translation>Toimingud</translation>
         </message>
         <message>
             <source>Preview in Newuser Storage M</source>
-            <translation>Eesitus DriveFishis</translation>
+            <translation>Vaata eelvaadet rakenduses Newuser Storage M</translation>
         </message>
         <message>
             <source>Open with…</source>
@@ -4217,11 +4217,11 @@
         </message>
         <message>
             <source>Save a copy</source>
-            <translation>Hoia koopia</translation>
+            <translation>Salvesta koopia</translation>
         </message>
         <message>
             <source>Export and share</source>
-            <translation>Eksport ja jagamine</translation>
+            <translation>Ekspordi ja jaga</translation>
         </message>
         <message>
             <source>Save edited copy to vault</source>
@@ -4233,7 +4233,7 @@
         </message>
         <message>
             <source>Sync now</source>
-            <translation>Sinkrooniseerimine nüüd</translation>
+            <translation>Sünkrooni kohe</translation>
         </message>
         <message>
             <source>Export folder to Downloads</source>
@@ -4241,22 +4241,22 @@
         </message>
         <message>
             <source>Exporting offline folder</source>
-            <translation>Ekspordi offline- laht</translation>
+            <translation>Võrguühenduseta kausta eksportimine</translation>
         </message>
         <message>
             <source>Remove offline copy</source>
-            <translation>Välja arvatud kopeerimine</translation>
+            <translation>Eemalda võrguühenduseta koopia</translation>
         </message>
         <message>
             <source>Removing offline copy</source>
-            <translation>Kopioonide eemaldamine</translation>
+            <translation>Võrguühenduseta koopia eemaldamine</translation>
         </message>
     </context>
     <context>
         <name>OfflineLimitDialog</name>
         <message>
             <source>Offline storage</source>
-            <translation>Süsteemide välistöötamine</translation>
+            <translation>Võrguühenduseta salvestusruum</translation>
         </message>
         <message>
             <source>Save</source>
@@ -4272,11 +4272,11 @@
         </message>
         <message>
             <source>Choose a storage folder</source>
-            <translation>Choose a storage folder</translation>
+            <translation>Vali salvestuskaust</translation>
         </message>
         <message>
             <source>Internal storage</source>
-            <translation>Internal storage</translation>
+            <translation>Sisemälu</translation>
         </message>
         <message>
             <source>Maximum saved data</source>
@@ -4292,7 +4292,7 @@
         </message>
         <message>
             <source>Saved offline</source>
-            <translation>Võrguühenduseta salvestatud</translation>
+            <translation>Salvestatud võrguühenduseta kasutamiseks</translation>
         </message>
         <message>
             <source>Available on %1</source>
@@ -4303,7 +4303,7 @@
         <name>OfflinePage</name>
         <message>
             <source>All files</source>
-            <translation>All files</translation>
+            <translation>Kõik failid</translation>
         </message>
         <message>
             <source>Photos</source>
@@ -4335,7 +4335,7 @@
         </message>
         <message>
             <source>Search offline files</source>
-            <translation>Otsige offline-faile</translation>
+            <translation>Otsi võrguühenduseta faile</translation>
         </message>
         <message>
             <source>Clear search</source>
@@ -4343,7 +4343,7 @@
         </message>
         <message>
             <source>Sync now</source>
-            <translation>Sinkrooniseerimine nüüd</translation>
+            <translation>Sünkrooni kohe</translation>
         </message>
         <message>
             <source>Export folder to Downloads</source>
@@ -4351,23 +4351,23 @@
         </message>
         <message>
             <source>Exporting offline folder</source>
-            <translation>Ekspordi offline- laht</translation>
+            <translation>Võrguühenduseta kausta eksportimine</translation>
         </message>
         <message>
             <source>Remove offline copy</source>
-            <translation>Välja arvatud kopeerimine</translation>
+            <translation>Eemalda võrguühenduseta koopia</translation>
         </message>
         <message>
             <source>Removing offline copy</source>
-            <translation>Kopioonide eemaldamine</translation>
+            <translation>Võrguühenduseta koopia eemaldamine</translation>
         </message>
         <message>
             <source>Copy diagnostic report</source>
-            <translation>Diagnostikaaruande koopia</translation>
+            <translation>Kopeeri diagnostikaaruanne</translation>
         </message>
         <message>
             <source>Offline</source>
-            <translation>OFFLINE</translation>
+            <translation>Võrguühenduseta</translation>
         </message>
         <message>
             <source>Transfers</source>
@@ -4375,19 +4375,19 @@
         </message>
         <message>
             <source>Sync and backup</source>
-            <translation>Sinkroniseerimine ja varusüsteem</translation>
+            <translation>Sünkroonimine ja varundamine</translation>
         </message>
         <message>
             <source>Offline storage</source>
-            <translation>Süsteemide välistöötamine</translation>
+            <translation>Võrguühenduseta salvestusruum</translation>
         </message>
         <message>
             <source>Unlock offline storage</source>
-            <translation>Lükka välja offline ladustamine</translation>
+            <translation>Ava võrguühenduseta salvestusruum</translation>
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Pea meeles, et sa oled sisse loginud.</translation>
+            <translation>Jäta sisselogimine meelde</translation>
         </message>
         <message>
             <source>File type</source>
@@ -4395,7 +4395,7 @@
         </message>
         <message>
             <source>No matching offline files.</source>
-            <translation>Ei ole ühtegi võrrapoole toimiku.</translation>
+            <translation>Ükski võrguühenduseta fail ei vasta otsingule.</translation>
         </message>
         <message>
             <source>Nothing here yet.</source>
@@ -4429,11 +4429,11 @@
         <name>PasteDialog</name>
         <message>
             <source>Copy here</source>
-            <translation>Koopiat siin.</translation>
+            <translation>Kopeeri siia</translation>
         </message>
         <message>
             <source>Move here</source>
-            <translation>Liigu siia.</translation>
+            <translation>Teisalda siia</translation>
         </message>
         <message>
             <source>If a name already exists</source>
@@ -4500,11 +4500,11 @@
         </message>
         <message>
             <source>Continuous</source>
-            <translation>Continuous</translation>
+            <translation>Pidev kerimine</translation>
         </message>
         <message>
             <source>Single page</source>
-            <translation>Single page</translation>
+            <translation>Üks leht</translation>
         </message>
     </context>
     <context>
@@ -4551,7 +4551,7 @@
         </message>
         <message>
             <source>Trial</source>
-            <translation>Kohtuotsus</translation>
+            <translation>Prooviperiood</translation>
         </message>
         <message>
             <source>Manage on Google Play</source>
@@ -4586,7 +4586,7 @@
         <name>ProfileCleanupDialog</name>
         <message>
             <source>Clean up saved profile</source>
-            <translation>Puhasta salvestatud profiil</translation>
+            <translation>Eemalda salvestatud profiil</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -4617,7 +4617,7 @@
         </message>
         <message>
             <source>Parent folder</source>
-            <translation>Vanemapildi</translation>
+            <translation>Ülemkaust</translation>
         </message>
         <message>
             <source>Public MEGA link</source>
@@ -4637,7 +4637,7 @@
         </message>
         <message>
             <source>Folder</source>
-            <translation>Pildir</translation>
+            <translation>Kaust</translation>
         </message>
         <message>
             <source>Previous</source>
@@ -4668,23 +4668,23 @@
         </message>
         <message>
             <source>Lite</source>
-            <translation>Väike</translation>
+            <translation>Lite</translation>
         </message>
         <message>
             <source>Starter</source>
-            <translation>Algatus</translation>
+            <translation>Starter</translation>
         </message>
         <message>
             <source>Basic</source>
-            <translation>Põhimõtteline</translation>
+            <translation>Basic</translation>
         </message>
         <message>
             <source>Essential</source>
-            <translation>Oluline</translation>
+            <translation>Essential</translation>
         </message>
         <message>
             <source>Business</source>
-            <translation>Tööd</translation>
+            <translation>Business</translation>
         </message>
         <message>
             <source>Pro Flexi</source>
@@ -4715,15 +4715,15 @@
         </message>
         <message>
             <source>Downloads</source>
-            <translation>Lase alla</translation>
+            <translation>Allalaadimised</translation>
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>Pilvejuht</translation>
+            <translation>Pilveketas</translation>
         </message>
         <message>
             <source>To</source>
-            <translation>To</translation>
+            <translation>Sihtkoht</translation>
         </message>
         <message>
             <source>Status</source>
@@ -4739,7 +4739,7 @@
         </message>
         <message>
             <source>Queued</source>
-            <translation>Räng</translation>
+            <translation>Järjekorras</translation>
         </message>
         <message>
             <source>Discard saved download progress</source>
@@ -4925,11 +4925,11 @@
         <name>RememberedSignInPage</name>
         <message>
             <source>Unlock offline storage</source>
-            <translation>Lükka välja offline ladustamine</translation>
+            <translation>Ava võrguühenduseta salvestusruum</translation>
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Pea meeles, et sa oled sisse loginud.</translation>
+            <translation>Jäta sisselogimine meelde</translation>
         </message>
         <message>
             <source>Secure storage is unavailable.</source>
@@ -4949,7 +4949,7 @@
         </message>
         <message>
             <source>Open Offline files</source>
-            <translation>Avage offline failid</translation>
+            <translation>Ava võrguühenduseta failid</translation>
         </message>
         <message>
             <source>Reconnect to MEGA</source>
@@ -4961,7 +4961,7 @@
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>Saavutatud sisselogimine eemaldatakse</translation>
+            <translation>Eemalda salvestatud sisselogimine</translation>
         </message>
     </context>
     <context>
@@ -4976,7 +4976,7 @@
         </message>
         <message>
             <source>Save a copy</source>
-            <translation>Hoia koopia</translation>
+            <translation>Salvesta koopia</translation>
         </message>
         <message>
             <source>Download</source>
@@ -4996,7 +4996,7 @@
         </message>
         <message>
             <source>Downloads</source>
-            <translation>Lase alla</translation>
+            <translation>Allalaadimised</translation>
         </message>
         <message>
             <source>Use default folder</source>
@@ -5042,7 +5042,7 @@
         <name>SavedAccountsPage</name>
         <message>
             <source>MEGA accounts</source>
-            <translation>MEGA-kontod</translation>
+            <translation>MEGA kontod</translation>
         </message>
         <message>
             <source>Sign in to another account</source>
@@ -5077,7 +5077,7 @@
         <name>SearchOptionsDialog</name>
         <message>
             <source>Search options</source>
-            <translation>Otsinguvälised</translation>
+            <translation>Otsinguvalikud</translation>
         </message>
         <message>
             <source>Apply</source>
@@ -5089,7 +5089,7 @@
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>Pilvejuht</translation>
+            <translation>Pilveketas</translation>
         </message>
         <message>
             <source>Incoming shares</source>
@@ -5228,7 +5228,7 @@
         </message>
         <message>
             <source>Copy to…</source>
-            <translation>- Koopiat...</translation>
+            <translation>Koopiat...</translation>
         </message>
         <message>
             <source>Move to…</source>
@@ -5244,7 +5244,7 @@
         </message>
         <message>
             <source>Make available offline</source>
-            <translation>Tehke kättesaadavaks offline</translation>
+            <translation>Tee kättesaadavaks võrguühenduseta</translation>
         </message>
         <message>
             <source>Add to favourites</source>
@@ -5287,11 +5287,11 @@
         </message>
         <message>
             <source>Clear</source>
-            <translation>Clear</translation>
+            <translation>Tühista</translation>
         </message>
         <message>
             <source>Actions</source>
-            <translation>Meetmed</translation>
+            <translation>Toimingud</translation>
         </message>
     </context>
     <context>
@@ -5302,15 +5302,15 @@
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Pea meeles, et sa oled sisse loginud.</translation>
+            <translation>Jäta sisselogimine meelde</translation>
         </message>
         <message>
             <source>Sign out</source>
-            <translation>Kirjuta välja</translation>
+            <translation>Logi välja</translation>
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>Saavutatud sisselogimine eemaldatakse</translation>
+            <translation>Eemalda salvestatud sisselogimine</translation>
         </message>
         <message>
             <source>Confirm</source>
@@ -5333,15 +5333,15 @@
         </message>
         <message>
             <source>Copy diagnostic report</source>
-            <translation>Diagnostikaaruande koopia</translation>
+            <translation>Kopeeri diagnostikaaruanne</translation>
         </message>
         <message>
             <source>Settings</source>
-            <translation>Seadused</translation>
+            <translation>Seaded</translation>
         </message>
         <message>
             <source>Appearance</source>
-            <translation>Nähtus</translation>
+            <translation>Välimus</translation>
         </message>
         <message>
             <source>Storage</source>
@@ -5368,7 +5368,7 @@
         </message>
         <message>
             <source>Copy link</source>
-            <translation>Kopiota link</translation>
+            <translation>Kopeeri link</translation>
         </message>
         <message>
             <source>Share link</source>
@@ -5415,7 +5415,7 @@
         </message>
         <message>
             <source>Parent folder</source>
-            <translation>Vanemapildi</translation>
+            <translation>Ülemkaust</translation>
         </message>
         <message>
             <source>Retry loading the folder</source>
@@ -5453,15 +5453,15 @@ Sulgege rakendus ja avage see uuesti.</translation>
         </message>
         <message>
             <source>Default download folder</source>
-            <translation>Default download folder</translation>
+            <translation>Allalaadimise vaikekaust</translation>
         </message>
         <message>
             <source>Downloads</source>
-            <translation>Lase alla</translation>
+            <translation>Allalaadimised</translation>
         </message>
         <message>
             <source>Default sync folder</source>
-            <translation>Default sync folder</translation>
+            <translation>Sünkroonimise vaikekaust</translation>
         </message>
         <message>
             <source>Documents/Newuser Storage M</source>
@@ -5469,15 +5469,15 @@ Sulgege rakendus ja avage see uuesti.</translation>
         </message>
         <message>
             <source>Reset default folders</source>
-            <translation>Reset default folders</translation>
+            <translation>Taasta vaikekaustad</translation>
         </message>
         <message>
             <source>Offline storage</source>
-            <translation>Süsteemide välistöötamine</translation>
+            <translation>Võrguühenduseta salvestusruum</translation>
         </message>
         <message>
             <source>Unlock offline storage</source>
-            <translation>Lükka välja offline ladustamine</translation>
+            <translation>Ava võrguühenduseta salvestusruum</translation>
         </message>
         <message>
             <source>Transfers</source>
@@ -5531,7 +5531,7 @@ Sulgege rakendus ja avage see uuesti.</translation>
         <name>SyncConfigDialog</name>
         <message>
             <source>Camera backup</source>
-            <translation>Kaameratase tagasiside</translation>
+            <translation>Kaamera varundamine</translation>
         </message>
         <message>
             <source>Set up sync</source>
@@ -5547,7 +5547,7 @@ Sulgege rakendus ja avage see uuesti.</translation>
         </message>
         <message>
             <source>Two-way sync</source>
-            <translation>Kahespoolne sünkroneerimine</translation>
+            <translation>Kahesuunaline sünkroonimine</translation>
         </message>
         <message>
             <source>Upload-only folder backup</source>
@@ -5555,11 +5555,11 @@ Sulgege rakendus ja avage see uuesti.</translation>
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>Sinkroniseerimine ainult alla laadimiseks</translation>
+            <translation>Sünkroonimine ainult allalaadimisega</translation>
         </message>
         <message>
             <source>Choose device or memory card folder</source>
-            <translation>Choose device or memory card folder</translation>
+            <translation>Vali kaust seadmest või mälukaardilt</translation>
         </message>
         <message>
             <source>Camera roll</source>
@@ -5685,7 +5685,7 @@ Sulgege rakendus ja avage see uuesti.</translation>
         </message>
         <message>
             <source>Already backed up</source>
-            <translation>- Ma olen juba tagasi.</translation>
+            <translation>Ma olen juba tagasi.</translation>
         </message>
         <message>
             <source>Local-only item kept</source>
@@ -5721,7 +5721,7 @@ Sulgege rakendus ja avage see uuesti.</translation>
         </message>
         <message>
             <source>No recorded sync runs.</source>
-            <translation>- Ei ole registreeritud sünkroneerimist.</translation>
+            <translation>Ei ole registreeritud sünkroneerimist.</translation>
         </message>
         <message>
             <source>Finished</source>
@@ -5752,7 +5752,7 @@ Sulgege rakendus ja avage see uuesti.</translation>
         </message>
         <message>
             <source>5–1440 minutes</source>
-            <translation>5 ⁇ 1440 minutit</translation>
+            <translation>5–1440 minutit</translation>
         </message>
         <message>
             <source>Wi-Fi only for automatic runs</source>
@@ -5764,7 +5764,7 @@ Sulgege rakendus ja avage see uuesti.</translation>
         </message>
         <message>
             <source>*.tmp, cache, thumbs-*</source>
-            <translation>*Tmp, cache, hüper*</translation>
+            <translation>*.tmp, cache, thumbs-*</translation>
         </message>
         <message>
             <source>Camera backup only while charging</source>
@@ -5814,7 +5814,7 @@ Sulgege rakendus ja avage see uuesti.</translation>
         <name>SyncSettingsPage</name>
         <message>
             <source>Sync and backup</source>
-            <translation>Sinkroniseerimine ja varusüsteem</translation>
+            <translation>Sünkroonimine ja varundamine</translation>
         </message>
         <message>
             <source>Automatic sync</source>
@@ -5857,11 +5857,11 @@ Sulgege rakendus ja avage see uuesti.</translation>
         </message>
         <message>
             <source>Camera backup</source>
-            <translation>Kaameratase tagasiside</translation>
+            <translation>Kaamera varundamine</translation>
         </message>
         <message>
             <source>Sync and backup</source>
-            <translation>Sinkroniseerimine ja varusüsteem</translation>
+            <translation>Sünkroonimine ja varundamine</translation>
         </message>
         <message>
             <source>Browse Drive from Files</source>
@@ -5869,7 +5869,7 @@ Sulgege rakendus ja avage see uuesti.</translation>
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>Sinkroniseerimine ainult alla laadimiseks</translation>
+            <translation>Sünkroonimine ainult allalaadimisega</translation>
         </message>
         <message>
             <source>%1 conflicts to review</source>
@@ -5885,19 +5885,19 @@ Sulgege rakendus ja avage see uuesti.</translation>
         </message>
         <message>
             <source>Two-way sync</source>
-            <translation>Kahespoolne sünkroneerimine</translation>
+            <translation>Kahesuunaline sünkroonimine</translation>
         </message>
         <message>
             <source>Sync now</source>
-            <translation>Sinkrooniseerimine nüüd</translation>
+            <translation>Sünkrooni kohe</translation>
         </message>
         <message>
             <source>Open local folder</source>
-            <translation>Avage kohalik kaard</translation>
+            <translation>Ava kohalik kaust</translation>
         </message>
         <message>
             <source>Open cloud folder</source>
-            <translation>Ava pilve kaard</translation>
+            <translation>Ava pilvekaust</translation>
         </message>
         <message>
             <source>Camera backup options</source>
@@ -6017,7 +6017,7 @@ Sulgege rakendus ja avage see uuesti.</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
-            <translation>Selge ülekande ajalugu</translation>
+            <translation>Tühjenda edastuste ajalugu</translation>
         </message>
         <message>
             <source>Clearing transfer history</source>
@@ -6029,31 +6029,31 @@ Sulgege rakendus ja avage see uuesti.</translation>
         </message>
         <message>
             <source>Queue</source>
-            <translation>Režiim</translation>
+            <translation>Järjekord</translation>
         </message>
         <message>
             <source>History</source>
-            <translation>Ajaloo</translation>
+            <translation>Ajalugu</translation>
         </message>
         <message>
             <source>Transfer type</source>
-            <translation>Transfer type</translation>
+            <translation>Edastuse tüüp</translation>
         </message>
         <message>
             <source>All transfers</source>
-            <translation>All transfers</translation>
+            <translation>Kõik edastused</translation>
         </message>
         <message>
             <source>Downloads</source>
-            <translation>Lase alla</translation>
+            <translation>Allalaadimised</translation>
         </message>
         <message>
             <source>Uploads</source>
-            <translation>Uploads</translation>
+            <translation>Üleslaadimised</translation>
         </message>
         <message>
             <source>Filter by filename</source>
-            <translation>Filter by filename</translation>
+            <translation>Filtreeri failinime järgi</translation>
         </message>
         <message>
             <source>Current transfer</source>
@@ -6069,7 +6069,7 @@ Sulgege rakendus ja avage see uuesti.</translation>
         </message>
         <message>
             <source>Cancel transfer</source>
-            <translation>Üleandmine tühistamine</translation>
+            <translation>Katkesta edastus</translation>
         </message>
         <message>
             <source>The download will continue when the connection returns.</source>
@@ -6097,11 +6097,11 @@ Sulgege rakendus ja avage see uuesti.</translation>
         </message>
         <message>
             <source>Queued</source>
-            <translation>Räng</translation>
+            <translation>Järjekorras</translation>
         </message>
         <message>
             <source>No matching transfers.</source>
-            <translation>No matching transfers.</translation>
+            <translation>Sobivaid edastusi pole.</translation>
         </message>
         <message>
             <source>Finished transfers appear here.</source>
@@ -6109,7 +6109,7 @@ Sulgege rakendus ja avage see uuesti.</translation>
         </message>
         <message>
             <source>No files in the queue.</source>
-            <translation>Ei ole fileid.</translation>
+            <translation>Järjekorras pole faile.</translation>
         </message>
         <message>
             <source>Unlock offline storage to use the transfer queue.</source>
@@ -6128,7 +6128,7 @@ Sulgege rakendus ja avage see uuesti.</translation>
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Värskendamine</translation>
+            <translation>Värskenda</translation>
         </message>
         <message>
             <source>Upload to shared folder</source>
@@ -6156,11 +6156,11 @@ Sulgege rakendus ja avage see uuesti.</translation>
         </message>
         <message>
             <source>Deselect this folder</source>
-            <translation>Deselect this folder</translation>
+            <translation>Tühista selle kausta valik</translation>
         </message>
         <message>
             <source>Select this folder</source>
-            <translation>Select this folder</translation>
+            <translation>Vali see kaust</translation>
         </message>
         <message>
             <source>Files and folders</source>
@@ -6172,11 +6172,11 @@ Sulgege rakendus ja avage see uuesti.</translation>
         </message>
         <message>
             <source>Select a file up to 8 GiB.</source>
-            <translation>Select a file up to 8 GiB.</translation>
+            <translation>Vali kuni 8 GiB suurune fail.</translation>
         </message>
         <message>
             <source>Open a folder to browse it, or tap its selection icon.</source>
-            <translation>Open a folder to browse it, or tap its selection icon.</translation>
+            <translation>Ava kaust selle sisu sirvimiseks või puuduta selle valikuikooni.</translation>
         </message>
         <message>
             <source>Clear %1 selected</source>
@@ -6188,11 +6188,11 @@ Sulgege rakendus ja avage see uuesti.</translation>
         </message>
         <message>
             <source>Deselect folder</source>
-            <translation>Deselect folder</translation>
+            <translation>Tühista kausta valik</translation>
         </message>
         <message>
             <source>Select folder</source>
-            <translation>Select folder</translation>
+            <translation>Vali kaust</translation>
         </message>
     </context>
     <context>

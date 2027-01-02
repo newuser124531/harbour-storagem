@@ -76,11 +76,11 @@
         </message>
         <message>
             <source>Reset password</source>
-            <translation>Passwoordherstellen</translation>
+            <translation>Wachtwoord opnieuw instellen</translation>
         </message>
         <message>
             <source>Confirm account</source>
-            <translation>Confirm account</translation>
+            <translation>Account bevestigen</translation>
         </message>
         <message>
             <source>Continue on MEGA website</source>
@@ -99,7 +99,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Verfrissingen</translation>
+            <translation>Vernieuwen</translation>
         </message>
         <message>
             <source>Contacts and notifications</source>
@@ -107,7 +107,7 @@
         </message>
         <message>
             <source>Show</source>
-            <translation>- Laat zien .</translation>
+            <translation>Laat zien .</translation>
         </message>
         <message>
             <source>Contacts</source>
@@ -127,7 +127,7 @@
         </message>
         <message>
             <source>Verify fingerprint</source>
-            <translation>Fingerafdrukken verifiëren</translation>
+            <translation>Vingerafdruk verifiëren</translation>
         </message>
         <message>
             <source>Remove contact</source>
@@ -151,7 +151,7 @@
         </message>
         <message>
             <source>Ignore</source>
-            <translation>- Ik heb het niet gezien.</translation>
+            <translation>Ik heb het niet gezien.</translation>
         </message>
         <message>
             <source>Send reminder</source>
@@ -167,11 +167,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Eerder</translation>
+            <translation>Vorige</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Volgende .</translation>
+            <translation>Volgende</translation>
         </message>
         <message>
             <source>Nothing to show</source>
@@ -201,7 +201,7 @@
         <name>AccountSecurityPage</name>
         <message>
             <source>Account security</source>
-            <translation>Beveiliging van de rekening</translation>
+            <translation>Accountbeveiliging</translation>
         </message>
         <message>
             <source>Two-factor authentication</source>
@@ -264,7 +264,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Verfrissingen</translation>
+            <translation>Vernieuwen</translation>
         </message>
         <message>
             <source>Sign out this session</source>
@@ -291,7 +291,7 @@
         </message>
         <message>
             <source>Rename</source>
-            <translation>Verandering van de naam</translation>
+            <translation>Naam wijzigen</translation>
         </message>
         <message>
             <source>Create</source>
@@ -318,7 +318,7 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Verfrissingen</translation>
+            <translation>Vernieuwen</translation>
         </message>
         <message>
             <source>Deleting album</source>
@@ -326,7 +326,7 @@
         </message>
         <message>
             <source>Rename</source>
-            <translation>Verandering van de naam</translation>
+            <translation>Naam wijzigen</translation>
         </message>
         <message>
             <source>Share public album link</source>
@@ -346,11 +346,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Eerder</translation>
+            <translation>Vorige</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Volgende .</translation>
+            <translation>Volgende</translation>
         </message>
         <message>
             <source>No albums</source>
@@ -423,7 +423,7 @@
         </message>
         <message>
             <source>Folder</source>
-            <translation>Geheugen</translation>
+            <translation>Map</translation>
         </message>
         <message>
             <source>Background</source>
@@ -431,11 +431,11 @@
         </message>
         <message>
             <source>Sailfish Ambience</source>
-            <translation>Vloegvis omgeving</translation>
+            <translation>Sailfish-sfeer</translation>
         </message>
         <message>
             <source>Plain</source>
-            <translation>De plaat</translation>
+            <translation>Effen</translation>
         </message>
         <message>
             <source>List density</source>
@@ -487,7 +487,7 @@
         </message>
         <message>
             <source>Files</source>
-            <translation>Dossiers</translation>
+            <translation>Bestanden</translation>
         </message>
         <message>
             <source>Grid view in Drive</source>
@@ -502,7 +502,7 @@
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Onthoud je aanmelding .</translation>
+            <translation>Aanmelding onthouden</translation>
         </message>
         <message>
             <source>Saved on this device</source>
@@ -514,7 +514,7 @@
         </message>
         <message>
             <source>Device Centre</source>
-            <translation>De apparatencentrum</translation>
+            <translation>Apparaatcentrum</translation>
         </message>
         <message>
             <source>Password and two-factor authentication</source>
@@ -526,7 +526,7 @@
         </message>
         <message>
             <source>Sign out</source>
-            <translation>- Ik ben er niet .</translation>
+            <translation>Afmelden</translation>
         </message>
         <message>
             <source>MEGA Account and Security</source>
@@ -534,7 +534,7 @@
         </message>
         <message>
             <source>MEGA accounts</source>
-            <translation>MEGA-rekeningen</translation>
+            <translation>MEGA-accounts</translation>
         </message>
         <message>
             <source>Not saved</source>
@@ -569,7 +569,7 @@
         </message>
         <message>
             <source>Open link</source>
-            <translation>Open link</translation>
+            <translation>Link openen</translation>
         </message>
         <message>
             <source>Send invitation</source>
@@ -589,7 +589,7 @@
         </message>
         <message>
             <source>Link password</source>
-            <translation>Link wachtwoord</translation>
+            <translation>Wachtwoord van de link</translation>
         </message>
         <message>
             <source>Access</source>
@@ -612,7 +612,7 @@
         <name>CloudBrowserPage</name>
         <message>
             <source>Cloud drive</source>
-            <translation>Cloud drive</translation>
+            <translation>Cloudschijf</translation>
         </message>
     </context>
     <context>
@@ -627,11 +627,11 @@
         </message>
         <message>
             <source>Folder access</source>
-            <translation>Toegang tot mappen</translation>
+            <translation>Toegang tot map</translation>
         </message>
         <message>
             <source>Open public link</source>
-            <translation>Open openbare link</translation>
+            <translation>Openbare link openen</translation>
         </message>
         <message>
             <source>Details</source>
@@ -639,7 +639,7 @@
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>Afsluitend kopie bekijken</translation>
+            <translation>Offline kopie bekijken</translation>
         </message>
         <message>
             <source>Make available offline</source>
@@ -655,7 +655,7 @@
         </message>
         <message>
             <source>Available offline</source>
-            <translation>Beschikbaar offline</translation>
+            <translation>Offline beschikbaar</translation>
         </message>
         <message>
             <source>%1 · Offline</source>
@@ -682,7 +682,7 @@
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>Afsluitend kopie bekijken</translation>
+            <translation>Offline kopie bekijken</translation>
         </message>
         <message>
             <source>Make available offline</source>
@@ -698,7 +698,7 @@
         </message>
         <message>
             <source>Available offline</source>
-            <translation>Beschikbaar offline</translation>
+            <translation>Offline beschikbaar</translation>
         </message>
     </context>
     <context>
@@ -713,7 +713,7 @@
         </message>
         <message>
             <source>Favourites</source>
-            <translation>Gefavoriete</translation>
+            <translation>Favorieten</translation>
         </message>
         <message>
             <source>Recent files</source>
@@ -721,7 +721,7 @@
         </message>
         <message>
             <source>Shared</source>
-            <translation>Gezamenlijk</translation>
+            <translation>Gedeeld</translation>
         </message>
         <message>
             <source>Rubbish Bin</source>
@@ -733,11 +733,11 @@
         </message>
         <message>
             <source>Search</source>
-            <translation>Zoek</translation>
+            <translation>Zoeken</translation>
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>Cloud drive</translation>
+            <translation>Cloudschijf</translation>
         </message>
         <message>
             <source>Move within shared folder</source>
@@ -761,11 +761,11 @@
         </message>
         <message>
             <source>Search files</source>
-            <translation>Zoekbestanden</translation>
+            <translation>Bestanden zoeken</translation>
         </message>
         <message>
             <source>Upload</source>
-            <translation>Upload</translation>
+            <translation>Uploaden</translation>
         </message>
         <message>
             <source>Offline</source>
@@ -777,19 +777,19 @@
         </message>
         <message>
             <source>Search cloud drive</source>
-            <translation>Zoek cloud drive</translation>
+            <translation>Zoeken in de cloudschijf</translation>
         </message>
         <message>
             <source>All</source>
-            <translation>- Allemaal.</translation>
+            <translation>Allemaal.</translation>
         </message>
         <message>
             <source>Files</source>
-            <translation>Dossiers</translation>
+            <translation>Bestanden</translation>
         </message>
         <message>
             <source>Folders</source>
-            <translation>Mogelijkheden</translation>
+            <translation>Mappen</translation>
         </message>
         <message>
             <source>Filters</source>
@@ -801,11 +801,11 @@
         </message>
         <message>
             <source>Incoming</source>
-            <translation>Inkomend</translation>
+            <translation>Met jou gedeeld</translation>
         </message>
         <message>
             <source>Outgoing</source>
-            <translation>Uitgaande</translation>
+            <translation>Door jou gedeeld</translation>
         </message>
         <message>
             <source>Links</source>
@@ -821,11 +821,11 @@
         </message>
         <message>
             <source>Copy here</source>
-            <translation>Kopieer hier.</translation>
+            <translation>Hierheen kopiëren</translation>
         </message>
         <message>
             <source>Move here</source>
-            <translation>Ga hierheen.</translation>
+            <translation>Hierheen verplaatsen</translation>
         </message>
         <message>
             <source>Cancel copy or move</source>
@@ -841,7 +841,7 @@
         </message>
         <message>
             <source>No matching files</source>
-            <translation>Geen overeenkomstige bestanden</translation>
+            <translation>Geen overeenkomende bestanden</translation>
         </message>
         <message>
             <source>No folders shared with you.</source>
@@ -861,15 +861,15 @@
         </message>
         <message>
             <source>Pull down to retry.</source>
-            <translation>Trek om het opnieuw te proberen.</translation>
+            <translation>Veeg omlaag om het opnieuw te proberen.</translation>
         </message>
         <message>
             <source>Previous</source>
-            <translation>Eerder</translation>
+            <translation>Vorige</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Volgende .</translation>
+            <translation>Volgende</translation>
         </message>
         <message>
             <source>Load more</source>
@@ -915,7 +915,7 @@
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>Cloud drive</translation>
+            <translation>Cloudschijf</translation>
         </message>
     </context>
     <context>
@@ -930,7 +930,7 @@
         </message>
         <message>
             <source>Upload file</source>
-            <translation>Upload bestand</translation>
+            <translation>Bestand uploaden</translation>
         </message>
     </context>
     <context>
@@ -945,27 +945,27 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Verfrissingen</translation>
+            <translation>Vernieuwen</translation>
         </message>
         <message>
             <source>Previous</source>
-            <translation>Eerder</translation>
+            <translation>Vorige</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Volgende .</translation>
+            <translation>Volgende</translation>
         </message>
         <message>
             <source>Device Centre</source>
-            <translation>De apparatencentrum</translation>
+            <translation>Apparaatcentrum</translation>
         </message>
         <message>
             <source>Pause backup</source>
-            <translation>Pauze bijstand</translation>
+            <translation>Back-up pauzeren</translation>
         </message>
         <message>
             <source>Resume backup</source>
-            <translation>Resume backup</translation>
+            <translation>Back-up hervatten</translation>
         </message>
         <message>
             <source>Not initialized</source>
@@ -989,7 +989,7 @@
         </message>
         <message>
             <source>Uploads paused</source>
-            <translation>Uploads onderbroken</translation>
+            <translation>Uploads gepauzeerd</translation>
         </message>
         <message>
             <source>Downloads paused</source>
@@ -1012,7 +1012,7 @@
         <name>DeviceFolderPage</name>
         <message>
             <source>Choose folder</source>
-            <translation>Choose folder</translation>
+            <translation>Map kiezen</translation>
         </message>
         <message>
             <source>Use this folder</source>
@@ -1031,7 +1031,7 @@
         </message>
         <message>
             <source>Downloads</source>
-            <translation>Afladen</translation>
+            <translation>Downloads</translation>
         </message>
         <message>
             <source>Documents</source>
@@ -1051,15 +1051,15 @@
         </message>
         <message>
             <source>Memory card</source>
-            <translation>Memory card</translation>
+            <translation>Geheugenkaart</translation>
         </message>
         <message>
             <source>Internal storage</source>
-            <translation>Internal storage</translation>
+            <translation>Interne opslag</translation>
         </message>
         <message>
             <source>Public</source>
-            <translation>Public</translation>
+            <translation>Openbare map</translation>
         </message>
     </context>
     <context>
@@ -1082,15 +1082,15 @@
         </message>
         <message>
             <source>Open local folder</source>
-            <translation>Open een lokaal map</translation>
+            <translation>Lokale map openen</translation>
         </message>
         <message>
             <source>Sync now</source>
-            <translation>Synchroniseren nu</translation>
+            <translation>Nu synchroniseren</translation>
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>Synchronisatie alleen voor download</translation>
+            <translation>Synchronisatie met alleen downloaden</translation>
         </message>
         <message>
             <source>Choose cloud folder</source>
@@ -1117,7 +1117,7 @@
         </message>
         <message>
             <source>Search shared files</source>
-            <translation>Zoek naar gedeelde bestanden</translation>
+            <translation>Gedeelde bestanden zoeken</translation>
         </message>
         <message>
             <source>Upload to shared folder</source>
@@ -1137,11 +1137,11 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Verfrissingen</translation>
+            <translation>Vernieuwen</translation>
         </message>
         <message>
             <source>Clear selection</source>
-            <translation>Een duidelijke selectie</translation>
+            <translation>Selectie wissen</translation>
         </message>
         <message>
             <source>Actions</source>
@@ -1156,7 +1156,7 @@
         <name>DriveShortcuts</name>
         <message>
             <source>Favourites</source>
-            <translation>Gefavoriete</translation>
+            <translation>Favorieten</translation>
         </message>
         <message>
             <source>Recent files</source>
@@ -1164,7 +1164,7 @@
         </message>
         <message>
             <source>Shared</source>
-            <translation>Gezamenlijk</translation>
+            <translation>Gedeeld</translation>
         </message>
         <message>
             <source>Rubbish Bin</source>
@@ -1203,7 +1203,7 @@
         </message>
         <message>
             <source>YYYY-MM-DDThh:mm:ssZ</source>
-            <translation>JJJJ-MM-DDThh:mm:ssZ</translation>
+            <translation>YYYY-MM-DDThh:mm:ssZ</translation>
         </message>
         <message>
             <source>Maximum file size in bytes</source>
@@ -1273,7 +1273,7 @@
         </message>
         <message>
             <source>Rename</source>
-            <translation>Verandering van de naam</translation>
+            <translation>Naam wijzigen</translation>
         </message>
         <message>
             <source>Move within shared folder</source>
@@ -1301,7 +1301,7 @@
         </message>
         <message>
             <source>Cancel transfer</source>
-            <translation>Verzegeling van de overdracht</translation>
+            <translation>Overdracht annuleren</translation>
         </message>
         <message>
             <source>Empty Rubbish Bin</source>
@@ -1309,7 +1309,7 @@
         </message>
         <message>
             <source>Delete permanently</source>
-            <translation>Permanent verwijderen</translation>
+            <translation>Definitief verwijderen</translation>
         </message>
         <message>
             <source>Restore selected items</source>
@@ -1325,7 +1325,7 @@
         </message>
         <message>
             <source>Download</source>
-            <translation>Download</translation>
+            <translation>Downloaden</translation>
         </message>
         <message>
             <source>Confirm</source>
@@ -1341,11 +1341,11 @@
         </message>
         <message>
             <source>Name A–Z</source>
-            <translation>Naam A ⁇ Z</translation>
+            <translation>Naam A–Z</translation>
         </message>
         <message>
             <source>Name Z–A</source>
-            <translation>Naam Z ⁇ A</translation>
+            <translation>Naam Z–A</translation>
         </message>
         <message>
             <source>Size</source>
@@ -1475,15 +1475,15 @@
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Verfrissingen</translation>
+            <translation>Vernieuwen</translation>
         </message>
         <message>
             <source>Folder access</source>
-            <translation>Toegang tot mappen</translation>
+            <translation>Toegang tot map</translation>
         </message>
         <message>
             <source>Invite someone</source>
-            <translation>- Noem iemand uit.</translation>
+            <translation>Noem iemand uit.</translation>
         </message>
         <message>
             <source>People with access</source>
@@ -1491,7 +1491,7 @@
         </message>
         <message>
             <source>Loading access…</source>
-            <translation>- Zorg dat je toegang hebt.</translation>
+            <translation>Zorg dat je toegang hebt.</translation>
         </message>
         <message>
             <source>No invitations or direct access.</source>
@@ -1507,11 +1507,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Eerder</translation>
+            <translation>Vorige</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Volgende .</translation>
+            <translation>Volgende</translation>
         </message>
     </context>
     <context>
@@ -1561,11 +1561,11 @@
         </message>
         <message>
             <source>Make folder available offline</source>
-            <translation>Maak het mappen offline beschikbaar</translation>
+            <translation>Map offline beschikbaar maken</translation>
         </message>
         <message>
             <source>Unlock encrypted offline storage first</source>
-            <translation>Ontgrendel eerst gecodeerde offline opslag</translation>
+            <translation>Ontgrendel eerst de versleutelde offline opslag</translation>
         </message>
         <message>
             <source>Download folder</source>
@@ -1596,11 +1596,11 @@
         </message>
         <message>
             <source>Upload</source>
-            <translation>Upload</translation>
+            <translation>Uploaden</translation>
         </message>
         <message>
             <source>Download</source>
-            <translation>Download</translation>
+            <translation>Downloaden</translation>
         </message>
         <message>
             <source>MEGA destination</source>
@@ -1620,7 +1620,7 @@
         </message>
         <message>
             <source>Downloads</source>
-            <translation>Afladen</translation>
+            <translation>Downloads</translation>
         </message>
         <message>
             <source>Newuser Storage M creates a separate folder and copies the files and subfolders into it. Files can be up to 8 GiB each.</source>
@@ -1651,7 +1651,7 @@
         </message>
         <message>
             <source>Open local folder</source>
-            <translation>Open een lokaal map</translation>
+            <translation>Lokale map openen</translation>
         </message>
         <message>
             <source>Preview</source>
@@ -1667,11 +1667,11 @@
         </message>
         <message>
             <source>Add to transfer queue</source>
-            <translation>Voeg aan de overdracht wachtrij</translation>
+            <translation>Aan overdrachtswachtrij toevoegen</translation>
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>Afsluitend kopie bekijken</translation>
+            <translation>Offline kopie bekijken</translation>
         </message>
         <message>
             <source>Make available offline</source>
@@ -1711,7 +1711,7 @@
         </message>
         <message>
             <source>Folder access</source>
-            <translation>Toegang tot mappen</translation>
+            <translation>Toegang tot map</translation>
         </message>
         <message>
             <source>Share file…</source>
@@ -1719,7 +1719,7 @@
         </message>
         <message>
             <source>Open public link</source>
-            <translation>Open openbare link</translation>
+            <translation>Openbare link openen</translation>
         </message>
         <message>
             <source>Create public link</source>
@@ -1727,11 +1727,11 @@
         </message>
         <message>
             <source>Remove public link</source>
-            <translation>Verwijder de publieke link</translation>
+            <translation>Openbare link verwijderen</translation>
         </message>
         <message>
             <source>Rename</source>
-            <translation>Verandering van de naam</translation>
+            <translation>Naam wijzigen</translation>
         </message>
         <message>
             <source>Move within shared folder</source>
@@ -1763,7 +1763,7 @@
         </message>
         <message>
             <source>Restore to original folder</source>
-            <translation>Herstellen naar de oorspronkelijke map</translation>
+            <translation>Terugzetten in de oorspronkelijke map</translation>
         </message>
         <message>
             <source>Restore to cloud root</source>
@@ -1771,7 +1771,7 @@
         </message>
         <message>
             <source>Delete permanently</source>
-            <translation>Permanent verwijderen</translation>
+            <translation>Definitief verwijderen</translation>
         </message>
     </context>
     <context>
@@ -1794,7 +1794,7 @@
         </message>
         <message>
             <source>Folder</source>
-            <translation>Geheugen</translation>
+            <translation>Map</translation>
         </message>
         <message>
             <source>File</source>
@@ -1850,7 +1850,7 @@
         </message>
         <message>
             <source>Offline copy</source>
-            <translation>Afsluiting van de aflevering</translation>
+            <translation>Offline kopie</translation>
         </message>
         <message>
             <source>Storage locked</source>
@@ -1866,7 +1866,7 @@
         </message>
         <message>
             <source>View offline copy</source>
-            <translation>Afsluitend kopie bekijken</translation>
+            <translation>Offline kopie bekijken</translation>
         </message>
     </context>
     <context>
@@ -1877,7 +1877,7 @@
         </message>
         <message>
             <source>Close and reopen Newuser Storage M to apply a new language.</source>
-            <translation>Sluit en open Newuser Storage M om een nieuwe taal toe te passen.</translation>
+            <translation>Sluit Newuser Storage M en open de app opnieuw om de nieuwe taal toe te passen.</translation>
         </message>
         <message>
             <source>Follow Sailfish language</source>
@@ -1888,7 +1888,7 @@
         <name>LinkDialog</name>
         <message>
             <source>Remove public link</source>
-            <translation>Verwijder de publieke link</translation>
+            <translation>Openbare link verwijderen</translation>
         </message>
         <message>
             <source>Share a public link</source>
@@ -1962,7 +1962,7 @@
         </message>
         <message>
             <source>Moved.</source>
-            <translation>- Het is bewegen.</translation>
+            <translation>Het is bewegen.</translation>
         </message>
         <message>
             <source>Could not move the offline vault.</source>
@@ -1978,7 +1978,7 @@
         </message>
         <message>
             <source>Open Newuser Storage M</source>
-            <translation>Open Newuser Storage M</translation>
+            <translation>Newuser Storage M openen</translation>
         </message>
         <message>
             <source>Cannot disable core dumps (errno %1). No login attempted.</source>
@@ -2002,7 +2002,7 @@
         </message>
         <message>
             <source>Preparing secure connection…</source>
-            <translation>- We maken een veilige verbinding.</translation>
+            <translation>We maken een veilige verbinding.</translation>
         </message>
         <message>
             <source>Worker not ready.</source>
@@ -2046,11 +2046,11 @@
         </message>
         <message>
             <source>Downloading selected file. Keep Newuser Storage M open.</source>
-            <translation>Download een geselecteerd bestand.</translation>
+            <translation>Het geselecteerde bestand wordt gedownload. Houd Newuser Storage M open.</translation>
         </message>
         <message>
             <source>Downloading…</source>
-            <translation>- Ik download...</translation>
+            <translation>Ik download...</translation>
         </message>
         <message>
             <source>Transfer cancelled.</source>
@@ -2106,11 +2106,11 @@
         </message>
         <message>
             <source>Uploading selected file to the displayed folder. Keep Newuser Storage M open.</source>
-            <translation>Het uploaden van geselecteerd bestand naar de weergegeven map.</translation>
+            <translation>Het geselecteerde bestand wordt naar de getoonde map geüpload. Houd Newuser Storage M open.</translation>
         </message>
         <message>
             <source>Uploading…</source>
-            <translation>- Uploading...</translation>
+            <translation>Uploading...</translation>
         </message>
         <message>
             <source>Enter a valid new folder name.</source>
@@ -2118,11 +2118,11 @@
         </message>
         <message>
             <source>Creating folder. Keep Newuser Storage M open.</source>
-            <translation>Newuser Storage M open houden.</translation>
+            <translation>De map wordt gemaakt. Houd Newuser Storage M open.</translation>
         </message>
         <message>
             <source>Updating cloud item. Keep Newuser Storage M open.</source>
-            <translation>Updateren van cloud item.</translation>
+            <translation>Het item in de cloud wordt bijgewerkt. Houd Newuser Storage M open.</translation>
         </message>
         <message>
             <source>Enter a valid new name.</source>
@@ -2138,7 +2138,7 @@
         </message>
         <message>
             <source>Cancelling transfer…</source>
-            <translation>- De overdracht annuleren...</translation>
+            <translation>De overdracht annuleren...</translation>
         </message>
         <message>
             <source>Session ended.</source>
@@ -2154,7 +2154,7 @@
         </message>
         <message>
             <source>Preparing transfer…</source>
-            <translation>- Verplaatsing voorbereiden.</translation>
+            <translation>Verplaatsing voorbereiden.</translation>
         </message>
         <message>
             <source>Stopping after verification…</source>
@@ -2362,7 +2362,7 @@
         </message>
         <message>
             <source>Folder created.</source>
-            <translation>- Gecreëerde map.</translation>
+            <translation>Gecreëerde map.</translation>
         </message>
         <message>
             <source>Upload refused. Check for a file with the same name and try again.</source>
@@ -2401,7 +2401,7 @@
         </message>
         <message>
             <source>Copied.</source>
-            <translation>- Ik heb hem gekopieerd.</translation>
+            <translation>Ik heb hem gekopieerd.</translation>
         </message>
         <message>
             <source>Favourites updated.</source>
@@ -2409,7 +2409,7 @@
         </message>
         <message>
             <source>Restored.</source>
-            <translation>- Hersteld.</translation>
+            <translation>Hersteld.</translation>
         </message>
         <message>
             <source>Moved to Rubbish Bin.</source>
@@ -2429,15 +2429,15 @@
         </message>
         <message>
             <source>%1–%2 · more results</source>
-            <translation>%1  ⁇ %2 · meer resultaten</translation>
+            <translation>%1–%2 · meer resultaten</translation>
         </message>
         <message>
             <source>%1–%2 of %3 items</source>
-            <translation>%1 ⁇ %2 van %3 posten</translation>
+            <translation>%1–%2 van %3 posten</translation>
         </message>
         <message>
             <source>Folder</source>
-            <translation>Geheugen</translation>
+            <translation>Map</translation>
         </message>
         <message>
             <source>%1 MiB</source>
@@ -2469,7 +2469,7 @@
         </message>
         <message>
             <source>Updating selected cloud item(s). Keep Newuser Storage M open.</source>
-            <translation>Updating geselecteerde cloud items.</translation>
+            <translation>De geselecteerde items in de cloud worden bijgewerkt. Houd Newuser Storage M open.</translation>
         </message>
         <message>
             <source>Name Z-A</source>
@@ -2591,7 +2591,7 @@
         </message>
         <message>
             <source>Reconnect the memory card or restore the offline storage folder.</source>
-            <translation>Reconnect the memory card or restore the offline storage folder.</translation>
+            <translation>Plaats de geheugenkaart terug of herstel de map voor offlineopslag.</translation>
         </message>
         <message>
             <source>Encrypted copies are stored on this device.</source>
@@ -2639,7 +2639,7 @@
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>Verwijder opgeslagen inlog</translation>
+            <translation>Opgeslagen aanmelding verwijderen</translation>
         </message>
         <message>
             <source>The saved MEGA session is invalid. Choose Sign in with password.</source>
@@ -2923,7 +2923,7 @@
         </message>
         <message>
             <source>Sync paused. Reopen Newuser Storage M to retry.</source>
-            <translation>Sync is gestopt, Newuser Storage M opnieuw openen.</translation>
+            <translation>Synchronisatie gepauzeerd. Open Newuser Storage M opnieuw om het nog eens te proberen.</translation>
         </message>
         <message>
             <source>Could not prepare the encrypted file.</source>
@@ -2935,11 +2935,11 @@
         </message>
         <message>
             <source>The cloud file could not be found. The previous offline copy is kept.</source>
-            <translation>Het cloudbestand kon niet worden gevonden.</translation>
+            <translation>Het bestand is niet gevonden in de cloud. De vorige offlinekopie is behouden.</translation>
         </message>
         <message>
             <source>Offline copy up to date.</source>
-            <translation>Offline kopie bijgewerkt.</translation>
+            <translation>De offline kopie is bijgewerkt.</translation>
         </message>
         <message>
             <source>Could not save the encrypted offline copy.</source>
@@ -3007,7 +3007,7 @@
         </message>
         <message>
             <source>Choose readable files or folders with distinct names.</source>
-            <translation>Choose readable files or folders with distinct names.</translation>
+            <translation>Kies leesbare bestanden of mappen met verschillende namen.</translation>
         </message>
         <message>
             <source>Resume or remove the interrupted folder copy in Transfers.</source>
@@ -3015,11 +3015,11 @@
         </message>
         <message>
             <source>Upload selection complete.</source>
-            <translation>Upload selection complete.</translation>
+            <translation>De geselecteerde items zijn geüpload.</translation>
         </message>
         <message>
             <source>Upload stopped. Items already copied were kept. Select the remaining items to try again.</source>
-            <translation>Upload stopped. Items already copied were kept. Select the remaining items to try again.</translation>
+            <translation>Het uploaden is gestopt. De items die al zijn geüpload, zijn behouden. Selecteer de overige items om het opnieuw te proberen.</translation>
         </message>
         <message>
             <source>Sailfish Share opened Newuser Storage M without delivering a file. Try sharing from Documents or Downloads.</source>
@@ -3263,7 +3263,7 @@
         </message>
         <message>
             <source>Sync paused. Reopen Newuser Storage M to try again.</source>
-            <translation>Sync is gestopt, Newuser Storage M moet opnieuw proberen.</translation>
+            <translation>Synchronisatie gepauzeerd. Open Newuser Storage M opnieuw om het nog eens te proberen.</translation>
         </message>
         <message>
             <source>Folder copy finished. %1 file(s) transferred, %2 item(s) need review.</source>
@@ -3399,7 +3399,7 @@
         </message>
         <message>
             <source>Loading folder access…</source>
-            <translation>- Een toegangsmap...</translation>
+            <translation>Een toegangsmap...</translation>
         </message>
         <message>
             <source>Removing folder access…</source>
@@ -3411,7 +3411,7 @@
         </message>
         <message>
             <source>Loading account activity…</source>
-            <translation>- Een account.</translation>
+            <translation>Een account.</translation>
         </message>
         <message>
             <source>Enter a valid contact email address.</source>
@@ -3455,7 +3455,7 @@
         </message>
         <message>
             <source>Loading contact fingerprint…</source>
-            <translation>- Ik laad contactvingervellen.</translation>
+            <translation>Ik laad contactvingervellen.</translation>
         </message>
         <message>
             <source>Verifying contact…</source>
@@ -3463,7 +3463,7 @@
         </message>
         <message>
             <source>Loading albums…</source>
-            <translation>- Ik laad albums.</translation>
+            <translation>Ik laad albums.</translation>
         </message>
         <message>
             <source>Updating album…</source>
@@ -3598,7 +3598,7 @@
         </message>
         <message>
             <source>Public link expiry updated.</source>
-            <translation>Public link expiry updated.</translation>
+            <translation>De vervaldatum van de openbare link is bijgewerkt.</translation>
         </message>
         <message>
             <source>Folder access granted or invitation sent.</source>
@@ -3618,7 +3618,7 @@
         </message>
         <message>
             <source>The default download folder is unavailable.</source>
-            <translation>The default download folder is unavailable.</translation>
+            <translation>De standaardmap voor downloads is niet beschikbaar.</translation>
         </message>
         <message>
             <source>The protected queue holds up to %1 items. Reduce the selection or run the queue.</source>
@@ -3713,11 +3713,11 @@
         </message>
         <message>
             <source>The queued download folder is unavailable.</source>
-            <translation>The queued download folder is unavailable.</translation>
+            <translation>De doelmap van de download in de wachtrij is niet beschikbaar.</translation>
         </message>
         <message>
             <source>Could not prepare the queued download in its destination folder.</source>
-            <translation>Could not prepare the queued download in its destination folder.</translation>
+            <translation>De download in de wachtrij kon niet worden voorbereid in de doelmap.</translation>
         </message>
         <message>
             <source>Could not prepare the queued download.</source>
@@ -3763,7 +3763,7 @@
         </message>
         <message>
             <source>Saved in the destination folder</source>
-            <translation>Saved in the destination folder</translation>
+            <translation>Opgeslagen in de doelmap</translation>
         </message>
         <message>
             <source>The transfer stopped or could not be saved.</source>
@@ -3787,7 +3787,7 @@
         </message>
         <message>
             <source>Could not save the file in the destination folder.</source>
-            <translation>Could not save the file in the destination folder.</translation>
+            <translation>Het bestand kon niet worden opgeslagen in de doelmap.</translation>
         </message>
         <message>
             <source>Could not clear private transfer staging.</source>
@@ -3959,7 +3959,7 @@
         </message>
         <message>
             <source>Newuser Storage M is locked.</source>
-            <translation>Newuser Storage M is gesloten.</translation>
+            <translation>Newuser Storage M is vergrendeld.</translation>
         </message>
         <message>
             <source>Loading your MEGA file tree timed out. Try again.</source>
@@ -3986,7 +3986,7 @@
         <name>LiveAccountPage</name>
         <message>
             <source>Cloud drive</source>
-            <translation>Cloud drive</translation>
+            <translation>Cloudschijf</translation>
         </message>
         <message>
             <source>Create MEGA account</source>
@@ -4010,7 +4010,7 @@
         </message>
         <message>
             <source>Newuser Storage M</source>
-            <translation>Megavis</translation>
+            <translation>Newuser Storage M</translation>
         </message>
         <message>
             <source>Sign in to upload your shared files.</source>
@@ -4018,7 +4018,7 @@
         </message>
         <message>
             <source>Retry saved sign-in</source>
-            <translation>Vermelding opnieuw met bewaring</translation>
+            <translation>Opnieuw proberen met opgeslagen aanmelding</translation>
         </message>
         <message>
             <source>Use password instead</source>
@@ -4026,11 +4026,11 @@
         </message>
         <message>
             <source>Use saved sign-in</source>
-            <translation>Gebruik opgeslagen inlog</translation>
+            <translation>Opgeslagen aanmelding gebruiken</translation>
         </message>
         <message>
             <source>Sign in with password</source>
-            <translation>Log in met wachtwoord</translation>
+            <translation>Aanmelden met wachtwoord</translation>
         </message>
         <message>
             <source>Email address</source>
@@ -4042,11 +4042,11 @@
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Onthoud je aanmelding .</translation>
+            <translation>Aanmelding onthouden</translation>
         </message>
         <message>
             <source>Sign in</source>
-            <translation>Inloggen</translation>
+            <translation>Aanmelden</translation>
         </message>
         <message>
             <source>Authentication code</source>
@@ -4062,7 +4062,7 @@
         </message>
         <message>
             <source>Clean up saved profile</source>
-            <translation>Opgeslagen profiel opschonen</translation>
+            <translation>Opgeslagen profiel verwijderen</translation>
         </message>
         <message>
             <source>Start a fresh sign-in</source>
@@ -4074,7 +4074,7 @@
         </message>
         <message>
             <source>MEGA accounts</source>
-            <translation>MEGA-rekeningen</translation>
+            <translation>MEGA-accounts</translation>
         </message>
         <message>
             <source>The cloud drive could not load.</source>
@@ -4082,7 +4082,7 @@
         </message>
         <message>
             <source>Sign out</source>
-            <translation>- Ik ben er niet .</translation>
+            <translation>Afmelden</translation>
         </message>
     </context>
     <context>
@@ -4101,11 +4101,11 @@
         </message>
         <message>
             <source>Pause</source>
-            <translation>Pauze</translation>
+            <translation>Pauzeren</translation>
         </message>
         <message>
             <source>Play</source>
-            <translation>Speel</translation>
+            <translation>Afspelen</translation>
         </message>
         <message>
             <source>Forward 15 seconds</source>
@@ -4136,7 +4136,7 @@
         </message>
         <message>
             <source>This video could not be played here. Try opening it in Sailfish.</source>
-            <translation>This video could not be played here. Try opening it in Sailfish.</translation>
+            <translation>Deze video kon hier niet worden afgespeeld. Probeer hem te openen in Sailfish.</translation>
         </message>
         <message>
             <source>This file could not be opened in Newuser Storage M.</source>
@@ -4209,7 +4209,7 @@
         </message>
         <message>
             <source>Preview in Newuser Storage M</source>
-            <translation>Voorbeeld in Newuser Storage M</translation>
+            <translation>Voorbeeld in Newuser Storage M tonen</translation>
         </message>
         <message>
             <source>Open with…</source>
@@ -4217,11 +4217,11 @@
         </message>
         <message>
             <source>Save a copy</source>
-            <translation>Een kopie bewaren</translation>
+            <translation>Een kopie opslaan</translation>
         </message>
         <message>
             <source>Export and share</source>
-            <translation>Export en aandeel</translation>
+            <translation>Exporteren en delen</translation>
         </message>
         <message>
             <source>Save edited copy to vault</source>
@@ -4233,7 +4233,7 @@
         </message>
         <message>
             <source>Sync now</source>
-            <translation>Synchroniseren nu</translation>
+            <translation>Nu synchroniseren</translation>
         </message>
         <message>
             <source>Export folder to Downloads</source>
@@ -4241,15 +4241,15 @@
         </message>
         <message>
             <source>Exporting offline folder</source>
-            <translation>Het exporteren van offline map</translation>
+            <translation>Offline map wordt geëxporteerd</translation>
         </message>
         <message>
             <source>Remove offline copy</source>
-            <translation>Afschaaf offline kopie</translation>
+            <translation>Offline kopie verwijderen</translation>
         </message>
         <message>
             <source>Removing offline copy</source>
-            <translation>Afschaffing van offline kopie</translation>
+            <translation>Offline kopie wordt verwijderd</translation>
         </message>
     </context>
     <context>
@@ -4272,11 +4272,11 @@
         </message>
         <message>
             <source>Choose a storage folder</source>
-            <translation>Choose a storage folder</translation>
+            <translation>Opslagmap kiezen</translation>
         </message>
         <message>
             <source>Internal storage</source>
-            <translation>Internal storage</translation>
+            <translation>Interne opslag</translation>
         </message>
         <message>
             <source>Maximum saved data</source>
@@ -4292,7 +4292,7 @@
         </message>
         <message>
             <source>Saved offline</source>
-            <translation>Offline opgeslagen</translation>
+            <translation>Opgeslagen voor offline gebruik</translation>
         </message>
         <message>
             <source>Available on %1</source>
@@ -4303,7 +4303,7 @@
         <name>OfflinePage</name>
         <message>
             <source>All files</source>
-            <translation>All files</translation>
+            <translation>Alle bestanden</translation>
         </message>
         <message>
             <source>Photos</source>
@@ -4335,7 +4335,7 @@
         </message>
         <message>
             <source>Search offline files</source>
-            <translation>Zoek offline bestanden</translation>
+            <translation>Offline bestanden zoeken</translation>
         </message>
         <message>
             <source>Clear search</source>
@@ -4343,7 +4343,7 @@
         </message>
         <message>
             <source>Sync now</source>
-            <translation>Synchroniseren nu</translation>
+            <translation>Nu synchroniseren</translation>
         </message>
         <message>
             <source>Export folder to Downloads</source>
@@ -4351,19 +4351,19 @@
         </message>
         <message>
             <source>Exporting offline folder</source>
-            <translation>Het exporteren van offline map</translation>
+            <translation>Offline map wordt geëxporteerd</translation>
         </message>
         <message>
             <source>Remove offline copy</source>
-            <translation>Afschaaf offline kopie</translation>
+            <translation>Offline kopie verwijderen</translation>
         </message>
         <message>
             <source>Removing offline copy</source>
-            <translation>Afschaffing van offline kopie</translation>
+            <translation>Offline kopie wordt verwijderd</translation>
         </message>
         <message>
             <source>Copy diagnostic report</source>
-            <translation>Kopie van het diagnostisch rapport</translation>
+            <translation>Diagnoserapport kopiëren</translation>
         </message>
         <message>
             <source>Offline</source>
@@ -4383,11 +4383,11 @@
         </message>
         <message>
             <source>Unlock offline storage</source>
-            <translation>Ontsluit offline opslag</translation>
+            <translation>Offline opslag ontgrendelen</translation>
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Onthoud je aanmelding .</translation>
+            <translation>Aanmelding onthouden</translation>
         </message>
         <message>
             <source>File type</source>
@@ -4395,7 +4395,7 @@
         </message>
         <message>
             <source>No matching offline files.</source>
-            <translation>Geen overeenkomstige offline bestanden.</translation>
+            <translation>Geen overeenkomende offline bestanden.</translation>
         </message>
         <message>
             <source>Nothing here yet.</source>
@@ -4410,11 +4410,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Eerder</translation>
+            <translation>Vorige</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Volgende .</translation>
+            <translation>Volgende</translation>
         </message>
         <message>
             <source>Text preview</source>
@@ -4429,11 +4429,11 @@
         <name>PasteDialog</name>
         <message>
             <source>Copy here</source>
-            <translation>Kopieer hier.</translation>
+            <translation>Hierheen kopiëren</translation>
         </message>
         <message>
             <source>Move here</source>
-            <translation>Ga hierheen.</translation>
+            <translation>Hierheen verplaatsen</translation>
         </message>
         <message>
             <source>If a name already exists</source>
@@ -4488,7 +4488,7 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Eerder</translation>
+            <translation>Vorige</translation>
         </message>
         <message>
             <source>%1 of %2</source>
@@ -4496,15 +4496,15 @@
         </message>
         <message>
             <source>Next</source>
-            <translation>Volgende .</translation>
+            <translation>Volgende</translation>
         </message>
         <message>
             <source>Continuous</source>
-            <translation>Continuous</translation>
+            <translation>Doorlopend scrollen</translation>
         </message>
         <message>
             <source>Single page</source>
-            <translation>Single page</translation>
+            <translation>Eén pagina</translation>
         </message>
     </context>
     <context>
@@ -4551,7 +4551,7 @@
         </message>
         <message>
             <source>Trial</source>
-            <translation>Proef</translation>
+            <translation>Proefperiode</translation>
         </message>
         <message>
             <source>Manage on Google Play</source>
@@ -4586,7 +4586,7 @@
         <name>ProfileCleanupDialog</name>
         <message>
             <source>Clean up saved profile</source>
-            <translation>Opgeslagen profiel opschonen</translation>
+            <translation>Opgeslagen profiel verwijderen</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -4598,7 +4598,7 @@
         </message>
         <message>
             <source>Delete encrypted offline copies</source>
-            <translation>Versleutelde offlinekopieën verwijderen</translation>
+            <translation>Versleutelde offline kopieën verwijderen</translation>
         </message>
         <message>
             <source>Removing the offline key makes any remaining copies unreadable.</source>
@@ -4617,7 +4617,7 @@
         </message>
         <message>
             <source>Parent folder</source>
-            <translation>Oudervouder</translation>
+            <translation>Bovenliggende map</translation>
         </message>
         <message>
             <source>Public MEGA link</source>
@@ -4637,15 +4637,15 @@
         </message>
         <message>
             <source>Folder</source>
-            <translation>Geheugen</translation>
+            <translation>Map</translation>
         </message>
         <message>
             <source>Previous</source>
-            <translation>Eerder</translation>
+            <translation>Vorige</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Volgende .</translation>
+            <translation>Volgende</translation>
         </message>
     </context>
     <context>
@@ -4668,23 +4668,23 @@
         </message>
         <message>
             <source>Lite</source>
-            <translation>- Een beetje.</translation>
+            <translation>Lite</translation>
         </message>
         <message>
             <source>Starter</source>
-            <translation>Begin</translation>
+            <translation>Starter</translation>
         </message>
         <message>
             <source>Basic</source>
-            <translation>Basiskennis</translation>
+            <translation>Basic</translation>
         </message>
         <message>
             <source>Essential</source>
-            <translation>Essentieel</translation>
+            <translation>Essential</translation>
         </message>
         <message>
             <source>Business</source>
-            <translation>Bedrijven</translation>
+            <translation>Business</translation>
         </message>
         <message>
             <source>Pro Flexi</source>
@@ -4715,15 +4715,15 @@
         </message>
         <message>
             <source>Downloads</source>
-            <translation>Afladen</translation>
+            <translation>Downloads</translation>
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>Cloud drive</translation>
+            <translation>Cloudschijf</translation>
         </message>
         <message>
             <source>To</source>
-            <translation>To</translation>
+            <translation>Naar</translation>
         </message>
         <message>
             <source>Status</source>
@@ -4739,7 +4739,7 @@
         </message>
         <message>
             <source>Queued</source>
-            <translation>In de rij</translation>
+            <translation>In de wachtrij</translation>
         </message>
         <message>
             <source>Discard saved download progress</source>
@@ -4925,11 +4925,11 @@
         <name>RememberedSignInPage</name>
         <message>
             <source>Unlock offline storage</source>
-            <translation>Ontsluit offline opslag</translation>
+            <translation>Offline opslag ontgrendelen</translation>
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Onthoud je aanmelding .</translation>
+            <translation>Aanmelding onthouden</translation>
         </message>
         <message>
             <source>Secure storage is unavailable.</source>
@@ -4949,7 +4949,7 @@
         </message>
         <message>
             <source>Open Offline files</source>
-            <translation>Open offline bestanden</translation>
+            <translation>Offline bestanden openen</translation>
         </message>
         <message>
             <source>Reconnect to MEGA</source>
@@ -4961,7 +4961,7 @@
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>Verwijder opgeslagen inlog</translation>
+            <translation>Opgeslagen aanmelding verwijderen</translation>
         </message>
     </context>
     <context>
@@ -4976,11 +4976,11 @@
         </message>
         <message>
             <source>Save a copy</source>
-            <translation>Een kopie bewaren</translation>
+            <translation>Een kopie opslaan</translation>
         </message>
         <message>
             <source>Download</source>
-            <translation>Download</translation>
+            <translation>Downloaden</translation>
         </message>
         <message>
             <source>Filename</source>
@@ -4996,7 +4996,7 @@
         </message>
         <message>
             <source>Downloads</source>
-            <translation>Afladen</translation>
+            <translation>Downloads</translation>
         </message>
         <message>
             <source>Use default folder</source>
@@ -5019,7 +5019,7 @@
         </message>
         <message>
             <source>Save to vault</source>
-            <translation>- Slaan in de kluis .</translation>
+            <translation>Slaan in de kluis .</translation>
         </message>
         <message>
             <source>Edited file in Downloads</source>
@@ -5042,7 +5042,7 @@
         <name>SavedAccountsPage</name>
         <message>
             <source>MEGA accounts</source>
-            <translation>MEGA-rekeningen</translation>
+            <translation>MEGA-accounts</translation>
         </message>
         <message>
             <source>Sign in to another account</source>
@@ -5089,7 +5089,7 @@
         </message>
         <message>
             <source>Cloud drive</source>
-            <translation>Cloud drive</translation>
+            <translation>Cloudschijf</translation>
         </message>
         <message>
             <source>Incoming shares</source>
@@ -5141,7 +5141,7 @@
         </message>
         <message>
             <source>Any time</source>
-            <translation>- Hoe dan ook .</translation>
+            <translation>Hoe dan ook .</translation>
         </message>
         <message>
             <source>Last seven days</source>
@@ -5268,7 +5268,7 @@
         </message>
         <message>
             <source>Delete permanently</source>
-            <translation>Permanent verwijderen</translation>
+            <translation>Definitief verwijderen</translation>
         </message>
         <message>
             <source>Items</source>
@@ -5283,11 +5283,11 @@
         </message>
         <message>
             <source>All</source>
-            <translation>- Allemaal.</translation>
+            <translation>Allemaal.</translation>
         </message>
         <message>
             <source>Clear</source>
-            <translation>Clear</translation>
+            <translation>Wissen</translation>
         </message>
         <message>
             <source>Actions</source>
@@ -5302,15 +5302,15 @@
         </message>
         <message>
             <source>Remember sign-in</source>
-            <translation>Onthoud je aanmelding .</translation>
+            <translation>Aanmelding onthouden</translation>
         </message>
         <message>
             <source>Sign out</source>
-            <translation>- Ik ben er niet .</translation>
+            <translation>Afmelden</translation>
         </message>
         <message>
             <source>Remove saved sign-in</source>
-            <translation>Verwijder opgeslagen inlog</translation>
+            <translation>Opgeslagen aanmelding verwijderen</translation>
         </message>
         <message>
             <source>Confirm</source>
@@ -5333,7 +5333,7 @@
         </message>
         <message>
             <source>Copy diagnostic report</source>
-            <translation>Kopie van het diagnostisch rapport</translation>
+            <translation>Diagnoserapport kopiëren</translation>
         </message>
         <message>
             <source>Settings</source>
@@ -5368,7 +5368,7 @@
         </message>
         <message>
             <source>Copy link</source>
-            <translation>Kopieer link</translation>
+            <translation>Link kopiëren</translation>
         </message>
         <message>
             <source>Share link</source>
@@ -5415,7 +5415,7 @@
         </message>
         <message>
             <source>Parent folder</source>
-            <translation>Oudervouder</translation>
+            <translation>Bovenliggende map</translation>
         </message>
         <message>
             <source>Retry loading the folder</source>
@@ -5423,11 +5423,11 @@
         </message>
         <message>
             <source>Previous</source>
-            <translation>Eerder</translation>
+            <translation>Vorige</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Volgende .</translation>
+            <translation>Volgende</translation>
         </message>
         <message>
             <source>Discard shared files</source>
@@ -5453,15 +5453,15 @@ Sluit de app en open deze opnieuw.</translation>
         </message>
         <message>
             <source>Default download folder</source>
-            <translation>Default download folder</translation>
+            <translation>Standaardmap voor downloads</translation>
         </message>
         <message>
             <source>Downloads</source>
-            <translation>Afladen</translation>
+            <translation>Downloads</translation>
         </message>
         <message>
             <source>Default sync folder</source>
-            <translation>Default sync folder</translation>
+            <translation>Standaardmap voor synchronisatie</translation>
         </message>
         <message>
             <source>Documents/Newuser Storage M</source>
@@ -5469,7 +5469,7 @@ Sluit de app en open deze opnieuw.</translation>
         </message>
         <message>
             <source>Reset default folders</source>
-            <translation>Reset default folders</translation>
+            <translation>Standaardmappen herstellen</translation>
         </message>
         <message>
             <source>Offline storage</source>
@@ -5477,7 +5477,7 @@ Sluit de app en open deze opnieuw.</translation>
         </message>
         <message>
             <source>Unlock offline storage</source>
-            <translation>Ontsluit offline opslag</translation>
+            <translation>Offline opslag ontgrendelen</translation>
         </message>
         <message>
             <source>Transfers</source>
@@ -5531,7 +5531,7 @@ Sluit de app en open deze opnieuw.</translation>
         <name>SyncConfigDialog</name>
         <message>
             <source>Camera backup</source>
-            <translation>- De camera is terug.</translation>
+            <translation>Cameraback-up</translation>
         </message>
         <message>
             <source>Set up sync</source>
@@ -5547,7 +5547,7 @@ Sluit de app en open deze opnieuw.</translation>
         </message>
         <message>
             <source>Two-way sync</source>
-            <translation>Twin-way synchronisatie</translation>
+            <translation>Tweerichtingssynchronisatie</translation>
         </message>
         <message>
             <source>Upload-only folder backup</source>
@@ -5555,11 +5555,11 @@ Sluit de app en open deze opnieuw.</translation>
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>Synchronisatie alleen voor download</translation>
+            <translation>Synchronisatie met alleen downloaden</translation>
         </message>
         <message>
             <source>Choose device or memory card folder</source>
-            <translation>Choose device or memory card folder</translation>
+            <translation>Een map op het apparaat of de geheugenkaart kiezen</translation>
         </message>
         <message>
             <source>Camera roll</source>
@@ -5752,7 +5752,7 @@ Sluit de app en open deze opnieuw.</translation>
         </message>
         <message>
             <source>5–1440 minutes</source>
-            <translation>5 ⁇ 1440 minuten</translation>
+            <translation>5–1440 minuten</translation>
         </message>
         <message>
             <source>Wi-Fi only for automatic runs</source>
@@ -5764,7 +5764,7 @@ Sluit de app en open deze opnieuw.</translation>
         </message>
         <message>
             <source>*.tmp, cache, thumbs-*</source>
-            <translation>* Tmp, cache, duim... *</translation>
+            <translation>*.tmp, cache, thumbs-*</translation>
         </message>
         <message>
             <source>Camera backup only while charging</source>
@@ -5857,7 +5857,7 @@ Sluit de app en open deze opnieuw.</translation>
         </message>
         <message>
             <source>Camera backup</source>
-            <translation>- De camera is terug.</translation>
+            <translation>Cameraback-up</translation>
         </message>
         <message>
             <source>Sync and backup</source>
@@ -5869,7 +5869,7 @@ Sluit de app en open deze opnieuw.</translation>
         </message>
         <message>
             <source>Download-only sync</source>
-            <translation>Synchronisatie alleen voor download</translation>
+            <translation>Synchronisatie met alleen downloaden</translation>
         </message>
         <message>
             <source>%1 conflicts to review</source>
@@ -5885,19 +5885,19 @@ Sluit de app en open deze opnieuw.</translation>
         </message>
         <message>
             <source>Two-way sync</source>
-            <translation>Twin-way synchronisatie</translation>
+            <translation>Tweerichtingssynchronisatie</translation>
         </message>
         <message>
             <source>Sync now</source>
-            <translation>Synchroniseren nu</translation>
+            <translation>Nu synchroniseren</translation>
         </message>
         <message>
             <source>Open local folder</source>
-            <translation>Open een lokaal map</translation>
+            <translation>Lokale map openen</translation>
         </message>
         <message>
             <source>Open cloud folder</source>
-            <translation>Open wolkmap</translation>
+            <translation>Map in de cloud openen</translation>
         </message>
         <message>
             <source>Camera backup options</source>
@@ -5948,11 +5948,11 @@ Sluit de app en open deze opnieuw.</translation>
         <name>TransferDetailsPage</name>
         <message>
             <source>Download</source>
-            <translation>Download</translation>
+            <translation>Downloaden</translation>
         </message>
         <message>
             <source>Upload</source>
-            <translation>Upload</translation>
+            <translation>Uploaden</translation>
         </message>
         <message>
             <source>Open downloaded file</source>
@@ -6017,7 +6017,7 @@ Sluit de app en open deze opnieuw.</translation>
         </message>
         <message>
             <source>Clear transfer history</source>
-            <translation>Een duidelijk overdrachtgeschiedenis</translation>
+            <translation>Overdrachtsgeschiedenis wissen</translation>
         </message>
         <message>
             <source>Clearing transfer history</source>
@@ -6029,7 +6029,7 @@ Sluit de app en open deze opnieuw.</translation>
         </message>
         <message>
             <source>Queue</source>
-            <translation>Lijst</translation>
+            <translation>Wachtrij</translation>
         </message>
         <message>
             <source>History</source>
@@ -6037,15 +6037,15 @@ Sluit de app en open deze opnieuw.</translation>
         </message>
         <message>
             <source>Transfer type</source>
-            <translation>Transfer type</translation>
+            <translation>Type overdracht</translation>
         </message>
         <message>
             <source>All transfers</source>
-            <translation>All transfers</translation>
+            <translation>Alle overdrachten</translation>
         </message>
         <message>
             <source>Downloads</source>
-            <translation>Afladen</translation>
+            <translation>Downloads</translation>
         </message>
         <message>
             <source>Uploads</source>
@@ -6053,7 +6053,7 @@ Sluit de app en open deze opnieuw.</translation>
         </message>
         <message>
             <source>Filter by filename</source>
-            <translation>Filter by filename</translation>
+            <translation>Filteren op bestandsnaam</translation>
         </message>
         <message>
             <source>Current transfer</source>
@@ -6069,7 +6069,7 @@ Sluit de app en open deze opnieuw.</translation>
         </message>
         <message>
             <source>Cancel transfer</source>
-            <translation>Verzegeling van de overdracht</translation>
+            <translation>Overdracht annuleren</translation>
         </message>
         <message>
             <source>The download will continue when the connection returns.</source>
@@ -6097,11 +6097,11 @@ Sluit de app en open deze opnieuw.</translation>
         </message>
         <message>
             <source>Queued</source>
-            <translation>In de rij</translation>
+            <translation>In de wachtrij</translation>
         </message>
         <message>
             <source>No matching transfers.</source>
-            <translation>No matching transfers.</translation>
+            <translation>Geen overeenkomende overdrachten.</translation>
         </message>
         <message>
             <source>Finished transfers appear here.</source>
@@ -6109,7 +6109,7 @@ Sluit de app en open deze opnieuw.</translation>
         </message>
         <message>
             <source>No files in the queue.</source>
-            <translation>Geen bestanden in de rij.</translation>
+            <translation>Geen bestanden in de wachtrij.</translation>
         </message>
         <message>
             <source>Unlock offline storage to use the transfer queue.</source>
@@ -6128,7 +6128,7 @@ Sluit de app en open deze opnieuw.</translation>
         </message>
         <message>
             <source>Refresh</source>
-            <translation>Verfrissingen</translation>
+            <translation>Vernieuwen</translation>
         </message>
         <message>
             <source>Upload to shared folder</source>
@@ -6136,7 +6136,7 @@ Sluit de app en open deze opnieuw.</translation>
         </message>
         <message>
             <source>Upload</source>
-            <translation>Upload</translation>
+            <translation>Uploaden</translation>
         </message>
         <message>
             <source>Upload %1</source>
@@ -6156,11 +6156,11 @@ Sluit de app en open deze opnieuw.</translation>
         </message>
         <message>
             <source>Deselect this folder</source>
-            <translation>Deselect this folder</translation>
+            <translation>Deze map deselecteren</translation>
         </message>
         <message>
             <source>Select this folder</source>
-            <translation>Select this folder</translation>
+            <translation>Deze map selecteren</translation>
         </message>
         <message>
             <source>Files and folders</source>
@@ -6172,11 +6172,11 @@ Sluit de app en open deze opnieuw.</translation>
         </message>
         <message>
             <source>Select a file up to 8 GiB.</source>
-            <translation>Select a file up to 8 GiB.</translation>
+            <translation>Selecteer een bestand van maximaal 8 GiB.</translation>
         </message>
         <message>
             <source>Open a folder to browse it, or tap its selection icon.</source>
-            <translation>Open a folder to browse it, or tap its selection icon.</translation>
+            <translation>Open een map om de inhoud te bekijken of tik op het selectiepictogram.</translation>
         </message>
         <message>
             <source>Clear %1 selected</source>
@@ -6188,11 +6188,11 @@ Sluit de app en open deze opnieuw.</translation>
         </message>
         <message>
             <source>Deselect folder</source>
-            <translation>Deselect folder</translation>
+            <translation>Map deselecteren</translation>
         </message>
         <message>
             <source>Select folder</source>
-            <translation>Select folder</translation>
+            <translation>Map selecteren</translation>
         </message>
     </context>
     <context>
@@ -6227,11 +6227,11 @@ Sluit de app en open deze opnieuw.</translation>
         </message>
         <message>
             <source>Previous</source>
-            <translation>Eerder</translation>
+            <translation>Vorige</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation>Volgende .</translation>
+            <translation>Volgende</translation>
         </message>
     </context>
     <context>
